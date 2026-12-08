@@ -1,0 +1,26 @@
+{
+ "bird": "Alectoris rufa",
+ "files": {
+  "sections/wikipedia/Red-legged_partridge.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-legged_partridge",
+   "fetched": "2026-12-06T17:03:44Z",
+   "bytes": 154564,
+   "sha256": "b6846a05d651b69bdb3479a32db40d8503399b2180e793d2a1d53444f5ee643f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q754863.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q754863.json",
+   "fetched": "2026-12-05T00:42:26Z",
+   "bytes": 158540,
+   "sha256": "c8328115b983f177f5b515a6c65b6d5c4dd0e9562d9a7bb8108b12c9abf55404",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q754863.html": {
+   "url": "https://www.wikidata.org/wiki/Q754863",
+   "fetched": "2026-12-06T17:03:59Z",
+   "bytes": 572241,
+   "sha256": "b6e82001135b3249c789e6bde59fffcf3d0a6e653a36caf1b2293c9b02de921e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

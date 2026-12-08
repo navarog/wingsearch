@@ -1,0 +1,1016 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Limosa limosa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This large wading bird has long legs and a long bill. In water it mostly feeds by probing hard with that bill, often with its whole head under water.",
+   "key_sha256": "c7c0d844ad17c7f246aa0ce885cc97e197905da339f01d233061abd4b924deb0",
+   "note": "The source calls vigorous probing 'the most common […]' in water. 'Mostly feeds by' can be read as a majority of its feeding, which is more than 'most common' carries. The rest ('large, long-legged […]') matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 7.5–12 cm",
+   "key_sha256": "839f58d80943b51b51e7f0d06379c5941f979718618f88fbfb4d44db996e6fb2",
+   "note": "'long bill (7.5 […] ... long)': same span and unit, and it is said of the bill.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From bill to tail: 42 cm",
+   "key_sha256": "38475264e5830917eb98288f50628b014252f31cb5fa341f3dea09c48e74ad83",
+   "note": "'It measures 42 […]': same figure, unit and name.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 70–82 cm",
+   "key_sha256": "4578a9c7500cb8165aee41a0a736cc58b6ee1dba309cfd7bf67cd2ab08eee611",
+   "note": "'with a wingspan […]': same span, said of the wingspan.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In water it can probe up to 36 times in a minute. On land it probes soft ground, and it also picks prey off the surface.",
+   "key_sha256": "a83a2fa164e46fda89a47e16c79e95629c601b7b6957afa8e00406d590d6fdc8",
+   "note": "'up to 36 […]' keeps its 'up to'. 'probe into soft […]' matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: about 280 g",
+   "key_sha256": "e22e64c667e36ddc91afcc09656c2e4253686b2f7701802df66418436b9ca331",
+   "note": "'Males weight around […]': the figure keeps its hedge as 'about'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female’s weight: 340 g",
+   "key_sha256": "005cecdc7f3cb08316a739e12dff6038c22b04ff57556d8a5640609113d9ecb7",
+   "note": "'Males weight around […] ... and females 340 g': the 'around' likely covers the females' figure too. The line gives 340 g without a hedge.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "bigger",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are the bigger birds, by around 5%, and their bills are 12–15% longer than the males’.",
+   "key_sha256": "66b45eb4a60a5d7a7b89c5bc6c613559386c6ac135be1ccc7391c21f25aab1c6",
+   "note": "'The female is […]': the hedge and figures are kept.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage its head, neck and chest are orange; its winter colour is a dull grey-brown. The wing shows a black and white bar at all times.",
+   "key_sha256": "167d74bc55cfae2c8614125ab4054b054756de2a791220a2af972f616055fea7",
+   "note": "'orange head, neck […]' matches.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the bird in the front of its picture is a grown male in summer, and gives him a head, neck and breast of reddish-fawn.",
+   "key_sha256": "ba5f92676d419406d4821d414b47d4f62e93e62d10edef5c49c96ecafb98c643",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, is a book of that year. 'The adult male in summer (figured in the foreground) has the head, neck and breast reddish-fawn colour' matches.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in bogs, fens, moorland and damp meadows, and at the edges of lakes.",
+   "key_sha256": "6d38382639285d7ab49f322a2c487fb0984b1db7b24f9bffc70e1d4bfdfeda50",
+   "note": "The grounds say \"breeds in fens […]\". The line gives the same five habitats.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the northern winter it uses swamps, estuaries and flooded ground. Inland and on fresh water it is a likelier find than its look-alike, the bar-tailed godwit.",
+   "key_sha256": "c4a20eac8351a24b62dcff43377617f6429f12e1e4e299b52be7fff7f73095f1",
+   "note": "The grounds say \"uses estuaries, swamps […]\" and \"more likely to […]\". The line is a faithful plainer wording of both.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats invertebrates: small animals without a backbone. On migration and in winter it eats water plants too.",
+   "key_sha256": "9a8cbe804d31df83f9d57d91ada9470f5aa8c9a815f2467c85826ac3b999d142",
+   "note": "The grounds say \"mainly eat invertebrates […]\". \"Mostly\" keeps the hedge \"mainly\", and the gloss of invertebrates adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season, dragonflies, mayflies, grasshoppers, molluscs and worms are among its prey. Now and then it eats tadpoles, frogspawn or fish eggs.",
+   "key_sha256": "74845546f9e474b9a17fcd854fcabccc3b4f4ba2115bd8863ce0f9a1447e29bd",
+   "note": "The grounds say \"In the breeding […] ... grasshoppers, dragonflies, mayflies, ... annelid worms and molluscs\" and \"Occasionally, fish eggs […]\". The line names a subset with \"among\" and keeps \"occasionally\" as \"now and then\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "14c582f135f326b603d67b750914b2d00d71e4a4d2230286c9ddae5f77f959a7",
+   "note": "The grounds say \"The single brood […]\". The figure 3–6 eggs matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 22–24 days",
+   "key_sha256": "bb102a67433273283e38ebbd4379fa06a03103a7d4369dff53217a20e371e445",
+   "note": "The grounds say \"Incubation lasts 22 […]\". The figure, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest lies on the ground: a shallow scrape, usually among short plants.",
+   "key_sha256": "248b48b84de3cfa0864ee720dc57a1504c523088cb270ba2e488a1bfad798778",
+   "note": "The grounds say \"a shallow scrape […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a slightly-lined hollow among coarse herbage.",
+   "key_sha256": "dc204a55fed8185cd82dfc329fc60a2775ea3fa6ab13bbfde198e8f893a7d37b",
+   "note": "The 1899 book (Saunders, An Illustrated Manual of British Birds) says \"The nest is a slightly-lined hollow among coarse herbage\". The source kind and year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are between olive-green and dark brown; each measures 55 mm by 37 mm and weighs 39 g. The parent sitting on them may hide them with plants.",
+   "key_sha256": "3539a818a2233e4ae4727235b97337f09e16510de45518de5a65dd10ca508c5a",
+   "note": "The grounds say \"coloured olive-green […] ... and weigh 39 g ... each\" and \"may be hidden […]\". The line keeps the per-egg figures and the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "call-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its usual note as “tŭ-ĕe-toōō”.",
+   "key_sha256": "a4e463ceaef8ae893585d441e97c94809b8ce9105f18078af7296edb3cf295d6",
+   "note": "The 1899 Saunders book says \"the usual note being syllabled as tŭ-ĕe-toōō\". The line quotes it rightly and names the right source kind and year.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Iceland, Germany and the European part of Russia are filled whole, though the book means less of each. The Netherlands stand for its Holland. The Færoes, Scandinavia and Silesia, named beside them, are not drawn: “About this map” says why.",
+   "key_sha256": "8521f6547e65f90cae94d21a4ef411d27afc81fe3619708da49fbae3d96fa49a",
+   "note": "The book's words are 'south-east of Iceland', 'Northern Germany' and 'as far north as lat. 64°–65° in … Russia', and Iceland, Germany and Russia (in Europe) are filled whole, so the book does mean less of each. Holland stands as Netherlands (main part), and the Færoes, Scandinavia and Silesia are listed as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range has gaps. It reaches from Iceland, across Europe and parts of central Asia, as far as Russia’s far east.",
+   "key_sha256": "8c115e77887eddbb739337b66f1df0e54b974b8b6f7de83a813e036f9e11aa85",
+   "note": "The grounds say 'discontinuous breeding range […]' and 'through Europe and […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates in flocks. Its lands for the northern winter are as varied as west Africa, western Europe, the Indian subcontinent, Australia and New Zealand.",
+   "key_sha256": "7e38580ce5b7afdbd17270ec09753514516003eb1dbbbfdd1e616be264bb3ceb",
+   "note": "The grounds say 'They migrate in flocks' and winter 'in areas […]'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great Britain and Ireland have godwits all year round, but not the same ones: the breeding birds leave in autumn, and smaller birds of the Icelandic race replace them in winter.",
+   "key_sha256": "b3cc6812368aa25a0774c4d5e3d8a48885d528002c2531fe9488ea45c5457299",
+   "note": "The grounds say 'occurs in Ireland […]' and 'replaced in winter […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2006 the IUCN has had it as Near Threatened, because its numbers keep falling: by roughly 25% over the last three generations. In 2024 an Australian law, the EPBC Act, listed it as Endangered.",
+   "key_sha256": "225bf3bfa41147b8c03d111977a7d636f473de0933c75d18d4245d773e93829b",
+   "note": "The grounds say 'Near Threatened since […]' and 'In 2024 … Endangered under the […]'.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in the world, estimated: 634,000–805,000 birds",
+   "key_sha256": "00f74867dc5d8c464afbf70822c7c87680a60b2b99855604c92d35aabaef9688",
+   "note": "The sentence says 'world population is […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "pop-mature",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mature birds, 2025 estimate: 450,000–585,000 birds",
+   "key_sha256": "1f14175d064d8d98b5253cba85cc4dcc80035e083d3f53f357b7c280731feea0",
+   "note": "The sentence says 'As of 2025 […]'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "hunt",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is hunted in France alone, where an estimated 6,000 to 8,000 are killed each year.",
+   "key_sha256": "3d9f4fabfa8100d65c43fd8d4b5b11580291837c4afa513af457f442f10ae587",
+   "note": "The sentence says 'In Europe … only hunted in […]'.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "con-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: it once bred in the south of Yorkshire and in the fens of Lincolnshire and Cambridgeshire, and eggs were taken in Norfolk as late as 1847. In the book’s day it was seen only on migration in spring and autumn, and occasionally in winter.",
+   "key_sha256": "c5955b8057ea11ad35a2c7692bd63eb61e7bfd8e7c7db869aadbd0188b00f044",
+   "note": "Saunders 1899 says 'used to breed in the south of Yorkshire … fens of Lincolnshire and Cambridgeshire, while eggs were taken in Norfolk as recently as 1847'. He also says 'Now … observed only on the spring and autumn migrations and occasionally in winter'.",
+   "rests_on": [
+    "nest1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A pair spends the winter apart. Yet a study of Iceland’s birds showed that the two return to their breeding grounds, on average, within three days of one another.",
+   "key_sha256": "a4b39d7bb57ddfe51d6ab06badafd9929cc008a0a358da7964f66845a3f41707",
+   "note": "The source says 'despite spending winter apart' only within 'A study of […]'. The line's first sentence, 'A pair spends the winter apart', stands alone and can be read as true of all pairs of the species.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When one partner fails to arrive on time, there is a ‘divorce’.",
+   "key_sha256": "a9acc90ee5a017d5824fd7c8cb46caf6be6874a121c46b8039c4e141eb195fa0",
+   "note": "The line restates \"If one partner […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England this bird used to be highly valued as food.",
+   "key_sha256": "43e6c4ce534e6b75ab1d58317a1d4dc94e45285ab74c902fd790056b8d5cf447",
+   "note": "\"Formerly much prized […]\" in England is fairly rendered as \"used to be highly valued as food\".",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Godwits were counted England’s daintiest dish, said Sir Thomas Browne, who lived from 1605 to 1682.",
+   "key_sha256": "986125d7db65edc12f69537b7196e733be22c30db37e8acee2ec104ba70aee22",
+   "note": "Browne (1605–1682 […]\"; the line keeps the name, the years and the claim.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English word “godwit” is on record from about 1416–17. It is thought to copy the sound of the bird’s call.",
+   "key_sha256": "972833713b97fccf93b854fc9095659de637e9a5b2c6d7e9d4de44da958e3779",
+   "note": "\"First recorded in […]\" are kept, with both hedges (\"about\", \"thought\").",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Limosa in its scientific name means “muddy” in Latin: limus is “mud”.",
+   "key_sha256": "2947afbeef28d2be53ac34c436d0f2cb90fc07fc43bcbd67ce985f317884ce02",
+   "note": "\"Limosa is from […]'\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old names for it included Barker, Shrieker, Whelp, Yarwhelp, Blackwit and Jadreka Snipe. In Icelandic it is called Jaðrakan.",
+   "key_sha256": "2df88e2fa276bce920e8996936dedde55e35465f27cae70907f5fdf93148547a",
+   "note": "The six old names are the same as the source's, in another order, and \"Jaðrakan\" is given as the Icelandic name.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s5",
+    "wp:Relationship_to_humans/p1/s6"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "3f13da5ba8fedc0d94f724162a1447953ad6f027a9b94633b04a1aa3b9574cb1",
+   "note": "\"Beetles\", \"flies\" and \"caterpillars\" all stand in the article's prey sentence. The beetle picture was judged a stand-in that looks like an Egyptian scarab.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “used to breed in the south of Yorkshire until the opening of the present century, and down to 1829 in the fens of Lincolnshire and Cambridgeshire, while eggs were taken in Norfolk as recently as 1847”, and the map does not draw it: the book says the bird used to breed in these places and did so no longer.",
+   "key_sha256": "c20c812893a29bfd1305e529726d209d7909e8453e9222d52c3cfad8977d1344",
+   "note": "\"Used to breed ... until the opening of the present century\", \"down to 1829\" and eggs taken \"as recently as 1847\" all speak of past breeding that had ended.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been known to nest in the Færoes”, and the map does not draw it: the book says only that the bird has been known to nest there; of Iceland alone it says that it does so every year.",
+   "key_sha256": "b7759bcb4420cc5f31d664cb8e36ad1581d0a1fd72b7c727574e79e1de306cb7",
+   "note": "The book says \"has been known to nest in the Færoes\" and \"does so annually in the south-east of Iceland\". Its word \"annually\" is used of Iceland alone, though only of its south-east.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far north as lat. 64°–65° in Scandinavia”, and the map does not draw it: a limit (“as far north as”), and no area of the map’s set is called Scandinavia.",
+   "key_sha256": "27836a0ba1956ac437387f1746ac92820e3641a5ac90c3240ab82e9db656d062",
+   "note": "\"As far north as lat. 64°–65° in Scandinavia\" is a limit, which is enough to leave it unfilled. The map's set of names is not among these grounds, so the claim that none is called Scandinavia could not be checked.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “sparingly in Silesia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "5d386e55fa1e2d9e67de86f2bba86c5f50f6c9a97b47ed1864dc6f6eacbd8ede",
+   "note": "The book says \"sparingly in Silesia\". Silesia is a historical region split across modern states, not an area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its winter-quarters commencing in the basin of the Mediterranean and extending to Abyssinia”, and the map does not draw it: the two ends of a stretch (“commencing in … extending to”); the basin of a sea is no area of the map’s set.",
+   "key_sha256": "cb1686229ed4ea29dd25ed8d435d9a03caf27f052f245a37119847c45b702c1f",
+   "note": "\"commencing in the basin of the Mediterranean and extending to Abyssinia\" gives the two ends of a stretch. The basin of a sea is no area, and \"extending to Abyssinia\" is a limit, which the rule does not fill.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Asia it is found in Western Siberia south of lat. 60° as far east as the valley of the Ob, and through Turkestan to the Altai, ranging over the Indian region to Ceylon in winter”, and the map does not draw it: the book names Asia only to head the regions that follow, and tells those by their limits (“south of”, “as far east as”, “to the Altai”, “to Ceylon”); no area of the map’s set is called Western Siberia, Turkestan or the Indian region.",
+   "key_sha256": "5a2b0f879629a6850f3c160a2ee42cabbde6ce83dbd09b3acb6a4ff23da53347",
+   "note": "The passage tells its regions by limits (\"south of lat. 60°\", \"as far east as the valley of the Ob\", \"to the Altai\", \"to Ceylon\"). Western Siberia, Turkestan and the Indian region are not areas of the set, so the reason given holds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. All of Asian Russia is filled for Russia’s far east, in the first line below. The United Kingdom and Ireland are marked for winter, though the last line has godwits there all year. Central Asia, the Indian subcontinent and New Zealand are not drawn.",
+   "key_sha256": "8942543eb464a79da3a6230edfc936eb0ebd21e9a21dc4c27af4c5236c5d3e25",
+   "note": "The map summary matches the note. Russia (in Asia) is filled for \"to the far […]\". The UK and Ireland are under Winters while the article says the species \"occurs in […]\". Central Asia, the Indian subcontinent and New Zealand are absent from the fills.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “does so annually in the south-east of Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c28dfa35e16bd076915db0c017b0cb06bc86892cbeb52349ebec4ee69e24867",
+   "note": "The book says it nests \"annually in the south-east of Iceland\", which carries Breeds. The book means only the south-east, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea16361c12632ae58047f0bc348a91f01ff8a891f424a85545c6c34427fc6265",
+   "note": "\"breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia\" is written as a northern limit. The page treats the same words as a limit for Scandinavia (not drawn) yet fills Russia from them. It is unclear whether they carry a breeding fill for all of European Russia.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ee4e9880e2a6081d69cfc41a9053e352a6fbd122d318d66452c56477f975e24",
+   "note": "The book says it breeds \"plentifully in Poland\"; the Poland of 1899 is part of the modern area, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9399f04115c4924ab40180a7be0ef573e0e8c62e29156dc7ee5bd2d752e64735",
+   "note": "The book says it breeds \"where the localities are suitable—in Northern Germany\". It means only the north of Germany, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f7714015270baefad63c997fcd0463a35b9dae6712738c3b1cb7a3684cf7818f",
+   "note": "The book says it breeds \"where the localities are suitable—in ... Denmark\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2414b1783ccf9325f1093f99088e4534a5d9e51ec684dff058f5c88ed349e152",
+   "note": "The book says it breeds in \"Holland\", an older and shorter name for the Netherlands. If the book means only the Holland provinces, that partial meaning is allowed by the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e9ef42db6a440c3b88ccac479e3a4fd175298b9dfdf99d2ac181f16c59d899d8",
+   "note": "The book says it breeds \"where the localities are suitable\" in \"Holland and Belgium\", so Belgium is named as a breeding place. The book means only suitable parts of it, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it visits the Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d3249757e1001492a6b59bb037de00e0b46e130d724956fe5dad8372a100b2a2",
+   "note": "\"in the course of which it visits the Canaries\": the book says the bird is found there on migration, which carries Lives. It is not called a straggler.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it visits the Canaries and Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2cce70c463c30fed0ae225d9963c326042caa78ad59e35e8b112fdad7fa3a0e0",
+   "note": "\"it visits the Canaries and Madeira\" on migration: Madeira is named as a place where the bird is found, which carries Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “United Kingdom” and “Ireland” are filled and listed under “Winters”, for these words of Wikipedia’s: “United Kingdom, Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "051bfd1fec8d882c80ec22276acf3e284dc1ee00b1e10eea070c9588f95cb240",
+   "note": "\"winter mainly in […]\": the hedge \"mainly\" spreads the birds over these lands and does not weaken that the bird winters in them. The hedge \"perhaps\" falls on Morocco only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Senegal” and “Guinea-Bissau” are filled and listed under “Lives”, for these words of Wikipedia’s: “Senegal and Guinea-Bissau”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "42802403d4ea6fb3859948b5a8f4579f89ab468633b2e0abaa114af9c5e3df26",
+   "note": "\"fly south to […]\": the bird is said to go to and be in these lands, which carries Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a9ac7abfc2812f743d0ad7e6243830a3be13b5f21e109e6d769f673095b9bd0f",
+   "note": "\"Asian black-tailed […]\" states wintering plainly, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "121a4fe1b9e4b39a9a1aa25e8c660fa1ae67da0831a7c6c698632a500cdb0970",
+   "note": "\"breeding range stretching […] lies in Asian Russia and is named as the end of the breeding range, which the clause cited covers.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eae70957a81b223ed5fa15938a42a1c003ca37e7c61f7c4d680366089a9f9286",
+   "note": "\"is classified as […]\" gives the same status as Wikidata and no year, so it states no other or newer status.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long bill",
+   "key_sha256": "9d20d1bc78163f4743890d31879db9a0c34ab7dcfc0d09ee224d0dc70e9085d0",
+   "note": "The grounds call it \"long-billed\" with a \"long bill (7.5 […])\" and describe probing with that bill. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "61194acb3443c8dd1f6dab6b3ca27a141cebc536f95c43e488e97da5877590e9",
+   "note": "What stands under the title is weights, the female's larger size and bill, and plumage colours (\"orange head, neck […]\", \"reddish-fawn\"). This is size and look, and the title claims no more.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:lead/p1/s3",
+    "look"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "c64474cab1a266e38af0da6159b7322b39e036745ef6dd47efc7e4cacf0d194e",
+   "note": "The grounds cite Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 626, a book of 1899, which says \"the eggs, 4 in number\". That matches the figure \"4 in number\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is just what the label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest call, in Wikipedia’s words",
+   "key_sha256": "1a715bd6e09fdc796ee3d743f09f29d19741e9327ca4eb5cb434b5fee5b12faf",
+   "note": "Wikipedia's sentence \"The most common […]\" carries \"commonest call\", and the block quotes its words.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call",
+   "key_sha256": "74ca6c39592fb063f76c3c24182e406da10eb8b818e45a30d46f6498f571b049",
+   "note": "The title \"Its call\" stands over Wikipedia's \"most common call […]\" and the 1899 book's \"usual note being syllabled as tŭ-ĕe-toōō\". Both are calls of the bird, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "This large wading bird has long legs and a long bill. In water its most common way to feed is to probe hard with that bill, often with its whole head under water.",
+   "key_sha256": "926771ebad242033582f21692dc0302c8c28298e2838270302a5e2a2266fe4e7",
+   "note": "\"large wader with […]... neck and legs\" and \"the most common […]\" carry the line, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "weights",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male weighs around 280 g and a female 340 g.",
+   "key_sha256": "cc8f2ba91ef75b3563417469681d76dcaa9d85c4b12511fcd03ead3c9f3193c7",
+   "note": "\"Males weight around […]... and females 340 g\": the figures and the hedge \"around\" match.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Iceland and Germany are filled whole, though the book means the south-east of Iceland and Northern Germany. The Netherlands stand for its Holland. The Færoes, Scandinavia and Silesia are not drawn, and Russia is filled for Wikipedia’s words, not the book’s: “About this map” says why.",
+   "key_sha256": "cecf3273658188523c3f7a406c2a3276472994d4d7f17f29d6b12fe683d7794d",
+   "note": "The book says \"south-east of Iceland\" and \"Northern Germany\", the map fills Iceland and Germany whole, and the Færoes, Scandinavia and Silesia are among \"Named in the book, not drawn\". The legend gives Russia for Wikipedia's words. The text of \"About this map\" is not among the grounds, so only its mention could be judged.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A study of Iceland’s godwits showed that the two birds of a pair, though they spend the winter apart, return to their breeding grounds within three days of one another, on average.",
+   "key_sha256": "04c76ff65a76f2bdb22470077199562d445fc48df7ea3133ee83e51a01122ec0",
+   "note": "\"A study of […]\": the average is kept as \"on average\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “as far north as lat. 64°–65° in Scandinavia and Russia”, and the map does not draw it: a limit (“as far north as”): the book says how far north it breeds in these lands; and no area of the map’s set is called Scandinavia.",
+   "key_sha256": "078737b5ae1f299ae6d11ef640d69e1581577287d3e20dd18aabf58afbc6a1b9",
+   "note": "The book says it \"breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia\", which states how far north it breeds in those lands. The map lists this phrase among \"Named in the book, not drawn\", and its set has no area called Scandinavia.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. All of Russia is filled for Russia’s far east, in the first line below. The United Kingdom and Ireland are marked for winter, though the last line has godwits there all year. Central Asia, the Indian subcontinent and New Zealand are not drawn.",
+   "key_sha256": "5b4b10f107beae918cdd1f8f15734581510e4302dc2f020b0d89fde33d4f9a2e",
+   "note": "The legend marks Wikipedia's places, and Russia rests on \"to the far […]\", which matches the page's first line. The UK and Ireland are under Winters, while the last line has godwits there \"all year round\". Central Asia, the Indian subcontinent and New Zealand are absent from the map's fills.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "range3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "7f1034fa61a53d18b92f4a7a2f8fb3fdb81b6484b904bb89e1d1a6b66788b268",
+   "note": "\"a discontinuous breeding […]\" names Russia as an end of the breeding range, which fits the ruling the item names. The sentence itself speaks only of Russia's far east, not the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The long bill",
+   "key_sha256": "89c8f787b12a4435871d0fdb6e3cae658e2d801c6f8b6b372aed040ec3147a10",
+   "note": "The part under it rests on \"long-billed shorebird\", \"long bill (7.5 […]...)\" and probing with the bill. Size and wingspan also stand there, but the title claims nothing the grounds lack.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Limosa limosa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ffab7097c385eb7a90b955219a07740d84bc36d5c197b70b19eec966065c1adb",
+   "note": "What stands under it is weights, relative size and bill length, and plumage (\"orange head, neck […]\", \"dull grey-brown\", \"reddish-fawn\"): all of it is size and look.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:lead/p1/s3",
+    "look"
+   ]
+  }
+ ]
+}

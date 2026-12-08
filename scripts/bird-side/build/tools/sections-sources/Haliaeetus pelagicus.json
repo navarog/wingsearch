@@ -1,0 +1,26 @@
+{
+ "bird": "Haliaeetus pelagicus",
+ "files": {
+  "sections/wikipedia/Steller%27s_sea_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Steller%27s_sea_eagle",
+   "fetched": "2026-12-06T07:50:08Z",
+   "bytes": 448529,
+   "sha256": "80652a2f865a28a8b1e9148fc6f153f53a0e40adcf10e7d38522eea676f4b538",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q269896.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q269896.json",
+   "fetched": "2026-12-05T05:49:43Z",
+   "bytes": 156355,
+   "sha256": "5cc0efb94aa597adadafb11c6710a53b4589e9acab683423d03c44c4dc7af56e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q269896.html": {
+   "url": "https://www.wikidata.org/wiki/Q269896",
+   "fetched": "2026-12-06T07:50:13Z",
+   "bytes": 553524,
+   "sha256": "a2d533471b9655f2812fed5c355dadcc9d98b3d6b5b428632a92a6f8a4c47642",
+   "licence": "CC0 1.0"
+  }
+ }
+}

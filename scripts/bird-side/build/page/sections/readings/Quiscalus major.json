@@ -1,0 +1,841 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Quiscalus major",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is black all over, with a sheen of changing colours. His long tail is shaped like a boat’s keel.",
+   "key_sha256": "ec53954ee866284f8f1cf0c21cb61748c008c0b979ce3e6a02ff957b68ac54ed",
+   "note": "The source says 'Adult males have […]'. The line puts this in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "build"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 37–43 cm",
+   "key_sha256": "3513ebc5b437860adb26662de59d2be16458cd57d2e6e8f29f88bb813430d4f5",
+   "note": "The source says 'The male boat […]'. The figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s length: 26–33 cm",
+   "key_sha256": "1c064f4d60f0fea2744a2ead67ae1ba566ef3287e136dd650399624293d719db",
+   "note": "The source says 'The adult female […]'. The figure matches and 'grown female' renders 'adult female'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the female is easily mistaken for another species: she is astonishingly smaller, plain brown, and has no such great tail.",
+   "key_sha256": "b814c3e081ee0c6412ca69a91bee4573c7708c97f3b44b46e7704312a06407a0",
+   "note": "The 1903 Coues Key says 'Astonishingly smaller than ♂, lacking any great development of tail, and easily to be mistaken for another species' and 'General color plain brown'. Leaving out the darker wings and grey underparts is an omission, not an addition.",
+   "rests_on": [
+    "female",
+    "habitat1",
+    "build"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 165–250 g",
+   "key_sha256": "a1e098f19d56d65f344306d187d545b4312eaf827f89a2d39761eaadd228fa42",
+   "note": "The source says the male 'weighs 165–250 […])'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight: 90–115 g",
+   "key_sha256": "8374c619b537617049c090bafcf8a5b35f212fd1c5fc87feaa256df1d966b949",
+   "note": "The source says the adult female has 'a weight of […])'. The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, grown birds: 39–50 cm",
+   "key_sha256": "83ccbc99808679f014a26357a360e73e932a78b72c25fa93615490e219a35a51",
+   "note": "The source says 'The wingspan in […]'. 'Wings spread, grown birds' is the wingspan of adults.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s bill is long and dark. The iris of his eye is pale yellowish or brown.",
+   "key_sha256": "95fb8ce6f4b912002937f2d75ef931f1b96ebfec6edbddfe079342b7c4944215",
+   "note": "The source says 'a long dark […]' of adult males. The line keeps the 'or'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "look-m-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says his gloss is mostly green, turning purple or violet chiefly on the head and neck.",
+   "key_sha256": "b39b60465935f32553e96c2e6af9fb95c6f4f880e6c4640a086215549b7dd299",
+   "note": "The 1903 Coues Key says 'Iridescence mostly green, becoming purple or violet chiefly on head and neck'. The line keeps both hedges, 'mostly' and 'chiefly'.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has a shorter tail and is tawny brown all over, except for her wings and tail, which are darker.",
+   "key_sha256": "2b138e9cff83d7297bafe0b2971e6c40e86ecbd1de03f0cc73e622c3484243a3",
+   "note": "The source says 'shorter tail and […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male is black, but without the sheen of a grown one. A young female looks like a grown one, only duller, with spots or blotches on her breast.",
+   "key_sha256": "b5c3e835184f7a1b3d6910efff0a0bd232aaa1c45a41ab77cba82b2f8ecb6a37",
+   "note": "The grounds say \"Young males are […]\" and immature females are […]\". The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in salt marshes along the coast, and across the peninsula of Florida.",
+   "key_sha256": "f72fe01d020a52caa96a78543156db5ad271d81d11bf090ccd1de0165319287b",
+   "note": "The grounds say \"found in coastal […]\", and the line keeps both parts.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it strictly maritime, a bird of the coast: in that, it says, this species differs from the common Crow Blackbird.",
+   "key_sha256": "3de199430fbfdc8dce916eb43483c4e508b5be3ebc4e52adb0ddbb55a0f40d31",
+   "note": "Coues (1903) says it \"differs from the common Crow Blackbird in being strictly maritime\", and the range passage says \"coastwise\". That carries the gloss \"a bird of the coast\", and the source kind and year are right.",
+   "rests_on": [
+    "food1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns it can be found looking for food on car parks, on the patios of open-air restaurants and in rubbish bins.",
+   "key_sha256": "62b95c772731bbf9361f5a10fa82199c56806661c50298f34554b00b68500bd6",
+   "note": "The grounds say \"Urban ... populations can be […]\". The line keeps the same three places and the \"can be found\" hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals alike, whatever it gets the chance to take: seeds, eggs and minnows too, and even small birds.",
+   "key_sha256": "43fba9b4fe3763943f3ddb1a8bd5db2220ce020197a3eed1451b14f6dd859d2f",
+   "note": "\"Omnivorous opportunistic feeders\" carries \"plants and animals alike, whatever it gets the chance to take\". The grounds list seeds, eggs, minnows and \"even small birds\"; the line leaves other foods out, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in shrubs, in shallow water or on the ground.",
+   "key_sha256": "4197b6cc013ad6477c03a1960e84b2e51ee13e6e063d31f6d32fb261372c6697",
+   "note": "The grounds say \"They forage on […]\", which are the same three places as the line.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will also steal food: from people, from other birds and from other animals.",
+   "key_sha256": "ee19400a794a40864520e75671e4c4fc297ddf418d5acfbfab63af0eca878892",
+   "note": "The grounds say \"they will steal […]\", and the line names the same three.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it may be seen wading at times, and that small fish and crustaceans make up much of what it eats.",
+   "key_sha256": "3cfb5886fce8869c6f6a0d6d515a4675450ce41407e840d3e5171febd426ab78",
+   "note": "Coues (1903) says \"it may be seen at times wading in water, and small fish and crustaceans form much of its fare\". The line keeps both the \"at times\" and the \"much of\" hedges.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup, well hidden in a tree or a shrub close to water.",
+   "key_sha256": "31b9ded2a0403e4d3d15ab9b08f205f5c83a84654b73a24a288981e98a8845d6",
+   "note": "The grounds say \"The nest is […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a clutch has a little more than three eggs.",
+   "key_sha256": "6eebf9da295265ea96e1cb70f5e9e89f75123ccdad1e2cd9e3b3868345dbe8ad",
+   "note": "The grounds say \"the average clutch […]\", which the line renders as \"a little more than three\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males compete with one another. Each tries to defend a harem of females that nest close together, and to mate with them.",
+   "key_sha256": "f423c34a05deea6bd06aa4c8824daa5dc37cfa901d6ee2e2617c07b8185bd0b6",
+   "note": "The grounds say \"Male boat-tailed […]\". The line drops the DNA caveat, which is an omission and not a fault, and its \"tries to\" fits that caveat.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is harsh: a “jeeb”. It also has chatters and squeaks of many kinds, typical of grackles.",
+   "key_sha256": "cdbd81633ca4158b183ad3b94ac3c504f96f2e9188ec26af4a9b6b750fc365cb",
+   "note": "The grounds say \"Its song is […]\"; the line matches.",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call has no clucks or whistles of the kind a great-tailed grackle typically gives.",
+   "key_sha256": "34ab374bee036f4faee44ef62eda776830febcbf92aac5a0ab3db66deba897de",
+   "note": "The grounds say \"Their call lacks […]\"; the line matches.",
+   "rests_on": [
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for the word “Southeastern”, though its sentence speaks only of coasts. Nothing is filled for the 1903 book’s words: “About this map” lists the places it names.",
+   "key_sha256": "6907584f8124455bef51935c48c112c66630b0ca7b9ce3c96a0f20ff01ea468f",
+   "note": "The legend fills South (United States of America) for \"Southeastern\", and the sentence speaks of \"the coasts of […]\" United States. The map lists the book's places as \"Named in the book, not drawn\", so nothing is filled for the book's words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives along the coasts in the south-east of the United States and in the Mid-Atlantic states, and stays there all year.",
+   "key_sha256": "81edf3a8ead5a585c1473d473f9196964d610e155ec34eba3f85909f73cc45bd",
+   "note": "The grounds say \"found as a […]\". \"Along the coasts\" can be read to cover both regions, and \"permanent resident\" carries \"stays there all year\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it regularly north to Virginia and Maryland, and casually to New Jersey.",
+   "key_sha256": "3471266c7d6782ec489cd9de9eb1ae4d348ea2401346dbb4ab475eee22f9552f",
+   "note": "The book says \"N. regularly to Virginia and Maryland, casually to New Jersey\", and its citation gives the year 1903.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that book it breeds throughout its range, and winters from Virginia southward.",
+   "key_sha256": "d08d9f46de1544bee8e45cbc320897cda5c45b0d87e2192f0f7a0f2a4de41b8d",
+   "note": "The book says \"breeds throughout its range ... and winters from Virginia southward\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In several cities and towns on the Gulf Coast of the United States it has built up sizeable numbers.",
+   "key_sha256": "43f551cb60417ee361e2e7ff0797f27e4c5b387ca7bc3592109a999f9fe4f7e6",
+   "note": "The grounds say \"have established significant […]\"; \"sizeable numbers\" is a plainer wording of this.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There it uses the comings and goings of people as a shield against predators, and it picks through their rubbish.",
+   "key_sha256": "0ba1eadf4e17a559bc7e74e55f26bd71221f422f936f183fd8264837bc07361a",
+   "note": "The grounds say \"using human activity […]\"; the line matches.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it abundant along the coast of the South Atlantic and Gulf States.",
+   "key_sha256": "7c68a8bca87d285472e4c7710160ec9b2c939f0a05f7a668c199ef94202dbc37",
+   "note": "The 1903 book says \"S. Atlantic and Gulf States, coastwise, abundant\"; the line matches.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colour of its eyes changes with the place: pale in Atlantic birds, dark in birds from inland and from the Gulf Coast.",
+   "key_sha256": "8cbbfbe920d413fc3f1a4d504261bbfce0bc06ce32bc210ea6646be9dcf559c1",
+   "note": "The grounds say the eye colour \"varies with range\" and that \"Gulf Coast and […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is restricted, and yet it has four subspecies, which differ in size and in the colour of the iris.",
+   "key_sha256": "8e93b641f5de0b4b82ad1724301d7b6568b43ebef1814570a1d6a1ceabfc21f6",
+   "note": "The grounds say \"Despite its restricted […]\"; the line keeps all of it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DNA evidence shows that only about one young bird in four has the dominant male for a father: females often mate with other males, successfully, while away from the colony.",
+   "key_sha256": "d23925a8622ebc4120a0d1ca0581118f98aa5d2e27a70afd8d879b8622cc3289",
+   "note": "The grounds say \"DNA evidence shows […]\"; the line keeps \"often\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where there are salt marshes, least bitterns often join grackles and form mixed colonies with them.",
+   "key_sha256": "329626b6a0dcba558d4e5e6d11accec2b31d2d21ea107a8505467cfa70ee2ac9",
+   "note": "The grounds say \"In salt marsh […]\"; the line keeps \"often\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot, a naturalist from France, was the first to describe it, in 1819.",
+   "key_sha256": "bb18a174fd3be105ea52afde743dbfc3e0c8ebb61ea4bac6e6fd30420ea1a633",
+   "note": "The grounds say it \"was first described […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its scientific name, Quiscalus major, the word major is Latin for “larger”.",
+   "key_sha256": "14e6d904a3f0e332d83a7b3834d97ae9cbda70b1972a93ec1a92eca71cb566f3",
+   "note": "The grounds say the specific epithet \"major […]\", and the name Quiscalus major stands in the second ground.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People once took it and the great-tailed grackle for one and the same species.",
+   "key_sha256": "386d4c783cb67ec1797d1645886b65310bf36cd2fd99206632eb756f8bbb2720",
+   "note": "The grounds say it \"was once considered […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The great-tailed one is generally much like it, but slightly smaller in the body and longer in the tail, and its head lacks the distinct dome this bird has.",
+   "key_sha256": "704f3c1ab976aeb05717abc35d6c60bfe876dfd5c240b469c545df09755179c4",
+   "note": "The grounds say the great-tailed is \"generally quite […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "nam5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Along the Atlantic coast its range often overlaps with that of the common grackle, a noticeably smaller bird with a shorter tail and no domed head.",
+   "key_sha256": "8198e21fc449c6c6a86bb86558d2a8d365ff6e65b1004ee6594021e90b541b3f",
+   "note": "The grounds say the common grackle \"often overlaps along […]\" and \"is noticeably smaller […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By these figures the lightest male weighs more than the heaviest female.",
+   "key_sha256": "7dcbb57fb426efaeb06daaef2514fc15967ee15b7f11d2a758d844c31011e94b",
+   "note": "The male's weight is given as 165–250 g and the grown female's as 90–115 g; 165 g is more than 115 g, so the lightest male outweighs the heaviest female.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sources do not agree: the 1903 book’s males are wider across the wings than Wikipedia’s widest bird.",
+   "key_sha256": "241145aade8d58c50c5b68a4e630f26da46356fa59568353e112737f7b7a7e10",
+   "note": "Coues gives the adult male's 'extent 21.00–23.50', shown as 53.3–59.7 cm. That is wider than the 39–50 cm Wikipedia gives as the wingspan in […], so the sources do disagree.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "extm",
+    "extf"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans” and a beetle for “insects”. “Crustaceans” is a 1903 book’s word; the other four words are Wikipedia’s.",
+   "key_sha256": "77579f7bb729957b9bf624aadbb05ec6de50697f1a3aeb2c0ed4a6dc376d5159",
+   "note": "The page grounds 'crustaceans' in Coues ('small fish and crustaceans form much of its fare'). Insects, frogs, berries and grain all stand in Wikipedia's list. The shrimp and beetle pictures match the words they stand under.",
+   "rests_on": [
+    "food1",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. Atlantic and Gulf States”, and the map does not draw it: a group of states, told by the two seas they lie on; no area of the map’s set has that name.",
+   "key_sha256": "d962ec880380679c0922e1c6487ea85c9bfc750592f6922607c2c5cb409c9015",
+   "note": "'S. Atlantic and Gulf States' is a group of states named by the Atlantic and the Gulf. It is not one area of a fixed set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. regularly to Virginia and Maryland”, and the map does not draw it: a limit (“N. … to”): the book says how far north the bird regularly goes.",
+   "key_sha256": "ad2cbf57d74796898994971096ebadc77a94385ce28cc97101fae76aa6509ab0",
+   "note": "'N. regularly to Virginia and Maryland' is a northward limit of regular occurrence, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to New Jersey”, and the map does not draw it: the book has the bird there only casually, as a stray beyond its regular limit.",
+   "key_sha256": "53c9074b8d532a73658c59eee1a02fdb491b36e785ab7e98f518437bdb7a502f",
+   "note": "'casually to New Jersey' follows 'N. regularly to…', so the book has the bird there only casually, beyond its regular limit.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “which meets that of Q. macrurus in Texas”, and the map does not draw it: the place where the book has its range meet another bird’s: an end of the range, not a land of its own.",
+   "key_sha256": "5fb3a396c5186656c34df09078f169b7eab3fd5b0847a6d516d5af3acaf74a9f",
+   "note": "'which meets that of Q. macrurus in Texas' names where this bird's range meets another bird's. It is an edge of the range, not a land where the bird is said to live.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters from Virginia southward”, and the map does not draw it: a limit and a direction (“from … southward”): the book says from where on it winters.",
+   "key_sha256": "3ba9e4bf8ddd2608c0bdc5ddb88f8dde6e3437a91daec7174fd35532021680f9",
+   "note": "'winters from Virginia southward' is a starting limit and a direction, not a named area of wintering.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, and fills the whole South of the United States, though the first line below places the bird along the coasts. That line also names the Mid-Atlantic states: no fill is made for those words.",
+   "key_sha256": "9660bc5199d2a74dc2424d53c4d763e7c12abf5061d66d4ac791f14f1bdc0b8b",
+   "note": "The sentence says 'on the coasts […]'. The map description fills only 'All year: South'. The line rightly notes the coastal limit and that no fill is made for Mid-Atlantic.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” is filled and listed under “All year”, for these words of Wikipedia’s: “Southeastern”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b6ffebf095edab49138d022644146fe56091afde1b1930f9d9417f80513c4840",
+   "note": "'found as a […] … United States' carries 'All year' for a part of the South. Under the named ruling, a part fills the land whole. The sentence itself speaks only of the coasts of that part.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tail like a boat’s keel",
+   "key_sha256": "778d1a3d1a78ea24f31039b4cd2a02b079f6c1d75ab6bba8f7a75e9bc4921b4b",
+   "note": "Wikipedia says 'a long keel […]' of adult males, and Coues says 'long, much keeled and graduated tail'. The part below makes clear this is the male's tail.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "build",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "female",
+    "habitat1",
+    "build"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread, in a 1903 book",
+   "key_sha256": "2504c0e478f4d39fdd6e7f0c096d2677c0bc12d200b110c03d8bdb3c9c4fb623",
+   "note": "Coues 1903, 'Adult ♂: … extent 21.00–23.50', is the male's wingspread. 53.3–59.7 cm is a correct conversion of those inches.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread, in a 1903 book",
+   "key_sha256": "36f0bfb58f4133c9ec3f612332770d78c1e28614d8fdb738a139797dc305328e",
+   "note": "Coues 1903, 'Adult ♀: … extent 17.25–18.25', is the female's wingspread. 43.8–46.4 cm is a correct conversion of those inches.",
+   "rests_on": [
+    "extf"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0c60425ed24b49ae5b1f049706d024c3f5d6d457fc5b257df59d3ae7671dfa51",
+   "note": "Everything under the title is size (length, weight, wingspan, extent) or appearance (bill, iris, gloss, plumage of females and young). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "extm",
+    "extf",
+    "wp:Description/p1/s2",
+    "male",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "298315670b64f680704acd14d88608e8cb8e4bd03c0e62ced301def821776477",
+   "note": "The ground says 'the average clutch […]', which the name 'Eggs in a clutch' fits.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is the average.",
+   "key_sha256": "733dcfa76bfebc40de7792c9b2af31cc22e20aea3c6ae289d52c52ae5d5d0877",
+   "note": "The ground says 'the average clutch size', so the figure is indeed an average.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints 'nest: bowl', and the label just introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "dcc013110b672a70c60a08a391c741b6cb002da66cb36fb448da75c5c0163c7d",
+   "note": "Under the title are the harem behaviour ('compete to defend […]'), the song and the call. These are behaviour and voice as titled.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name and two other grackles",
+   "key_sha256": "edc2083cd933cc40c5191a789fade5b0057d9546a5026ff7db67fdb07eb6d394",
+   "note": "Under the title are the description and epithet 'major' (its name) and comparisons with exactly two others, the great-tailed and common grackles.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans” and a beetle for “insects”. “Crustaceans” is a 1903 book’s word; the other four words are Wikipedia’s.",
+   "key_sha256": "969244d7f16268632b49787fc863f9aa75ff5dcd954ee8daebb304c6521f8485",
+   "note": "The shrimp picture fits “crustaceans”, and the scarab beetle stands in for “insects”, which is what the line says. “Crustaceans” rests on Coues, Key to North American Birds, 1903 (“small fish and crustaceans form much of its fare”), and insects, frogs, berries and grain all stand in the Wikipedia sentence.",
+   "rests_on": [
+    "food1",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The South of the United States is filled whole for the word “Southeastern”, though its sentence speaks only of coasts.",
+   "key_sha256": "7def0311f67c93b47f0a03550dcfc872ab1f116e1b7ea1f4a9c06454d54c9da9",
+   "note": "The legend gives All year: “Southeastern” → South (United States of America), and the map fills South whole. The sentence says “on the coasts […]”, so it speaks only of coasts, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Quiscalus major",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, and fills the whole South of the United States, though the first line below places the bird along the coasts. That line also names the Mid-Atlantic states: no fill is made for those words.",
+   "key_sha256": "2c4b04612b46f53216f4342e30081d9550ac3e9cf4a95f03891adbed56eeb361",
+   "note": "The map rests on the one sentence and fills only “All year: South (United States of America)”. The page line places the bird “along the coasts” and names “the Mid-Atlantic states”, and the legend shows no fill for “Mid-Atlantic”.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

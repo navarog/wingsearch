@@ -1,0 +1,146 @@
+{
+ "bird": "Spinus spinus",
+ "fills": [
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "CHE",
+   "kind": "breeds",
+   "words": "the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "ITA",
+   "kind": "breeds",
+   "words": "the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "AUT",
+   "kind": "breeds",
+   "words": "the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "principally known in England and Wales during winter",
+   "fact": "map3"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "principally known in England and Wales during winter",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "it has been met with in Asia Minor, Northern Persia",
+   "fact": "map5"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "it has been met with in Asia Minor, Northern Persia",
+   "fact": "map5"
+  },
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "northern Scandinavia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "northern Scandinavia",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-NM",
+   "kind": "breeds",
+   "words": "Inner Mongolia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-JS",
+   "kind": "breeds",
+   "words": "Jiangsu",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-XZ",
+   "kind": "winters",
+   "words": "Tibet, Taiwan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TWN",
+   "kind": "winters",
+   "words": "Tibet, Taiwan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "there is evidence that it has bred, exceptionally, in Surrey, Sussex, and perhaps some other southern counties",
+   "why": "the book says it has bred there only as an exception, and “perhaps” in other counties",
+   "fact": "nd1"
+  },
+  {
+   "words": "From Perthshire northward, it nests freely in some of the old fir-wood districts, and suitable localities up to Caithness; in East Sutherland it is said to be resident, and it breeds in Ross-shire; but on the western side generally it is only a somewhat rare winter-visitor, and has not yet been traced to the Outer Hebrides nor the Orkneys, although it occurs on both passages in the Shetlands.",
+   "why": "counties and groups of islands, named without the land they lie in; no area of the map’s set has any of these names, and of the Outer Hebrides and the Orkneys the book says the bird had not been traced there",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Caucasus; while it is found on migration down to the Mediterranean",
+   "why": "a range of mountains, and a limit that is a sea (“down to”)",
+   "fact": "nd3"
+  },
+  {
+   "words": "across Siberia to Northern China and Japan",
+   "why": "a stretch told by its ends (“across … to …”): the book says how far east the bird has been met with",
+   "fact": "nd4"
+  },
+  {
+   "words": "In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth",
+   "why": "a limit, told by the growth of conifers: the book says how far north the bird breeds, not in which lands",
+   "fact": "nd5"
+  },
+  {
+   "words": "in winter sometimes visits Morocco, Algeria and Tunisia",
+   "why": "the book has the bird there only sometimes, as a visitor in winter; a place it only strays to is not filled",
+   "fact": "nd6"
+  }
+ ]
+}

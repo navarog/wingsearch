@@ -1,0 +1,23 @@
+{
+ "bird": "Elanus axillaris",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the southern portions of the Australian continent",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "at Swan River on the west coast, at Moreton Bay on the east",
+   "why": "a river and a bay; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "do not proceed so far south as Tasmania",
+   "why": "the book says the bird does not go there",
+   "fact": "nd2"
+  }
+ ]
+}

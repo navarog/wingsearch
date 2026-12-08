@@ -1,0 +1,18 @@
+{
+ "bird": "Pica nuttallii",
+ "fills": [
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "California",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "common W. of the Sierras Nevadas",
+   "why": "a direction from a range of mountains (“W. of”): it tells in which part of California the bird is common; no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}

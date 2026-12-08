@@ -1,0 +1,858 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Larus dominicanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To open a shellfish, this gull carries it up into the air and lets it fall on hard ground, so that the shell breaks.",
+   "key_sha256": "dd4cad897cba4a44e84c137b3ad5cd5745f044f7070f9449466d09fb0eba4ff7",
+   "note": "Both grounds describe the gull flying up with a shellfish and dropping it to break it: 'dropping them onto […]' and 'lets the bivalve drop on the hard sandy beach'. 'Hard ground' covers both the rocks and the hard sandy beach.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the birds of New Zealand tells how. The gull takes the shell in its bill, runs a few steps, spreads its wings and rises. Then it lets the shell drop on the hard sandy beach and comes down to pick the animal out of the pieces.",
+   "key_sha256": "769ceeddebb58dd61677253aeeede238658cc338907137cf0f9da5e159bef9b9",
+   "note": "Buller, A History of the Birds of New Zealand, 1873: 'seizing it between its powerful mandibles, it runs a few steps, then spreads its wings, and mounts in the air … lets the bivalve drop on the hard sandy beach, and descends to pick out the mollusk from the broken fragments'. The line only leaves out the height.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same can be watched on rocky shores of Southern Africa, Boulders Beach at Cape Town for one: again and again a gull flies up several metres with a shellfish and lets it drop on the rocks.",
+   "key_sha256": "45f31927c5536713c505ec3159b963d4834c0abd72d7bfc8e36f9364b51d6405",
+   "note": "'At rocky sites […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 54–65 cm",
+   "key_sha256": "1daea66312da1c4847bd5dbe290a1e0265119bf40800fc59e8ef2f46b8ba7529",
+   "note": "'from 54 to […] … in total length'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 128–142 cm",
+   "key_sha256": "fc8d8f9b098b58ad83ab834fad1b345e5cf08837e79053d797063cdc63233ce6",
+   "note": "'from 128 to […] … in wingspan'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 540–1,390 g",
+   "key_sha256": "6acb1a4906880d8d6713c721df2551ca4adfd41ce61df4be53d25685f90e9b2f",
+   "note": "'from 540 to […] … in weight'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, on average: 1,000 g",
+   "key_sha256": "fcf0b674b416541df2f8d5f61d92cc548c4fdabff0d66e55d653217e771d601f",
+   "note": "'Adult males and […] … and 900 g … respectively': the 1,000 g is the males'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, on average: 900 g",
+   "key_sha256": "32455c9828c561be412e53360a824b0904db7021eb79b2b08ff6ae774b8286f0",
+   "note": "'Adult males and […] … and 900 g … respectively': the 900 g is the females'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is black above and on its wings. Its head, underside and tail are white, and so are the small “mirrors” on its wing tips.",
+   "key_sha256": "f84a0458d1386c16e5246395502bc20764bcb0332abc0906d15eedc279c3872b",
+   "note": "'The adult kelp […]' and 'The head, underparts […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its yellow bill there is a red spot. Its legs are a greenish yellow, which is brighter in the breeding season and duller out of it.",
+   "key_sha256": "4f1ae03d996d596e6e4b973c7bd19b4a087aae018fc3e7387e43ead9171a4817",
+   "note": "'The bill is […])'. The line leaves out 'yellower/greener' but adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the birds of New Zealand calls it extremely plentiful on all the coasts there. It liked smooth sea beaches best, and the sandy spits where tidal rivers meet the sea.",
+   "key_sha256": "e36954f691b6451b31c8e1b151a15c77f79ed24dcd513e1bdccd1fee86743a13",
+   "note": "Buller 1873 says 'extremely plentiful on all our coasts, preferring, however, the smooth sea-beaches and the sandy spits at the mouths of our tidal rivers'. The line renders this faithfully.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In very stormy weather it often travels some miles inland, an 1873 book says.",
+   "key_sha256": "9fd9bb6c47fc6a90aeac4fa09199d2aa45ee5b152e5e58d7f4e03da078128a30",
+   "note": "The book says 'During very stormy weather it often travels some miles inland'. The line keeps 'often' and 'some miles'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it breeding on the open sea-shore, in remote or little-visited parts of the coast, or on shingle banks far up the rivers.",
+   "key_sha256": "78f701acd27b511c88f12940943a51a809b6f63af1646fe97688692a161c3432",
+   "note": "The book says 'breeds on the open sea-shore in remote or little-frequented parts of the coast, or on the shingle-banks far up the river-courses'. 'Little-visited' and 'rivers' are plain rewordings.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most Larus gulls it is an omnivore. It will scavenge, and it will also look for small prey that suits it.",
+   "key_sha256": "7218482c8726cfaa1484f6489d468ff9b89ca9088a74a7252e3ade8dd3f2be4c",
+   "note": "The source says 'omnivores like most […]'. The line matches it.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it omnivorous and voracious: small crustacea, sandhoppers, dead fish and carrion of all kinds were eaten too.",
+   "key_sha256": "d6284eccc09148460d798646023a79732cb1289f56ba0dd4a01a7eea10057e15",
+   "note": "The book says 'Small crustacea, sandhoppers, dead fish, and carrion of all kinds are also laid under contribution, as this Gull is both omnivorous and voracious.' The line's 'too' reflects 'also'.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the sea-shore, an 1873 book says, it lives chiefly on one kind of bivalve, a mollusc in a hard shell.",
+   "key_sha256": "08968d4d784a1992d5b1b28e5b21857fb7303f4747265ec3eeeba8fc369b1729",
+   "note": "The book says 'On the sea-shore it subsists chiefly on a species of bivalve' and speaks of 'breaking the hard shell'. 'Chiefly' and 'one kind' are kept.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On pastures some way from the coast, an 1873 book adds, it does the farmer good service by eating many caterpillars and other insect pests.",
+   "key_sha256": "6a4827d95bf97df1de71b7114f2b2655068caa34c455842877fb4d98d300064b",
+   "note": "The book says 'frequents the pastures at a distance from the coast ... doing good service to the farmer by its large consumption of caterpillars and other insect pests'. The line matches it.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "8b8f4e3607cf891b91499e06d1cfd8d296b7d5041e9ed8440d8f0f8617a6c49f",
+   "note": "The source says 'The female usually […].' The line keeps the hedge 'usually' and the span 2–3.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hollow in the ground, not deep, lined with plants and feathers.",
+   "key_sha256": "afbc9d7cecaae1871a848bb06a9f8fe953285016eb2f1582cb643625c5a3b435",
+   "note": "The source says 'a shallow depression […]'. The line puts this in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book saw nests of dry seaweed, grass tussocks torn up by the roots and other rough stuff, carefully lined inside. Now and then the eggs lay on bare sand.",
+   "key_sha256": "13142ca61b2b4a9d4216c2766b6e076b77e26ac959fe8c647725a4e5a6bd188b",
+   "note": "The book says 'dry sea-weed, grass tussocks torn up by the roots, and other rough materials, the interior being carefully lined with bent' and 'occasionally the eggs are deposited on the bare sand'. 'Now and then' keeps the hedge, and leaving out 'bent' is no fault.",
+   "rests_on": [
+    "nest3",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the eggs are generally a warm greenish grey, with spots, streaks and blotches of dark umber all over.",
+   "key_sha256": "f705848ca0b48a33bcadccb130afe87d3b1fbafe612295f5dc3c50d78f44b46c",
+   "note": "Buller 1873 p. 272: \"generally speaking, they are of a warm greenish-grey colour, varied over the entire surface with spots, streaks, and blotches of dark umber\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are fed by both parents. Growing up takes them three or four years.",
+   "key_sha256": "d88b8463269dd27f131b32b5bbd1b1ec79471f18f3420f4a878d85a7dfae883b",
+   "note": "The grounds say \"Both parents feed […]\" and \"They take three […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s3",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is grey-brown all over, its feathers closely edged with whitish. It has a black bill, dull legs and a dark band on its tail.",
+   "key_sha256": "6fc9040d77142393abd14e6e565924357a7bc0ca78e7c0ac2fde41631ddab252",
+   "note": "\"Juveniles have dull […]\". The line leaves out the later change, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, a strident one, is written “ki-och”.",
+   "key_sha256": "10bcc271041d9f0cae627d28c017cdcceb24c8d6340a51bc56368e7793d3ad4b",
+   "note": "The ground reads \"The call is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heard a loud laughing note from a grown bird that was alarmed or excited, and at other times a short, peevish whistle.",
+   "key_sha256": "01c45009aa33976b252b24c406b717cf05d656dc4e6dea634c51165a2b30dee9",
+   "note": "\"The adult bird utters a loud laughing note when alarmed or excited, and at other times a short peevish whistle\" (Buller 1873). Saying the book \"heard\" it is only a manner of speaking.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book met it alone or in large flocks, mixing freely with smaller gulls, terns, oyster-catchers and other shore birds.",
+   "key_sha256": "876c12e2489910044a47216750123f13cf873b1a7c8043317e8cbba1273da60b",
+   "note": "\"always to be met with either singly or associated in large flocks, and mixing freely with the smaller species of Gulls, Terns, Oyster-catchers, and other shore-birds\" (Buller 1873, p. 271).",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in large companies, an 1873 book says, and comes back to the same breeding place season after season.",
+   "key_sha256": "52504d6b07a0da3c5e1f0c93c9dc8fc756fbc7e58d2cbecbd2e4e3c4097ed990",
+   "note": "\"nesting in large companies, and repairing to the same breeding-station season after season\" (Buller 1873, p. 272).",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All of Australia is filled, though the sentence says parts of it. South America and Southern Africa are filled whole, though the sentences place the bird around them.",
+   "key_sha256": "056e4140637c72a4f26bb03a0d216aadc2088ddb98d0026448a7e7d6f9f8127c",
+   "note": "The sentences say \"parts of Australia\", \"around South America\" and \"around Southern Africa\", yet the legend fills Australia, South America and Southern Africa whole. The line states exactly this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding places are coasts and islands, over a large part of the Southern Hemisphere.",
+   "key_sha256": "70212e5211d87e8a0bc5776fed9a50ba402d1a12dc3b5969a452c1d241ec4d79",
+   "note": "\"breeds on coasts […]\". \"A large part of\" keeps the hedge \"much of\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it ranging over the whole southern hemisphere.",
+   "key_sha256": "4a7cccc9d2892b1697470308a6abaec45e66fe6031a389ebe8272f638fc70993",
+   "note": "\"This fine Gull, which ranges over the whole southern hemisphere\" (Buller 1873, p. 271).",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One form of the bird is found around South America, in parts of Australia and in New Zealand. Another form, called the Cape gull, lives around Southern Africa.",
+   "key_sha256": "f3efe99071809116b936fa2b35261db07a908106bb09b2a69d511cf0806f8dd1",
+   "note": "The line keeps 'around South America […] ... and New Zealand' for the nominate form, and 'L. d. vetula […]) ... occurring around Southern Africa'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it is a rare stray. The first on record came in 1989, on the Chandeleur Islands of Louisiana.",
+   "key_sha256": "3d48a6f5054b7134394ec01d1e4cd8f84f890710ed1f489847f2cf1476fabf48",
+   "note": "The ground says 'rare vagrant to […]', which the line matches.",
+   "rests_on": [
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding pairs in Southern Africa, an estimate: 11,000 pairs",
+   "key_sha256": "e17c5c25e8edd221152cdb80e5660bb8cea9420837f3d02501dd44063f99f6c5",
+   "note": "The ground says 'estimated to include […] the page keeps the hedge as 'an estimate'.",
+   "rests_on": [
+    "wp:Cape_gull_(Larus_dominicanus_vetula_or_Larus_vetula)/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population of Southern Africa is growing.",
+   "key_sha256": "ef43e0e110d3561a84c76cb646ea49936399a672a42ee48d50030833e1d0862a",
+   "note": "'is expanding' supports 'is growing'.",
+   "rests_on": [
+    "wp:Cape_gull_(Larus_dominicanus_vetula_or_Larus_vetula)/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kelp gulls gather on landfills. A sharp rise in their numbers is therefore taken as a sign that the environment is damaged.",
+   "key_sha256": "bb9e1dad9bb6aa48c4b89111ac437e4e503682515e32c959cc4e0be24491de68",
+   "note": "'They gather on […]' is rendered faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since at least 1996, people have watched this gull feed on right whales that were alive.",
+   "key_sha256": "3e54455add683c660466b293ad492e289f6f08a025379e6a2a1f635292a0d2d2",
+   "note": "The line matches 'observed feeding on […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its strong beak it pecks centimetres deep into skin and blubber, and often leaves the whale with big open sores. This has been recorded in the waters of Argentina.",
+   "key_sha256": "0c10206931e2474b738598b4df02754d35a6685878ada2c57ee96c60a90f08d5",
+   "note": "The line keeps 'powerful beak to […]' with its hedge 'often', and 'documented in Argentinian waters'. Leaving out the half-metre detail is fine.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A warehouse roof in Milwaukee, Wisconsin, was the home of one kelp gull in 2025.",
+   "key_sha256": "b9f0693e5fafe0451be8f99a0bfc7e07102285c7392bcd505185a7cee11fa44e",
+   "note": "The line matches 'In 2025, a […]'.",
+   "rests_on": [
+    "wp:Subspecies/p2/s4"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By April 2026 it seemed to have come back to the same place.",
+   "key_sha256": "68903b54d7371f118e309062a8c0e339ca930c5fbafdcc68f1d8b354e08da6fc",
+   "note": "'As of April […]'; the hedge 'apparently' is kept as 'seemed to'.",
+   "rests_on": [
+    "wp:Subspecies/p2/s5"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Chandeleur Islands of Louisiana, kelp gulls have bred with American herring gulls, and the young were in-between birds.",
+   "key_sha256": "6044e687d059592c5c019c36e1b4a0f1024227e8e4047d6a904c2ddc775a0f9a",
+   "note": "'They have interbred […]', where 'these islands' are the Chandeleur Islands. Leaving out 'may backcross' is an omission, not an addition.",
+   "rests_on": [
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p2/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name ends in dominicanus. The word comes from the Dominican friars, an order whose members dress in black and white.",
+   "key_sha256": "43ab36d7e2af25fe0698c2f850c819d76d3ae093a79f1b39f8acafc4bd2d1bb5",
+   "note": "The grounds say \"The specific name […].\" The line keeps that meaning.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Dominican gull” is another name for it.",
+   "key_sha256": "1e503b2840211c6904209504ff915909e64cf0a0c64b355e188b52592c25961d",
+   "note": "The grounds say \"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Karoro is its Māori name. In New Zealand people also call it the black-backed gull; “mollyhawk” is used above all for the young ones.",
+   "key_sha256": "fbd16a13f1e163297afff95fb0e96aa8f4b66be0689cc7ce62bcfa0a0bb2c54f",
+   "note": "The grounds say \"New Zealand (where […])\". The line's \"above all\" keeps the sense of \"particularly\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1873 book from that country heads its account “Southern Black-backed Gull”.",
+   "key_sha256": "18f65be5740b097b25234a301915174361cae1c0670600eea5b2f1c852fd286b",
+   "note": "The heading \"(SOUTHERN BLACK-BACKED GULL.)\" stands in the book, together with the Latin name, and the year 1873 matches. But the grounds give only the title \"A History of the Birds of New Zealand\". They do not show that the book is \"from that country\", that is, written or published there.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The gulls around Southern Africa are known as Cape gulls. They are sometimes counted as a species of their own.",
+   "key_sha256": "3e9088f02ce90737dabacd3d7c18223f23bab118029523dce5794b22fc2ac115",
+   "note": "The grounds say \"L. d. vetula […]) … occurring around Southern Africa\" and \"is sometimes split […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are words of an 1873 book. A shrimp stands for “Small crustacea”.",
+   "key_sha256": "05d304e8e6334f07c19f1257e798f295c4895bda3a0c1ec10a611793cf1b697b",
+   "note": "Both words are quoted from Buller's 1873 book, pages 271 and 272. The picture under \"Small crustacea\" is delapouite/shrimp. Its reading was left unread, so I judged by the file name, and a shrimp is a small crustacean.",
+   "rests_on": [
+    "food2",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, which name four lands. Other coasts and islands of the Southern Hemisphere have no fill of their own; nor has the United States, where the bird is a rare stray.",
+   "key_sha256": "1a2f7c2fd7a6ae80e8a75b612e3418feab4d45dbb30079a9e9ae857f814e5cf3",
+   "note": "The map shows \"Lives: South America, Australia, New Zealand, Southern Africa\", which are the four lands named in the sentences. The breeding sentence says only \"coasts and islands […]\", and the US is a \"rare vagrant\", so neither carries a fill.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3eb5c783163c3714037a1cd441bbc3e70b1f6fb5f005dddb756c736ad10d2417",
+   "note": "The sentence says \"the subspecies found […]\", with no hedge. That supports filling the area under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “parts of Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5812a99f0bdbc9eb4815cfc1b0c892ae0f2305e36b13d6c98a807cbbd8a0f0bb",
+   "note": "The sentence says \"found around … parts of Australia\". The bird is found in only part of the land, but the page's rule fills the whole land for a part, so the fill is no fault under the rule.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3a68f1519c563557899bffea47fbb83cf6665e8f3fca01cad5c10e6716ae6950",
+   "note": "The sentence says \"found around … New Zealand\", with no hedge. That supports filling the area under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a1d531d47fd57f26f523744bd15655b51f70277bcecf6016313e01d9106d0cf0",
+   "note": "The words 'L. d. vetula ... is a subspecies […]' say that the bird is found in Southern Africa, without a hedge. It is said of a subspecies of this bird, not of a cut-off population, so 'Lives' holds.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shell trick",
+   "key_sha256": "5d9fa2b436e194f7c35089731614c6b9a0eb99bb18437cc9c370919ae8fc9459",
+   "note": "Everything under the title is about breaking shells by dropping them ('displays much ingenuity in breaking the hard shell'; 'dropping them onto […]'). 'The shell trick' claims nothing more than that.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6",
+    "size5",
+    "size5",
+    "size5",
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "48067459a1722bfccb10488ee33317d266cd00ff5aea5ea863c3e82595a854b4",
+   "note": "The quoted 'Length 24·5 inches' comes from Buller, A History of the Birds of New Zealand, 1873, p. 271. That is a book of 1873, as the label says.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5de1cf1c5fadcc7c8f46f5662aef97a344439adb80ea26fb51752d9d41a2adcf",
+   "note": "The figure 54–65 cm is the sentence's 'in total length', so 'Its length' names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "82bb6daf035a094082cf9252e9173520812ac3f7cea2d843a8969b8263c1122e",
+   "note": "The figure 128–142 cm is the sentence's 'in wingspan', which 'Its wings, spread' renders plainly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "6fb28d00855aaa67c522fbd70a0e9e200a79a5511e91c879d67805736092fd02",
+   "note": "The figure 540–1,390 g is the sentence's 'in weight'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e9766ecc24cbff37f62bd6928f734e58a9c8a70a8a188253e343489a31fe208f",
+   "note": "The part holds lengths, wingspan and weights (size), and the colours of plumage, bill and legs (look). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "821f732e7d284d22001017f3349eb274309c3ca1bab5d3c72f0a2a1814a7939f",
+   "note": "The quoted 'generally two in number (sometimes three)' comes from Buller's book of 1873, p. 272.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground' under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b4857c3221eec4335e11540a5dffd599e2fba53fde0df428ed4ad44f55542426",
+   "note": "The part holds the call ('strident ki-och', 'loud laughing note', 'peevish whistle') and conduct (flocking, 'nesting in large companies', returning 'season after season'). Both fit 'Behaviour and voice'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "voice3",
+    "voice1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book on the birds of New Zealand heads its account “Southern Black-backed Gull”.",
+   "key_sha256": "4c29194307aa9ecebd0a19116d2ee2c89f591afaab259ba041615092eb20d541",
+   "note": "The ground is Buller's 'A History of the Birds of New Zealand, 1873, p. 270', whose account is headed 'LARUS DOMINICANUS. (SOUTHERN BLACK-BACKED GULL.)'. That matches the line's 1873 book on New Zealand birds and its heading.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In Southern Africa the bird’s numbers are growing.",
+   "key_sha256": "cee11b439eb92216319b6eee7d1342ff7b36d442a0a8788b299ea7abb36f568c",
+   "note": "The grounds say the Southern African […] expanding\", which the line restates as growing. The hedge \"estimated\" belongs to the 11,000-pair figure, which the line leaves out.",
+   "rests_on": [
+    "wp:Cape_gull_(Larus_dominicanus_vetula_or_Larus_vetula)/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larus dominicanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "Both are words of an 1873 book. A shrimp stands for “Small crustacea”.",
+   "key_sha256": "696f39073dd2f0b7a47b1237263a05cc12fbb1131c0e38f3575eb16691f99a65",
+   "note": "Both words stand in Buller's A History of the Birds of New Zealand, 1873 (pp. 271 and 272): \"caterpillars and other insect pests\" and \"Small crustacea, sandhoppers, dead fish\". The picture under \"Small crustacea\" was read as \"a shrimp or prawn\", so a shrimp standing for small crustacea is carried.",
+   "rests_on": [
+    "food2",
+    "food3"
+   ]
+  }
+ ]
+}

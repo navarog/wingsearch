@@ -1,0 +1,652 @@
+{
+ "bird": "Gallinago delicata",
+ "slug": "wilsons-snipe",
+ "name": "Wilson's Snipe",
+ "sources": {
+  "wikipedia": "Wilson%27s_snipe",
+  "wikidata": "Q64927"
+ },
+ "why": [
+  "The lead is the winnowing display: the article gives it three sentences (the flight, the hours, what it sounds like), and nothing else the bird does is told at such length. The 1903 book says outright that it will not describe the habits, so the lead is Wikipedia’s alone.",
+  "The article is short, so every sentence of it and every passage of the book is used once. Where both sources give numbers they stand on one ruler (the length and the spread wings, Wikipedia’s beside the book’s males). The book’s measures without a unit (the bill, the eggs, the weight) stand in the book’s own words. Habitat was one sentence and stands with Food. The packet names no figure, so the page opens with its lead."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The winnowing display",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A courting male flies in circles high up, then goes into shallow dives. The dives make a sound all their own. The show is known as “winnowing”.",
+      "on": [
+       "wp:Breeding_and_habits/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "This has been seen to go on all day long, and deep into the night as well.",
+      "on": [
+       "wp:Breeding_and_habits/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Winnowing sounds like a boreal owl’s call.",
+      "on": [
+       "wp:Breeding_and_habits/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23–28",
+        "unit": "cm",
+        "as": "23–28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "39–45",
+        "unit": "cm",
+        "as": "39–45 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "79–147",
+        "unit": "g",
+        "as": "79–147 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book, of various specimens:",
+        "stat": {
+         "id": "weight-book",
+         "word": "weight",
+         "from": "3 oz. 4 dr. to 4 oz. 3 dr.",
+         "to": "3 oz. 4 dr. to 4 oz. 3 dr."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "A male’s length, in a 1903 book",
+        "stat": {
+         "id": "mlen",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "A male’s “extent”, in a 1903 book",
+        "stat": {
+         "id": "mext",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "The 1903 book’s two figures are of males, and both reach higher than Wikipedia’s. “Extent” is the book’s word; this page takes it to be the spread of the wings."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "This shorebird is small and stocky. Its legs are short and greenish-grey; its bill is dark, straight and very long.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book lists the bill among a male’s measures: “2.50 (more or less)”, with no unit named there. The female, it says, averages smaller.",
+      "on": [
+       "bill",
+       "weight"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its body is mottled brown above and pale below. A dark stripe runs through the eye; over it and under it are light stripes. The wings are pointed.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book on the adult: the crown is black with a pale ochre stripe down the middle, the upper parts brownish-black, varied with bright bay and tawny. The scapular feathers, edged with tawny or whitish, form two lengthwise stripes on each side when the wings are folded.",
+      "on": [
+       "look"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in wet meadows, bogs and marshes, and on tundra.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book puts it in the open wet places of North America.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Breeding_and_habits/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds in soft mud. There it probes, or picks up food that it sees.",
+      "on": [
+       "wp:Breeding_and_habits/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It eats earthworms, insects and plant material.",
+      "on": [
+       "wp:Breeding_and_habits/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "eggs",
+        "from": "3–4",
+        "to": "3–4"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs: moderately pear-shaped, greyish-olive with a more or less brownish shade. Their bold, numerous markings are umber-brown in varying shades, most of them on the larger end; usually there are sharp scratchy lines of black too.",
+      "on": [
+       "egglook"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The book gives the size of the eggs as “1.55 × 1.15” and names no unit there.",
+      "on": [
+       "egglook"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest, says a 1903 book, is a mere hollow in the grass or moss of a bog.",
+      "on": [
+       "nest"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest is on the ground, in a spot that is well hidden.",
+      "on": [
+       "wp:Breeding_and_habits/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "The chicks are mottled, says a 1903 book: white, ashy, ochre and dark brown.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is well camouflaged and usually shy. It hides close to the plants of the ground and flies up only when something comes close.",
+      "on": [
+       "wp:Breeding_and_habits/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It flies off in zig-zags through the air, one after another, to confuse predators.",
+      "on": [
+       "wp:Breeding_and_habits/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It may be that a changing climate makes these birds arrive earlier on the range where they breed than 100 years ago, and leave it later.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In Ohio, for one, records of 1906 give late April as an average date of migration. Today most of the snipes there are already on their breeding grounds by that time.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "North America, at large",
+       "to": "North America, at large"
+      }
+     },
+     {
+      "area": [
+       "sub-caribbean",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "S. into the West Indies",
+       "to": "in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "breeds from the Northern States northward",
+       "to": "breeds from the Northern States northward"
+      },
+      "why": "a limit and a direction (“from … northward”), and no area of the map’s set is named “the Northern States”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "chiefly beyond U. S.",
+       "to": "chiefly beyond U. S."
+      },
+      "why": "a direction (“beyond”): the book names no land there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "many remain in the U. S.",
+       "to": "many remain in the U. S."
+      },
+      "why": "the United States is already filled, as a part of North America; the book has the bird there in the breeding season too, so the map keeps “Lives” for it and does not turn it into a winter land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole, though the book says only its open wet places. The West Indies are drawn as the Caribbean, and South America is filled whole. The book’s words on where the bird breeds give a limit and a direction, and are not drawn.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding_and_habits/p1/s1",
+      "from": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1903, but for Canada, marked “Breeds” for a sentence of Wikipedia’s. The United States stays “Lives”, though the lines below tell more of its north, its south and its Pacific coast. South America is filled whole; a line below names only its north. The Chukchi Peninsula is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands are Canada, the north of the United States and, in Russia, the Chukchi Peninsula.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On the Pacific coast of the United States it stays the whole year.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The population of the east migrates: to the south of the United States, to the Caribbean and to the north of South America.",
+      "on": [
+       "wp:Breeding_and_habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book calls it migratory. It breeds, the book says, from the Northern States northward, but chiefly beyond the United States; in winter it goes south into the West Indies and South America, though many stay in the United States.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "As the 1800s drew to a close, hunting and the destruction of habitat cut down its numbers.",
+      "on": [
+       "wp:Population/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book calls it a favourite game-bird. Under one of the book’s figures of the snipe, the caption names “Sport with Gun and Rod” as where the picture came from.",
+      "on": [
+       "habits",
+       "cap560",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is still fairly common. Where wetland is drained on a large scale, though, the snipes of that place are sensitive to it.",
+      "on": [
+       "wp:Population/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Delicata, the second word of its scientific name, is Latin for “dainty”.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A 1903 book explains the word this way: “not in poor health, but dainty, as the bird is when served on toast”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book declines to describe how the bird lives: its general habits, it says, “are too well known to require remark”.",
+      "on": [
+       "habits"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Two marks tell it from the common snipe. The white edge at the back of its wings is narrower, and its tail has eight pairs of feathers where the common snipe’s typically has seven.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A 1903 book finds 16 feathers in a normal tail. The two outer ones on each side, it says, are abruptly smaller, shorter and much narrower.",
+      "on": [
+       "tail"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The “Wilson” in its name is Alexander Wilson, an American ornithologist whom the name honours.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book heads its account with the names American Snipe and Wilson’s Snipe.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Gallinago, the name of its genus, comes from Neo-Latin, where it means a snipe or a woodcock. The word is made of gallina, “hen” in Latin, and -ago, an ending that means “resembling”.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Until 2003 the common snipe and this bird were counted as one species, of which it was a subspecies. Then it became a species in its own right, though not every authority accepted that at once.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "A 1903 book calls it “the genuine Snipe” and says it is distinct from any European species, though it closely resembles two of them.",
+      "on": [
+       "genuine"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book lists more names for it: Common Snipe, “English” Snipe, Meadow Snipe, Marsh Snipe, Guttersnipe, Jack-snipe, Shad-bird, Alewife-bird and Shad-spirit.",
+      "on": [
+       "names"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The book calls “English” Snipe a misnomer, because the bird is, in its words, “indigenous to this country”. Sportsmen, it says, most commonly called it “Jack-snipe”; said in England, that name would be understood as G. gallinula, a European species.",
+      "on": [
+       "genuine",
+       "jack"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book says the small outer tail feathers somewhat resemble under coverts.",
+   "on": [
+    "tail"
+   ],
+   "why": "needs “coverts” explained to a child; the fun fact keeps to the count of the feathers and the size of the outer ones"
+  },
+  {
+   "say": "A 1903 book says the shell-spots of the eggs are not very noticeable.",
+   "on": [
+    "egglook"
+   ],
+   "why": "a term of egg collectors that the page cannot explain from its sources; the line on the eggs keeps the colour and the markings"
+  },
+  {
+   "say": "The book’s heading points to three figures for this species (557, 560 and 561).",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page shows none of them; only the caption of one is told, for where the picture came from"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 23–28 cm for adults, the 1903 book 10.50–11.50 for the male, which the data file reads as inches (26.7–29.2 cm). The book’s larger end lies above Wikipedia’s. Wikipedia’s stands as the figure; both are rows of one ruler, the book’s named as a male’s.",
+  "The spread of the wings: Wikipedia gives 39–45 cm, the book an “extent” of 17.50–19.50 for the male (44.5–49.5 cm). The two only just meet. Both are rows of the ruler; the note under it says that “extent” is the book’s word and that the page takes it for the spread wings. Wikidata’s 43.5 cm rests on a link-only source and is not shown; the card prints 41.",
+  "The weight: Wikipedia gives 79–147 g. The book gives “3 oz. 4 dr. to 4 oz. 3 dr.” for various specimens; the passage is no number of the data, so it stands in the book’s own words under Wikipedia’s figure and is not turned into grams. At 16 drams to the ounce it would be about 92 to 119 g, inside Wikipedia’s span; the page does not say so.",
+  "The bill (“2.50 (more or less)”) and the size of the eggs (“1.55 × 1.15”): the passages name no unit. The book’s length is in inches by the data file, so these are very probably inches too (about 6.4 cm, and about 3.9 × 2.9 cm); the page does not convert them and says that no unit is named there. That the bill stands among the male’s measures is read from the passage, which sets it after the words for the male’s length.",
+  "The clutch: only the book has one (3–4). The article gives none; Wikidata’s “litter size” of 3 and its 19 days on the eggs rest on a link-only source and are not shown.",
+  "The tail: the article counts eight pairs of feathers in the tail, the book 16 feathers; they agree. The page does not do the sum; the two stand one under the other among the fun facts.",
+  "A species or not: the 1903 book treats the bird as distinct from every European species; the article says that until 2003 it was counted with the common snipe, as a subspecies of it. Both are told under Its names, the book’s as the book’s.",
+  "The map, North America: the book’s words name the continent, which in the map’s set runs from Greenland to Panama and holds the Caribbean. The Caribbean is drawn as “Winters” for the book’s West Indies; Greenland, Mexico and Central America stay “Lives”, which is more land than the book’s open wet places.",
+  "The line under the legend first said that the fill of North America runs from Greenland to Panama. A second reader doubted it: the grounds it was given name the continent, not those two lands. The words were taken out; the line now says only that North America is filled whole.",
+  "The map, the winter lands: “S. into” is read as a place the bird goes into, not as a limit. South America is filled whole, though the article names only its north.",
+  "The map, the United States: the book says many remain there in winter and that the bird breeds from the Northern States northward; the article has it breeding in the north, staying all year on the Pacific coast and migrating to the south. No one word of the legend is true of the whole land, so it keeps the “Lives” of North America and no fill is added from either source. The line under the map says so.",
+  "The map, Canada: added as “Breeds” for the article’s sentence, which names it outright (clause “named”); the book says only that the bird breeds chiefly beyond the United States. Not added: the Chukchi Peninsula (a peninsula; the set has an area for the Chukchi district of Russia, which is another name and more land, and filling Russia whole for a peninsula would mislead), and the parts of the United States the article names.",
+  "The migration: the article’s sentence on the eastern population does not say when it migrates; the page does not add “in winter” to it. The book’s line has the winter.",
+  "“This country” in the 1903 book (the bird is indigenous to it) is kept in the book’s own words; the book is a key to the birds of North America, and the page does not say which country is meant.",
+  "The caption: the passage is the lettering under Fig. 560, one of three figures the book’s heading names for this species. The page shows no figure (the packet names none) and tells the caption only as a caption, for the source it names.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s sentence says only that the IUCN does not count the bird as threatened, and names no year; the box of the article has Least Concern too. Nothing is shown beside Wikidata’s.",
+  "Who described the bird (Ord, 1825) stands only in the article’s box, not in a sentence; the page does not tell it.",
+  "Food pictures: one only, a beetle for “insects” (a pair a reader has held as a stand-in). The build has no picture for earthworms or plant material; they are said in a line.",
+  "The lead: winnowing is taken as what the bird is known for because the article dwells on it; the book’s “genuine Snipe” and its many names stand under Its names."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Population/p1/s2",
+   "why": "says that the IUCN does not count the bird as threatened, which agrees with Wikidata’s Least Concern; it names no category and no year"
+  }
+ ]
+}

@@ -840,6 +840,26 @@
    "line": "Not shown: a wingspan. Wikipedia gives one figure for it, smaller than half the bird’s length in the same sentence. Read for it: Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, smaller than half the bird’s length in the same sentence, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
    "key_sha256": "c7e9d04ba71d453e7a78a672c7cd08d1f9b60aaaceda9b9e79e2e5c19483ec4f",
    "note": "The article's Description gives \"The average wingspan […])\" in the same sentence as \"around 19–22 […]\". Each end of that span is below half the matching end of the length (9.5–11 cm), and no other wingspan appears in the lists, captions or box. The Wikidata statements (P2050 is read but absent) and the Gould 1865 passages give no wingspan; Gould's only measure is of the eggs."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Not shown: a wingspan. Wikipedia gives one figure for it, smaller than half the bird’s length, which stands beside it. Read for it: Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, smaller than half the bird’s length, which stands beside it, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
+   "key_sha256": "e3cdc66cbfca97a9ec139c32975c71a8af054d2ef841ac0d566e5ff00e7fa5f3",
+   "note": "The article does give one wingspan, \"The average wingspan […]\", beside \"around 19–22 cm … long\". The Gould passages and the Wikidata statements have no wingspan, so those \"none\" claims and the 13 January 2026 revision hold. The doubt is \"smaller than half the bird's length\": half of 19–22 cm is 9.5–11 cm, and the wingspan's upper 10.6 cm is above 9.5 cm, so the two spans overlap and the comparison is not clearly carried."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives one figure for it, about half the bird’s length, which stands beside it. Read for it: Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, about half the bird’s length, which stands beside it, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
+   "key_sha256": "a689ec44be62137a6c7c3aed4db95c32e4e181273b03daf7eef8d3755a7e8c33",
+   "note": "Description/p1/s1 gives one wingspan figure, \"The average wingspan […]\", in the same sentence as the length \"around 19–22 cm\", which is roughly half of it (0.44–0.48). The Wikidata statements list no P2050 wingspan, and none of the Gould passages gives a wingspan, so the line's \"none\" for both is right."
   }
  ]
 }

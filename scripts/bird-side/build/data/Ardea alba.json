@@ -1,0 +1,755 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardea alba",
+ "common": "Great Egret",
+ "card": {
+  "id": 135,
+  "common": "Great Egret",
+  "set": "core",
+  "points": 7.0,
+  "wingspan_cm": 130,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Smaller birds will sometimes follow after great egrets as they stir up prey.",
+  "power": "Play an additional bird in your [wetland]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 603,
+   "page": "371",
+   "lines": [
+    [
+     603,
+     2
+    ],
+    [
+     603,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 603,
+     "page": "371",
+     "text_layer": "THE GREAT WHITE HERON. Ardea alba, Linnaeus.",
+     "text": "THE GREAT WHITE HERON. Ardea alba, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Linnaeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Great White Heron”, Ardea alba, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n602/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     3
+    ],
+    [
+     604,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "The Great White Heron occasionally visits the south of Sweden, and the north-east of Prussia, but is of very rare occurrence in Poland; although near Glogau, in Silesia, a pair was found breeding by A. von Homeyer in 1863.",
+     "text": "The Great White Heron occasionally visits the south of Sweden, and the north-east of Prussia, but is of very rare occurrence in Poland; although near Glogau, in Silesia, a pair was found breeding by A. von Homeyer in 1863.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     6
+    ],
+    [
+     604,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "Over a great part of the area drained by the Danube and its tributaries it was formerly plentiful in summer, but owing to persecution for the sake of its plumes, its numbers have been much reduced of late years; in the Black Sea district, however, and the south of Russia, it is still common.",
+     "text": "Over a great part of the area drained by the Danube and its tributaries it was formerly plentiful in summer, but owing to persecution for the sake of its plumes, its numbers have been much reduced of late years; in the Black Sea district, however, and the south of Russia, it is still common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     11
+    ],
+    [
+     604,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "Throughout the basin of the Mediterranean and in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain; and sometimes wanders to the Azores.",
+     "text": "Throughout the basin of the Mediterranean and in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain; and sometimes wanders to the Azores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     14
+    ],
+    [
+     604,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "It inhabits the warmer portions of Asia as far as Burma, but in the Indian region a smaller species, A. intermedia, predominates.",
+     "text": "It inhabits the warmer portions of Asia as far as Burma, but in the Indian region a smaller species, A. intermedia, predominates.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     16
+    ],
+    [
+     604,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "In North Africa it occurs principally in winter, and has been found, like the Purple Heron, on the high table-lands of Abyssinia; while it has been obtained as far south as the Orange Free State.",
+     "text": "In North Africa it occurs principally in winter, and has been found, like the Purple Heron, on the high table-lands of Abyssinia; while it has been obtained as far south as the Orange Free State.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     24
+    ],
+    [
+     604,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "The nest found by Homeyer was slightly built and placed in an old fir-tree, and three recently hatched birds were found in it on June 28th.",
+     "text": "The nest found by Homeyer was slightly built and placed in an old fir-tree, and three recently hatched birds were found in it on June 28th.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     29
+    ],
+    [
+     604,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "The 3-4 eggs are pale greenish-blue: measurements 2 \"5 by I '5 in.",
+     "text": "The 3–4 eggs are pale greenish-blue: measurements 2·5 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "2 \"5 by I '5 in",
+       "scan": "2·5 by 1·5 in"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     30
+    ],
+    [
+     604,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "The food consists of small fish, reptiles, molluscs and aquatic insects.",
+     "text": "The food consists of small fish, reptiles, molluscs and aquatic insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     32
+    ],
+    [
+     604,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "The adult has the whole plumage white; the feathers at the bottom and sides of the neck in front fairly developed; dorsal train very long and filamentous in spring, but absent in autumn; bill black during the breeding-season, but afterwards yellow; lores and orbits pale green; irides yellow; tarsi and toes blackish; the tibiae being paler.",
+     "text": "The adult has the whole plumage white; the feathers at the bottom and sides of the neck in front fairly developed; dorsal train very long and filamentous in spring, but absent in autumn; bill black during the breeding-season, but afterwards yellow; lores and orbits pale green; irides yellow; tarsi and toes blackish; the tibiæ being paler.",
+     "differences": [
+      {
+       "text_layer": "tibiae",
+       "scan": "tibiæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     37
+    ],
+    [
+     604,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "Length of the European bird to end of tail about 35 in. (bill 6 in.); wing 17 in.",
+     "text": "Length of the European bird to end of tail about 35 in. (bill 6 in.); wing 17 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     38
+    ],
+    [
+     604,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "bill 6 in.",
+     "text": "bill 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "label": "Bill",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     38
+    ],
+    [
+     604,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "wing 17 in.",
+     "text": "wing 17 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "17",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     26
+    ],
+    [
+     604,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February (Blanford).",
+     "text": "In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February (Blanford).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "length1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 604,
+   "page": "372",
+   "lines": [
+    [
+     604,
+     37
+    ],
+    [
+     604,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 604,
+     "page": "372",
+     "text_layer": "Length of the European bird to end of tail about 35 in.",
+     "text": "Length of the European bird to end of tail about 35 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n603/mode/1up"
+   ],
+   "label": "Length",
+   "value": "35",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "88.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range2",
+     "habitat1",
+     "range3",
+     "range4",
+     "nest2",
+     "nest4",
+     "food1",
+     "nest5",
+     "size1",
+     "number2",
+     "number3",
+     "nest6",
+     "length1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 603,
+   "parts": [
+    [
+     "The Great White",
+     "revision (Tr."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 604,
+   "parts": [
+    [
+     "Its representative from",
+     "other times."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 604,
+   "parts": [
+    [
+     "In Northern India",
+     "February (Blanford)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 604,
+   "parts": [
+    "tail about 35 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range2",
+  "habitat1",
+  "range3",
+  "range4",
+  "nest2",
+  "nest4",
+  "food1",
+  "nest5",
+  "size1",
+  "number2",
+  "number3",
+  "nest6",
+  "length1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Gallinago gallinago",
+ "files": {
+  "sections/wikipedia/Common_snipe.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_snipe",
+   "fetched": "2026-12-06T15:19:18Z",
+   "bytes": 258453,
+   "sha256": "bd53aa2961392e68e99ecf8ce860e633d76a24e354c402508fcf95825673131f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25692.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25692.json",
+   "fetched": "2026-12-05T05:44:02Z",
+   "bytes": 209655,
+   "sha256": "26cf38f4cacb367da281f7c2c8a99210fbb6c728d73ecdb3f1d823bbf9035f35",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25692.html": {
+   "url": "https://www.wikidata.org/wiki/Q25692",
+   "fetched": "2026-12-06T15:19:23Z",
+   "bytes": 747133,
+   "sha256": "dc06791594d8f2fe21d5122e225cee9a220866a6d8ab78fcbb01fb0a30aaa082",
+   "licence": "CC0 1.0"
+  }
+ }
+}

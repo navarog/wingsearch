@@ -1,0 +1,831 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Quiscalus major",
+ "common": "Boat-Tailed Grackle",
+ "card": {
+  "id": 579,
+  "common": "Boat-Tailed Grackle",
+  "set": "promoUS",
+  "points": 4.0,
+  "wingspan_cm": 45,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Boat-tailed grackles are common along the coasts of the Mid-Atlantic and Southeastern U.S.",
+  "power": "When another player caches a [wild] for any reason, cache 1 [wild] from your supply on this bird, then gain 1 [die] from the birdfeeder at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     27
+    ],
+    [
+     538,
+     28
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Q. ma'jor. (Lat. major, greater (than Q. jmrpurens).} Boat-tailed Crow Blackbird. Boat-tailed Grackle. Jackdaw.",
+     "text": "Q. ma′jor. (Lat. major, greater (than Q. purpureus).) Boat-tailed Crow Blackbird. Boat-tailed Grackle. Jackdaw.",
+     "differences": [
+      {
+       "text_layer": "ma'jor",
+       "scan": "ma′jor"
+      },
+      {
+       "text_layer": "jmrpurens).}",
+       "scan": "purpureus).)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Q. major, “Boat-tailed Crow Blackbird”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; NOT YET LOOKED AT; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "ma'jor",
+        "picture_has": "ma′jor",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is there in both and in the same place, after 'ma'. Only its form differs: the print has a slanting stroke (a prime-like stress mark), the words have the straight upright apostrophe. All letters, points and brackets agree, including the two closing brackets with the full stop between them. The English names are in small capitals with large B, C, B, B, G and J ('BOAT-TAILED CROW BLACKBIRD. BOAT-TAILED GRACKLE. JACKDAW.'), taken as type style.",
+      "words": "Q. ma'jor. (Lat. major, greater (than Q. purpureus).) Boat-tailed Crow Blackbird. Boat-tailed Grackle. Jackdaw.",
+      "then": "NOT YET LOOKED AT; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads: Q. ma'jor. (Lat. major, greater (than Q. purpureus).) BOAT-TAILED CROW BLACKBIRD. BOAT-TAILED GRACKLE. JACKDAW. with a stress mark after 'ma', the closing ').)' as in the words, and the English names in small capitals with large initial letters (type style); 'tailed' after the hyphen has a small-capital t both times. The words run over two lines; the second line goes on with 'Of large size, ...', not compared. All letters and marks clearly legible.",
+       "words": "Q. ma′jor. (Lat. major, greater (than Q. purpureus).) Boat-tailed Crow Blackbird. Boat-tailed Grackle. Jackdaw."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "build",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     28
+    ],
+    [
+     538,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Of large size, with l(.)ng, much keeled and graduated tail. Sexes very unlike. Bill stout at base, tapering to deflected tip.",
+     "text": "Of large size, with long, much keeled and graduated tail. Sexes very unlike. Bill stout at base, tapering to deflected tip.",
+     "differences": [
+      {
+       "text_layer": "l(.)ng",
+       "scan": "long"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     29
+    ],
+    [
+     538,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult $: Iridescence mostly green, becoming purple or violet chiefly on head and neck.",
+     "text": "Adult ♂: Iridescence mostly green, becoming purple or violet chiefly on head and neck.",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     29
+    ],
+    [
+     538,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult $:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Length 15.50-17.00, average 16.50; extent 21.00-23.50, average 22.50",
+     "text": "Length 15.50–17.00, average 16.50; extent 21.00–23.50, average 22.50",
+     "differences": [
+      {
+       "text_layer": "15.50-17.00",
+       "scan": "15.50–17.00"
+      },
+      {
+       "text_layer": "21.00-23.50",
+       "scan": "21.00–23.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     33
+    ],
+    [
+     538,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult 9 '• Astonishingly smaller than J*, lacking any great development of tail, and easily to be mistaken for another species.",
+     "text": "Adult ♀: Astonishingly smaller than ♂, lacking any great development of tail, and easily to be mistaken for another species.",
+     "differences": [
+      {
+       "text_layer": "Adult 9 '•",
+       "scan": "Adult ♀:"
+      },
+      {
+       "text_layer": "than J*,",
+       "scan": "than ♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     33
+    ],
+    [
+     538,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult 9 '•",
+     "text": "Adult ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult 9 '•",
+       "scan": "Adult ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Length 12.00-13.50, average 13.00; extent 17.25-18.25, average 17.75",
+     "text": "Length 12.00–13.50, average 13.00; extent 17.25–18.25, average 17.75",
+     "differences": [
+      {
+       "text_layer": "12.00-13.50",
+       "scan": "12.00–13.50"
+      },
+      {
+       "text_layer": "17.25-18.25",
+       "scan": "17.25–18.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     33
+    ],
+    [
+     538,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult 9 '•",
+     "text": "Adult ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult 9 '•",
+       "scan": "Adult ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "General color plain brown, only darker on wings and tail; below brownishgray, frequently whitening on throat.",
+     "text": "General color plain brown, only darker on wings and tail; below brownish-gray, frequently whitening on throat.",
+     "differences": [
+      {
+       "text_layer": "brownishgray",
+       "scan": "brownish-gray"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     37
+    ],
+    [
+     538,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "S. Atlantic and Gulf States, coastwise, abundant; N. regularly to Virginia and Maryland, casually to New Jersey; breeds throughout its range, which meets that of Q. macrurus in Texas, and winters from Virginia southward.",
+     "text": "S. Atlantic and Gulf States, coastwise, abundant; N. regularly to Virginia and Maryland, casually to New Jersey; breeds throughout its range, which meets that of Q. macrurus in Texas, and winters from Virginia southward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     39
+    ],
+    [
+     538,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "This species differs from the common Crow Blackbird in being strictly maritime, with conse(picnt modification in food and habits; it may be seen at times wading in water, and small fish and crustaceans form much of its fare.",
+     "text": "This species differs from the common Crow Blackbird in being strictly maritime, with consequent modification in food and habits; it may be seen at times wading in water, and small fish and crustaceans form much of its fare.",
+     "differences": [
+      {
+       "text_layer": "conse(picnt",
+       "scan": "consequent"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     42
+    ],
+    [
+     538,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Nesting and eggs as in macrurus; eggs averaging smaller, but not distinguishable with certainty.",
+     "text": "Nesting and eggs as in macrurus; eggs averaging smaller, but not distinguishable with certainty.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     29
+    ],
+    [
+     538,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult $:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Length 15.50-17.00",
+     "text": "Length 15.50–17.00",
+     "differences": [
+      {
+       "text_layer": "15.50-17.00",
+       "scan": "15.50–17.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "15.50–17.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.4–43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     29
+    ],
+    [
+     538,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult $:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "extent 21.00-23.50",
+     "text": "extent 21.00–23.50",
+     "differences": [
+      {
+       "text_layer": "21.00-23.50",
+       "scan": "21.00–23.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "21.00–23.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3–59.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     33
+    ],
+    [
+     538,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult 9 '•",
+     "text": "Adult ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult 9 '•",
+       "scan": "Adult ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Length 12.00-13.50",
+     "text": "Length 12.00–13.50",
+     "differences": [
+      {
+       "text_layer": "12.00-13.50",
+       "scan": "12.00–13.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "12.00–13.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5–34.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     33
+    ],
+    [
+     538,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult 9 '•",
+     "text": "Adult ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult 9 '•",
+       "scan": "Adult ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "extent 17.25-18.25",
+     "text": "extent 17.25–18.25",
+     "differences": [
+      {
+       "text_layer": "17.25-18.25",
+       "scan": "17.25–18.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "label": "Extent, female",
+   "value": "17.25–18.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.8–46.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "build",
+     "male",
+     "size1",
+     "female",
+     "size2",
+     "habitat1",
+     "range1",
+     "food1",
+     "nest1",
+     "lenm",
+     "extm",
+     "lenf",
+     "extf"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "build",
+  "male",
+  "size1",
+  "female",
+  "size2",
+  "habitat1",
+  "range1",
+  "food1",
+  "nest1",
+  "lenm",
+  "extm",
+  "lenf",
+  "extf"
+ ]
+}

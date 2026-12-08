@@ -1,0 +1,931 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Athene noctua",
+ "common": "Little Owl",
+ "card": {
+  "id": 163,
+  "common": "Little Owl",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This owl accompanied Athena, goddess of wisdom.",
+  "power": "Steal 1 [rodent] from another player's supply and cache it on this bird. They gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 511,
+   "page": "301",
+   "lines": [
+    [
+     511,
+     1
+    ],
+    [
+     511,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "301",
+     "text_layer": "THE LITTLE OWL. Athene noctua (Scopoli).",
+     "text": "THE LITTLE OWL. Athéne nóctua (Scopoli).",
+     "differences": [
+      {
+       "text_layer": "Athene noctua (Scopoli)",
+       "scan": "Athéne nóctua (Scopoli)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Little Owl”, Athéne nóctua (Scopoli)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 511,
+   "page": "301",
+   "lines": [
+    [
+     511,
+     15
+    ],
+    [
+     511,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "301",
+     "text_layer": "Cages-full, brought from Holland, may often be seen in Leadenhall Market; and, without disputing the claim of this species to a place in the British list, it must be said that in the countries it inhabits, it is not much addicted to migration.",
+     "text": "Cages-full, brought from Holland, may often be seen in Leadenhall Market; and, without disputing the claim of this species to a place in the British list, it must be said that in the countries it inhabits, it is not much addicted to migration.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 511,
+   "page": "301",
+   "lines": [
+    [
+     511,
+     21
+    ],
+    [
+     512,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "301",
+     "text_layer": "It is of exceptional occurrence in Sweden, while in Russia the Baltic Province of Courland marks its northern breeding-limit; but south of lat. 56° it is a generally distributed resident in Europe; especially in the countries washed by the",
+     "text": "It is of exceptional occurrence in Sweden, while in Russia the Baltic Province of Courland marks its northern breeding-limit; but south of lat. 56° it is a generally distributed resident in Europe; especially in the countries washed by the",
+     "differences": []
+    },
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "Mediterranean.",
+     "text": "Mediterranean.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     8
+    ],
+    [
+     512,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "In April or May the Little Owl deposits its 3-5 white eggs in holes in ruins, farm out-houses and other buildings, hollow trees, disused rabbit-burrows, or rocks: measurements i \"4 by i'i5 in.",
+     "text": "In April or May the Little Owl deposits its 3–5 white eggs in holes in ruins, farm out-houses and other buildings, hollow trees, disused rabbit-burrows, or rocks: measurements 1·4 by 1·15 in.",
+     "differences": [
+      {
+       "text_layer": "i \"4 by i'i5",
+       "scan": "1·4 by 1·15"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     10
+    ],
+    [
+     512,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "Mr. Meade-Waldo informs me that incubation lasts twenty-eight days; that the bird feeds largely on insects, and frequents lawns in the evening to collect earth-worms; while in winter it catches birds at roost, and devours a large number of Thrushes; eating also mice and other small mammals.",
+     "text": "Mr. Meade-Waldo informs me that incubation lasts twenty-eight days; that the bird feeds largely on insects, and frequents lawns in the evening to collect earth-worms; while in winter it catches birds at roost, and devours a large number of Thrushes; eating also mice and other small mammals.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     15
+    ],
+    [
+     512,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "Early in the spring the male is very noisy, and repeats its note of cu or sometimes cu-cii, with exasperating monotony, and I have heard it do so again in autumn.",
+     "text": "Early in the spring the male is very noisy, and repeats its note of cu or sometimes cu-cu, with exasperating monotony, and I have heard it do so again in autumn.",
+     "differences": [
+      {
+       "text_layer": "cu-cii",
+       "scan": "cu-cu"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     20
+    ],
+    [
+     512,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "Its habit of alternately ducking down and drawing itself up to its full height is extremely grotesque.",
+     "text": "Its habit of alternately ducking down and drawing itself up to its full height is extremely grotesque.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     26
+    ],
+    [
+     512,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "Length: male 9 in., wing 6 in.; female 9-5 in., wing 6-5 in.",
+     "text": "Length: male 9 in., wing 6 in.; female 9·5 in., wing 6·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      },
+      {
+       "text_layer": "6-5",
+       "scan": "6·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     27
+    ],
+    [
+     512,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "wing 6 in.",
+     "text": "wing 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     27
+    ],
+    [
+     512,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "wing 6-5 in.",
+     "text": "wing 6·5 in.",
+     "differences": [
+      {
+       "text_layer": "6-5",
+       "scan": "6·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "6·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "intro1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 511,
+   "page": "301",
+   "lines": [
+    [
+     511,
+     3
+    ],
+    [
+     511,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "301",
+     "text_layer": "In 1758 Edwards figured a Little Owl caught alive in a chimney near the Tower of London, and since that date many examples have been obtained in England; but such numbers are known to have been imported from the Continent and intentionally liberated — to say nothing of those which have escaped from confinement— that it is impossible to say whether any of our visitors have been really wild.",
+     "text": "In 1758 Edwards figured a Little Owl caught alive in a chimney near the Tower of London, and since that date many examples have been obtained in England; but such numbers are known to have been imported from the Continent and intentionally liberated—to say nothing of those which have escaped from confinement—that it is impossible to say whether any of our visitors have been really wild.",
+     "differences": [
+      {
+       "text_layer": "liberated — to say nothing of those which have escaped from confinement— that",
+       "scan": "liberated—to say nothing of those which have escaped from confinement—that"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "intro2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 511,
+   "page": "301",
+   "lines": [
+    [
+     511,
+     9
+    ],
+    [
+     511,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "301",
+     "text_layer": "In May 1843 Waterton turned out five Little Owls near Wakefield, which he had brought from Italy the previous year; subsequently Mr. St. Quentin in Yorkshire, and Mr. Meade- Waldo in Hampshire, introduced many others which have bred at large, though in gradually diminishing numbers; while in 1888 the late Lord Lilford established quite a colony in Northamptonshire.",
+     "text": "In May 1843 Waterton turned out five Little Owls near Wakefield, which he had brought from Italy the previous year; subsequently Mr. St. Quentin in Yorkshire, and Mr. Meade-Waldo in Hampshire, introduced many others which have bred at large, though in gradually diminishing numbers; while in 1888 the late Lord Lilford established quite a colony in Northamptonshire.",
+     "differences": [
+      {
+       "text_layer": "Meade- Waldo",
+       "scan": "Meade-Waldo"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 511,
+   "page": "301",
+   "lines": [
+    [
+     511,
+     18
+    ],
+    [
+     511,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "301",
+     "text_layer": "As yet it has not been recorded from Scotland or Ireland.",
+     "text": "As yet it has not been recorded from Scotland or Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n510/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits0",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     17
+    ],
+    [
+     512,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "This Owl is comparatively diurnal, and is therefore liable to be mobbed by small birds; for which reason it is often used as a lure by Continental bird-catchers.",
+     "text": "This Owl is comparatively diurnal, and is therefore liable to be mobbed by small birds; for which reason it is often used as a lure by Continental bird-catchers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     22
+    ],
+    [
+     512,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "The adult has the upper plumage brown, with triangular white stripes on the head, white spots on the nape and wings, and four bands of dull white on the tail; under parts dull white streaked with brown; facial disk greyish-white and ill-defined; no operculum: irides yellow; toes covered with hairy bristles.",
+     "text": "The adult has the upper plumage brown, with triangular white stripes on the head, white spots on the nape and wings, and four bands of dull white on the tail; under parts dull white streaked with brown; facial disk greyish-white and ill-defined; no operculum; irides yellow; toes covered with hairy bristles.",
+     "differences": [
+      {
+       "text_layer": "operculum: irides",
+       "scan": "operculum; irides"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     29
+    ],
+    [
+     512,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "According to the least elastic interpretation of the often disregarded laws of nomenclature, the generic name Athene is inadmissible, inasmuch as it has been previously employed in Entomology, and Cariue should therefore be adopted: but many will agree with me that the point should be conceded, if only to preserve an association with Pallas Athene, to whom this bird was sacred.",
+     "text": "According to the least elastic interpretation of the often disregarded laws of nomenclature, the generic name Athene is inadmissible, inasmuch as it has been previously employed in Entomology, and Carine should therefore be adopted; but many will agree with me that the point should be conceded, if only to preserve an association with Pallas Athéné, to whom this bird was sacred.",
+     "differences": [
+      {
+       "text_layer": "Cariue",
+       "scan": "Carine"
+      },
+      {
+       "text_layer": "adopted: but",
+       "scan": "adopted; but"
+      },
+      {
+       "text_layer": "Pallas Athene",
+       "scan": "Pallas Athéné"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     26
+    ],
+    [
+     512,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "Length: male 9 in.",
+     "text": "Length: male 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number4",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 512,
+   "page": "302",
+   "lines": [
+    [
+     512,
+     27
+    ],
+    [
+     512,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "302",
+     "text_layer": "female 9-5 in.",
+     "text": "female 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n511/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "nest2",
+     "food1",
+     "voice1",
+     "habits1",
+     "size1",
+     "number1",
+     "number2",
+     "intro1",
+     "intro2",
+     "range9",
+     "habits0",
+     "look1",
+     "name1",
+     "number3",
+     "number4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 512,
+   "parts": [
+    [
+     "Examples from Greece",
+     "A. nieridionaUs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 512,
+   "parts": [
+    [
+     "Other variations in",
+     "hairy bristles."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 512,
+   "parts": [
+    [
+     "The specific name",
+     "unless introduced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "nest2",
+  "food1",
+  "voice1",
+  "habits1",
+  "size1",
+  "number1",
+  "number2",
+  "intro1",
+  "intro2",
+  "range9",
+  "habits0",
+  "look1",
+  "name1",
+  "number3",
+  "number4"
+ ]
+}

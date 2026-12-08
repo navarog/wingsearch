@@ -1,0 +1,25 @@
+{
+ "bird": "Upupa epops",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf489",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one bird standing on the ground, seen from the side and facing right. It has a long, thin, slightly down-curved bill, a fan of raised feathers with dark tips on its head and bold dark and light bars on its wing and tail; behind it are grass, water with small sailing boats and a far shore.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of a single bird in side view facing right, both feet on bare ground; its bill is long, thin and slightly down-curved, the crest is raised as a fan with black tips, the wing carries bold black and white bars and the dark tail is crossed by a broad white band. Behind it I see grass tufts on a bank, water with two small sailing boats and a far shore with trees, so everything the line says is there and nothing it says is missing. It leaves out that head, neck and breast are plain and unbarred and the underside pale, that one foot is set ahead of the other as in a stride, that a low rowing boat with several figures lies on the water at the right, and that the picture is a borderless vignette.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf489",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 285, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the printed number 285 at the right of the running head UPUPIDAE, and the figure stands at the top of the page above the heading THE HOOPOE, so the page number and the place given are right. I searched all four quarters and read no name, initials, monogram or title; the only doubtful marks are a few small loops in the grass at the lower left and a small dark blot on the ground below the feet, which look like pebbles and do not form letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page text only mentions January 1898), so that part is not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

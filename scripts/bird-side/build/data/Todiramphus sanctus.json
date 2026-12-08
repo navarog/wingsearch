@@ -1,0 +1,788 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Todiramphus sanctus",
+ "common": "Sacred Kingfisher",
+ "card": {
+  "id": 339,
+  "common": "Sacred Kingfisher",
+  "set": "oceania",
+  "points": 0.0,
+  "wingspan_cm": 30,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Despite this bird’s name, fish make up a small portion of its diet.",
+  "power": "When another player takes the “gain food” action, gain 1 [invertebrate], [fish], or [rodent] from the birdfeeder, if there is one, at the end of their turn.",
+  "color": "pink",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 142,
+   "page": "128",
+   "lines": [
+    [
+     142,
+     1
+    ],
+    [
+     142,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "128",
+     "text_layer": "Sp. 63. TODIRHAMPHUS SANCTUS. SACRED KINGFISHER.",
+     "text": "Sp. 63. TODIRHAMPHUS SANCTUS. Sacred Kingfisher.",
+     "differences": [
+      {
+       "text_layer": "SACRED KINGFISHER.",
+       "scan": "Sacred Kingfisher."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Todirhamphus sanctus, “Sacred Kingfisher”: the card's bird, with the genus spelt as the book spells it",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is (“Wedge-tailed Eagle.”).",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 142,
+   "page": "128",
+   "lines": [
+    [
+     142,
+     24
+    ],
+    [
+     142,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "128",
+     "text_layer": "It does not inhabit Tasmania.",
+     "text": "It does not inhabit Tasmania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 142,
+   "page": "128",
+   "lines": [
+    [
+     142,
+     25
+    ],
+    [
+     142,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "128",
+     "text_layer": "It is a summer resident in New South Wales and throughout the southern portion of the continent, retiring northwards after the breeding-season.",
+     "text": "It is a summer resident in New South Wales and throughout the southern portion of the continent, retiring northwards after the breeding-season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     8
+    ],
+    [
+     143,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "The gaiety of its plumage renders it a conspicuous object in the bush: its loud piercing call, also, often betrays its presence, particularly during the season of incubation, when the bird becomes more and more clamorous as the tree in which its eggs are deposited is approached by the intruder.",
+     "text": "The gaiety of its plumage renders it a conspicuous object in the bush: its loud piercing call, also, often betrays its presence, particularly during the season of incubation, when the bird becomes more and more clamorous as the tree in which its eggs are deposited is approached by the intruder.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     12
+    ],
+    [
+     143,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "The note most frequently uttered is a loud pee-pee, continued at times to a great length, resembling a cry of distress.",
+     "text": "The note most frequently uttered is a loud pee-pee, continued at times to a great length, resembling a cry of distress.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     14
+    ],
+    [
+     143,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "It sits very upright, generally perching on a small dead branch for hours together, merely flying down to capture its prey, and in most instances returning again to the site it has just left.",
+     "text": "It sits very upright, generally perching on a small dead branch for hours together, merely flying down to capture its prey, and in most instances returning again to the site it has just left.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     19
+    ],
+    [
+     143,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "It greedily devours mantes, grasshoppers, caterpillars, lizards, and very small snakes, all of which are swallowed whole, the latter being killed by beating their heads against a stone or other hard substance, after the manner of the Common Kingfisher.",
+     "text": "It greedily devours mantes, grasshoppers, caterpillars, lizards, and very small snakes, all of which are swallowed whole, the latter being killed by beating their heads against a stone or other hard substance, after the manner of the Common Kingfisher.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     24
+    ],
+    [
+     143,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "Specimens killed in the neighbourhood of salt-marshes had their stomachs literally crammed with crabs and other crustaceous animals; while intent on the capture of which it may be observed sitting silently on the low mangrove-bushes skirting the pools which every receding tide leaves either dry or with a surface of wet mud, upon which crabs are to be found in abundance.",
+     "text": "Specimens killed in the neighbourhood of salt-marshes had their stomachs literally crammed with crabs and other crustaceous animals; while intent on the capture of which it may be observed sitting silently on the low mangrove-bushes skirting the pools which every receding tide leaves either dry or with a surface of wet mud, upon which crabs are to be found in abundance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     30
+    ],
+    [
+     143,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "I have never seen it plunge into the water after fish like the true Kingfishers, and I believe it never resorts to that mode of obtainmg its prey.",
+     "text": "I have never seen it plunge into the water after fish like the true Kingfishers, and I believe it never resorts to that mode of obtaining its prey.",
+     "differences": [
+      {
+       "text_layer": "obtainmg",
+       "scan": "obtaining"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     32
+    ],
+    [
+     144,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "On the banks of the Hunter its most favourite food is the larvee of a species of ant, which it procures by excavating holes in the nests of this insect which are constructed around the boles",
+     "text": "On the banks of the Hunter its most favourite food is the larvæ of a species of ant, which it procures by excavating holes in the nests of this insect which are constructed around the boles",
+     "differences": [
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      }
+     ]
+    },
+    {
+     "leaf": 144,
+     "page": "130",
+     "text_layer": "and dead branches of the Hucalypti, and which resemble excrescences of the tree itself.",
+     "text": "and dead branches of the Eucalypti, and which resemble excrescences of the tree itself.",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 144,
+   "page": "130",
+   "lines": [
+    [
+     144,
+     3
+    ],
+    [
+     144,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "130",
+     "text_layer": "The season of nidification commences in October and lasts till December, the hollow spouts of the gum- and boles of the apple-trees (Angophore) being gener ally selected as a receptacle for the eggs, which are four or five in number, of a pikywhite, one sich and a line in length, and ten lines in diameter.",
+     "text": "The season of nidification commences in October and lasts till December, the hollow spouts of the gum- and boles of the apple-trees (Angophoræ) being generally selected as a receptacle for the eggs, which are four or five in number, of a pinky-white, one inch and a line in length, and ten lines in diameter.",
+     "differences": [
+      {
+       "text_layer": "Angophore",
+       "scan": "Angophoræ"
+      },
+      {
+       "text_layer": "gener ally",
+       "scan": "generally"
+      },
+      {
+       "text_layer": "pikywhite",
+       "scan": "pinky-white"
+      },
+      {
+       "text_layer": "one sich",
+       "scan": "one inch"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 142,
+   "page": "128",
+   "lines": [
+    [
+     142,
+     14
+    ],
+    [
+     142,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "128",
+     "text_layer": "Kingsfisher of the Colonists.",
+     "text": "Kingsfisher of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range0",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 142,
+   "page": "128",
+   "lines": [
+    [
+     142,
+     17
+    ],
+    [
+     142,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 142,
+     "page": "128",
+     "text_layer": "The Sacred Kingfisher is very generally dispersed over the Australian continent.",
+     "text": "The Sacred Kingfisher is very generally dispersed over the Australian continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n141/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food0",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 143,
+   "page": "129",
+   "lines": [
+    [
+     143,
+     18
+    ],
+    [
+     143,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 143,
+     "page": "129",
+     "text_layer": "Its food is of a very mixed character, and varies with the nature of the localities it inhabits.",
+     "text": "Its food is of a very mixed character, and varies with the nature of the localities it inhabits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n142/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range3",
+     "nest1",
+     "nest3",
+     "voice1",
+     "food1",
+     "habitat1",
+     "food3",
+     "food4",
+     "food5",
+     "nest4",
+     "name1",
+     "range0",
+     "food0"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 142,
+   "parts": [
+    "Trans., vol. xv. p. 206. sacra, Steph."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 142,
+   "parts": [
+    [
+     "Zool. vol. xiii.",
+     "in Coll."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 142,
+   "parts": [
+    "Av., tom. 1. p. 156, Todirhamphus, sp. 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 142,
+   "parts": [
+    "Kun-yee-nuk of the Aborigines, Western Australia."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 142,
+   "parts": [
+    [
+     "Halcyon sanctus, Gould,",
+     "ii. pl. 21."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 142,
+   "parts": [
+    [
+     "I have specimens",
+     "as distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 142,
+   "parts": [
+    [
+     "It begins to",
+     "of winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 142,
+   "parts": [
+    [
+     "They return again",
+     "and thinly"
+    ],
+    {
+     "leaf": 143,
+     "p": [
+      "timbered plains of",
+      "obtain it."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 143,
+   "parts": [
+    [
+     "Its food is of",
+     "it inhabits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 144,
+   "parts": [
+    [
+     "The sexes differ",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range3",
+  "nest1",
+  "nest3",
+  "voice1",
+  "food1",
+  "habitat1",
+  "food3",
+  "food4",
+  "food5",
+  "nest4",
+  "name1",
+  "range0",
+  "food0"
+ ]
+}

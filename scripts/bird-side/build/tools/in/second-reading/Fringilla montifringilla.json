@@ -1,0 +1,77 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE BRAMBLING. Second line: the Latin name is set in a capital F and small capitals (FRINGÍLLA MONTIFRINGÍLLA) with an acute accent on the I of both words, then a comma and 'Linnæus.' with the æ ligature; the small capitals are taken as type style.",
+   "words": "THE BRAMBLING. Fringílla montifringílla, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Throughout October many arrive annually on the north-east coast of England, especially the Humber district, but further south the relative abundance of the Brambling—or Mountain-Finch as it is sometimes called—depends upon the severity of the weather on the Continent."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'un-' / 'certain' is divided at a line end; read as one word.",
+   "words": "In hard winters the species may be very numerous, especially in the vicinity of beech-woods, but in other years it is not noticed; while in Cornwall and Wales its appearance is very uncertain."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "By the middle of March almost all have returned to their northern breeding-grounds, but exceptionally a few birds have been known to remain behind."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "The O of 'On' at the end of the first line is thin on its left side but reads as O.",
+   "words": "On the mainland it breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka; while on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe; but it is only in very severe winters that it pushes its wanderings to the African side of the Mediterranean."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "As a rule, the Brambling breeds at higher altitudes than those frequented by the Chaffinch; and its nest, usually placed where a branch meets the stem of a birch- or fir-tree, but sometimes in small juniper bushes, is bulkier, less compact, and largely composed of birch-bark."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "Several pairs generally breed in company."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'6–7' has a short dash; both decimal points in '·8 by ·6 in.' are raised points. The second e of 'greener' is slightly worn but reads as e.",
+   "words": "The eggs, 6–7 in number, laid late in May or early in June, are, as a rule, rather greener than those of the Chaffinch and have more defined markings, but many of each species are quite indistinguishable: measurements ·8 by ·6 in."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print divides 'knot-' / 'grass' at a line end; taken as one word as the rule says. The picture cannot show whether the hyphen would stand if the word were on one line (knotgrass or knot-grass).",
+   "words": "Its food consists of insects, small seeds—especially those of the knotgrass, beechmast, and the kernels of nuts."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The call-note is a harsh chib; the male during the breeding-season utters a long, wearisome and oft-repeated cree, much louder than that of the Greenfinch."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The adult male in breeding-plumage has the head, cheeks, nape and back glossy blue-black"
+  },
+  "nest5-2": {
+   "same": true,
+   "words": "throat and breast reddish-fawn-colour"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Both decimal points are raised points: 6·1 and 3·6.",
+   "words": "Length 6·1 in.; wing 3·6 in."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "In autumn and winter the black feathers of the head and back have ample margins of reddish-brown (as represented in the woodcut), which are shed in spring; a warm orange-brown pervades the wing- and tail-coverts, breast and flanks; and the bill is yellow, with a black tip."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised point in 6·1.",
+   "words": "Length 6·1 in."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "Raised point in 3·6.",
+   "words": "wing 3·6 in."
+  }
+ }
+}

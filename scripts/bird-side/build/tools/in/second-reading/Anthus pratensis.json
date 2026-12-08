@@ -1,0 +1,88 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is in capitals as given. Second line is set in capitals and small capitals (ANTHUS PRATÉNSIS) with the acute on the E, then (Linnæus). with the æ ligature; the small capitals are taken as type style.",
+   "words": "THE MEADOW-PIPIT. Anthus praténsis (Linnæus)."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "Both long dashes, the hyphens and '&c.' stand as given; no comma after Ling-bird in the print either.",
+   "words": "The Meadow-Pipit—generally known as the Titlark, and locally by the names of Titling, Moss-cheeper, Ling-bird &c.—is the smallest and most abundant member of the genus throughout the British Islands."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "During summer it is nearly as much at home on elevated moors as on lowland pastures; but in winter the bleaker situations are deserted for more sheltered localities, especially those in the vicinity of the sea-coast."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature; 1845 in old-style figures.",
+   "words": "In the Færoes and Iceland the Meadow-Pipit is common in summer, while in South Greenland a solitary wanderer was obtained in 1845."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The breeding-range extends over the greater part of Europe, from the North Cape to the Pyrenees, the northern portions of Italy and the Carpathians, and perhaps to some of the elevated regions still further south; but in the basin of the Mediterranean the bird is principally known as a visitor on passage or in winter."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Eastward, it is found in Asia Minor, Palestine, Western Turkestan, and the valley of the Ob in Siberia; while its southern wanderings reach North Africa, from Morocco to Egypt."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points before 78 and 57 with no figure before them; short dash in 4–6; two long dashes; colon before measurements.",
+   "words": "The nest, placed among sheltering herbage in a depression of the level ground or the side of a bank, and often in ling, is constructed of dry grass with a lining of finer materials; the eggs, usually 4–6 in number, being greyish-white—sometimes with a green and at others with a pinkish tint—thickly mottled with different shades of brown, and occasionally having a few hair-streaks at the larger end: measurements ·78 by ·57 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Two broods are generally reared in the season."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The c of 'scarce' is a little thin in the print but reads as c.",
+   "words": "In many districts, especially on the moorlands where other small species of birds are comparatively scarce, the Cuckoo commonly places her egg in the nest of the Meadow-Pipit."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The rather shrill song is generally uttered on the wing, but sometimes from a stone or low bush."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'occasional' is divided at a line end (occa- / sional).",
+   "words": "The food consists of insects, worms, small snails and molluscs, with seeds in winter; and in search of these the bird may be seen working its way among grass or heather with a slow creeping movement, varied by an occasional quick run."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its flight is jerky and wavering."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'olive-brown' stands across a line end (olive- / brown), so the print cannot show whether the hyphen belongs to the word; the words give it with the hyphen, like greenish-yellow and brownish-black in the same passage.",
+   "words": "Adult male: eye-stripe narrow and dull white; upper parts olive-brown, with dark stripes down the centre of the feathers; quills dark brown, with a greenish-yellow tint on the margins of the outer webs; wing-coverts and inner secondaries (the latter being shorter than the primaries) brown, edged with dull white; tail dark brown, except the outer pair of feathers which are white on the terminal part, while the second pair have a white spot near the tip; under parts dull white, streaked with brownish-black on the throat, gorget and flanks; bill dark brown above and at the tip, the rest paler; legs and feet pale brown; hind claw longer than the hind-toe, and only slightly curved."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 5·75 and 3·1; semicolon after the first 'in.'.",
+   "words": "Length 5·75 in.; wing 3·1 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·75.",
+   "words": "Length 5·75 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 3·1.",
+   "words": "wing 3·1 in."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In autumn considerable numbers leave our shores altogether, and a return migration takes place in spring."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Single curly quotation marks round 'point' in the print, as in the words.",
+   "words": "The scent emitted by the Titlark is very strong, and dogs ‘point’ it more frequently than they do any other ground-bird."
+  }
+ }
+}

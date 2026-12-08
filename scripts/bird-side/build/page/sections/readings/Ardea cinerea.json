@@ -1,0 +1,1051 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardea cinerea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grey heron may stand without moving, in shallow water or beside it on a sandbank or rock, and wait for prey to come close enough to strike.",
+   "key_sha256": "0cfd1b9d7f863ad3ee7e93e2457e2d3b8fd0d9ebf81a7f1a335cdb920561301c",
+   "note": "The source says 'It may stand […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Or it stalks: it moves through the water slowly and stealthily, neck bent like an S. From there it is able to straighten the neck and strike very quickly with its bill.",
+   "key_sha256": "ad065c216c163f45e307f217cdba483d000a9c5b28a6c2d919a8df9a74934490",
+   "note": "The source gives 'stalking its prey […]\"' and 'It is then […]'. The line matches these.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet_and_feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Middle Ages, people of the British Isles came to see patience and nobility in the stance of a fishing heron, and herons were common on coats of arms.",
+   "key_sha256": "723af996a070acb01f0cacd5b36d411a011f4168383902efccf84ddd3f6bc2fb",
+   "note": "The source says 'During the Middle […]'. The line keeps all of this.",
+   "rests_on": [
+    "wp:In_human_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it stands: up to 100 cm",
+   "key_sha256": "692e1abf73ebf3c033f9b99ce587bea56b656b99591c57148415899b0508f3c8",
+   "note": "The source says 'standing up to […]'. The figure, unit and hedge 'up to' all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 84–102 cm",
+   "key_sha256": "2ef9aaf9dd5db1f59f6e57a0d47a38da3896e6b590b1b32a36bfe1c78c91b5c3",
+   "note": "The source says 'measuring 84–102 […]'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 155–195 cm",
+   "key_sha256": "6888581af4f7f8d219b38e1e30320fa122f70bf5548c380584bd53f22f10b835",
+   "note": "The source says 'with a 155 […]'. The figure is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it can weigh: 1.02–2.08 kg",
+   "key_sha256": "475c1977e633dc880cd3d56be5777006561caf5bb0ea89c2693c01c266dd3997",
+   "note": "The source says 'The body weight […]'. The figure matches, and 'can' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Largely ashy-grey above, greyish white below. An adult’s head and neck are white, and a wide black stripe runs from the eye to a slender, dangling crest. The bill is long and pinkish yellow; the very long legs are brown.",
+   "key_sha256": "4ee8157994f5d089bcb60be3fbdf647f6a738c3d4978ff856539b267ff4ee38a",
+   "note": "The sources give 'largely ashy-grey […]' and 'legs are brown […]'. The line combines these and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can turn up anywhere in its range that has suitable water with food in it. The water must be shallow enough for wading, or have a shelving edge.",
+   "key_sha256": "2e824637a0923f5d9aee4f1caa11d003e377f53b14d4cf2744866ab689362f9e",
+   "note": "The sources say 'can be found […]' and 'either shallow enough […]'. The line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commonest in the lowlands, but is also found on the sea shore, on estuaries, rivers, lakes, ponds and marshes, and at mountain tarns.",
+   "key_sha256": "5bde9d85b79741762c8caa88ed6240473458097405dc9f6218592a8d82c06d4b",
+   "note": "The source says 'Although most common […]... rivers, marshes, ponds... estuaries, and the […]'. The line lists a subset of these places and keeps 'most common'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it forages in pasture, away from the water. It has also been recorded hunting lizards and beetles in desert areas.",
+   "key_sha256": "924a47530f4e5101d69650ff1db1f98d9538c882a9524e4380008f1abd6bf528",
+   "note": "The grounds say \"sometimes forages away […]\". The line keeps the hedge and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "fd1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mostly on water creatures. With its long bill it catches insects, crustaceans, amphibians and fish in the shallows.",
+   "key_sha256": "d4a87e61de9e150b2553ffd826df07c46b9e2565b084efa84e5f1ca88c0a914a",
+   "note": "The grounds say \"feeds mostly on […]\" and \"Fish, amphibians, crustaceans […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "fd1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it eats, above all, eels, pike, flounders and other coarse fish, and does not turn down trout.",
+   "key_sha256": "8ee9af4ca0bd053b30a03be8fdc01d0d3f80f34b692381e2c5f306c351015de5",
+   "note": "The 1899 Saunders manual says \"still more largely of eels, pike, flounders and other coarse fish, but trout ... are not despised\". \"Above all\" and \"does not turn down\" render this fairly, and the year and kind of source are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "prey-small",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its smallest prey: 1 cm",
+   "key_sha256": "4cc2763973feb866fa619c69348b2f19980327e3e5c20b9efa6c22643ca67173",
+   "note": "The grounds say \"Prey items vary […]\", so 1 cm is the lower end of the stated prey size.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "prey-eel",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its longest prey: eels: 57 cm",
+   "key_sha256": "b61bfffd04895426653f85a849111327d040168e99689b9157d12a129b2b2372",
+   "note": "The grounds say prey ranges \"to 30 cm […]\". The 57 cm eels are the largest length given.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "fd2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also catches small mammals such as rats, water voles, stoats and young rabbits, and has been seen to kill young birds such as ducklings.",
+   "key_sha256": "7b6dc2ba66191726697072bced1b0d9609eb7b3121a3d2b0c26af03d6450cc93",
+   "note": "The grounds say \"Small mammals such […]\" and \"observed catching and […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "6af9298dffae22fb7d7e805bec18b2fb7d5c2115f8a1f9a8f5b8e12f8490ecdb",
+   "note": "The grounds say \"A clutch of […] ... eggs\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 25 days",
+   "key_sha256": "e31dccd50a55bf77a02bd7d471059359bcb3ec1a3940495baf0cf474d920c508",
+   "note": "The grounds say \"the period lasts […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge at: 7 […]",
+   "key_sha256": "885565a3e1373aa09250b7bbfb85a817d7ff44e6e837f0b7d4c645d1a761de97",
+   "note": "The grounds say the chicks \"fledge when 7 […]\".",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest begins as a small platform made of sticks. It is used again each year and added to, so it grows bulky, until it is blown down.",
+   "key_sha256": "1efb9c47fdcc12a2868377d3c36c4e929dea88b039e7fcc76877ea9b4768eaac",
+   "note": "The grounds say \"The same nest […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nst2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Herons breed in colonies called heronries, usually high in trees close to a lake, the sea shore or another wetland.",
+   "key_sha256": "1b14004311193b4cba3a595e26784c75b4d56684d78927f17e169b701c8b146b",
+   "note": "The grounds say \"breeds in colonies […]\", and the line keeps the \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nst2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has them also use steep sea cliffs, walls of ruins, low bushes, reeds and the level ground.",
+   "key_sha256": "3ce8442d6bae00dc5e9b5a0414c6b922d27e52a474a447f99066bbe68ab869ca",
+   "note": "Saunders 1899 lists \"precipitous sea-cliffs … the walls of ruins, the level ground, low bushes, or reeds and bull-rushes\" alongside high trees. The line names a subset and its source and year rightly.",
+   "rests_on": [
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are greenish blue with a matt surface, on average 60 mm by 43 mm.",
+   "key_sha256": "b97eb3d241b7ae42978430ba0ed6a8aa819b3821e0b3e7a755988f0206a4bf5e",
+   "note": "The grounds say \"matt surface and […]\". The figures and the averaging hedge are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is slow, with the long neck pulled back into an S. Herons and bitterns fly so; spoonbills, cranes and storks stretch their necks out.",
+   "key_sha256": "015bca34f0e74ad42ac2c00dc30578a1da955b1c9223b97fdaea80cfb350e6c5",
+   "note": "The grounds say \"slow flight, with […]\", that this is characteristic […] that storks, cranes and spoonbills \"extend their necks\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground, where it spends much time, it strides about or stands still and upright for long periods, often on one leg.",
+   "key_sha256": "5796bbb4883bac81e43f7d54a86e33ee34ae3c7bb21a1f20e542ff94493d43e1",
+   "note": "The grounds say \"spend much time […]\". The \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, a croaking “fraaank”, is loud.",
+   "key_sha256": "4dea481ce113779cbeb6237da52c06397a8f690eeb5c26c80fb59a5cd08050bc",
+   "note": "The grounds say \"The main call […]\\\"\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its alarm note “frank, frank”, and its call at the nest “kronk” or “kraak”.",
+   "key_sha256": "446476e35f2f6fd1c11fc96177a3e6ff27a905cba99aa726b062ee2b5bd4dd32",
+   "note": "Saunders 1899 says \"The alarm-note is a loud frank, frank … at the nest it is a prolonged kronk or kraak\". The line leaves out detail but adds nothing.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small fish goes down head first. Eels and other larger prey it carries to the shore, to beat them on the ground or stab them with its bill.",
+   "key_sha256": "9ea1e33a3214b8086d33015c8326c3ad6a85e8a3633b0557e75d6f5a5b3bfa55",
+   "note": "The grounds say \"Small fish are […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe (but for Iceland), Italy, Russia and Asia are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "cb64e426046a46a5842e87e8d56b3818818634d5f66719b394cd00afb5edfd74",
+   "note": "The legend fills Europe (Lives), Italy, Russia and Asia (Breeds) and leaves Iceland as Not here. The book says \"the greater part of Europe\", \"Northern and Central Italy\" and \"Southern Russia\", and the page lists the named-but-undrawn places, as the line says. The book's Asia limit (\"from about 60° N\") is not named in the line but is among the undrawn items.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native all over Europe and Asia and in most of Africa, and in much of that range it stays all year.",
+   "key_sha256": "bbdebcadaab56d4310b337a2c6863eeaa3ec9fa9d48ef912d1c516eba1d22671",
+   "note": "The grounds say \"native throughout Europe […]\" and \"It is resident […] line keeps \"much\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn, some populations of Europe’s more northerly parts migrate south. Some birds stop in Southern and Central Europe; others go on, south of the Sahara, into Africa.",
+   "key_sha256": "aa4f1afee5bc369ffbc8e337e9ff44c66160a2accfb99a093184ddf3297105df",
+   "note": "Grounds: 'some populations from […]' and 'birds from the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild heron’s average life: about 5 years",
+   "key_sha256": "58238acf181b85c375de501a0fc57291dcc7ce755aaff21a6878c860fb76e79f",
+   "note": "Grounds: 'the average life […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest bird recorded: 23 years",
+   "key_sha256": "0890e946bd4ef1a4ad29ef8503efd8dee677d5136f849f85b7716f06651e8070",
+   "note": "Grounds: 'The oldest recorded […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many young herons do not live through their first winter: only about a third reach their second year, and many are taken by predators.",
+   "key_sha256": "235288a5b41d726a861d9dd178ab13f05b1d750c2b291dc71d52e6a3c3b9e03c",
+   "note": "Grounds: 'Many juveniles do […]' and 'Only about a […]'.",
+   "rests_on": [
+    "wp:lead/p3/s4",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Estonia, a heron colony at Vandu village (up to 125 trees with nests) was put under protection in 1990. In 2001 every tree fit for nesting there was cut down, against the rules.",
+   "key_sha256": "b12d839e39b330bda24cb51aa63c6115987282b783a33864c5dcc686f0be8be2",
+   "note": "Grounds: the Vandu colony '(up to 125 […]' on 24 May 1990, and 'In the spring […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Grey herons have recently been seen to “stress and wash” newts before eating them. This is believed to rinse toxins off the newts’ skin.",
+   "key_sha256": "93eccb94205451ac2edb6060b8450aaac0984f563a209c8905f046f2d71aea8a",
+   "note": "The grounds name only great crested newts and smooth newts. The line's bare 'newts' can be read as newts in general.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Herons are always about in Amsterdam. They hunt in their usual way, but also turn up at snack bars and street markets.",
+   "key_sha256": "ca9f6adbddd62e2c82b3cf809791156a14cd2d0ab3f65b253f732d3e04cc0820",
+   "note": "Grounds: 'In cities such […]'.",
+   "rests_on": [
+    "wp:City_life/p1/s3",
+    "wp:City_life/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At zoos, herons have been seen visiting the water enclosures of seals, pelicans, otters and penguins and taking the food meant for them.",
+   "key_sha256": "7204af687d908e88e6ca48d1748e9a18410b8926a2d21cac7e704e4f415177f8",
+   "note": "Grounds: 'visiting water enclosures […]'.",
+   "rests_on": [
+    "wp:City_life/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One grey heron, tracked by GPS for two years, flew between Dongting Lake in China, where it wintered, and the grounds in Russia where it bred. It travelled by day and by night and used no stopover sites.",
+   "key_sha256": "232b52a6cbe445ab9d56d45c6c963e5d667e5c80a08de861d3194e27b1f8a9aa",
+   "note": "Grounds: 'one adult grey […]' and 'travelled during both […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Ardea cinerea in 1758. In Latin, ardea means “heron” and cinereus “ash-coloured” or “ash-grey”.",
+   "key_sha256": "2170285c075bb419fb764f0db9129f1e9890ad34ea4e1739fe7283b7b7f74cff",
+   "note": "Grounds: Linnaeus described it in 1758 and 'coined the […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Common Heron”.",
+   "key_sha256": "93d1a15a9bc84f807c4ff39fcdb6a66807363af19154bf46e1be3867993d0640",
+   "note": "The ground's heading reads \"THE COMMON HERON\" in Saunders, An Illustrated Manual of British Birds, 1899, p. 367.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Ireland people often call it a “crane”.",
+   "key_sha256": "b35f334822df469d46c494bc1c50149ebb9b4b742607c2f1cd7c51594f050e36",
+   "note": "\"In Ireland, the […]'.\" The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heron, Herne, Hernshaw and Earnshaw are English surnames that all come from the heron. The ending “-shaw” means a wood: one where herons nested.",
+   "key_sha256": "802229e4a42ce8b76e7672cb488431edaea4e40878b969be375469bd1c2c5e0c",
+   "note": "The ground names the same four surnames as deriving from the heron, with \"-shaw meaning a […].\"",
+   "rests_on": [
+    "wp:In_human_culture/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians” (Wikipedia’s word), a beetle for “insects” and a rat for “small mammals” (an 1899 book’s words). Fish has no picture here.",
+   "key_sha256": "9b3ac982a180e067169deb919772a8ddfa6ad544ddfc6fac5ab76877df7e3d6d",
+   "note": "\"amphibians\" is in the Wikipedia sentence, and \"insects\" and \"small mammals\" are in the 1899 book's food list. The pictures are a frog, a (scarab) beetle and a rat or mouse, and the grounds show no picture for fish.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The smallest prey weighs under 1 g. The article also names carps 30 cm long.",
+   "key_sha256": "ea85a85e0623e9623cbf15612f7a7fef93c774b944e194577125c6da411eee05",
+   "note": "\"1 cm-long […]\" carries both under 1 g and carps 30 cm long.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1",
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the coast of Norway it ranges to 68° N. lat., though it does not reach beyond 57° in Sweden and Russia”, and the map does not draw it: limits: the book says how far north the bird goes in these lands.",
+   "key_sha256": "67c84acd491e56c70795cae6a4ef628b97320b0b282e8881753a99720c7f7cc8",
+   "note": "\"ranges to 68° N. lat.\" for Norway and \"does not reach beyond 57° in Sweden and Russia\" are northern limits, as the note says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the valley of the Danube”, and the map does not draw it: the valley of a river; no area of the map’s set has that name.",
+   "key_sha256": "a43e6663a40069616ab8bccd098b90c87dea7f326ea8d9a29c254779968750e1",
+   "note": "\"the valley of the Danube\" names a river valley, not a land of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To the Spanish Peninsula, the Azores, Madeira, the Canaries, the Mediterranean basin, Africa as far as Cape Colony, Ascension Island, the islands of the Indian Ocean, and Australia, the Heron is either a winter-visitor or a wanderer”, and the map does not draw it: the book does not say in which of these lands the bird spends the winter and in which it only wanders.",
+   "key_sha256": "da8846f76c3be42c7533c48958a1c1658beaa14f588967f8b03fb4166f67493f",
+   "note": "\"the Heron is either a winter-visitor or a wanderer\" does not say which applies to which land, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from about 60° N. down to Ceylon”, and the map does not draw it: limits (“from … down to”): the book says how far north and how far south in Asia it breeds.",
+   "key_sha256": "782ba213dcf2781d0173d0953d72d27178a5c7d094d629d137cecb6ebf75ff0b",
+   "note": "\"it breeds throughout Asia, from about 60° N. down to Ceylon\" gives the northern and southern limits of breeding in Asia.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Africa, which a sentence of Wikipedia’s adds; another leaves Iceland plain, where the bird is a vagrant. Africa is filled whole, though the line below says most of it.",
+   "key_sha256": "06f91d1a9a1839296231e17df8379c4a871d21adff2527a2d83c9b7ba732a25d",
+   "note": "Europe, Italy, Russia and Asia rest on the 1899 book, and Africa rests on Wikipedia's \"most of Africa\". Iceland is unfilled and listed \"Not here\" on the strength of \"vagrant in ... Iceland\", and Africa is filled whole against \"most of Africa\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “over the greater part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "07b8229a84327bf5ec106ce9c2fd6f9620694dac8404c0c406598616d304e9d3",
+   "note": "The book says it \"is found, in suitable localities, over the greater part of Europe\", so the bird is found in Europe and \"Lives\" fits. The book means only a part (it limits the bird to 57° in Sweden and Russia), which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "119ff82179cfa7c3d85f8937a626c7f675e72e912c694f28730ad8f2f027c57d",
+   "note": "\"considerable numbers breed in colonies in the marshes of Northern and Central Italy\" names Italy as a breeding place. The book means only the northern and central parts, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db4bede3912da14b94093f08fbc876908bcce228f3dbb69c68013ff3a7c7a6a0",
+   "note": "\"considerable numbers breed in colonies in ... Southern Russia\" names Russia as a breeding place. The book means only the south of (European) Russia, while the area is the whole country; the part-for-whole rule allows this.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Breeds”, for these words of the book: “it breeds throughout Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f012a4bc02f0eef125562b11da553d56ffbad7bc17f77583a9c4f00025fcef4f",
+   "note": "The book says \"it breeds throughout Asia, from about 60° N. down to Ceylon\". The same sentence sets apart \"the Mediterranean basin\" and \"the islands of the Indian Ocean\" as places where it is only \"a winter-visitor or a wanderer\". The Asia area holds lands in those set-apart places (e.g. Cyprus, the Australian Indian Ocean Territories), so it holds lands the book's breeding words exclude.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “most of Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bb2f16867898bd6819463921b847c706105f8990bcef913c5a28de54ef0b77d0",
+   "note": "\"native throughout Europe […]\" names a part of Africa where the bird lives. The page's ruling that a part fills the whole carries the fill.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Iceland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Iceland”.",
+   "key_sha256": "3ea080bacfc6fb7292228e446a5deb0aee2e2e10db4f2b9ab2527176f1595cc0",
+   "note": "The sentence says the bird is \"known to be […] ... Iceland\". That says it occurs there as a stray, not that it is missing, so \"Not here (the bird is missing there)\" claims more than the words say.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stand still, then strike",
+   "key_sha256": "2fdc4c0606468c7835d8d4cbb695e69c6cfd9debfb3ea3483bfc6ada3bf670ee",
+   "note": "The grounds say it may \"stand motionless ... waiting for prey […]\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s4",
+    "wp:lead/p1/s4",
+    "wp:Diet_and_feeding/p2/s5",
+    "wp:In_human_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Standing, its height",
+   "key_sha256": "074deed15856949e23bd94108946869960b1933611d9796cb906f876c69803f0",
+   "note": "\"standing up to […]\": the row name \"Standing, its height\" matches the figure \"up to 100 cm\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f35ee49ad692ed09a730b671eea328b4d873ad2f5ad0ce26d440a54ea8f03b12",
+   "note": "\"measuring 84–102 […]\": the row name \"Its length\" matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "502f2cad1963dfeede4a3fe026f156c40a655b4bf0bdf6d9724ec766ee2e0740",
+   "note": "\"with a 155 […]\": the row name \"Its wings, spread\" is a plain way of saying wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a354747bb7a1f05781e693698a0d7113a70f3c5593e19aec9fec07595a381dd2",
+   "note": "The title stands over height, length, wingspan and weight figures (\"large bird, standing […]\") and a plumage description (\"ashy-grey above, greyish-white below\"). Both are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "6e39c1acc82e6f9a8e4f1f7764a0b8f1c06dd7b3eb233237c2feb9c8fa5eab44",
+   "note": "The quoted words come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 368. So \"An 1899 book\" names the right kind of source and the right year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "63917edd160d83656a4ac8002cd372f4ab90e764c05dbf8b67ccc777442e8bb9",
+   "note": "Under it stand the flight (\"slow flight, with […]\"), standing and striding, the calls (\"main call is […]\", the 1899 alarm-note) and how it handles prey. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s6",
+    "wp:Description/p2/s1",
+    "nest5",
+    "wp:Diet_and_feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "f8f17ed03fa0330b2a7da317819d8758a5d80c0617a12f73cb7cee42953058fe",
+   "note": "Under it stand the IUCN status \"least concern\" with its Wikidata source, the life spans (\"about 5 years\", \"23 years\") and juvenile survival, and the protection of the Vandu colony. These are conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s1",
+    "wp:lead/p3/s4",
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe, Italy and Russia are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. The book’s Asia is not drawn as “Breeds”: Asia is filled as “Lives” for Wikipedia’s word. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "f47218147f5bf3a12e2d4830ac24e44e61d4a7db3e0e8a40bf9ed9aa7f574e66",
+   "note": "The book gives \"over the greater part of Europe\", \"Northern and Central Italy\" and \"Southern Russia\", and its Asia is \"breeds throughout Asia, from about 60° N. down to Ceylon\". The grounds show Asia is filled as Lives from Wikipedia's \"Asia\" and list the book's other places as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is known as a vagrant (a stray) in Iceland, Greenland, Bermuda, the Caribbean, Newfoundland and the Aleutian Islands.",
+   "key_sha256": "adb4b76966d2474456d7908d87dcd1b197bb86ccdf809c88be61a4de73267387",
+   "note": "The source says \"known to be […]\". Leaving out the further sightings in North America is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Grey herons have recently been seen to “stress and wash” great crested newts and smooth newts before eating them. This is believed to rinse toxins off the newts’ skin.",
+   "key_sha256": "6e121e78b2a8b10fcdf83a258a4b3f768de8936548c8fbb13277cfba3b47c3a8",
+   "note": "The source says \"Recently, the grey […] ... and smooth newts ... more palatable by […]\". The line keeps \"believed\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it breeds throughout Asia, from about 60° N. down to Ceylon”, and the map does not draw it: not filled as “Breeds”: the same sentence has the bird only as a winter visitor or a wanderer in the Mediterranean basin and on the islands of the Indian Ocean, and the map’s one area for Asia holds lands of both; “from … down to” are limits.",
+   "key_sha256": "ea64923005dbfc846bdee26345995f08cbc9fb8abbc7a4e4c292399bac4dcfc2",
+   "note": "The same sentence has the bird as \"either a winter-visitor or a wanderer\" in \"the Mediterranean basin\" and \"the islands of the Indian Ocean\", and \"from about 60° N. down to Ceylon\" is a limit. That the map's Asia area holds lands of both is the page's reading of its map, which the grounds do not contradict.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Europe, Italy and Russia are filled from a book of 1899, Asia and Africa for a sentence of Wikipedia’s. Africa is filled whole, though the first line below says most of it, and Europe whole, though the third line has the bird only as a vagrant in Iceland.",
+   "key_sha256": "0f81612c3e8d8022d54db78f3f0251d27e21eaa7d571c42b36c035f4dcf41f31",
+   "note": "The sources match: the book of 1899 for Europe, Italy and Russia, Wikipedia's \"native throughout Europe […]\", and the vagrant line naming Iceland. But in the grounds the vagrant line is the second line shown on the page, not the third, so the reference \"the third line\" is not carried.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "76473bfc704214cc55a55f9c7f532dc80048a66c55f87f4d253febe45c3d5e7d",
+   "note": "The sentence says \"native throughout Europe […]\". \"Asia\" is named with no hedge as a place where the bird lives.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe, Italy and Russia are filled from a book of 1899, Asia and Africa for a sentence of Wikipedia’s. Africa is filled whole, though a line below says most of it, and Europe whole, though another line has the bird only as a vagrant in Iceland.",
+   "key_sha256": "6384f0ca1c1a9261aefd3b2ca396d426e9ff9275fadf148ad4688b60854a8432",
+   "note": "The map rule gives 'Lives: Europe, Asia, Africa. Breeds: Italy, Russia.' Europe rests on the 1899 Saunders book ('over the greater part of Europe') and Italy and Russia on its 'breed in colonies in the marshes of Northern and Central Italy… and Southern Russia'. Asia and Africa rest on Wikipedia's 'native throughout Europe […]', and the page's lines do say 'most of Africa' and 'vagrant… in Iceland', so the note is accurate; it leaves out that the book too says only 'the greater part of Europe', which is an omission and no fault.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Europe, Italy and Russia in Europe are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. The book’s Asia is not drawn as “Breeds”: Asia is filled as “Lives” for Wikipedia’s word. “About this map” says why, and lists the other places the book names that are not drawn.",
+   "key_sha256": "774c2816d22d75f9b2d1261e6806c17346b579f119fbf4b5eb660a4666a8ac73",
+   "note": "The book has \"over the greater part of Europe\", \"Northern and Central Italy\" and \"Southern Russia\", and the legend fills Europe, Italy and Russia (in Europe) whole. Asia is filled as \"Lives\" for Wikipedia's \"Asia\", and the book's \"it breeds throughout Asia\" is among the places listed as not drawn. The grounds show that list but not the text giving the reason.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "Europe, Italy and Russia in Europe are filled from a book of 1899, Asia and Africa for a sentence of Wikipedia’s. Africa is filled whole, though a line below says most of it, and Europe whole, though another line has the bird only as a vagrant in Iceland.",
+   "key_sha256": "ca2773af73f691bbc70f717bba33a9f617b4557ab2ec8d9ce8e37e592753b1ad",
+   "note": "The legend takes Europe, Italy and Russia from Saunders 1899 and Asia and Africa from Wikipedia's \"native throughout Europe […]\". The page's lines say \"most of Africa\" and \"a vagrant (a stray) in Iceland\", so the note's contrasts are carried.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea cinerea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "631",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe9c803f401ff9bb21260fc09e8512809071f8fed1338a34e0054952be8b0faf",
+   "note": "The book's words name \"Southern Russia\" as a place where \"considerable numbers breed in colonies\", which fits \"Breeds\". The book means only the southern part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

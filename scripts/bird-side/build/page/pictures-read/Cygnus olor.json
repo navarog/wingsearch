@@ -1,0 +1,25 @@
+{
+ "bird": "Cygnus olor",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf667",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a swan’s head and curved upper neck, seen from the side and facing right, against a shaded oval of fine lines. The bird is white with a dark eye; a black patch joins the eye to the bill, with a dark bump where the bill meets the forehead, and the bill has a dark tip.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving of a swan's head and S-curved upper neck in profile facing right, on a roughly oval ground of fine horizontal lines; the plumage is left white, the eye is dark with a small highlight, a solid black patch runs from the eye to the base of the bill, a line-shaded knob sits at the top of the bill base against the forehead, and the tip of the bill is black. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the bill is long and pale apart from a dark nostril and a dark line along its lower edge, that the knob is shaded with close curved lines rather than solid black like the eye patch, that the neck is cut off at the lower edge with no body shown, and that no lettering stands on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf667",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 417, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page reads 'ANATIDÆ.' with the printed page number 417, and the figure stands in the upper part of the page, above the heading 'THE MUTE SWAN.' and the running text. I searched all four quarters and found no name, initials or monogram; the only mark is a tiny faint brownish speck in the blank margin at the far lower right, outside the engraved lines, paler than the ink and not legible as letters. The author Saunders and the year 1899 are not printed anywhere on these pictures, so that part could not be checked here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

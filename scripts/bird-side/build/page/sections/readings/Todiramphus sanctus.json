@@ -1,0 +1,801 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This kingfisher seldom eats fish. It feeds on many kinds of invertebrates, animals without a backbone, above all insects and spiders.",
+   "key_sha256": "d6ed291cad0d44585198ebe40d664e38c6c1ea49d6501d7534f0bd39d2154cb2",
+   "note": "The grounds say \"a wide variety […])\" and \"fish (infrequently)\". \"Seldom eats fish\" and \"above all insects and spiders\" keep both hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it sits low on a branch and waits until prey comes by.",
+   "key_sha256": "695df714293f4dd3b7bd695d27af3764d1286b0c611e648456afd86aff848e70",
+   "note": "\"Usually, the sacred […]\": the line keeps the hedge \"usually\" and says the same thing in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then it swoops down and seizes the prey, landing for a moment or hovering, and goes back to the perch, where it beats its catch and swallows it.",
+   "key_sha256": "0a14c75cf2822d12014be149a4c75c8beb01bcb060b5f8b9b4fe613fbce514e6",
+   "note": "The line follows \"swoops down to […] … or hovering … returns to its […]\" closely.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book holds that it never plunges into water for its prey. In the book’s words:",
+   "key_sha256": "f00010203622c4a3df478d43ac54ecdadcf40382f33b17d0b80c232f81b2e112",
+   "note": "Gould's 1865 Handbook says \"I believe it never resorts to that mode of obtaining its prey\". \"Holds that\" keeps that this is the author's belief, and the kind of source and the year are right.",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–23 cm",
+   "key_sha256": "f641d5c1545fbff30ee57eec3112fc6ad465eacdf04bb93f209a433285dcf0d7",
+   "note": "\"Adults are 20 […] … long\": the number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: 28–61 g",
+   "key_sha256": "c56baac0c6593a033c03db035e7c556e4f0228c81e0f2b4d9c6f8f38bd9ea408",
+   "note": "\"Males weigh 28 […]\": the figure matches and is said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: 28–56 g",
+   "key_sha256": "afa3b0b58a700befddf7225f1e8bad62fce67f161cc0621c8c5cc1922095fbc7",
+   "note": "\"females 28–56 g\": the figure matches and is said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is blue-green to turquoise for the most part. The underparts and the collar feathers are white, and it has a black mask.",
+   "key_sha256": "d70ec5bfa8360fae2bcd9120188f4f9e18a21fc591407a964954d2ce555c1b9d",
+   "note": "\"Mostly blue-green […]\": the line keeps the hedge \"for the most part\" and only leaves out the buff lores.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female are similar, but a female is usually greener and duller, with less buff below. On a young bird the upper-wing coverts, the collar and the underparts have edges of buff or mottled brown.",
+   "key_sha256": "bf1c4ca423f14acf3613e54eb0060670867738424f55890caeb4e2ae48754ade",
+   "note": "\"Both sexes are […]\": the line matches, with \"usually\" kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A woodland kingfisher of medium size, it lives among mangroves, in woodlands and forests, and in river valleys.",
+   "key_sha256": "e462a3b35d189d4338a2efc639cb1a85d247818339f82b300ec4d3d933d4feb6",
+   "note": "\"A medium-sized […]\": the line matches and only leaves out the places named.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it is at home in open eucalypt forest and melaleuca swamps, in mangroves and on mudflats, in wetlands, along the edges of rivers and lakes, and on farmland, in parks and in gardens.",
+   "key_sha256": "fa06b6249d8c16328c819c0841f5d79ad86f9aaae72c1df99a8a3d0a073ed71d",
+   "note": "The grounds list 'open eucalypt forests […]'. The line keeps each of these and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its menu also has small crustaceans, reptiles, frogs and small rodents, and now and then a fish. A few reports tell of small birds being eaten, finches among them.",
+   "key_sha256": "7505f1cbcd390bdf572c982088a1bf1d4a232c3c2f0c8b60bb45b592f7de136a",
+   "note": "'small crustaceans, fish […]' are kept. 'now and then a fish' keeps the hedge 'infrequently'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it greedily eats mantises, grasshoppers, caterpillars, lizards and very small snakes, and swallows them all whole. The snakes it beats against a stone or some other hard thing, the way the Common Kingfisher does.",
+   "key_sha256": "692bca74b5e0be810037871cac3b7bd0f86bbdad01c5019ae85f2acc985423de",
+   "note": "'greedily devours mantes, grasshoppers, caterpillars, lizards, and very small snakes, all of which are swallowed whole … beating their heads against a stone or other hard substance, after the manner of the Common Kingfisher'. Gould's Handbook of 1865 matches the source and year; leaving out 'heads' adds nothing.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of birds killed near salt-marshes whose stomachs were crammed with crabs and other crustaceans.",
+   "key_sha256": "c5a80a9bb0692d6954fded495edd7786781d352efaeff9347737d0a93c677ef8",
+   "note": "'Specimens killed in the neighbourhood of salt-marshes had their stomachs literally crammed with crabs and other crustaceous animals'. The 1865 book is named rightly.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "33a6b955de9eaca9d2984fbd53649b758668b9696102670226dfc909c8b7fd1c",
+   "note": "'lays a clutch […] … eggs' matches 3–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–18 days",
+   "key_sha256": "01690c5bb90394e3832afa89f127e3a6e02c8cb0757fd53b514d031551d8b4c8",
+   "note": "'incubated for 17 […]' matches 17–18 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both birds of a pair dig the nest. Prime examples of a place for it: a termite mound, a hollow in a big branch, or a burrow dug into the bank of a river.",
+   "key_sha256": "e7e6bb462cc8d722d1b83cbbe839116c15ef6c43866baa2b6f44fec914fdd98d",
+   "note": "'both members of […]'. The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says the hollow spouts of gum-trees and the trunks of the apple-trees (Angophorae) are generally chosen for the eggs.",
+   "key_sha256": "9f84da306eda24c7abd4b62c769a8c5e434ab56a19880cfedf8f86360aa77ded",
+   "note": "'the hollow spouts of the gum- and boles of the apple-trees (Angophoræ) being generally selected as a receptacle for the eggs'. 'Boles' are trunks, and the hedge 'generally' is kept.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are glossy white and rounded, and measure 25 mm by 22 mm. Both parents sit on them, mainly the female.",
+   "key_sha256": "def6bc8c6f782121d7f6344237c7d075c27b0614ccebb21536bfeea979efbdca",
+   "note": "'glossy white, rounded […] … incubated … by both parents […])'. The line keeps all of this.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls them pinky-white, one inch and a line long and ten lines across.",
+   "key_sha256": "b6ea0d31e2e719bb01066eee4a0b88641b9b258b6560e9d8948e8d47af37f991",
+   "note": "'of a pinky-white, one inch and a line in length, and ten lines in diameter'. The 1865 Gould Handbook is named rightly.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For 4 weeks at the most, the nestlings are fed by both parents and possibly by helpers too. Once fledged, the young are fed for 7–10 days more.",
+   "key_sha256": "1790e367d7fc8fb90f921a79ebd4875a52cb366f9825ecc54fa5564d4c42d0aa",
+   "note": "\"Both parents (and […]\": the hedges \"possibly\" and \"up to\" are kept as \"possibly\" and \"at the most\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most breeding falls between September and January, within a season that runs from August to March. There are often two broods.",
+   "key_sha256": "72492bbdb61e22ed2a1c864dffeb86a6d4bbaf169aa95bcb902f56809a3c1c1a",
+   "note": "\"from August to […]\": the line keeps both \"mostly\" and \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes it sitting very upright, generally on a small dead branch, for hours together. It merely flies down to catch its prey and mostly goes back to the place it just left.",
+   "key_sha256": "a70710a67f444f80890c83d98c5c522b46a31393ce187f6d3054b25b24707729",
+   "note": "Gould 1865: \"sits very upright, generally perching on a small dead branch for hours together, merely flying down to capture its prey, and in most instances returning again to the site it has just left\". \"Mostly\" renders \"in most instances\", and the book and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The note it utters most often, in an 1865 book’s words:",
+   "key_sha256": "1c37d135e245991bd16c7614107cc83affbb9f465869fa60b338c33774049166",
+   "note": "Gould 1865: \"The note most frequently uttered is…\". The line only introduces the quotation and names the book and year rightly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its loud, piercing call often gives it away, above all while the eggs are being sat on: the bird grows noisier and noisier as an intruder nears the tree that holds them.",
+   "key_sha256": "b5b9874915a797bbeacd339ba15ff4f7445b17dded441f8849ae758381175b50",
+   "note": "Gould 1865: \"its loud piercing call, also, often betrays its presence, particularly during the season of incubation, when the bird becomes more and more clamorous as the tree in which its eggs are deposited is approached\". The line keeps \"often\" and \"particularly\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole for an 1865 book’s words. New South Wales is marked “Breeds”: the book has the bird there in summer, as in all the south of the continent, which the map cannot show apart. Tasmania, where the book says it does not live, stays plain.",
+   "key_sha256": "368ebbb0d3fce2857b41a6927f50463209571b22dd2cd493b6abfa925fb5914c",
+   "note": "\"very generally dispersed over the Australian continent\" carries the mainland fill. \"a summer resident in New South Wales and throughout the southern portion… retiring northwards after the breeding-season\" carries \"Breeds\" for New South Wales. \"It does not inhabit Tasmania\" matches Tasmania being left plain.",
+   "rests_on": [
+    "range0",
+    "nest1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Australia and New Zealand, in New Guinea and the east of Indonesia, on Norfolk Island, Lord Howe Island and the Kermadec Islands, and in a large part of Melanesia’s north and west.",
+   "key_sha256": "544b67860382b95136262dc28d4dc93a6ca80f372d7caf12d5f3faf02a4348c9",
+   "note": "\"distributed in Australia […]\": every place is the same, and \"much of\" is kept as \"a large part of\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding is over, the birds of the two-thirds of Australia that lie to the south fly north: to New Guinea, eastward as far as the eastern Solomon Islands, westward to Indonesia, where they grow uncommon to very sparse towards Sumatra. In August and September they return south to Australia.",
+   "key_sha256": "d5859497b26dca0b93a96c3330ac38dab43000135f4e1092bdd8723b646b3184",
+   "note": "\"Populations in the […]\" and \"move south again […]\": the line matches both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand, the birds known as T. sanctus vagans come down from higher ground to the coast once breeding is over. They also move out of forest to the coast and to open land.",
+   "key_sha256": "7cefaadca4f53ea55ace3ef3a91c33fab1c9bcf3bca06ca7c7f3ec3dad1fddb1",
+   "note": "\"T. sanctus vagans […]\": the line is the same, said of the same subspecies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is spread over a wide area, and its numbers are on the rise.",
+   "key_sha256": "3abacfa997f196079eba481bca52288156f4d188506fab0b8cd681c0bac87891",
+   "note": "\"has a wide […]\": the line says the same.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the banks of the Hunter, an 1865 book says, its most favourite food is the larvae of a kind of ant.",
+   "key_sha256": "049c2ec79fe83d2873b633ce53dab7e1ad86127e8a725686e5a3b9bdbdf603a4",
+   "note": "Gould 1865 p. 129: \"On the banks of the Hunter its most favourite food is the larvæ of a species of ant\". The book and year are right.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get them it digs holes in the ants’ nests, which are built round the trunks and dead branches of eucalypts and look like growths of the tree itself.",
+   "key_sha256": "b2fe96457022243c84455c54cb14ebaaee4757e24041339ab19de6d4b1d916a3",
+   "note": "\"procures by excavating holes in the nests of this insect which are constructed around the boles and dead branches of the Eucalypti, and which resemble excrescences of the tree itself\". The line only puts this in plainer words.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Polynesians are said, in later sources, to have revered this bird as one with power over the waves.",
+   "key_sha256": "a151dca8bc84d35496a5350dc2f4f11f23287a8b503bf8520f2289d96619f526",
+   "note": "\"Later sources claim […].\" The line keeps the hedge as \"are said, in later sources\".",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name goes back to 1782, when John Latham described the bird as the “Sacred King’s Fisher”.",
+   "key_sha256": "e439c1364d5a86e445baf57a3ca959e1616820614635510bba4c1b12d3a3f68b",
+   "note": "\"can be traced […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Latham claimed, citing Parkinson’s journals, that local people revered it and two other kingfishers because the birds were often found at burial grounds and marae, and that none was allowed to be caught or killed.",
+   "key_sha256": "83eb9048a4ac7c6c9983c2008a3fc35314779c1e51371ea7fe97c7fc818c868d",
+   "note": "\"all three kingfishers […]\". The two others are the Respected and Venerated Kingsfishers.",
+   "rests_on": [
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name says the same thing: sanctus is the Latin for “sacred”.",
+   "key_sha256": "a7781cf2e62f4a16719bac3e03b79ffef8a78522a5aadf66553fd46afaaab380",
+   "note": "\"The specific epithet […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kōtare is the Māori name by which it is also known in New Zealand.",
+   "key_sha256": "414835fecd7fbf7fa8fe8756da21a9ff599201de267f48638a548edb3d2d6884",
+   "note": "\"In New Zealand […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of New South Wales the Yuwaalaraay people call it bunduun.",
+   "key_sha256": "aee4ba69c5b7830ecf95f175e8c83a73de4fc4ed2fda108f26a9b4de5f34a2d5",
+   "note": "\"The Yuwaalaraay people […].\"",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Sacred Kingfisher”, spells the scientific name Todirhamphus sanctus, and gives “Kingsfisher” as the colonists’ name for it.",
+   "key_sha256": "7e55662057201d3e25a1bab57c0493de0bd7c447ffd5b5b9e2fe8fe3006ba56a",
+   "note": "Gould 1865 p. 128: \"TODIRHAMPHUS SANCTUS. Sacred Kingfisher.\" and \"Kingsfisher of the Colonists.\"",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sacred kingfisher”, the revision of 15 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q31998, as it stood on 14 November 2026: no wingspan among the statements read. Gould, 1865, vol. 1, pp. 128–130: the passages held give no measure of the bird.",
+   "key_sha256": "84c5cbd35b9b88126ecb2793dc6f947034a8a40be680cce9d0d0eadb0bbfde50",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only length, weight and egg size. Wikidata has no P2050 among the statements read, and the Gould passages measure only the eggs, not the bird."
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word. The other three are an 1865 book’s words.",
+   "key_sha256": "8dbe3a70e34b49362d20cb3f9b07576e0b45b8054dc63e25ae4eb4bb30cc9efb",
+   "note": "Wikipedia says 'particularly insects', and the beetle picture is held as a stand-in for that word. 'caterpillars', 'very small snakes' and 'crabs' are all Gould's 1865 Handbook words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "habitat1",
+    "habitat1",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “throughout the southern portion of the continent”, and the map does not draw it: a part of the continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "fe1fe532f0c531911db0740891d1165be00d3ff9d767e8a604d9e6ed0332d6a5",
+   "note": "'throughout the southern portion of the continent' marks a part of the continent by a direction, not a named area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It does not inhabit Tasmania”, and the map does not draw it: the book says the bird is missing there.",
+   "key_sha256": "a21a100271e6cc43fef25a6ae422379d854fffb47622c3355fb9342570b67b21",
+   "note": "The book says 'It does not inhabit Tasmania', so the bird is missing there and the area is rightly left undrawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “On the banks of the Hunter”, and the map does not draw it: a river, not a land; no area of the map’s set has that name.",
+   "key_sha256": "a7b2f7f9fc7aa8ec6fbc1f31c40bfa99c30391afb24682d5fa55b3801d29745a",
+   "note": "'On the banks of the Hunter': 'banks' marks the Hunter as a watercourse, not a land of the map's set.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and from two sentences of Wikipedia’s. Indonesia is filled whole, though the sentence names only its east. Lord Howe Island, the Kermadec Islands and the Solomon Islands, which the lines below name, are not drawn as places of their own.",
+   "key_sha256": "4148f9f1fdc13fd697dbc6d840129a323eb2a7780c82a795b5c0557d191fa2fc",
+   "note": "The map rests on Gould 1865 and on two Wikipedia sentences, the breeding one and the 'distributed in' one. Indonesia is filled whole for 'eastern Indonesia', and Lord Howe, the Kermadecs and the Solomons appear in none of the map's lists.",
+   "rests_on": [
+    "range0",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very generally dispersed over the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e9ced03ea7248c60dbdd8ab562553f799500ff4dc11d6aeffc12a59e8c673016",
+   "note": "'very generally dispersed over the Australian continent' says the bird is found on the continent, which carries 'Lives' for Australia (main part).",
+   "rests_on": [
+    "range0"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “a summer resident in New South Wales”. The legend’s word rests on: “retiring northwards after the breeding-season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b1229b9f3b4d791c73b8fc25125f2d6e2f34135d9dd7db9f40c3f7403ef2ff6d",
+   "note": "'a summer resident in New South Wales ... retiring northwards after the breeding-season' says it stays there through the breeding season, which carries 'Breeds'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "60a24a08e2df85d0562f8019c38d792be885451a0d4c475c0d21040ffca452ba",
+   "note": "'This species breeds […] ..., New Zealand' names New Zealand as a breeding land with no hedge of its own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Caledonia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Caledonia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "430993ba5bc43d4aaf441b89a9dada12ad2a0b2443741c7463ea08b124138981",
+   "note": "'breeds throughout ... New Zealand, New Caledonia' names New Caledonia as a breeding land with no hedge; 'locally' is said only of New Guinea.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norfolk Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “Norfolk Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4bdebe61bb44141b459bc4ab04ac23837e02aa10a265e47177407d300d06965b",
+   "note": "'The sacred kingfisher […] ... Norfolk Island' carries 'Lives' for Norfolk Island.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "701c9a066223c80af57aadfc6ca87ea3a8e3c1c7f55eeada47efbc6ca5d3824a",
+   "note": "The sentence names \"New Guinea\" without a hedge among the places the bird \"is distributed in\". The island is made up of Papua New Guinea's main part, Papua and Papua Barat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Indonesia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "53c918bc2f1588083c0e68453a340362312bf08235e456bd7af8ddd9642e072e",
+   "note": "The sentence says the bird is distributed in \"eastern Indonesia\". That is only a part of Indonesia, which the page's stated rule allows to fill the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7d2064aa85f164e23ce75c73ecb5d9b72445bdd2600c7487bd6eb4f15696a10d",
+   "note": "The sentence says only \"classed as least […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The kingfisher that seldom fishes",
+   "key_sha256": "e7a348eaa6d4212e90726edeb7f581c35cd0971a76211d48c81b39e52b1f1cfd",
+   "note": "The grounds say it eats \"fish (infrequently)\", and Gould writes \"I have never seen it plunge into the water after fish\". Both carry \"seldom fishes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "food4",
+    "food4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d24e69bfa0e62724c26c8b88ebfb9789d55b5b2412b16361030da0f34d6f8d99",
+   "note": "The title stands over length, weights and plumage taken from the grounds (\"20–23 cm\", \"28–61 g\", \"blue-green to turquoise\"). It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "52afd663503c63315e71b4869bdad56c7b4d36e16cdb2610f53388b2c1edcda7",
+   "note": "The quotation is from John Gould, Handbook to the Birds of Australia, vol. 1, 1865, so it is a book of 1865.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "20d2d56e3e82d64d2c6f79fa59b4c433dd0565d8252c6f2e7e9af83b178b71aa",
+   "note": "The title stands over Gould's account of perching and hunting and over his \"note most frequently uttered\" and \"loud piercing call\". That is behaviour and voice.",
+   "rests_on": [
+    "food1",
+    "voice1",
+    "voice1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Todiramphus sanctus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word. The other three are an 1865 book’s words.",
+   "key_sha256": "569ea45d629428929d11b32311263c3a65f8a061c28c1ca84c9f13fc9b2de795",
+   "note": "Wikipedia's sentence has \"particularly insects\", and the note says only that the beetle \"stands for\" insects, which suits a stand-in picture. \"caterpillars\", \"very small snakes\" and \"crabs\" all stand in Gould's Handbook, 1865, p. 129, and \"small snakes\" is a fair shortening of \"very small snakes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "habitat1",
+    "habitat1",
+    "food3"
+   ]
+  }
+ ]
+}

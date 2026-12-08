@@ -1,0 +1,810 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it ranks with the most highly regarded songbirds. It has many kinds of call, and many of them are complex.",
+   "key_sha256": "800bb20cc696d93d31573c152bc0faffa4219a827109837592eb4d2fa9c9b8ab",
+   "note": "Ground: \"One of Australia's […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Magpie_Sounds/p2/s1",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word tibicen in its scientific name is Latin for “flute-player” or “piper”: a nod to the bird’s tuneful call.",
+   "key_sha256": "d88307084018fdbcf35e5828a1792c01fff38847e2464fa5090881b9cbf3579d",
+   "note": "Ground: \"the Latin tibicen […]\". The line adds nothing beyond this.",
+   "rests_on": [
+    "wp:Taxonomy_and_nomenclature/p1/s1",
+    "wp:Taxonomy_and_nomenclature/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "carol",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs often carol: one bird starts a loud, musical call and a second joins in, sometimes more. It announces their territory, or defends it.",
+   "key_sha256": "72d3ebc8f740a3c1c235844dcf5e7eb535cd1ce17e4a5ceb0a86540d0a6f28cf",
+   "note": "Ground: \"Pairs of magpies […].\" The line keeps the hedges \"often\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Magpie_Sounds/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "mimic",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird species it can mimic: over […]",
+   "key_sha256": "a98a7ff5de2f2b765cff229916113058b98a7b6ab5d46ba71724cdec343d8513",
+   "note": "Ground: \"the bird can […]\". The number and the hedge \"over\" match.",
+   "rests_on": [
+    "wp:Magpie_Sounds/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "pen",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book found its notes impossible to describe.",
+   "key_sha256": "89fc52e96e5ef189838f7d8f465e9a1a8a6fab8286c17d8a7e5863f3ef9c4d03",
+   "note": "Ground: \"To describe the notes of this bird is beyond the power of my pen\", from John Gould, Handbook to the Birds of Australia, vol. 1, 1865. The kind of source and the year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 37–43 cm",
+   "key_sha256": "3a51335c28d2bc0cca5d529102390a63ed7311bc6d87504844e69808eb02470e",
+   "note": "Ground: \"The adult magpie […] ... in length\". The number, unit and span match, and leaving out \"adult\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 65–85 cm",
+   "key_sha256": "3baad5725035c5660f357390aeb521babd4d08dab9d5217739ed8f07d4bc6099",
+   "note": "Ground: \"with a 65 […]\". The line gives the wingspan correctly as the wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, grown: 220–350 g",
+   "key_sha256": "36badd9a4030a37ef303ea72dd52aaff434ebd8b955f5927513abbab0e61c65a",
+   "note": "Ground: \"The adult magpie ... weighing 220–350 g\". \"Grown\" in the line matches \"adult\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are black and white, pure and glossy. Male or female, it has a black head, wings and underparts, and white shoulders.",
+   "key_sha256": "930e0dfb7a2ef392496d9c6b91820bbd353002370564c50a4f37729dfed744a0",
+   "note": "Ground: \"The plumage is […].\" \"Male or female\" matches \"both sexes\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The back of a male’s head is pure white; on a female the white shades into grey.",
+   "key_sha256": "ce1c5a06ac3e5cb8360a243b545be373a11fe90c299c6267ce0974abf5373326",
+   "note": "Ground: \"The male has […].\" The line says the same.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers open ground with scattered trees or a forest not far off: grassland, fields, and where people live, in parks, gardens, streets and golf courses.",
+   "key_sha256": "c6328c1b6647c03b2f80d48a774eb9bdac56a151e6a21df969b37e9b4efc2ba6",
+   "note": "The line matches the ground: \"prefers open areas […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests and shelters in trees, and looks for its food mainly on the open ground.",
+   "key_sha256": "55887611646c457cc0624e3384c76ec0fcd415dae0ae02b4bf9f51cc73993488",
+   "note": "The ground says \"nest and shelter […]\", and the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much of its time is spent on the ground, where it walks on its long legs; it does not waddle or hop.",
+   "key_sha256": "f8533d1388fcc1e0e6d07d924132a1c17fe6283415bccce3963e9a32794bdbbf",
+   "note": "The ground says \"With its long legs ... walks rather than […].\"",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is invertebrates, found on or near the ground: snails, spiders, scorpions, millipedes, earthworms and many kinds of insect.",
+   "key_sha256": "d189a4eb06b718c7b576b09b4b03c446760f7390ce7cf757710bb762e561ce78",
+   "note": "\"bulk of its […]\" carries \"most\". \"at or near […]\" carries the list.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: it lives almost entirely on insects, and devours an immense number of locusts and grasshoppers.",
+   "key_sha256": "2cfbcda2218c5e6178519aab10173c6665dba7a08d2887c2a91dc653ee0733cf",
+   "note": "Gould's 1865 Handbook says \"lives almost entirely on insects ... the number of locusts and grasshoppers it devours is immense\". The line only leaves out \"generally procured on the ground\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "toad",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cane toad is poisonous, but the magpie has learnt to eat it safely: it flips the toad over and eats the underparts.",
+   "key_sha256": "31bacc64f3d143c2633b6732e5fd87ba23a79d1f746498d3c332a38ee2986e4b",
+   "note": "The ground says \"learnt to safely […].\"",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "63da352be8dcf6cad11bfcbd0e86591d8f83105ee566e7549019b438bd3fb7ce",
+   "note": "The ground says \"a clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 20 days",
+   "key_sha256": "c8ca220b5a104a68a44375b09cb34920d2a63cb34cc70c5e6c676ee248849350",
+   "note": "The ground says \"chicks hatch synchronously […]\", so the eggs are sat on about 20 days, and the hedge is kept as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bowl of sticks makes the nest, with a softer lining such as bark and grass. Only females build, generally high in a tree fork.",
+   "key_sha256": "c4af639b203bde36364cf199b84fc33a0b802b67d64e7f793a848e5073e5febe",
+   "note": "The ground says \"bowl-shaped structure […]\" and \"built exclusively by […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the nest round, deep and open, with sticks, leaves and wool outside.",
+   "key_sha256": "fe800023a6bf5a2c1a27090806f00417130e01d1ca5afe858ce6e76ae5fd29f4",
+   "note": "Gould's 1865 Handbook says \"round, deep, and open, composed outwardly of sticks, leaves, wool, &c.\". Leaving out the \"&c.\" narrows the claim and adds nothing.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its oval eggs are light blue or greenish and measure about 30 mm by 40 mm.",
+   "key_sha256": "9241188e42cd337d0c367b9cbf65aa95b5f53189edb2bd8f09cbf63befa13800",
+   "note": "The grounds say \"light blue or […]\", and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "broods",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: breeding lasts from August until January, and each pair generally rears two broods.",
+   "key_sha256": "f4f82e7053817479971bc47051c5201d27400e1205a538ca14eaa7dd7b43e02e",
+   "note": "Gould 1865 says \"commences in August and lasts until January… two broods are generally reared by each pair\", and the line keeps \"generally\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring, and now and then in autumn, some breeding magpies, a small minority, turn aggressive: they swoop at anyone who comes near their nests, and attack.",
+   "key_sha256": "9c83b26928afe6490be366ab2f5e2fa95148ac49af6bce60e67afc361b34fb7d",
+   "note": "The grounds say \"in spring (and […]\". The line drops \"almost always males\", which is a permitted omission.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "pct",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies that swoop: under 9%",
+   "key_sha256": "892d16b983f43fe44364c3f731885e85bd8cff910539aa9c02ac9d533280e4bb",
+   "note": "The grounds say the share \"has been difficult […]%\", and \"under 9%\" carries the same bound.",
+   "rests_on": [
+    "wp:Targets/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "male",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Attackers that are male: about 99%",
+   "key_sha256": "aede3f0c1adce11a7030c60ba66c5d5b234a4d1a687ba801818d65380d26a12c",
+   "note": "The grounds say \"Almost all attacking […]\", which matches \"about 99%\".",
+   "rests_on": [
+    "wp:Targets/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "d-walk",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Walkers: distance from the nest: about 50 m",
+   "key_sha256": "0b156a5f26308cb984de1a2133309d4687bb2eddc3f0f89ab6566335b72021a2",
+   "note": "The grounds say \"generally known to […]… from their nest\". The line keeps \"about\" and gives the figure to walkers.",
+   "rests_on": [
+    "wp:Targets/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "d-bike",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cyclists: distance from the nest: about 100 m",
+   "key_sha256": "73e95aee55cccc60bb8e363a3ae64ee1e3b4e3a42627bbf2b7de1e03989b625f",
+   "note": "The grounds say \"cyclists at around […]\", which matches \"about 100 m\" for cyclists.",
+   "rests_on": [
+    "wp:Targets/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "hat",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A broad-brimmed hat or an umbrella will put an attacking bird off. Bicycle helmets and beanies help little: the birds go for the neck and each side of the head.",
+   "key_sha256": "0a466796e758ff182ba0549625a35c0240f9bac483f95744fec2eaa54c2db94e",
+   "note": "The grounds say \"broad-brimmed or […]\", and the line follows this.",
+   "rests_on": [
+    "wp:Prevention/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled for an 1865 book, whose writer believed the bird confined to that colony. The other fills rest on sentences of Wikipedia’s.",
+   "key_sha256": "3927b765eb5b8398d8eb031a962932e999d8b502993c9b5e2878ecf8ce710ba3",
+   "note": "The legend fills New South Wales from Gould 1865 (\"I believe it to be confined\"), and the other three fills rest on Wikipedia's words, as the line says.",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives across most of Australia, except Cape York’s tip, two deserts (the Great Sandy and the Gibson) and Tasmania’s south-west; and in the Trans-Fly, in the south of New Guinea.",
+   "key_sha256": "eb7748462c2cde7e92f21b90b87dd506e3576ac7c95e147b32589582c0732cbf",
+   "note": "The grounds say \"Trans-Fly region […]\". The line omits the river limits, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over 1,000 were taken to New Zealand between 1864 and 1874, to control farm pests. Later they were judged to be pushing out native birds; now they are treated as a pest.",
+   "key_sha256": "69d4a309fb45513e14d7ad8d14aa12875281b21eb2cb413ff40b0c1b3e5b78b9",
+   "note": "Grounds: 'Over 1,000 ... introduced into New […]', 'introduced ... to control agricultural pests', 'subsequently deemed to […]'.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:New_Zealand/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common and widespread, and has taken well to living beside people.",
+   "key_sha256": "a45a1539c48bdcc1a4289517ab3dc2bf7bcc68b98fc533dacc3633d53efd6f23",
+   "note": "Grounds: 'Common and widespread […]'.",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: with the slightest protection it grows so tame that it perches round houses in small families of six to ten.",
+   "key_sha256": "bb68dfbc1bcb7944cfa85a45743b3ce3a1931155fd5d4aa96b5cb1b41ad5411f",
+   "note": "Gould's Handbook, 1865: 'with the slightest protection from molestation becomes so tame ... perches round them [dwellings] ... in small families of from six to ten'. The line leaves out the stock yards, which is allowed.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it is a protected native bird, so killing or harming one is against the law.",
+   "key_sha256": "4692e49e6d99c151c25df2595fb0e47afae5571089cf63223ff847014645bbe6",
+   "note": "Grounds: 'a protected native […]'.",
+   "rests_on": [
+    "wp:Prevention/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it generally lives: about 25 years",
+   "key_sha256": "6f52a5d7b4c981c8d9b16e51a01b85d56d7bd3fc35f02f93c71db04733053046",
+   "note": "Grounds: 'generally live to […]'. The line keeps both 'generally' and 'about'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oldest ages on record: up to 30 years",
+   "key_sha256": "7e78cff6b6ead49d99fb3ac9c6bc7b2ebb743b094c9cff9c9b8f632bdd37075d",
+   "note": "Grounds: 'ages of up […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A magpie knows people apart: research has shown it can tell at least 100 of them from one another.",
+   "key_sha256": "6f285868659baa7dde12b48079c3aae07c182c78f20a3947ea0e1c69691fcf9f",
+   "note": "Grounds: 'Research has shown […]'.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may swoop less readily at a person it has befriended.",
+   "key_sha256": "3dfb23abb437a8c68e44d40beb65fe54e15c1a34db249b85878bcaa676322417",
+   "note": "Grounds: 'may be less […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a 2022 study, researchers put tracking devices on magpies in a specially made harness. The birds helped one another to get them off.",
+   "key_sha256": "55b1658fde0f118aede01a277e862382bce4918abc673536234acf3d4dbfa59f",
+   "note": "Grounds: 'A 2022 study ... magpies assisted one another […]'.",
+   "rests_on": [
+    "wp:Behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Magpies that live close to people have been noted copying human speech.",
+   "key_sha256": "25e844f6d6a6ba4e1b5b298c937643aab9d5a4ec9627047a4234e521843b9515",
+   "note": "Grounds: 'noted to mimic […]'.",
+   "rests_on": [
+    "wp:Magpie_Sounds/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They have also been known to copy other sounds around them, such as the noise of emergency vehicles in the bushfire season of 2019-20.",
+   "key_sha256": "435dad5d1a959a53452dc8bc45ecf6025ba082f0068d2b5effacf1e1fbb732b4",
+   "note": "The ground says it 'has been known […]'. The line matches this.",
+   "rests_on": [
+    "wp:Magpie_Sounds/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It got its name because its colours are like those of the Eurasian magpie. The two birds are not close relatives.",
+   "key_sha256": "fccaf008354493515417875a477af10e77e723708add040879d049c1cf9e348a",
+   "note": "The grounds say it 'was named for […]' and 'is not closely […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_nomenclature/p4/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Piping Crow-Shrike”, and gives “Ca-ruck” as the name among the Aborigines of New South Wales.",
+   "key_sha256": "de04d2b07b590004da42158731fa5a49d10818b951c62b8b3c743b4963ccee03",
+   "note": "Gould's 1865 Handbook heads Sp. 92 'Piping Crow-Shrike' and gives 'Ca-ruck, Aborigines of New South Wales'. The book is of the right kind and year.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s range for an adult, and the weight Wikidata marks as a birth weight.",
+   "key_sha256": "ff4d9250a0d173fe04c236dc3203355ff063908542475f3ee1ee40c5ffdd9e28",
+   "note": "Wikipedia gives 'The adult magpie ... weighing 220–350 g'. Wikidata gives 'mass: 16.2 gram' with the role 'birth weight'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is an 1865 book’s word. “Ants” and “caterpillars” are Wikipedia’s words.",
+   "key_sha256": "d5de7604b3c21a8740190bbb7c276bbca627fd0e652173668166d89ed752c84f",
+   "note": "'insects' is Gould's 1865 word ('lives almost entirely on insects'), and the picture is a beetle. 'ants' and 'caterpillars' stand in Wikipedia's food sentence.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "At about these distances it is generally known to attack.",
+   "key_sha256": "091cb13863e3311c0383d1a4070cde9aa313ec8807ff99e48987d09e68e9865c",
+   "note": "The ground says 'generally known to […]'. The line keeps both 'generally' and 'about'.",
+   "rests_on": [
+    "wp:Targets/p1/s2",
+    "wp:Targets/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1865; Australia and the two main islands of New Zealand, each whole, for sentences of Wikipedia’s, though they say “most of Australia” and “eastern South Island”. Southern New Guinea, named below, is not drawn.",
+   "key_sha256": "45fb811c82e6709a77df22bcc7ddfe010d1b9e148505d9c47d5bec9d19cc9f01",
+   "note": "The map lists New South Wales, Australia, North Island and South Island under Lives, and its picture stops at 8° S. The sentences do say 'most of Australia', 'eastern South Island' and 'the Trans-Fly […]'.",
+   "rests_on": [
+    "name3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:New_Zealand/p1/s2",
+    "wp:New_Zealand/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p4/s1",
+    "wp:New_Zealand/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “universally diffused over the colony of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "edd013c41cbc146dc42d76b11badc8f196bf5d50d65d6d2205326e220c308d01",
+   "note": "Gould writes 'universally diffused over the colony of New South Wales', which names the area and says the bird is found there. 'Lives' fits these words.",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “most of Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5a943963dd45f9e2f41a5781d630295745702181d238942abd0cf7dbb16145ea",
+   "note": "The sentence says 'found ... across most of Australia'. Under the cited clause, a part fills the land whole, and 'Lives' fits 'found'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “the North”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a4799550370e73eb5e0181be2753aeec644cfaf19ddbf2dafcb24808d66b248",
+   "note": "'White-backed forms […]' uses 'the North' elliptically for North Island, as the context of Hawke's Bay shows. The sentence names it, without a hedge, as a place where the bird lives.",
+   "rests_on": [
+    "wp:New_Zealand/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern South Island”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e4dc805793da88373edb13b6a08b9bdd271cb400a7cc6ca848692c72095679a7",
+   "note": "\"White-backed forms […]\" says the bird lives there. Eastern South Island is only part of the land, and the rule's named clause lets a part fill it whole.",
+   "rests_on": [
+    "wp:New_Zealand/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flute-player",
+   "key_sha256": "26ffb04573ad3f4caf438787c4384dfa190d59c7cbdcbe294453f4527aa1f258",
+   "note": "The grounds say the Latin tibicen means \"flute-player\" or […]\". The part below is about its calls, so the title claims nothing more than that.",
+   "rests_on": [
+    "wp:Magpie_Sounds/p2/s1",
+    "wp:lead/p3/s1",
+    "wp:Taxonomy_and_nomenclature/p1/s1",
+    "wp:Taxonomy_and_nomenclature/p1/s2",
+    "wp:Magpie_Sounds/p3/s3",
+    "wp:Magpie_Sounds/p2/s2",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "acd6a4fd1202ae6c1e334bdbf414c1f815aadfc99b221498b8ab838a8bc34f26",
+   "note": "Wikidata gives mass 16.2 gram with the role \"birth weight\", so \"At birth, by Wikidata\" matches what stands under it.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4c8f0dff256d2ac493497f1b714d48884fb6b832879c1d453810d7028d41aee8",
+   "note": "Under the title stand length, wingspan, weight, birth weight and plumage (\"pure glossy black […]\"), all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "309eb7a055bbaad9e0fb169df02fac1fc1df813089cb591f73c9f2673de4f37d",
+   "note": "The quoted words \"either three or four in number\" come from Gould's Handbook to the Birds of Australia, vol. 1, 1865, which is a book of 1865.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been hard to estimate.",
+   "key_sha256": "d4d4b28ca82afbf0eb75e8762a6c51b776bba8dc3adbbca863e44572a267ca82",
+   "note": "The sentence says the share of magpies that […]\", which the line keeps.",
+   "rests_on": [
+    "wp:Targets/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "7e45fe9a844e859bec31d3bffbf70bc1dd52af3ac28959c50f2782bac1c933cb",
+   "note": "Under the title stand the IUCN status (least concern), notes on its commonness and legal protection, and \"generally live to […]… up to 30 years\". These cover both conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p3/s4",
+    "habits1",
+    "wp:Prevention/p1/s1",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gymnorhina tibicen",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "634",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fdbcfc1df098119b50d20e08bcda76b108b3055b13e50e464c7d8a98bc039e91",
+   "note": "The title stands over the adult length (37–43 cm), wingspan (65–85 cm), weight (220–350 g) and the plumage lines, so 'Size and look' covers them. It claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p2/s3"
+   ]
+  }
+ ]
+}

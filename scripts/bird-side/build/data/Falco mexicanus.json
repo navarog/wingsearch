@@ -1,0 +1,878 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco mexicanus",
+ "common": "Prairie Falcon",
+ "card": {
+  "id": 590,
+  "common": "Prairie Falcon",
+  "set": "promoUS",
+  "points": 4.0,
+  "wingspan_cm": 107,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The prairie falcon is an opportunistic, desert-dwelling hunter that takes mammals and birds alike.",
+  "power": "Tuck 1 [card] from the tray with wingspan less than 65cm behind this bird, or cache 1 [rodent] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 147,
+   "page": "667",
+   "lines": [
+    [
+     147,
+     44
+    ],
+    [
+     147,
+     45
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 147,
+     "page": "667",
+     "text_layer": "F. (H.) mexica'nus. (Liit. vie.vicanus, 'Slcxk-a.n. Figs. 456, 459.) American Laxxeu Falcon. Prairie Falcon.",
+     "text": "F. (H.) mexica'nus. (Lat. mexicanus, Mexican. Figs. 456, 459.) American Lanner Falcon. Prairie Falcon.",
+     "differences": [
+      {
+       "text_layer": "(Liit. vie.vicanus, 'Slcxk-a.n.",
+       "scan": "(Lat. mexicanus, Mexican."
+      },
+      {
+       "text_layer": "Laxxeu",
+       "scan": "Lanner"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "F. (H.) mexicanus, “American Lanner Falcon” or “Prairie Falcon”: the card's name is the second of the two",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “mexica” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "mexica'nus",
+        "picture_has": "mexica′nus",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is in the words and at the right place (after the a), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. This is a matter of the form of the mark only (akin to the class quotes). All letters, figures and punctuation agree. The common names are printed in capitals and small capitals (AMERICAN LANNER FALCON. PRAIRIE FALCON.), taken as type style; Falcon is divided FAL-CON at the line end.",
+      "words": "F. (H.) mexica'nus. (Lat. mexicanus, Mexican. Figs. 456, 459.) American Lanner Falcon. Prairie Falcon.",
+      "then": "kept: the mark after “mexica” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "like",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 147,
+   "page": "667",
+   "lines": [
+    [
+     147,
+     45
+    ],
+    [
+     147,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 147,
+     "page": "667",
+     "text_layer": "A medium-sized species, distinguished from any Gyrfalcon by smaller size, different feathering of tarsus, etc.; from the Hnck Hawk by mnch lighter c<dor, which is dull brownisii above instead of dark slate, etc.",
+     "text": "A medium-sized species, distinguished from any Gyrfalcon by smaller size, different feathering of tarsus, etc.; from the Duck Hawk by much lighter color, which is dull brownish above instead of dark slate, etc.",
+     "differences": [
+      {
+       "text_layer": "Hnck",
+       "scan": "Duck"
+      },
+      {
+       "text_layer": "mnch",
+       "scan": "much"
+      },
+      {
+       "text_layer": "c<dor",
+       "scan": "color"
+      },
+      {
+       "text_layer": "brownisii",
+       "scan": "brownish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 147,
+   "page": "667",
+   "lines": [
+    [
+     147,
+     47
+    ],
+    [
+     147,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 147,
+     "page": "667",
+     "text_layer": "Adult ^ 9- I'i>pi'i' parts l)rownish drab, each feather with a paler border of brown, grayish, or whitish; top of head more uniform, occiput and nape showing more whitish.",
+     "text": "Adult ♂ ♀: Upper parts brownish drab, each feather with a paler border of brown, grayish, or whitish; top of head more uniform, occiput and nape showing more whitish.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9- I'i>pi'i' parts l)rownish",
+       "scan": "Adult ♂ ♀: Upper parts brownish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "below",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 147,
+   "page": "667",
+   "lines": [
+    [
+     147,
+     47
+    ],
+    [
+     148,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 147,
+     "page": "667",
+     "text_layer": "Adult ^ 9-",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9-",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 147,
+     "page": "667",
+     "text_layer": "Under parts white, everywiiere excepting tui throat marked with firm spots of dark brown, most linear on breast, then more broadly oval on belly, enlarg-",
+     "text": "Under parts white, everywhere excepting on throat marked with firm spots of dark brown, most linear on breast, then more broadly oval on belly, enlarg",
+     "differences": [
+      {
+       "text_layer": "everywiiere excepting tui throat",
+       "scan": "everywhere excepting on throat"
+      },
+      {
+       "text_layer": "enlarg-",
+       "scan": "enlarg"
+      }
+     ]
+    },
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "ing and tending to merge into bars on tlanks, very sparse or obsolete on crissuni, in maxillary region forming a broad firm moustache;",
+     "text": "ing and tending to merge into bars on flanks, very sparse or obsolete on crissum, in maxillary region forming a broad firm moustache;",
+     "differences": [
+      {
+       "text_layer": "tlanks",
+       "scan": "flanks"
+      },
+      {
+       "text_layer": "crissuni",
+       "scan": "crissum"
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n146/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     27
+    ],
+    [
+     148,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "Young birds have more fulvous in the dark ground of the upper parts; are more heavily spotted below, and the white is there tinged with buff or ochrey; feet plumbeous.",
+     "text": "Young birds have more fulvous in the dark ground of the upper parts; are more heavily spotted below, and the white is there tinged with buff or ochrey; feet plumbeous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     32
+    ],
+    [
+     148,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "Size very variable: $ about 18.00",
+     "text": "Size very variable: ♂ about 18.00",
+     "differences": [
+      {
+       "text_layer": "$ about",
+       "scan": "♂ about"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "label": "Size, male",
+   "value": "18.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     32
+    ],
+    [
+     148,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "Size very variable: $ about 18.00; extent 40.00",
+     "text": "Size very variable: ♂ about 18.00; extent 40.00",
+     "differences": [
+      {
+       "text_layer": "$ about",
+       "scan": "♂ about"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "40.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "101.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     38
+    ],
+    [
+     148,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "9 larger: wing 13.00-14.00; tail 8.00-9.00",
+     "text": "♀ larger: wing 13.00–14.00; tail 8.00–9.00",
+     "differences": [
+      {
+       "text_layer": "9 larger",
+       "scan": "♀ larger"
+      },
+      {
+       "text_layer": "13.00-14.00",
+       "scan": "13.00–14.00"
+      },
+      {
+       "text_layer": "8.00-9.00",
+       "scan": "8.00–9.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     39
+    ],
+    [
+     148,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "A noble species, representing the Old World Lanner and Jugger, abundant in western U. S., especially on the Plains; E. occasionally to Illinois; S. into Mexico.",
+     "text": "A noble species, representing the Old World Lanner and Jugger, abundant in western U. S., especially on the Plains; E. occasionally to Illinois; S. into Mexico.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     41
+    ],
+    [
+     148,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "I have traced it from Montana at lat. 49° to Arizona and 8. California, and found it very numerous in Wyoming, where it is the characteristic species of its genus.",
+     "text": "I have traced it from Montana at lat. 49° to Arizona and S. California, and found it very numerous in Wyoming, where it is the characteristic species of its genus.",
+     "differences": [
+      {
+       "text_layer": "8. California",
+       "scan": "S. California"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cliffs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     43
+    ],
+    [
+     148,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "In the region first named it was nesting on cliffs, and such is its wont everywhere, in the woodless regions it inhabits, where the faces of cut banks of streams, generally precipitous and often of great height, are the ordinary resorts for nidification for Eagles, Ferruginous and Swainson's Buzzards, and various other Birds of Prey; in forested country, however, the Lanner will sometimes take to a tree.",
+     "text": "In the region first named it was nesting on cliffs, and such is its wont everywhere, in the woodless regions it inhabits, where the faces of cut banks of streams, generally precipitous and often of great height, are the ordinary resorts for nidification for Eagles, Ferruginous and Swainson’s Buzzards, and various other Birds of Prey; in forested country, however, the Lanner will sometimes take to a tree.",
+     "differences": [
+      {
+       "text_layer": "Swainson's",
+       "scan": "Swainson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "season",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     47
+    ],
+    [
+     148,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "The breeding season is mostly April and May, but extends from March to June.",
+     "text": "The breeding season is mostly April and May, but extends from March to June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     48
+    ],
+    [
+     148,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "Eggs 3-5",
+     "text": "Eggs 3–5",
+     "differences": [
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egglook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     48
+    ],
+    [
+     148,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "Eggs 3-5, from 2.05 to 2.25 X 1-55 to 1.65, white or creamy-whitish, irregularly but usually thickly clouded, mottled, and blotched with reddish-brown; often with a purplish shade; thus indistinguishable from those of related species.",
+     "text": "Eggs 3–5, from 2.05 to 2.25 × 1.55 to 1.65, white or creamy-whitish, irregularly but usually thickly clouded, mottled, and blotched with reddish-brown; often with a purplish shade; thus indistinguishable from those of related species.",
+     "differences": [
+      {
+       "text_layer": "2.25 X 1-55",
+       "scan": "2.25 × 1.55"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap459",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 148,
+   "page": "668",
+   "lines": [
+    [
+     148,
+     52
+    ],
+    [
+     148,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 148,
+     "page": "668",
+     "text_layer": "Fig. 450. —Lanner Falcon, ', nat. .sizi-; not distingiiislialile in the cut from the Prairie Falcon. (From Brehm.)",
+     "text": "Fig. 459. — Lanner Falcon, ⅓ nat. size; not distinguishable in the cut from the Prairie Falcon. (From Brehm.)",
+     "differences": [
+      {
+       "text_layer": "Fig. 450. —Lanner Falcon, ', nat. .sizi-;",
+       "scan": "Fig. 459. — Lanner Falcon, ⅓ nat. size;"
+      },
+      {
+       "text_layer": "distingiiislialile",
+       "scan": "distinguishable"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n147/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the second page of the account; the species heading names the figure (“Figs. 456, 459.”)",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "like",
+     "look",
+     "below",
+     "young",
+     "lenm",
+     "extm",
+     "female",
+     "range",
+     "range2",
+     "cliffs",
+     "season",
+     "eggs",
+     "egglook",
+     "cap459"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 148,
+   "parts": [
+    [
+     "Primaries ashy-brown, with",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the markings of the quills, feather by feather; the look is kept in `look` and `below`"
+  },
+  {
+   "item": "size1",
+   "leaf": 148,
+   "parts": [
+    [
+     "Bill mostly dark",
+     "feet yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the colours of bill and feet"
+  },
+  {
+   "item": "size3",
+   "leaf": 148,
+   "parts": [
+    [
+     "Size very variable:",
+     "into Mexico."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as one passage: seven measures and the range together; the male's length and extent are kept as numbers of their own, the female's measures as `female`, the range as `range`"
+  },
+  {
+   "item": "range1",
+   "leaf": 148,
+   "parts": [
+    [
+     "California, and found",
+     "its genus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as it stood: it began in the middle of a sentence; the sentence is kept whole as `range2`"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 148,
+   "parts": [
+    [
+     "Fig. 450. —Lanner",
+     "Prairie Falcon."
+    ]
+   ],
+   "why": "proposed by the chooser as a passage and not kept as one: it is the caption of the figure, kept whole (with “(From Brehm.)”) as the caption `cap459`"
+  }
+ ],
+ "uses": [
+  "like",
+  "look",
+  "below",
+  "young",
+  "lenm",
+  "extm",
+  "female",
+  "range",
+  "range2",
+  "cliffs",
+  "season",
+  "eggs",
+  "egglook",
+  "cap459"
+ ]
+}

@@ -1,0 +1,954 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Geopelia striata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People know this dove by its call: a cooing that is soft and pleasant, in staccato notes.",
+   "key_sha256": "137ccfc44a52f4f5ca9ebe6c7e9688b5b34464f7db68c4fde678c590d66f0e2d",
+   "note": "Grounds: 'known for its […]' and 'a series of […]'. The line says nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Indonesia and Thailand the dove is a popular pet, thanks to its calls. Cooing contests are held there to pick out the bird whose voice is best.",
+   "key_sha256": "574dce2efc01b0446b035e20f835a1161b2debe86c682e3befd4e6de0859831c",
+   "note": "Grounds: 'In Thailand and […].' The line matches.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Philippines it is known as kurokutok and also batobatong katigbe (“pebbled katigbe”). The article calls these names onomatopoeic to its calls: they imitate the sound.",
+   "key_sha256": "5d66e9305c8e0bacc4566876fcbf6b0650682264b75569d20de29e64d5ffaf9c",
+   "note": "Grounds: 'known as batobatong […].' Both names and the gloss match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his courtship display a male bows and coos, and lifts and spreads his tail as he does so.",
+   "key_sha256": "c36a0a221d4ea227af457239f7150a6e1709917b79df1f9eb1c6421614066366",
+   "note": "Grounds: 'males perform a […].' The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 20–23 cm",
+   "key_sha256": "9d9de91ced8005385a4f387809ae9d487422ac627a2467b7254d985d8f95c563",
+   "note": "Grounds: '20–23 centimetres […]'. The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 24–26 cm",
+   "key_sha256": "995a9c5c3152c73d47b0fd7d01be099fdd5901123fecd41dd4fe4d362f8bca65",
+   "note": "Grounds: 'a wingspan of […]'. The figure is the wingspan, as the page's name says.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small, slender bird, and its tail is long and narrow. Above it is brownish-grey, barred in black and white.",
+   "key_sha256": "ed5bbf9136a9af273a9d19ddfd25b59cd94e5095fa5b7f114dfd8b7b4f8bc8ea",
+   "note": "Grounds: 'small and slender […]' and 'upperparts are brownish […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its underside is pinkish; neck, breast and belly carry black bars at the sides. Blue-grey is the colour of the face, and the bare skin round its eyes is blue. The tail feathers end in white tips.",
+   "key_sha256": "e3f6d36f3605cf7349b0a0822191e5b317447fc9344f5cdff739d28d27be5566",
+   "note": "Grounds: 'underparts are pinkish […]' and 'white tips to […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds describes the grown male: the front half of the head pearl-gray, the hind crown and the nape dull reddish brown, the neck decorated with sharply cut black and white bars, the middle of the breast vinaceous-pink (a wine-coloured pink).",
+   "key_sha256": "689c22b91835a778af0c9c91f4f1a423a4eb926c6c3afa3afb9d65e791b10887",
+   "note": "Grounds: McGregor, A Manual of Philippine Birds, 1909, which gives 'Anterior half of head ... pearl-gray', 'hind crown and nape uniform dull reddish brown', 'sharply cut black and white bars' and 'middle of breast vinaceous-pink'. The gloss 'wine-coloured pink' is only a plainer word.",
+   "rests_on": [
+    "head",
+    "bars",
+    "breast"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s iris is pale blue, his bill and the bare skin about his eyes blue, his legs and feet dull red. The female, the book says, is like the male.",
+   "key_sha256": "ec76ca8e1559086e9526f2c44b8771790d3a53eb479788bdda11f7a956b16192",
+   "note": "Grounds: 'Iris pale blue; bill and bare skin about eyes blue; legs and feet dull red' and, for the female, 'Like the male'. Leaving out the hedged note on the occiput is an omission, not a fault.",
+   "rests_on": [
+    "eye",
+    "female"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parks and gardens are places where people commonly see it. Its home is lowland country: scrub, farmland and open land.",
+   "key_sha256": "3d42146aa96e31212d6a29fdeb44b262a11b00e3992addc6439432b5a86af364",
+   "note": "Grounds: 'inhabits scrub, farmland […]'. The line keeps 'commonly' and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds says it is often found feeding in rice-fields once the grain has been harvested.",
+   "key_sha256": "13fb8d98c2d6167ef00ffe7343b4c20466ccbeb2320b41cf1a47fdd668b284da",
+   "note": "The ground is McGregor's 'A Manual of Philippine Birds, 1909', which says 'often found feeding in rice-fields after the grain has been harvested'. The source kind, the year and the hedge 'often' all match.",
+   "rests_on": [
+    "rice"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats the small seeds of grasses and weeds.",
+   "key_sha256": "958cece533d95c581dd1574c2eb56900d6d12cdf8e6ebf2970772d0f19a92e72",
+   "note": "Grounds: 'feeds on small […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and other small animals without backbones are on its menu as well.",
+   "key_sha256": "13df0b59f742ceaed3c67abe75229c9a676f1bbecbf7c4a0b086251e659bb96d",
+   "note": "Grounds: 'will also eat […]'. 'Small animals without backbones' is a plain rendering of invertebrates.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For finding food it prefers roads, short grass or bare ground.",
+   "key_sha256": "8078e79bae1d3c8f95c0109046e9a6bfd285594487f4bdc602790d74c0718ed6",
+   "note": "Grounds: 'prefer to forage […]'. The line keeps the same three places and the preference.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "bc18c5793e28980ee73f8ad21e96392e30eac965b51e74aa60d28afedc0e9840",
+   "note": "Grounds: 'One or two […]', which matches the figure 1–2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–18 days",
+   "key_sha256": "b41dbb3d2a767d7ae7f96a7cc457db9530a1121383aa8e316dc48d1ea3f59481",
+   "note": "Grounds: 'incubated by both […]'. The span and unit match, and 'sat on' means incubated.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leaves and blades of grass, laid into a simple platform, make the nest.",
+   "key_sha256": "0716a934af17fff333cb16a279379e3e4ccf02a5de74f7d6a85dbab7444643c3",
+   "note": "Grounds: 'The nest is […]'. The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bush or a tree holds it; now and then the ground does, or a window ledge.",
+   "key_sha256": "c5d69666d3b3dfa63268dce0bf7f7ddbfdffd0a33ab3e5d060f14222a4fd6e40",
+   "note": "Grounds: 'built in a […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the white eggs. Breeding goes on from September to June where the bird is native.",
+   "key_sha256": "0bb55ead2199434f31a2c007ca0ab70439efa3a3ade5df7eba1d54e803f6c44b",
+   "note": "Grounds: 'white eggs... incubated by both parents' and 'In its native […]'. The months and the native-range limit are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes the young no more than two weeks to leave the nest. Once three weeks have passed they can fly well.",
+   "key_sha256": "a06e9dafb0d4e8abced6112ff94e85acf36b0fc25005d022ba2582438028c917",
+   "note": "\"Leave the nest […]\" is rendered faithfully as \"no more than two weeks\" and \"once three weeks have passed\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds calls the nest a frail mass of twigs with scarcely any hollow. It is placed on the branch of a bush, in a small tree or, according to Whitehead, among hanging creepers.",
+   "key_sha256": "0a7a8309d50f99c6566e7f94d55d6262851fd998d7b3df47cc6f4293a1e36e92",
+   "note": "The 1909 McGregor manual says \"frail mass of twigs with scarcely any hollow\" and \"on the branch of a bush, in a small tree, or according to Whitehead, among hanging creepers\"; the line gives the same, with the right source and year.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1909 book: the two oval eggs are pure white, and a nest with fresh eggs was found near Mariveles, Bataan, on February 27, 1902.",
+   "key_sha256": "576117345875acee1af194d7ce200851452fdd376323788603dd1ab045e85eb1",
+   "note": "\"The two oval eggs are pure white\" and \"Near Mariveles, Bataan, a nest with fresh eggs was found February 27, 1902\" match the 1909 book.",
+   "rests_on": [
+    "eggs",
+    "found"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When she has picked a place for the nest, the female settles there and makes guttural sounds; these are to draw in males to help with the building.",
+   "key_sha256": "67dc0840c53c31748c8b86f206626244b818b7c374f533e8ee4027ace1802c1d",
+   "note": "\"Upon selection of […]\" is restated without additions.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It searches for food by itself or as one of a pair. Other doves do not, the article says.",
+   "key_sha256": "9861562dda10e178a0c37c7d509adce334df64edf128616a17eeae1ee6d027fe",
+   "note": "\"Unlike other doves […]\" carries both the foraging and the contrast with other doves.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground its colours hide it well.",
+   "key_sha256": "95ed146128f9e1214e483d4442deb87d25cf5d58dc4f054487ac70e6a6aa84ef",
+   "note": "\"Their colouration camouflages […]\" is plainly restated.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thailand is filled whole for the book’s “Siam”. No other land is filled for the book: “About this map” lists the places it names that are not drawn, Luzon among them. Malaysia, Singapore and Indonesia are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "d560a8a767bca53c4126fc0076e90f9d70bd5ad3a73b0e68abfcd3c5e89ce7af",
+   "note": "The legend and map grounds show Thailand alone filled for the book's \"Siam\" (the same land, the book perhaps meaning only part, which is no fault). Luzon and the other book names are listed as not drawn, and Malaysia, Singapore and Indonesia are filled for Wikipedia's words.",
+   "rests_on": [
+    "range",
+    "common"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its native home reaches from Java and Sumatra, two Indonesian islands, to Singapore, Peninsular Malaysia, Tenasserim and southern Thailand.",
+   "key_sha256": "873b6bc223fe96c6add68250cbea17ad6f02060cbc096551273ba1674609e5f0",
+   "note": "\"extends from Southern […]\" is only reversed in order; \"southern\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Philippine islands, Sumbawa, Lombok, Bali and Borneo may be native ground for it as well.",
+   "key_sha256": "dadf8f3c386d009a94fae61863d9fbe32ab20d2007317985413fe999b7abd7f9",
+   "note": "\"It may also […]\" keeps the hedge \"may\" and the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is popular as a captive bird. Birds that got away, or that people set free on purpose, have started many populations outside the native range.",
+   "key_sha256": "00d61ab358704f4bc1288c5b828519775ac188a8b7ff3732567d483bc4ba405d",
+   "note": "\"popular in captivity […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it can be found in Sulawesi, Borneo, Laos and central Thailand, and in Saint Helena, Réunion, Mauritius, the Chagos Archipelago, the Seychelles, New Caledonia, Tahiti and Hawaii.",
+   "key_sha256": "be249985b13de618ea10f8025607b904980da2d4d6fbeae82b80bf5944a780e1",
+   "note": "The ground says \"It can now […] … Tahiti … New Caledonia, the […] … Mauritius … Réunion, and Saint Helena\". The line gives the same places and only leaves out the introduction dates.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds calls it one of the commonest species in Luzon, and says it occurs but rarely in the other islands of the Archipelago.",
+   "key_sha256": "049501064af4065defd41ea9f150f1ff56e3d4bfb6e71e3a8a3a122f104a25b4",
+   "note": "McGregor 1909 says \"while one of the commonest species in Luzon, occurs but rarely in other islands of the Archipelago\". The line keeps the source kind, the year and the hedge.",
+   "rests_on": [
+    "common"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of Indonesia it has become rare, because birds are trapped there for the cage-bird trade.",
+   "key_sha256": "fc810bded632baf1e42a66d5541f5ee11a0163d97acb54467a3acefc501b1676",
+   "note": "The ground says \"Trapping for the […]\". The line keeps \"in parts of\" and the reason.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet the dove is common in most parts of the lands it lives in.",
+   "key_sha256": "20e4f7d1393550dde4bef250d1a0cf3d13398e6a9d8b4fed16d31f897dcb2c70",
+   "note": "The ground says \"in most parts […]\". The line keeps \"most parts\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some places have it among their most plentiful birds; the Seychelles and Hawaii are two that the article names.",
+   "key_sha256": "1898c0b9087427e3fa2a8ae12d64d901dca52f1a9a32092253e19dbefd63325e",
+   "note": "The ground says \"among the most […]\". The line keeps \"some places\" and names the same two examples.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds says the dove was then brought into the Manila markets from neighbouring towns.",
+   "key_sha256": "d11bc8627659ccc4d9f5962fe8ec99fc50ed6d5b71d321558007c738f57f98dc",
+   "note": "McGregor 1909 says it \"is brought into the Manila markets from neighboring towns\". The line's \"then\" only sets this at the book's time.",
+   "rests_on": [
+    "rice"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it looks for food it scurries about, moving like a rodent.",
+   "key_sha256": "a31fc91840a5517d948d0104bd222fcdb93a2ba7530478993bf1eb759c390e65",
+   "note": "The ground says that while foraging it goes \"scurrying about with […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1743 George Edwards, an English naturalist, put a picture of this dove in a book. He drew it near London, in Parsons Green, from a live bird at Admiral Charles Wager’s home.",
+   "key_sha256": "848f78c3e3b8cde6032597630c54a84f4a51228c48b5f2c33b3dec14ba306041",
+   "note": "The grounds say \"In 1743 the […]\". They also say \"His drawing was […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As he heard it, the bird came from the East Indies.",
+   "key_sha256": "983a4373425666c0ee253d79ab8d0eb18b3dfdf6165e0405e1b4d648ca56b09d",
+   "note": "The ground says \"Edwards was told […].\" The line matches this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 manual of Philippine birds says this dove’s genus contains the smallest Philippine doves. The manual has this one species in the genus.",
+   "key_sha256": "4539bdeb6b79d44204831dd5690f45e3034ce6ee36906fe77e704637905afebd",
+   "note": "McGregor 1909 says \"This genus contains the smallest Philippine doves\". The ground notes that the genus Geopelia has this one species in the manual.",
+   "rests_on": [
+    "small"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, gave it the name Columba striata in 1766. He set it in the genus Columba, together with all other pigeons.",
+   "key_sha256": "a77a0cd4bf9a8545e4cd1c5522c56cf99fbb1e05c562eaf827401d48902c3874",
+   "note": "The grounds say that in 1766 the […]' and 'coined the binomial […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, striatus means “striated”; that is where striata comes from.",
+   "key_sha256": "06be50a7043f0e4f296a2f5b9fd15923d59bec930a505c06cae0f6f5a0b69451",
+   "note": "The grounds say 'The specific name […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in the genus Geopelia, which William Swainson, an English naturalist, introduced in 1837.",
+   "key_sha256": "f41a7c0f0f3f48e320791941a84781e0a549202436e82f3074c7314c22e8133e",
+   "note": "The grounds say it is 'now placed […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8",
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds heads its account “Barred Ground Dove”. Wikipedia’s article gives that name too, and “barred dove”.",
+   "key_sha256": "62128e8e2faedd41fd87a85179884526cbc38fff6b89c8732f3cd3395d77e035",
+   "note": "McGregor's 1909 'A Manual of Philippine Birds' heads the account 'BARRED GROUND DOVE'. Wikipedia says 'also known as […]'.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name is perkutut in Indonesia and merbuk in Malaysia.",
+   "key_sha256": "f39cffacf8ff681a721663af9396b637a96f1b499491509e9550dbd24986014e",
+   "note": "The grounds say 'In Indonesia this […]' and 'In Malaysia this […]'.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length of the 1909 book’s male lies inside the span that Wikipedia gives.",
+   "key_sha256": "5e224baeb8502fd8c56b856aa0f1da179fd2ec0553b162b6bc214d2ec4034051",
+   "note": "The book gives the adult male 'Length, 216 to 229' mm, which is 21.6–22.9 cm. That lies within Wikipedia's '20–23 centimetres […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "len",
+    "wing"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "24cf738cfdf8bdcf423bd4b63513ccbb1773b6b010b2efc0b497a03dd991942d",
+   "note": "The picture under 'insects' is a scarab beetle, judged a 'stand-in' for the word, so the note fairly says a beetle stands for insects.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Southern Tenasserim, Malay Peninsula, Greater and Lesser Sunda Islands, Celebes, Amboina”, and the map does not draw it: five places named one after the other; no area of the map’s set has the name of any of them.",
+   "key_sha256": "4daa1cdd14adf9e9b6048c3b75c43f64fc0f8ac27a92445ff532137da90bc8e5",
+   "note": "The page's words list five places: Southern Tenasserim, Malay Peninsula, Greater and Lesser Sunda Islands, Celebes, Amboina. None is the name of a country-level area such as the map's filled ones (Thailand, Malaysia, Singapore, Indonesia). The full set of area names is not given in the grounds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Luzon”, and the map does not draw it: an island; no area of the map’s set has that name.",
+   "key_sha256": "67da3e35929df5f8e08349a876ecd68bd17ebedd99f879b5e797f569edea0aef",
+   "note": "The book says the bird is 'one of the commonest species in Luzon'. Luzon is an island and is listed on the map as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "common"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thailand is filled from a 1909 book, which says “Siam”; Malaysia, Singapore and Indonesia for one sentence of Wikipedia’s on the native range. Each is filled whole, though that sentence names only Peninsular Malaysia and, of Indonesia, the islands Sumatra and Java. The Philippines are not filled: the book names Luzon, for which the map has no area, and Wikipedia says only that the bird may be native there. Nothing is filled for Tenasserim, or for the birds that people set free: Laos, Hawaii and the Seychelles, for example, stay plain.",
+   "key_sha256": "6df19c423e0ab4f513e28d1e592bac2e18c7c1752e470a633f7caa083eccbe4a",
+   "note": "The map fills Thailand, Malaysia, Singapore and Indonesia, matching the book's 'Siam' and Wikipedia's native-range sentence ('Peninsular Malaysia', 'Singapore', 'Indonesian islands of […]'). The Philippines appear only as 'may also be native'. Tenasserim and Luzon are 'not drawn', and the introduced lands (Laos, Hawaii, the Seychelles) are not among the filled areas.",
+   "rests_on": [
+    "range",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "common"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Siam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "78eea654ebd419e587083db54b37a15fca6ef60b48b4f73612c78ec5d181e1cf",
+   "note": "McGregor's 1909 range list opens with \"Siam\", the older name of Thailand, as a place where the bird is found. It is not a limit or a direction, so \"Lives\" holds for the whole area.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peninsular Malaysia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "292e9e9efce0bcc74845996ca6da84adac98247fb8eecbea0d966707c912c588",
+   "note": "\"The native range […] ... Peninsular Malaysia\" names a part of Malaysia as part of the range. Under the page's part-fills-whole clause the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e77d769fa8eedace0b259323dcb04f74f24dbeda22e0ce04d3206c312858865c",
+   "note": "\"Singapore\" is named in the native range with no hedge, so it carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesian islands of Sumatra and Java”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9adba0fef00a6eee9009905f6c52086c4bb6035120ba83c6d5acb67ae74cd7a1",
+   "note": "\"to the Indonesian […]\" names these islands as the far end of the native range, and they belong to it, so they are not a mere limit. As parts of Indonesia they fill the land whole under the page's clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its soft cooing",
+   "key_sha256": "537d55bfa8010ad7506a035280f3385149fa0ae3a138a81dee3c852c62ff7864",
+   "note": "\"The species is […]\" carries a title on what the bird is known for. The lines under it all speak of its cooing.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "7a2dd63da4a66ae489817710a4017714e4f69052b83eac0745ea0df6fee2b538",
+   "note": "The figure under it is Wikidata's \"mass: 47 gram\", which is a weight.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, marked there as an adult’s weight.",
+   "key_sha256": "34184cbd2d897b333e996b1c923f9efc14cfb4b35d7ed3b0cee4636d81844226",
+   "note": "Wikidata marks the 47 gram mass with \"object of statement has role: adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Marked “birth weight” on Wikidata:",
+   "key_sha256": "f26bbcccc903c7f485e5d49ccee957dfae70912056f16c5a3d53ce0062a27b87",
+   "note": "Wikidata marks the 3.5 gram mass with \"object of statement has role: birth weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f3d341e167aa0ecd5edab9be92b94d2f807735f0a4c7cf9d084b4f785314f990",
+   "note": "\"Zebra doves are […]\" matches the row \"Its length\" and its figure of 20–23 cm.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c024de64e72411c3731e964d09a2205caaaefd5cc0a5442827a56ad318644164",
+   "note": "\"with a wingspan […]\" gives a wingspan, so the row \"Its wings, spread\" is right for 24–26 cm.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, in a 1909 book",
+   "key_sha256": "ccb862efc7cc0a70d61d020b7267ab6b713d6a3025224efa69355d08a90b4838",
+   "note": "The book gives \"Adult male. … Length, 216 to 229\" in a 1909 manual, so the row name 'a grown male, in a 1909 book' is carried. 216–229 read as mm gives the 21.6–22.9 cm shown.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing, five males, in the 1909 book",
+   "key_sha256": "827f73b89fa22fd9e1547b82a2456153afe63f35622c267c3895aaabad656cc8",
+   "note": "\"Five males yield the following measurements: Wing, 94 to 100\" carries 'one wing, five males' from the same 1909 book; 94–100 mm is 9.4–10.0 cm.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "755aacd24269e611ac0dafe988301ac70e838b06169ae5291567f844bec82a05",
+   "note": "Everything under the title is length, wingspan, weights, wing length or plumage description, all of which are size or look. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "len",
+    "wing",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "head",
+    "bars",
+    "breast",
+    "eye",
+    "female"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book says:",
+   "key_sha256": "d8461989986c6b95635913502209a833ae37ca7a8c2dacb7db1098ae0607b280",
+   "note": "The grounds name McGregor's Manual of Philippine Birds, 1909, which says \"The two oval eggs are pure white\"; that is a 1909 book, so the label is right.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1909 book, of the adult male; its preface says all its measurements are metric:",
+   "key_sha256": "f717887ded896fd3d3188c150ac4099b434e721eda4242fe7514dd231a5c734e",
+   "note": "The grounds give \"Adult male. … Length, 216 to 229\" from the 1909 Manual of Philippine Birds. Its preface says \"All measurements are in the metric system\", so the label claims nothing more.",
+   "rests_on": [
+    "len",
+    "unit",
+    "H:p"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "The 1909 book, one wing of five males:",
+   "key_sha256": "8ac64cd5e95195b37866b98eb2a1032cc9bbb10ebeebc7e81bf372d09b908a68",
+   "note": "\"Five males yield the following measurements: Wing, 94 to 100 (98)\" is from the same 1909 book. By saying \"one wing\" the label rightly marks this as wing length and not the wingspan named in the figure above it.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Geopelia striata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "119a989e41d53c322afd209afc3be6307d6dc4973d0f6cdbfbbd183e8cf574d3",
+   "note": "What stands under the title is length, wingspan, wing, weights and descriptions of plumage and bare parts. All of these are size or look, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "len",
+    "unit",
+    "H:p",
+    "wp:Description/p1/s8",
+    "wing",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "head",
+    "bars",
+    "breast",
+    "eye",
+    "female"
+   ]
+  }
+ ]
+}

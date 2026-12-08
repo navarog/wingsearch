@@ -1,0 +1,809 @@
+{
+ "bird": "Nycticorax caledonicus",
+ "slug": "rufous-night-heron",
+ "name": "Rufous Night-Heron",
+ "sources": {
+  "wikipedia": "Nankeen_night_heron",
+  "wikidata": "Q372383"
+ },
+ "why": [
+  "The lead is the night: the bird’s names call it a heron of the night, the article has it come out of its roost once the sun is down, and Gould, whom the 1873 book quotes, has it sleep the whole day in the trees. The page has no picture, because the packet names no figure of the book; the bird is measured against its spread wings on a ruler instead.",
+  "The 1873 book is a book of New Zealand’s birds, where this heron was then only a straggler. Most of what it tells is Gould’s account from Australia, which the book quotes. That account stands on the page in its own words, in quotation marks, and the box behind each quotation names Gould: a line of the page’s own that named him could not be read true, since a second reader is given the book’s citation and not whose words a passage holds. The map shows the change since: Australia from the book, New Zealand and five more lands from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A heron of the night",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This heron is almost wholly a bird of the night. Soon after sunset it tends to come out of its roost, and from dusk to dawn it is at its busiest.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "55–65",
+         "unit": "cm",
+         "as": "55 to 65 cm",
+         "on": [
+          "wp:lead/p1/s4"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "len"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "95–105",
+         "unit": "cm",
+         "as": "95 to 105 cm",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By day it roosts in the thick cover of trees, bushes or reeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "habitat2",
+      "from": "perches among the branches of large trees",
+      "to": "it sleeps the whole day"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a rich cinnamon above and white below. Because of that distinctive reddish-brown colour, people also commonly call it the rufous night heron.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "810–1,014",
+        "unit": "g",
+        "as": "810 g to 1014 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "weight-wd",
+          "wd": "P2067:2"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its bill is black and heavy, about as long as its head. The face is white, tinted with cinnamon; breeding adults have a grey-black crown and nape.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "plumes",
+      "say": "In the breeding season it usually also has thin white plumes, two or three of them, from the crown down towards the neck.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "plumes-book",
+      "say": "An 1873 book counts three plumes at the back of an adult’s head: pure white, six inches long, of extremely fine feathers.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Most often it is found by rivers and streams, but it lives in many kinds of place: swamps, forests, grassland, beaches and reefs among them.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "quote": "habitat1",
+      "from": "from its frequenting swamps",
+      "to": "it is seldom seen."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In towns it favours trees such as pines and cypresses for roosting and nesting. It also lives in parks, gardens, ponds, town wetlands and airports.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6",
+       "wp:Distribution_and_habitat/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s1",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s3",
+        "from": "frogs"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats lives in water. Crayfish appear to be its chief prey; crabs, fish such as carp, and newly hatched sea turtles are taken too.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1",
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mice, lizards and frogs are prey too. So are insects, such as wasps, ants, caterpillars, crickets, water beetles and the larvae of dragonflies.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It looks for food mainly in the morning and at night. Typically it walks slowly and looks into the shallows for prey; it can also plunge from a perch into deep water.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s1",
+       "wp:Diet_and_feeding/p3/s2",
+       "wp:Diet_and_feeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p3/s1",
+        "from": "two to five"
+       },
+       "also": {
+        "label": "In an 1873 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "usually three in number",
+         "to": "usually three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21",
+        "unit": "days",
+        "as": "typically lasts 21 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is loosely put together from sticks. Typically it sits in a dense tree, but marshes and swamps are nesting places too.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "quote": "breeds",
+      "from": "the nest, which is rather large and flat",
+      "to": "crooked sticks loosely interwoven."
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A nest is typically 20–30 cm across and 3–4 cm high: only just big enough for the clutch.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are a pale green-blue. Both parents take part in sitting on them and in caring for the young.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "quote": "habits1",
+      "from": "Its flight is slow and flapping",
+      "to": "the legs are stretched out backwards"
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "When a grown male leaves the roost at night he calls “qu-arck”. Females and young birds call “qu-ook”, at a higher pitch.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Faced with a threat, a male will draw himself fully upright and snap his bill or make rasping sounds. Hostile behaviour has not been recorded from females.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It often breeds in large colonies shared with other kinds of bird; these can include ibises, cormorants, spoonbills and other herons.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Australia, where it is said to be universally dispersed",
+       "to": "Australia, where it is said to be universally dispersed"
+      }
+     },
+     {
+      "area": [
+       "AU-NSW",
+       "AU-SA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "arriving in New South Wales and South Australia",
+       "to": "arriving in New South Wales and South Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "shot in the Wellington Province",
+       "to": "shot in the Wellington Province",
+       "also": [
+        "range2"
+       ]
+      },
+      "why": "one specimen shot there; the book counts the species only an occasional straggler from Australia"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "its occurrence in the South Island",
+       "to": "its occurrence in the South Island",
+       "also": [
+        "range2"
+       ]
+      },
+      "why": "several reported instances only; the book counts the species only an occasional straggler from Australia"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "less abundant on the western coast",
+       "to": "less abundant on the western coast"
+      },
+      "why": "a coast of Australia, told by a direction: not a land with a name of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia is filled whole for an 1873 book, though it has the bird less abundant on the western coast. In New Zealand the book knew the bird only as a straggler: see “About this map”.",
+    "on": [
+     "range2",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NZL",
+      "PHL",
+      "PNG",
+      "SLB",
+      "NCL",
+      "PLW"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Zealand",
+      "to": "Palau"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia is filled from a book of 1873; New Zealand and five more lands for a sentence of Wikipedia’s. Java and the Caroline Islands, named in the first line below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Besides Australia it is found in New Zealand, Papua New Guinea, New Caledonia, the Solomon Islands, Palau, the Philippines, on Java and in the Caroline Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is native to Australia. Most states there have it widely; the west is the exception, where it is absent or rare.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Grown birds in Australia are seen to be partly migratory: they move in winter, and with big events such as floods. Some of those that travel with the seasons can also turn up in New Zealand.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers rise and fall but are not declining, and the species is judged to be stable.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "One of its six subspecies lived only on the Bonin Islands of Japan; that subspecies has been extinct from the late 1800s on.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The chicks are aggressive towards every adult that comes near the nest, their own parents included.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its feet and legs are creamy yellow, yet in courtship and early in breeding the legs can turn bright pink.",
+      "on": [
+       "wp:Description/p2/s8",
+       "wp:Description/p2/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Built on the ground, a nest may be just a ring of sticks, which stops the eggs rolling away.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Nankeen” is a pale yellow cotton cloth. The word comes from Nanjing, the city where the cloth was first made.",
+      "on": [
+       "wp:Taxonomy/p1/s10",
+       "wp:Taxonomy/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Nycticorax is made of two Ancient Greek words, one for “night” and one for “raven”.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "During the second voyage Captain James Cook made to the Pacific, in September 1774, the bird was observed on New Caledonia.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "An 1873 book heads its account “Nankeen Night-Heron”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s5",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "it says only which status the bird was not given (vulnerable); no other status of the bird, and no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A female is a little smaller than a male: 55 to 60 cm long against his 55 to 65.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a row of the lead’s ruler in the first build; cut for length"
+  },
+  {
+   "say": "Male and female look alike; she is the smaller in most measures.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Wikidata has a weight of 38 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight of a hatchling to set beside it, and the page ran long"
+  },
+  {
+   "say": "A young bird looks quite different from a grown one: the top of its head and its nape are black-brown, streaked with beige.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "built, then cut for length; Size and look keeps the grown bird"
+  },
+  {
+   "say": "New plumes have black tips; the eye is straw yellow and may take an orange tinge when the bird breeds; the legs are short for a heron’s.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ],
+   "why": "details of the look; cut for length"
+  },
+  {
+   "say": "Where water stays all year it prefers places with plants standing up out of the water; in more open spots it is known to use dead trees as roosts.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Gould, whom the 1873 book quotes, lists fishes, water-lizards, crabs, frogs, leeches and insects, all eaten with equal eagerness.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s two lines on food name nearly all of these; cut for length"
+  },
+  {
+   "say": "While it is breeding it also feeds by day, so that the young do not go short.",
+   "on": [
+    "wp:Diet_and_feeding/p3/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Chicks start to beg within hours of hatching. Their first food is liquid; later the adults bring food up into the nest.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s1",
+    "wp:Diet_and_feeding/p2/s2",
+    "wp:Diet_and_feeding/p2/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "It can breed at any time of year; in Australia the main season runs from October to May. Gould, whom the 1873 book quotes, has it breed in November and December.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "breeds"
+   ],
+   "why": "a list of months; Gould’s two months lie inside the article’s season for Australia"
+  },
+  {
+   "say": "Where no plants grow it can also nest in a cave or under an overhang of rock.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "Gould’s caverns and shelving rocks, in the small line under the nest, say as much"
+  },
+  {
+   "say": "The male brings the sticks and the female sets them in place; building may go on by day or by night.",
+   "on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "On average an egg is 51.5 mm long and 37.2 mm wide. Gould, whom the 1873 book quotes, calls the eggs pale green and gives two inches and five eighths by one inch and a half.",
+   "on": [
+    "wp:Breeding/p3/s2",
+    "eggs"
+   ],
+   "why": "built, then cut for length; the two lengths do not agree (see the doubts)"
+  },
+  {
+   "say": "The young fledge some six or seven weeks after birth. After some two weeks they may be out of the nest, coming back to be fed.",
+   "on": [
+    "wp:Breeding/p3/s4",
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Disturbed at its roost, its call is a “quock”, short and deep; in flight it croaks hoarsely; chicks beg with “kak-kakkak” during the first two weeks of life.",
+   "on": [
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3",
+    "wp:Voice/p1/s5"
+   ],
+   "why": "Behaviour and voice keeps the two calls at the roost; cut for length"
+  },
+  {
+   "say": "Gould, whom the 1873 book quotes, says that a bird found at its day roost is easily shot: driven from its perch it flies only a short way and settles again.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "about shooting the bird; the lead keeps where it sleeps"
+  },
+  {
+   "say": "It is watchful in general, also at the roost, but predators can catch it out while it feeds.",
+   "on": [
+    "wp:Behaviour/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Nothing is being done at present to conserve it: the article knows of no measures.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Old writers such as Aristotle used the word nycticorax for a bird that boded ill, perhaps an owl.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "cut for length; Its names keeps what the word is made of"
+  },
+  {
+   "say": "“Rufous” is a word for reddish brown, and tells more accurately what colour its feathers are; that name is in wide use in New Guinea and Wallacea.",
+   "on": [
+    "wp:Taxonomy/p1/s12",
+    "wp:Taxonomy/p1/s13"
+   ],
+   "why": "built, then cut for length; the lead already ties the name to the colour"
+  },
+  {
+   "say": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1789 and coined the name Ardea caledonica.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "built, then cut for length"
+  },
+  {
+   "say": "Those that migrate with the seasons can get as far north as Papua New Guinea, and some reach Lord Howe Island, Christmas Island and the Cocos (Keeling) Islands.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "cut for length; the third line of Range keeps New Zealand"
+  },
+  {
+   "say": "When an opponent comes close a male points and snaps his bill, waves a wing, crouches and glares.",
+   "on": [
+    "wp:Behaviour/p3/s2"
+   ],
+   "why": "cut for length; the line on a threatened male keeps its first signs"
+  },
+  {
+   "say": "Gould, whom the 1873 book quotes, calls it only a summer visitor in the southern latitudes, gone again in February.",
+   "on": [
+    "range4"
+   ],
+   "why": "the legend shows his words for the two states; cut for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "Whose words: seven of the book’s passages (the summer visits, the haunts, the day’s sleep, the flight, the food, the breeding, the eggs) are Gould’s, as the 1873 book quotes him. In the first build five lines told them in the page’s own words and named him (“Gould, whom the 1873 book quotes, says …”), as did the line under the legend and the words before the book’s clutch. In round 601 all of these were read doubt or false: a second reader is given the passage and the book’s citation, not whose words the passage holds. No line of the page’s own now rests on a passage of Gould’s. Four stand as quotations (the day’s sleep, the haunts, the nest, the flight) and two as exact words (the clutch, the two states in the legend); the box behind each says they are Gould’s words, as the book quotes him. The words before the clutch name only the book the words stand in. A request asks that a reader be given whose words a passage holds. The description of the adult, its measures and the two passages on New Zealand are the book’s own, and are told as the book’s.",
+  "Length: the article has 55 to 65 cm (the male the same, the female 55 to 60); the 1873 book’s adult measures 21 inches, 53.3 cm, a little under the article’s span. The article’s stands on the ruler, the book’s behind its “i”.",
+  "Wingspan: the article’s 95 to 105 cm stands. The card prints 106 cm; Wikidata’s 105.5 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown.",
+  "Weight: the article’s 810 to 1,014 g stands; Wikidata’s 760 g for an adult lies under that span and stands behind the “i” as another source’s figure. Wikidata’s 38 g, marked as a birth weight, is among the candidates.",
+  "The clutch: the article’s sentence gives it in words with no unit beside them, so it stands as Wikipedia’s words (“two to five”) and not as a figure; Gould’s “usually three in number” stands under it. Wikidata’s 3.2 is a fraction, by its look a mean, and is not shown.",
+  "Plumes: the article has usually two or three when the bird breeds; the 1873 book describes three on its adult. Both are shown.",
+  "The nest: Gould calls it rather large and flat; the article gives 20–30 cm across and 3–4 cm high and calls that just enough for the clutch. Both are shown: the article’s in a line, Gould’s as a quotation under the line on the nest.",
+  "The eggs: the article calls them pale green-blue, Gould pale green. The sizes do not agree: the article’s mean length is 51.5 mm, Gould’s two inches and five eighths come to about 67 mm (the breadths, 37.2 mm and an inch and a half, nearly agree). Neither size is shown; both are among the candidates.",
+  "The season: Gould has it breed in November and December and visit the south only in summer; the article has it breed in Australia mainly from October to May, and possibly all year. Not shown.",
+  "The map, the book: Australia is filled as the country (the area that holds Tasmania too), since the book names no far part of it by itself. New South Wales and South Australia are filled as “Lives” for Gould’s words: he has the bird arrive there for the summer, and the legend has no word for a summer land; “Breeds” would rest on joining two of his sentences. Both states lie inside the filled Australia, so the map’s picture does not change. Not drawn: the Wellington Province and the South Island (a bird shot, some reports; the book counts the species an occasional straggler), and the western coast (a direction). “The southern latitudes” of Gould’s sentence are a direction too; they are not listed by themselves, since the two states he names for them are filled.",
+  "The map, the article: one sentence names nine lands where the bird is found. Six are filled as “Lives” by the clause “named”: Palau, New Caledonia, the Solomon Islands, Papua New Guinea, the Philippines and New Zealand. The legend’s row holds the word Java too, which stands between them in the sentence. Java is not filled: the map’s set has the island only as six provinces under other names. The Caroline Islands are an island group, and the sentence names the federated states of Micronesia only as where they lie: not filled, and it would be a seventh land. Lord Howe Island, Christmas Island and the Cocos Islands are named in another sentence for birds that can arrive: a hedge, not filled.",
+  "New Zealand: the 1873 book, a book of that country’s birds, has the species only as an occasional straggler from Australia; the article lists New Zealand among the lands where it is found, and says elsewhere that some migrants can arrive there. The map fills it for the article’s list, and the line under the legend gives the book’s view.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Three sentences of the article speak of the status: two state the same one with no year, one says the bird was not rated vulnerable. All three are in status_read.",
+  "Not used from the article: the extent of occurrence, a figure in the millions whose unit is written as a length, not an area; the year the article gives for Latham’s description (1875), which cannot stand beside Gmelin’s 1789; and the word Pacific for the three islands of the migrants’ sentence.",
+  "Food pictures: “crabs” under the crab and “frogs” under the frog are new pairs for this bird, to be read by the reader of pictures. Crayfish and fish, the main foods, have no picture in the build and are said in a line.",
+  "Length: 52 statements and 997 words on the face. The first build had 60 statements and 1,326 words; what was cut stands among the candidates."
+ ]
+}

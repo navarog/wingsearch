@@ -11,12 +11,17 @@
 //                                    check cannot quietly stop looking
 //   scripts/bird-side/test_take_in.py  the way in itself, on a hand-over made from the repository's
 //                                    own pages in a folder of temporary files, and on changed copies
+//   scripts/bird-side/test_site_maps.py  the quicker answer the measure of a map's pixels is given to
+//                                    its one costly question, against the build's own answer
 //
 // What needs the pinned sources is test/bird-side-sources.test.mjs, which is skipped without them.
-// Both scripts are plain Python, with no package to install, and make no request.
+// The scripts are plain Python, with no package to install, and make no request.
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
 import test from 'node:test'
 
 const root = new URL('..', import.meta.url).pathname
@@ -102,9 +107,32 @@ test('the way in takes a hand-over of the repository’s own pages as it is, and
   assert.doesNotMatch(done.stdout, /^NOT SO/m)
   const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
   for (const kind of [/as the repository gives it out: nothing to change/, /a word of a statement changed on a page and in the record/,
-    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a book’s text layer/, /a page that the record does not name/])
+    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a new kind of file in a folder of its own/,
+    /a book’s text layer/, /a scan’s record, a picture of a book’s page, a file in a folder of sources and a layer of the map’s source/,
+    /a picture of a book’s page among the records of the scans/, /a folder of pinned sources at the top/, /a page that the record does not name/])
     assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
+})
+
+// site-maps.py hands the build's measure of a map's pixels the pictures a browser test took. What is
+// compared on a map is worked out by the build's tool, and nearly all of that work is one question,
+// which paths hold this point, which the build answers by going round each ring whole. The tool answers
+// it from bands of each ring's edges, in a fraction of the time. An answer that differed from the build's
+// would make the measure one of other edges: test_site_maps.py holds the two to each other, on rings
+// made up for it, on the base's own, and on the edges the build's function finds with either.
+test('the measure of a map’s pixels is told which paths hold a point as the build’s own tool tells it', needsPython, () => {
+  const done = run('test_site_maps.py')
+  assert.equal(done.status, 0, done.stdout + done.stderr)
+  assert.doesNotMatch(done.stdout, /^NOT SO/m)
+  const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
+  for (const kind of [/the build’s own way is in place until the quicker one is asked for, which hands the build’s back/,
+    /rings made up for the test: every point gets the build’s answer, at the heights where an edge begins, ends or changes its band/,
+    /a ring whose points are not whole numbers, and a point that has no height, are left to the build’s way/,
+    /the base’s own rings: points beside their corners, .+ get the build’s answer/,
+    /the edges of all the lands, as the measure finds them before its first picture, are the same lists either way/,
+    /the edges of a page’s areas, .+ are the same lists either way/])
+    assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
+  assert.match(done.stdout, new RegExp(`^test_site_maps: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
 })
 
 // Nothing of a pinned source is in the repository: not an article of Wikipedia, not an item of
@@ -277,7 +305,7 @@ test('the signs’ fonts the site serves are the build’s, byte for byte, with 
 // its titles among them, are no rows, and the site hands the translation only what a page's file
 // names. A title that happened to be a row some language has translated would otherwise change its
 // language in the middle of an English page.
-test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', () => {
+test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', t => {
   const approved = read(`${HERE}/build/page/sections/labels-approved.txt`).split('\n').filter(line => line)
   assert.ok(approved.length > 70)
   const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
@@ -294,12 +322,19 @@ test('the fixed words of the pages are rows of every language file, and a page n
     page.labels.forEach(label => drawn.add(label))
   }
   // Three lines of the list are the words of the frame a page was made in, around the part: the site
-  // has its own frame and draws none of them. A fourth is noticed here.
-  assert.deepEqual(approved.filter(line => !drawn.has(line)).sort(), [
+  // has its own frame and draws none of them.
+  const frame = [
     'In the game',
     'The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.',
     '×',
-  ])
+  ]
+  assert.deepEqual(frame.filter(line => !approved.includes(line)), [], 'the frame’s words have left the list')
+  assert.deepEqual(frame.filter(line => drawn.has(line)), [], 'a page of the site draws a word of the frame it was made in')
+  // The list is the build's, for every page it can make, and the pages come in batches: a unit that no
+  // figure has yet, or the sentence of a page without a status, is a row before a page draws it. Such
+  // lines are said here and not pinned, so that the batch that draws one changes nothing in this file.
+  const waiting = approved.filter(line => !drawn.has(line) && !frame.includes(line))
+  t.diagnostic(`${waiting.length} of the ${approved.length} fixed words are drawn by no page yet: ${waiting.map(line => line.length > 40 ? line.slice(0, 40) + '…' : line).join(' | ')}`)
 })
 
 // A file for each bird, and at 747 birds a file for each of them. Listed among the files the service
@@ -331,4 +366,41 @@ test('the service worker lists no file of the bird pages and fetches none ahead 
     'assets/bird-side/part.css',
     'assets/data/bird-side/${this.birds[scientificName]}.json',
   ])
+})
+
+// The browser tests of the part go over every bird in a test a bird. A hook for all the tests of a file
+// (`beforeAll`, `afterAll` at the file's top) makes the runner hand that file's tests to its workers and to the
+// workflow's shards in a few large pieces and not one by one, and those tests would then run one after the
+// other in a few workers of a few shards. So the file has no such hook; one inside a `describe` is another matter.
+// A browser test that needs the page a bird was handed over as asks the check for it (--pages). A page holds the
+// lands of its map, so the pages of every bird together are as many megabytes as there are birds: a test is handed
+// the pages it names, and the browser tests name them.
+test('the check writes the passed pages that are asked for, each by its SHA-256, and none for a bird without a page', needsPython, () => {
+  const manifest = JSON.parse(read(`${HERE}/taken-in.json`))
+  const [first, last] = [manifest.birds[0], manifest.birds.at(-1)]
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'bird-side-pages-'))
+  try {
+    const two = run('check.py', ['--pages', folder, first, last])
+    assert.equal(two.status, 0, two.stdout + two.stderr)
+    assert.deepEqual(fs.readdirSync(folder).sort(), [`${first}.html`, `${last}.html`].sort())
+    for (const slug of [first, last]) {
+      const page = fs.readFileSync(path.join(folder, `${slug}.html`))
+      assert.equal(createHash('sha256').update(page).digest('hex'), manifest.pages[slug].sha256, slug)
+    }
+    const none = run('check.py', ['--pages', folder, 'no-such-bird'])
+    assert.equal(none.status, 2, none.stdout + none.stderr)
+    assert.match(none.stdout, /no-such-bird/)
+    assert.equal(fs.readdirSync(folder).length, 2, 'a bird without a page writes nothing')
+  } finally {
+    fs.rmSync(folder, { recursive: true, force: true })
+  }
+  const spec = read('e2e/bird-side.spec.ts')
+  assert.match(spec, /'--pages', folder, \.\.\.slugs\]/, 'the browser tests name the pages they ask for')
+  assert.doesNotMatch(spec, /'--pages', \w+\]/, 'no browser test asks for the pages of every bird')
+})
+
+test('the browser tests of the part have no hook for all the tests of their file', () => {
+  const spec = read('e2e/bird-side.spec.ts')
+  assert.match(spec, /^for \(const \[index, \{ slug, id, name \}\] of BIRDS\.entries\(\)\) \{\n {2}test\(/m, 'a test a bird')
+  assert.deepEqual(spec.match(/^test\.(beforeAll|afterAll)\(/mg) ?? [], [])
 })

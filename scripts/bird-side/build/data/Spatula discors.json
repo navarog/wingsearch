@@ -1,0 +1,739 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spatula discors",
+ "common": "Blue-Winged Teal",
+ "card": {
+  "id": 578,
+  "common": "Blue-Winged Teal",
+  "set": "promoUS",
+  "points": 3.0,
+  "wingspan_cm": 58,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Bright green iridescent patches and blue wing feathers make this duck instantly recognizable.",
+  "power": "Reset the birdfeeder, then for each [seed] in the birdfeeder, draw 1 [card]. You may tuck any or all of them behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     17
+    ],
+    [
+     399,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Q. dis'cors. (Lat. f/Zscors, discordant.) Blue-winged Teal. Blue-wing. White-facei> Teal. Summer Tkal.",
+     "text": "Q. dis'cors. (Lat. discors, discordant.) Blue-winged Teal. Blue-wing. White-faced Teal. Summer Teal.",
+     "differences": [
+      {
+       "text_layer": "f/Zscors",
+       "scan": "discors"
+      },
+      {
+       "text_layer": "White-facei>",
+       "scan": "White-faced"
+      },
+      {
+       "text_layer": "Tkal",
+       "scan": "Teal"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Q. discors, “Blue-winged Teal”: the card's Spatula discors, which the book sets in the genus Querquedula",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “dis” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "dis'cors",
+        "picture_has": "dis′cors",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is in the words and at the right place (after dis), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters and punctuation agree. The names are printed in capitals and small capitals, taken as type style. A small mark stands at the right edge after WHITE-FACED at the end of the first line; taken as a speck at the margin, not type.",
+      "words": "Q. dis'cors. (Lat. discors, discordant.) Blue-winged Teal. Blue-wing. White-faced Teal. Summer Teal.",
+      "then": "kept: the mark after “dis” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bare",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     18
+    ],
+    [
+     399,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Adult ^: Bill grayish-black; feet dingy yellow, with dusky webs and claws; iris brown.",
+     "text": "Adult ♂: Bill grayish-black; feet dingy yellow, with dusky webs and claws; iris brown.",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "head",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     18
+    ],
+    [
+     399,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Adult ^:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Head deep leaden-gray, with purplish gloss, blackening on top; a large, white, blackedged crescent in fnmt of eye.",
+     "text": "Head deep leaden-gray, with purplish gloss, blackening on top; a large, white, black-edged crescent in front of eye.",
+     "differences": [
+      {
+       "text_layer": "blackedged",
+       "scan": "black-edged"
+      },
+      {
+       "text_layer": "fnmt",
+       "scan": "front"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     18
+    ],
+    [
+     399,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Adult ^:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Wing-coverts ami outer wrbs of some of the scapulars sky-blue; speculum ricli green, set between white tips of greater coverts and secondaries,",
+     "text": "Wing-coverts and outer webs of some of the scapulars sky-blue; speculum rich green, set between white tips of greater coverts and secondaries,",
+     "differences": [
+      {
+       "text_layer": "ami outer wrbs",
+       "scan": "and outer webs"
+      },
+      {
+       "text_layer": "ricli",
+       "scan": "rich"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     43
+    ],
+    [
+     399,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "9 retaining sky-bhu! on wing-coverts and miicli of the other wing-markings, hence easily distinguished amoiiir our Ducks (excepting 9 ci/anoptera).",
+     "text": "♀ retaining sky-blue on wing-coverts and much of the other wing-markings, hence easily distinguished among our Ducks (excepting ♀ cyanoptera).",
+     "differences": [
+      {
+       "text_layer": "9 retaining sky-bhu!",
+       "scan": "♀ retaining sky-blue"
+      },
+      {
+       "text_layer": "miicli",
+       "scan": "much"
+      },
+      {
+       "text_layer": "amoiiir",
+       "scan": "among"
+      },
+      {
+       "text_layer": "9 ci/anoptera",
+       "scan": "♀ cyanoptera"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     48
+    ],
+    [
+     399,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Lentrth l.'j.OO- 1 (!.()()",
+     "text": "Length 15.00–16.00",
+     "differences": [
+      {
+       "text_layer": "Lentrth l.'j.OO- 1 (!.()()",
+       "scan": "Length 15.00–16.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up"
+   ],
+   "label": "Length",
+   "value": "15.00–16.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1–40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     48
+    ],
+    [
+     399,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "extent 'Jfi.OO-^O.OO",
+     "text": "extent 26.00–30.00",
+     "differences": [
+      {
+       "text_layer": "'Jfi.OO-^O.OO",
+       "scan": "26.00–30.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "26.00–30.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "66.0–76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 399,
+   "page": "919",
+   "lines": [
+    [
+     399,
+     49
+    ],
+    [
+     400,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "919",
+     "text_layer": "Nortli America, chiefly E. of the Uocky Mts.; .scarce on the Pacific coast; winters S. and to West Indies and northern .South Ainericji; in siiinuior X. to hi-,']! iatitnde.s, but also breeds indefiuitelv in its U. S. ramre; like Tintail and Slmveller nests",
+     "text": "North America, chiefly E. of the Rocky Mts.; scarce on the Pacific coast; winters S. and to West Indies and northern South America; in summer N. to high latitudes, but also breeds indefinitely in its U. S. range; like Pintail and Shoveller nests",
+     "differences": [
+      {
+       "text_layer": "Nortli",
+       "scan": "North"
+      },
+      {
+       "text_layer": "Uocky",
+       "scan": "Rocky"
+      },
+      {
+       "text_layer": ".scarce",
+       "scan": "scarce"
+      },
+      {
+       "text_layer": ".South Ainericji",
+       "scan": "South America"
+      },
+      {
+       "text_layer": "siiinuior X. to hi-,']! iatitnde.s",
+       "scan": "summer N. to high latitudes"
+      },
+      {
+       "text_layer": "indefiuitelv",
+       "scan": "indefinitely"
+      },
+      {
+       "text_layer": "ramre",
+       "scan": "range"
+      },
+      {
+       "text_layer": "Tintail and Slmveller",
+       "scan": "Pintail and Shoveller"
+      }
+     ]
+    },
+    {
+     "leaf": 400,
+     "page": "920",
+     "text_layer": "abuiulaiitly in N. Dakota; abundant in the U. S. southerly in winter and at large during the migrations; casual in Europe.",
+     "text": "abundantly in N. Dakota; abundant in the U. S. southerly in winter and at large during the migrations; casual in Europe.",
+     "differences": [
+      {
+       "text_layer": "abuiulaiitly",
+       "scan": "abundantly"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n398/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 400,
+   "page": "920",
+   "lines": [
+    [
+     400,
+     3
+    ],
+    [
+     400,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "920",
+     "text_layer": "eggs 8-JO or more",
+     "text": "eggs 8–10 or more",
+     "differences": [
+      {
+       "text_layer": "8-JO",
+       "scan": "8–10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 400,
+   "page": "920",
+   "lines": [
+    [
+     400,
+     3
+    ],
+    [
+     400,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "920",
+     "text_layer": "Nest on the ground, of weeds, grass, and down; eggs 8-JO or more, 1.75-1.90 X 1.30-1.40, pale buffer creamy.",
+     "text": "Nest on the ground, of weeds, grass, and down; eggs 8–10 or more, 1.75–1.90 × 1.30–1.40, pale buff or creamy.",
+     "differences": [
+      {
+       "text_layer": "8-JO",
+       "scan": "8–10"
+      },
+      {
+       "text_layer": "1.75-1.90 X 1.30-1.40",
+       "scan": "1.75–1.90 × 1.30–1.40"
+      },
+      {
+       "text_layer": "buffer creamy",
+       "scan": "buff or creamy"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "garganey",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 400,
+   "page": "920",
+   "lines": [
+    [
+     400,
+     4
+    ],
+    [
+     400,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 400,
+     "page": "920",
+     "text_layer": "They are indistinguishable from those of the European Garganey, of which our bird is the American representative, and probably not to be told apart witli certainty from those of the Green-wing; but it is said that the down lining the Garganey nest has white tips, lacking in the case of iV. crecca, and very likely there is the same difference in our Blue-wing and Green-wing down.",
+     "text": "They are indistinguishable from those of the European Garganey, of which our bird is the American representative, and probably not to be told apart with certainty from those of the Green-wing; but it is said that the down lining the Garganey nest has white tips, lacking in the case of N. crecca, and very likely there is the same difference in our Blue-wing and Green-wing down.",
+     "differences": [
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      },
+      {
+       "text_layer": "iV. crecca",
+       "scan": "N. crecca"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n399/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "bare",
+     "head",
+     "wing",
+     "female",
+     "len",
+     "ext",
+     "range",
+     "eggs",
+     "nest",
+     "garganey"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 399,
+   "parts": [
+    [
+     "Wing-coverts ami outer",
+     "or fleshtinted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as one passage: it ran from the male's wing into the female's bill and feet; kept as two, `wing` (under the male's mark) and `female`"
+  },
+  {
+   "item": "size3",
+   "leaf": 399,
+   "parts": [
+    "Lentrth l.'j.OO- 1 (!.()(); extent 'Jfi.OO-^O.OO; win-.' 7."
+   ],
+   "why": "proposed by the chooser and not kept: a garbled piece of six measures; the length and the extent are kept as numbers of their own, read on the picture"
+  },
+  {
+   "item": "size4",
+   "leaf": 399,
+   "parts": [
+    "(M>-7. .'»(»; tail ',].'){): bill!.;■)(); tarsus 1.20."
+   ],
+   "why": "proposed by the chooser and not kept: a garbled piece of the measures of wing, tail, bill and tarsus"
+  },
+  {
+   "item": "nest1",
+   "leaf": 399,
+   "parts": [
+    [
+     "Nortli America, chiefly",
+     "iKrcim Lewis"
+    ],
+    {
+     "leaf": 400,
+     "p": [
+      "5 YS TEMA TIC",
+      "in Europe."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept as it stood: it took in a stray piece of the figure's caption at the foot of the page and the running head of the next; the range is kept whole as `range`, its second part begun after the running head"
+  }
+ ],
+ "uses": [
+  "bare",
+  "head",
+  "wing",
+  "female",
+  "len",
+  "ext",
+  "range",
+  "eggs",
+  "nest",
+  "garganey"
+ ]
+}

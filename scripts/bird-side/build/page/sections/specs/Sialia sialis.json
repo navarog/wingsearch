@@ -201,7 +201,7 @@
        }
       },
       {
-       "icon": "delapouite/berries-bowl",
+       "icon": "lorc/blackcurrant",
        "word": {
         "id": "eat3",
         "wpw": "wp:Food_and_feeding/p1/s2",
@@ -209,7 +209,7 @@
        }
       }
      ],
-     "tiles_note": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”, a heaped bowl for “berries”."
+     "tiles_note": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”."
     },
     {
      "line": {
@@ -451,6 +451,7 @@
     {
      "area": "BMU",
      "kind": "lives",
+     "rule": "named",
      "word": {
       "id": "mapw2",
       "wpw": "wp:Distribution_and_habitat/p3/s1",

@@ -1,0 +1,25 @@
+{
+ "bird": "Mergellus albellus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf747",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two ducks swimming on rippled water, both facing right, with clouds behind them. The nearer duck is mostly white, with a dark patch round its eye and dark lines on its back and wings; the one behind it is darker, with a white cheek and throat.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraved vignette of two ducks afloat on wavy water, both heading right, with banked clouds and a far line of open water behind them. The nearer bird is white with a black patch round the eye that reaches the bill and dark lines along the back and on the wing; the bird behind is darker grey with a white cheek and throat, all as the line says, and nothing in the line is missing from the picture. It leaves out the dark band at the back of the white bird's head under a slight crest, the two thin dark lines down the side of its breast, the dark cap and the dark patch before the eye of the bird behind, and the slender bills. A visitor might also want to hear that the page prints THE SMEW beneath the figure, so the two are one kind of duck in two plumages.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf747",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 475, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head ANATIDAE and the printed number 475, and the figure fills the upper part of the page, above the heading THE SMEW and the text, so number and place are right. I searched all four quarters and read no name, initials or monogram; the only doubtful marks are a few short broken strokes at the lower left edge of the water, which are hatching of the waves and form no letters. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

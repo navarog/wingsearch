@@ -1,0 +1,693 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Callipepla squamata",
+ "common": "Scaled Quail",
+ "card": {
+  "id": 219,
+  "common": "Scaled Quail",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 36,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Quail chicks can get up and follow their parents as soon as they hatch.",
+  "power": "Lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     3
+    ],
+    [
+     241,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "C. squama'ta. (Lat. sqiiamata, squamous, scale-like.) Scaled Partridge. Blue Quail.",
+     "text": "C. squama'ta. (Lat. squamata, squamous, scale-like.) Scaled Partridge. Blue Quail.",
+     "differences": [
+      {
+       "text_layer": "sqiiamata",
+       "scan": "squamata"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. squamata, “Scaled Partridge” or “Blue Quail”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     4
+    ],
+    [
+     241,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "Adult ^: General cidor bluish-pluuibeous, shading into olive-brown on back and wings and to rufous on under parts behind wings, with a large abdominal area of pale buff, with little or no orange-brown; leathers of neck all around, and most of those of under parts, sharply edged with black, producing a peculiar shell-like appearance;",
+     "text": "Adult ♂: General color bluish-plumbeous, shading into olive-brown on back and wings and to rufous on under parts behind wings, with a large abdominal area of pale buff, with little or no orange-brown; feathers of neck all around, and most of those of under parts, sharply edged with black, producing a peculiar shell-like appearance;",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "cidor",
+       "scan": "color"
+      },
+      {
+       "text_layer": "pluuibeous",
+       "scan": "plumbeous"
+      },
+      {
+       "text_layer": "leathers",
+       "scan": "feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "crest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     4
+    ],
+    [
+     241,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "Adult ^:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "No definite stripes about head; crest of soft blended feathers brown, ending in pure white.",
+     "text": "No definite stripes about head; crest of soft blended feathers brown, ending in pure white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     4
+    ],
+    [
+     241,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "Adult ^:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "Length 10.00- 11.00",
+     "text": "Length 10.00–11.00",
+     "differences": [
+      {
+       "text_layer": "10.00- 11.00",
+       "scan": "10.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "10.00–11.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     4
+    ],
+    [
+     241,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "Adult ^:",
+     "text": "Adult ♂:",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "extent 14.50-1.5.50",
+     "text": "extent 14.50–15.50",
+     "differences": [
+      {
+       "text_layer": "14.50-1.5.50",
+       "scan": "14.50–15.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "14.50–15.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8–39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     15
+    ],
+    [
+     241,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "9 little different; head-markings the same; size rather less.",
+     "text": "♀ little different; head-markings the same; size rather less.",
+     "differences": [
+      {
+       "text_layer": "9 little",
+       "scan": "♀ little"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     15
+    ],
+    [
+     241,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "Western Texas, New Mexico, Arizona and southward; generally dispersed, but far less numerous than the top-knot Quails, and more southern.",
+     "text": "Western Texas, New Mexico, Arizona and southward; generally dispersed, but far less numerous than the top-knot Quails, and more southern.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "desert",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     17
+    ],
+    [
+     241,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "It is mainly a bird of the desert, found in the most arid, cactus-ridden regions, often far from water, sometimes in company with Gambel's Quail.",
+     "text": "It is mainly a bird of the desert, found in the most arid, cactus-ridden regions, often far from water, sometimes in company with Gambel’s Quail.",
+     "differences": [
+      {
+       "text_layer": "Gambel's",
+       "scan": "Gambel’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "season",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     18
+    ],
+    [
+     241,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "The breeding season extends from March to September;",
+     "text": "The breeding season extends from March to September;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     19
+    ],
+    [
+     241,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "the nest is placed on the ground,",
+     "text": "the nest is placed on the ground,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     19
+    ],
+    [
+     241,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "the eggs, 8-10-12-16 in number,",
+     "text": "the eggs, 8–10–12–16 in number,",
+     "differences": [
+      {
+       "text_layer": "8-10-12-16",
+       "scan": "8–10–12–16"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggslook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 241,
+   "page": "761",
+   "lines": [
+    [
+     241,
+     20
+    ],
+    [
+     241,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "761",
+     "text_layer": "averaging 1.30 X 1-00, are rather elliptical than conical, creamy white tir pale buff, minutely freckled with buff' of a darker shade, or with various pale brownish spots, usually small, rounded, and uniformly distributed;",
+     "text": "averaging 1.30 × 1.00, are rather elliptical than conical, creamy white or pale buff, minutely freckled with buff of a darker shade, or with various pale brownish spots, usually small, rounded, and uniformly distributed;",
+     "differences": [
+      {
+       "text_layer": "1.30 X 1-00",
+       "scan": "1.30 × 1.00"
+      },
+      {
+       "text_layer": "white tir pale",
+       "scan": "white or pale"
+      },
+      {
+       "text_layer": "buff' of",
+       "scan": "buff of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "crest",
+     "len",
+     "ext",
+     "female",
+     "range",
+     "desert",
+     "season",
+     "nest",
+     "eggs",
+     "eggslook"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 241,
+   "parts": [
+    [
+     "Inner secondaries edged",
+     "AiiiericaH Partridges."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a stripe of the folded wing, of no use to a page"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 241,
+   "parts": [
+    "Quills plain fuscous; tail-feathers plumbeous."
+   ],
+   "why": "proposed by the chooser and not kept: the colour of the quills"
+  },
+  {
+   "item": "size1",
+   "leaf": 241,
+   "parts": [
+    [
+     "Length 10.00- 11.00;",
+     "rather less."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the length and the extent are kept as numbers of their own, the line on the female as a passage of its own"
+  },
+  {
+   "item": "nest1",
+   "leaf": 241,
+   "parts": [
+    [
+     "The breeding season",
+     "oi LopJiorti/x."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the season, the nest, the number of the eggs and their look are kept as four passages; the comparison with another quail's eggs is left out"
+  }
+ ],
+ "uses": [
+  "look",
+  "crest",
+  "len",
+  "ext",
+  "female",
+  "range",
+  "desert",
+  "season",
+  "nest",
+  "eggs",
+  "eggslook"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Morus bassanus",
+ "files": {
+  "sections/wikipedia/Northern_gannet.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_gannet",
+   "fetched": "2026-12-06T17:04:26Z",
+   "bytes": 659032,
+   "sha256": "423a0016b0f76a710de142abfb241d46a12716754c19a351834fb7ed371121ad",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26675.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26675.json",
+   "fetched": "2026-12-05T00:42:06Z",
+   "bytes": 184644,
+   "sha256": "b4f223158b78bab90c2b4756d6669f5126d154e57312e3e32df192350cb06822",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26675.html": {
+   "url": "https://www.wikidata.org/wiki/Q26675",
+   "fetched": "2026-12-06T17:04:41Z",
+   "bytes": 675127,
+   "sha256": "58dac8d8849675881f3012d6da3004bbc8e3d495d75aa4b17dbc56c2c54c2d76",
+   "licence": "CC0 1.0"
+  }
+ }
+}

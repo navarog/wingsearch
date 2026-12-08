@@ -1,0 +1,58 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The 4 of 1024 is a slightly broken sort but reads as 4.",
+   "words": "1024. Coracias garrula. The European Roller."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Bill black; iris dark brown; feet yellowish brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points raised (7·8, ·9, 1·6). The i-dot of 'wing' is not visible (worn).",
+   "words": "Length about 12; tail 5; wing 7·8; tarsus ·9; bill from gape 1·6."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Turkestan' is divided at the line end (Turkes-tan).",
+   "words": "A migratory bird, wintering in Africa, passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Many i-dots are not visible in this worn passage (indica, species, peculiar, flight, in, air, similar, it, insects); no accents are visible.",
+   "words": "Very similar to those of C. indica, but the present species is more often seen away from trees. It has the same peculiar flight, the same habit of tumbling about in the air (whence the name of Roller), and a similar harsh voice, and it lives on insects in the same way."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Decimal points raised (1·52, 1·1). Several i-dots not visible (nidificates, sometimes, in, cliffs, occasionally, ruins, white, measuring); the figure 6 at the start of a line is a little broken at the top but reads as 6.",
+   "words": "It nidificates sometimes in holes or hollows in trees, often in cliffs or sandy banks, or mud walls, occasionally in ruins, and lays from May to July 4 or 5 or rarely 6 white, glossy, long oval eggs, measuring on an average 1·52 by 1·1."
+  },
+  "names-1": {
+   "same": true,
+   "note": "The dot over the i of 'Nila' and over the second i of 'Kashmir' is not visible in the print (looks like 'Nıla' and 'Kashmır'); no accent mark is visible over either, but it cannot be told for certain from this worn print whether a plain dot or another mark stood there.",
+   "words": "Nila Kras, Kashmir."
+  },
+  "look-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'tinge', outside the words given. i-dots of 'white', 'wing-lining', 'with', 'greenish' not visible (worn).",
+   "words": "Narrow forehead and chin hoary white; head, neck, and lower parts, including the wing-lining, pale blue with a greenish tinge"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It also breeds commonly in Kashmir and the Peshawur Valley, and is found during migration in Sind and throughout the Punjab."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The i-dot of the final 'in' is not visible (worn).",
+   "words": "Specimens have been collected as far east as Dhulia in"
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The acute accent on the a of Garhwál is clearly printed.",
+   "words": "Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál."
+  }
+ }
+}

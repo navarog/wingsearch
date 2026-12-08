@@ -1,0 +1,874 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two things mark this bird out: striking feathers of white, black and orange-brown, and an elaborate courtship in which the birds dance and display in time with each other.",
+   "key_sha256": "0a0646fa097d6f04fe82c4c66443479448fa18fa6d5761524cc7387691b82c3f",
+   "note": "The ground says 'striking black, orange […]'. The line follows this.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer a grown bird cannot be mistaken, thanks to the decorations on its head and neck. In winter it has a pink bill and white over the eye.",
+   "key_sha256": "8611c0d234e0629befcd5a239f953f1c5d40f50e415dedc0ad01da7ade5da33c",
+   "note": "The ground says 'adults are unmistakable […]' and 'In winter they […]'. 'Grown bird' stands for 'adults'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes a grown male: the feathers of its nape form two black crests, nearly 2 inches long, and those of its neck a thick, silky ruff, bright chestnut in front and then jet black.",
+   "key_sha256": "17021aff8e5082e25aaee8a2d0ce774a124b29167cb0ae0d2df5a1ef19f60587",
+   "note": "Buller's 1873 book says 'Adult male … two black occipital crests, nearly 2 inches in length … a thick ruff of a beautiful silky texture, bright chestnut in its anterior portion and then jet black'. The line keeps the hedge 'nearly'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 46–51 cm",
+   "key_sha256": "3cc5df305f479de13e9c32a8d1270b4cc31472463afe8958ab88d39b41ee43a5",
+   "note": "The sentence says 'They measure 46 […]'. The figure, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 59–73 cm",
+   "key_sha256": "845aeb699411b03417f28b9830b07daebdd38894c5e47e1e43650cd5ff37492c",
+   "note": "The sentence says 'a 59–73 […]'. The line gives the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1914 Julian Huxley described how this grebe courts. His paper is one of the landmark works in the study of how birds behave.",
+   "key_sha256": "2eaa1df4572aea8ba38ea13a2b8636e9e3f811f4d6129e986e00291e7d24ea29",
+   "note": "The ground names 'one of the […]\"'. The line keeps 'one of'.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.9–1.5 kg",
+   "key_sha256": "062edb88575fa3ccde651f76ebd47ec57db721b6dd8a80573dc1d4923fdc6850",
+   "note": "The sentence says 'weigh 0.9 to […]'. The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No grebe of the Old World is larger. In the Americas there are some bigger kinds.",
+   "key_sha256": "b283a2e9854600cdcba809f57f8edca593a120b8fc7220436986f7b2f3b5ce6b",
+   "note": "The ground says 'the largest species […]'. The line restates this, keeping 'some'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick’s head is boldly striped in black and white, as with most grebe chicks. The stripes are lost in the bird’s first winter, as it matures.",
+   "key_sha256": "6ee22c9595b0c402a627af6beb3dc22123c18e00eba3909c048ad8de8e0376cb",
+   "note": "The grounds say 'like most grebe […]' and 'lose these markings […]'. The line keeps 'most'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes a nestling: soft down, pale buff on head, neck and upper parts with many black stripes running lengthwise, and a yellow bill crossed with black.",
+   "key_sha256": "f702dfa8f7c9e24f2c1706f4af807527cf125f3ebf2d87df577c47db38f3fa06",
+   "note": "Buller's 1873 book gives 'Nestling. Covered with soft down; the head, neck, and upper parts generally, pale buff, with numerous longitudinal stripes of black … Bill yellow, crossed at the base and in the middle with black'. The line leaves things out but adds nothing.",
+   "rests_on": [
+    "nestling"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it picks freshwater lakes, in places where plants grow.",
+   "key_sha256": "1898d3a679c6c233f440c92e49f9ecf7b6d14b5fa84522a73e85ae53f14f9c71",
+   "note": "'breeds in vegetated […]' carries 'freshwater lakes, in places where plants grow'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the winter on the coast, or on reservoirs and freshwater lakes.",
+   "key_sha256": "fecfe38830b0951fa88fa07fbc068ba61466ef8d0e99f92901564bba363510f3",
+   "note": "'winters on freshwater […]' is restated with nothing added.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly fish. Newts, small frogs, insects and small crustaceans are on its menu too.",
+   "key_sha256": "24964dc1b2d9901d86c68255da16003a2874aa32de33fe5ac89c1baf2e9e1d71",
+   "note": "'feeds mainly on […]': the hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days the eggs are sat on: 27–29 days",
+   "key_sha256": "5569af58ac8a624de811f98919bd154bf51f38832c24f5e291508de1647755de",
+   "note": "The sentence says only 'The eggs hatch […]'. It does not name the span as the time the eggs are sat on, and with asynchronous hatching it is unclear what the days are counted from.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s weight, on average: 42 g",
+   "key_sha256": "1a091db1600a74d647048df61c676a2dadc8672646ed88655131e8b76e6bd68a",
+   "note": "'average ... 42 g (1.5 […]' matches the figure, the unit and the hedge 'on average'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average egg, long: 54 mm",
+   "key_sha256": "25c32ce2e88fcbc382543432e6f6c479a444f82cb9a2859c7fb90ccd4fe85e9f",
+   "note": "'average 54 mm […]': 54 mm is the length of an average egg.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "egg-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average egg, across: 37 mm",
+   "key_sha256": "816c4e0407e511037eb3843a25f3cebef7e54a1cb8265f5cbf22c5baa9888fcb",
+   "note": "'average 54 mm […] is the breadth of an average egg.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As every grebe does, it nests at the edge of the water. Male and female both build the nest.",
+   "key_sha256": "b6bc6be45c2024647162f1d5663423291a21f61ad4d56ec7bac001a6039414a4",
+   "note": "'Like all grebes […]' and 'The nest is […]' carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are chalky white. Both parents sit on them, starting with the first one laid, and the chicks do not all hatch at the same time.",
+   "key_sha256": "1cff18167619a9cf946b44ff4f99864e3e9f3e1abfe709c9c66439e01676d7c9",
+   "note": "The grounds give 'chalky-white eggs', 'Incubation is by […]' and 'hatch asynchronously', which carry all three claims.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the experience of an 1873 book’s writer the eggs are greenish white, thickly smeared and stained with yellowish brown, and often look very dirty: 2·25 inches long by 1·45 broad.",
+   "key_sha256": "2acdfb86e9bdc6e5a320c6600c54dbc944500ced42718af4f12ea208a7cd6992",
+   "note": "Buller's 1873 'A History of the Birds of New Zealand' (p. 357) has 'According to my experience', '2·25 inches in length by 1·45 in breadth' and 'greenish white thickly smeared and stained with yellowish brown, and often presenting a very dirty appearance'. The kind of source, the year and the hedge 'often' are all kept.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It swims and dives excellently, and chases fish under the water.",
+   "key_sha256": "7b49d421df3fad93e9dfded7cfe71139a6ffdbc7845b0b2fb64685386dd75e83",
+   "note": "Matches \"an excellent swimmer […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young can swim and dive almost as soon as they hatch. Both parents feed them and care for them.",
+   "key_sha256": "df9216f24dee0f955f336fd8676e6fd0d21db6b14a60614d031dac61e8b39db8",
+   "note": "\"capable of swimming […]\" and \"cared for and […]\" are kept, hedge included.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a loud bark: rah-rah-rah. It can also give a clicking kek, and deep growls.",
+   "key_sha256": "04dfd1bdc259ad4610f2128470ee36d2a2870ceb720c07a5221e8f7aea849957",
+   "note": "\"a loud barking […]\" and \"a clicking kek […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Australia are each filled whole: the 1873 book names them without saying where in them the bird lives. The book’s words here name no other land.",
+   "key_sha256": "eda22ed22e07208a6a06951c7f47fd5fa9e604c84f14cb6b894ddbfbaf64c2b2",
+   "note": "The 1873 book names \"Podiceps cristatus of Europe\" and the bird \"inhabiting Australia\" with no part of either named, and these quoted words name no other land. Kenya and New Zealand on the legend come from Wikipedia.",
+   "rests_on": [
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its three subspecies lives across Europe, and from there eastward across the Palearctic. Africa has a subspecies of its own, and so has Australasia.",
+   "key_sha256": "6a2902852161c4f6d6e590e6efe4834339ed60c8302389f0344f25df269ef907",
+   "note": "\"Three subspecies are […]\" and \"P. c. cristatus […]\" carry the line. The African and Australasian subspecies are named in the grounds.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the west of that range is milder, it stays all year; birds of the colder regions migrate.",
+   "key_sha256": "b112cdfe3213a3b37840bda04167ec72bedfb05d7f1bf166db10c852bffe8a29",
+   "note": "\"resident in the […]\" is kept. \"that range\" refers back to the range just given.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The African and the Australasian subspecies mostly stay put.",
+   "key_sha256": "620910cabc203a9b1f9ea7816cfc5a5f31c5794d3d7000ee802c64904eab6241",
+   "note": "\"mainly sedentary\" is kept as \"mostly stay put\", and the hedge survives.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the 19th century, hunters in the United Kingdom all but wiped it out. They were after the plumes of its head, used as decoration on hats and garments for ladies.",
+   "key_sha256": "baec89c4daea47ff7efc4b922b311ddfce92156c8324afea92bcf2d4711794d3",
+   "note": "\"hunted almost to […] ... ladies' hats and garments\" is faithfully rendered.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The RSPB, a Royal Society whose work is protecting birds, was founded to help protect this very bird. It is a common sight once more.",
+   "key_sha256": "51b0d0fd7048b3ac4346ed1d26afd2cb8f0c438ec16e37b78ee3cb8aa288b10c",
+   "note": "\"The Royal Society […].\" The gloss on the name adds nothing beyond the name itself.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation work has been under way since 2013 on Lake Wānaka, in New Zealand.",
+   "key_sha256": "849172546c4188ade3a3fb19fc58404fd71293010b7ccd516eef55c9ca456abf",
+   "note": "\"Conservation efforts have […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A parent gives swimming and diving lessons from its back: it carries the chicks, dives, and leaves them floating on the water.",
+   "key_sha256": "97d63895ab6ac1deccb7e6270f9a84df3140b99474c39df6777afeef1b7fc935",
+   "note": "Grounds: \"The adults teach […].\" \"Swimming and diving lessons\" is a plainer way of saying \"teach these skills\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then it comes up a few feet off, and the chicks get the chance to swim back and climb on again.",
+   "key_sha256": "f8bab5b1d9d53abfeb012eb4121a7afb2d55177390645a51401b5c4a184b8930",
+   "note": "Grounds: \"they then re […].\" \"Climb on again\" is a plain rewording of \"swim back onto them\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often call its chicks “humbugs”, because they look like humbug sweets.",
+   "key_sha256": "c419c49b51784c664063eacaaf19eca1cffb5f45687acef22091ae683be09bcd",
+   "note": "Grounds: \"they are often […].\" The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "John Oliver, a comedian, made himself “campaign manager” for this bird when New Zealand chose its Bird of the Year in November 2023.",
+   "key_sha256": "294bf8a49d4e1f7a99bb8854787bb32901e36cc12be7e048cb1ac8f346105554",
+   "note": "The grounds date only Oliver's episode and his declaration (\"In November 2023, ... declared himself the […]\\\"\"). They do not say that New Zealand chose its Bird of the Year in November 2023, which the line's \"when\" can be read to claim.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p4/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It won, under its Māori name: the result was announced as “Pūteketeke pandemonium prevails”.",
+   "key_sha256": "a5b30ef020d963a7ce70f48495871496cc6b6512d57a32b2eaee8e774a5abd31",
+   "note": "Grounds: \"The bird was […]\\\",\" and they name pūteketeke as its Māori name. So the announcement named it by its Māori name.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p4/s1",
+    "wp:Relationship_to_humans/p4/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and called it Colymbus cristatus.",
+   "key_sha256": "7258796dde6ce28d2178cc09fa5725a9414bb21b15acbddba43bbe359a3fdbd5",
+   "note": "Grounds: \"formally described by […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cristatus means “crested”. Podiceps is put together from Latin words for “vent” and “foot”, because a grebe’s legs sit far back on its body.",
+   "key_sha256": "90e44d8f0cd3329af286627725ba35595cd903994a74d0a22b251a50ed73bebb",
+   "note": "Grounds: Podiceps is \"from […] refers to \"the placement […]\"; \"cristatus, means \\\"crested\\\"\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book of New Zealand’s birds calls the species it describes no doubt the same as Australia’s, which Mr. Gould had named Podiceps australis.",
+   "key_sha256": "b4bcdfceacb9b019793f12021076498802f362df9807cadfed20d77b2509fa83",
+   "note": "Grounds: \"no doubt identical with that inhabiting Australia, and named Podiceps australis by Mr. Gould.\" The grounds show the source as Buller's A History of the Birds of New Zealand, 1873, which matches \"An 1873 book of New Zealand's birds\".",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer compared specimens, saw no reason to separate it from Europe’s well-known Podiceps cristatus, and took that name.",
+   "key_sha256": "4980482f66004e252cd67493e37e26d9f25626b8c16b1fcd11025104ec3df7ac",
+   "note": "Grounds: \"On a careful comparison of specimens ... I can see no reason for separating it from the well-known Podiceps cristatus of Europe; and I therefore agree with Dr. Finsch in the adoption of that name.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealanders also call it pūteketeke, a Māori name.",
+   "key_sha256": "64efbd78c7e8a67f1f426b3b30a7ce0cb4cbd4e859b7312c2f923fc925121c57",
+   "note": "Grounds: \"which is also […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p4/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sources do not agree: the book and Wikidata each give more than Wikipedia.",
+   "key_sha256": "c6484123eb937e42318ed8d78b11006b841c171fc3767f886cdc00db5b8cb45c",
+   "note": "The book's male 'Total length 22 inches' (55.9 cm) is above Wikipedia's 46–51 cm. Wikidata's 'wingspan: 88 centimetre' is above Wikipedia's 59–73 cm wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s2",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a shrimp for “small crustaceans”. Fish, the main food, have no picture here.",
+   "key_sha256": "73a2b4e9e7046f71752bb06cee8757b91fe5a55b5664ce616c768c8067ff29d6",
+   "note": "'feeds mainly on […]…'; the pictures shown are only under small frogs, insects and small crustaceans. The insects picture was read as a beetle (stand-in), and the crustacean picture's file is 'shrimp', though no reader described it.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Australia are filled from a book of 1873, Kenya and New Zealand for sentences of Wikipedia’s. The lands east of Europe and the rest of Africa, which the first line below speaks of, are not drawn.",
+   "key_sha256": "e517b3b5e836a229990fffb1bfcfa76affb8302335e08c25d461235823260023",
+   "note": "The map lists Europe and Australia (from the 1873 book's words), Kenya and New Zealand (from Wikipedia's sentences). The Palearctic east of Europe and the rest of Africa named in 'found across Europe […]' and 'African subspecies' are not among the filled lands.",
+   "rests_on": [
+    "range1",
+    "name1",
+    "wp:Description/p1/s6",
+    "wp:Relationship_to_humans/p3/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “the well-known Podiceps cristatus of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0af0472afd23d782fc46c215cfc0b98fcad28cf2b8a70aca99db15ea7be464f7",
+   "note": "'the well-known Podiceps cristatus of Europe' names Europe as the bird's land, which carries 'Lives'. The book likely means only part of the continent, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “that inhabiting Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ae2c7df78e213aa90618b127af020e7c74ac0d1be09030941c0ae876ea057bbb",
+   "note": "'that inhabiting Australia' names Australia and says the bird lives there.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kenya” is filled and listed under “All year”, for these words of Wikipedia’s: “Kenya”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21631ed45f102387f87164311daa00ba4ce78c6d48d0443eddb023ed98990654",
+   "note": "'Birds resident in […] … such as Kenya' says the birds are resident there, which carries 'All year'. This holds even though the sentence's point is the plumage.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f24a84a4c8589a040c5e3503543befd7f8942567cf14629dadc94b9899f154a5",
+   "note": "'Conservation efforts have […]' speaks of conservation work. It only implies, and does not state, that the bird lives there.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in an 1873 book",
+   "key_sha256": "53795d2d8fa80339c1ea85c39172e8b96029b290b9911cfac8f84714f68549ba",
+   "note": "'Adult male. … Total length 22 inches' comes from Buller's book of 1873.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, in Wikidata",
+   "key_sha256": "ba895cd782192c0251cda7def8ab598cf4d90ea9fa6a3f55b1effc22e7a3b325",
+   "note": "Wikidata says 'wingspan: 88 centimetre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crest and the dance",
+   "key_sha256": "dbf81bc87147e44be3d9c0dad092fe1f5d1a02e4c7a3198034d7d8cf77688946",
+   "note": "The crest is carried by the book's 'two black occipital crests'. The dance is carried by 'elaborate courtship display […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "size1",
+    "wp:Description/p1/s2",
+    "number1",
+    "wp:Description/p1/s2",
+    "wd:P2050",
+    "wp:Relationship_to_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male, in Wikidata",
+   "key_sha256": "35b3291bd3beaba0d0d6d428d1af57edcb09394b9557712d4d61680b286a9584",
+   "note": "Wikidata marks the 920 gram mass with \"sex or gender: male organism\" and \"role: adult weight\", which matches \"a grown male, in Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female, in Wikidata",
+   "key_sha256": "294d84c3fc096d82f755c1c53f2f3ea5946978418dffa22e22d24ddddb6b5320",
+   "note": "Wikidata marks the 830 gram mass with \"sex or gender: female organism\" and \"role: adult weight\", which matches \"a grown female, in Wikidata\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a815cc0a23d6baaf076ea8cacb8d2c8004340e575e2248ddce59f9f990248c50",
+   "note": "The part holds weights, the comparison of size with other grebes, and the look of chicks and nestlings. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "nestling"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "af9226cf8cd2453d86eb39d4e30a8dc45e11dc3677f830489800f8bf876a571f",
+   "note": "\"The clutch averages […]\" is the number of eggs in a clutch, and the figure keeps the hedge \"averages\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "978cd48d2ad8de7a5b694230f143ab98c9b4f4286b6a6a1db7ccb31469c44f73",
+   "note": "Wikidata's item gives \"egg incubation period: 28 day\", so \"Wikidata has:\" introduces it rightly.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which matches the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "28ce7efbecba2605255937a30fb40451d965da4f4ae7f517cc84aa8a79729988",
+   "note": "The part covers swimming, diving and chasing fish, the young swimming and being cared for by both parents, and the calls (\"loud barking rah […]\", \"kek\", growls). All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s7",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days until hatching: 27–29 days",
+   "key_sha256": "3351e8a5be892863de15bc2598307fd160acf3c69345edb137d3d23e965cd712",
+   "note": "The sentence says \"The eggs hatch […]\". The span and unit match, and the name \"Days until hatching\" fits.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Australia are each filled whole: the 1873 book names them, not where in them the bird lives. New Zealand, whose birds the book describes, is not filled: its words here do not name it.",
+   "key_sha256": "4e7b556124c74bdd06b4ecad4c0f8ce6a4f35b549b2f985db4da6865639d3a3c",
+   "note": "The 1873 book names \"Podiceps cristatus of Europe\" and the bird \"inhabiting Australia\", and the map fills both whole, which is no fault under the rule. The quoted words do not name New Zealand, though the book's title shows it describes New Zealand birds, so leaving it unfilled is right.",
+   "rests_on": [
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In November 2023 John Oliver, a comedian, named himself “campaign manager” for this bird in the Bird of the Year contest held in New Zealand.",
+   "key_sha256": "ab370ed4a3f082fe395e1ac012bf69bc13dad31f0d5885a7d42392631f9e767e",
+   "note": "The source says that in November 2023 […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p4/s1",
+    "wp:Relationship_to_humans/p4/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Australia are filled from a book of 1873, Kenya for a sentence of Wikipedia’s. The lands east of Europe and the rest of Africa and Australasia, of which the first line below speaks, are not drawn.",
+   "key_sha256": "b2c6420fca3f8b2199a180e9f29b8abfe2a9f9a1fc37719dd4f31cd6a103cf56",
+   "note": "The map fills only Europe and Australia (Lives, from Buller 1873) and Kenya (All year, from Wikipedia's sentence). The Palearctic east of Europe, the rest of Africa and the rest of Australasia named in the subspecies line are indeed left undrawn.",
+   "rests_on": [
+    "range1",
+    "name1",
+    "wp:Description/p1/s6",
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "cab5b52fd5fb36201e57ce6b17b9d170a80d11dda95d0f885e43b2dacd0264a9",
+   "note": "What stands under the label, \"28 days\", is Wikidata's \"egg incubation period: 28 day\" with the BTO as its source. The label claims no more than that.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Podiceps cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a shrimp for “small crustaceans”. Fish, the main food, have no picture here.",
+   "key_sha256": "796e5cf7671a459c609809791600d61df267b828b9e4f475b5e85684ea6ecfe1",
+   "note": "The sentence says it \"feeds mainly on […]\", so \"main food\" for fish is right. The pictures shown are a frog, a beetle (a stand-in for insects) and a shrimp (fits), with none for fish.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Melospiza melodia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This sparrow gets its name from its songs, and it has a rich stock of them.",
+   "key_sha256": "1f770434c6c31531f6f1aa7ad2d58e778c5f116d2428c85f1dd1cd6dc4c78cd1",
+   "note": "\"derives its name […]\" carries both the name and the rich stock of songs.",
+   "rests_on": [
+    "wp:Song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "songs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tunes one bird may know: up to 20 songs",
+   "key_sha256": "5102b2d66a5978341253dfd504aed67593f02d6c1c4d1daf063990b38875248f",
+   "note": "\"one bird will […]\" matches \"up to 20 songs\" for one bird.",
+   "rests_on": [
+    "wp:Song/p2/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sings one song many times over, then changes to another. The bird may also make up as many as 1,000 variations on a basic theme.",
+   "key_sha256": "50239fae63abf6895b1cad853981a51d1e83693fe474e33364851a74c6d14993",
+   "note": "\"usually repeats the […]\" keeps the hedge, and \"as many as […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Song/p2/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it often pipes in the most dreary scenes, and counts its clear notes among the few snatches of bird song that enliven winter.",
+   "key_sha256": "d94b12023db81b2facc707b445a9562598194a62a94343cb6bf6c2a0ddfed33c",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which is a book of that year. \"quivering pipe is often tuned to the most dreary scenes\" and \"limpid notes being one of the few snatches of bird melody that enlivens winter\" are rendered faithfully.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–18 cm",
+   "key_sha256": "8d583ec372d9c5039f4471edc39cf292846350c4de776c6e51a62c495c621e80",
+   "note": "\"body length ranges […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 18–25.4 cm",
+   "key_sha256": "a6c34ebc1617bb0802327c196a0f5d6a9a97b48c98cbd30e4bae1142184f9313",
+   "note": "\"wingspan can range […]\" gives the same figure, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 11.9–53 g",
+   "key_sha256": "c6dd6510922d56fa6886020a95482b2be6318a30a290a0eaffb0da253c4fbbe5",
+   "note": "\"Body mass ranges […]\" gives the same figure.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "w-all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All races, on average: 32 g",
+   "key_sha256": "0a790bd3f8a4f74f9e85050d75e267bcb7e1066c2bb3f3b9c7661cecb2ec81de",
+   "note": "\"The average of […]\" gives the same figure.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "w-nom",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies melodia, on average: about 22 g",
+   "key_sha256": "3f04a863040bb485a6d1fd4ce14dece3f41df988e8865f8bc2c2f432f148b5bd",
+   "note": "\"nominate subspecies (M […] ... on average\" gives the same figure and keeps the \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is brown above, its back streaked with dark. Underneath it is white, streaked with dark, and the middle of its breast has a dark brown spot.",
+   "key_sha256": "6f582b5cf3a9de744f0929fafb8ce5a11fd357408278f8ba9158c46037f2db6e",
+   "note": "\"brown upperparts with […]\" is restated faithfully for adults.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size differs a great deal between its many subspecies. In all, 52 have been named; 25 of them are still accepted.",
+   "key_sha256": "2177c7f6b1a51375d94db12a599ceb8f7f6a389b38ce210c048f702228760822",
+   "note": "Matches \"highly variable in […]\" and \"a total of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Subspecies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the bird constant in the East but split into many races in the West, some so different that they have been taken for separate species.",
+   "key_sha256": "60da26ad680b41689362d90c21435de1f7c91e706299db647a40fd2ff32f4e47",
+   "note": "Coues 1903 says of the Song Sparrow itself that it is \"a bird of constant characters in the East, but which in the West is split into numerous geographical races, some… considered as distinct species\". The line fairly leaves out the further point about other genera.",
+   "rests_on": [
+    "g_type"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of places, but likes brushland and marshes best, salt marshes among them.",
+   "key_sha256": "2b9e6e5691d4e677cc6022156ee0bd95d8673814f5d19bd361e6f550e5cae0a2",
+   "note": "Matches \"Though a habitat […]\". Leaving out \"across most of […]\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does well close to people too: in suburbs, on farm fields and beside roads.",
+   "key_sha256": "4ac87f66c0eb2bfd43c8033aa85c496ae26bd9ae9185f3ac87b85a4d4967aff5",
+   "note": "Matches \"thrive in human […]\".",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it very abundant everywhere in shrubbery and tangle, in gardens, orchards and parks, and in swamps as well.",
+   "key_sha256": "61fe42243da165dd62cfeeb45b9f597969a96ca343eca64915a61f143d999b43",
+   "note": "Coues 1903: \"A very abundant bird everywhere in shrubbery and tangle, garden, orchard, and park, as well as swamp and brake\". Leaving out \"brake\" is an omission only.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and seeds are its main food. Small crustaceans may be eaten too by birds that live in salt marshes.",
+   "key_sha256": "fbf37264c1d0c989ab3f7ac0cf1c9a7c18251cdf6939dba1fe1852bc30953894",
+   "note": "Matches \"eat mainly insects […]\" and \"Birds in salt […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p2/s2",
+    "wp:Distribution_and_life_history/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the ground, among shrubs, or where the water is very shallow.",
+   "key_sha256": "4bd9066b8451e79f899c869652c48a7f067efbb95da8de3ecfa9b4f7ca623ba6",
+   "note": "Matches \"forage on the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "be07a9e301afc167ac082ee043d2537724b2dc22ecfcb0541f7b98ee9ba05308",
+   "note": "Matches \"three to five […]\".",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 13–15 days",
+   "key_sha256": "d1ad86ca5623360a4f5ed2bcc32453c6d28db67efdfe8e978042822117e421ca",
+   "note": "Matches \"an average incubation […]\", and the label keeps \"on average\".",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest sits on the ground in a sheltered spot, or else in a shrub or a tree.",
+   "key_sha256": "7138ab7ca06d7c3993aaf8bc30b2c9e1823b16392ec244883ccc052a7d17d1a6",
+   "note": "Matches \"nest either in […]\".",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p2/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: brown, the spots a greenish white.",
+   "key_sha256": "50f94ef0e0eb6034a7067489946342b958b36a79bb280688e2fa81c6effe0170",
+   "note": "The grounds say \"brown with greenish […]\", and the line restates this plainly.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the eggs greenish or greyish white, marked with browns in endless ways: speckled, blotched or clouded.",
+   "key_sha256": "cf31ea8efd3426629a5a877d62cad83dff6e1af2437d5ec8e3f486cac0f776c2",
+   "note": "Coues 1903 says \"greenish or grayish-white, endlessly varied with browns … either speckled, blotched, or clouded\". The line keeps the source's kind and year and adds nothing.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two or three broods may be raised, says a 1903 book.",
+   "key_sha256": "613e87cda9e655c01caa446c3bec6c33654bcd6a2642f4ac8eb4155590111c66",
+   "note": "Coues 1903 says \"Two or three broods may be reared\", and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male sings to tell others that a territory is his, and to draw females to him.",
+   "key_sha256": "ac528ff78070b0dc1fb687c0ec9a45dc12c0d66d583108a40cfece766aac3ed6",
+   "note": "The grounds say \"declare ownership of […]\". Leaving out \"fairly complex\" is no fault.",
+   "rests_on": [
+    "wp:Song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By song a bird can tell a neighbour from a stranger. A female can pick out the songs of her own mate among the neighbours’ songs, and likes them better.",
+   "key_sha256": "5057d0ec38870b45ddc7d398e76bf764bcef2621df99e35af6c3197510a89d57",
+   "note": "The grounds say the birds \"distinguish neighbors from […] that females \"distinguish (and prefer […]\". The line says the same.",
+   "rests_on": [
+    "wp:Song/p3/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A handful of birds with territories next to its own are typically the ones a song sparrow learns its songs from.",
+   "key_sha256": "91e0cbdb21cf21fce4a4da04403c798c1eb1aa89a9f0b002d24a5ab53450e66a",
+   "note": "The grounds say \"typically learn their […]\", and the line keeps \"typically\".",
+   "rests_on": [
+    "wp:Song/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The brown-headed cowbird is a parasite of the song sparrow’s nest. Its eggs look much like the sparrow’s, only slightly larger, and song sparrows can raise a cowbird chick along with their own.",
+   "key_sha256": "9a75fd37da0fd2ca9bb8015cf6e9e73fc29cb41bf64a255b2eee257e5a1854bc",
+   "note": "The grounds say the nests are \"parasitized […]\", the eggs \"closely resemble … slightly larger\", and the birds have \"abilities to raise […]\". All three parts are carried.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p2/s1",
+    "wp:Predators_and_parasites/p2/s2",
+    "wp:Predators_and_parasites/p2/s7"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song sparrows know a cowbird for a threat, and attack one that comes near the nest. Yet a later study found the attacks may draw cowbirds in: a female cowbird uses them to pick out the female sparrows more likely to raise a cowbird chick well.",
+   "key_sha256": "aea9b59dcded0b6b8ad5a23ed62d1ee9595b8a8a19482b60739c95c905272275",
+   "note": "The grounds say \"attack the cowbirds […]\" and that a \"more recent […] this \"may actually attract […] females use it to identify sparrows \"more likely to […]\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Predators_and_parasites/p2/s3",
+    "wp:Predators_and_parasites/p2/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern”. The “Middle States”, which the book names for winter, are not drawn.",
+   "key_sha256": "476b5b0cd9bb6da08e198ffe2df9d7b0af22e5956cd7c69fab221256dd855232",
+   "note": "The legend fills \"United States (main part), Canada\" for the book's \"Eastern U. S. and Canada\", and lists \"Middle States\" as \"Named in the book, not drawn\". The line describes this correctly.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States and Canada have it across most of their land.",
+   "key_sha256": "4236e369fd532332d4ed83cfc782d1990709879ef74aec217936be6829b565ff",
+   "note": "In the grounds, \"across most of […]\" is said of the bird's favoured habitats (\"brushland and marshes […]\"). It is unclear whether the sentence carries a range of the bird over most of both lands.",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the southern half of its range it stays all year. Birds of the north fly for the winter to Mexico or the south of the United States, and mix there with the ones that never migrate.",
+   "key_sha256": "d458f8b5a86d41b3cb83f787deacd4dee0041bf2e6a924f78b21b35f54f7d4f8",
+   "note": "Matches \"Permanent residents of […].\"",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very rarely one strays as far as western Europe: a few have been recorded in Norway and Great Britain.",
+   "key_sha256": "34af44d55ce2e6121e29909443b98670d1221180eb2bb60a10fceff3cfbea696",
+   "note": "Matches \"a very rare […].\"",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Taken as a whole, the species is common and widespread. It easily counts among the most plentiful native sparrows of North America.",
+   "key_sha256": "790f697020f4a6fea146386191b01563065f3bb9287b097eaca800779850cc44",
+   "note": "\"widespread and common enough\" and \"easily one of […] ... species\" among \"the native […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest life of a wild bird: 11.3 years",
+   "key_sha256": "b0510e8203af89cbd9e7506c03287a1a2b6da58df4ee3ca5f049feae535cadfd",
+   "note": "\"The maximum lifespan […]\" gives the same figure, unit and meaning.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems that a song sparrow is born afraid of hawks and owls, but has to learn to fear cats.",
+   "key_sha256": "1b962ccd7e4059c9b6f77cfb4eea7a92b7d2de178dc56fc91fe4a608bbb05b6e",
+   "note": "\"suggest that the […]\": the line keeps the hedge as \"It seems\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hawks, owls and cats all commonly prey on it.",
+   "key_sha256": "5e5654c8078400a754f97616a721373cfa5a846e46e69e64cd0e3c2de9f8fd41",
+   "note": "\"Common predators of […].\"",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Listen for the first four notes of Beethoven’s Fifth Symphony: enthusiasts report that one song, often heard in the suburbs, sounds very much like them.",
+   "key_sha256": "9716cc7fe64aa237e7bb35b64894a74f7a54da0202e9d8b9ac1e441d42c6ce26",
+   "note": "\"Enthusiasts report that […] ... Symphony No. 5.\"",
+   "rests_on": [
+    "wp:Song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2022 a study from Duke University found that a male remembers a 30-minute playlist of his songs, and uses it to arrange what he sings now and next.",
+   "key_sha256": "fd99cf7afe908b5b85fc86969460503a5d769093459916fcedce5aaaa16d7ac9",
+   "note": "\"A 2022 study […].\"",
+   "rests_on": [
+    "wp:Song/p4/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks as if a male shuffles and repeats his songs on purpose, possibly so that a female keeps listening.",
+   "key_sha256": "1c20fc5c3038de61cd5270d8debeb6ebb0c762064281328a462de48458cf5819",
+   "note": "\"The findings suggest […]\": both hedges are kept, as \"It looks as if\" and \"possibly\".",
+   "rests_on": [
+    "wp:Song/p4/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the familiar and beloved Song Sparrow, and says the authors of Citizen Bird call it “Everybody’s Darling”.",
+   "key_sha256": "ac26671350b898f76029f3dc6a9287e11d32aea48e3c0727264cce151df79052",
+   "note": "Coues, Key to North American Birds, 1903, says \"the familiar and beloved Song Sparrow, which the authors of Citizen Bird call 'Everybody's Darling'\". The book and year are right, and these words name the type species itself.",
+   "rests_on": [
+    "g_type"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Melospiza melodia. A 1903 book explains Melospiza as made of two Greek words: one for song or melody, one the name of some finch in Aristotle.",
+   "key_sha256": "bf747084e8759d17d453424ee4c7488a2cb83f39b3ba843357c023d998bd69d6",
+   "note": "Coues 1903, p. 415 gives Melospiza from Greek \"melos, song, melody\" and \"spiza, name of some Finch in Aristotle\". The line rightly speaks of the genus name only.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "6df229062083c2ba6e5964124e941835067f3c05990dba91a43ff74c713f0189",
+   "note": "The picture under \"insects\" is a scarab beetle and is held as a stand-in for the word. \"A beetle stands for insects\" says just that.",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p2/s2",
+    "wp:Distribution_and_life_history/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “one of the common winter Sparrows of the Middle States”, and the map does not draw it: no area of the map’s set has the name “Middle States”.",
+   "key_sha256": "2afca8f43398903ea22e7d3e3452d629693afebf11e19109eb55a36bfb0264cd",
+   "note": "The book's words are \"one of the common winter Sparrows of the Middle States\". \"Middle States\" is not an area name of the map's set, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole from a book of 1903, though the first line below says “most”. Mexico is a winter land that a sentence of Wikipedia’s adds. Norway and Great Britain, where the last line below has a few strays, are not filled.",
+   "key_sha256": "9047c55b4a1240f1c3b977ea982540389e34cee65f146de7c4e2b2f902179504",
+   "note": "The map lists Lives: United States (main part) and Canada, from the book's \"Eastern U. S. and Canada\", and Winters: Mexico, from the Wikipedia sentence \"migrate to the […]\". Great Britain and Norway, where \"a few recorded\" vagrants are named, are not filled.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_life_history/p1/s3",
+    "wp:Distribution_and_life_history/p1/s1",
+    "wp:Distribution_and_life_history/p1/s3",
+    "wp:Distribution_and_life_history/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S. and Canada”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c3504a827331249b73f37fcab7851de825f06f3ca9f70d10b1313bd2c356c088",
+   "note": "\"Eastern U. S.\" names the United States as part of the bird's range, so \"Lives\" fits. The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S. and Canada”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a1ed2773d4a3895dd6f88b22d1030b92957cbabbe12c13d866bf24e6ba2f8a6d",
+   "note": "\"Eastern U. S. and Canada\" names Canada as within the range. \"Eastern\" may also limit Canada to its eastern part, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e011cb18def4ddc144e44473f7a5d574ad9f79ba10a78b2e22b02a66367649ca",
+   "note": "\"northern populations ... migrate to the […]\" says the bird winters in Mexico. The \"or\" lists places the birds go, not a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8fb5d2c30d58f2c10624bfc3be4fa35c79ea09e48275b0543c2544a1b1d8804d",
+   "note": "\"classified as Species […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "699cc575e16a21f6d47f2fbfc7ff0a1cd7a5b3e6c8d8cce470f27d3cf8aca1af",
+   "note": "\"Species of Special […]\" is a state listing of subspecies, not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird of many songs",
+   "key_sha256": "6d7ac06b3403346f9e1fbdf681f06930f87cb3af8c996f509b1fdc3d9cb236d4",
+   "note": "\"one bird will […]\" and \"derives its name […]\" carry \"A bird of many songs\".",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p2/s4",
+    "wp:Song/p2/s4",
+    "voice4",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lightest to heaviest",
+   "key_sha256": "cf405559ad8b32de6b2d901d22ee424c5136844efb743d14c0210d9a7d203000",
+   "note": "The row stands over 11.9–53 g, which the sentence gives as the span of body mass: \"Body mass ranges […]\". \"Lightest to heaviest\" claims no more than that span.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ac3a58bec9d02b0bd1aeb80e8447ab39b85c2496a4af17d11efb2d5c77283aba",
+   "note": "Everything under the title concerns size or plumage: body length, wingspan, mass, the adult's brown and streaked look, size varying across subspecies, and the 1903 remark on geographic races. The title claims nothing beyond that. Whether the 1903 line rightly speaks of the genus rather than this bird alone is a question for that line, not for the title.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Subspecies/p1/s2",
+    "g_type"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "aa4704c5508eac955c1ede7a20592f153fd7deff5cd21748d931f20623ec1069",
+   "note": "The words over \"eggs 4–6\" come from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 419. That is a book of 1903, as the label says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "7ff53a300099794398788f9197d311f6d7148c01a2ba202932441995f8fcbd56",
+   "note": "Under the title stand the Red List status of least concern (Wikidata, IUCN 2021.3), the bird's abundance (\"widespread and common\", \"easily one of […]\"), and \"The maximum lifespan […].\" \"Conservation and life span\" covers these and claims no more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives in many kinds of places. Across most of the United States and Canada it likes brushland and marshes best, salt marshes among them.",
+   "key_sha256": "c7492c3f35c91513c3b095f69997d537ab445f328f1bdb4990c84cdcafb7dc07",
+   "note": "The ground says 'Though a habitat […].' The line keeps the generalist point, the preference, the salt marshes and the 'most of' hedge. Its tying 'across most' to the whole preference is a fair reading of the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_life_history/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The United States (without Alaska and Hawaii) and Canada are filled whole from a book of 1903. Mexico is a winter land that a sentence of Wikipedia’s adds. Norway and Great Britain, where the last line below has a few strays, are not filled.",
+   "key_sha256": "ef98bfbea0a7ca622d5eee5255ea7081688ec827f5d6216a08a3cef59112f4fd",
+   "note": "The note matches the map ('Lives: United States (main part), Canada. Winters: Mexico'), the Wikipedia sentence on Mexico ('migrate to the […] the strays ('a few recorded […]'). But 'filled whole from a book of 1903' can be read as the book carrying the whole main US, when Coues says only 'Eastern U. S. and Canada'.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_life_history/p1/s3",
+    "wp:Distribution_and_life_history/p1/s3",
+    "wp:Distribution_and_life_history/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza melodia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) and Canada are each filled whole, though the 1903 book they are filled from says only “Eastern U. S. and Canada”. Mexico is a winter land that a sentence of Wikipedia’s adds. Norway and Great Britain, where the last line below has a few strays, are not filled.",
+   "key_sha256": "c97bd731923b3eb033bc0fc2f57ec6a23e0ef7cf6391ddecf6467b6b4fd355b2",
+   "note": "The map fills the United States (main part) and Canada under Lives, while the 1903 Coues book says only \"Eastern U. S. and Canada\", and the note says so openly. Mexico is filled under Winters from the sentence \"migrate to the […]\". The map does not fill Norway and Great Britain, which the stray line names as \"a few recorded\".",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_life_history/p1/s3",
+    "wp:Distribution_and_life_history/p1/s3",
+    "wp:Distribution_and_life_history/p1/s4"
+   ]
+  }
+ ]
+}

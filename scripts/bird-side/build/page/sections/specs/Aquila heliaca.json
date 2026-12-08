@@ -1,0 +1,922 @@
+{
+ "bird": "Aquila heliaca",
+ "slug": "eastern-imperial-eagle",
+ "name": "Eastern Imperial Eagle",
+ "sources": {
+  "wikipedia": "Eastern_imperial_eagle",
+  "wikidata": "Q168976"
+ },
+ "why": [
+  "The lead is what people once made of this eagle: the article tells of a bird held sacred, named for the white marks it carries and chosen by a monarchy for its arms, and the game card’s own line speaks of a heraldic bird. The grown bird’s colours stand beside it, since the old name is about its white marks. The page has no picture: the packet names no figure of the book.",
+  "The article is very long (383 sentences), so the page is a choice. Where it gives numbers they are drawn: the weights of males and females, the shares of prey in one large study, the days on the eggs against the days to fledging, the pairs of one country then and now. The 1895 book stands beside the article where it has words of its own: its measures, the food, the nest, the eggs, the bird’s ways, and India, which the map fills from it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cross-bearing eagle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People in eastern Europe and nearby parts of Russia once admired this eagle and even revered it as a “sacred bird”.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its wings carry white spots, and for their shape it was widely called the “cross-bearing eagle”.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Folklore said it could turn hailstorm clouds away from where it lived, and so save farmers’ crops.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "That is why Austria-Hungary’s monarchy once picked it as its heraldic animal: the animal of its coat of arms.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mostly blackish-brown, like tar, but creamy to golden buff on the crown and the back and sides of the neck, with bold white “epaulettes” at the shoulders.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A young bird is mostly sandy yellow to pale tawny-buff, with fairly heavy streaks of dark brown. It needs 5–6 years to reach full adult plumage.",
+      "on": [
+       "wp:Description/p2/s9",
+       "wp:Description/p2/s18"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, a grown bird",
+       "stat": {
+        "id": "len",
+        "fig": "68–90",
+        "unit": "cm",
+        "as": "68 to 90 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.76–2.2",
+        "unit": "m",
+        "as": "typical wingspan of 1.76 to 2.2 m",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Five males weighed",
+        "stat": {
+         "id": "w-m",
+         "fig": "2.45–2.72",
+         "unit": "kg",
+         "as": "2.45 to 2.72 kg",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Five females weighed",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "3.26–4.54",
+         "unit": "kg",
+         "as": "3.26 to 4.54 kg",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "One survey weighed five birds of each sex."
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "As in most birds of prey, the female is usually the bigger. An 1895 book’s measures agree: its female is longer in body, tail and wing.",
+      "on": [
+       "wp:Description/p1/s4",
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "size-q",
+      "quote": "size3"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "More than other eagles of its genus, it strongly prefers places where tall woods meet plains or other open, fairly flat land. It often looks for food mainly in open country.",
+      "on": [
+       "wp:lead/p1/s7",
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Europe at least, pressure from people drove it from open lowlands into steep, wooded uplands. Since the 1990s a slow return to the lowlands has been reported from Slovakia and Hungary.",
+      "on": [
+       "wp:Habitat/p1/s10",
+       "wp:Habitat/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "small mammals",
+        "to": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p4/s19",
+        "from": "waterfowl"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, which are an 1895 book’s words. “Waterfowl” is Wikipedia’s word."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "European hare, share of prey",
+        "stat": {
+         "id": "eat-hare",
+         "fig": "27.4",
+         "unit": "%",
+         "as": "27.4%",
+         "on": [
+          "wp:Behaviour_and_ecology/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "European hamster, share of prey",
+        "stat": {
+         "id": "eat-ham",
+         "fig": "12.71",
+         "unit": "%",
+         "as": "12.71%",
+         "on": [
+          "wp:Behaviour_and_ecology/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Pheasants, share of prey",
+        "other": true,
+        "stat": {
+         "id": "eat-phe",
+         "fig": "12",
+         "unit": "%",
+         "as": "12%",
+         "on": [
+          "wp:Behaviour_and_ecology/p4/s4"
+         ]
+        }
+       }
+      ],
+      "note": "All three are shares of its food in Hungary. The hare’s is of 8,543 prey items: no study of its diet in Europe to date has been larger."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It takes any prey it can overpower: most often small to middle-sized mammals, with hares and rodents preferred. At times it takes as many birds as mammals, or more.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s8",
+       "wp:Behaviour_and_ecology/p1/s11",
+       "wp:Behaviour_and_ecology/p1/s12"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats carrion, animals found dead, all through the year, but most of all in winter.",
+      "on": [
+       "wp:Behaviour_and_ecology/p5/s7"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1895 book says it feeds much on carrion, though it also kills small mammals, birds and lizards for food.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "2 to 3 eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "as a rule, two eggs",
+         "to": "as a rule, two eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "43",
+        "unit": "days",
+        "as": "43 days",
+        "on": [
+         "wp:Breeding/p2/s12"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "The young fledge at",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "63–77",
+         "unit": "days",
+         "as": "63 to 77 days",
+         "on": [
+          "wp:Breeding/p2/s23"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair builds a very big nest of sticks, usually in a tall tree. It may be up to 1.2–1.5 m across on average.",
+      "on": [
+       "wp:Breeding/p1/s10",
+       "wp:Breeding/p1/s14"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1895 book describes a large nest of sticks, lined with a few green leaves, generally on a tree.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dull buff-white on the whole, thinly marked with spots of grey, purplish or, now and then, brown.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1895 book has them from unspotted greyish white to white much blotched with rufous, but generally white or faintly coloured.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "Almost all its prey is caught on the ground. Typically it watches at length from a fairly low perch, then often makes a short dive.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hunt1b",
+      "say": "Some prey it is known to catch on foot; it reportedly waits for ground squirrels at the mouth of the burrow.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh-book",
+      "say": "An 1895 book calls it a sluggish, heavy bird, often seen sitting on trees and sometimes on the ground in open country.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Where it breeds it calls a good deal; elsewhere it tends to keep silent, or almost. A drawn-out call is sometimes likened to a big frog’s croak.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s5"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s2",
+      "from": "a deep, harsh bark",
+      "to": "kraw-kraw"
+     },
+     "lead_in": "Its main call, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "chiefly a winter visitor to India",
+       "to": "chiefly a winter visitor to India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "From Central and South-eastern Europe to China",
+       "to": "ranging north to Southern Siberia"
+      },
+      "why": "the two ends of a stretch (“from … to …”) and a limit (“north to”); between them the book names no land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "breeds in the extreme North-west",
+       "to": "in the Deccan"
+      },
+      "why": "parts of India told by a direction, by an old province and by a tableland, two of them under a “perhaps”; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "the Indo-Gangetic plain",
+       "to": "the Indo-Gangetic plain"
+      },
+      "why": "a plain; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole for the book’s “chiefly a winter visitor to India”. The other places the book names have no fill of their own; “About this map” lists them.",
+    "on": [
+     "range1",
+     "range2",
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "SVK",
+      "HUN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding_range/p1/s1",
+      "from": "Slovakia, Hungary"
+     }
+    },
+    {
+     "area": "RU-region-central",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Breeding_range/p1/s2",
+      "from": "Central Federal District"
+     }
+    },
+    {
+     "area": [
+      "RU-region-volga",
+      "RU-region-urals"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Breeding_range/p1/s2",
+      "from": "Volga and Ural Federal Districts"
+     }
+    },
+    {
+     "area": "KAZ",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Breeding_range/p1/s3",
+      "from": "much of Kazakhstan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India is filled from a book of 1895, the other lands for sentences of Wikipedia’s; Kazakhstan and the three regions of Russia are filled whole, though those sentences say “much of” or “most of”. The lines below name much more land than the map fills, and in India the second line takes the bird only as far south as four states.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in south-eastern Europe and widely across West and Central Asia. Most populations migrate, and winter in South and East Asia, the Middle East and north-eastern Africa.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the Indian subcontinent its winter range is fairly wide, from eastern Pakistan across the south of Nepal to Bangladesh. In India it reaches south to Bihar, Madhya Pradesh, Gujarat and north-western Jharkhand.",
+      "on": [
+       "wp:Migration_and_wintering_range/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1895 book knew it in India chiefly as a winter visitor, most common on the Indo-Gangetic plain, and breeding in the extreme North-west.",
+      "on": [
+       "range2",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 1994 it was moved up to Vulnerable, and it has been on the Red List as such ever since.",
+      "on": [
+       "wp:Status/p2/s2",
+       "wp:lead/p1/s10"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Hungary, late 1970s",
+        "stat": {
+         "id": "pairs-then",
+         "fig": "10–15",
+         "unit": "pairs",
+         "as": "10–15 pairs",
+         "on": [
+          "wp:Status/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "Hungary, late 2000s, an estimate",
+        "other": true,
+        "stat": {
+         "id": "pairs-now",
+         "fig": "105",
+         "unit": "pairs",
+         "as": "105 nesting pairs",
+         "on": [
+          "wp:Status/p2/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Nowhere were the increases stronger than in Hungary."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Through history its numbers have fallen greatly. The leading cause, almost certainly, was the felling of old trees on field edges, the trees it nested in.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Electric shock at power lines is likely a major cause of death almost all over its range. In Bulgaria, radio tags showed it to be the main killer of young eagles once they had dispersed: 59% of the deaths.",
+      "on": [
+       "wp:Breeding_success_and_survivorship/p1/s15",
+       "wp:Breeding_success_and_survivorship/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "If an intruder stays on after an aerial display has begun, the quarrel may turn physical. Sometimes it leads to cartwheeling with locked talons, the birds falling until they almost hit the ground.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In one region of India these eagles were seen hunting coots and diving ducks by circling over the water: the birds were forced to dive, and were caught as they came up to breathe.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s17"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Russia and Kazakhstan it has been recorded nesting on electricity poles and towers. In several cases it took over, by force, the nests of steppe eagles on such towers.",
+      "on": [
+       "wp:Breeding/p1/s20",
+       "wp:Breeding/p1/s21"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It was formerly counted as one species with the Spanish imperial eagle of Spain and Portugal, and both were called the imperial eagle. Now the two are regarded as separate species.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1895 book on the birds of British India calls it “The Imperial Eagle”; there it is bird number 1201.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Breeding/p1/s9",
+   "why": "it speaks of Pakistan, where the bird no longer breeds: one country, no Red List status and no year of one"
+  },
+  {
+   "on": "wp:Status/p1/s12",
+   "why": "it speaks of Greece, where the bird is gone as a breeder: one country, no Red List status and no year of one"
+  },
+  {
+   "on": "wp:Status/p1/s15",
+   "why": "it speaks of Pakistan and Afghanistan, where the bird is gone as a breeder: two countries, no Red List status and no year of one"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In some cases a female is up to 10% larger in her measures than a male, and 40% heavier.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the ruler of the two weights shows the difference; the page passed 60 statements"
+  },
+  {
+   "say": "Males of one small sample averaged 1.95 m across the spread wings; females of another, 2.07 m.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "both lie inside the typical span, which is shown; a ruler in metres would end at 10 and show them as stubs"
+  },
+  {
+   "say": "It lives mainly from sea level up to 1,300 m, locally to 1,800 m, and on migration in Asia it has been recorded at 3,900 m.",
+   "on": [
+    "wp:Habitat/p1/s13"
+   ],
+   "why": "a ruler of the three heights was drafted, then a line; cut when the map took a fourth place, to keep the page at 60 statements"
+  },
+  {
+   "say": "A study of wintering birds in one district of India found it generally less active than 4 other eagle species there, yet more likely to catch its own food.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s14"
+   ],
+   "why": "it stood under the 1895 book’s “sluggish, heavy bird” and agrees with it; cut to shorten the page"
+  },
+  {
+   "say": "A few eagles that wintered in Arabia wore radio tags; in spring they covered 3,900 to 5,000 km, in four cases back to Russia and in one to Kazakhstan and China.",
+   "on": [
+    "wp:Migration_and_wintering_range/p1/s7"
+   ],
+   "why": "a good figure, cut for length: Range has the map, two lines and the book’s line"
+  },
+  {
+   "say": "Its list of prey holds 200 to 300 species or so, more than 120 of them birds.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s9",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ],
+   "why": "Food has its four tiles; the ruler of one study says more to a child than a count of species"
+  },
+  {
+   "say": "Most prey caught alive weighs under 2 kg; the smallest mammal known as prey is a 7 g harvest mouse, and cranes or large geese of possibly up to 5 kg are taken too.",
+   "on": [
+    "wp:Behaviour_and_ecology/p6/s2",
+    "wp:Behaviour_and_ecology/p7/s7",
+    "wp:Behaviour_and_ecology/p7/s16"
+   ],
+   "why": "a fourth fun fact; three sentences with three hedges make a long line"
+  },
+  {
+   "say": "In Hungary the European ground squirrel was the chief prey in 1975–1991; by 2005–2017 it gave next to nothing, as the squirrels seemingly declined.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "needs two periods and a reason to be told rightly; the ruler keeps to the one large study"
+  },
+  {
+   "say": "Reptiles are a lesser prey in most places; in Georgia they made up 29.62% of what it ate, and tortoises were regular prey in a part of Turkey.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s14",
+    "wp:Behaviour_and_ecology/p5/s2",
+    "wp:Behaviour_and_ecology/p5/s3"
+   ],
+   "why": "left out for length; the book’s line names lizards"
+  },
+  {
+   "say": "In a part of Slovakia nesting adults regularly robbed other birds of prey of what they had just caught; the saker falcons there lost so much that their nesting failed.",
+   "on": [
+    "wp:Behaviour_and_ecology/p5/s10",
+    "wp:Interspecies_predatory_relationships/p3/s5"
+   ],
+   "why": "a fourth fun fact; the taking of the steppe eagles’ nests says the same of its ways in fewer words"
+  },
+  {
+   "say": "At that wintering place in India it spent 36% of the watched hours looking for food, less than each of four other eagles there (45% to 65%).",
+   "on": [
+    "wp:Interspecies_predatory_relationships/p2/s12"
+   ],
+   "why": "a ruler of five rows was drafted and cut: five statements for one study; the line under the book’s “sluggish” tells the finding"
+  },
+  {
+   "say": "Its call tends to be given quickly, as many as 8–10 times in a row.",
+   "on": [
+    "wp:Vocalizations/p1/s3"
+   ],
+   "why": "the call itself stands in a marked block; the page passed 60 statements"
+  },
+  {
+   "say": "Mostly the female sits on the eggs; two females watched in Bulgaria did over nine tenths of it.",
+   "on": [
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s13"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "Nests on record reach 2.4 m across or more, and a depth of 1.8–2 m.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the line on the nest gives the usual size; the record carries “or more”, which no figure can show"
+  },
+  {
+   "say": "Measured eggs, 150 of them, averaged 73.3 mm by 56.5 mm; an 1895 book gives about 3 by 2·2, and about 2·7 by 2·09 for Indian eggs, naming no unit there.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "nest2"
+   ],
+   "why": "the book’s figures stand without a unit in the passage, and Nesting is full"
+  },
+  {
+   "say": "Towards 1900 Bulgaria had 1824 recorded nests; in 1979 no more than 5–12 pairs were left there.",
+   "on": [
+    "wp:Status/p1/s10"
+   ],
+   "why": "nests then and pairs later cannot stand on one ruler; Hungary’s two counts of pairs can"
+  },
+  {
+   "say": "For all Europe with European Russia the estimate of 1996 was 363–604 pairs; for 2000–2010 it was up to 1,800–2,200.",
+   "on": [
+    "wp:Status/p2/s3",
+    "wp:Status/p2/s4"
+   ],
+   "why": "the second figure stands too far from its unit in the sentence to be shown as a figure; Hungary’s rise is drawn instead"
+  },
+  {
+   "say": "For 2011 the estimates were 3000–3500 pairs for Russia and 3500–4000 for Kazakhstan, the nearest thing to strongholds it has.",
+   "on": [
+    "wp:Status/p3/s1",
+    "wp:Status/p3/s2"
+   ],
+   "why": "cut for length; the map marks Kazakhstan and three regions of Russia"
+  },
+  {
+   "say": "Other causes of its decline: its prey was depleted, and eagles ate poison baits that had been put out for wolves.",
+   "on": [
+    "wp:Status/p1/s8"
+   ],
+   "why": "cut for length; Conservation keeps the leading cause and the power lines"
+  },
+  {
+   "say": "In Bulgaria 608 dangerous electricity poles inside eagle territories were insulated.",
+   "on": [
+    "wp:Status/p2/s15"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Around Lake Baikal the pairs fell from 250–300 in the 1950s to merely 70 in 1999.",
+   "on": [
+    "wp:Status/p3/s8",
+    "wp:Status/p3/s10"
+   ],
+   "why": "the first figure stands without its unit in the sentence; one ruler of then and now is enough"
+  },
+  {
+   "say": "It belongs to the booted eagles, a subfamily of at least 38 species that all have well-feathered legs.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "needs “subfamily” explained; Its names keeps to the name"
+  },
+  {
+   "say": "Wikidata has a mass of 132 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:3"
+   ],
+   "why": "the article gives a mean egg weight of 136.8 g for one sample; a chick of nearly the egg’s weight is unlikely, so the figure may be an egg’s, and the item does not say"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero.",
+  "The lead: the article’s opening calls the bird large and dark; what it is known for among people (held sacred, named for its white marks, a monarchy’s heraldic animal) stands far down, under Status. The page takes that for the lead, with the game card’s own line in mind, and sets the grown bird’s colours beside it. The article does not say that the white spots of the old name are the white “epaulettes” of its description; the page does not say so either.",
+  "“Heraldic animal” is glossed on the page as the animal of a coat of arms; the gloss is the page’s, not the article’s.",
+  "The length: Wikipedia has 68 to 90 cm; the 1895 book has about 29 for a male and about 31 for a female and names no unit in the passage (by the look of it inches, which would be about 74 and 79 cm, inside Wikipedia’s span). The book’s measures stand as a quotation, in its own words, and the page names no unit for them.",
+  "The wingspan: Wikipedia’s typical 1.76 to 2.2 m is shown; the card prints 200 cm; Wikidata’s 197.5 cm cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown.",
+  "The weight: the article gives several samples that do not agree (five and five birds; another of a size not given; two more females). The page shows the first, as spans, and says under the ruler that it is one survey of five birds of each sex. Wikidata’s two adult masses cite the Handbook and are not shown.",
+  "The clutch: Wikipedia has 2 to 3 eggs (and, as an exception in Kazakhstan, up to four); the 1895 book has two as a rule; both are shown. Wikidata’s “litter size” of 2.4 is no whole number and is not shown.",
+  "Days on the eggs: Wikipedia’s 43 is shown; Wikidata’s 44 cites the Handbook and is not shown.",
+  "Fledging: the article gives 63 to 77 days and, two sentences earlier, first flight attempts from 60 days; the ruler shows the first under the article’s own word.",
+  "Wikidata’s eight statements “endemic to” name parks and wetlands of India, each with a web address for a source. A bird that breeds from Europe to Mongolia is endemic to none of them; none is shown.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. Two sentences of the article give the same status and the year 1994 (moved up to it then, listed so since); they stand under the status as Wikipedia’s. Three more sentences are found by the word for a bird gone from a country as a breeder; they are named in status_read.",
+  "Food: the 1895 book, written in India, where the bird winters, says it feeds much on carrion; the article has it hunting small mammals for the most part and eating carrion most in winter. Both are shown, each as what it is.",
+  "Food pictures: “small mammals” under the rat (a stand-in, read before) is the book’s; “waterfowl” under the duck (read before as fitting) is Wikipedia’s. The build has no picture of a hare, a hamster or a ground squirrel; they are told in a line and on the ruler. No pair waits for a reader of pictures.",
+  "The ruler of prey: the hare’s share is given with the count of the large study of Hungary; the hamster’s sentence, which follows it, says only “in Hungary”; the pheasant’s, in another paragraph, refers back to the large study. A second reader doubted that the hamster’s share is of the same study, so the note under the ruler says of all three only that they are shares of the food in Hungary, and names the large study for the hare alone.",
+  "The map, India: the book’s “chiefly a winter visitor to India” fills India whole as “Winters”. The book’s India of 1895 was wider than the land of that name today; the article lets the bird winter only as far south as four named states. The line under the map says the fill reaches farther south. The parts where the book has it breeding (the extreme North-west, perhaps the North-west Provinces, the Deccan on another writer’s word) are no areas of the set.",
+  "The map, the book’s range: its one line of the whole range gives two ends and a northern limit and so fills nothing; China and Europe are not filled for it.",
+  "The map, places from sentences: Slovakia and Hungary (clause “named”, as “Breeds”), Kazakhstan (clause “part”, as “Breeds”) and three regions of Russia (clause “part”, as “Lives”: the sentence has the bird in the greater part of each district it names). Russia whole was tried first, for the same sentence’s “central Russia”: it painted the Arctic and the Pacific coast, and the frame became a world map with the Pacific in its middle. The sentence names districts, and the set has areas for three of them, so those are filled: the smallest areas the sentence names. Two of the three hold exactly the provinces of the districts of their names. The third, the set’s “Volga (Russia)”, is wider than the Volga district: it also holds the North Caucasus, which the same sentence names as the bird’s, and six provinces of Russia’s far south between the two, which it does not name. A reader may rule that this area should not be filled. Not added: southern Siberia (the set’s Siberian region runs to the Arctic, and its name is not the sentence’s), the other lands of the breeding sentence (most are named for a part), Bulgaria and Romania (the page keeps to about six areas), Georgia to Mongolia (ends of the range), Cyprus, Turkey and Iran (cut-off populations), the winter lands in Africa, in the Middle East and in East Asia (pockets, parts and hedges), and Pakistan, Nepal and Bangladesh (the ends of a stretch).",
+  "The egg: the book’s colours (from unspotted greyish white to white much blotched with rufous) are wider than the article’s (dull buff-white, thinly spotted); both are shown.",
+  "The nest’s size: the sentence says the nest may average up to a span of two figures; the page keeps both the “may” and the “up to”, odd as they read together.",
+  "The line under the legend first quoted the book as “winter visitor to India”; a second reader missed the “chiefly”, and the line now quotes the book’s words whole.",
+  "Deaths of young eagles in Bulgaria: the article’s 59% is of deaths after the young had dispersed. A first wording left that out and was doubted; the page now says “once they had dispersed” and does not explain the word.",
+  "The article has slips of the pen that the page reads through: a word for a young bird where the leaving of the nest is meant, and power lines given as a thing collided with in the sentence on electric shock; the page says electric shock at power lines.",
+  "Length: 59 statements and about 1,300 words on the face, above the guide’s aim; the map’s legend with five places and its two lines, four rulers and the status take over 400 of them. The cuts made for length are among the candidates."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Garrulus glandarius",
+ "files": {
+  "sections/wikipedia/Eurasian_jay.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_jay",
+   "fetched": "2026-12-06T15:11:40Z",
+   "bytes": 304901,
+   "sha256": "4b977f6304ba59787dc8fa5144987ca24d4cf1a1e3085caf579a21c0d0a4ba4f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25354.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25354.json",
+   "fetched": "2026-12-05T02:52:14Z",
+   "bytes": 209373,
+   "sha256": "c0379d7a0e3f81ce5926d2bf79276472e946364e743525962af9f541bdb10926",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25354.html": {
+   "url": "https://www.wikidata.org/wiki/Q25354",
+   "fetched": "2026-12-06T15:11:46Z",
+   "bytes": 736007,
+   "sha256": "f62c076e6d1ec097d6d1507eb55f38a40c622fae02c68268ada7acd50a0baa05",
+   "licence": "CC0 1.0"
+  }
+ }
+}

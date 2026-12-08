@@ -1,0 +1,26 @@
+{
+ "bird": "Uria aalge",
+ "files": {
+  "sections/wikipedia/Common_murre.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_murre",
+   "fetched": "2026-12-06T17:08:04Z",
+   "bytes": 388393,
+   "sha256": "46f81fec6b12261a512e70439186355aca9128f731e304899a0bacbf86057946",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q21062.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21062.json",
+   "fetched": "2026-12-05T05:43:52Z",
+   "bytes": 184129,
+   "sha256": "d026c6f9921165be3dd59dbfb7ebbd5e7103dbfe0dacf4a2580f2e91f6ab7dee",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21062.html": {
+   "url": "https://www.wikidata.org/wiki/Q21062",
+   "fetched": "2026-12-06T17:08:20Z",
+   "bytes": 683559,
+   "sha256": "1b46ac57fb8a7392259be374009b9b7046003d1a3f437c3f81c69b62490f16b0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

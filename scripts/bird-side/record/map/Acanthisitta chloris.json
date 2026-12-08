@@ -1,0 +1,18 @@
+{
+ "bird": "Acanthisitta chloris",
+ "fills": [
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "the middle and southern portions of the North Island",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "throughout the whole extent of the South Island",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": []
+}

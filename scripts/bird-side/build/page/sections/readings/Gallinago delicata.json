@@ -1,0 +1,913 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gallinago delicata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A courting male flies in circles high up, then goes into shallow dives. The dives make a sound all their own. The show is known as “winnowing”.",
+   "key_sha256": "bf166c546042a3b88a6ba5c330c43dd4d811aa52cec13fe494f8a114bf2ef0cd",
+   "note": "Matches \"performs 'winnowing' display […].\"",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This has been seen to go on all day long, and deep into the night as well.",
+   "key_sha256": "73ad2738acd3d7a795a3778693061dc24602641085decd0ccaec87edb1efe6ed",
+   "note": "Matches \"observed 'winnowing' throughout […].\"",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winnowing sounds like a boreal owl’s call.",
+   "key_sha256": "e5802ac7cedbaf38ca19de1c08b6e8df6a5c26c726ffcb62706d749000fd29d3",
+   "note": "Matches \"similar to the […].\"",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 23–28 cm",
+   "key_sha256": "21f9f485155e37225008de1303c5e99bc53f553a1167d6c869650ee959025ec0",
+   "note": "\"Adults are 23 […] … in length\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 39–45 cm",
+   "key_sha256": "559efdcb0b91a47487a77ddbc304b570c41d5dd4b176f2e4e2e1f68f7cb7abb4",
+   "note": "\"a 39–45 […]\". The figure is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 79–147 g",
+   "key_sha256": "c417a7d71067e9c90438048e58ead583b983cbd040db9e45f00a0ac35c468eca",
+   "note": "\"Weight ranges from […])\". The metric figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This shorebird is small and stocky. Its legs are short and greenish-grey; its bill is dark, straight and very long.",
+   "key_sha256": "681e2214dbd02a1894fdff84c28fbf2470cecfb3ee2e919f76b0246cbbb7f8b1",
+   "note": "Matches \"small, stocky shorebird\" and \"short greenish-grey […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists the bill among a male’s measures: “2.50 (more or less)”, with no unit named there. The female, it says, averages smaller.",
+   "key_sha256": "64f2083555b7e682a206d73b92f918a384e5a587554fd3f0c0bcbe95af28081a",
+   "note": "Coues, Key to North American Birds, 1903: \"Length of ♂ … bill 2.50 (more or less)\" and \"♀ averaging smaller\". The quoted words name no unit, though the ellipsis may hide one.",
+   "rests_on": [
+    "bill",
+    "weight"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is mottled brown above and pale below. A dark stripe runs through the eye; over it and under it are light stripes. The wings are pointed.",
+   "key_sha256": "ef44bf39ef3ee05a63e05d180fa89224ef288b5cbb30063046e28331b1ac9e3d",
+   "note": "Matches \"mottled brown on […]\" and \"The wings are pointed.\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the adult: the crown is black with a pale ochre stripe down the middle, the upper parts brownish-black, varied with bright bay and tawny. The scapular feathers, edged with tawny or whitish, form two lengthwise stripes on each side when the wings are folded.",
+   "key_sha256": "825c22543f620cb5be3b66e58a8a351222bcc8dea622148844a88cadc91137b4",
+   "note": "Follows Coues 1903: \"Crown black, with a pale ochrey middle stripe … scapular feathers … edged with tawny or whitish, forming two lengthwise stripes on each side when wings are folded.\" The line only leaves out \"smoothly and evenly\".",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in wet meadows, bogs and marshes, and on tundra.",
+   "key_sha256": "1603c017397c0daf2e2782db25fe2638c8dbea76d6bd4a775b2ff0ca7514e926",
+   "note": "The grounds say \"They breed in […]\". The line keeps the habitats and leaves out the places.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts it in the open wet places of North America.",
+   "key_sha256": "90d4c5c8381bae99469b9cbcac2fdab268386fc7546698b7c5dac3e949f62d05",
+   "note": "Coues 1903 says \"Open wet places of North America, at large\". The line matches the source and the year.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds in soft mud. There it probes, or picks up food that it sees.",
+   "key_sha256": "4bba30533b49ab369755bc9a10e6586b24740bba8fc903adcf67f6f5cd34f8dc",
+   "note": "The line matches \"They forage in […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats earthworms, insects and plant material.",
+   "key_sha256": "a1c393b40988a4d1ecd7503971c83b87776d4d669b093879beb0f1cdae824008",
+   "note": "The line matches \"eating insects, earthworms […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: moderately pear-shaped, greyish-olive with a more or less brownish shade. Their bold, numerous markings are umber-brown in varying shades, most of them on the larger end; usually there are sharp scratchy lines of black too.",
+   "key_sha256": "e253782a94998e7bd30e004675a967156d95fffc74bc1cf9bd844129b1c8d28a",
+   "note": "The line keeps \"moderately pyriform, grayish-olive, with more or less brownish shade; markings bold and numerous, most so on the larger end, of varying shades of umber-brown; usually also sharp scratchy lines of black\", with its hedges.",
+   "rests_on": [
+    "egglook"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives the size of the eggs as “1.55 × 1.15” and names no unit there.",
+   "key_sha256": "2d768f017ec2cb2355b74c5379b3e2d518ab01d0d866868f9cf312b8f7c2c041",
+   "note": "The quoted text is \"Eggs 3–4, 1.55 × 1.15\", and no unit stands with the figure.",
+   "rests_on": [
+    "egglook"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, says a 1903 book, is a mere hollow in the grass or moss of a bog.",
+   "key_sha256": "c65d9860bb4ad13daaa2ea1cd3877f1ae8533609fd933581b263059ad45f9ab4",
+   "note": "Coues 1903 says \"Nest a mere depression in grass or moss of the bog\". \"Hollow\" is a plainer word for \"depression\".",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, in a spot that is well hidden.",
+   "key_sha256": "9ecd037bedea8efac4980a72f2a4a05b1b6a7114c5e4f46174a2e9fceca11a2f",
+   "note": "The line matches \"They nest in […].\"",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks are mottled, says a 1903 book: white, ashy, ochre and dark brown.",
+   "key_sha256": "ca674cb650271ced3fa037e13ea4a5908a10271f95b385ac0e7fe59864f3961f",
+   "note": "Coues 1903 says \"chicks mottled with white, ashy, ochrey, and dark brown\". \"Ochre\" is a plain form of \"ochrey\".",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is well camouflaged and usually shy. It hides close to the plants of the ground and flies up only when something comes close.",
+   "key_sha256": "de9fed068618d9ca65984a57e31644250bccebc9935748ff2526cca475589ed7",
+   "note": "The line matches \"Well-camouflaged, they […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies off in zig-zags through the air, one after another, to confuse predators.",
+   "key_sha256": "de61388cfbd559edb1f039ec0fc0c3b16dc81b32ddc76056e648394f75602e6e",
+   "note": "The ground says \"fly off in […]\". \"One after another\" is a plain rendering of \"series\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may be that a changing climate brings these birds to the range where they breed earlier than 100 years ago, and lets them leave later.",
+   "key_sha256": "b31b094ee2a695597a415a4e4c37b71812056d6baba692792d9fc1a0e52f902f",
+   "note": "The hedge \"It may be that\" is kept. The line also keeps \"breeding range earlier […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Ohio, for one, records of 1906 give late April as an average date of migration. Today most of the snipes there are already on their breeding grounds by that time.",
+   "key_sha256": "1ca3eb12a6c9952957e06129356694e108e227a9e9d8e4c4418e7e0193488455",
+   "note": "The ground says \"In Ohio for […]\". The line matches this.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "North America is filled whole, from Greenland to Panama, though the book says only its open wet places. The West Indies are drawn as the Caribbean, and South America is filled whole. The book’s words on where the bird breeds give a limit and a direction, and are not drawn.",
+   "key_sha256": "5354e0dfe82aa1c5a91532d04eea1dbead3d59df8d18e3846a7a6d5cd0880537",
+   "note": "\"From Greenland to Panama\" is not in any ground; the legend says only \"on the map: North America\" and the picture's extent is given in degrees. The rest matches the legend: Caribbean and South America for winter, and the book's breeding words listed as \"not drawn\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands are Canada, the north of the United States and, in Russia, the Chukchi Peninsula.",
+   "key_sha256": "061ef690b715deb20aef796e75218256cb3223190e52bfb5a951d7d669bd5c6e",
+   "note": "The ground says \"breed ... in Canada and […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific coast of the United States it stays the whole year.",
+   "key_sha256": "cbfe4697d9e8bd1d02829a346413639108b82698fbd05cb66d3450773f81f499",
+   "note": "The ground says \"year-round residents […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population of the east migrates: to the south of the United States, to the Caribbean and to the north of South America.",
+   "key_sha256": "0ad08e9fa3194c05881fb3a06d8a79e612ab1d691aaef585713273a1b4092e1d",
+   "note": "The ground says \"The eastern population […]\".",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it migratory. It breeds, the book says, from the Northern States northward, but chiefly beyond the United States; in winter it goes south into the West Indies and South America, though many stay in the United States.",
+   "key_sha256": "31fb493a7e09e0b24c18e8fbdf26908fb399f264ee8f0a7717f1d78ceb6dc9e2",
+   "note": "The book is Coues, Key to North American Birds, 1903: \"migratory; breeds from the Northern States northward, but chiefly beyond U. S.; S. into the West Indies and South America in winter, though many remain in the U. S.\" The line renders this faithfully.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the 1800s drew to a close, hunting and the destruction of habitat cut down its numbers.",
+   "key_sha256": "e7b3cbb731cb9f6baf399a52d55804882d87fbbf6d7dfd3fd34cde0bd245ed0f",
+   "note": "The ground says \"reduced near the […]\".",
+   "rests_on": [
+    "wp:Population/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a favourite game-bird. Under one of the book’s figures of the snipe, the caption names “Sport with Gun and Rod” as where the picture came from.",
+   "key_sha256": "01edf290645487b0897099956257e633082b5b7f078cbce989c3c8c01f0f6378",
+   "note": "The 1903 book says \"this favorite game-bird\". The delicata entry cites Fig. 560, whose caption reads \"From 'Sport with Gun and Rod.'\"",
+   "rests_on": [
+    "habits",
+    "cap560",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is still fairly common. Where wetland is drained on a large scale, though, the snipes of that place are sensitive to it.",
+   "key_sha256": "c12ef9063e77c29c75b682ab8d8d972bc5d2e9a0dfa6ccd1530f30b72a73d9e2",
+   "note": "\"remains fairly common ... although local populations […]\" carries both sentences. Leaving out the IUCN clause is an omission, not a fault.",
+   "rests_on": [
+    "wp:Population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Delicata, the second word of its scientific name, is Latin for “dainty”.",
+   "key_sha256": "cdb8dc090b499b70ca1a259345c1807cd771287221998274f69e105682496d23",
+   "note": "\"The specific name […]'\" and \"Gallinago delicata\" show that it is the second word and what it means.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains the word this way: “not in poor health, but dainty, as the bird is when served on toast”.",
+   "key_sha256": "c2d1626b4c465d2b672170b9b0faa17d0f9a4eb9965ea0a4cd2b180fee22d7f2",
+   "note": "The quote matches \"not in poor health, but dainty, as the bird is when served on toast\", and the source is Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book declines to describe how the bird lives: its general habits, it says, “are too well known to require remark”.",
+   "key_sha256": "395ccf31c222b1435a378ce80ee4153a91088d04b6fc13c0d86677fb5ea68ca6",
+   "note": "\"The general habits of this favorite game-bird are too well known to require remark\" (Coues, 1903) supports the book passing over the bird's habits.",
+   "rests_on": [
+    "habits"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two marks tell it from the common snipe. The white edge at the back of its wings is narrower, and its tail has eight pairs of feathers where the common snipe’s typically has seven.",
+   "key_sha256": "ed8fab1a174325038fcf87d8e50b6bd7c8214ec3c2c25f496d83cd92b29bf948",
+   "note": "\"narrower white trailing […]\". The hedge \"typical\" is kept as \"typically\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds 16 feathers in a normal tail. The two outer ones on each side, it says, are abruptly smaller, shorter and much narrower.",
+   "key_sha256": "dfc022be473cf814e4977e6b23c63107b074be3abfad6988b33f6a0c48e28ef9",
+   "note": "\"the tail is normally composed of 16 feathers, the two lateral of which on each side are abruptly smaller, shorter, and much narrower\" (Coues, 1903).",
+   "rests_on": [
+    "tail"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “Wilson” in its name is Alexander Wilson, an American ornithologist whom the name honours.",
+   "key_sha256": "96e169ce7eba2fbb73d62eeb7f420a7d1290a06b4c37015f1e646b5f24ff6c27",
+   "note": "\"Its common name […].\"",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with the names American Snipe and Wilson’s Snipe.",
+   "key_sha256": "0b24d9cefa1873285c982932ee97e12b3d85f579f5b8c8d1ddbec94a859ed1b2",
+   "note": "The entry \"G. delicata ...\" is followed directly by \"American Snipe. Wilson's Snipe.\" (Coues, 1903, p. 806).",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gallinago, the name of its genus, comes from Neo-Latin, where it means a snipe or a woodcock. The word is made of gallina, “hen” in Latin, and -ago, an ending that means “resembling”.",
+   "key_sha256": "394b3b2f852b627e63c1542f0f56785520b0657263aa9f54d4fb0d304be9b4f4",
+   "note": "\"Gallinago is Neo […]'.\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 2003 the common snipe and this bird were counted as one species, of which it was a subspecies. Then it became a species in its own right, though not every authority accepted that at once.",
+   "key_sha256": "ab7403b9b5c939eadd6fee7d779f37ffb44e0cc2bd21130743a0cb4af63f25b4",
+   "note": "\"considered to be […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “the genuine Snipe” and says it is distinct from any European species, though it closely resembles two of them.",
+   "key_sha256": "bfbe3430aff2355e308d70b6e3d5be258f395aa53daf04c5d59b3a5258f48fc2",
+   "note": "The grounds say: “This is the genuine Snipe … distinct from any European species, though closely resembling two of them”. The book is Coues, 1903.",
+   "rests_on": [
+    "genuine"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists more names for it: Common Snipe, “English” Snipe, Meadow Snipe, Marsh Snipe, Guttersnipe, Jack-snipe, Shad-bird, Alewife-bird and Shad-spirit.",
+   "key_sha256": "e54ace119762f3927b6ffcb1afa8ba83fba5153450ff17f8e6040535f06cae08",
+   "note": "The list matches the grounds name for name: Common, “English”, Meadow and Marsh Snipe, Guttersnipe, Jack-snipe, Shad-bird, Alewife-bird, Shad-spirit.",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls “English” Snipe a misnomer, because the bird is, in its words, “indigenous to this country”. Sportsmen, it says, most commonly called it “Jack-snipe”; said in England, that name would be understood as G. gallinula, a European species.",
+   "key_sha256": "a5300f13a401a63e7030da86b9a28f4948c4c99f7ef7c4033fec79923a1793f7",
+   "note": "The grounds say “misnomer, as it is indigenous to this country” and “commonest name with sportsmen is ‘Jack-snipe’ … if said in England it would be understood as G. gallinula”. G. gallinula is one of the two European species the same passage names.",
+   "rests_on": [
+    "genuine",
+    "jack"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s two figures are of males, and both reach higher than Wikipedia’s. “Extent” is the book’s word; this page takes it to be the spread of the wings.",
+   "key_sha256": "89693ff9ce1039bd01af409747304ba856dc7a68401f9f4e076443f753ffa01d",
+   "note": "“Length of ♂ 10.50–11.50; extent 17.50–19.50” is 26.7–29.2 cm and 44.5–49.5 cm, so the figures are given for the male. Both tops exceed Wikipedia’s 28 cm and 45 cm, and the line openly says it takes “extent” to mean the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word.",
+   "key_sha256": "f4d03ebcb19073a3ceccc04187743dbb582a75992c71075c15b14498b78eae70",
+   "note": "Wikipedia says “eating insects”, and the picture is a beetle judged a stand-in for the word. The note claims no more than that.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds from the Northern States northward”, and the map does not draw it: a limit and a direction (“from … northward”), and no area of the map’s set is named “the Northern States”.",
+   "key_sha256": "db6757d54766031aca5cfea43417578e42a56fe7de4f8d4c3063a6ebf1cdfff3",
+   "note": "“breeds from the Northern States northward” is a limit and a direction. “the Northern States” is not a name in the map’s set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “chiefly beyond U. S.”, and the map does not draw it: a direction (“beyond”): the book names no land there.",
+   "key_sha256": "3edde2bba9833c6bc8f87a58a56da5fee3b84ce329d2eaec4b8d4f429d1b7da5",
+   "note": "“chiefly beyond U. S.” gives a direction and names no land.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “many remain in the U. S.”, and the map does not draw it: the United States is already filled, as a part of North America; the book has the bird there in the breeding season too, so the map keeps “Lives” for it and does not turn it into a winter land.",
+   "key_sha256": "945ef8911b137bde8f0372989fb63a22f3feadbc1251dd29a1ceb435c88d5af7",
+   "note": "“many remain in the U. S.” speaks of winter. The book also has the bird breeding “from the Northern States northward”, and North America (holding the US) is filled “Lives”.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903, but for Canada, marked “Breeds” for a sentence of Wikipedia’s. The United States stays “Lives”, though the lines below tell more of its north, its south and its Pacific coast. South America is filled whole; a line below names only its north. The Chukchi Peninsula is not drawn.",
+   "key_sha256": "c8e364eb9d45d491a494ec744b2df7f0eb83c7450e73bbb3429b3323e4cb62e3",
+   "note": "The map’s words are: Lives: North America; Breeds: Canada (from Wikipedia’s “They breed … in Canada”); Winters: Caribbean, South America. Wikipedia names only “northern South America”, and no Chukchi fill is listed.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Breeding_and_habits/p1/s1",
+    "wp:Breeding_and_habits/p1/s1",
+    "wp:Breeding_and_habits/p1/s2",
+    "wp:Breeding_and_habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America, at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "27f108c622a86548bd7b14b4c0a1900c871b5c4c1e7ac93256dbf334437362e5",
+   "note": "“Open wet places of North America, at large” names the area and says the bird is found there, which carries “Lives”. The area also holds the West Indies, which the book names as a winter range; the bird is found there too, so “Lives” still holds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “S. into the West Indies and South America in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b3286f4b108a8a513dae60aa67793b57bc3754fbcd7ab1ac689375d5aa714ac6",
+   "note": "The book says \"S. into the West Indies ... in winter\", and West Indies is another name for the Caribbean, so Winters fits. The book may not mean every listed island (e.g. Aruba, Curaçao), but the rule allows a part.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “S. into the West Indies and South America in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "44354b6040883c6e8f8903b3d2c897d0c3afdb0a5521eba9d64b1a477b081250",
+   "note": "The book says \"S. into ... South America in winter\", which names the continent as a place it winters. The book likely means only part of it, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "07cfc7362317b5e330b0f68c0a6363a4c2e46fef07dd8a65e51d88e924fc5680",
+   "note": "The sentence reads \"They breed in […]\", with no hedge, so Breeds fits.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "91a3a15e311f3afca044009ee364e849bc0453806d1ab86f1cba9ed12287e902",
+   "note": "\"not considered threatened […]\" states no other Red List status and no year. It agrees with least concern.",
+   "rests_on": [
+    "wp:Population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The winnowing display",
+   "key_sha256": "f4678cc48dd869caf8a76d2afb0c8a69e52004390a118643d4f822bfaacb3b48",
+   "note": "Every line under the title is about the \"winnowing\" display: the circles and dives, the sound, its timing and the likeness to a boreal owl.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p3/s1",
+    "wp:Breeding_and_habits/p3/s2",
+    "wp:Breeding_and_habits/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, of various specimens:",
+   "key_sha256": "324cdfcafe2688c944a4b59fafe4f21ea9d8d0a7c786e49578f72193c580caf2",
+   "note": "The grounds read \"Weight of various specimens 3 oz. 4 dr. to 4 oz. 3 dr.\" and give Coues, Key to North American Birds, 1903, which is a book.",
+   "rests_on": [
+    "weight"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f04e0187c2763b9ea635350da2405b2f2591534a801f15a0ecbc17c2ac388b0c",
+   "note": "The figure 23–28 cm is the adults' \"length\" in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length, in a 1903 book",
+   "key_sha256": "09a5d9146b42f06168246322eacdb4c3cf396786f2669c1c880ccd52f234dfbd",
+   "note": "The book gives \"Length of ♂ 10.50–11.50\" (inches, about 26.7–29.2 cm), so the figure is the male's, from the 1903 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "e12d4ea1f73988274f7410efb09c144484b48f893becc4ba7d921483e1f025f8",
+   "note": "The figure 39–45 cm is the \"wingspan\" in the sentence, which \"wings, spread\" fairly names.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s “extent”, in a 1903 book",
+   "key_sha256": "cc13019244788e2a5c31b0b9698f7dec69684ab625321fe7a8eb731753140049",
+   "note": "The book has \"Length of ♂ 10.50–11.50; extent 17.50–19.50\": the extent follows the male's length in the same clause, and 17.5–19.5 in is 44.5–49.5 cm. The word \"extent\" is quoted from the book.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "eea9fe48f7391b42aa97054fdb47698e3bd70961c508c03036f1543c1f5df26d",
+   "note": "Everything under the title is size or appearance: length, wingspan and weight figures, the 1903 book's measures, legs, bill, plumage, eye stripes and pointed wings. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "weight",
+    "len",
+    "ext",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "bill",
+    "weight",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "look"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat and food",
+   "key_sha256": "404ce8dcdb3f6d631bd1fa2532463927156052d9488360e801e2aefe74dd555b",
+   "note": "Under the title stand where it breeds ('marshes, bogs, tundra […]'), the 1903 book's 'Open wet places of North America', and how and what it eats ('forage in soft mud… insects, earthworms, and […]'). Both halves of the title are covered.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s1",
+    "range",
+    "wp:Breeding_and_habits/p2/s1",
+    "wp:Breeding_and_habits/p2/s1",
+    "wp:Breeding_and_habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "f46614a2cdeece9a2a589754ab9066089a2b2fc0ca89d2caf55b11f0410cba7d",
+   "note": "Coues gives 'Eggs 3–4' in the bird's breeding entry, which reads as the number of eggs laid in one nest, so 'Eggs in a clutch' names that figure fairly.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "d6b9445e54e93afd555c389b60ef0d6c36d91439d849018c071674beaf722524",
+   "note": "The figure rests on Elliott Coues, Key to North American Birds, 1903 ('Eggs 3–4'), so 'A 1903 book's words' names the right kind of source and year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the line only introduces that value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book says only its open wet places. The West Indies are drawn as the Caribbean, and South America is filled whole. The book’s words on where the bird breeds give a limit and a direction, and are not drawn.",
+   "key_sha256": "df96de9e4fcc7f962005167b8059791166f81007d424112bf863e2fb6ec91ac6",
+   "note": "The map's own account bears out each claim: Lives is North America, filled from the book's \"Open wet places of North America, at large\"; Winters is Caribbean and South America, filled from \"S. into the West Indies and South America in winter\". It also lists \"breeds from the Northern States northward\" as named in the book but not drawn, a limit and a direction, while the Breeds fill of Canada comes from Wikipedia's words.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallinago delicata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It may be that a changing climate makes these birds arrive earlier on the range where they breed than 100 years ago, and leave it later.",
+   "key_sha256": "9593d463a227c938911506da783322aa8c9233d9b6975bdaff65172bdd3b0f60",
+   "note": "The ground says \"It may be […]\"; the line keeps the hedge \"It may be\" and only puts \"move to\" as \"arrive\", adding nothing.",
+   "rests_on": [
+    "wp:Breeding_and_habits/p1/s4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,907 @@
+{
+ "bird": "Cuculus canorus",
+ "slug": "common-cuckoo",
+ "name": "Common Cuckoo",
+ "sources": {
+  "wikipedia": "Common_cuckoo",
+  "wikidata": "Q18845"
+ },
+ "why": [
+  "The article opens with one habit and spends most of its length on it: the cuckoo’s eggs go into other birds’ nests, and its chick clears the nest. So the lead is that habit, with the two numbers the article has for it (host species on record, nests one female may visit) and the hosts an 1895 book found in India. The packet names no figure of the book, so the page has no picture and opens with its lead.",
+  "Where the article gives numbers they are drawn: the bird’s length against its spread wings, male against female, a young cuckoo’s days to fledging against a reed warbler’s. Habitat was one clause and stands with Range under “Where it lives”. The map is the 1895 book’s (India, Myanmar, Afghanistan and Australia), with Europe and Africa added for two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Eggs in other birds’ nests",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The cuckoo is a brood parasite: its eggs are laid in other birds’ nests, above all those of reed warblers, meadow pipits and dunnocks.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Kinds of birds recorded as hosts",
+       "stat": {
+        "id": "hosts",
+        "fig": "100",
+        "unit": "species",
+        "as": "More than 100 host species",
+        "on": [
+         "wp:Egg_mimicry/p1/s1"
+        ],
+        "q": "over"
+       }
+      },
+      {
+       "kicker": "Nests one female may visit in a season",
+       "stat": {
+        "id": "visits",
+        "fig": "50",
+        "unit": "nests",
+        "as": "up to 50 nests",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A hatched cuckoo chick sets its back against the hosts’ eggs and rolls them over the rim of the nest. Host chicks that hatched first go the same way.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Chicks/p1/s4",
+       "wp:Chicks/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1895 book on the birds of British India tells of its eggs found there in the nests of pipits, bush-chats and the magpie-robin.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32–34",
+        "unit": "cm",
+        "as": "32–34 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "55–60",
+        "unit": "cm",
+        "as": "55–60 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "130",
+         "unit": "g",
+         "as": "around 130 grams",
+         "on": [
+          "wp:Description/p5/s2"
+         ],
+         "q": "about",
+         "others": [
+          {
+           "id": "w-m-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight, roughly",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "110",
+         "unit": "g",
+         "as": "110 grams",
+         "on": [
+          "wp:Description/p5/s2"
+         ],
+         "others": [
+          {
+           "id": "w-f-wd",
+           "wd": "P2067:3"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Every grown male is slate-grey. On his breast the grey stops sharply where barred underparts begin. His iris, the ring round the eye, his feet and the bill’s base are yellow.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Caterpillars” is an 1895 book’s word; “insects” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is insects. Hairy caterpillars, which many birds find distasteful, are its special favourite.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1895 book lists its food as caterpillars, grubs, worms and soft-bodied insects.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Days until the chick hatches",
+       "stat": {
+        "id": "hatch",
+        "fig": "11–13",
+        "unit": "days",
+        "as": "11–13 days",
+        "on": [
+         "wp:Chicks/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A cuckoo chick, hatching to fledging",
+        "stat": {
+         "id": "fledge",
+         "fig": "17–21",
+         "unit": "days",
+         "as": "about 17–21 days",
+         "on": [
+          "wp:Chicks/p4/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A Eurasian reed warbler chick, hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "rw-fledge",
+         "fig": "12–13",
+         "unit": "days",
+         "as": "12–13 days",
+         "on": [
+          "wp:Chicks/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In each kind of host nest the cuckoo’s eggs look like the host’s own, though they are bigger.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "An 1895 book finds the eggs very varied in colour: the ground white to pink, with spots, streaks and mottling of brownish or yellowish red and pale purple.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A cuckoo tends to lay in a host’s nest on the very day the host begins its clutch, or the day before.",
+      "on": [
+       "wp:Egg_mimicry/p5/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "When a hen cuckoo’s timing does not fit the eggs that Eurasian reed warblers have already laid, she eats the lot. The hosts must then begin a new brood.",
+      "on": [
+       "wp:Chicks/p4/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A grown cuckoo mimics the sparrowhawk, a hunter of grown birds: both have barred underparts. The likeness wins a female time to lay without being attacked.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Mimicry_in_adults/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1895 book says its swift flight is singularly like a hawk’s.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male sings “goo-ko”, usually from a perch out in the open. The female’s call is loud and bubbling.",
+      "on": [
+       "wp:Voice_and_courting/p1/s1",
+       "wp:Voice_and_courting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1895 book says this two-syllable call gives the bird its name in many languages, and is heard only in the breeding season, only from the male.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "in almost any part of India, Ceylon, or Burma",
+       "to": "in almost any part of India, Ceylon, or Burma"
+      }
+     },
+     {
+      "area": "AFG",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "the hills of Afghanistan",
+       "to": "the hills of Afghanistan"
+      }
+     },
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "and even in Australia",
+       "to": "and even in Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "Ceylon",
+       "to": "Ceylon"
+      },
+      "why": "the book goes on to say that to the southward the bird is of rare occurrence, and those words can be read of Ceylon; the page leaves a land in such doubt unfilled"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "throughout the greater part of the Old World",
+       "to": "throughout the greater part of the Old World"
+      },
+      "why": "no area of the map’s set has that name, and the book speaks only of the greater part of it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "throughout the Himalayas",
+       "to": "throughout the Himalayas"
+      },
+      "why": "a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "Baluchistan",
+       "to": "Baluchistan"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "in the forest country between Chutia Nagpur and the Godávari",
+       "to": "in the forest country between Chutia Nagpur and the Godávari"
+      },
+      "why": "a stretch of country told by its two ends (“between … and …”); no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "common in Karennee",
+       "to": "a very young bird in Pegu"
+      },
+      "why": "no area of the map’s set has either name, Karennee or Pegu"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is left plain, since the book’s “to the southward is of rare occurrence” can be read of it. “About this map” lists what else is not drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "nest1",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-europe",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Lifespan_and_demography/p1/s2",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. Australia is filled for the book’s words; no line below names it.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "vag",
+     "hab1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It winters in Africa. For the summer it migrates to Europe and Asia, where it is widespread; in Europe the birds come in April and leave again in September.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "vag",
+      "say": "Vagrants have strayed to Iceland, the Faroe Islands, Greenland, the United States and Barbados, among other countries.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is essentially an open-country bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1895 book finds it common all through the Himalayas and in the hills of Afghanistan in May and June, the breeding season, and says that from July to April it may be met in almost any part of India.",
+      "on": [
+       "nest1",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the world its numbers appear to be going down.",
+      "on": [
+       "wp:Lifespan_and_demography/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Decline in England, 1995 to 2015",
+       "stat": {
+        "id": "eng",
+        "fig": "69",
+        "unit": "%",
+        "as": "a decline by 69%",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Increase in Scotland, 1995 to 2015",
+       "stat": {
+        "id": "sct",
+        "fig": "33",
+        "unit": "%",
+        "as": "an increase by 33%",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Two weeks after hatching, a young cuckoo is about three times as big as a grown Eurasian reed warbler.",
+      "on": [
+       "wp:Chicks/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It begs fast: experiments showed that its call sounds like a whole nestful of the hosts’ own chicks, which persuades them to feed it.",
+      "on": [
+       "wp:Chicks/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A female can keep an egg in her body 24 hours longer before laying it. Her chick can then hatch ahead of the hosts’ chicks and throw out their unhatched eggs.",
+      "on": [
+       "wp:Egg_mimicry/p7/s2",
+       "wp:Egg_mimicry/p7/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An old tale said cuckoos turn into hawks in winter, which explained why none were seen outside the summer.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Aristotle would not have it: cuckoos, he noted, lack the talons and the hooked bills that such predators have.",
+      "on": [
+       "wp:In_culture/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name copies the male’s call; so does its genus name. Cuculus is Latin for the cuckoo, canorus for melodious (from canere, to sing).",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word reached English from Old French, in which it was cucu. A song of around 1240, “Sumer Is Icumen In”, is the oldest record of it in English.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1895 book heads its account “The Cuckoo”. Among the names it lists are Phuphu, Kupwah, Kukku and Akku.",
+      "on": [
+       "H:s",
+       "names"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Lifespan_and_demography/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Europe’s breeding birds are put at around 12.6 to 25.8 million, out of an estimated 25 to 100 million in the world.",
+   "on": [
+    "wp:Lifespan_and_demography/p1/s2"
+   ],
+   "why": "cut for length when the lines of the map had grown: the page stood at 1,033 words. The build has no unit for millions of birds, so it could only be a line"
+  },
+  {
+   "say": "The article gives the first two lines of the old song in today’s English: summer is here, and the cuckoo is to sing loudly.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "it stood as a block of Wikipedia’s own words (seven words) and was cut for length; a line of the page’s own could not give the translation without those words"
+  },
+  {
+   "say": "Some grown females are rufous instead of grey: reddish-brown above, barred in black or dark grey. The form is seen now and then in grown females, more often in young birds.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p3/s1"
+   ],
+   "why": "cut for length: the page had passed 1,000 words; the male’s look stands"
+  },
+  {
+   "say": "Its tail is 13 to 15 cm long.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "cut for length; the ruler keeps the length against the spread wings"
+  },
+  {
+   "say": "Wikidata has a wingspan of 58 cm.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s 55 to 60 cm, which stands; the card prints 57"
+  },
+  {
+   "say": "Wikidata has 12 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "it lies inside Wikipedia’s 11 to 13 days, which stands"
+  },
+  {
+   "say": "Wikidata has a weight of 3.22 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no hatchling’s weight to set beside it, only the egg’s, 3.2 g"
+  },
+  {
+   "say": "One egg is 22 by 16 mm and has a weight of 3.2 g.",
+   "on": [
+    "wp:Egg_mimicry/p7/s1"
+   ],
+   "why": "cut for length; Nesting has its four tiles"
+  },
+  {
+   "say": "Now and then it also eats eggs and chicks.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "cut for length; Nesting tells of the hen that eats a whole set of reed warbler eggs"
+  },
+  {
+   "say": "In breeding time the male typically sings 10 to 20 times in a row, a second or so apart, then rests some seconds.",
+   "on": [
+    "wp:Voice_and_courting/p1/s2"
+   ],
+   "why": "cut for length; the build has no unit for seconds, so it could only be a line"
+  },
+  {
+   "say": "In April the song is a falling minor third; later in the season the gap is wider, up to a fourth, and in June other calls may come. An old rhyme has the bird change its tune in June.",
+   "on": [
+    "wp:Voice_and_courting/p1/s4",
+    "wp:In_culture/p4/s6"
+   ],
+   "why": "musical terms that a child of ten would need explained; a fourth fun fact"
+  },
+  {
+   "say": "A cuckoo clock copies this bird’s call with pipes and bellows, and its bird is a mechanical one.",
+   "on": [
+    "wp:In_culture/p4/s5"
+   ],
+   "why": "cut for length: about a clock more than about the bird; the old tale of the hawks is the livelier fact about people"
+  },
+  {
+   "say": "In breeding time it often perches in the open, wings hanging and tail up.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The oldest cuckoo on record in the UK lived just under seven years.",
+   "on": [
+    "wp:Lifespan_and_demography/p1/s3"
+   ],
+   "why": "a record by itself, of one country"
+  },
+  {
+   "say": "Females fall into groups, each keeping to one host species and laying eggs coloured and patterned like that host’s.",
+   "on": [
+    "wp:Egg_mimicry/p2/s1"
+   ],
+   "why": "the line on the eggs says they look like the hosts’; the groups’ name and the genetics behind them are hard for a child of ten"
+  },
+  {
+   "say": "Cuckoos that use dunnocks’ nests lay white eggs speckled with brown beside the dunnock’s blue ones, and the dunnocks, it seems, cannot tell them apart.",
+   "on": [
+    "wp:Egg_mimicry/p3/s4",
+    "wp:Egg_mimicry/p3/s7"
+   ],
+   "why": "it is the one exception to the line on the eggs and needs the redstart’s story beside it; Nesting is full"
+  },
+  {
+   "say": "In one study in central Hungary, 64% of great reed warbler nests held cuckoo eggs; two thirds of the warblers accepted them.",
+   "on": [
+    "wp:Egg_mimicry/p4/s1",
+    "wp:Egg_mimicry/p6/s1"
+   ],
+   "why": "one study of one host in one country; a ruler of its shares would have taken four more statements"
+  },
+  {
+   "say": "Finland’s hosts on record are the common redstart and the brambling; Hungary’s is the great reed warbler.",
+   "on": [
+    "wp:Egg_mimicry/p1/s1"
+   ],
+   "why": "the lead names the three hosts that the article’s opening gives"
+  },
+  {
+   "say": "It first breeds when two years old.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Edward Jenner described how the chick’s body fits what it does, and in 1788 the Royal Society made him a Fellow for that work.",
+   "on": [
+    "wp:Chicks/p5/s1"
+   ],
+   "why": "about a person more than about the bird; a fourth fun fact"
+  },
+  {
+   "say": "Japanese researchers found no feather lice on nestlings; young birds probably get theirs from other cuckoos once they are out of the nest.",
+   "on": [
+    "wp:Chicks/p5/s3",
+    "wp:Chicks/p5/s4"
+   ],
+   "why": "a fourth fun fact, and one study"
+  },
+  {
+   "say": "An 1895 book gives its measures as “Length about 13; tail 6·7 to 7·3; wing 8 to 9”.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit; a measure without its unit says nothing to a child. Read as inches, the length agrees with the article’s and the tail is longer than the article’s"
+  },
+  {
+   "say": "An 1895 book tells of it from April to June in forest country in India, where it thinks the bird probably breeds.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the stretch of country it names is no land of the map, and Range has its four tiles"
+  },
+  {
+   "say": "An 1895 book thinks it probably breeds in the hills of Burma too.",
+   "on": [
+    "range3"
+   ],
+   "why": "a guess of the book’s; Range has its four tiles"
+  },
+  {
+   "say": "“Gowk” was a name for it in the north of England.",
+   "on": [
+    "wp:In_culture/p4/s4"
+   ],
+   "why": "cut for length; the 1895 book’s names stand instead"
+  },
+  {
+   "say": "Where cuckoos occur in Europe, bird life tends to be rich; the article calls the bird a good stand-in for measuring that.",
+   "on": [
+    "wp:As_a_biodiversity_indicator/p1/s1"
+   ],
+   "why": "hard words for a child of ten; cut for length"
+  },
+  {
+   "say": "It moults twice in a year: partly in summer, wholly in winter.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "cut for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch. Wikipedia says “clutch” only of the hosts’ eggs; of the cuckoo’s it counts the eggs found in single host nests, and that is no clutch.",
+   "looked": "Wikipedia, “Common cuckoo”, the revision of 6 December 2026: the word “clutch” stands in two sentences and one caption, each time of a host’s eggs; one sentence counts the cuckoo eggs found in single nests of the great reed warbler (one to four), and nothing says how many eggs one female lays. Wikidata, item Q18845, as it stood on 3 December 2026: a “litter size” of 9.2, which is no whole number, so this page does not show it. The passages of Blanford, 1895, that this build holds (pp. 205–207): no number of eggs.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The picture: the packet sets no figure of the book, so the page has no hero and opens with its lead. The book’s caption of a head (cap60) is not used.",
+  "The clutch: no source in hand gives one. The article uses the word only of the hosts’ eggs and counts cuckoo eggs by the host nest; Wikidata’s “litter size” is 9.2, no whole number, and may not be shown; the 1895 book gives no number. The generator finds the word in the article, so the note in the sources has the form “Not shown”, and says what the article does have.",
+  "Weights: Wikipedia has a male at around 130 g and a female at 110 g; Wikidata has 117 g and 106 g, from a paper on body sizes. Wikipedia’s stand on the ruler, Wikidata’s behind each “i” as another source. The sentence sets its “around” before the male’s figure only; the female’s row is named “roughly”, since the word is most naturally read of both.",
+  "Wingspan: Wikipedia’s 55 to 60 cm stands; Wikidata’s 58 cm (from the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 57.",
+  "Days to hatching: Wikipedia’s 11 to 13 days stands; Wikidata’s 12 days lies inside it and is not shown.",
+  "The 1895 book’s measures (size1) name no unit. Read as inches, its length (about 13) agrees with the article’s 32 to 34 cm, but its tail (6·7 to 7·3) would be 17 to 18.5 cm against the article’s 13 to 15 cm. Neither the book’s measures nor the article’s tail are on the page.",
+  "The map, the book’s fills: “in almost any part of India, Ceylon, or Burma” fills India and Myanmar as “Lives” (the book has the bird there from July to April, outside the breeding months). Sri Lanka was filled with them at first; the second reader of round 601 doubted it, since the book goes on to say the bird is rare to the southward, which can be read of Ceylon. So Ceylon is not drawn. A first reason for that (Ceylon being the southernmost of the three) was read false in round 602, as a thing the book does not say; the reason now says only that the book’s words can be read of Ceylon. The India of an 1895 book on British India was wider than the area the map’s set calls India; the name fills the area that has it.",
+  "The map, Afghanistan: filled as “Lives” for “the hills of Afghanistan”. It was “Breeds” at first, for the book’s “in the breeding-season, May and June”; the second reader of round 601 doubted it, since the book does not say in so many words that the bird breeds there. The third line of Range tells the season as the book does.",
+  "The map, Australia: filled as “Lives” for the book’s “and even in Australia”, by the rule of names. No sentence of the article names Australia, and the page cannot say from its sources whether the book’s Australian birds are this species as it is understood today. The line under the map says that Australia is filled for the book’s words and that no line below names it.",
+  "Not drawn from the book: the Old World (no area’s name), the Himalayas (mountains), Baluchistan (the set has no such area), the forest country between Chutia Nagpur and the Godávari, Karennee and Pegu. The book’s guess that it probably breeds in the Burmese hills leaves Myanmar as “Lives”.",
+  "The map, Wikipedia’s places: Europe as “Breeds” for the sentence that counts the birds breeding in Europe, Africa as “Winters” for the opening’s sentence (clause “named” for both). Asia, which the same opening names, could not be added: a fill of the whole continent would paint over the book’s fills of India, Myanmar and Afghanistan, which the generator refuses. So Asia outside the book’s lands is not drawn, and the line under the map says so.",
+  "The map, Iceland and the Faroe Islands: both lie inside the map’s Europe and are filled with it, though the article names them only among the lands of vagrants. A land can be left plain (“not here”) only inside a fill of a book’s, not inside a fill that rests on a sentence. The line under the map points to the line on vagrants, which stands under the first line of Range, and a request is written. A first wording of the line under the map said the bird “only strays” there; a second reader doubted that the sentence carries “only”, and the line now says what the sentence says.",
+  "Not filled for the article: the lands it names for vagrants (a hedge); Japan, Finland and Hungary, named in sentences about studies and hosts; the United Kingdom, England and Scotland, which lie inside the filled Europe.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s one sentence on it says the same and names no year (status_read).",
+  "England and Scotland: the article’s sentence has the cuckoos of the UK shifting north between 1995 and 2015, down by 69% in England and up by 33% in Scotland; it does not say what was counted. The names over the two figures say no more than the sentence.",
+  "The lead’s hosts: the opening names three hosts (reed warblers, dunnocks, meadow pipits); a later sentence has the same three as the commonest hosts of northern Europe and names other hosts elsewhere. The lead keeps to the opening.",
+  "The hawk likeness: the article gives two readings of what the mimicry is for (fewer attacks by hawks, or easier access to hosts’ nests); the page keeps to what the opening says: the female gains time for laying.",
+  "Food pictures: “caterpillars” under the caterpillar (the book’s word) and “insects” under the beetle (Wikipedia’s word, a stand-in named under the pictures) are pairs a reader has held before. Grubs and worms, which the book also lists, have no picture and stand in a line.",
+  "Not used from Wikidata: the two range map images (no source of their own, and a page reads nothing from a map of someone else’s); the four “main food source” statements (no source); “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: the first build had 61 statements and 1,132 words on the face. The rufous females, the egg’s size, the line on eggs and chicks as food, the cuckoo clock and others went to the candidates, and the lines of Range were shortened. After the rounds the lines of the map had grown again (1,033 words), so the count of birds and the block with the song’s translation were cut too: 57 statements."
+ ]
+}

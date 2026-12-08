@@ -77,6 +77,7 @@ import test_facts as first  # noqa: E402  (the first layout's record test: its r
 sys.path.insert(0, TOOLS)
 import overlap  # noqa: E402
 import sections_readings  # noqa: E402
+import sections_texts  # noqa: E402
 import wikidata_entity  # noqa: E402
 import wikipedia_read  # noqa: E402
 from proof import prove_file  # noqa: E402
@@ -248,6 +249,52 @@ def record_files():
     return out
 
 
+def rests_on_a_book(b):
+    """Does a statement of the page rest on a passage of a book?"""
+    return any(not (r[:3] in ('wp:', 'wd:') or r.startswith('card:')) for f in b.facts for r in f['refs'])
+
+
+def the_range(b):
+    return next((p for p in b.spec['parts'] if p['part'] == 'range'), None)
+
+
+def with_map(b):
+    """Has the page a map? (A page whose article names no land of the map's set has a Range with lines and none: B1.)"""
+    p = the_range(b)
+    return bool(p and sections.has_map(p))
+
+
+def licence_note(b):
+    """The line of the sources that says which words are under which licence, as this page must have it."""
+    return (sections.LICENCE_NOTE if rests_on_a_book(b) else sections.LICENCE_NOTE_NO_BOOK)[b.cc_blocks > 0]
+
+
+def data_reader(name):
+    """The proved data of a bird read anew from its file, with make.py's own reader of an entry and nothing of a page."""
+    r = make.Bird.__new__(make.Bird)
+    r.name = name
+    r.data = make.read_json(os.path.join(WS, 'data', name + '.json'))
+    r.items = {i['id']: i for i in r.data['items']}
+    r.headings = {h['id']: h for h in r.data['headings']}
+    return r
+
+
+def landed():
+    """{file of sections/: SHA-256} of every page that has landed, and of its map's list: the twenty first, then one list a
+    batch (page/sections/landed/*.sha256, lines as sha256sum writes them)."""
+    out = {}
+    folder = os.path.join(HERE, 'sections', 'landed')
+    for name in sorted(os.listdir(folder)):
+        if name.endswith('.sha256'):
+            for line in slurp(os.path.join(folder, name)).split('\n'):
+                if line.strip():
+                    digest, rel = line.split('  ', 1)
+                    if out.get(rel, digest) != digest:
+                        raise AssertionError('%s is listed twice in page/sections/landed/, with two hashes' % rel)
+                    out[rel] = digest
+    return out
+
+
 def boxes_of(page):
     """{id: the box} for every box of a page (the elements with the attribute popover), as the bytes have them."""
     out = {}
@@ -294,6 +341,103 @@ class ThePage(unittest.TestCase):
                 n = next((k for k, (x, y) in enumerate(zip(a, m)) if x != y), min(len(a), len(m)))
                 self.fail('%s differs from what the generator makes at line %d: the file has %r, the generator %r'
                           % (name, n + 1, (a[n] if n < len(a) else '')[:160], (m[n] if n < len(m) else '')[:160]))
+
+    def test_a_landed_page_is_the_bytes_that_landed(self):
+        """A page that has landed does not change when another bird is built: the generator makes it today as the very bytes
+        that landed, and so its map's list. The twenty stand in page/sections/landed/000-the-twenty.sha256; each batch adds
+        a list of its own (tools/batch_landed.py). Held for every landed page that is among the pages built (all of them,
+        without SECTIONS_ONLY), in what the generator makes and in the file on the disk."""
+        want = landed()
+        twenty = [l for l in slurp(os.path.join(HERE, 'sections', 'landed', '000-the-twenty.sha256')).split('\n') if l.strip()]
+        self.assertEqual((len(twenty), sum(1 for l in twenty if l.endswith('.html'))), (40, 20), 'the list of the twenty: twenty pages and their twenty lists for the map')
+        show, held = Shown(self), 0
+        for b, page in built():
+            rel = 'sections/%s.html' % b.slug
+            if b.first:
+                show(rel in want, '%s is one of the twenty and is not on the list of what landed' % rel)
+            if rel not in want:
+                continue
+            held += 1
+            show(hashlib.sha256(page.encode('utf-8')).hexdigest() == want[rel], '%s: the generator does not make the bytes that landed' % rel)
+            show(sha(page_path(b)) == want[rel], '%s: the file is not the bytes that landed' % rel)
+            rel = 'sections/map/%s.json' % b.name
+            if b.bm is not None:
+                made = (json.dumps(b.bm, indent=1, ensure_ascii=False) + '\n').encode('utf-8')
+                show(hashlib.sha256(made).hexdigest() == want.get(rel), '%s: the generator does not make the list that landed' % rel)
+                show(sha(os.path.join(OUT, rel)) == want.get(rel), '%s: the file is not the list that landed' % rel)
+        if not os.environ.get('SECTIONS_ONLY'):
+            self.assertGreaterEqual(held, 20)
+            missing = sorted(rel for rel in want if rel.endswith('.html') and rel not in {'sections/%s.html' % b.slug for b, _ in built()})
+            show(not missing, 'landed pages that the build no longer makes: %s' % ', '.join(missing))
+        show.done()
+
+    def test_a_bird_without_a_first_page_is_set_up_as_one_with(self):
+        """A bird after the twenty has no page in the first layout. What make.py's own set-up gives a bird is given to it by
+        sections.py: the same names, read here from one of the twenty set up by make.py alone. Its names are its card's, its
+        slug is made of the card's name, no two pages share a slug, and its books are those its statements rest on."""
+        one = next((b for b, _ in built() if b.first), None)
+        if one is not None:
+            plain_one = set(vars(make.Bird(one.name)))
+            for b, _ in built():
+                if not b.first:
+                    self.assertEqual(sorted(plain_one - set(vars(b))), [], '%s: not set up with everything make.py gives a bird' % b.slug)
+        slugs = [b.slug for b, _ in built()]
+        self.assertEqual(len(slugs), len(set(slugs)), 'two pages share a slug')
+        for b, _ in built():
+            self.assertEqual(b.slug, sections.slug_of(b.data['common']), '%s: the slug is not made of the card’s name' % b.name)
+            self.assertEqual((b.spec['bird'], b.data['scientific']), (b.name, b.name))
+            if not b.first:
+                self.assertEqual(b.spec['name'].lower(), b.data['common'].lower(), '%s: the spec’s name is not the card’s' % b.slug)
+                used = []
+                for f in b.facts:
+                    for r in f['refs']:
+                        if not (r[:3] in ('wp:', 'wd:') or r.startswith('card:')):
+                            w = make.work_of(b.entry(r)['volume'])
+                            used += [w] if w not in used else []
+                self.assertEqual(b.spec['works'], used, '%s: the page’s books are not those its statements rest on' % b.slug)
+                self.assertFalse(os.path.exists(os.path.join(HERE, 'specs', b.name + '.json')))
+
+    def test_the_fixed_lines_of_this_build_are_the_ones_a_reader_read(self):
+        """The fixed lines that came with the build of 6 Dec 2026 (the licence line in its four forms, the words of a map that
+        rests on no book, the note where Wikidata gives no status with a reference) were read once by a second reader, each
+        against a plain account of what the generator does. The record (sections/fixed-lines.json) holds each line's SHA-256:
+        red when the generator's line is another, when a line of them has no reading, or when a verdict that is not “true”
+        stands without the reason why the line is kept."""
+        doc = json.loads(slurp(os.path.join(HERE, 'sections', 'fixed-lines.json')))
+        read = {l['sha256']: l for l in doc['lines']}
+        lines = (list(sections.LICENCE_NOTE.values()) + list(sections.LICENCE_NOTE_NO_BOOK.values()) + list(sections.MAP_WITHOUT_A_BOOK.values())
+                 + [sections.MAP_LINE_WIKIPEDIA_ALONE, sections.NO_STATUS, sections.NO_STATUS_FROM])
+        self.assertEqual(len(lines), 11)
+        for line in lines:
+            got = read.get(hashlib.sha256(line.encode('utf-8')).hexdigest())
+            self.assertIsNotNone(got, 'no reader has read the fixed line “%s” as it stands' % line[:80])
+            self.assertEqual(got['line'], line)
+            self.assertTrue(got['verdict'] == 'true' or len(got.get('kept', '')) > 80, 'the reader’s word on “%s” is “%s”, and no reason says why it is kept' % (line[:80], got['verdict']))
+        self.assertEqual(len(read), len(lines), 'the record holds a line the generator does not write')
+
+    def test_a_page_is_not_thin(self):
+        """B1 (ruled 6 Dec 2026): a page with fewer statements than the thinnest of the twenty keeps without its book is no
+        page; the generator refuses it, and the bird is set aside and listed. Counted here in the record."""
+        self.assertEqual(sections.FEWEST_STATEMENTS, 26)
+        record = rows('FACTS.tsv')
+        for b, _ in built():
+            n = len({r['fact'] for r in record if r['bird'] == b.name})
+            self.assertGreaterEqual(n, sections.FEWEST_STATEMENTS, '%s: %d statements; a page has %d or more' % (b.slug, n, sections.FEWEST_STATEMENTS))
+
+    def test_every_row_of_the_sheet_for_translation_stands_on_its_page(self):
+        """Note 14 of the second reading of the seventeen. The sheet for translation is made of what a page shows: every row
+        of it (tools/sections_texts.py), statement, label or other text, stands in the page on the disk. (Before, the box of
+        a note “not shown” left the label “Read for it, and not found” on the list of four pages that do not show it.)"""
+        show, n = Shown(self), 0
+        for b, page in pages():
+            text = first.norm(plain(page))
+            alts = ({first.norm(html.unescape(a)) for a in re.findall(r'\b(?:alt|aria-label)="([^"]*)"', page)}
+                    | {first.norm(plain(t)) for t in re.findall(r'<title[^>]*>(.*?)</title>', page, re.S)})     # what a page says and does not print
+            for r in sections_texts.rows_of(b):
+                n += 1
+                show(first.norm(r['text']) in text or first.norm(r['text']) in alts, '%s: a row of the sheet (%s %s) is not on the page: “%s”' % (b.slug, r['mark'], r['key'], r['text'][:70]))
+        self.assertGreater(n, 150 * len(pages()) // 2)
+        show.done()
 
     def test_every_text_stands_inside_an_element_that_says_what_it_is(self):
         for b, _ in built():
@@ -349,8 +493,13 @@ class ThePage(unittest.TestCase):
         for with_block in (True, False):
             self.assertIn(sections.BOOKS_OWN_WORDS, sections.LICENCE_NOTE[with_block])
             self.assertNotIn('Every line of this page', sections.LICENCE_NOTE[with_block])
+            self.assertNotIn('book', sections.LICENCE_NOTE_NO_BOOK[with_block])     # a page that rests on no book says nothing of a book's words
+            for line in (sections.LICENCE_NOTE[with_block], sections.LICENCE_NOTE_NO_BOOK[with_block]):
+                # the four places where Wikipedia's quoted words stand (note 19 of the second reading of the seventeen)
+                self.assertIn('quoted behind an “i”, in the map’s legend, under a food picture or as a figure', line)
         for b, page in pages():
-            self.assertIn(sections.BOOKS_OWN_WORDS, first.norm(plain(page)), b.slug)
+            self.assertEqual(sections.BOOKS_OWN_WORDS in first.norm(plain(page)), rests_on_a_book(b), '%s: the line on a book’s own words' % b.slug)
+            self.assertIn(licence_note(b), first.norm(plain(page)), b.slug)
 
     def test_every_label_is_approved(self):
         approved = set(slurp(os.path.join(HERE, 'sections', 'labels-approved.txt')).split('\n'))
@@ -499,7 +648,7 @@ class TheSources(unittest.TestCase):
                 show(len(overlap.words(f['stands'])) <= sections.MOST_WORDS_OF_A_FIGURE, '%s: “%s” is more than %d words of Wikipedia’s' % (who, f['stands'], sections.MOST_WORDS_OF_A_FIGURE))
                 show(sections.numbers_in(f['stands']) == sections.figures_of(f['fig']),
                      '%s: the numbers of “%s” are %s' % (who, f['stands'], sections.numbers_in(f['stands'])))
-                show(any(re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(u), f['stands']) for u in sections.UNIT_WORDS.get(f['unit'], [])),
+                show(any(re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(u), f['stands']) for u in sections.unit_words(f['unit'], b)),
                      '%s: “%s” does not name the unit %s' % (who, f['stands'], f['unit']))
                 hedges = [k for k, ws in sections.HEDGES.items() if any(re.search(r'\b%s\b' % re.escape(w), f['stands'], re.I) for w in ws)]
                 if f['q']:
@@ -567,10 +716,29 @@ class TheSources(unittest.TestCase):
     def test_the_status_is_wikidatas_with_the_year_of_its_reference(self):
         for b, page in pages():
             status = [f for f in b.facts if f['kind'] == 'wd' and f.get('wd') == 'P141']
+            entity = json.loads(slurp(os.path.join(SRC, b.wd_files[0])))['entities'][b.wdr['item']]      # the bytes, read without the reader tool
+            claims = [c for c in entity['claims'].get('P141', []) if c.get('rank') != 'deprecated']
+            best = [c for c in claims if c['rank'] == 'preferred'] or claims
+            if not (len(best) == 1 and best[0].get('references')):
+                # B5: the item has no status with a reference. The Conservation part says so, as a thing looked for and not found,
+                # in the fixed words; the page shows no status and none of its own lines states one.
+                none = [f for f in b.facts if f['kind'] == 'none' and f.get('what') == 'status']
+                self.assertEqual((len(status), len(none)), (0, 1), '%s: the item has no status with a reference; the page says so once and shows none' % b.slug)
+                self.assertEqual((none[0]['shown'], none[0]['part']), (sections.NO_STATUS, 'conservation'), b.slug)
+                self.assertIn(none[0]['looked'], [sections.NO_STATUS_LOOKED['bare' if best else 'none'] % (b.wdr['item'], b.wd_day())], b.slug)
+                tile = re.search(r'<div class="sx-tile sx-status" data-status="none">.*?</div>', page, re.S)
+                self.assertIsNotNone(tile, '%s: no tile that says no status was found' % b.slug)
+                self.assertIn('data-fact="%s">%s</span>' % (none[0]['id'], html.escape(sections.NO_STATUS)), tile.group(0), b.slug)
+                self.assertIn('data-label>%s</span>' % html.escape(sections.NO_STATUS_FROM), tile.group(0), b.slug)
+                for text in sections.STATUS_MEANS.values():
+                    self.assertNotIn(html.escape(text), page, '%s: a line on what a status means, and no status' % b.slug)
+                for f in b.facts:
+                    self.assertFalse(f['kind'] == 'say' and sections.STATUS_SENTENCE.search(f['shown']), '%s %s: a line of the page states a status, and Wikidata gives none with a reference' % (b.slug, f['id']))
+                continue
             self.assertEqual(len(status), 1, '%s: one status, read from Wikidata' % b.slug)
+            self.assertNotIn(html.escape(sections.NO_STATUS), page, '%s: the page says no status was found, and the item has one' % b.slug)
             st = b.entry('wd:P141')['st']
             year, how = wikidata_entity.reference_year(st)
-            entity = json.loads(slurp(os.path.join(SRC, b.wd_files[0])))['entities'][b.wdr['item']]
             raw = next(c for c in entity['claims']['P141'] if c['id'] == st['statement'])
             in_bytes = json.dumps(raw['references'], ensure_ascii=False)
             self.assertIn(str(year), in_bytes + ' '.join(wikidata_entity.labels_of(slurp(os.path.join(SRC, b.wd_files[1]))).get(q, '') for q in re.findall(r'Q\d+', in_bytes)),
@@ -616,7 +784,7 @@ class TheSources(unittest.TestCase):
     def test_a_book_line_is_the_passage_of_the_proved_data(self):
         show = Shown(self)
         for b, _ in built():
-            plain_bird = make.Bird(b.name)                               # the data, as the first layout reads it
+            plain_bird = data_reader(b.name)                             # the data read anew, as the first layout reads it
             for r in rows('FACTS.tsv'):
                 if r['bird'] != b.name or r['source_kind'] != 'book':
                     continue
@@ -645,21 +813,53 @@ class TheSources(unittest.TestCase):
         note says “Looked for, and not found:”. Each note stands on a line of its own. (The second reading, findings 1 and 8.)"""
         show = Shown(self)
         for b, page in pages():
-            none = [f for f in b.facts if f['kind'] == 'none']
+            none = [f for f in b.facts if f['kind'] == 'none' and f.get('what') != 'status']       # (a status not found is held against the item: the test of the status)
             path = os.path.join(SRC, b.wp_file)
             whole = [v['text'] for v in wikipedia_read.read(path)['sentences'].values()] + [u['text'] for u in wikipedia_read.rest(path)]
             face = page.split('<div popover', 1)[0]
-            show(face.count('<li class="nf">') == len(none), '%s: %d notes of what was not found, %d lines for them' % (b.slug, len(none), face.count('<li class="nf">')))
+            in_sources = [f for f in none if f['what'] != sections.NOT_FOUND_MAP]
+            show(face.count('<li class="nf">') == len(in_sources), '%s: %d notes of what was not found, %d lines for them' % (b.slug, len(in_sources), face.count('<li class="nf">')))
             for f in none:
-                pattern = sections.NOT_FOUND_WORDS.get(f['what'])
-                has = pattern is not None and any(re.search(pattern, t, re.I) for t in whole)
+                if f['what'] == sections.NOT_FOUND_MAP:             # the names of the map's areas, as they are written
+                    pattern, flags = sections.map_words(), 0
+                else:
+                    pattern, flags = sections.NOT_FOUND_WORDS.get(f['what']), re.I
+                has = pattern is not None and any(re.search(pattern, t, flags) for t in whole)
                 if pattern is not None:
                     show(has == bool(f.get('stands')), '%s %s: the whole article %s; the note says %s' % (
                         b.slug, f['id'], 'has it' if has else 'has nothing of the kind', '“Not shown”' if f.get('stands') else '“not found”'))
                 word = sections.NOT_SHOWN if f.get('stands') else sections.NOT_FOUND
-                show(re.search(r'<li class="nf"><span data-label>%s</span> <span[^>]* data-fact="%s"' % (re.escape(html.escape(word)), re.escape(f['id'])), face) is not None,
+                begins = (r'<section class="part[^"]*" id="range"[^>]*><h2[^>]*>.*?</h2><div class="sx-tile sx-l"><p class="sx-more"><span data-label>%s</span> <span[^>]* data-fact="%s"'
+                          if f['what'] == sections.NOT_FOUND_MAP else r'<li class="nf"><span data-label>%s</span> <span[^>]* data-fact="%s"')
+                show(re.search(begins % (re.escape(html.escape(word)), re.escape(f['id'])), face, re.S) is not None,
                      '%s %s: the line does not begin “%s”' % (b.slug, f['id'], word))
         show.done()
+
+    def test_the_kind_of_a_note_is_one_the_generator_or_the_reader_holds(self):
+        """Note 16 of the second reading of the seventeen. The kind of a “not found” note is no free word: it is one the
+        generator has words to search the whole article by, or “map” (the names of the map's areas), or one of the short
+        list of kinds that are the reader's alone, each there with its reason. The rules name that list."""
+        kinds = make.read_json(os.path.join(HERE, 'sections', 'reader-only-kinds.json'))['kinds']
+        self.assertEqual(kinds, sections.READER_ONLY_KINDS)
+        self.assertTrue(1 <= len(kinds) <= 6, 'the list of kinds that are the reader’s alone is short')
+        for kind, why in kinds.items():
+            self.assertNotIn(kind, sections.NOT_FOUND_WORDS, '“%s” has words to search by, and is the reader’s alone too' % kind)
+            self.assertGreaterEqual(len(why.split()), 15, 'the kind “%s” stands on the list without its reason' % kind)
+        for b, _ in built():
+            for n in b.spec.get('not_found', []):
+                self.assertTrue(n['what'] in sections.NOT_FOUND_WORDS or n['what'] == sections.NOT_FOUND_MAP or n['what'] in kinds,
+                                '%s %s: a note of the kind “%s”, which is on neither list' % (b.slug, n['id'], n['what']))
+        rules = os.path.join(os.path.dirname(WS), 'RULES-SECTIONS.md')
+        if os.path.exists(rules):                       # the rules lie beside the build where it is handed over
+            self.assertIn('page/sections/reader-only-kinds.json', slurp(rules), 'the rules do not name the list of kinds that are the reader’s alone')
+        # the words a kind is searched by find the thing, and do not find what is not the thing
+        for kind, has, has_not in (('weight', 'It weighs about 12 g.', 'The eggs are white.'), ('wingspan', 'The wing-span is 30 cm.', 'It spans the river.'),
+                                   ('clutch', 'The female lays two white eggs.', 'The eggs are white and the nest is a cup.'), ('clutch', 'A clutch is rarely seen.', 'It eats eggs of other birds.'),
+                                   ('clutch', 'It lays 2–4 eggs.', 'Both parents sit on the eggs.')):
+            self.assertRegex(has, re.compile(sections.NOT_FOUND_WORDS[kind], re.I), kind)
+            self.assertNotRegex(has_not, re.compile(sections.NOT_FOUND_WORDS[kind], re.I), kind)
+        self.assertRegex('It is found in Tasmania.', sections.map_words())
+        self.assertNotRegex('It is found in tasmanian forests, and a turkey was seen.', sections.map_words())
 
     def test_wikipedias_words_as_a_figure_carry_their_mark(self):
         """The sources say: words in quotation marks are an old book's own, unless the page marks them as Wikipedia's. A figure
@@ -677,11 +877,22 @@ class TheSources(unittest.TestCase):
     def test_the_maps_credit_says_whose_words_the_map_is_drawn_from(self):
         """The credit of the map in the sources is the first layout's (“from the books’ words”) only where the map is the
         books' alone; where a sentence of Wikipedia's fills or clears a land it names Wikipedia too. (Finding 6.)"""
+        credits = [make.MAP_LINE, sections.MAP_LINE_WITH_WIKIPEDIA, sections.MAP_LINE_WIKIPEDIA_ALONE]
         for b, page in pages():
             sources = re.search(r'<section class="part p-sources.*?</section>', page, re.S).group(0)
-            want, other = (sections.MAP_LINE_WITH_WIKIPEDIA, make.MAP_LINE) if b.map_wiki else (make.MAP_LINE, sections.MAP_LINE_WITH_WIKIPEDIA)
-            self.assertIn('>%s</li>' % html.escape(want), sources, '%s: the credit of the map' % b.slug)
-            self.assertNotIn(html.escape(other), page, '%s: the other credit of the map' % b.slug)
+            part = the_range(b)
+            book_fills = bool(part and (part.get('map') or {}).get('fills'))
+            if not with_map(b):                         # B1: no map, no credit of one
+                want = None
+            elif not book_fills:                        # B1: a map filled for sentences of Wikipedia's alone
+                want = sections.MAP_LINE_WIKIPEDIA_ALONE
+            else:
+                want = sections.MAP_LINE_WITH_WIKIPEDIA if b.map_wiki else make.MAP_LINE
+            if want:
+                self.assertIn('>%s</li>' % html.escape(want), sources, '%s: the credit of the map' % b.slug)
+            for other in credits:
+                if other != want:
+                    self.assertNotIn(html.escape(other), page, '%s: a credit of the map that is not this page’s' % b.slug)
 
     def test_a_block_of_wikipedias_words_is_a_part_of_a_sentence(self):
         """A block's words stand in the record and in the sheet for translation too, and no file but the pinned article holds a
@@ -693,12 +904,38 @@ class TheSources(unittest.TestCase):
                     for r in f['refs']:
                         self.assertLess(len(overlap.words(f['shown'])), len(overlap.words(sentences[r[3:]])), '%s %s: the block is a whole sentence' % (b.slug, f['id']))
 
+    def test_a_block_ends_with_dots_only_where_words_of_the_sentence_follow(self):
+        """Note 17 of the second reading of the seventeen. A block of Wikipedia's words begins with “…” where words of its
+        sentence stand before it and ends with “…” where words follow it: a full stop alone is no word. Read in the page on
+        the disk against the sentence of the pinned revision."""
+        for text, i, j, want in (('One two three. ', 4, 13, '“… two three”'), ('One two three.', 0, 7, '“One two …”'), ('One two three.', 4, 7, '“… two …”')):
+            before, after = '“' + ('… ' if i > 0 else ''), (' …' if re.search(r'\w', text[j:]) else '') + '”'
+            self.assertEqual(before + text[i:j] + after, want)
+        n = 0
+        for b, page in pages():
+            sentences = article(b)['sentences']
+            for f in b.facts:
+                if f['kind'] != 'wpq':
+                    continue
+                n += 1
+                text = sentences[f['refs'][0][3:]]['text']
+                at = text.find(f['shown'])
+                self.assertGreaterEqual(at, 0, '%s %s: the block does not stand in its sentence' % (b.slug, f['id']))
+                m = re.search(r'<p>(“(?:… )?)<span class="st q" data-fact="%s">[^<]*</span>((?: …)?”)' % re.escape(f['id']), page)
+                self.assertIsNotNone(m, '%s %s: the block is not built as the test expects' % (b.slug, f['id']))
+                self.assertEqual(m.group(1) == '“… ', bool(re.search(r'\w', text[:at])), '%s %s: “…” before the block' % (b.slug, f['id']))
+                self.assertEqual(m.group(2) == ' …”', bool(re.search(r'\w', text[at + len(f['shown']):])), '%s %s: “…” after the block' % (b.slug, f['id']))
+        if not os.environ.get('SECTIONS_ONLY'):
+            self.assertGreaterEqual(n, 5)
+
     def test_what_was_not_found_is_said_once_in_the_sources(self):
         for b, page in pages():
-            none = [f for f in b.facts if f['kind'] == 'none']
-            self.assertEqual([f['what'] for f in none], [n['what'] for n in b.spec.get('not_found', [])])
-            for f in none:
-                self.assertEqual(f['part'], 'sources', '%s: %s stands outside the sources' % (b.slug, f['id']))
+            none = [f for f in b.facts if f['kind'] == 'none' and f.get('what') != 'status']
+            self.assertEqual(sorted(f['what'] for f in none), sorted(n['what'] for n in b.spec.get('not_found', [])))
+            self.assertEqual([f['what'] for f in none if f['what'] != sections.NOT_FOUND_MAP], [n['what'] for n in b.spec.get('not_found', []) if n['what'] != sections.NOT_FOUND_MAP])
+            for f in none:                              # in the sources; but “no land for the map” stands where the map would, in the Range
+                self.assertEqual(f['part'], 'range' if f['what'] == sections.NOT_FOUND_MAP else 'sources', '%s: %s does not stand where such a note stands' % (b.slug, f['id']))
+            self.assertEqual(sum(1 for f in none if f['what'] == sections.NOT_FOUND_MAP), 0 if with_map(b) or not the_range(b) else 1, '%s: a Range without a map says so, once' % b.slug)
             self.assertNotRegex(first.norm(plain(page.split('<div popover', 1)[0])), r'No sourced note|[Nn]othing sourced|[Nn]o source (?:has|gives|says)|not yet (?:found|sourced|known here)|nothing is known', '%s: a line that fills a gap' % b.slug)
 
 
@@ -719,6 +956,32 @@ class TheRecord(unittest.TestCase):
                 show(in_a_block(sw), '%s holds a sentence of Wikipedia’s whole (%s %s): “%s …”' % (os.path.relpath(path, WS), slug, sid, ' '.join(sw[:4])))
         show.done()
 
+    def test_every_passage_of_a_book_was_read_a_second_time_against_its_picture(self):
+        """A passage of a book stands behind a statement only when a second reader, given the cut-out of the page's picture
+        and the words and nothing else, has compared the two (tools/second.py, tools/second_merge.py). Read in the record
+        on the disk (every row that rests on a book says so), and behind it in the list of the answers themselves
+        (tools/in/second-reading/<Scientific name>.json): each part of the passage has an answer there, given for the
+        words the data file has today."""
+        show = Shown(self)
+        on_books = [r for r in rows('FACTS.tsv') if r['source_kind'] == 'book']
+        birds = {b.name: b for b, _ in built()}
+        if any(rests_on_a_book(b) for b in birds.values()):
+            self.assertGreater(len(on_books), 0)
+        answers = {}
+        for r in on_books:
+            show(r['second_reading'].startswith(sections.READ_TWICE), '%s %s: the passage %s was not read a second time against its picture (the record says: “%s”)' % (
+                r['bird'], r['fact'], r['entry'], r['second_reading']))
+            b = birds[r['bird']]
+            if b.name not in answers:
+                path = os.path.join(HERE, '..', 'tools', 'in', 'second-reading', b.name + '.json')
+                answers[b.name] = json.loads(slurp(path))['entries'] if os.path.exists(path) else {}
+            e = b.entry(r['entry'])
+            for k, part in enumerate(e['parts']):
+                a = answers[b.name].get('%s-%d' % (e['id'], k + 1))
+                show(a is not None and part['text'] in (a.get('words'), (a.get('read_again') or {}).get('words')),
+                     '%s: part %d of the passage %s has no answer of a second reading for its present words (tools/in/second-reading/%s.json)' % (b.slug, k + 1, e['id'], b.name))
+        show.done()
+
     def test_the_notes_of_a_spec_hold_no_row_of_wikipedias_words(self):
         """A spec's working notes (why, candidates, doubts, status_read) are a writer's, and a writer quotes: each row of %d
         words or more that a sentence of the bird's pinned article has too is cut short there (tools/sections_scrub.py)."""  % overlap.RUN_LIMIT
@@ -737,13 +1000,21 @@ class TheRecord(unittest.TestCase):
         show = Shown(self)
         sentences = {b.name: [v['text'] for v in article(b)['sentences'].values()] for b, _ in built()}
         shown = {b.name: [' '.join(overlap.words(f['shown'])) for f in b.facts if f['kind'] in ('wpw', 'wpq')] for b, _ in built()}
+        # The words a page shows as a book's own are the book's, proved on the scan. A line that quotes them (the item of a place
+        # that a book fills, for a bird after the twenty) is read without them: what an article happens to share with a book
+        # (“… Madeira and the Azores”) is not Wikipedia's sentence in the record. The longest first.
+        books_own = {b.name: sorted({f['shown'] for f in b.facts if f['kind'] in ('word', 'quote') and f['shown']}, key=len, reverse=True) for b, _ in built()}
         n = 0
         for r in sections.READINGS:
             n += 1
             who = '%s %s (round %s)' % (r['bird'], r['fact'], r['round'])
             show(set(r) <= {'bird', 'fact', 'kind', 'round', 'verdict', 'line', 'key_sha256', 'note', 'rests_on'}, '%s: the reading keeps more than it may: %s' % (who, ', '.join(sorted(r))))
             show(re.fullmatch(r'[0-9a-f]{64}', r.get('key_sha256', '')) is not None and 'line' in r, '%s: the reading has no SHA-256 of the words read, or no line' % who)
-            which = [w for text in (r.get('note', ''), r.get('line', '')) for w in words_in_rows_of_wikipedias(text, sentences.get(r['bird'], []))[1]]
+            line = r.get('line', '')
+            if r['kind'] == 'map':
+                for own in books_own.get(r['bird'], []):
+                    line = line.replace(own, ' zzthebookswordszz ')
+            which = [w for text in (r.get('note', ''), line) for w in words_in_rows_of_wikipedias(text, sentences.get(r['bird'], []))[1]]
             which = [w for w in which if not any(w in s for s in shown.get(r['bird'], []))]     # but the few words a page shows as Wikipedia's (a land's name in a map's item)
             show(not which, '%s: the reading holds a row of Wikipedia’s words: %s' % (who, ' | '.join(' '.join(w.split()[:4]) + ' …' for w in which)[:200]))
         self.assertGreater(n, 180)
@@ -792,6 +1063,22 @@ class TheReadings(unittest.TestCase):
 
     def test_the_maps_lines_are_the_first_layouts(self):
         for b, _ in built():
+            if not b.first:
+                # A bird after the twenty has no first layout: no line of its map was read there. The line under the legend, the
+                # ground of a legend's word and every reason why a place the book names is not drawn are items of the readings here.
+                self.assertFalse(any(f.get('first_layout') for f in b.facts), '%s: a line marked as read in a first layout that the bird does not have' % b.slug)
+                mine = the_range(b)
+                if not with_map(b):
+                    continue
+                lines = {it['line'] for it in sections_readings.items_of(b)}
+                self.assertIn(b.fact(mine['which']['id'])['shown'], lines, '%s: the line under the legend is not among the items of the readings' % b.slug)
+                for n in (mine.get('map') or {}).get('not_drawn', []):
+                    self.assertTrue(any(n['why'] in line and b.fact(n['word']['id'])['shown'] in line for line in lines),
+                                    '%s: why “%s” is not drawn is given to no second reader' % (b.slug, n['why'][:60]))
+                for f in (mine.get('map') or {}).get('fills', []):
+                    if f.get('why') and 'say' in f['why']:
+                        self.assertIn(f['why']['say'], lines, '%s: the ground of a legend’s word is given to no second reader' % b.slug)
+                continue
             old = make.read_json(os.path.join(HERE, 'specs', b.name + '.json'))['lives']
             mine = next(p for p in b.spec['parts'] if p['part'] == 'range')
             self.assertEqual(mine['map'], old['map'], '%s: the map’s list is not the first layout’s (its fills were read there)' % b.slug)
@@ -862,7 +1149,7 @@ class TheWords(unittest.TestCase):
                 row = next(r for r in record if r['bird'] == b.name and r['fact'] == f['id'])
                 self.assertEqual((row['licence'], row['shown_as']), ('CC BY-SA 4.0', 'Wikipedia’s own words, in a block marked CC BY-SA 4.0'))
             # outside such a block, no statement of the page's face is Wikipedia's sentence
-            self.assertIn(sections.LICENCE_NOTE[bool(own)], first.norm(plain(page)), '%s: the sources do not say which words are under which licence' % b.slug)
+            self.assertIn(licence_note(b), first.norm(plain(page)), '%s: the sources do not say which words are under which licence' % b.slug)
             self.assertIn('https://creativecommons.org/licenses/by-sa/4.0/', page)
 
 
@@ -954,6 +1241,15 @@ class TheMap(unittest.TestCase):
         a, z = base.index('<!--base-->'), base.index('<!--/base-->') + len('<!--/base-->')
         self.assertEqual(strokes(''.join(re.findall(r'<style>(.*?)</style>', base, re.S))), ['.coast path'], 'the base draws a stroke on more than the coast')
         for b, page in pages():
+            if not with_map(b):
+                # B1: no sentence of the article names a land the map has: lines and no map. Nothing of a map is on the page, and
+                # no list for the map rule lies beside it (the note that says so is held with the notes of what was not found).
+                for piece in ('class="rangemap"', '<!--base-->', 'About this map', 'class="legend"', 'sx-mapnote', 'class="which"'):
+                    self.assertNotIn(piece, page, '%s: the Range has no map, and the page holds %s' % (b.slug, piece))
+                self.assertIsNone(b.bm, b.slug)
+                self.assertFalse(os.path.exists(os.path.join(OUT, 'sections', 'map', b.name + '.json')), '%s: a list for the map rule beside a page without a map' % b.slug)
+                self.assertTrue([f for f in b.facts if f.get('part') == 'range' and f['kind'] == 'say'], '%s: a Range without a map and without lines' % b.slug)
+                continue
             self.assertEqual(page.count(base[a:z]), 1, '%s: the base inside the page is not the base’s bytes, once' % b.slug)
             css = ''.join(re.findall(r'<style>(.*?)</style>', page, re.S))
             self.assertIn(map_rule.SHARED_CSS, css, '%s: the map’s rules are not the rule’s own' % b.slug)
@@ -973,13 +1269,52 @@ class TheMap(unittest.TestCase):
             box = boxes_of(page).get(about.group(1), '')
             begins = re.match(r'<div popover id="p-%s-map" class="pop" aria-label="About this map"><button\b[^>]*>Close</button><p class="mapnote" data-source="site">([^<]*)</p>' % re.escape(b.slug), box)
             self.assertIsNotNone(begins, '%s: the box “About this map” does not begin with a sentence of the site’s own' % b.slug)
-            self.assertEqual(html.unescape(begins.group(1)), sections.MAP_DRAWS_NO_BORDERS, '%s: the box “About this map” does not begin with the sentence that the map draws no borders' % b.slug)
-            self.assertEqual(page.count(html.escape(sections.MAP_DRAWS_NO_BORDERS)), 1, '%s: the sentence that the map draws no borders does not stand once' % b.slug)
+            # the sentence speaks of the book where a book's words fill a place, and of Wikipedia's sentence where none does (B1)
+            book_fills = bool((the_range(b).get('map') or {}).get('fills'))
+            sentence = sections.MAP_DRAWS_NO_BORDERS if book_fills else sections.MAP_WITHOUT_A_BOOK[sections.MAP_DRAWS_NO_BORDERS]
+            self.assertTrue(sentence.startswith('This map draws no borders. '))
+            self.assertEqual(html.unescape(begins.group(1)), sentence, '%s: the box “About this map” does not begin with the sentence that the map draws no borders' % b.slug)
+            self.assertEqual(page.count(html.escape('This map draws no borders.')), 1, '%s: the sentence that the map draws no borders does not stand once' % b.slug)
+            for was, now in sections.MAP_WITHOUT_A_BOOK.items():       # the map's fixed words: the book's on a map with a book's fill, the sentence's on one without
+                if was == sections.MAP_WIKIPEDIA_NOTE and book_fills and not b.map_wiki:
+                    continue
+                self.assertEqual((html.escape(was) in page, html.escape(now) in page), (book_fills, not book_fills), '%s: the map’s fixed words do not say whose words fill it: “%s …”' % (b.slug, was[:40]))
+            if not book_fills:                # … and says of a book only that none fills a place (the one sentence on the mark “Wikipedia”)
+                rest = box.replace(html.escape(sections.MAP_WITHOUT_A_BOOK[sections.MAP_WIKIPEDIA_NOTE]), '')
+                self.assertNotRegex(rest, r'\bbook', '%s: the box of a map that no book fills speaks of a book' % b.slug)
             with open(os.path.join(OUT, 'sections', 'map', b.name + '.json'), encoding='utf-8') as f:
                 self.assertEqual(json.load(f), b.bm, '%s: the map’s list beside the page is not the page’s' % b.slug)
             for fill in b.bm['fills']:
                 self.assertIn(fill['kind'], map_rule.KINDS)
             self.assertEqual(svg.count('<svg'), 1)
+
+    def test_a_land_named_as_a_part_or_an_end_says_by_which_clause_it_is_filled(self):
+        """DECISION 3 of the seventeen pages, rule (a) (RULES-SECTIONS.md, section 10): a land that a sentence names as a place of
+        the bird is filled whole; an end of a range only where it joins the map's other fills; a land named for a cut-off
+        population or with a hedge is not filled. Where the words around the land's name tell of a part, an end or a hedge
+        (read anew here in the pinned sentence), the spec says by which clause the land is filled."""
+        for text, name, tells in (('It breeds from Alaska south to Florida.', 'Alaska', {'end'}), ('It breeds in southern Alberta.', 'Alberta', {'part'}),
+                                  ('It is found south as far as Nicaragua.', 'Nicaragua', {'end'}), ('It lives in parts of Colombia.', 'parts of Colombia', {'part'}),
+                                  ('It has been reported in Mexico.', 'Mexico', {'hedge'}), ('It is found in Argentina and Uruguay.', 'Uruguay', set()),
+                                  ('It winters from northern Queensland to central Victoria.', 'Victoria', {'end', 'part'}), ('The bird lives in Tasmania.', 'Tasmania', set()),
+                                  ('An isolated population lives in Honduras.', 'Honduras', {'hedge'})):
+            self.assertEqual(sections.map_rule_words(text, name)[0], tells, text)
+        show = Shown(self)
+        for b, _ in built():
+            part = the_range(b)
+            sentences = article(b)['sentences']
+            for w in (part or {}).get('map_wikipedia', []):
+                if w['kind'] == sections.MAP_KIND_NOT_HERE:
+                    show('rule' not in w, '%s %s: a land that is taken away is filled by no clause' % (b.slug, w['word']['id']))
+                    continue
+                tells, _ = sections.map_rule_words(sentences[w['word']['wpw'][3:]]['text'], w['word']['from'])
+                show(not tells or w.get('rule') in sections.MAP_RULES, '%s %s: the words before the land’s name tell of %s, and the spec does not say by which clause it is filled'
+                     % (b.slug, w['word']['id'], ', '.join(sorted(tells))))
+                show(w.get('rule') is None or w['rule'] in sections.MAP_RULES, '%s %s: “%s” is no clause of the rule' % (b.slug, w['word']['id'], w.get('rule')))
+                if w.get('rule') and not b.first:           # a bird after the twenty: the place's reader is told the clause
+                    show(any(it['kind'] == 'map' and sections.MAP_RULES[w['rule']] in it['line'] for it in sections_readings.items_of(b)),
+                         '%s %s: the reader of the place is not told the clause' % (b.slug, w['word']['id']))
+        show.done()
 
     def test_a_place_that_rests_on_wikipedia_is_marked_read_and_drawn(self):
         """S1: a sentence of Wikipedia's that names a land the map has may add a fill or take one away. Such a place stands
@@ -990,13 +1325,18 @@ class TheMap(unittest.TestCase):
         show = Shown(self)
         areas = map_rule.areas()
         for b, page in pages():
+            if not with_map(b):
+                continue
             part = next(p for p in b.spec['parts'] if p['part'] == 'range')
             wiki = part.get('map_wikipedia', [])
+            book_fills = bool((part.get('map') or {}).get('fills'))
+            say = (lambda t: t) if book_fills else (lambda t: sections.MAP_WITHOUT_A_BOOK[t])      # B1: a map that no book fills speaks of the sentence
+            show(book_fills or [w for w in wiki if w['kind'] != sections.MAP_KIND_NOT_HERE], '%s: a map with nothing filled' % b.slug)
             legend = re.search(r'<ul class="legend">.*?</ul><p class="which">', page, re.S).group(0)
             box = boxes_of(page).get('p-%s-map' % b.slug, '')
-            note = '<p class="mapnote" data-source="site">%s</p><p class="mapnote" data-label>%s</p>' % (html.escape(sections.MAP_DRAWS_NO_BORDERS), html.escape(sections.MAP_WIKIPEDIA_NOTE))
+            note = '<p class="mapnote" data-source="site">%s</p><p class="mapnote" data-label>%s</p>' % (html.escape(say(sections.MAP_DRAWS_NO_BORDERS)), html.escape(say(sections.MAP_WIKIPEDIA_NOTE)))
             show((note in box) == bool(wiki), '%s: the box “About this map” %s what a place marked “Wikipedia” is, right after its first sentence' % (b.slug, 'does not say' if wiki else 'says'))
-            show(page.count(html.escape(sections.MAP_WIKIPEDIA_NOTE)) == (1 if wiki else 0), '%s: the sentence on Wikipedia’s places does not stand once, in the box' % b.slug)
+            show(page.count(html.escape(say(sections.MAP_WIKIPEDIA_NOTE))) == (1 if wiki else 0), '%s: the sentence on Wikipedia’s places does not stand once, in the box' % b.slug)
             rows_ = re.findall(r'<li>“<span class="st" data-fact="([^"]+)">(.*?)</span>”.*?</li>', legend, re.S)
             marked = {fid for fid, _ in rows_ if re.search(r'data-fact="%s">.*?</span>”<span class="tie">.*?</span> <span class="sx-wpmark"><span data-label>%s</span></span> <span class="as">'
                                                            % (re.escape(fid), re.escape(sections.MAP_WIKIPEDIAS)), legend, re.S)}
@@ -1009,7 +1349,12 @@ class TheMap(unittest.TestCase):
                 last = legend.rindex('<li><span class="kind">')
                 show('sw not-here' in legend[last:], '%s: “Not here” does not stand after the kinds that are filled' % b.slug)
             items = [it for it in sections_readings.items_of(b) if it['kind'] == 'map']
-            show(len(items) == len(wiki), '%s: not every place that rests on Wikipedia is an item of the readings' % b.slug)
+            show(len([it for it in items if it['rests_on'][0].startswith('wp:')]) == len(wiki), '%s: not every place that rests on Wikipedia is an item of the readings' % b.slug)
+            # a bird after the twenty: no reader of a first layout was given the places its book fills; each area of each fill is an item here
+            fills = (part.get('map') or {}).get('fills', [])
+            own = 0 if b.first else sum(len(f['area']) if isinstance(f['area'], list) else 1 for f in fills)
+            show(len([it for it in items if not it['rests_on'][0].startswith('wp:')]) == own,
+                 '%s: the places its book fills are not, each of them, an item of the readings (a bird after the twenty)' % b.slug)
             sentences = article(b)['sentences']
             kinds, not_painted = map_rule.painted(b.bm)
             # … and the page's own bytes: the rules of the map's style, read as a browser reads them (the later rule wins)
@@ -1039,7 +1384,8 @@ class TheMap(unittest.TestCase):
                     else:
                         show(any(x['area'] == a and x['kind'] == w['kind'] and x.get('source') == 'wikipedia' for x in b.bm['fills']), '%s %s: %s is not filled as “%s”' % (b.slug, fid, a, w['kind']))
             # the book's fills are the first layout's, none of them marked; the list beside the page says which fill is whose
-            first_fills = make.read_json(os.path.join(HERE, 'specs', b.name + '.json'))['lives']['map']['fills']
+            # (a bird after the twenty has no first layout: the book's fills are those of its own spec, and its data proves their words)
+            first_fills = make.read_json(os.path.join(HERE, 'specs', b.name + '.json'))['lives']['map']['fills'] if b.first else (part.get('map') or {}).get('fills', [])
             mine = [x for x in b.bm['fills'] if x.get('source') != 'wikipedia']
             show(len(mine) == sum(len(x['area']) if isinstance(x['area'], list) else 1 for x in first_fills), '%s: the book’s fills are not the first layout’s' % b.slug)
             # the drawing: a land that is “not here” is painted as plain land where something painted lies under it, in the bird's own rules
@@ -1056,14 +1402,17 @@ class TheMap(unittest.TestCase):
         from and where it differs from the lines under it. It is the spec's, it is a note (so a second reader has read it
         against the fills, the lines and the map in words), and it speaks of a fill of the map and of a line of the range."""
         for b, page in pages():
+            if not with_map(b):
+                continue
             part = next(p for p in b.spec['parts'] if p['part'] == 'range')
             note = part.get('map_note') or {}
             self.assertTrue(note.get('text') and note.get('of'), '%s: no line under the map' % b.slug)
             m = re.search(r'<div class="sx-map">.*?</svg>.*?<p class="note sx-mapnote" data-label>([^<]*)</p></div>', page, re.S)
             self.assertIsNotNone(m, '%s: the line under the map does not stand in the map’s block' % b.slug)
             self.assertEqual(html.unescape(m.group(1)), note['text'], b.slug)
-            fills = {f['word']['id'] for f in part['map']['fills']}
-            lines = {f['id'] for f in b.facts if f.get('part') == 'range' and not f.get('first_layout')}
+            # (where no book's words fill a place, the fills are those that rest on a sentence of Wikipedia's: B1)
+            fills = {f['word']['id'] for f in (part.get('map') or {}).get('fills', [])} or {w['word']['id'] for w in part.get('map_wikipedia', [])}
+            lines = {f['id'] for f in b.facts if f.get('part') == 'range' and not f.get('first_layout')} - fills - {part['which']['id']}
             self.assertTrue(fills & set(note['of']), '%s: the line under the map speaks of no fill of the map' % b.slug)
             self.assertTrue(lines & set(note['of']), '%s: the line under the map speaks of no line of the range' % b.slug)
             mine = [n for n in b.notes if n['text'] == note['text']]
@@ -1072,6 +1421,8 @@ class TheMap(unittest.TestCase):
 
     def test_the_rule_renders_the_same_drawing_today(self):
         for b, page in pages():
+            if not with_map(b):
+                continue
             m = re.search(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(b.slug), page, re.S).group(0)
             frame = map_rule.pick_frame([f['area'] for f in b.bm['fills']])
             self.assertIn('data-frame="%s"' % frame['id'], m, '%s: the frame is not the one the rule picks' % b.slug)
@@ -1093,7 +1444,8 @@ class TheFamily(unittest.TestCase):
                 self.assertEqual(len(re.findall(r'<h2\b', inner)), 1, '%s %s: one heading' % (b.slug, key))
                 if key == 'sources':
                     continue
-                n = len(re.findall(r'<li><div>', inner)) if key == 'fun' else inner.count('class="sx-tile') + (1 if key == 'range' else 0)
+                # the map is one of the Range's tiles; where there is none (B1), the note that stands in its place is a tile already
+                n = len(re.findall(r'<li><div>', inner)) if key == 'fun' else inner.count('class="sx-tile') + (1 if key == 'range' and with_map(b) else 0)
                 self.assertTrue(2 <= n <= (3 if key == 'fun' else 4), '%s %s: %d tiles' % (b.slug, key, n))
 
     def test_nesting_and_conservation_show_what_they_must(self):
@@ -1103,9 +1455,13 @@ class TheFamily(unittest.TestCase):
                 facts = [f for f in b.facts if f.get('part') == 'nesting']
                 # a figure of Wikipedia's; where the article has none, a book's or Wikidata's; the name may carry the source's hedge (“Eggs in a clutch, typically”)
                 clutch = [f for f in facts if (f.get('label') or '').startswith('Eggs in a clutch')]
-                self.assertTrue(clutch and clutch[0]['kind'] in ('fig', 'number', 'word', 'wd', 'wpw') and clutch[0]['refs'], '%s: nesting without the clutch' % b.slug)
+                # a bird after the twenty may have no number of eggs in any source: then a note says so (kind “clutch”, held against the whole article)
+                no_clutch = not b.first and any(n['what'] == 'clutch' for n in b.spec.get('not_found', []))
+                self.assertTrue(no_clutch != bool(clutch) if not b.first else bool(clutch), '%s: nesting shows the clutch, or a note says none was found; not both, not neither' % b.slug)
+                if clutch:
+                    self.assertTrue(clutch[0]['kind'] in ('fig', 'number', 'word', 'wd', 'wpw') and clutch[0]['refs'], '%s: nesting without the clutch' % b.slug)
                 self.assertTrue(any(f['kind'] == 'card' and f['refs'] == ['card:nest'] for f in facts), '%s: nesting without the card’s nest' % b.slug)
-                self.assertTrue(any(f['kind'] == 'say' and re.search(r'\b[Ee]ggs?\b', f['shown']) for f in facts), '%s: nesting without a line on the eggs' % b.slug)
+                self.assertTrue(no_clutch or any(f['kind'] == 'say' and re.search(r'\b[Ee]ggs?\b', f['shown']) for f in facts), '%s: nesting without a line on the eggs' % b.slug)
                 self.assertTrue(any(f['kind'] == 'say' and re.search(r'\b[Nn]est\b', f['shown']) for f in facts), '%s: nesting without a line on the nest' % b.slug)
             self.assertIn('conservation', parts, '%s: no conservation' % b.slug)
             self.assertIn('range', parts, '%s: no map' % b.slug)
@@ -1128,6 +1484,29 @@ class TheFamily(unittest.TestCase):
 
 
 class ThePictures(unittest.TestCase):
+    def test_every_line_about_a_page_picture_was_held_against_the_picture(self):
+        """A page shows a figure of its bird's book with a description for those who cannot see it and a credit (and a note,
+        where there is one). Each of these lines, as the spec has it and as the page on the disk shows it, was given to a
+        reader who saw the picture, and that reader agreed with the very words. For the twenty that was a reader of the
+        first layout; a later bird's lines are read by workshop/picture.py."""
+        show = Shown(self)
+        with_one = 0
+        for b, page in pages():
+            hero = b.spec.get('hero')
+            if not hero:
+                show('data-figure="' not in page, '%s: the page shows a figure and its spec names none' % b.slug)
+                continue
+            with_one += 1
+            show('data-figure="%s"' % hero['figure'] in page, '%s: the page does not show the figure its spec names' % b.slug)
+            for kind in ('alt', 'credit', 'note'):
+                text = hero.get(kind)
+                if not text:
+                    continue
+                show(html.escape(text) in page, '%s: the picture’s %s is not on the page as the spec has it' % (b.slug, kind))
+                show(make.picture_agrees(hero['figure'], text), '%s: no reader of pictures has agreed with the picture’s %s as it stands: “%s”' % (b.slug, kind, text[:60]))
+            show(not getattr(b, 'picture_unread', []), '%s: built with a line about its picture unread' % b.slug)
+        show.done()
+
     def test_every_picture_was_held_against_its_word_by_a_reader(self):
         """A picture stands under a food word (or beside a heading) only where a reader who saw the picture before the
         word said that it fits or that it is a fair stand-in; where one is a stand-in, a line under the pictures says
@@ -1143,7 +1522,7 @@ class ThePictures(unittest.TestCase):
                     met += 1
                     icon, word = icon_of.get(html.unescape(glyph)), plain(word)
                     shown(icon is not None, '%s: a picture under “%s” is not one of the build’s icons' % (b.slug, word))
-                    r = sections.ICON_READINGS.get((icon, word))
+                    r = sections.ICON_READINGS.get((icon, word)) or sections.ICON_READINGS_OF.get(b.name, {}).get((icon, word))
                     shown(r is not None and r['verdict'] in ('fits', 'stand-in'),
                           '%s: the picture %s under “%s”: %s' % (b.slug, icon, word, ('a reader said: ' + r['verdict']) if r else 'no reader has held it against the word'))
                     verdicts.append(r['verdict'] if r else '')

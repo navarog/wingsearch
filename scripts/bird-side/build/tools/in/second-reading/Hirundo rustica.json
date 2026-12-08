@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE SWALLOW. Second line: Latin name in a capital H and small capitals, HIRÚNDO RÚSTICA, with an acute accent on the U of both words, then a comma and 'Linnæus.' with the æ ligature.",
+   "words": "THE SWALLOW. Hirúndo rústica, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'some-' / 'what' is divided at a line end; read as one word.",
+   "words": "This well-known visitor has been known to arrive in the southern portions of our islands in some numbers by March 21st, while from April 10th forward it is generally distributed, although somewhat scarce and local in the extreme north, and decreasing in the north-west."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'1895–1896' has a short dash; the mark after 1896 is small but reads as a comma.",
+   "words": "Emigration usually begins early in September, and most birds have left us by the middle of October, but there are many records up to the end of December, and a few in January and February; while one out of two laggard Swallows survived the exceptionally mild winter of 1895–1896, at Masham, Yorkshire."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'through-' / 'out' is divided at a line end; read as one word.",
+   "words": "It nests in Scandinavia up to 70° N. lat., but not quite as far as the Arctic circle in Russia; eastward and southward, its breeding-range extends over Europe, Asia (north, as a rule, of the great mountain ranges), and Northern Africa; while during winter it is found throughout the Indian region as far east as Burma and the Malay peninsula, and all over Africa."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The nest was, no doubt, originally built in caves, and even now these are sometimes resorted to, but at the present day it is usually placed about human habitations or buildings of some kind; often it is in chimneys, though almost any ledge or projection will serve; while exceptionally it has been found in forked boughs of trees, and in even more remarkable sites."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "'4–6' has a short dash; raised points in ·82 and ·54.",
+   "words": "Mud, with a mixture of short straws, and a lining of fine grasses and feathers, is the material employed, and the structure has generally the shape of half a saucer; the eggs, laid from May 18th onwards, and usually 4–6 in number, are white, blotched and speckled with several shades of grey and brown: measurements ·82 by ·54 in."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Two broods are produced in the season, but I have known even three hatched by the same pair of (marked) birds, although I believe that the last brood, still in the nest on October 23rd, was not reared."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "With us large flocks collect together in autumn, prior to their departure for the south, and are then conspicuous on roofs, trees and telegraph-wires, especially in the vicinity of water."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists mainly of gnats and crane-flies in spring, with small beetles in summer."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The soft, low twittering song can hardly be described; the alarm-note may be syllabled as feet-a-feet, feet-a-feetit."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Print reads: The adult male in spring has (then 'the forehead and throat dark chest-', not compared). Clear print.",
+   "words": "The adult male in spring has"
+  },
+  "size2-2": {
+   "same": true,
+   "note": "Print reads: crown, upper parts and pectoral band deep metallic blue, with a semicolon before 'crown' and one after 'blue', both outside the words given. Clear print.",
+   "words": "crown, upper parts and pectoral band deep metallic blue"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in 7·5 and 4·9.",
+   "words": "Length 7·5 in.; wing 4·9 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 7·5.",
+   "words": "Length 7·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 4·9.",
+   "words": "wing 4·9 in."
+  },
+  "size2-3": {
+   "same": true,
+   "note": "Print reads over three lines: tail-feathers bottle-green, with white patches / on the inner webs of all except the central pair, the long outside / streamers often two inches longer than the next ('quills dark bluish-green ;' before and '; belly and under' after are not compared). Both hyphens and both commas are there. Clear print.",
+   "words": "tail-feathers bottle-green, with white patches on the inner webs of all except the central pair, the long outside streamers often two inches longer than the next"
+  }
+ }
+}

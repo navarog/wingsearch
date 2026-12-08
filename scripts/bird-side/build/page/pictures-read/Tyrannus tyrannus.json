@@ -1,0 +1,25 @@
+{
+ "bird": "Tyrannus tyrannus",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf570",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a bird seen from behind, perched on a leafy twig with its head turned to the right and its bill a little open. Its head and back are dark and its throat is white; its wings are partly spread, and its fanned tail is dark with a white band along the end.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white halftone of a kingbird seen from behind on a twig with large leaves, both feet gripping the twig, the head in profile to the right with the bill slightly parted. The head is black, the back dark grey, the throat white, the wings are held partly open and drooping, and the fanned tail is dark with a broad white band along its end, so every point of the line can be seen and nothing is said that is not there. It leaves out the slightly raised feathers on the crown, the fine pale edging of the wing feathers, and the handwritten signature across the twig at the bottom.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "coues1903-1-leaf570",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 514, in the middle of the page. The picture is signed “Louis A. Fuertes”.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 514, and the figure stands in the middle band of the page, set towards the left margin with a narrow column of text running down its right side and the printed caption 'Fig. 346. - Kingbird.' beneath it. At the bottom of the figure, across the twig (lower-left and lower-right quarters), I read the handwritten signature 'Louis A. Fuertes' as spelled; the o of Louis is partly crossed by a leaf stalk but the name is still legible. The author Coues and the year 1903 cannot be seen on these pictures (the running head reads only 'SYSTEMATIC SYNOPSIS. - PASSERES - CLAMATORES.'), so I judged only the page number, the place and the signature.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

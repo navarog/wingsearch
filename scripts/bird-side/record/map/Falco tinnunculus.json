@@ -1,0 +1,73 @@
+{
+ "bird": "Falco tinnunculus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout the rest of Europe, however, it is common",
+   "fact": "map2",
+   "why": "“generally distributed throughout the United Kingdom”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "lives",
+   "words": "The Azores, Madeira, Canaries, and Northern Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "The Azores, Madeira, Canaries, and Northern Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "The Azores, Madeira, Canaries, and Northern Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "The Azores, Madeira, Canaries, and Northern Africa",
+   "fact": "map3"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "In Asia it reaches from the Mediterranean to the confines of Eastern Siberia",
+   "fact": "map4"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "in winter it pervades the whole Indian Empire",
+   "fact": "map5"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to Abyssinia",
+   "why": "a limit (“to”): the book says how far the slightly smaller and darker race reaches",
+   "fact": "nd1"
+  },
+  {
+   "words": "southward, the Kestrel ranges beyond the Equator",
+   "why": "a direction and a line round the globe; the book names no land there",
+   "fact": "nd2"
+  },
+  {
+   "words": "down to the Himalayas and Burma in summer",
+   "why": "a limit (“down to”): how far south it goes in summer; the first of the two is a range of mountains",
+   "fact": "nd3"
+  }
+ ]
+}

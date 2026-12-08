@@ -1,0 +1,836 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calidris pugnax",
+ "common": "Ruff",
+ "card": {
+  "id": 214,
+  "common": "Ruff",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "During breeding season, male ruffs grow showy collars that can be black, white, or brown.",
+  "power": "Tuck up to 3 [card] from your hand behind this bird. Draw 1 [card] for each card you tucked.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 907,
+   "page": "599",
+   "lines": [
+    [
+     907,
+     2
+    ],
+    [
+     907,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 907,
+     "page": "599",
+     "text_layer": "THE RUFF. Machetes pugnax (Linnsus).",
+     "text": "THE RUFF. Machétes púgnax (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Machetes pugnax",
+       "scan": "Machétes púgnax"
+      },
+      {
+       "text_layer": "Linnsus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Ruff”, Machetes pugnax (Linnæus): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n906/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 907,
+   "page": "599",
+   "lines": [
+    [
+     907,
+     4
+    ],
+    [
+     907,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 907,
+     "page": "599",
+     "text_layer": "The Ruff and Reeve— the latter being the name appHed to the female— used formerly to breed in many of the marshy districts of England; but drainage has greatly restricted their haunts, while collectors have done their best to extirpate the birds which arrive in spring and attempt to nest.",
+     "text": "The Ruff and Reeve—the latter being the name applied to the female—used formerly to breed in many of the marshy districts of England; but drainage has greatly restricted their haunts, while collectors have done their best to extirpate the birds which arrive in spring and attempt to nest.",
+     "differences": [
+      {
+       "text_layer": "Reeve— the",
+       "scan": "Reeve—the"
+      },
+      {
+       "text_layer": "appHed",
+       "scan": "applied"
+      },
+      {
+       "text_layer": "female— used",
+       "scan": "female—used"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n906/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n906/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     4
+    ],
+    [
+     908,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "It breeds far north in Scandinavia, and in Russia up to Waigats Island, while southward, it nests in Poland, Germany, Holland, Belgium, and the north of France.",
+     "text": "It breeds far north in Scandinavia, and in Russia up to Waigats Island, while southward, it nests in Poland, Germany, Holland, Belgium, and the north of France.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     6
+    ],
+    [
+     908,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "On migration it is found over the rest of Europe, its winter-range commencing on the southern side of the Mediterranean, touching the Canaries and Madeira, and extending down both sides of Africa to Cape Colony.",
+     "text": "On migration it is found over the rest of Europe, its winter-range commencing on the southern side of the Mediterranean, touching the Canaries and Madeira, and extending down both sides of Africa to Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     9
+    ],
+    [
+     908,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "In Siberia the Ruff nests up to lat. 75° N., and during the cold season it visits Turkestan, India, Burma, and occasionally Borneo, China and Japan.",
+     "text": "In Siberia the Ruff nests up to lat. 75° N., and during the cold season it visits Turkestan, India, Burma, and occasionally Borneo, China and Japan.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     16
+    ],
+    [
+     908,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "The latter make their nests about the middle of May in tussocks of grass &:c., on the drier part of swamps; the eggs, 4 in number, are greyish-green, blotched and spotted with reddish-brown: measurements I -8 by I \"2 in.",
+     "text": "The latter make their nests about the middle of May in tussocks of grass &c., on the drier part of swamps; the eggs, 4 in number, are greyish-green, blotched and spotted with reddish-brown: measurements 1·8 by 1·2 in.",
+     "differences": [
+      {
+       "text_layer": "&:c.",
+       "scan": "&c."
+      },
+      {
+       "text_layer": "I -8 by I \"2 in",
+       "scan": "1·8 by 1·2 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     19
+    ],
+    [
+     908,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "The males keep apart and appear to take no share in rearing the young, which are somewhat less able to take care of themselves than are the nestlings of most Waders; but in autumn flocks are formed, sometimes of very large numbers.",
+     "text": "The males keep apart and appear to take no share in rearing the young, which are somewhat less able to take care of themselves than are the nestlings of most Waders; but in autumn flocks are formed, sometimes of very large numbers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     22
+    ],
+    [
+     908,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "The food usually consists of insects and their larvae, worms &c., but seeds of aquatic plants, rice, and other vegetable substances are freely eaten, while in confinement the birds used to be fattened on boiled wheat or bread-and-milk.",
+     "text": "The food usually consists of insects and their larvæ, worms &c., but seeds of aquatic plants, rice, and other vegetable substances are freely eaten, while in confinement the birds used to be fattened on boiled wheat or bread-and-milk.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     26
+    ],
+    [
+     908,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "The note is a low tu-whit, tu-whit.",
+     "text": "The note is a low tu-whit, tu-whit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     34
+    ],
+    [
+     908,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "Length 12-5 in. (bill 1-5), wing 7-25 in.; ordinary weight 6 ozs., but of a fatted bird 10 ozs.",
+     "text": "Length 12·5 in. (bill 1·5), wing 7·25 in.; ordinary weight 6 ozs., but of a fatted bird 10 ozs.",
+     "differences": [
+      {
+       "text_layer": "12-5",
+       "scan": "12·5"
+      },
+      {
+       "text_layer": "1-5)",
+       "scan": "1·5)"
+      },
+      {
+       "text_layer": "7-25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     34
+    ],
+    [
+     908,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "Length 12-5 in.",
+     "text": "Length 12·5 in.",
+     "differences": [
+      {
+       "text_layer": "12-5",
+       "scan": "12·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     34
+    ],
+    [
+     908,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "wing 7-25 in.",
+     "text": "wing 7·25 in.",
+     "differences": [
+      {
+       "text_layer": "7-25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "7·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     40
+    ],
+    [
+     908,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "Length of the female 10 in., wing barely 6 in.",
+     "text": "Length of the female 10 in., wing barely 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hill1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     12
+    ],
+    [
+     908,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "Rufifs are polygamous, and in spring they \" hill \"; that is, they assemble upon knolls of ground, where, erecting the long feathers, from which their name is derived, they spar, bill to bill — ostentatiously, but with little damage to themselves — for the females.",
+     "text": "Ruffs are polygamous, and in spring they “hill”; that is, they assemble upon knolls of ground, where, erecting the long feathers, from which their name is derived, they spar, bill to bill—ostentatiously, but with little damage to themselves—for the females.",
+     "differences": [
+      {
+       "text_layer": "Rufifs",
+       "scan": "Ruffs"
+      },
+      {
+       "text_layer": "\" hill \"",
+       "scan": "“hill”"
+      },
+      {
+       "text_layer": "bill — ostentatiously",
+       "scan": "bill—ostentatiously"
+      },
+      {
+       "text_layer": "themselves — for",
+       "scan": "themselves—for"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "spring1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     28
+    ],
+    [
+     908,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "In spring the male sheds the feathers of the face, and caruncles take their place; curled tufts of feathers appear on the sides of the head; and by the beginning of May a shield-like erectile ruff is developed, which lasts through June. Every variety of purplish-black, chestnut, grey and white is shown on this ruff and also on the feathers of the back, each bird annually regaining the same colour.",
+     "text": "In spring the male sheds the feathers of the face, and caruncles take their place; curled tufts of feathers appear on the sides of the head; and by the beginning of May a shield-like erectile ruff is developed, which lasts through June. Every variety of purplish-black, chestnut, grey and white is shown on this ruff and also on the feathers of the back, each bird annually regaining the same colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "moult1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 908,
+   "page": "600",
+   "lines": [
+    [
+     908,
+     35
+    ],
+    [
+     908,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 908,
+     "page": "600",
+     "text_layer": "After the moult the male resembles the female (in the foreground) in plumage, though he is about one-third larger; the neck and upper breast are buff, lower breast and belly dull white; primaries dusky-brown, feathers of the back dark brown with buff margins; the latter being especially conspicuous in young birds.",
+     "text": "After the moult the male resembles the female (in the foreground) in plumage, though he is about one-third larger; the neck and upper breast are buff, lower breast and belly dull white; primaries dusky-brown, feathers of the back dark brown with buff margins; the latter being especially conspicuous in young birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n907/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "range4",
+     "nest3",
+     "nest4",
+     "habits1",
+     "food1",
+     "voice1",
+     "size1",
+     "number1",
+     "number2",
+     "size2",
+     "hill1",
+     "spring1",
+     "moult1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 907,
+   "parts": [
+    [
+     "On the autumn",
+     "the winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 907,
+   "parts": [
+    [
+     "In Ireland it",
+     "and spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 908,
+   "parts": [
+    [
+     "As a straggler",
+     "South America."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "range4",
+  "nest3",
+  "nest4",
+  "habits1",
+  "food1",
+  "voice1",
+  "size1",
+  "number1",
+  "number2",
+  "size2",
+  "hill1",
+  "spring1",
+  "moult1"
+ ]
+}

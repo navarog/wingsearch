@@ -1,0 +1,26 @@
+{
+ "bird": "Aquila audax",
+ "files": {
+  "sections/wikipedia/Wedge-tailed_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/Wedge-tailed_eagle",
+   "fetched": "2026-12-06T07:49:58Z",
+   "bytes": 1165131,
+   "sha256": "33353594ef8398c074420c01bdf8c07ebeafc181aeec5725f8383f2dadc66b7c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q752465.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752465.json",
+   "fetched": "2026-12-05T03:07:11Z",
+   "bytes": 138978,
+   "sha256": "06169f44699bff5ccb15248d0e5d6d0e91d8cc45b94b26d1be538d1c2fab0b0e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q752465.html": {
+   "url": "https://www.wikidata.org/wiki/Q752465",
+   "fetched": "2026-12-06T07:50:03Z",
+   "bytes": 505300,
+   "sha256": "2daa10830941e520cb1daa8d758b2e2ed1af0838a7977c73d7ba98044965354a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

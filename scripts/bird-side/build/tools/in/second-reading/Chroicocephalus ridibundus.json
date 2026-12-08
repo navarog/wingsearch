@@ -1,0 +1,105 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals with a full stop after GULL. Second line: LARUS RIDIBUNDUS in capitals and small capitals (large L, the rest small capitals) with an acute on the U of -BUN-, then a comma, then Linnaeus in ordinary type with the ae ligature and a full stop.",
+   "words": "THE BLACK-HEADED GULL. Larus ridibúndus, Linnæus."
+  },
+  "name-1": {
+   "same": true,
+   "note": "Both long dashes are there. 'sea-coast' is divided at a line end ('sea-' / 'coast'), so the picture alone cannot show whether the hyphen belongs to the word or only to the line break.",
+   "words": "This species—which might be more appropriately called the Brown-headed Gull, for the hood is certainly not black—is generally distributed throughout the year on the flat portions of our shores, resorting in spring to marshy situations near the sea-coast and even more to inland meres."
+  },
+  "gulleries-1": {
+   "same": true,
+   "note": "Single curved quotation marks round 'gulleries,' with the comma inside the closing mark, as in the words. 'commerce' is divided at a line end.",
+   "words": "Drainage, cultivation, commerce (as in the case of Fleetwood) and other causes, have led to the destruction of many ‘gulleries,’ though the birds have simply betaken themselves to other situations, and are probably as numerous as ever."
+  },
+  "london-1": {
+   "same": true,
+   "words": "Of late years they have visited the London waters in numbers, for the food supplied in winter."
+  },
+  "scotland-1": {
+   "same": true,
+   "note": "A small speck under the 'a' of Moray; not a mark of the print.",
+   "words": "In Scotland they are even more plentiful, some of the largest being near Wigton and Glasgow, at Inchmoin on Loch Lomond, and in Perthshire, as well as in Moray, while smaller ones are found from"
+  },
+  "scotland-2": {
+   "same": true,
+   "note": "A faint short mark after 'bird', paler than the type; it looks like a blemish and not a hyphen.",
+   "words": "the Borders to the Shetlands; and a stray bird has even been obtained in St. Kilda."
+  },
+  "ireland-1": {
+   "same": true,
+   "note": "The degree sign after 57 and the full stop after it are there. A small speck under the 'v' of 'even'.",
+   "words": "In Ireland this species is very abundant and widely distributed, and there is even a colony on one of the Blasquet Islands, the most western land in Europe to the south of lat. 57°."
+  },
+  "nests-1": {
+   "same": true,
+   "note": "The ae ligature in the name of the islands is printed as one character.",
+   "words": "The Black-headed Gull nests in one locality in the Færoes, and sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel."
+  },
+  "europe-1": {
+   "same": true,
+   "words": "Southward it is abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia; and it also nests in Asia Minor."
+  },
+  "winter-1": {
+   "same": true,
+   "words": "In winter it ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf, Northern India, and along the coast as far as the Bay of Bengal."
+  },
+  "siberia-1": {
+   "same": true,
+   "words": "our bird, however, inhabits the temperate portions of Siberia as far as Kamchatka in summer, visiting Japan, China, and the Philippines during the cold season."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "The nests, built of sedge, flags &c., are placed on clumps of rushes, grass-tussocks, masses of bog-bean, or on the bare ground;"
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "Both decimal points are raised points (2 point 2, 1 point 5), as in the words; old-style figures.",
+   "words": "the eggs, normally 3 in number, though 4 are sometimes found, vary from olive-brown to pale green, or even blue and pinkish-buff in ground-colour, blotched with black and dark brown: measurements 2·2 by 1·5 in."
+  },
+  "laying-1": {
+   "same": true,
+   "words": "In ordinary seasons laying begins soon after mid-April, the eggs being systematically collected for eating in many places until some time in May."
+  },
+  "incub-1": {
+   "same": true,
+   "note": "A speck above the first 'e' of 'three'; not an accent.",
+   "words": "Incubation lasts fully three weeks (W. Evans)."
+  },
+  "food-1": {
+   "same": true,
+   "words": "To the farmer this Gull is a great benefactor, devouring large numbers of grubs and worms, and capturing cockchafers and moths on the wing; while it eats bread freely in winter, and is, in fact, almost omnivorous."
+  },
+  "laugh-1": {
+   "same": true,
+   "note": "Double curved quotation marks round both names; the full stop stands inside the last closing mark, as in the words.",
+   "words": "From its hoarse cackle it is often called the Laughing Gull; also the “Peewit” or “Peewit-Gull.”"
+  },
+  "trees-1": {
+   "same": true,
+   "note": "A small speck after 'naturalists' at mid height; not a mark of punctuation.",
+   "words": "The fact that this species commonly alights on trees and bushes has been known to observant naturalists for the last half-century or longer."
+  },
+  "male-1": {
+   "same": true,
+   "note": "'french-grey' has a small f in the print.",
+   "words": "The adult male in spring has a dark brown hood; french-grey mantle; white tail and under-parts, the latter with a pink tinge;"
+  },
+  "moult-1": {
+   "same": true,
+   "words": "At the autumn moult the brown hood disappears, but is sometimes reassumed as early as December."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 16 in."
+  },
+  "wing-1": {
+   "same": true,
+   "words": "wing 12 in."
+  }
+ }
+}

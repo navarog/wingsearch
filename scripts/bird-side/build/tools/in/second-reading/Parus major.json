@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 is in capitals, 'THE GREAT TITMOUSE.'; line 2 has 'PARUS MAJOR' in capitals and small capitals with no accent or stress mark visible, a comma, then 'Linnæus.' with the æ ligature.",
+   "words": "THE GREAT TITMOUSE. Parus major, Linnæus."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'Ox-eye' hyphened; semicolons after 'Scotland' and 'uncommon'; 'and, perhaps, the Shetlands.' with both commas.",
+   "words": "This species, often called the Ox-eye, is resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Our species is common over the whole of Europe; being migratory in the more northern countries, but resident in the temperate and southern, down to the Mediterranean."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In most of the islands of that sea it is also found, though seldom in Malta; it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'three' is in italics; the passage ends with an exclamation mark after 'nests'.",
+   "words": "The nest is often commenced in March, though usually in April; a hole in a tree or wall being commonly selected; but many curious situations are on record, such as the inside of a pump in constant use, a letter-box, a shelf in a three-cornered cupboard, or the interior of an inverted flower-pot; one of such, in the British Museum, containing three new nests!"
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print reads 'The 6 and even 12 eggs'; colon after 'red'; a comma after 'measurements'; raised points in '·7' and '·55'.",
+   "words": "The 6 and even 12 eggs are white, spotted and blotched with light red: measurements, ·7 by ·55 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Two broods are produced in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The Great Titmouse may often be seen roving from tree to tree in our gardens and sheltered districts; sometimes hanging by its strong claws with its back downwards, while searching for insects, its principal food."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "'animal' stands between single curved quotation marks (turned comma and apostrophe), the same form as in the words.",
+   "words": "It is fond of peas, while in the autumn and winter it cracks and eats nuts and hard seeds, but on the whole its predilections are decidedly for ‘animal’ food."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'zee' is in italics; 'call-note' hyphened.",
+   "words": "Its usual note in spring resembles the sound produced by sharpening a saw with a file, and may be heard at a considerable distance; its call-note is a low zee; and some individuals display great power of imitating other birds."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'yellowish-olive' and 'slate-grey' have their hyphens at line ends; the words keep the hyphens, as in the other colour compounds of this passage. No comma between 'tips' and 'which'.",
+   "words": "Adult male: crown, nape, and throat bluish-black; cheeks white; on the nape a small spot of whitish, which reaches the yellowish-olive of the mantle; wing-coverts bluish-grey, with white tips which form a bar; quills dark brown with paler margins; tail-feathers slate-grey, the outer pair tipped and margined with white; a black stripe from the throat to the vent; sides and flanks dull sulphur-yellow; bill black; legs and feet lead-coloured."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in '5·75' and '2·85'; '4th'.",
+   "words": "Length 5·75 in.; wing to the tip of 4th and longest primary 2·85 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '5·75'.",
+   "words": "Length 5·75 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '2·85'; the words run over two lines of the picture.",
+   "words": "wing to the tip of 4th and longest primary 2·85 in."
+  }
+ }
+}

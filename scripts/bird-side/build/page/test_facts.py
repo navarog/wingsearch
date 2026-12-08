@@ -320,10 +320,24 @@ def wikidata_read_problems(b, rel, mine, page):
     return bad
 
 
+def ruled_words():
+    """The words that the map fills by a ruling and not by a name (ruled-words.json of the map's set; none where the file is not there)."""
+    path = os.path.join(map_rule.map_dir(), 'ruled-words.json')
+    return json.loads(slurp(path))['words'] if os.path.exists(path) else {}
+
+
+def ruling_of(words, area):
+    """What a second reader is told with a place that a ruling fills; None for a place filled by a name."""
+    r = ruled_words().get(words)
+    return r['says'] if r and area in r['fills'] else None
+
+
 def fill_as_read(r):
-    """A place of a map as a second reader was given it: the book's words, the area, the legend's word, its ground, the passages."""
+    """A place of a map as a second reader was given it: the book's words, the area, the legend's word, its ground, the passages;
+    and, for a place that a ruling fills, the ruling."""
     return norm(' | '.join([r['the_books_words_on_the_map'], r['area'], r['area_name'], r['the_legend_says'], r.get('ground_of_what_the_legend_says', '')]
-                           + sorted(norm(p['words']) for p in r['passages'])))
+                           + sorted(norm(p['words']) for p in r['passages'])
+                           + (['ruling: ' + r['filled_by_a_ruling']] if r.get('filled_by_a_ruling') else [])))
 
 
 def fill_readings():
@@ -520,13 +534,15 @@ def problems(out):
         for f in bm['fills']:
             if f['area'] not in map_rule.areas():
                 bad.append('%s: %s is not an area of the fixed set' % (rel, f['area']))
+            if f['words'] in ruled_words() and f['area'] not in ruled_words()[f['words']]['fills']:
+                bad.append('%s: “%s” is a word that a ruling fills, and %s is not among the areas of the ruling' % (rel, f['words'], f['area']))
             if f.get('why') and norm(f['why']).strip('“”') not in shown.get(f.get('why_fact'), ()):
                 bad.append('%s: the map’s ground “%s” is not the statement %s' % (rel, f['why'], f.get('why_fact')))
             if f['area'] in map_rule.areas():      # 13. the place has a reader's verdict of its own
                 rs = [r for r in mine if r['fact'] in (f['fact'], f.get('why_fact'))]
                 now = fill_as_read({'the_books_words_on_the_map': f['words'], 'area': f['area'], 'area_name': map_rule.areas()[f['area']]['name'],
                                     'the_legend_says': map_rule.KIND_WORD[f['kind']], 'ground_of_what_the_legend_says': f.get('why', ''),
-                                    'passages': [{'words': r['passage']} for r in rs]})
+                                    'passages': [{'words': r['passage']} for r in rs], 'filled_by_a_ruling': ruling_of(f['words'], f['area'])})
                 got = fills.get((b.name, f['fact'], f['area']))
                 said = '“%s” drawn as “%s” on %s' % (f['words'][:50], map_rule.KIND_WORD[f['kind']], map_rule.areas()[f['area']]['name'])
                 if not got or got[0] != now:

@@ -1,0 +1,945 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spatula discors",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have wing coverts of sky-blue. Both have a green speculum too, and yellow legs.",
+   "key_sha256": "c2f5e3558f9b4eccbb5fe182e5eb0f49592412fa4b6c39c5b33822d0d8533366",
+   "note": "Grounds: \"Both sexes have […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the grown male: the wing coverts are sky-blue, and so are the outer webs of some of the scapulars. The speculum is rich green, set between white tips of the greater coverts and the secondaries.",
+   "key_sha256": "0c391a76d89facbb3a32f354aa126d70ab623e9303fe6b048152818e2d077601",
+   "note": "Grounds: \"Wing-coverts and outer webs of some of the scapulars sky-blue; speculum rich green, set between white tips of greater coverts and secondaries\". This is said of the adult male in Coues's 1903 book, as the line has it.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book says the female keeps the sky-blue on her wing coverts, and much of the other wing markings. So she is easy to tell among “our Ducks”, it adds, except from the female of the one it calls cyanoptera.",
+   "key_sha256": "c61306d67603d69ac5341ac465ea34016b84b14ca569d5518e0b15b880074e20",
+   "note": "Grounds: \"♀ retaining sky-blue on wing-coverts and much of the other wing-markings, hence easily distinguished among our Ducks (excepting ♀ cyanoptera).\" The line keeps the exception and the quoted phrase.",
+   "rests_on": [
+    "female"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s head is greyish blue, with a white crescent on the face.",
+   "key_sha256": "eb0522d72276d4b0cdec2c7fc4fa9b17484f8b6baaf53740fe85c9b3d61df576",
+   "note": "Grounds: \"The adult male […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "lead4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book: “a large, white, black-edged crescent in front of eye”. White-faced Teal is one of the names it lists for the bird.",
+   "key_sha256": "2464df95564de948cfec3d1e365fa4beebb3d8665aec935e13c331a5df2402a0",
+   "note": "The quote matches \"a large, white, black-edged crescent in front of eye\". \"White-faced Teal\" stands among the names the 1903 book lists.",
+   "rests_on": [
+    "head",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 40 cm",
+   "key_sha256": "5b16eb42ade9f6ce012fc65699b65368a4a6ef338c32156afc9241ab8c9cef83",
+   "note": "Grounds: \"is 40 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 58 cm",
+   "key_sha256": "06f5f58f3fa6761cbb64a4951caa38f2bf3b214fee89dca5c2eeed51bfff179c",
+   "note": "Grounds: \"a wingspan of […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 370 g",
+   "key_sha256": "28c971db1de33b8711c553523988ad2bf07e15ecc643aa446b8871abd0babb37",
+   "note": "Grounds: \"a weight of […])\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s body is light brown and his tail black; near the rear he has a white patch. The brown of a grown female is mottled, and she is whitish where her bill begins.",
+   "key_sha256": "093a1bde535b235324ffc70f6e445f9fb72ee6c22195008e8aa4c1a6d767da62",
+   "note": "The male part matches \"a light brown […]\". The female part matches \"mottled brown, and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book on the grown male: head deep leaden-grey with a purplish gloss, blackening on top; bill greyish-black; feet dingy yellow, with dusky webs and claws; iris brown.",
+   "key_sha256": "84a0d7bac8d124a98b7b8a0ecf7e4eaee19fc7faaaead70e50307f3dfe848064",
+   "note": "Grounds: \"Head deep leaden-gray, with purplish gloss, blackening on top\" and \"Bill grayish-black; feet dingy yellow, with dusky webs and claws; iris brown\". Both are said of the adult male in the 1903 book.",
+   "rests_on": [
+    "head",
+    "bare"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives along the shore more often than out on open water. It prefers water that is calm, or a sluggish current, to fast water.",
+   "key_sha256": "d25fda70d70985200aa6d823de897c8cd0b630e3e07f682468f76af95592851b",
+   "note": "Matches \"inhabit shoreline more […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inland, its waters are marshes, ponds, pools, lakes and shallow streams, thick with plants that stand up out of the water.",
+   "key_sha256": "e2e9bffa4882c6d9346f815ab89f08feb4b68935189e1ded0ca5d134ed40190a",
+   "note": "Matches \"inland marshes, lakes […]\". \"Plants that stand up out of the water\" is a plain rendering of \"emergent vegetation\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found above all on prairies and parklands of the north. On the Dakotas’ mixed-grass prairies, and on those of Canada’s prairie provinces, it is the duck that is most abundant.",
+   "key_sha256": "88d46dd2d82dbc22c35e49405333fa3b0e20de939e8b3dccdf540d28abb2dff0",
+   "note": "Keeps the hedge in \"primarily found in […]\" and \"most abundant duck […].\"",
+   "rests_on": [
+    "wp:Habitat/p4/s1",
+    "wp:Habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: like the Pintail and the Shoveller, it nests abundantly in North Dakota.",
+   "key_sha256": "173482ccb7721ab0cb18d5fc390674dc7ae6707bc7463b2b5492631cf10e5028",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"like Pintail and Shoveller nests abundantly in N. Dakota\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests are built on dry ground where grass grows: in hayfields, sedge meadows and bluegrass meadows, for example. Open water is generally no more than several hundred yards off, though nests have been found up to 1.61 km from it.",
+   "key_sha256": "9563cfb74a5c537c8eb953e9e52c79df2b35f4c171c83870ce0ae8fbc3d98af3",
+   "note": "Matches \"on dry ground […]\". The line keeps \"generally nest within […]\" and \"as far as […])\".",
+   "rests_on": [
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a rest it uses a mud flat, a bare stretch of shore, a fallen tree’s trunk or limbs, a muskrat house, or a rock that sticks out above the water.",
+   "key_sha256": "0d0e3cca67448b47bf66c21509a6f956f5ac2a3c7d72b07990260bddd452c66a",
+   "note": "Same list as \"rocks protruding above […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is plant matter: the seeds, or the leaves and stems, of muskgrass, widgeongrass, duckweed, smartweed, pondweed, grass and sedge.",
+   "key_sha256": "532e84349f9e3fc2fd201b4607adacea1cdc7a30cb665bc3cf9b696ce90453d2",
+   "note": "Matches \"mostly eat vegetative […], duckweed, Widgeongrass, and muskgrass.\"",
+   "rests_on": [
+    "wp:Food_habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A quarter of its food is animal matter: insects, crustaceans and mollusks, for example.",
+   "key_sha256": "99ca42db5fc89c6bee1941c1f661f824f933d655b869b79816ba28762db192ee",
+   "note": "Matches \"One-fourth of […].\"",
+   "rests_on": [
+    "wp:Food_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds at the surface, dabbling where the water is shallow, at the edge of a marsh or of open water. The feeding places it prefers are fields, mud flats, and shallows with floating plants, plants just under the surface, and plenty of small water animals.",
+   "key_sha256": "b8ff40118f50cd0e1d4150ad87dbacec5240b97c5da70b5f93405fecb1c42e23",
+   "note": "Matches \"feed by dabbling […]\" and \"surface feeders and […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Food_habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 10–12 eggs",
+   "key_sha256": "c9b393af96579d1401686b25120699bc5de9ee88253ed448f883be8aae32e537",
+   "note": "\"Generally lay 10 […]\": the number and span are the same, and \"usually\" keeps the hedge of \"generally\".",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 21–27 days",
+   "key_sha256": "a43c8530265ec9a7a68c32c96fc45d411b6c7b998befa699798f6807646bfd06",
+   "note": "\"Incubation takes 21 […]\" matches the figure, unit and span.",
+   "rests_on": [
+    "wp:Reproduction/p3/s6"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 3.8–5.2 cm",
+   "key_sha256": "69494f56a8e73648d7b36a1e02fcad70d1eee32398c5288c8a6f8fcd19190080",
+   "note": "\"3.8–5.2 cm ... in length\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 2.9–3.7 cm",
+   "key_sha256": "a9017c18ce6e1f2787ba9cfdb14d07bae05e59ea77e8f82808ed1d1a1b78d7b4",
+   "note": "\"2.9–3.7 cm ... in width\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it has a shallow hollow in the ground, with a lining of down and grass. Plants usually stand all round it.",
+   "key_sha256": "d101f8af92eca4fb851ec421aa515fdea2564288deae3fcd39243fb3a39644bd",
+   "note": "\"shallow depression on […]\" is carried, and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest on the ground, made of weeds, grass and down.",
+   "key_sha256": "4c80b7876f58f285118f0bab4c3c5eb0e9a325b24e359d74963def7f1d2eca75",
+   "note": "\"Nest on the ground, of weeds, grass, and down\" is from Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book calls the eggs pale buff or creamy. For their measures it prints “1.75–1.90 × 1.30–1.40”, and names no unit there.",
+   "key_sha256": "79402c1984e62e2a15540617cb9c1b40edcfda695a64e5c12996671f1470cd02",
+   "note": "\"1.75–1.90 × 1.30–1.40, pale buff or creamy\" is quoted exactly, and no unit is printed with it.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late nests and second attempts have much smaller clutches: five to six eggs on average. Yearling hens, too, tend to have smaller clutches.",
+   "key_sha256": "371beaec5d80860fd172539b28fcc728b69120cc70b41ab5dd6aabd973f0cb98",
+   "note": "\"substantially smaller clutches […]\" and \"Yearlings tend to […]\" carry the line; the yearlings are hens, as \"age of the hen\" shows, and the hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2",
+    "wp:Reproduction/p3/s3",
+    "wp:Reproduction/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the fall it is generally the first duck to go south; in spring, generally the last to come back north.",
+   "key_sha256": "bec532cc3fe73c24a0e4108dbab0ae04f84284121a9a2adec4692f535db7e749",
+   "note": "\"generally the first […]\" is carried, and the hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males leave the breeding grounds well ahead of the grown females and the young birds. After mid-September, most of the flocks seen are largely females and young.",
+   "key_sha256": "89b3c34a9cf66e18982888fb01231200803225576e32cb9a94377d575e38711a",
+   "note": "\"Adult drakes depart ... well before adult […]\" and \"Most ... flocks seen after […]\" carry the line, and \"most\" and \"largely\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It travels in flocks, to winter south of where it breeds. On the way, some birds may fly a long way over the open ocean.",
+   "key_sha256": "3a247c42231910d5a63207ea26b1ee1cc6d4967241d1b0f0b0a6d60bee052c5c",
+   "note": "\"migrate in flocks […]\" and \"some birds may […]\" carry the line, and \"some\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male calls with a short whistle, a female with a soft quack.",
+   "key_sha256": "7ce22abe8a5c5c0ed5be37b272368b241bbb10a6667fcb195e4be1925e7e7e82",
+   "note": "The ground says 'The call of […].' The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book says chiefly east of the Rocky Mountains. The United States are marked “Breeds” as a whole country, though the book speaks only of the bird’s range within them; three of the states are then marked “Winters” for a sentence of Wikipedia’s. The West Indies are drawn as the Caribbean, and South America is filled whole, though the book names only its north.",
+   "key_sha256": "bb54fd711c0fe0aa29d103080ec2db55588d680053855a3f2e796cc0ec7175e2",
+   "note": "The legend and the map match each statement. North America is filled whole against the book's 'chiefly E. of the Rocky Mts.' The whole United States is marked Breeds for 'breeds indefinitely in its U. S. range.' Florida, Louisiana and Texas are marked Winters from Wikipedia's words. 'West Indies' is drawn as the Caribbean, and South America is filled whole for 'northern South America.' Leaving out Central America and North Dakota is no fault.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds between southern Alaska and Nova Scotia, and as far south as northern Texas. North America is its range, all but western and northern Alaska, the north of Yukon and of the Northwest Territories, and the north-east of Canada.",
+   "key_sha256": "8e82b5fd5aa797d080a27de647483f8257b8bc91bc93b62bdcef1fe8cc32ed40",
+   "note": "This restates 'breeds from southern […]' and 'all of North […].'",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the west coast and in the desert southwest it is rare. A 1903 book has it chiefly east of the Rocky Mountains and scarce on the Pacific coast.",
+   "key_sha256": "3c97ff2a8e313094881b36d5b658fc2cfbbafb416c5b08a857d24ca3ea33ba52",
+   "note": "The ground says 'rare in the […].' Coues 1903 says 'chiefly E. of the Rocky Mts.; scarce on the Pacific coast.'",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives from southern California to the west and south of Texas, on the Gulf Coast and the Atlantic Coast, in the Caribbean, and southward into Central America and South America. Often it is seen wintering far to the south, in Brazil and in central Chile.",
+   "key_sha256": "46d2e626bd0c46dbe19b57c827edaf14c0bc6d33807d743ed476e7a02750e5eb",
+   "note": "This restates 'winters from southern […].' It also restates 'often seen wintering […],' and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution/p3/s4",
+    "wp:Distribution/p3/s5"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then a stray reaches Europe; in Britain and Ireland strays have come every year in recent years. The 1903 book called it “casual in Europe”.",
+   "key_sha256": "4c6ad4c8306dd2493932c7a183aba2bc84cb4c8dfbe04be7101cf1b9ff3e5f56",
+   "note": "'Occasional vagrants to Europe' and 'in recent […]' carry the first part. Coues 1903 says 'casual in Europe.'",
+   "rests_on": [
+    "wp:Distribution/p3/s3",
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its common predators include badgers, skunks, minks, weasels, raccoons, foxes, coyotes, magpies, crows, cats, dogs, snapping turtles, snakes and people.",
+   "key_sha256": "37ed6157873131322cdfb395855391ccabb8779212d5fa9f44d3541748dabcd2",
+   "note": "Every predator in the line is in the ground's list of 'Common predators', which names foxes, skunks, humans and the rest. Leaving out muskellunge and ground squirrels is an omission, not a fault.",
+   "rests_on": [
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within 12 hours of hatching, a duckling is able to walk to the water. It does not fledge before 6 to 7 weeks.",
+   "key_sha256": "fbd33c8965a0f4e00c16a0601de4f0a14767b4bb4729411b73e8510a14f27023",
+   "note": "The ground says ducklings 'can walk […].'",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the eggs are being sat on, the male leaves his mate. He moves to cover that suits molting, and there he is unable to fly for 3 to 4 weeks.",
+   "key_sha256": "f734607c28d33fc6a2bbf851521ba2a75024332d897743faa84fed6cb714688c",
+   "note": "The ground says 'During incubation, the […].'",
+   "rests_on": [
+    "wp:Reproduction/p3/s8"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its eggs cannot be told from the European Garganey’s, and calls this bird the Garganey’s American representative.",
+   "key_sha256": "3da6bb58fbd678f80a4bc48455ff528cf0bca8d3e42c064d0b8656834594097a",
+   "note": "Coues 1903, p. 920, speaks of the eggs: 'They are indistinguishable from those of the European Garganey, of which our bird is the American representative.' The line keeps both claims.",
+   "rests_on": [
+    "nest",
+    "garganey"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, was the first to describe it formally. That was in 1766, in his Systema Naturae’s twelfth edition, and the name he made for it was Anas discors.",
+   "key_sha256": "18987bbb93b7d03f3f7c7cd4397d88d0640039b53b5d608300e3e79e1512701c",
+   "note": "The grounds give the Swedish naturalist […], 1766, the twelfth edition of Systema Naturae, and the binomial Anas discors.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, discors means “different” or “at variance”; a 1903 book puts it as “discordant”. Spatula, the genus it was later moved into, means “spoon” or “spatula” in that language.",
+   "key_sha256": "e7a7bee1de6da64258a4f067d1f7e604f1f944f3e0492cc8dde36f27fde72a82",
+   "note": "The grounds give discors as Latin for \"different […]\", Coues 1903 as \"Lat. discors, discordant\", the move \"into the resurrected […]\", and Spatula as Latin for \"spoon\" or \"spatula\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "H:s",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it as Q. discors and gives it four English names: Blue-winged Teal, Blue-wing, White-faced Teal and Summer Teal.",
+   "key_sha256": "920dce34e518fc92df634e381b5a26db34b58f8f582e343c1444957f3a8861ae",
+   "note": "Coues 1903 prints \"Q. dis'cors\" followed by Blue-winged Teal, Blue-wing, White-faced Teal and Summer Teal, which are the four names the line gives.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s length lies inside the span of the 1903 book. The book’s “extent” is a larger figure than Wikipedia’s wingspan.",
+   "key_sha256": "af57d9205b48c2d4af8b351870669bf098d63244e1ed4a1af4a95aa0c4cf7de3",
+   "note": "The book's \"Length 15.00–16.00\" inches is 38.1–40.6 cm, which holds Wikipedia's 40 cm. Its \"extent 26.00–30.00\" inches is 66.0–76.2 cm, larger than the 58 cm wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a shrimp is meant to stand for “crustaceans”. The three words are Wikipedia’s.",
+   "key_sha256": "46bd919cef50531d434cb7008a23a289e28529e9379cb1f90341140c8005b25e",
+   "note": "\"insects\" and \"crustaceans\" are in Wikipedia's sentence \"mollusks, crustaceans, and insects\", and \"seeds\" is in the plant-food sentence. The beetle is judged a stand-in, and the shrimp picture is unread, which \"is meant to\" allows.",
+   "rests_on": [
+    "wp:Food_habits/p1/s2",
+    "wp:Food_habits/p1/s4",
+    "wp:Food_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “chiefly E. of the Rocky Mts.; scarce on the Pacific coast”, and the map does not draw it: a range of mountains and a coast, and no area of the map’s set has either name; North America is filled whole for other words of the book.",
+   "key_sha256": "6df58f2f6751cc4b4a4fc1fc82250a3bd491b05217a0f14472fa4dfd09c56572",
+   "note": "\"Rocky Mts.\" is a range of mountains and \"Pacific coast\" is a coast, so neither names an area of the map's set. North America is filled for the book's own words \"North America\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundant in the U. S. southerly in winter”, and the map does not draw it: the United States are filled as “Breeds” for other words of the book, and the book does not say which states it means by “southerly”; so no land is turned into a winter land for these words.",
+   "key_sha256": "1c96b2a25a17e7ef24e3f5bfad8c3dc0d93796860cc9d6a8aedf851caf8266aa",
+   "note": "The map lists \"Breeds: United States of America, North Dakota\". The book's \"southerly\" names no state, so no area is carried as a winter land by these words.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casual in Europe”, and the map does not draw it: the book says the bird is only casual there, a stray visitor.",
+   "key_sha256": "455fe716c2eb16c1a5f08990ef81c7991c26e11bb946f612dac13d9650679d08",
+   "note": "The book says \"casual in Europe\", which marks the bird as a straggler there, and the rule does not fill such a place.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for two sentences of Wikipedia’s: they mark Florida, Louisiana and Texas, and the seven lands of Central America from Belize to Panama, as winter lands. The far north that the first line below leaves out of the range is filled all the same. Texas is all “Winters”, though that line has the bird breed in its north; California stays “Breeds”, though the second line has it winter in the south of that state.",
+   "key_sha256": "c5ee2f32bff199c3338e3da6586f90e1fd7361ed2f492a6719ab750175cff447",
+   "note": "The map's Winters list holds Florida, Louisiana and Texas and the seven lands from Belize to Panama, from the two Wikipedia sentences cited. North America is filled whole, although Wikipedia excludes the far north; Wikipedia says it breeds \"south to northern Texas\" and \"winters from southern California\", while the map has Texas as Winters and the United States as Breeds.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "range",
+    "wp:Behavior/p2/s6",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p3/s4",
+    "wp:Distribution/p3/s5"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a7d6f0367c7d79d47d4754998a707b1d5cb80103cf567c7515c8b3111ab910a4",
+   "note": "The book opens its range with \"North America\", which says the bird is found there and fits \"Lives\". The book means only a part (\"chiefly E. of the Rocky Mts.\"), which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “also breeds indefinitely in its U. S. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "92a3a810ba133420651d15abd0e7ebd5a19eb74e2fa9bc74b070382f7f925ccc",
+   "note": "“also breeds indefinitely in its U. S. range”: “U. S.” is a shorter name for the United States, and the book says the bird breeds there. The book means only part of the country, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “nests abundantly in N. Dakota”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c306b8408b24f2e1f84728b077c83283a896be798e476f9d824af01c8cd3f00b",
+   "note": "“nests abundantly in N. Dakota”: the book names the state and says the bird nests there, which carries “Breeds”.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “winters S. and to West Indies and northern South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d34a3cf65075ff6e74ce39e5aa2f6c0aca7601e28752a5c9c9dbc81e451aee8",
+   "note": "“winters … to West Indies”: “West Indies” is an older name for the Caribbean islands, and the book says the bird winters there. The book may not mean every island listed, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “winters S. and to West Indies and northern South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7707cc59d6f18c0b11e5df3927b2fcdadb3c6f0e12121ba52fc64a9cab53cb8e",
+   "note": "“winters … to … northern South America”: the book names South America as a wintering place. It means only the northern part, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Florida”, “Louisiana” and “Texas” are filled and listed under “Winters”, for these words of Wikipedia’s: “Florida, Louisiana, and Texas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9f54805e475d5018ac011c19307bc03b1ec9c033474e8f926ae46b4bbf94c13f",
+   "note": "“appear on wintering […]”: the sentence names all three states as wintering grounds, with no hedge.",
+   "rests_on": [
+    "wp:Behavior/p2/s6"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a55f475918b511d295b4021c0b1cc937b8297e19fac64d72577a45aee462c12c",
+   "note": "“It winters … south into the […]”: the sentence names Central America as a wintering place, with no hedge, and the seven lands filled are those of Central America.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sky-blue wing",
+   "key_sha256": "e69dedbb5d87a36a8da4090dbc1be6dbe0905858896f5e18a4116914284e6b51",
+   "note": "“Both sexes have […]” and the book’s “Wing-coverts … sky-blue” and “♀ retaining sky-blue on wing-coverts” carry the title.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wing",
+    "female",
+    "wp:Description/p1/s2",
+    "head",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1c30af137fe118b2271fa3b2d6976947b333f6fa79410346b56268de88949eb8",
+   "note": "“The blue-winged […]” matches the row’s 40 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "255e722d00521e69bda1b7619b226f8d0573ed6830c2a786b6e7542d30b4f0e8",
+   "note": "The book (Coues, 1903) gives “Length 15.00–16.00” with no unit printed. Read as inches, this matches 38.1–40.6 cm, and the year 1903 is shown in the grounds.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wingspan",
+   "key_sha256": "a2b6233c5f8562725028420307a6044ad2a76db51c04586cf3b8a123a689bf58",
+   "note": "“with a wingspan […])” matches the row’s 58 cm and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Extent” in the 1903 book",
+   "key_sha256": "5a22393e85cf993c95709d8608577f6069daafdbfd2fa94140e70ce18acfc2ce",
+   "note": "The grounds give \"extent 26.00–30.00\" from Coues, Key to North American Birds, 1903, p. 919. In inches that is 66.0–76.2 cm, so the row name, the kind of source and the year all match.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "486142a92e0396d726e66e1256f8f307ca36fca1e4787c2791a7f9b6b8468a74",
+   "note": "Everything under the title is size or look: the length, wingspan and weight, the 1903 length and extent, and the plumage, bill, feet and iris descriptions. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "head",
+    "bare"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "c2cf7a4d25337cf3067e20aa1c18211c5131ad7fdcdae56baab5a9ebef73580f",
+   "note": "The ground is \"eggs 8–10 or more\" from Coues, 1903, p. 920, so \"A 1903 book\" names the right kind of source and year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d1a9d6c4acf07213d4a37fc58eaa30609e7da722dabb589853b609a7f72d9e9d",
+   "note": "What stands under the title is migration behaviour (first south, last north, drakes leaving early, flocks, ocean flights) and the calls (\"short whistle\", \"soft quack\"). That fits \"Behaviour and voice\".",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s3",
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s2",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and enemies",
+   "key_sha256": "c081c7be15b670a3847dbd0c8df0bb688689907ba2fbfd8ca0a7d662fb75730f",
+   "note": "Under the title are the Red List status \"least concern\" from Wikidata and the article's list of \"Common predators\". That fits \"Conservation and enemies\".",
+   "rests_on": [
+    "wd:P141",
+    "wp:Predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, and a shrimp is meant to stand for “crustaceans”. The three words are Wikipedia’s.",
+   "key_sha256": "971477b499f8918ba6334af7e9bd2bc205883b56bd44276445ca7e603ddff1c6",
+   "note": "The words \"seeds\", \"insects\" and \"crustaceans\" all appear in the Wikipedia sentences (\"seeds or stems […]…\", \"mollusks, crustaceans, and insects\"). The beetle picture is judged a stand-in for \"insects\" and the shrimp fits \"crustaceans\", so the line claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Food_habits/p1/s2",
+    "wp:Food_habits/p1/s4",
+    "wp:Food_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula discors",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a shrimp for “crustaceans”. The three words are Wikipedia’s.",
+   "key_sha256": "2d724fc20d1cb22ee49e660b7f7e4a1932f4aa5efef9a6ff7493f48bfa8b9c8f",
+   "note": "The pictures are a beetle (delapouite/flying-beetle, judged a stand-in for \"insects\") and a shrimp (judged to fit \"crustaceans\"). \"seeds\", \"insects\" and \"crustaceans\" all stand in the Wikipedia sentences given (\"consisting of seeds […] \"mollusks, crustaceans, and insects\").",
+   "rests_on": [
+    "wp:Food_habits/p1/s2",
+    "wp:Food_habits/p1/s4",
+    "wp:Food_habits/p1/s4"
+   ]
+  }
+ ]
+}

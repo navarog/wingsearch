@@ -1,0 +1,26 @@
+{
+ "bird": "Melospiza lincolnii",
+ "files": {
+  "sections/wikipedia/Lincoln%27s_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Lincoln%27s_sparrow",
+   "fetched": "2026-12-06T15:16:11Z",
+   "bytes": 193919,
+   "sha256": "5b6870018084f3e6004edd0d61e2de382158ca1dc5956a2742e331935e13186f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q692323.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q692323.json",
+   "fetched": "2026-12-05T02:43:16Z",
+   "bytes": 137849,
+   "sha256": "409827c7b4931fafb377d08423619e4ec6e4c92859f09075a05b0d9a2ba04b80",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q692323.html": {
+   "url": "https://www.wikidata.org/wiki/Q692323",
+   "fetched": "2026-12-06T15:16:21Z",
+   "bytes": 501254,
+   "sha256": "69b8c84ad7189baf2d8146cefd5cdc760b20573904bafc509d3a48dad52c2953",
+   "licence": "CC0 1.0"
+  }
+ }
+}

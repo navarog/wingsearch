@@ -1,0 +1,6 @@
+{
+ "about": "The kinds of a note “looked for, and not found” that are the reader’s alone: things that no list of words finds in an article or rules out. A note of such a kind is held by its second reader, who is given the whole pinned article (its sentences, and what stands in its lists, tables, captions and box). Every other kind has words the generator searches the article by (page/sections.py: NOT_FOUND_WORDS; the kind “map” is held against the names of the map’s areas), and a note of a kind that is on neither list is refused. A kind is added here, with its reason, only by a change of the generator’s own build: never by a page.",
+ "kinds": {
+  "threats": "A threat to the bird, or whether its numbers rise or fall. A threat has no word of its own: it may be a cat, a felled forest, a poison, a net or a count that falls, and an article may speak of any of them without the word “threat”. Only a reading of the whole article can say that none is there."
+ }
+}

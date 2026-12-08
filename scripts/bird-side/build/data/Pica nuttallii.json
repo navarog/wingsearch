@@ -1,0 +1,488 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pica nuttallii",
+ "common": "Yellow-Billed Magpie",
+ "card": {
+  "id": 597,
+  "common": "Yellow-Billed Magpie",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 60,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Both foraging and scavenging are important to the flexible diet of these Californian magpies.",
+  "power": "Activate each “When Activated” (brown) [predator] power. For each that succeeds, also cache 1 [wild] from the supply on this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     6
+    ],
+    [
+     550,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "P. nut'talli. (To Thos. Nuttall.) Yellow-billed Magpie.",
+     "text": "P. nut′talli. (To Thos. Nuttall.) Yellow-billed Magpie.",
+     "differences": [
+      {
+       "text_layer": "nut'talli",
+       "scan": "nut′talli"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. nuttalli, “Yellow-billed Magpie”: the card's bird (Pica nuttallii)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; NOT YET LOOKED AT; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "nut'talli",
+        "picture_has": "nut′talli",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is there in both and in the same place, after 'nut'. Only its form differs: the print has a slanting wedge-shaped stroke (a prime-like stress mark), the words have the straight upright apostrophe. All letters, points and brackets agree. The English name is in small capitals with large Y and M ('YELLOW-BILLED MAGPIE.'), taken as type style.",
+      "words": "P. nut'talli. (To Thos. Nuttall.) Yellow-billed Magpie.",
+      "then": "NOT YET LOOKED AT; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads: P. nut'talli. (To Thos. Nuttall.) YELLOW-BILLED MAGPIE. with a stress mark after 'nut', one i at the end of 'nuttalli', and the English name in small capitals with large Y and M (type style). The line goes on with 'Bill and bare space about', which is after the last word given and was not compared. All letters and marks clearly legible.",
+       "words": "P. nut′talli. (To Thos. Nuttall.) Yellow-billed Magpie."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     7
+    ],
+    [
+     549,
+     7
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "PI'CA. (Lat. j^ica, a pie.) Magpie.s.",
+     "text": "PI′CA. (Lat. pica, a pie.) Magpies.",
+     "differences": [
+      {
+       "text_layer": "PI'CA",
+       "scan": "PI′CA"
+      },
+      {
+       "text_layer": "j^ica",
+       "scan": "pica"
+      },
+      {
+       "text_layer": "Magpie.s.",
+       "scan": "Magpies."
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Pica, “Magpies”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "of": "of the genus Pica (the book’s “Magpies”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; NOT YET LOOKED AT; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "PI'CA",
+        "picture_has": "PI′CA",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark is there in both and in the same place, after 'PI'. Only its form differs: the print has a slanting wedge-shaped stroke (a prime-like stress mark), the words have the straight upright apostrophe. All letters, points and brackets agree. 'MAGPIES.' is in small capitals with a large M, taken as type style; 'pica' is in italics.",
+      "words": "PI'CA. (Lat. pica, a pie.) Magpies.",
+      "then": "NOT YET LOOKED AT; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads: PI'CA. (Lat. pica, a pie.) MAGPIES. with the heading in bold capitals, a stress mark after 'PI', and 'Magpies' in small capitals with large M (type style). The line goes on with 'Tail extremely long, ...', not compared. All letters and marks clearly legible.",
+       "words": "PI′CA. (Lat. pica, a pie.) Magpies."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     6
+    ],
+    [
+     550,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "Bill and bare space about eye yellow. Smaller. Otherwise like the last, of which it is a perpetuated accident!",
+     "text": "Bill and bare space about eye yellow. Smaller. Otherwise like the last, of which it is a perpetuated accident!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "european",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     7
+    ],
+    [
+     550,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "The European Magpie sometimes shows the same thing, and in some other species, like Psilorhinus morio, the bill is indifferently black or yellow.",
+     "text": "The European Magpie sometimes shows the same thing, and in some other species, like Psilorhinus morio, the bill is indifferently black or yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     9
+    ],
+    [
+     550,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "California, common W. of the Sierras Nevadas.",
+     "text": "California, common W. of the Sierras Nevadas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 550,
+   "page": "494",
+   "lines": [
+    [
+     550,
+     10
+    ],
+    [
+     550,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 550,
+     "page": "494",
+     "text_layer": "General habits, nest, and eggs the same as those of the other species.",
+     "text": "General habits, nest, and eggs the same as those of the other species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n547/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_tail",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     7
+    ],
+    [
+     549,
+     8
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "Tail extremely long, when fully developed forming more than ^ the total length",
+     "text": "Tail extremely long, when fully developed forming more than ½ the total length",
+     "differences": [
+      {
+       "text_layer": "more than ^ the",
+       "scan": "more than ½ the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "of": "of the genus Pica (the book’s “Magpies”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     12
+    ],
+    [
+     549,
+     13
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "Plumage black, iridescent, with masses of white: bill black or yellow. Sexes alike.",
+     "text": "Plumage black, iridescent, with masses of white; bill black or yellow. Sexes alike.",
+     "differences": [
+      {
+       "text_layer": "of white:",
+       "scan": "of white;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "of": "of the genus Pica (the book’s “Magpies”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_habits",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 549,
+   "page": "493",
+   "lines": [
+    [
+     549,
+     13
+    ],
+    [
+     549,
+     16
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 549,
+     "page": "493",
+     "text_layer": "Habits arboreal and somewhat terrestrial, — very irregular, in fact, a Magpie's general character being none of the best, though the generic characters are excellent",
+     "text": "Habits arboreal and somewhat terrestrial, — very irregular, in fact, a Magpie’s general character being none of the best, though the generic characters are excellent.",
+     "differences": [
+      {
+       "text_layer": "are excellent",
+       "scan": "are excellent."
+      },
+      {
+       "text_layer": "Magpie's",
+       "scan": "Magpie’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n546/mode/1up"
+   ],
+   "of": "of the genus Pica (the book’s “Magpies”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "bill",
+     "european",
+     "range1",
+     "nest1",
+     "g_tail",
+     "g_look",
+     "g_habits"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "bill",
+  "european",
+  "range1",
+  "nest1",
+  "g_tail",
+  "g_look",
+  "g_habits"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "bird": "Limosa limosa",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf943",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 625, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": false,
+   "remark": "The page number printed at the top of the page is 625, beside the running head CHARADRIIDAE (printed with the AE ligature), and the figure fills the upper part of the page above the heading THE BLACK-TAILED GODWIT, so page number and place agree; the book's author and year cannot be seen on these pictures. No maker's name can be read in any of the four quarters. But in the lower left quarter, in the ground strokes below the dark tuft near the bottom edge of the figure, stands one small mark shaped like a capital A followed by a dot, and I could not tell whether it is an engraver's initial or only a stroke of the ground. Because I could not settle that, the sentence about the maker is not confirmed, and for that reason alone I mark the line as not agreeing.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf943",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two long-billed wading birds among grass and other plants. One stands behind on long thin legs, its bill pointing down to the left; the other rests low on the ground in front of it, with dark scale-like marks on its back and bars along its side.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving of two long-billed waders among grass, broad leaves and low plants: one stands behind on long thin legs with its bill sloping down to the left, the other lies low on the ground in front, its back covered with dark, pale-edged, scale-like feathers and its flank crossed by dark bars. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the standing bird is in mid-stride with one leg stretched back, that its neck and breast are plain grey with a pale belly, that both birds show a dark tail tip, and that the resting bird also points its bill down to the left and has a leg stretched out behind under its tail.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "702"
+  },
+  {
+   "figure": "saunders1899-leaf943",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 625, in the upper part of the page. No maker’s name was read on the picture; a small mark like “A.” stands among the ground strokes at its lower left.",
+   "agrees": true,
+   "remark": "The top of the page reads 'CHARADRIIDAE.' (printed with the AE ligature) and the page number 625, and the figure fills the upper part of the page, above the heading 'THE BLACK-TAILED GODWIT.' and the text. I searched all four quarters and read no maker's name; in the lower-left quarter a small mark like an 'A' followed by a dot does stand among the ground strokes, with a few loose U-shaped and wavy strokes to its right that I could not read as letters. The author Saunders and the year 1899 cannot be seen on these pictures (the page text only mentions dates up to 1894), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "702"
+  }
+ ]
+}

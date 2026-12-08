@@ -452,7 +452,17 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
 const CARDS: { id: number, 'Scientific name': string }[] = read('src/assets/data/master.json')
 const WITH_THE_BIRD: string[] = Object.keys(read('src/assets/data/bird-side/index.json').birds)
 /** The cards whose page goes to paper whole and has a plate, with a larger picture or without. */
-const ON_PAPER = CARDS.filter(card => WITH_THE_BIRD.includes(card['Scientific name']) && IDS.includes(card.id)).map(card => card.id)
+const GO_TO_PAPER = CARDS.filter(card => WITH_THE_BIRD.includes(card['Scientific name']) && IDS.includes(card.id)).map(card => card.id)
+/** So many of a list at the most, spread evenly over it, its first and its last among them. */
+const spread = (all: number[], most: number) => all.length <= most ? all
+  : Array.from({ length: most }, (_, k) => all[Math.round(k * (all.length - 1) / (most - 1))])
+/**
+ * The pages that are printed here. A page is printed six times, so the pages are counted, and the count does
+ * not follow the number of birds that have the part: ten whose plate has a larger picture and four whose
+ * plate has none, each spread evenly over its list. What keeps a plate whole on its sheet is one rule of the
+ * plate's stylesheet, the same for every page; the pages differ in where on a sheet the plate comes to lie.
+ */
+const ON_PAPER = [...spread(GO_TO_PAPER.filter(id => kindOf(id)), 10), ...spread(GO_TO_PAPER.filter(id => !kindOf(id)), 4)].sort((a, b) => a - b)
 /** A point is three quarters of a CSS pixel, and a browser lays a picture on whole pixels of the sheet. */
 const POINT = 1
 

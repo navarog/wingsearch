@@ -1,0 +1,107 @@
+{
+ "bird": "Phalacrocorax carbo",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "it is generally distributed over Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "found in the Færoes, Iceland, and Greenland up to about 70° N. lat.",
+   "fact": "map2"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "found in the Færoes, Iceland, and Greenland up to about 70° N. lat.",
+   "fact": "map2"
+  },
+  {
+   "area": "GRL",
+   "kind": "lives",
+   "words": "found in the Færoes, Iceland, and Greenland up to about 70° N. lat.",
+   "fact": "map2"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "It is found all over Asia … except in the high north",
+   "fact": "map6"
+  },
+  {
+   "area": "GBR",
+   "kind": "breeds",
+   "words": "common and generally distributed along the greater part of the British coast-line",
+   "fact": "map4",
+   "why": "“Apart from the sea-coast, the Cormorant not infrequently nests inland”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "on several lakes in Ireland, sometimes breeding in company with Herons on trees",
+   "fact": "map5"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "breeds",
+   "words": "on several lakes in Ireland, sometimes breeding in company with Herons on trees",
+   "fact": "map5"
+  },
+  {
+   "area": "NLD",
+   "kind": "breeds",
+   "words": "breeding-colonies are to be found in situations widely different in character, such as ledges of cliffs, the swampy meres of Holland",
+   "fact": "map3"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australian and New Zealand waters",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "Australian and New Zealand waters",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "until 1825–27 some 50 or 60 pairs used to nest on the trees at Fritton, Suffolk",
+   "why": "a nesting place of the past (“until 1825–27”), and no area of the map’s set has its name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the bold rock near Towyn known as Craig-y-deryn",
+   "why": "a rock near a town; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the inundated forests of the valley of the Danube",
+   "why": "the valley of a river; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "in Australia and New Zealand the representative is a doubtfully distinct form",
+   "why": "not filled for the book’s words: the book sets a form with a name of its own there, and says only that it is doubtfully distinct",
+   "fact": "nd4"
+  },
+  {
+   "words": "is said to have occurred in South Africa, and is common in the north of that continent",
+   "why": "South Africa comes with a hedge (“is said to have occurred”); the north of the continent is a part told by a direction, and the book’s words hold no area’s name for it",
+   "fact": "nd5"
+  },
+  {
+   "words": "In America it inhabits the Atlantic coast, from Hudson Bay to New Jersey, but it has not yet been noticed on the Pacific",
+   "why": "a coast between two limits (“from … to”), and a coast where the book says the bird was not yet noticed; “America” by itself is the name of no one area of the map’s set",
+   "fact": "nd6"
+  }
+ ]
+}

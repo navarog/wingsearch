@@ -1,0 +1,636 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Coracias garrulus",
+ "common": "European Roller",
+ "card": {
+  "id": 122,
+  "common": "European Roller",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "European roller chicks will vomit on themselves to deter nearby predators.",
+  "power": "Place this bird sideways, so that it covers 2 [grassland] spaces. Pay the lower egg cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     13
+    ],
+    [
+     119,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "1024. Coracias garrula. The European Roller .",
+     "text": "1024. Coracias garrula. The European Roller.",
+     "differences": [
+      {
+       "text_layer": "Roller .",
+       "scan": "Roller."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Coracias garrula, “The European Roller”: the card's bird under its older name",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     43
+    ],
+    [
+     119,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "Bill black; iris dark brown; feet yellowish brown.",
+     "text": "Bill black; iris dark brown; feet yellowish brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     44
+    ],
+    [
+     119,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "Length about 12; tail 5; wing 7*8; tarsus *9; bill from gape 1*6.",
+     "text": "Length about 12; tail 5; wing 7·8; tarsus ·9; bill from gape 1·6.",
+     "differences": [
+      {
+       "text_layer": "7*8",
+       "scan": "7·8"
+      },
+      {
+       "text_layer": "*9",
+       "scan": "·9"
+      },
+      {
+       "text_layer": "1*6",
+       "scan": "1·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     46
+    ],
+    [
+     119,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "A migratory bird, wintering in Africa, passing the summer and breeding in Europe and Central Asia (Persia, Turkes¬ tan).",
+     "text": "A migratory bird, wintering in Africa, passing the summer and breeding in Europe and Central Asia (Persia, Turkestan).",
+     "differences": [
+      {
+       "text_layer": "Turkes¬ tan",
+       "scan": "Turkestan"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 120,
+   "page": "107",
+   "lines": [
+    [
+     120,
+     3
+    ],
+    [
+     120,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "107",
+     "text_layer": "Very similar to those of C. indicci , but the present species is more often seen away from trees. It has the same peculiar flight, the same habit of tumbling about m the air (whence the name of Boiler), and a similar harsh voice, and it lives on insects in the same way.",
+     "text": "Very similar to those of C. indica, but the present species is more often seen away from trees. It has the same peculiar flight, the same habit of tumbling about in the air (whence the name of Roller), and a similar harsh voice, and it lives on insects in the same way.",
+     "differences": [
+      {
+       "text_layer": "C. indicci ,",
+       "scan": "C. indica,"
+      },
+      {
+       "text_layer": "about m the",
+       "scan": "about in the"
+      },
+      {
+       "text_layer": "Boiler",
+       "scan": "Roller"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n120/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 120,
+   "page": "107",
+   "lines": [
+    [
+     120,
+     7
+    ],
+    [
+     120,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "107",
+     "text_layer": "It nidificates sometimes m holes or hollows in trees, often m cliffs or sandy banks, or mud walls, occasionally in ruins, and lays from May to July 4 or 5 or rarely 6 white, glossy, long oval eggs, measuring on an average 1*52 by 1-1.",
+     "text": "It nidificates sometimes in holes or hollows in trees, often in cliffs or sandy banks, or mud walls, occasionally in ruins, and lays from May to July 4 or 5 or rarely 6 white, glossy, long oval eggs, measuring on an average 1·52 by 1·1.",
+     "differences": [
+      {
+       "text_layer": "sometimes m holes",
+       "scan": "sometimes in holes"
+      },
+      {
+       "text_layer": "often m cliffs",
+       "scan": "often in cliffs"
+      },
+      {
+       "text_layer": "1*52 by 1-1",
+       "scan": "1·52 by 1·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n120/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     26
+    ],
+    [
+     119,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "Nila Kras, Kashmir.",
+     "text": "Nila Kras, Kashmir.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     27
+    ],
+    [
+     119,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "Harrow forehead and chin hoary white; head, neck, and lower parts, including the wing-lining, pale blue with a greemsh tinge",
+     "text": "Narrow forehead and chin hoary white; head, neck, and lower parts, including the wing-lining, pale blue with a greenish tinge",
+     "differences": [
+      {
+       "text_layer": "Harrow",
+       "scan": "Narrow"
+      },
+      {
+       "text_layer": "greemsh",
+       "scan": "greenish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     48
+    ],
+    [
+     119,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "It also breeds commonly in Kashmir and the Peshawur Valley, and is found during migration in Sind and throughout the Punjab.",
+     "text": "It also breeds commonly in Kashmir and the Peshawur Valley, and is found during migration in Sind and throughout the Punjab.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 119,
+   "page": "106",
+   "lines": [
+    [
+     119,
+     50
+    ],
+    [
+     119,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "106",
+     "text_layer": "Specimens have been collected as far east as Dhixha m",
+     "text": "Specimens have been collected as far east as Dhulia in",
+     "differences": [
+      {
+       "text_layer": "Dhixha m",
+       "scan": "Dhulia in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 120,
+   "page": "107",
+   "lines": [
+    [
+     120,
+     1
+    ],
+    [
+     120,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "107",
+     "text_layer": "Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwal.",
+     "text": "Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál.",
+     "differences": [
+      {
+       "text_layer": "Garhwal",
+       "scan": "Garhwál"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n120/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "nest1",
+     "food1",
+     "size3",
+     "names",
+     "look",
+     "range2",
+     "range3",
+     "range4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 119,
+   "parts": [
+    [
+     "Nat. i, p. 159",
+     "fy Renders."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 119,
+   "parts": [
+    [
+     "F. vii, p. 181;",
+     "C. Swinh."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 119,
+   "parts": [
+    "Ibis , 1882, p. 102; Davidson , & F. x, p. 296; id Jour."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 119,
+   "parts": [
+    [
+     "Bomb N H. Soc.",
+     "549, id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 120,
+   "parts": [
+    [
+     "Mr. Blyth states",
+     "C. mclica."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "nest1",
+  "food1",
+  "size3",
+  "names",
+  "look",
+  "range2",
+  "range3",
+  "range4"
+ ]
+}

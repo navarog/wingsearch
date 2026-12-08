@@ -1,0 +1,90 @@
+{
+ "bird": "Sylvia atricapilla",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "found breeding in every country of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "breeds",
+   "words": "of tolerably general distribution throughout England and Wales",
+   "fact": "map2",
+   "why": "“found breeding in every country of Europe”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "of tolerably general distribution throughout England and Wales",
+   "fact": "map2",
+   "why": "“found breeding in every country of Europe”",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "all-year",
+   "words": "In Madeira and the Azores, where it appears to be resident",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PAZ",
+   "kind": "all-year",
+   "words": "In Madeira and the Azores, where it appears to be resident",
+   "fact": "map3"
+  },
+  {
+   "area": "SDS",
+   "kind": "winters",
+   "words": "South Sudan and Eritrea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ERI",
+   "kind": "winters",
+   "words": "South Sudan and Eritrea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "From Scandinavia below 66° N. lat.",
+   "why": "a limit: a line of latitude tells how far north in Scandinavia the bird breeds; the map draws whole areas and no such line",
+   "fact": "nd1"
+  },
+  {
+   "words": "North Africa and Palestine",
+   "why": "North Africa is a part of a continent, told by a direction; the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Mediterranean",
+   "why": "the book speaks of the basin of this sea: the lands round a sea, not one land; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "In Scotland it becomes scarce as a breeder beyond the Firths of Clyde and Forth, but its nest has been found as far north as Ross shire; while a pair attempted to establish themselves in a garden in Unst, in the Shetlands, to which group, as well as to the Orkneys, Caithness, Sutherland, and the Outer Hebrides the bird is a visitor",
+   "why": "the book calls the bird a visitor to the Shetlands, the Orkneys, Caithness, Sutherland and the Outer Hebrides, which the area Scotland, filled whole, would hold; Scotland keeps the fill of Europe",
+   "fact": "nd4"
+  },
+  {
+   "words": "the Red Sea; Omsk in Siberia being its somewhat doubtful eastern limit",
+   "why": "a sea, and a limit in the east that the book itself calls somewhat doubtful",
+   "fact": "nd5"
+  },
+  {
+   "words": "not only in the mild south-west, but even as far north as Berwick",
+   "why": "a direction and a limit (“as far north as”): the book says where some stay through the winter; no area of the map’s set has the name Berwick",
+   "fact": "nd6"
+  },
+  {
+   "words": "Its winter migrations have been traced to the Gambia, Abyssinia",
+   "why": "the book says how far its winter journeys have been traced: ends of them (“traced to”), not lands of their own",
+   "fact": "nd7"
+  }
+ ]
+}

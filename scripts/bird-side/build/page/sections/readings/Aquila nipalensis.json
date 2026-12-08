@@ -1,0 +1,1213 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other eagle makes its nest mainly on the ground. The steppe eagle does.",
+   "key_sha256": "828dea483ce7221abfe6fd704ac820ba6609ff01eac09b43bedbe713014daf6a",
+   "note": "The grounds say \"the only eagle […]\". \"No other eagle … mainly\" keeps both the \"only\" and the hedge \"primarily\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the steppe has few trees it tends to pick a slight rise for its nest, often on or by an outcrop. A nest may even lie on flat, open ground.",
+   "key_sha256": "8bf9c2be19107c0e21d244c0fcf230ffbb6bb43ad4b24acefc03d1e5ba318507",
+   "note": "The grounds say \"In rather treeless areas … tend to nest […]\". The line keeps \"tend\", \"often\" and \"may even\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says the nest is generally placed on the ground.",
+   "key_sha256": "24c91dc757e85e8d0f68061105e57555ee3e86a0c625cdd0715938753c143cb3",
+   "note": "The ground is Blanford, The Fauna of British India: Birds, vol. III, 1895, so \"an 1895 book\" is right. It says the nest \"is generally placed on the ground\", and the line keeps \"generally\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nest-ground",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground: 47.8%",
+   "key_sha256": "4ccb1877b42e934bc8b950e1781d69ee2d5da62914200077be1f54bec80a4068",
+   "note": "The sentence says \"Of 49 nests […]\". The figure and its name match; the row does not name Mongolia, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Nests/p1/s32"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nest-rock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On rocks: columns or big boulders: 32.6%",
+   "key_sha256": "ffd4ea243d5853044940329b121795046ed4a42f0ab47355b136e6123edf7950",
+   "note": "The sentence says \"32.6% were on […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Nests/p1/s32"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nest-tree",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a tree: 2.2%",
+   "key_sha256": "8ba48dcb1f0603ab8011757a7740cfdad3eae25e0a53c59f815e821312df183a",
+   "note": "The sentence says \"2.2% was in […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Nests/p1/s32"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, fully grown: 60–89 cm",
+   "key_sha256": "91aeb30266427c8a91631617ff057324a258e8f311ea0eb210708fc612f823af",
+   "note": "The sentence says \"Total length can […]\". The span, unit and \"fully grown\" match.",
+   "rests_on": [
+    "wp:Size/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "span-min",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, the smallest birds: 165–174 cm",
+   "key_sha256": "6ade826a0eab3d0e8794e9ce65d538b7b18d6e55cbe0a1c1943aeeabc77f0ebd",
+   "note": "The sentence says \"the smallest steppe […]\", and this is the wingspan. The line matches.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "span-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, the largest, by report: up to 250–262 cm",
+   "key_sha256": "a48d0d58df7ec68e14e5d7728d12ce869a751a42ed98ba0a4d77f21b939cfa7b",
+   "note": "The sentence says \"the largest ones […]\". The line keeps both \"by report\" and \"up to\".",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: males: 2.5–3.5 kg",
+   "key_sha256": "e15c69875c675b6c9df88ab8520aa50bfd089334ce5cc620560c9f2eaca860a1",
+   "note": "The sentence says \"from 2.5 to […] … in males\" (from a Russia handbook). The figure is given for males only, as the sentence gives it.",
+   "rests_on": [
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How heavy: females: 2.3–4.9 kg",
+   "key_sha256": "b7cbafa5ef4cb6800acfc735ed2e25f1f433733f89d9bd3be5175a5965a73d1e",
+   "note": "The span 2.3–4.9 kg for females matches. But the sentence hedges it as weights 'reported' for eagles weighed 'for […]', and the line states it as a plain figure.",
+   "rests_on": [
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big, bulky eagle, dark brown for the most part. The neck is very thick, the head fairly small, the bill strong, and the legs well covered in feathers.",
+   "key_sha256": "22a32116172300968fd7cb7ae663b8af3dd23a97f73eac9016eab31a9f8465f0",
+   "note": "'large, bulky and […]', 'mainly dark brown', 'very thick neck', 'relatively small head', 'strong bill' and 'markedly well-feathered … legs' carry every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has the adult almost uniform brown, from pale greyish brown to deep umber-brown, often with a rufous-buff patch on the nape.",
+   "key_sha256": "a03da7b29bcd5a07fd075b89d4f5a098e9f3cd7997157877c39f97634da001de",
+   "note": "Blanford, Fauna of British India, 1895: 'Almost uniform brown, varying from pale greyish brown to deep umber-brown; there is often a rufous-buff patch on the nape'. The source kind, the year and the hedge 'often' all match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from the steppe: open, dry country where it tends to breed, lowland or upland. Flat plains, semi-desert and even the desert’s edge serve it too.",
+   "key_sha256": "79dac188638ad81678b08d2b3e7731dfe28d01e51ede663750ae6117c2cf842d",
+   "note": "'tends to breed […] … upland and lowland' and 'flat plains, arid […]' carry the line; the breeding context follows on from its first sentence.",
+   "rests_on": [
+    "wp:Breeding_habitat/p1/s1",
+    "wp:Breeding_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is often found much more where people have changed the land and food is easy: at rubbish tips and dumps for dead farm animals, anywhere from Arabia to India.",
+   "key_sha256": "f5da7e29bb450bf0994d0a9ed9bacc8fd69fb80a8ae82fde20a1d1df09e7e12d",
+   "note": "'Wintering steppe eagles […]' and 'landfills and livestock […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s1",
+    "wp:Wintering_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "alt-live",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Lives at heights: up to 2,300 m",
+   "key_sha256": "4c2636643e7b9c8c6b6563a2cd6182c21c6f67feedc318156d7ac2df2c0b018d",
+   "note": "The sentence says 'has been known […]' but adds 'and locally to […] in mountains'. Shown alone, 'up to 2,300 m' reads as an upper limit that the sentence does not set.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "alt-everest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded on Mount Everest: 7,925 m",
+   "key_sha256": "95365752da74c1a0ae44b594552b747aa2e8b173b233091fcd65c81ac5ac00c2",
+   "note": "'on passage … sometimes even to […]'. The figure, the unit and what it is said of all match.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it breeds it is a specialist hunter of ground squirrels. In some areas, by report, little ground squirrels can be up to 98% of its food.",
+   "key_sha256": "1acc7f3b9376734defcbf5cf1af7be9bdb37eb6a223a7ac2672c5c228e839dea",
+   "note": "'a specialized predator […]' and 'In some areas […]'. The hedges 'some areas', 'reportedly' and 'can be' are kept.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Summer_diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it feeds in a sluggish, almost passive way: on swarms of insects, at rubbish tips, on carrion (animals found dead) and on the young of various animals.",
+   "key_sha256": "ee288bc64c2907f846e584eaf09c80d0704785912b67c0481f981ed7638f6551",
+   "note": "'In winter … sluggish and almost […]' carries the line in plainer words.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says its habits are much like the imperial eagle’s, which feeds much on carrion but also kills small mammals, birds and lizards.",
+   "key_sha256": "84db275ce184ed090a5c08b6935f1a7960718432a3affbd1783f1d10f2b6a74e",
+   "note": "Blanford 1895, p. 337, says the habits are 'Very similar to those of A. heliaca', and p. 335 says of the Imperial Eagle 'It feeds much on carrion, though it also kills small mammals, birds, and lizards'. Leaving out the exception for the nest is an omission, not an addition.",
+   "rests_on": [
+    "nest1",
+    "ie_food"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In southern Africa it is often found where rain fronts pass, largely to feed on winged termites. By one estimate an eagle would need roughly 1,600 to 2,200 of them a day, which about 3 hours of eating can bring in.",
+   "key_sha256": "e8793b6cf02a81709f7503a2c5d12508c7c5f0b4cb90e178dbc8473ce9caa80d",
+   "note": "The grounds say the eagles are \"often […]\" \"largely to exploit… termite alates\", and that it \"has been estimated\" an eagle needs \"approximately 1600–2200 […]\". The line keeps these hedges.",
+   "rests_on": [
+    "wp:Non-breeding_diet/p1/s6",
+    "wp:Non-breeding_diet/p1/s7",
+    "wp:Non-breeding_diet/p1/s15"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1–3 eggs",
+   "key_sha256": "2beac9a8f03e2ded9c4e06770e1540358762858eb8dab1feea4a66cea808af21",
+   "note": "\"Usually, one to […]\" matches the line, and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 45 days",
+   "key_sha256": "f7c00269a565bf0184deb32858b9cc423a7e5d3d4f99e521d8cbefbad5a7f7b0",
+   "note": "\"The incubation stage […]\" matches \"about 45 days\". Leaving out the shorter cases is an omission, not a fault.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p1/s17"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge at: 55–65 days",
+   "key_sha256": "fadedec30a208f66660caecf228f4da4f310683300f052b418367ffcf7c7c3c8",
+   "note": "\"Fledging… occurs… at somewhere between […]\" matches the span.",
+   "rests_on": [
+    "wp:Development_of_young_and_parental_behaviour/p1/s19"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a big, rather flat platform of sticks. Most are about 70 to 100 cm wide and about 20 to 50 cm deep.",
+   "key_sha256": "ccac7d6ccd46450c01d149f6a6462def2f008ff91723202feadb8c13d692f0d0",
+   "note": "\"A large stick platform… averaging flatter\" and \"Most nests are […]… deep\" carry the line.",
+   "rests_on": [
+    "wp:Nests/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Nests/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest stuff is scarce in its home, so nests often hold odd things: old rags, paper, plastic bags, feathers, bones, bits of wool and dung.",
+   "key_sha256": "d5961ec74d5a9441d90cb75da10ddb5bfc5c9521ac945e624c87c9bba60e2383",
+   "note": "\"Sparser nesting material… nest structures frequently […]\" carries the line. Every item listed (paper, polyethylene bags, wool, manure, bones, feathers […]) is in the grounds.",
+   "rests_on": [
+    "wp:Nests/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: mostly off-white; faint spots of grey or brown may show.",
+   "key_sha256": "ba6de02866df739f00049816e3ff5dd1aedcb20095c9ca3585dc1f08656a7f27",
+   "note": "\"Largely off-white […]\" matches the line, and the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the world’s eagles, this one probably migrates in the greatest numbers.",
+   "key_sha256": "e3a61463089bbc11bf4a32ff1042103060ec0d084d16ea138e3ef981fb0705c0",
+   "note": "\"They probably migrate […]\" matches the line, and the hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "mig-count",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crossing at Bab-el-Mandeb, autumn of 1987: up to 76,000 birds",
+   "key_sha256": "23e2a4229aa8c83bb16a81f35ab432a59b932803c667a68cf02077e1245927a1",
+   "note": "\"As many as […]\" matches the line. \"Up to\" keeps the ceiling.",
+   "rests_on": [
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "mig-day",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A spring day’s flight, the mean of 16 eagles: 355 km",
+   "key_sha256": "8753b38b94ec8c88f236cbfe8695d7f396ae040b98b8ed239c8232f19009a044",
+   "note": "\"Of the 16 […]… each day\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Migration/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes thought a loner, yet it is often seen with others of its kind all year round. They often flock on migration and gather when not breeding, usually where food is rich.",
+   "key_sha256": "44f33f25a3f26eb67d349d60a02937b3c9ccefd0639545119ed8d5d7a79178ba",
+   "note": "The line follows \"sometimes regarded as […]\" and \"often flock during […]\", and it keeps the hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It readily robs other birds of prey, chasing them closely from any side until they land or drop their food.",
+   "key_sha256": "7078a4b091f37c8569bde1cb3fe429452b983dfa9635857155cc0a12829149c4",
+   "note": "The line matches \"will readily rob […]\".",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s22"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book likens its habits to those of the imperial eagle: a sluggish, heavy bird, often seen sitting on trees, sometimes on the ground in open country.",
+   "key_sha256": "8d324e1826e65b50cee423065fb8965503a0342313839c4c8b059b0be38cb7ed",
+   "note": "The 1895 book says the habits are \"Very similar to those of A. heliaca\" and gives the Imperial Eagle's habits as \"A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country\". The line hangs this description on the imperial eagle […] correct, and leaving out the exception about the nest is allowed.",
+   "rests_on": [
+    "nest1",
+    "ie_habits"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "India is filled whole for the book’s “Northern India”, Russia’s Siberian region for “Southern and Eastern Siberia”, and five lands for “parts of Central Asia”. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "7d8ceef6a2e7fb648c13a186f33f9bb31b21463b2968b94b74b63ae043996d96",
+   "note": "The legend fills one area named \"Central Asia\" for \"parts of Central Asia\". Nothing in the grounds shows that this area is \"five lands\". The claims for India and Siberia, and the \"named, not drawn\" list, do match the legend.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests almost only in four big countries: China, Mongolia, Kazakhstan and Russia. It once bred in Europe too.",
+   "key_sha256": "61eaca7a04aef0679750f35a1f290d2f4e5d37a8d7faa38471186547c10f4ff8",
+   "note": "\"Almost only\" renders \"essentially confined to […]\", and \"once bred in Europe\" is stated.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s1",
+    "wp:Breeding_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every steppe eagle migrates. They winter in eastern Africa and, fewer of them, in southern Africa, in the Middle East, and may be found over a large part of the Indian subcontinent.",
+   "key_sha256": "8bfd9c090544d75228e6d136aff03ee275d4f86c618d91172af31f61376a37bb",
+   "note": "The grounds say \"entirely migratory, wintering […]\", that the range \"extends into the […]\", and that it \"may occur ... in much of […]\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Wintering_range/p1/s1",
+    "wp:Wintering_range/p1/s4",
+    "wp:Wintering_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN moved it up to Endangered in 2015.",
+   "key_sha256": "f2dbc2c89b59887f9d818d168b52a0feb96bac1401caef09f9862ada75a7edd2",
+   "note": "The line matches \"uplisted in 2015 […]\".",
+   "rests_on": [
+    "wp:Status/p2/s7"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "pairs-world",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the world’s pairs, estimated: 53,000–86,000 pairs",
+   "key_sha256": "ca1a32777d7f0601bddae9537b52ba02a4e668c554140c19318480dff3fd1e86",
+   "note": "The grounds give \"53,000–86,000 remaining […]\" as an estimate, which matches the figure.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "pairs-kaz",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in Kazakhstan, estimated: 43,000–59,000 pairs",
+   "key_sha256": "c8efdf6e89599eda75fb02875f78b837be46f269ccc6690f9849831ffa957079",
+   "note": "The grounds give \"43,000–59,000 pairs […]\", which matches the figure.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The least its numbers fell in the 20 years before 2015, an estimate: 58.6%",
+   "key_sha256": "65f4be69ede37ccb920af4d7631fd3bb09fe8ba9b715843c169bdcc9daab758f",
+   "note": "The grounds say \"It is estimated […]%\". The line keeps both the minimum and the estimate.",
+   "rests_on": [
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dangerous power lines and pylons kill free-flying eagles by electric shock in alarmingly large numbers, above all in Kazakhstan. More and more steppe fires, and pests at the nests, can make many nests fail; the warming climate has probably made both worse.",
+   "key_sha256": "155bb9be2498a5e025ab993b40b2090a24d7af28e9d4a551489a5fe8b76a0647",
+   "note": "Matches 'killed in alarmingly […]' and 'increasing steppe fires […]'. The hedges 'probably' and 'can' are kept.",
+   "rests_on": [
+    "wp:lead/p2/s11",
+    "wp:lead/p2/s9"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Kazakhstan and Mongolia it has been recorded that steppe eagles take care to cast no shadow before they come down on prey. They may also drop stones as a distraction: probably a kind of tool use.",
+   "key_sha256": "05e622c4ae976025dc5f6cc3e9cda139eae768e5909fa1fb45eee22bbf6b840d",
+   "note": "Matches 'recorded in both […]'. The hedges 'may' and 'probable' are kept.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s14"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Steppe eagles often play together, nearly always young ones. One took hold of a plastic bag, let the wind carry it off, then kept catching and dropping it, until 5–6 others joined the game.",
+   "key_sha256": "9f1486ace29ea71171e3ff1bda42a8e41796623ad8c2674e135ee2f8c37a0873",
+   "note": "Matches 'often engaged each […]' and the plastic bag incident, 'ultimately being joined […]'.",
+   "rests_on": [
+    "wp:Non-breeding_diet/p3/s9",
+    "wp:Non-breeding_diet/p3/s10"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kazakhstan’s flag shows a steppe eagle. Both Kazakhstan and Egypt have it as their national bird.",
+   "key_sha256": "986bb561e29faa75a5bd3f4448465c871aaffdf80b6968f9e81997ebf50d5ab5",
+   "note": "Matches 'appears on the […]'.",
+   "rests_on": [
+    "wp:lead/p2/s14"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brian Houghton Hodgson, a British naturalist, described it in 1833. Its name nipalensis means “from Nepal”: the specimen the name rests on was collected there, presumably while migrating.",
+   "key_sha256": "a4e3de4793c8706a1a8408de42a2d1caabb70f55d7db6878009eecf2966d7e3c",
+   "note": "Matches 'British naturalist Brian […]' and 'nipalensis means \"from […]'. The hedge 'presumably' is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India calls it “The Steppe Eagle”, Aquila bifasciata, and says its two plumages were long taken for phases of the imperial eagle.",
+   "key_sha256": "6f6fe5ca4863fe465a817be6e5bdb1c28ff7bb5c804f125ca870779b23901649",
+   "note": "The source is Blanford, The Fauna of British India: Birds, 1895: '1202. Aquila bifasciata. The Steppe Eagle' and 'For a long time the two plumages of this Eagle were supposed to be phases of A. heliaca', the Imperial Eagle.",
+   "rests_on": [
+    "H:s",
+    "history1",
+    "H:ie"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was long counted as one species with the tawny eagle, as late as 1991.",
+   "key_sha256": "abe8d0b5551b0cace871cceb2da51e37e29e0c6f46a8a424d4ff1c0c683a3122",
+   "note": "Matches 'historically been considered […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted on 49 nests in Mongolia. The rest were on cliffs or on things people made, a car tyre among them.",
+   "key_sha256": "955ea654bc65afa2c9f6375a61c9986c924ec1b3c1f346c54ad10ef4220f6de5",
+   "note": "Of 49 nests, the ones not shown on the page are 8.7% 'on cliffs' and 8.7% 'on artificial […]'. This matches 'the rest' as described.",
+   "rests_on": [
+    "wp:Nests/p1/s32",
+    "wp:Nests/p1/s32",
+    "wp:Nests/p1/s32"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eagles weighed for one handbook, of Russia.",
+   "key_sha256": "107de75d0f22dff9a777b69195a07760d2042fba102ff46112994e982f5b9617",
+   "note": "Matches 'Steppe eagles weighed […]'.",
+   "rests_on": [
+    "wp:Size/p1/s8",
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly breeds in lowlands. The Everest record is of a bird on passage: migrating.",
+   "key_sha256": "9597479b211cb69cb872da0e77d36c538690760924f1155c7efbdaed7a84a214",
+   "note": "The sentence says 'usually a breeder […]' and 'on passage can […]'. So the Everest record is given as one on passage.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11",
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A squirrel stands for “ground squirrels” and a rat for “small mammals”. Both are Wikipedia’s words.",
+   "key_sha256": "68372f01d8ce476ca568987f4340ff309b44431a2b575f542e38502951082f7a",
+   "note": "The sentence names both \"ground squirrels\" and \"other rather small mammals\", so both labels are Wikipedia's words. The rat picture is held as a stand-in for small mammals, and the squirrel picture is the squirrel file.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "They fledge fairly quickly, probably because the nests are so open to danger.",
+   "key_sha256": "3f9c1ca3a3c28f851a4b43af39f8e7d805b7374b25953ed47c9c7b980f8575fd",
+   "note": "The sentence says \"relatively quickly ... due probably to […]\". The line keeps the hedge \"probably\" and the reason.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p1/s17",
+    "wp:Development_of_young_and_parental_behaviour/p1/s19"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “ranging south as far as Khandesh, Seoni, and Raipur”, and the map does not draw it: a limit (“as far as”): the book says how far south in India the bird goes, and none of the three names is an area of the map’s set.",
+   "key_sha256": "6ce9b4b8573520e7200ea2a8c3ec1993bf915d2f82db6eb13f810abc352ff745",
+   "note": "\"ranging south as far as Khandesh, Seoni, and Raipur\" is a limit with \"as far as\". The three names are places within India, not areas of the map's set (the set itself is not among the grounds).",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North-eastern Africa”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "96872d57c9157d2ee30413277b4b6ab1ed1016f7e8b4102d5a479daf822008fb",
+   "note": "\"North-eastern Africa\" is a part of a continent told by a direction, and it is listed as named but not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1895; Kazakhstan and Saudi Arabia are added for sentences of Wikipedia’s. Africa and the rest of the Middle East, winter lands in the second line below, are not drawn. Eastern Europe is filled, though by the first line the bird bred in Europe only in the past.",
+   "key_sha256": "71144f5767f2f31d45496863783de6cfc0963098edc88b2c4a1dd7ca571db2c7",
+   "note": "The map's words list Eastern Europe, Central Asia, Mongolia, Siberia and China from the 1895 book, Kazakhstan from \"confined to nesting in ... Kazakhstan\" and Saudi Arabia from the Riyadh sentence. No African land or other Middle East land is drawn, and \"once bred in Europe\" puts European breeding in the past.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Breeding_range/p1/s1",
+    "wp:Wintering_range/p1/s6",
+    "wp:Breeding_range/p1/s1",
+    "wp:Breeding_range/p1/s2",
+    "wp:Wintering_range/p1/s1",
+    "wp:Wintering_range/p1/s4",
+    "wp:Wintering_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By this estimate most of the pairs are Kazakhstan’s.",
+   "key_sha256": "93d56384c4425b2e9e3bf603f78e4f3fe5e253e78b4fdf017caada637118d803",
+   "note": "Kazakhstan has \"43,000–59,000 pairs\". Even its lowest figure is more than the other three countries' highest figures together (3000+13,000+6000 = 22,000), so \"most\" holds.",
+   "rests_on": [
+    "wp:Status/p1/s7",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “A winter visitor to Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6c0b5f4220cc1ba389ddd171ddb3978e4e05939909dde87e0355d37ee06fd0c7",
+   "note": "\"A winter visitor to Northern India\" says the bird winters in India. The book means only the north, which the rule allows when the whole area is filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Eastern Europe” (a subregion of the map’s set; it holds: Bulgaria, Belarus, Czech Republic, Hungary, Moldova, Poland, Romania, Russia (in Europe), Kaliningrad, Slovakia, Ukraine) is filled whole and listed under “Lives”, for these words of the book: “Eastern Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8c7f713d7c07ddce31a67bc35a20c04167a4c6cafb95fdd18fbe6c1a9e9902a",
+   "note": "\"this Eagle is found in Eastern Europe\" names the area and says the bird is found there, which fits Lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Lives”, for these words of the book: “parts of Central Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7f5227ba8f16e60fba640fe2cbdb1a417116d4a0e79f0082d1b881bcfbbfa01f",
+   "note": "\"parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China\" shows the book's Central Asia is a wider inner-Asian land. It is unclear that the book's words cover the map's five-country Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan).",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mongolia, Southern and Eastern Siberia, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f516718a24ee156244fd0d8c2b6d5ae49dbac9a1c428f02f603ab1f0630307a4",
+   "note": "\"found in ... parts of Central Asia, including Mongolia\" names Mongolia as a place where the bird is found, which fits Lives.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Siberian (Russia)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mongolia, Southern and Eastern Siberia, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c6db492353b2903f2bc89c9d11a3d9427677a92e7655f2c563ac703fe26bbeff",
+   "note": "The book says the eagle 'is found in … Southern and Eastern Siberia', which names Siberia as a place where it lives. It covers only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mongolia, Southern and Eastern Siberia, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6d96ea6680b0b886e5bcf647c86fae12ed1bf244d404493b8329b75283a84de7",
+   "note": "The book says the eagle 'is found in … parts of Central Asia, including … China', which supports 'Lives'. It means only part of China, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Kazakhstan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "67ab781f3c0ff8ff98a86bbbe6c91f2df37bd0c8610ea7f9925f5de77f1b37c1",
+   "note": "'confined to nesting […]' names Kazakhstan as a breeding land without a hedge.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Saudi Arabia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Saudi Arabia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "18ff0c117322f3ac86a0145fa5da39057d6765fab5e726595bc9052ad91f66a3",
+   "note": "'the largest ever […] … were recorded near Riyadh' says the bird winters there.",
+   "rests_on": [
+    "wp:Wintering_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a4fcab6315d7af3fc4ba7403327bc755dd10cbe3141a0cf953284567add99c87",
+   "note": "'considered to be […]' gives the same status as the line and no year.",
+   "rests_on": [
+    "wp:lead/p2/s13"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5813f5f4094042ae979bb7ddc3cc728b7f7d46d4b9a9e8007b6894c2487ba53c",
+   "note": "The sentence lists vagrant records and the countries where it was extirpated; it states no Red List status.",
+   "rests_on": [
+    "wp:Migratory_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b369905939850c81f9a1232d6d534bf280e3cc7a81558ab9993f21bf48e768e8",
+   "note": "'many of which […]' is said of the other large raptors, not of the steppe eagle, and gives no Red List status of this bird.",
+   "rests_on": [
+    "wp:Non-breeding_diet/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The eagle that nests on the ground",
+   "key_sha256": "754a83f368f7508249af8c584a23158ef154de09f8f77d577951e1786f7a2b1c",
+   "note": "The grounds say 'the only eagle […]' and 'generally placed on the ground', and only 47.8% of the Mongolian nests were on the ground. The title drops 'primarily/generally' and can be read as saying it always nests on the ground.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s3",
+    "nest1",
+    "wp:Nests/p1/s32",
+    "wp:Nests/p1/s32",
+    "wp:Nests/p1/s32"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "748bb9cf0e787f65c4533c8be1cc9efdc75e95dc8d704c0f83bdef43beb12f81",
+   "note": "'Total length can […]' is what 'Its length' names.",
+   "rests_on": [
+    "wp:Size/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, the smallest",
+   "key_sha256": "bf19aa312b2192b99cd0c40e48b0149b313c02b6e0c3dc86d28db21e099dcf01",
+   "note": "'the smallest steppe […]' is the wingspan of the smallest birds, which the label names.",
+   "rests_on": [
+    "wp:Size/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2e9fb158240912a341b11056ab188a2e8bc719a6c524c023517786943598aa63",
+   "note": "The part holds the length (60–89 cm), the wingspan, the weights and the plumage and shape ('large, bulky', 'mainly dark brown'). 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Size/p1/s4",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s5",
+    "wp:Size/p1/s8",
+    "wp:Size/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "fd77cd4c11810795ac6b773d1119805c0f2e759bdf5ab09b8667691e70b1d77c",
+   "note": "The row stands beside 'The incubation stage […]'. 'Sitting on the eggs' is a plain name for incubation.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p1/s17"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "It stands only before what the card prints, 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and migration",
+   "key_sha256": "74e88932f64bc5b6dcd3ab286be1b0ba033393fc7d66cd01a91394f96b180fdd",
+   "note": "What stands under it is migration (numbers, '76,000', '355 km' a day) and behaviour (flocking, robbing other raptors, habits 'very similar to those of A. heliaca'). The title claims no more.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p3/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Dietary_biology/p1/s22",
+    "nest1",
+    "ie_habits"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How heavy: females, by report: 2.3–4.9 kg",
+   "key_sha256": "cc210b79af118a1f8f0815f37ea5056f60be98c49ea8789beaf6055a8d33becd",
+   "note": "The sentence says \"in females weights […]\". The number, the unit, the sex and the hedge (\"by report\") all match.",
+   "rests_on": [
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "alt-live",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Lives at heights, locally higher: up to 2,300 m",
+   "key_sha256": "568924e00604d260c4fa5c8dc5abb0efbd051326a961d2ab4cc0867667741925",
+   "note": "The figure \"up to 2,300 m\" matches, but the sentence hedges it as \"has been known […]\" and opens with \"usually a breeder […]\". The title \"Lives at heights\" drops that hedge and reads as a plain fact.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s “Northern India”, and Russia’s Siberian region for “Southern and Eastern Siberia”. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "6492586a6999873f1136a66c71c2d4b2a38e7c75cb9edcc446b52d45b047fbc0",
+   "note": "The book says \"A winter visitor to Northern India\" and that the bird is found in \"Southern and Eastern Siberia\". Under the rule, filling the whole area for a part is no fault. The map's list does give the named-but-not-drawn items.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eagles weighed for one handbook, of Russia.",
+   "key_sha256": "384694beb0afcf5288230a3a0ff75c574340e5dfe29c5eba0aa13a161838eaa4",
+   "note": "The sentence says \"Steppe eagles weighed […]\", which covers the male figures and, by the sentence's structure, the reported female figures too.",
+   "rests_on": [
+    "wp:Size/p1/s8",
+    "wp:Size/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "It mostly breeds in lowlands. The Everest record is of a bird on passage: migrating.",
+   "key_sha256": "b8befa1c1f34e5bf92c61f1c40f214a1f1837645e9ed0c30379353ebd41eb6ae",
+   "note": "\"usually a breeder […]\" carries \"mostly breeds in lowlands\". \"on passage can occur ... sometimes even to […]\" carries the Everest record being on passage.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11",
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “parts of Central Asia”, and the map does not draw it: the book counts Mongolia, Siberia and China into its Central Asia, a wider land than the five countries of that name in the map’s set; the lands it names there are drawn.",
+   "key_sha256": "b564f4f09e50fea7f582f100855d0a182bcf6f93987dfef0fd4f8c37590cbbcb",
+   "note": "The book does say \"parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China\". But the note's claims about \"the five countries of that name in the map's set\" and that these lands are drawn are not shown in this item's grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1895; Kazakhstan and Saudi Arabia are added for sentences of Wikipedia’s. Africa and the rest of the Middle East, winter lands in the second line below, are not drawn. Eastern Europe is filled, though by the first line the bird bred in Europe only in the past.",
+   "key_sha256": "d30545463c71f2896cf9968f4a20641e07d4bb17b8551c4e760a86654f3f8a68",
+   "note": "The book is of 1895, and Kazakhstan and Saudi Arabia rest on Wikipedia sentences. The second line names east and southern Africa and the Middle East as winter lands, and the map draws neither Africa nor any Middle East land beyond Saudi Arabia. \"the steppe eagle […]\" carries \"only in the past\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "wp:Breeding_range/p1/s1",
+    "wp:Wintering_range/p1/s6",
+    "wp:Breeding_range/p1/s1",
+    "wp:Breeding_range/p1/s2",
+    "wp:Wintering_range/p1/s1",
+    "wp:Wintering_range/p1/s4",
+    "wp:Wintering_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An eagle’s nest, mainly on the ground",
+   "key_sha256": "6659c7c797384128a49f17a9e7876cbfb011af2863efcc74ef936a77ee11e50a",
+   "note": "\"They are the […]\" carries the title. The book's \"generally placed on the ground\" and the Mongolia figure of 47.8% on the ground stand under it without contradicting it.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s3",
+    "nest1",
+    "wp:Nests/p1/s32",
+    "wp:Nests/p1/s32",
+    "wp:Nests/p1/s32"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "alt-live",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "Known to live this high, locally higher: up to 2,300 m",
+   "key_sha256": "fb1ffced307396699c6857bb0e80e58d98012dfdde8863c836be49ec8f5ef61d",
+   "note": "The grounds say \"has been known […]\". The line keeps \"known to\", \"up to\" and the \"locally\" higher figure, and dropping \"in mountains\" is only an omission.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "It mostly breeds in lowlands. The Everest record is of a bird on passage: migrating.",
+   "key_sha256": "9a053542475c026c01527a06767625e7bb411043cf1ea53edf37faf0d1e9151e",
+   "note": "\"Usually a breeder […]\" carries \"mostly breeds in lowlands\". \"On passage ... sometimes even to […]\" carries the Everest record being of a bird on passage, which means migrating.",
+   "rests_on": [
+    "wp:Wintering_habitat/p1/s11",
+    "wp:Wintering_habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “parts of Central Asia”, and the map does not draw it: the book does not mean one land by it: it names only “parts”, and its Central Asia takes in Mongolia, Siberia and China.",
+   "key_sha256": "f7a48e91a1684a36e0c95d41172a3e13115ae84675db402db07e64ca320a4c00",
+   "note": "The book says \"parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China\". The line drops \"Southern and Eastern\" and says the book's Central Asia takes in Siberia, which reads wider than the book does.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “parts of Central Asia”, and the map does not draw it: the book names only “parts” of it, among them Mongolia, Southern and Eastern Siberia, and China.",
+   "key_sha256": "258e3ca60cd7004e54f5de88d7bbb996bcf156d3fb7d9a11d7e91fb9509f270a",
+   "note": "The book says \"in parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China\", so \"only 'parts' of it, among them\" these lands matches its words. That the map leaves it undrawn is the page's own choice, which the line explains and does not claim of the book.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "A squirrel stands for “ground squirrels” and a rat for “small mammals”. Both are Wikipedia’s words.",
+   "key_sha256": "a25118ab4f046d221d941184501f0107f39b0945572822e0935f850931715126",
+   "note": "The sentence names \"ground squirrels\" and \"other rather small mammals\", so both words are Wikipedia's. The pictures are a squirrel and a rat (delapouite/rat), and the line rightly calls them stand-ins (\"stands for\").",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2"
+   ]
+  }
+ ]
+}

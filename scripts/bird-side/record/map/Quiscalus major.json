@@ -1,0 +1,13 @@
+{
+ "bird": "Quiscalus major",
+ "fills": [
+  {
+   "area": "US-region-south",
+   "kind": "all-year",
+   "words": "Southeastern",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

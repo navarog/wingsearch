@@ -1,0 +1,661 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Larus dominicanus",
+ "common": "Kelp Gull",
+ "card": {
+  "id": 299,
+  "common": "Kelp Gull",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 135,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "This southern gull’s Latin name refers to Dominican monks, who wear black and white robes.",
+  "power": "Discard any number of [wild] to draw that many [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 322,
+   "page": "270",
+   "lines": [
+    [
+     322,
+     1
+    ],
+    [
+     322,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 322,
+     "page": "270",
+     "text_layer": "LARUS DOMINICANUS. (SOUTHERN BLACK-BACKED GULL.)",
+     "text": "LARUS DOMINICANUS. (SOUTHERN BLACK-BACKED GULL.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Larus dominicanus, “Southern Black-backed Gull”",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n321/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 323,
+   "page": "271",
+   "lines": [
+    [
+     323,
+     1
+    ],
+    [
+     323,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "271",
+     "text_layer": "Length 24:5 inches; wing, from flexure, 16°5; tail 6-5 5 bill, along the ridge 2°25, along the edge of lower mandible 3; bare tibia 1:25; tarsus 2:5; middle toe and claw 2°5.",
+     "text": "Length 24·5 inches; wing, from flexure, 16·5; tail 6·5; bill, along the ridge 2·25, along the edge of lower mandible 3; bare tibia 1·25; tarsus 2·5; middle toe and claw 2·5.",
+     "differences": [
+      {
+       "text_layer": "24:5",
+       "scan": "24·5"
+      },
+      {
+       "text_layer": "16°5",
+       "scan": "16·5"
+      },
+      {
+       "text_layer": "6-5 5 bill",
+       "scan": "6·5; bill"
+      },
+      {
+       "text_layer": "2°25",
+       "scan": "2·25"
+      },
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "2:5; middle",
+       "scan": "2·5; middle"
+      },
+      {
+       "text_layer": "2°5.",
+       "scan": "2·5."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 323,
+   "page": "271",
+   "lines": [
+    [
+     323,
+     25
+    ],
+    [
+     323,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "271",
+     "text_layer": "Tus fine Gull, which ranges over the whole southern hemisphere, is extremely plentiful on all our coasts, preferring, however, the smooth sea-beaches and the sandy spits at the mouths of our tidal rivers; in these localities it is always to be met with either singly or associated in large flocks, and mixing freely with the smaller species of Gulls, Terns, Oyster-catchers, and other shore-birds.",
+     "text": "This fine Gull, which ranges over the whole southern hemisphere, is extremely plentiful on all our coasts, preferring, however, the smooth sea-beaches and the sandy spits at the mouths of our tidal rivers; in these localities it is always to be met with either singly or associated in large flocks, and mixing freely with the smaller species of Gulls, Terns, Oyster-catchers, and other shore-birds.",
+     "differences": [
+      {
+       "text_layer": "Tus fine",
+       "scan": "This fine"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 323,
+   "page": "271",
+   "lines": [
+    [
+     323,
+     34
+    ],
+    [
+     323,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "271",
+     "text_layer": "During very stormy weather it often travels some miles inland; and at the breeding-season it occasionally penetrates far up the river-courses in search of a secure nesting-place.",
+     "text": "During very stormy weather it often travels some miles inland; and at the breeding-season it occasionally penetrates far up the river-courses in search of a secure nesting-place.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 323,
+   "page": "271",
+   "lines": [
+    [
+     323,
+     35
+    ],
+    [
+     323,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "271",
+     "text_layer": "It also frequents the pastures at a distance from the coast in quest of food, doing good service to the farmer by its large consumption of caterpillars and other insect pests.",
+     "text": "It also frequents the pastures at a distance from the coast in quest of food, doing good service to the farmer by its large consumption of caterpillars and other insect pests.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 323,
+   "page": "271",
+   "lines": [
+    [
+     323,
+     37
+    ],
+    [
+     324,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "271",
+     "text_layer": "On the sea-shore it subsists chiefly on a species of bivalve, and displays much ingenuity in breaking the hard shell to get at the contents: seizing it between its powerful mandibles, it runs a few steps, then spreads its wings, and mounts in the air to a height of thirty feet or more, when it lets the bivalve drop on",
+     "text": "On the sea-shore it subsists chiefly on a species of bivalve, and displays much ingenuity in breaking the hard shell to get at the contents: seizing it between its powerful mandibles, it runs a few steps, then spreads its wings, and mounts in the air to a height of thirty feet or more, when it lets the bivalve drop on",
+     "differences": []
+    },
+    {
+     "leaf": 324,
+     "page": "272",
+     "text_layer": "the hard sandy beach, and descends to pick out the mollusk from the broken fragments.",
+     "text": "the hard sandy beach, and descends to pick out the mollusk from the broken fragments.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n322/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 324,
+   "page": "272",
+   "lines": [
+    [
+     324,
+     5
+    ],
+    [
+     324,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "272",
+     "text_layer": "Small crustacea, sandhoppers, dead fish, and carrion of all kinds are also laid under contribution, as this Gull is both omnivorous and voracious.",
+     "text": "Small crustacea, sandhoppers, dead fish, and carrion of all kinds are also laid under contribution, as this Gull is both omnivorous and voracious.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 324,
+   "page": "272",
+   "lines": [
+    [
+     324,
+     9
+    ],
+    [
+     324,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "272",
+     "text_layer": "It breeds on the open sea-shore in remote or little-frequented parts of the coast, or on the shingle-banks far up the river-courses—nesting in large companies, and repairing to the same breeding-station season after season.",
+     "text": "It breeds on the open sea-shore in remote or little-frequented parts of the coast, or on the shingle-banks far up the river-courses—nesting in large companies, and repairing to the same breeding-station season after season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 324,
+   "page": "272",
+   "lines": [
+    [
+     324,
+     11
+    ],
+    [
+     324,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "272",
+     "text_layer": "The nest is formed with a tolerable amount of care, being constructed of dry sea-weed, grass tussocks torn up by the roots, and other rough materials, the interior being carefully lined with bent.",
+     "text": "The nest is formed with a tolerable amount of care, being constructed of dry sea-weed, grass tussocks torn up by the roots, and other rough materials, the interior being carefully lined with bent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 324,
+   "page": "272",
+   "lines": [
+    [
+     324,
+     13
+    ],
+    [
+     324,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "272",
+     "text_layer": "Some nests exhibit far less finish than others; and occasionally the eggs are deposited on the bare sand, a mere depression in the surface being considered sufficient: they are generally two in number (sometimes three), broadly ovoido-conical in form, measuring 2°8 inches in length by 2 in breath, and they vary considerably in their style of colouring: generally speaking, they are of a warm greenish-grey colour, varied over the entire surface with spots, streaks, and blotches of dark umber; in some the ground-colour is tinged with light brown.",
+     "text": "Some nests exhibit far less finish than others; and occasionally the eggs are deposited on the bare sand, a mere depression in the surface being considered sufficient: they are generally two in number (sometimes three), broadly ovoido-conical in form, measuring 2·8 inches in length by 2 in breath, and they vary considerably in their style of colouring: generally speaking, they are of a warm greenish-grey colour, varied over the entire surface with spots, streaks, and blotches of dark umber; in some the ground-colour is tinged with light brown.",
+     "differences": [
+      {
+       "text_layer": "2°8",
+       "scan": "2·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 324,
+   "page": "272",
+   "lines": [
+    [
+     324,
+     27
+    ],
+    [
+     324,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 324,
+     "page": "272",
+     "text_layer": "The adult bird utters a loud laughing note when alarmed or excited, and at other times a short peevish whistle.",
+     "text": "The adult bird utters a loud laughing note when alarmed or excited, and at other times a short peevish whistle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n323/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "voice1",
+     "nest1",
+     "food2",
+     "size5",
+     "food3",
+     "nest2",
+     "nest3",
+     "size7",
+     "voice3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 322,
+   "parts": [
+    "Lestris antarcticus, Ellman, Zool. 1861, p. 7472."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 322,
+   "parts": [
+    "Lestris fuscus, Ellman, Zool. 1861, p. 7472."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 322,
+   "parts": [
+    [
+     "Irides silvery grey;",
+     "lower mandible;"
+    ],
+    {
+     "leaf": 323,
+     "p": "legs and feet greenish yellow, inclming to grey.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 323,
+   "parts": [
+    [
+     "Bill greyish brown,",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 323,
+   "parts": [
+    [
+     "Covered with thick",
+     "dark lead-colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 323,
+   "parts": [
+    [
+     "It frequents the",
+     "far trespassed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 324,
+   "parts": [
+    [
+     "On riding up",
+     "the surface."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 324,
+   "parts": [
+    [
+     "In a state of",
+     "any kind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 324,
+   "parts": [
+    [
+     "When disturbed in",
+     "to them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 324,
+   "parts": [
+    [
+     "The young bird",
+     "prolonged squeal."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "voice1",
+  "nest1",
+  "food2",
+  "size5",
+  "food3",
+  "nest2",
+  "nest3",
+  "size7",
+  "voice3"
+ ]
+}

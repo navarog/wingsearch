@@ -1,0 +1,913 @@
+{
+ "bird": "Spinus spinus",
+ "slug": "eurasian-siskin",
+ "name": "Eurasian Siskin",
+ "sources": {
+  "wikipedia": "Eurasian_siskin",
+  "wikidata": "Q27075864"
+ },
+ "why": [
+  "The article’s opening ends on how this finch feeds: like an acrobat, often upside down, as tits do. A child can watch that at a feeder, so it is the lead, with the bill that reaches into cones beside it. The packet names no figure of the book, so the page has no picture and opens with the lead and a ruler: the bird’s length against its spread wings and against the one wing an 1899 book measured.",
+  "The 1899 book stands beside the article where it tells something of its own: the aphids the young need, the stuff of the nest, the call heard as a German word, the older names, the limit of conifers. The map joins the book’s lands to Russia, Norway, Sweden and four lands in and by China that two sentences of the article name. The swing of its winter journeys stands under Range; the legend of the magic stone, the statue and the feeding of the flock’s leaders are the fun facts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An acrobat when it feeds",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A small finch, and an acrobat at its food: it often hangs upside down, as a tit does.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "11–12.5",
+         "unit": "cm",
+         "as": "11–12.5 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "20–23",
+         "unit": "cm",
+         "as": "from 20 to 23 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "wing"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its bill is slender, yet strong: it can reach the seeds between the scales of alder fruit and spruce cones.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "12–18",
+        "unit": "g",
+        "as": "between 12 and 18 grams",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male’s face and breast are mostly yellow, under a neat cap of black.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female has no cap, and nor have the young: their heads are greyish green.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Above, the bird is greyish green; below, white with grey streaks. On its black wings is a striking bar of yellow, and its black tail has yellow sides.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forest, conifer woods and mixed woods alike, and has a special liking for humid places.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Distribution_and_habitat/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For breeding it favours conifer woods, spruce above all. In winter it prefers stubble, crops and places where the trees carry seeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s2",
+       "wp:Distribution_and_habitat/p6/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In Northern Europe, an 1899 book says, it breeds as far as conifers grow and no farther.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s5",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p3/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet rests mostly on tree seeds. Among conifers it takes spruce and larch above all; among broadleaved trees, alder first of all, and birch.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It goes mainly for seeds that are 2–3 mm in length.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "With young to feed it eats more insects, beetles for the most part. Insects hold proteins, and these help chicks grow.",
+      "on": [
+       "wp:Feeding/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1899 book says the young are hard to rear in captivity: early on they appear to need aphids, such as live on the leaves and green shoots of the alder.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "between 2 and 6 eggs",
+        "on": [
+         "wp:Reproduction/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest6",
+         "from": "usually 5 in number",
+         "to": "usually 5 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–14",
+        "unit": "days",
+        "as": "between 10 and 14 days",
+        "on": [
+         "wp:Reproduction/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small bowl of moss, lichen, small twigs and dried grasses, lined with down. It generally sits at the tip of a fairly high conifer branch, where it is hard to see.",
+      "on": [
+       "wp:Reproduction/p1/s6",
+       "wp:Reproduction/p1/s8",
+       "wp:Reproduction/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book gives its materials as fir twigs, fine roots and green moss, with horsehair and a few feathers for a lining.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs have small brown spots on white, light blue or light grey. Only the female sits on them.",
+      "on": [
+       "wp:Reproduction/p2/s3",
+       "wp:Reproduction/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a very active, restless bird and a very social one. Above all in autumn and winter it goes about in small, close-knit flocks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is fairly trusting of people, and can be watched from a short way off. It will come to bird feeding stations in gardens.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:lead/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Both its calls are powerful; one of them descends, the other climbs. They can be written “tilu” and “tluih”.",
+      "on": [
+       "wp:Song_and_calls/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Its song is a smooth, quick twitter and trill that lasts long. Siskins sing all year round, often in groups.",
+      "on": [
+       "wp:Song_and_calls/p2/s1",
+       "wp:Song_and_calls/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "DEU",
+       "su-NLD",
+       "su-FXX",
+       "CHE",
+       "ITA",
+       "AUT"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "the bird nests in some of the fir-woods of Germany",
+       "to": "Austria"
+      }
+     },
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "voice1",
+       "from": "principally known in England and Wales during winter",
+       "to": "principally known in England and Wales during winter"
+      }
+     },
+     {
+      "area": [
+       "TUR",
+       "IRN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range1",
+       "from": "it has been met with in Asia Minor, Northern Persia",
+       "to": "it has been met with in Asia Minor, Northern Persia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "there is evidence that it has bred, exceptionally, in Surrey, Sussex",
+       "to": "some other southern counties"
+      },
+      "why": "the book says it has bred there only as an exception, and “perhaps” in other counties"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1"
+      },
+      "why": "counties and groups of islands, named without the land they lie in; no area of the map’s set has any of these names, and of the Outer Hebrides and the Orkneys the book says the bird had not been traced there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest3",
+       "from": "the Caucasus",
+       "to": "down to the Mediterranean"
+      },
+      "why": "a range of mountains, and a limit that is a sea (“down to”)"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "across Siberia to Northern China and Japan",
+       "to": "across Siberia to Northern China and Japan"
+      },
+      "why": "a stretch told by its ends (“across … to …”): the book says how far east the bird has been met with"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest3",
+       "from": "In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth",
+       "to": "In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth"
+      },
+      "why": "a limit, told by the growth of conifers: the book says how far north the bird breeds, not in which lands"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest3",
+       "from": "in winter sometimes visits Morocco, Algeria and Tunisia",
+       "to": "in winter sometimes visits Morocco, Algeria and Tunisia"
+      },
+      "why": "the book has the bird there only sometimes, as a visitor in winter; a place it only strays to is not filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Italy, Turkey and Iran are filled whole for the book’s Northern Italy, Asia Minor and Northern Persia. No land is filled for its words on Northern Europe, where the bird breeds as far as conifers grow, nor for Morocco, Algeria and Tunisia, which it sometimes visits in winter.",
+    "on": [
+     "nest3",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "RUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Russia"
+     }
+    },
+    {
+     "area": [
+      "su-NOR",
+      "SWE"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "northern Scandinavia"
+     }
+    },
+    {
+     "area": "CN-NM",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Inner Mongolia"
+     }
+    },
+    {
+     "area": "CN-JS",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Jiangsu"
+     }
+    },
+    {
+     "area": [
+      "CN-XZ",
+      "TWN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Tibet, Taiwan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for the places marked “Wikipedia”. The winter lands of the first line below, round the Mediterranean and the Black Sea, are not drawn as such. Russia is filled whole, though the first line below has the bird nest in two separate zones.",
+    "of": [
+     "map2",
+     "map3",
+     "map5",
+     "mapw1",
+     "mapw5",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests in two separate zones: the centre and north of Europe, and Asia’s east coast. Siskins spend the winter around the Black Sea and in the basin of the Mediterranean.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its migration is unusual: every few years, siskins fly south for the winter in large numbers. Why is not known; the climate may play a part and, most of all, the food there is.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate puts the siskins of the whole world at 20 to 36 million, and those of Europe at 2.7 to 15 million pairs.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life",
+      "say": "A siskin in captivity lives 11 to 14 years. A wild one is estimated to live far less long: 2 or 3 years.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2",
+       "wp:Relationship_with_humans/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A legend from Germany tells of a magic stone that siskins guard in the nest: it makes the birds invisible.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Saint Petersburg has a siskin statue. Since 1994 it has stood beside the First Engineer Bridge. Several times it was stolen, and replaced.",
+      "on": [
+       "wp:Cultural_depictions/p2/s1",
+       "wp:Cultural_depictions/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a siskin flock, birds of low rank bring up food they have swallowed for the dominant birds of their own sex. Few species have been described doing this.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name “siskin” was adapted from German dialect words, sisschen and zeischen. Such names, the Czech čížek among them, all began as imitations of the bird’s calls.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book hears the call-note, loud and clear, as the word “zeisig”, and says the bird’s German name comes from it.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Siskin”, with the scientific name Carduelis spinus, and gives a second name, Aberdevine.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It can be found over most of Eurosiberia and in the north of Africa.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the page ran long, and “Eurosiberia” would need explaining; the map shows the lands"
+  },
+  {
+   "say": "Central Europe has it the whole year, and so have some mountain ranges of the south.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "the page ran long; the map draws the book’s lands of Central Europe as “Breeds”, and the line under it would have had to say so"
+  },
+  {
+   "say": "Every few years the winter flocks of the Iberian Peninsula swell greatly. One theory ties that to years rich in Norway spruce seed further north, another to years when the seed of birch or alder fails.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "the page ran long; the second line of Range keeps what the opening says of it"
+  },
+  {
+   "say": "In Britain it once bred locally; its range there has grown greatly with the commercial planting of conifers.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On mountainsides it lives in forest at one particular height.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "the article does not say which height; little for a child without it"
+  },
+  {
+   "say": "It feeds mostly up in trees and avoids feeding on the ground.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the page ran long; the lead tells how it feeds"
+  },
+  {
+   "say": "In fields and pastures it joins other finches at the seeds of thistles, dandelions, knapweeds, sorrel and other herbs.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "a list of plants; the page ran long"
+  },
+  {
+   "say": "An 1899 book: later in the year it eats beechmast and the seeds of rag-weed and other plants.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the book’s aphids are the rarer note"
+  },
+  {
+   "say": "An 1899 book finds the eggs slightly smaller than a Goldfinch’s and rather bluer, speckled with dull lilac and reddish-brown, and gives their measures in inches.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the article’s colours stand in the line on the eggs; the book’s clutch stands under the figure"
+  },
+  {
+   "say": "An egg measures roughly 16.5 by 12 mm.",
+   "on": [
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The year’s first young come in the middle of April and leave the nest 15 days later, half feathered; a second brood usually follows, beginning in mid-June. An 1899 book also has two broods as the rule, and fledged young near Nairn by April 26th.",
+   "on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s6",
+    "wp:Reproduction/p2/s8",
+    "nest4"
+   ],
+   "why": "the page ran long; cut last, after the first build"
+  },
+  {
+   "say": "Once out of the nest the young stay near it for as much as a month, until fully feathered.",
+   "on": [
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Up to six pairs nest close together in a small colony.",
+   "on": [
+    "wp:Reproduction/p1/s7"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "Pairs form in winter, before migration; males fight hard over females, and a courting male fluffs up his crown and rump feathers, spreads his tail and sings again and again.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Males differ greatly in how much black the bib has, and the bib’s size has been linked to rank in the flock.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "“bib” would need explaining; the third fun fact already tells of rank in the flock"
+  },
+  {
+   "say": "When not breeding it also gathers in big flocks, and redpolls are often among them.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "the page ran long; the first line of Behaviour has the small flocks"
+  },
+  {
+   "say": "The statue’s bird matches in colour the uniform of an elite school’s students in the city, who got “siskin” for a nickname.",
+   "on": [
+    "wp:Cultural_depictions/p2/s1",
+    "wp:Cultural_depictions/p2/s2"
+   ],
+   "why": "the page ran long; the statue and its thefts are the fact a child would repeat"
+  },
+  {
+   "say": "The legend has its reason: in the breeding season siskins turn much shyer, keep to themselves and are hard to watch.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The word “siskin” is first met in an English text in 1544: a book by William Turner.",
+   "on": [
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "a date for grown-ups; Its names keeps where the word comes from"
+  },
+  {
+   "say": "Linnaeus described it in 1758 as Fringilla spinus; from 1760 it stood in the genus Carduelis, and newer studies put it in Spinus. Spinus is from an Ancient Greek name of a bird nobody can identify now.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "the page ran long; the 1899 book’s heading shows the older genus"
+  },
+  {
+   "say": "Other old names are barley bird and black-headed goldfinch.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "the page ran long; the book’s Aberdevine stands"
+  },
+  {
+   "say": "The Berne Convention names it in its Annex II among protected birds.",
+   "on": [
+    "wp:Status_and_conservation/p1/s4"
+   ],
+   "why": "a convention’s annex says little to a child; the status tile says how the bird stands"
+  },
+  {
+   "say": "Its numbers have shown no significant fall.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3"
+   ],
+   "why": "the status tile’s fixed line says as much"
+  },
+  {
+   "say": "Bird keepers like it for its song and looks; with canaries and some other finches it can have hybrid young.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p2/s1"
+   ],
+   "why": "about people’s cages more than about the bird"
+  },
+  {
+   "say": "An 1899 book calls it a favourite cage bird in Japan.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Now and then one is seen in North America, where the pine siskin is its close relative.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "an occasional visitor; Range has its two lines"
+  },
+  {
+   "say": "Wikidata has an adult’s weight of 13.8 g.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside the article’s 12 to 18 g, which stands"
+  },
+  {
+   "say": "Wikidata has a wingspan of 0.21 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s 20 to 23 cm, which stands on the ruler"
+  },
+  {
+   "say": "An 1899 book gives the male’s length as 4·6 inches, 11.7 cm.",
+   "on": [
+    "len"
+   ],
+   "why": "it lies inside the article’s span; the book’s wing measure stands on the ruler"
+  },
+  {
+   "say": "An 1899 book: the grown male has crown, chin and lores black, and a broad yellow streak from above and behind each eye to the nape.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s plainer words for the male’s look stand; “lores” would need explaining"
+  },
+  {
+   "say": "Four lands have put it on postage stamps: Belgium, Benin, Gibraltar and Poland.",
+   "on": [
+    "wp:Cultural_depictions/p1/s1"
+   ],
+   "why": "the statue is the livelier of the two"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The lead: the acrobatic feeding is taken as what the bird is known for. The article’s opening gives as much room to its irregular journeys south; those stand under Range.",
+  "The map, Northern Europe: a first form filled the set’s Northern Europe whole as “Breeds” for the book’s sentence on the breeding limit. A second reader called that false (the words give a limit, and the area holds lands they do not cover), so the words stand in “About this map” as not drawn, and in a small line under Habitat. Norway (its main part, without Svalbard and Jan Mayen) and Sweden are filled as “Lives” for the article’s “northern Scandinavia”, clause “part”: a name that holds two areas of the set, and its words carry both. Finland, Denmark and the Baltic lands stay plain.",
+  "The map, Britain: England and Wales are drawn as winter lands for the book’s words. Scotland stays plain: the counties where the book has the bird nesting, and the island groups it names, are no areas of the set and stand in “About this map”. The article says the British range has since grown greatly; no fill rests on that.",
+  "The map, France and the Netherlands: filled as their main parts in Europe, not as the whole lands. The guide asks for the whole land unless the book names the far parts apart; but the set’s France and Netherlands hold French Guiana, Réunion and islands of the Caribbean, which the 1899 book’s fir-woods cannot mean and which this map (the world frame) would paint as breeding lands. Corsica stays plain in consequence. Italy is filled whole, with its islands, for the book’s Northern Italy. A second reader passed each.",
+  "The map, North Africa: a first form filled Morocco, Algeria and Tunisia as “Winters” for the book’s words, which have the bird visiting them sometimes in winter. A second reader doubted all three (close to a straggler), so they stand as not drawn. The article’s north of Africa names no land of the set, and the page’s lines do not name Africa.",
+  "The map, Asia: Turkey stands for the book’s Asia Minor, Iran for its Northern Persia. Its “across Siberia to Northern China and Japan” is read as a stretch told by its ends and is not drawn. Russia is filled whole for the article’s sentence (which may mean only the north of Russia; a part fills the land whole either way); Inner Mongolia (for its Khingan Mountains), Jiangsu, Tibet and Taiwan for the article’s sentence on China. That makes seven areas from sentences, one more than the guide’s “about six”: the sentence on China names four lands, and leaving one out would be a choice without a ground. Japan and Korea, on Asia’s east coast, are not drawn: no sentence names them, and the book names Japan only as an end.",
+  "The map, not added: the Iberian Peninsula (two lands of the set under one name, told for a swelling of winter flocks), the basin of the Mediterranean and the Black Sea (no areas), North America (seen only occasionally).",
+  "The wing on the ruler: the 1899 book’s “wing 2·8 in.” (7.1 cm) is the measure of one wing, not the spread; the row is named so. The data labels it as the male’s; the passage itself does not say which sex, so the row’s name does not either.",
+  "The length: the book’s 4·6 inches (11.7 cm) lies inside the article’s 11 to 12.5 cm and is not shown. The wingspan: the article’s 20 to 23 cm stands; Wikidata has 0.21 metre and the card 22 cm, both inside it.",
+  "The weight: the article’s 12 to 18 g stands. Wikidata has 13.8 g marked as an adult’s weight (inside the span, not shown) and 1.29 g marked as a birth weight, which by its size is more likely an egg’s weight than a chick’s; it is not shown.",
+  "The clutch: the article has 2 to 6 eggs (in two sentences), the 1899 book usually 5; both are shown. Wikidata’s “litter size” is 3.9, no whole number, and is not shown.",
+  "Days on the eggs: the article has 10 to 14, Wikidata 12 (its source: the British Trust for Ornithology); both are shown.",
+  "The nest: the article has moss, lichen, small twigs and dried grasses with a lining of down; the 1899 book fir twigs, fine roots and green moss with a lining of horsehair and a few feathers. Both are shown, the book’s as the book’s.",
+  "Breeding in captivity: the article says siskins breed poorly in captivity, the 1899 book that they breed there not infrequently but that the young are hard to rear. The page takes from the book only the difficulty with the young and the aphids.",
+  "The life span: the sentence with the two figures does not itself say “captivity”; it stands in a paragraph on siskins as kept birds, two sentences after one that says how well they take to captivity. The line cites both sentences. It is a line and not a ruler because a figure may rest on one sentence only.",
+  "The two calls: the article gives one as falling and one as rising and writes them “tilu” and “tluih”, without saying which is which; the page does not say either.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article gives the same status as the IUCN’s and names no year. Its sentence on the Berne Convention names no Red List status and is not shown.",
+  "Food pictures: “seeds” under the grain and “insects” under the beetle (a stand-in, named under the pictures) are pairs a reader has held before; no new pair is wanted.",
+  "Length: 56 statements and about 1000 words on the face. The first build had 62 statements and 1305 words; what was cut stands among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "the same status as Wikidata’s (least concern), given as the IUCN’s; the sentence names no year"
+  }
+ ]
+}

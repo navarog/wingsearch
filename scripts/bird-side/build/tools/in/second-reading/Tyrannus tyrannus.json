@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads KINGBIRD. BEE-BIRD. BEE-MARTIN. set in capitals and small capitals (large initial K, B, B; the rest small capitals, the b of -BIRD and the m of -MARTIN looking small-capital height), which agrees with the capitals and small letters of the words; both hyphens stand within the line and all three full stops are there. The cut-out is small, so the height of the letters after the hyphens is judged from a low-resolution image; nothing worn.",
+   "words": "Kingbird. Bee-bird. Bee-martin."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points are full stops on the line (8.00, 14.50, 4.50, 3.50, 1.00), as in the words. The mark after 'small' is short: it looks like a comma with a short tail and could be taken for a full stop; read as a comma, not certain.",
+   "words": "Length about 8.00; extent 14.50; wing 4.50; tail 3.50, even or slightly rounded; bill small, under 1.00."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The text runs beside the figure in a narrow column. 'Bolivia' is divided at a line end (Bo- / livia). 'Mts.' is followed by a semicolon; 57° by a semicolon.",
+   "words": "Temperate N. Am., but chiefly U. S. to Rocky Mts.; rare or casual on the Pacific slope; N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°; abundant in summer; migratory mainly in April and September; breeds throughout its range; winters on the southern border and beyond in some of the West Indies, and through Central Am. and S. Am. to Bolivia."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Double curly quotation marks round 'martinet,' (comma inside the closing mark), as in the words. 'pugnacity' and 'attacked' are divided at line ends (pug- / nacity, at- / tacked). The m of 'trim' and the n of 'noted' are a little blurred but read as given.",
+   "words": "This trim and shapely “martinet,” in severe black and white but with fiery pompon, is familiar to all, and equally noted for irritability, pugnacity, intrepidity, and its inveterate enmity to Crows, Hawks, and Owls, which it does not hesitate to attack, either in defence of its nest or just to show its spunk; but in its turn it is attacked and sometimes worsted by the Hummingbird."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Short dash in 3–5; decimal points are full stops on the line (0.85, 1.05, 0.95, 0.72); multiplication sign between 0.95 and 0.72.",
+   "words": "Nest a conspicuous object in the orchard or by the wayside, on the horizontal bough of a tree, large, cupped, compactly woven and matted with fibrous and disintegrated vegetable substances; eggs 3–5, usually 3 or 4, rarely more, 0.85 to 1.05 long, averaging 0.95 × 0.72, white, rosy, or creamy, variously spotted or blotched in bold (often beautiful) pattern with reddish and darker brown surface-spots and lilac shell-markings."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Ends with an exclamation mark, as in the words.",
+   "words": "The Kingbird destroys a thousand noxious insects for every bee it eats!"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Male and female signs after 'Adult', then a colon. A long dash with a space on each side after 'even'. '343' and italic 'b' in the bracket.",
+   "words": "Adult ♂ ♀: No olive nor decided yellow. Only two outer primaries obviously emarginate (fig. 343, b). Tail nearly even — if anything a little rounded. Blackish-ash, still darker or quite black on head,"
+  },
+  "look1-2": {
+   "same": true,
+   "words": "crown with a flaming spot. Below, pure white, the breast shaded with plumbeous. Wings dusky, with much whitish edging. Tail black, broadly and sharply tipped with white, the outer feather sometimes edged with the same. Bill and feet black."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "They are laid mostly in June, but in different latitudes are found also in May and July."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length about 8.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 14.50"
+  },
+  "cap346-1": {
+   "same": true,
+   "note": "'FIG.' is set in a capital and small capitals, taken as type style; a long dash with a space on each side.",
+   "words": "Fig. 346. — Kingbird."
+  }
+ }
+}

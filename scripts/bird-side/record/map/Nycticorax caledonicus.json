@@ -1,0 +1,82 @@
+{
+ "bird": "Nycticorax caledonicus",
+ "fills": [
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia, where it is said to be universally dispersed",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "arriving in New South Wales and South Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "arriving in New South Wales and South Australia",
+   "fact": "map2"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLB",
+   "kind": "lives",
+   "words": "New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NCL",
+   "kind": "lives",
+   "words": "New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PLW",
+   "kind": "lives",
+   "words": "New Zealand, the Philippines, Papua New Guinea, the Solomon Islands, Java, New Caledonia, Palau",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "shot in the Wellington Province",
+   "why": "one specimen shot there; the book counts the species only an occasional straggler from Australia",
+   "fact": "nd1"
+  },
+  {
+   "words": "its occurrence in the South Island",
+   "why": "several reported instances only; the book counts the species only an occasional straggler from Australia",
+   "fact": "nd2"
+  },
+  {
+   "words": "less abundant on the western coast",
+   "why": "a coast of Australia, told by a direction: not a land with a name of its own",
+   "fact": "nd3"
+  }
+ ]
+}

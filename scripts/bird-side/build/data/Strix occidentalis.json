@@ -1,0 +1,670 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Strix occidentalis",
+ "common": "Spotted Owl",
+ "card": {
+  "id": 226,
+  "common": "Spotted Owl",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 102,
+  "egg_limit": 1.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Habitat for these birds was a topic in logging fights in the Pacific Northwest region of the US.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     16
+    ],
+    [
+     109,
+     17
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "S. occidenta'lis. (Lat. occidentalis, western.) Western Barred Owl. Spotted Owl. Xanthus Owl.",
+     "text": "S. occidenta'lis. (Lat. occidentalis, western.) Western Barred Owl. Spotted Owl. Xanthus Owl.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. occidentalis, “Western Barred Owl”, “Spotted Owl” or “Xanthus Owl”: the card's bird, which the book holds against its “S. nebulosa”, the Barred Owl",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "smaller",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     17
+    ],
+    [
+     109,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Toes feathered as in S. nebulosa. Decidedly smaller than that species, and otherwise readily distinguished.",
+     "text": "Toes feathered as in S. nebulosa. Decidedly smaller than that species, and otherwise readily distinguished.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "spots",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     18
+    ],
+    [
+     109,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Ground-c<d()r of upper parts much the same, but the barring broken up into spotting, for the most part; on back and wing-coverts resulting in irregular variegation, on head making small round white spots.",
+     "text": "Ground-color of upper parts much the same, but the barring broken up into spotting, for the most part; on back and wing-coverts resulting in irregular variegation, on head making small round white spots.",
+     "differences": [
+      {
+       "text_layer": "Ground-c<d()r",
+       "scan": "Ground-color"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "under",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     21
+    ],
+    [
+     109,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Under parts quite diflferent, the markings being in bars everywhere, with little difierence in pattern between the belly and the breast.",
+     "text": "Under parts quite different, the markings being in bars everywhere, with little difference in pattern between the belly and the breast.",
+     "differences": [
+      {
+       "text_layer": "diflferent",
+       "scan": "different"
+      },
+      {
+       "text_layer": "difierence",
+       "scan": "difference"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lining",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     26
+    ],
+    [
+     109,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Tiie lining of the wings is fully spotted with dusky on a tawny ground.",
+     "text": "The lining of the wings is fully spotted with dusky on a tawny ground.",
+     "differences": [
+      {
+       "text_layer": "Tiie",
+       "scan": "The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "warmer",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     27
+    ],
+    [
+     109,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "The general brown color of the bird is on tlie whole warmer than that of nebulosa.",
+     "text": "The general brown color of the bird is on the whole warmer than that of nebulosa.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     28
+    ],
+    [
+     109,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Length 16.00 or more",
+     "text": "Length 16.00 or more",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16.00",
+   "unit": "inches",
+   "qualifier": "or more",
+   "qualifier_place": "after",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     29
+    ],
+    [
+     109,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Western U. S., southerly; has been found in Colorado, New Mexico, Arizona, California (original specimen from Fort Tejou), Lower California, and some parts of Mexico, and is probably not so rare as has been supposed.",
+     "text": "Western U. S., southerly; has been found in Colorado, New Mexico, Arizona, California (original specimen from Fort Tejon), Lower California, and some parts of Mexico, and is probably not so rare as has been supposed.",
+     "differences": [
+      {
+       "text_layer": "Tejou",
+       "scan": "Tejon"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     31
+    ],
+    [
+     109,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "Habits as far as known not different from those of the Barred Owl;",
+     "text": "Habits as far as known not different from those of the Barred Owl;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     32
+    ],
+    [
+     109,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "nest in the hollow of a tree, or built on a branch, of small sticks, bark, hay and featheis;",
+     "text": "nest in the hollow of a tree, or built on a branch, of small sticks, bark, hay and feathers;",
+     "differences": [
+      {
+       "text_layer": "featheis",
+       "scan": "feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     33
+    ],
+    [
+     109,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "eggs known to be 4 in one case,",
+     "text": "eggs known to be 4 in one case,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "season",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     33
+    ],
+    [
+     109,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "and to be laid in April;",
+     "text": "and to be laid in April;",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggslook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 109,
+   "page": "629",
+   "lines": [
+    [
+     109,
+     34
+    ],
+    [
+     109,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 109,
+     "page": "629",
+     "text_layer": "size about 2.05 X 1.80, and shai)e thus well rounded, as usual in the genus.",
+     "text": "size about 2.05 × 1.80, and shape thus well rounded, as usual in the genus.",
+     "differences": [
+      {
+       "text_layer": "2.05 X 1.80",
+       "scan": "2.05 × 1.80"
+      },
+      {
+       "text_layer": "shai)e",
+       "scan": "shape"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n108/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "smaller",
+     "spots",
+     "under",
+     "lining",
+     "warmer",
+     "len",
+     "range",
+     "habits",
+     "nest",
+     "eggs",
+     "season",
+     "eggslook"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 109,
+   "parts": [
+    [
+     "The latter is",
+     "stripes of nebulosa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the barring of the breast held against another owl's stripes, more than a page needs; the sentence before it on the under parts is kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 109,
+   "parts": [
+    [
+     "Length 16.00 or",
+     "tail 8.00-9.00."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept whole: the length is kept as a number of its own; the measures of the wing and the tail are left out (the book gives no extent)"
+  },
+  {
+   "item": "nest1",
+   "leaf": 109,
+   "parts": [
+    [
+     "Habits as far",
+     "in the genus."
+    ]
+   ],
+   "why": "proposed by the chooser and kept as five passages: the habits, the nest, the number of the eggs, the season, the eggs' size and shape"
+  }
+ ],
+ "uses": [
+  "smaller",
+  "spots",
+  "under",
+  "lining",
+  "warmer",
+  "len",
+  "range",
+  "habits",
+  "nest",
+  "eggs",
+  "season",
+  "eggslook"
+ ]
+}

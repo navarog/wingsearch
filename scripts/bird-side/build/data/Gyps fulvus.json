@@ -1,0 +1,589 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gyps fulvus",
+ "common": "Griffon Vulture",
+ "card": {
+  "id": 144,
+  "common": "Griffon Vulture",
+  "set": "european",
+  "points": 1.0,
+  "wingspan_cm": 252,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These birds' bald heads help them thermoregulate.",
+  "power": "Choose any 1 player (including yourself). Cache 1 [rodent] from the supply on this bird for each [predator] that player has.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     2
+    ],
+    [
+     331,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "1192. Gyps fulvus. The Griffon Vulture.",
+     "text": "1192. Gyps fulvus. The Griffon Vulture.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Gyps fulvus, “The Griffon Vulture”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     33
+    ],
+    [
+     331,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "Bill horny brown or dusky yellowish, paler on the culmen in adults, greenish homy in younger birds; cere black; iris brownish yellow; legs and feet dirty yellow to greenish grey; 3rd primary longest.",
+     "text": "Bill horny brown or dusky yellowish, paler on the culmen in adults, greenish horny in younger birds; cere black; iris brownish yellow; legs and feet dirty yellow to greenish grey; 3rd primary longest.",
+     "differences": [
+      {
+       "text_layer": "greenish homy",
+       "scan": "greenish horny"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     37
+    ],
+    [
+     331,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "Length 41 to 47; tail 13; wing 26-29; tarsus 4*5; mid toe without claw 4*25; bill from gape to point 3*1.",
+     "text": "Length 41 to 47; tail 13; wing 26–29; tarsus 4·5; mid toe without claw 4·25; bill from gape to point 3·1.",
+     "differences": [
+      {
+       "text_layer": "26-29",
+       "scan": "26–29"
+      },
+      {
+       "text_layer": "4*5",
+       "scan": "4·5"
+      },
+      {
+       "text_layer": "4*25",
+       "scan": "4·25"
+      },
+      {
+       "text_layer": "3*1",
+       "scan": "3·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     45
+    ],
+    [
+     331,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "Southern and South-western Europe, Northern Africa, and South-western Asia; common in Afghanistan, Balu¬ chistan, the Punjab, Sind, and Bajputana, the range in India t extending east as far as Nepal and Sikhim, and sonth to Khandesh \\ and the Deccan.",
+     "text": "Southern and South-western Europe, Northern Africa, and South-western Asia; common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana, the range in India extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan.",
+     "differences": [
+      {
+       "text_layer": "Balu¬ chistan",
+       "scan": "Baluchistan"
+      },
+      {
+       "text_layer": "Bajputana",
+       "scan": "Rajputana"
+      },
+      {
+       "text_layer": "India t extending",
+       "scan": "India extending"
+      },
+      {
+       "text_layer": "sonth",
+       "scan": "south"
+      },
+      {
+       "text_layer": "Khandesh \\ and",
+       "scan": "Khandesh and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 332,
+   "page": "321",
+   "lines": [
+    [
+     332,
+     2
+    ],
+    [
+     332,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "321",
+     "text_layer": "The Griffon generally breeds on rocky cliffs in colonies, and lays a single white egg, about February, in a loosely constructed nest of sticks.",
+     "text": "The Griffon generally breeds on rocky cliffs in colonies, and lays a single white egg, about February, in a loosely constructed nest of sticks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 332,
+   "page": "321",
+   "lines": [
+    [
+     332,
+     4
+    ],
+    [
+     332,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "321",
+     "text_layer": "Occasionally, but very rarely, the egg is slightly spotted; the average measurement is 3*65 by 2*7.",
+     "text": "Occasionally, but very rarely, the egg is slightly spotted; the average measurement is 3·65 by 2·7.",
+     "differences": [
+      {
+       "text_layer": "3*65 by 2*7",
+       "scan": "3·65 by 2·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 332,
+   "page": "321",
+   "lines": [
+    [
+     332,
+     6
+    ],
+    [
+     332,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 332,
+     "page": "321",
+     "text_layer": "Solitary nests on trees have been observed in North-western India; but in Sind I have no doubt these Vultures breed on the cliffs of the Khirthar and other ranges",
+     "text": "Solitary nests on trees have been observed in North-western India; but in Sind I have no doubt these Vultures breed on the cliffs of the Khirthar and other ranges",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n332/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n332/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "head",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     15
+    ],
+    [
+     331,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "Head thickly covered all round with short white hair¬ like feathers, passing into white down on the neck",
+     "text": "Head thickly covered all round with short white hair-like feathers, passing into white down on the neck",
+     "differences": [
+      {
+       "text_layer": "hair¬ like",
+       "scan": "hair-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "same",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     41
+    ],
+    [
+     331,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "It should be remembered that many specimens of Vulture skins in European museums are faded and bleached by exposure; but, so far as I can see, the Indian bird is absolutely identical with the European.",
+     "text": "It should be remembered that many specimens of Vulture skins in European museums are faded and bleached by exposure; but, so far as I can see, the Indian bird is absolutely identical with the European.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 331,
+   "page": "320",
+   "lines": [
+    [
+     331,
+     49
+    ],
+    [
+     331,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 331,
+     "page": "320",
+     "text_layer": "Ball records the species from Manbhoom, and I e once saw a large Vulture, that must, I think, have been this species, on the banks of the Godavari near Humagudem.",
+     "text": "Ball records the species from Manbhoom, and I once saw a large Vulture, that must, I think, have been this species, on the banks of the Godávari near Dumagudem.",
+     "differences": [
+      {
+       "text_layer": "and I e once",
+       "scan": "and I once"
+      },
+      {
+       "text_layer": "Godavari",
+       "scan": "Godávari"
+      },
+      {
+       "text_layer": "Humagudem",
+       "scan": "Dumagudem"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "range1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "head",
+     "same",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 331,
+   "parts": [
+    "Ibis, 1866, p. 232; Jerdon, B. 1. 1 , p. 8, pt.; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 331,
+   "parts": [
+    "F. yu, p. 196, Hume, Cat no. 3, 8t John, Ibis, 1889, p. 149."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 331,
+   "parts": [
+    "Bough Notes, p. 19; id. 8 F. l, p. 148; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 331,
+   "parts": [
+    "Cat. no 3bis; Adam, 8 F. i , p. 367; Scully, 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 331,
+   "parts": [
+    [
+     "F. \\m, p. 218;",
+     "Damdson, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 331,
+   "parts": [
+    [
+     "F. x, p. 285;",
+     "p. 4; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size2",
+  "range1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "head",
+  "same",
+  "range2"
+ ]
+}

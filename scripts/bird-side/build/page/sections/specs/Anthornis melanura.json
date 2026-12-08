@@ -1,0 +1,898 @@
+{
+ "bird": "Anthornis melanura",
+ "slug": "korimako",
+ "name": "Korimako",
+ "sources": {
+  "wikipedia": "New_Zealand_bellbird",
+  "wikidata": "Q394708"
+ },
+ "why": [
+  "The lead is the song: the bird is named for a bell in English, Wikipedia keeps a sea captain’s words on it, and the 1873 book is at its best on the morning concert. The notes of two kinds of song stand on one ruler.",
+  "The page has no picture: the packet names no figure of the book. The old book is used where it knows the bird at first hand: the concert, the feeding, the nest and its place, the eggs in inches, the flight, and the dying out that it saw in 1873, which stands under Conservation beside what the article tells of the same years."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A song like bells",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Pure notes that ring like bells are typical of its dawn song. The Korimako is a big part of New Zealand’s famed dawn chorus of birdsong.",
+      "on": [
+       "wp:Song_and_sound/p1/s7",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "cook",
+      "wpq": "wp:Song_and_sound/p1/s2",
+      "from": "it seemed to be like small bells",
+      "to": "exquisitely tuned"
+     },
+     "lead_in": "What James Cook thought of its singing voice:"
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Pure notes in a usual dawn song",
+        "stat": {
+         "id": "notes-dawn",
+         "fig": "2–6",
+         "unit": "notes",
+         "as": "2 to 6 pure, bell-like notes",
+         "on": [
+          "wp:Song_and_sound/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "A female’s song",
+        "other": true,
+        "stat": {
+         "id": "notes-female",
+         "fig": "7–15",
+         "unit": "notes",
+         "as": "7 to 15 notes",
+         "on": [
+          "wp:Song_and_sound/p1/s11"
+         ]
+        }
+       }
+      ],
+      "note": "A dawn song can go on for 10 to 40 minutes."
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1873 book tells of a morning anthem in which scores of them sing together, a concert that makes “a wild but pleasing melody”.",
+      "on": [
+       "song1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–20",
+        "unit": "cm",
+        "as": "about 17–20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A female weighs",
+       "stat": {
+        "id": "wt-f",
+        "fig": "25",
+        "unit": "g",
+        "as": "about 25 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A male weighs",
+       "stat": {
+        "id": "wt-m",
+        "fig": "33",
+        "unit": "g",
+        "as": "males 33 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "A male’s length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is mostly olive-green, with wings and tail of bluish black; underneath he is paler. The female is paler than the male, and browner.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The male’s eye is red, the female’s brown.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest and scrub, native or exotic. It is often found in towns too, in parks and gardens, above all where a patch of native bush is near.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "From sea level it ranges as high as about 1,200 metres, which takes in subalpine country above the tree line.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/dripping-honey",
+       "word": {
+        "id": "eat1",
+        "word": "food6",
+        "from": "honey",
+        "to": "honey"
+       }
+      },
+      {
+       "icon": "lorc/elderberry",
+       "word": {
+        "id": "eat2",
+        "word": "food6",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "word": "food6",
+        "from": "flies",
+        "to": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "word": "food6",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The four words are an 1873 book’s. Its “honey” is the honey of bush-flowers. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its food through most of the year. It takes it from a wide range of native plants and, in more recent times, from exotic ones too.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "When autumn makes nectar and honeydew scarce, fruit becomes a bigger part of its meals.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Like other honeyeaters it has a tongue that ends in a brush, good for reaching nectar deep inside flowers.",
+      "on": [
+       "wp:Description/p3/s4",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1873 book tells how it may be seen hanging by its feet, in all positions, from thin flowering twigs, thrusting its slender bill into each flower in quick succession.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "3–4 eggs",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "usually three in number, but sometimes four",
+         "to": "usually three in number, but sometimes four"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "approximately 13–15 days",
+        "on": [
+         "wp:Breeding/p3/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest. It is cup-shaped, made of twigs, moss and fibres, with a lining of feathers, wool and fine grass.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "site1w",
+      "say": "A nest is usually in a tree, where it can be anywhere between the ground and about 15 m up. There are islands where it may sit in a hole in a rock or a trunk.",
+      "on": [
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "site1b",
+      "say": "An 1873 book says to look for the nest in deep wooded gullies and in low brushwood at the forest’s edge; it is usually in the fork of a low branch.",
+      "on": [
+       "site1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pinkish, spotted with red-brown, and measure about 23 by 16 mm. Only the female sits on them.",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "wp:Breeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1873 book measures the eggs at ·88 inch in length by ·65 in breadth.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season it defends its territory fiercely. A female is ready to attack an intruder bodily.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Sometimes a female tries to distract a predator that comes near: she drops to the ground and flaps off through thick undergrowth.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A pair stays together for a long time, and keeps the same territory from year to year.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1873 book says it is common to find four or five old nests of former years very near the one in use, as if the birds had grown attached to the place.",
+      "on": [
+       "nest11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is a noisy flier, and its flight is direct.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "An 1873 book calls the flight undulating but very rapid, the wings and tail opened to their full extent and sharply closed by turns.",
+      "on": [
+       "flight1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-WKO",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "In the Waikato it is comparatively scarce",
+       "to": "In the Waikato it is comparatively scarce"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "on the East Coast it is only rarely met with",
+       "to": "on the East Coast it is only rarely met with"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "from the woods north of Auckland it has disappeared altogether",
+       "to": "from the woods north of Auckland it has disappeared altogether"
+      },
+      "why": "the book says the bird has disappeared from there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Waikato is filled whole for an 1873 book, which found the bird comparatively scarce there. The South Island is filled for a sentence of Wikipedia’s. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "habitat1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZ-region-south-island",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "South and Stewart Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Waikato is filled from a book of 1873, the South Island for a sentence of Wikipedia’s. The first line below has the bird all through the North Island too, and on the Auckland Islands: the map fills the North Island only in the Waikato, and does not draw the Auckland Islands.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but New Zealand. By far its most widespread form is found all through the North Island, the South Island and Stewart Island, and on the Auckland Islands.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "North of Waikato it is almost absent. On the Canterbury Plains and in Central Otago it is scarce as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1873 book found it comparatively scarce in the Waikato, only rarely met with on the East Coast, and gone altogether from the woods north of Auckland.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In New Zealand the Department of Conservation rates the two island subspecies, oneho and obscura, as “naturally uncommon”; the subspecies named melanura it rates “not threatened”.",
+      "on": [
+       "wp:Threats_and_population_assessment/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "When Europeans arrived it was among the commonest birds. From the 1860s to about 1900 its numbers fell very steeply.",
+      "on": [
+       "wp:Historical_decline/p1/s2",
+       "wp:Historical_decline/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "An 1873 book says the bird, once very plentiful all over the country, seemed to be rapidly dying out.",
+      "on": [
+       "dying1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Why it fell so sharply is still unclear. The loss of native forest and predators brought in from elsewhere, such as cats, stoats and rats, have cut its numbers; a disease has been suggested as well.",
+      "on": [
+       "wp:Historical_decline/p5/s1",
+       "wp:Historical_decline/p1/s3",
+       "wp:Historical_decline/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "After 1910 its numbers in Canterbury began to surge. A like recovery had come earlier to many parts of the North Island, though not to northern parts such as Northland.",
+      "on": [
+       "wp:Historical_decline/p3/s5",
+       "wp:Historical_decline/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Today its main threat is predatory mammals brought to New Zealand, such as rats and stoats. They keep its numbers low on the mainland, widespread as the bird is there.",
+      "on": [
+       "wp:Threats_and_population_assessment/p1/s1",
+       "wp:Threats_and_population_assessment/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its ninth primary flight feathers are notched. This lets it make a whirring sound as it flies, which it uses in courtship and when defending its territory.",
+      "on": [
+       "wp:lead/p3/s6",
+       "wp:Description/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1873 book says that for the lining of its nest it prefers feathers of striking colours, and calls this “an extraordinary love of decoration”.",
+      "on": [
+       "nest12"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Early Māori likened skilled performers to this bird, and a good speaker was often called simply “a korimako”.",
+      "on": [
+       "wp:In_Māori_culture/p1/s3",
+       "wp:In_Māori_culture/p4/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Korimako is a Māori name for it. Other Māori names are makomako, kōmako, kopara and kōparapara.",
+      "on": [
+       "wp:History_and_names/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book says the northern tribes mostly used Korimako and the southern tribes Makomako.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its English name, bellbird, comes from one of its notes, which people fancied was like a bell ringing far away.",
+      "on": [
+       "wp:History_and_names/p3/s4",
+       "voice5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Melanura, the species word in its scientific name, is made from Greek words for “black” and “tail”: black-tailed.",
+      "on": [
+       "wp:History_and_names/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "In a work of 1782 John Latham wrote that the English called it the Mocking-bird, since it could copy other birds’ notes.",
+      "on": [
+       "wp:History_and_names/p1/s6",
+       "wp:History_and_names/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On the mainland eggs are generally laid from September to January, and two broods are typical.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "Nesting has its four tiles; the clutch, the days on the eggs, the nest, its place and the eggs came first"
+  },
+  {
+   "say": "An 1873 book has breeding begin towards the end of September or early in October, now and then as late as December, and thinks two broods in the year probable.",
+   "on": [
+    "nest7",
+    "nest9"
+   ],
+   "why": "agrees with the article’s months and broods; left out with them when Nesting was full"
+  },
+  {
+   "say": "The chicks fledge when they are around 19 days old.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "cut to stay at 60 statements; “fledge” would need explaining"
+  },
+  {
+   "say": "Building a nest takes about 3 to 7 days.",
+   "on": [
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "a small figure; Nesting was full"
+  },
+  {
+   "say": "An 1873 book calls the nest a rather loose structure: small dry twigs outside, then fine grass laid in a hollow, then a deep lining of feathers.",
+   "on": [
+    "nest11"
+   ],
+   "why": "the article’s line names the same stuff and more; the book’s feathers come again among the fun facts"
+  },
+  {
+   "say": "A count on the island group called the Poor Knights came to 71 birds on a hectare; it was made on a plot of under half a hectare and may not hold for the whole island.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a figure that the next sentence of the article takes half back; a hectare would need explaining; the article is also at odds with itself on which subspecies lives there"
+  },
+  {
+   "say": "Where no predators live, on islands, it is typically found more thickly than on the mainland.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the last line of Conservation says the same from the mainland’s side"
+  },
+  {
+   "say": "It is thought that birds at Tawharanui crossed 23 km of open sea from Little Barrier Island.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ],
+   "why": "a belief about one place; two place names a child would have to look up"
+  },
+  {
+   "say": "An 1873 book likens the notes they give when alarmed or excited to a policeman’s rattle spun quickly.",
+   "on": [
+    "voice10"
+   ],
+   "why": "a good line, weighed as a third fun fact; the name a good speaker was given stood closer to the lead"
+  },
+  {
+   "say": "An 1873 book mentions that both sexes sing.",
+   "on": [
+    "voice9"
+   ],
+   "why": "the ruler of the lead shows a female’s song beside the dawn song"
+  },
+  {
+   "say": "A female may sing against other females, or in a duet with her mate.",
+   "on": [
+    "wp:Song_and_sound/p1/s12"
+   ],
+   "why": "the lead was full"
+  },
+  {
+   "say": "It usually swallows fruit whole: most of it under 6 mm across, now and then up to 10 mm.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "Food ran long; no hedge of the build’s fits “mostly below”"
+  },
+  {
+   "say": "Flies, true bugs and cicadas are favourite insects; young birds mainly eat insects, caterpillars and moths among them.",
+   "on": [
+    "wp:Diet/p2/s3",
+    "wp:Diet/p2/s4"
+   ],
+   "why": "Food ran long; flies and insects stand under two of the pictures"
+  },
+  {
+   "say": "It helps to pollinate many native plants, mistletoe, fuchsia and kōwhai among them, and it spreads seeds.",
+   "on": [
+    "wp:Diet/p3/s6",
+    "wp:Diet/p3/s7"
+   ],
+   "why": "about what the bird does for plants; the page ran long"
+  },
+  {
+   "say": "Radio New Zealand uses its call as an interval signal.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "no source in hand says what an interval signal is, and a child would ask"
+  },
+  {
+   "say": "A small forest tree has the Māori name kaikōmako, which means the bellbird’s food, because the bird often eats its fruit.",
+   "on": [
+    "wp:In_Māori_culture/p4/s9"
+   ],
+   "why": "Its names kept the bird’s own names"
+  },
+  {
+   "say": "The man who gave it its scientific name in 1786 wrote by mistake that his specimen came from the Cape named Good Hope.",
+   "on": [
+    "wp:History_and_names/p2/s1",
+    "wp:History_and_names/p2/s3"
+   ],
+   "why": "a story about a label more than about the bird; Its names was full"
+  },
+  {
+   "say": "In 1932 fifteen birds from Little Barrier Island were set free in the Waitākere Ranges; none was reported after 1946.",
+   "on": [
+    "wp:Reintroductions/p1/s2",
+    "wp:Reintroductions/p1/s3"
+   ],
+   "why": "Conservation was full, and a failed release needs the rest of its story"
+  },
+  {
+   "say": "The IUCN and a study of 2010 suspect that its numbers are falling; a study of garden birds of 2022 found them stable or rising in places.",
+   "on": [
+    "wp:Threats_and_population_assessment/p2/s3",
+    "wp:Threats_and_population_assessment/p2/s5"
+   ],
+   "why": "two sources at odds inside the article; told in the doubts, not set before a child without a way to weigh them"
+  },
+  {
+   "say": "Introduced wasps eat much of the honeydew, which is an important food of the bird.",
+   "on": [
+    "wp:Threats_and_population_assessment/p1/s6"
+   ],
+   "why": "honeydew would need explaining; Conservation was full"
+  },
+  {
+   "say": "Its main natural hunters are the swamp harrier and the falcon of New Zealand.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ],
+   "why": "Behaviour kept what the bird itself does"
+  },
+  {
+   "say": "Breeding can start in the first year of life; a bird can reach eight years at least.",
+   "on": [
+    "wp:Breeding/p4/s7"
+   ],
+   "why": "cut to stay at 60 statements"
+  },
+  {
+   "say": "An 1873 book finds its ordinary song not unlike the Tui’s, but more mellifluous; the article calls the tūī its closest living relative.",
+   "on": [
+    "song1",
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs a second bird explained; the lead keeps to the bells"
+  },
+  {
+   "say": "Two more subspecies live on small island groups: one only on the Three Kings group, one that nests only on the Poor Knights group.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "Range had its lines; “subspecies” would need explaining; the status tile names the two"
+  },
+  {
+   "say": "An 1873 book gives more measures of its bird in inches: the wing from the flexure 3·4, the tail 3·6, the bill along the ridge ·6.",
+   "on": [
+    "size1"
+   ],
+   "why": "dry for a child; the book’s length stands on the ruler and its egg in inches under Nesting"
+  },
+  {
+   "say": "The tip of its tongue is split into four parts, each ending in fine hair-like threads that make up the brush.",
+   "on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6"
+   ],
+   "why": "the line on the brush says enough for a child"
+  },
+  {
+   "say": "Joseph Banks wrote in January 1770 of a dawn chorus that sounded almost like small bells; it is assumed that bellbirds made it.",
+   "on": [
+    "wp:History_and_names/p1/s2",
+    "wp:History_and_names/p1/s3"
+   ],
+   "why": "an assumption, and the lead already has one voyager’s words"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “New Zealand bellbird”, the revision of 13 October 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q394708, as it stood on 14 November 2026: no wingspan among the statements read. Buller, 1873, the passages held of pp. 91–95: the folded wing only (“wing, from flexure, 3·4”)."
+  }
+ ],
+ "doubts": [
+  "The map, the North Island: the article’s sentence has the bird throughout the North, South and Stewart Islands and on the Auckland Islands. The 1873 book names one land of the map’s set as a place of the bird, the Waikato, and by the rule of names it is filled, though the book names it for how scarce the bird had become there. A fill of the North Island for the article’s sentence would cover the whole of that one fill of the book’s, and the generator refuses it (the book’s fill stands). So the map shows the North Island filled only in the Waikato, which is less than the first line under it says and the other way round from what the second line says (nearly absent to the north of Waikato). The line under the map says so. The one who rules may prefer the island filled and the book’s Waikato told in a line only.",
+  "The map, the Auckland Islands: the same sentence names them outright, and the set has them (NZ-X06). They were filled in a first build; the frame then became “Australia and New Zealand”, in which the Waikato is a few pixels wide. They are left out so that the frame is New Zealand’s, and the line under the map says that they are not drawn. To fill them is one entry of map_wikipedia (clause “named”).",
+  "The map, the book’s other places: the East Coast is no area of the set (the set’s Gisborne District is not named by the book); the woods north of Auckland are a place the bird had left, told by a direction. Both stand under “About this map”. New Zealand as a whole, named in the article’s opening, is not filled: the sentences name its islands, and a fill of the country would lie over the book’s Waikato and take in the Chatham Islands.",
+  "The length: Wikipedia gives about 17–20 cm; the 1873 book 7·75 inches, 19.7 cm, which lies inside that span. Both stand on one ruler. The data file marks the book’s length as a male’s. At first the number’s own words did not say so and the row was named without the sex; since the second pass the number is picked with the book’s “Adult male.” before it and the row is named a male’s.",
+  "The weights: in the article’s sentence the word “about” stands before the female’s figure only; the male’s 33 g is shown without a hedge, as written.",
+  "The clutch: Wikipedia has 3–4 (its opening says “typically … around”), the 1873 book usually three and sometimes four. They agree; both are shown. Wikidata’s “litter size” of 3 and its 14 days on the eggs name a link-only work as their source and are not shown; the days are the article’s.",
+  "The egg: the article’s 23 by 16 mm and the book’s ·88 by ·65 inch (about 22.4 by 16.5 mm) agree. The book’s stands in its own units, in a line: its measures other than the length are no figures of the proved data.",
+  "The flight: the article calls it noisy and direct, the 1873 book undulating but very rapid. Both are shown, one under the other; they are not the same, and neither is ranked.",
+  "The food: the book’s “honey” of bush-flowers is the nectar of the article. The page says nectar in its lines and sets the book’s word under a picture of dripping honey. That pair of picture and word is new and waits for the reader of pictures (icons-wanted); the other three pairs were read before.",
+  "The fall in numbers: the article names lost forest and brought-in predators as causes of the decline in one sentence and says in another that the main cause of the steep fall of 1860 to 1900 is unclear; it reports several guesses (rats, a disease, bees, bush fires). The page gives the two sentences side by side in one line and names the disease only as a suggestion.",
+  "Whether numbers rise or fall today: the article reports the IUCN and a study of 2010 (a suspected decline) and a study of 2022 (stable or locally rising). The page shows neither; both are among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and no year. The listing of New Zealand’s Department of Conservation stands beside it as the article’s; that sentence is one the writer found, and it is named in status_read with the two that speak of the IUCN.",
+  "The subspecies: one sentence of the article places oneho on the Three Kings group and obscura on the Poor Knights group; a later one speaks of oneho on the Poor Knights. The page names the two only in the status tile, without their islands.",
+  "Not used from Wikidata: “endemic to New Zealand” (no source; the line rests on the article’s opening), the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The lead: the song is taken as what the bird is known for. The words of James Cook are shown in a marked block as Wikipedia gives them; they are a quotation inside the article’s sentence.",
+  "Length: 60 statements and about 1,240 words on the face, above the guide’s aim and in line with the other pages of this batch; the map with its legend and lines and the fixed lines of the status take some 300 of them. What was cut stands among the candidates.",
+  "Second pass (7 Dec 2026): the book’s length is a male’s and the row’s label now says it. The male’s weight stays without “about”: the sentence has the word once, before the female’s figure, and the generator takes a hedge only from a figure’s own words (it refused the two figures in one)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Threats_and_population_assessment/p2/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Threats_and_population_assessment/p2/s2",
+   "why": "a listing of New Zealand’s own Department of Conservation, by subspecies; not the Red List and no year; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Threats_and_population_assessment/p2/s3",
+   "why": "names the IUCN for a trend in numbers, not for a status; its year is a study’s, and older than the Red List edition Wikidata names"
+  }
+ ]
+}

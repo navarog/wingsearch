@@ -1,0 +1,920 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mergus serrator",
+ "common": "Red-Breasted Merganser",
+ "card": {
+  "id": 199,
+  "common": "Red-Breasted Merganser",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 78,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "A red-breasted merganser was recorded flying 160 kilometers per hour, the fastest of any duck.",
+  "power": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     2
+    ],
+    [
+     743,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "THE RED-BREASTED MERGANSER. Mergus serrator, Linnseus.",
+     "text": "THE RED-BREASTED MERGANSER. Mergus serrátor, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Mergus serrator, Linnseus",
+       "scan": "Mergus serrátor, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red-breasted Merganser”, Mergus serrátor, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     4
+    ],
+    [
+     743,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "The Red-breasted Merganser is generally distributed during the winter along the shores of England and ^^'ales; but, unlike the Goosander, it is not partial at that season to inland waters, though sometimes observed far up tidal rivers.",
+     "text": "The Red-breasted Merganser is generally distributed during the winter along the shores of England and Wales; but, unlike the Goosander, it is not partial at that season to inland waters, though sometimes observed far up tidal rivers.",
+     "differences": [
+      {
+       "text_layer": "^^'ales",
+       "scan": "Wales"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     7
+    ],
+    [
+     743,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "In Scotland it is resident, and breeds in considerable numbers on the fresh-water lochs as well as on the coasts of the northern and western districts of the mainland, especially in Ross and Sutherland; while it is abundant in the Hebrides and Orkneys, though less frequent in the Shetlands.",
+     "text": "In Scotland it is resident, and breeds in considerable numbers on the fresh-water lochs as well as on the coasts of the northern and western districts of the mainland, especially in Ross and Sutherland; while it is abundant in the Hebrides and Orkneys, though less frequent in the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     12
+    ],
+    [
+     743,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "In Ireland, where it is known as \" Sheld-Duck,\" and occasionally as \" Spear-Wigeon \" from the sharp serrated bill, it nests regularly on most of the large loughs, and in many localities along the sea-board; while hundreds may sometimes be seen together in severe weather.",
+     "text": "In Ireland, where it is known as “Sheld-Duck,” and occasionally as “Spear-Wigeon” from the sharp serrated bill, it nests regularly on most of the large loughs, and in many localities along the sea-board; while hundreds may sometimes be seen together in severe weather.",
+     "differences": [
+      {
+       "text_layer": "\" Sheld-Duck,\"",
+       "scan": "“Sheld-Duck,”"
+      },
+      {
+       "text_layer": "\" Spear-Wigeon \"",
+       "scan": "“Spear-Wigeon”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     16
+    ],
+    [
+     743,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "This species breeds in Greenland, Iceland, the Faroes, Scandinavia, Northern Russia, and — sparingly — on the islands of the Baltic, as well as along its southern shores.",
+     "text": "This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia, and—sparingly—on the islands of the Baltic, as well as along its southern shores.",
+     "differences": [
+      {
+       "text_layer": "Faroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "and — sparingly — on",
+       "scan": "and—sparingly—on"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     18
+    ],
+    [
+     743,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "In winter it visits the lakes and large rivers of the Continent, though less plentiful there than the Goosander; yet on the coasts it is more numerous, and it is by no means rare throughout the Mediterranean, migrating as far as the waters of Algeria and Egypt.",
+     "text": "In winter it visits the lakes and large rivers of the Continent, though less plentiful there than the Goosander; yet on the coasts it is more numerous, and it is by no means rare throughout the Mediterranean, migrating as far as the waters of Algeria and Egypt.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 743,
+   "page": "473",
+   "lines": [
+    [
+     743,
+     22
+    ],
+    [
+     744,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 743,
+     "page": "473",
+     "text_layer": "It ranges across Northern",
+     "text": "It ranges across Northern",
+     "differences": []
+    },
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "Siberia to the Pacific in summer, and to Japan and China in winter; but in India, where the Goosander is common during the cold season, the Red-breasted Merganser is either exceedingly rare or has been overlooked, for only a single example, obtained off Karachi, is on record.",
+     "text": "Siberia to the Pacific in summer, and to Japan and China in winter; but in India, where the Goosander is common during the cold season, the Red-breasted Merganser is either exceedingly rare or has been overlooked, for only a single example, obtained off Karachi, is on record.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n742/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     5
+    ],
+    [
+     744,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "In America it inhabits the northern districts from the Pacific to the Atlantic, reaching as far south in summer as about lat. 45° N., while its winter-range extends to the Bermudas.",
+     "text": "In America it inhabits the northern districts from the Pacific to the Atlantic, reaching as far south in summer as about lat. 45° N., while its winter-range extends to the Bermudas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     9
+    ],
+    [
+     744,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "The nest is well concealed in heather, brushwood or long grass, and may be at the end of a small tunnel which leads to the middle of a thick growth of briars; sometimes it is in the burrow of a Sheld-Duck, or among broken lava in Iceland; and exceptionally it is almost open to the sky.",
+     "text": "The nest is well concealed in heather, brushwood or long grass, and may be at the end of a small tunnel which leads to the middle of a thick growth of briars; sometimes it is in the burrow of a Sheld-Duck, or among broken lava in Iceland; and exceptionally it is almost open to the sky.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     13
+    ],
+    [
+     744,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "The lining consists of drab-coloured down; the eggs, usually laid in the latter part of May and seldom more than 10 in number, are drab-coloured with a greenish tinge: measurements 2-5 by 17 in.",
+     "text": "The lining consists of drab-coloured down; the eggs, usually laid in the latter part of May and seldom more than 10 in number, are drab-coloured with a greenish tinge: measurements 2·5 by 1·7 in.",
+     "differences": [
+      {
+       "text_layer": "2-5 by 17",
+       "scan": "2·5 by 1·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     16
+    ],
+    [
+     744,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "After the young are hatched the male may often he seen at no great distance from the female and brood, but if approached he soon departs; the mother, on the contrary, remains with the young, diving and doubling in the water with marvellous rapidity.",
+     "text": "After the young are hatched the male may often be seen at no great distance from the female and brood, but if approached he soon departs; the mother, on the contrary, remains with the young, diving and doubling in the water with marvellous rapidity.",
+     "differences": [
+      {
+       "text_layer": "often he seen",
+       "scan": "often be seen"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     21
+    ],
+    [
+     744,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "It feeds by day, chiefly on small fish, including trout and salmon-fry; its flesh is extremely unpalatable.",
+     "text": "It feeds by day, chiefly on small fish, including trout and salmon-fry; its flesh is extremely unpalatable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     33
+    ],
+    [
+     744,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "Length 24 in.; wing 9\"5 in.",
+     "text": "Length 24 in.; wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9\"5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     33
+    ],
+    [
+     744,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "Length 24 in.",
+     "text": "Length 24 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "24",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     33
+    ],
+    [
+     744,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "The female is smaller, with a very distinct black bar across the wing-patch, and has the head and neck of a reddish-brown: like the duck Goosander, which she somewhat resembles, though her back is browner, and her dimensions are much less, the length of her wing being only 9 in.",
+     "text": "The female is smaller, with a very distinct black bar across the wing-patch, and has the head and neck of a reddish-brown: like the duck Goosander, which she somewhat resembles, though her back is browner, and her dimensions are much less, the length of her wing being only 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     33
+    ],
+    [
+     744,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "wing 9\"5 in.",
+     "text": "wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9\"5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     37
+    ],
+    [
+     744,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "the length of her wing being only 9 in.",
+     "text": "the length of her wing being only 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "9",
+   "unit": "inches",
+   "qualifier": "only",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     20
+    ],
+    [
+     744,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "The Merganser swims very low; on land, according to the late Mr. A. C. Chapman, it sits nearly upright.",
+     "text": "The Merganser swims very low; on land, according to the late Mr. A. C. Chapman, it sits nearly upright.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 744,
+   "page": "474",
+   "lines": [
+    [
+     744,
+     24
+    ],
+    [
+     744,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 744,
+     "page": "474",
+     "text_layer": "The adult male has the bill and irides red; the head, with its long filamentous crest, and the upper neck, dark glossy-green; below this, a white collar, divided on the nape by a narrow black line running to the back, which is also black; near the point of the wing a conspicuous tuft of white feathers broadly edged with black; the long falcated inner scapulars black, and the outer ones chiefly white; wing-patch white, barred with black; rump, flanks, and tail-coverts vermiculated with grey; lower neck pale chestnut-brown, streaked with black: under parts white; legs and toes reddish-orange.",
+     "text": "The adult male has the bill and irides red; the head, with its long filamentous crest, and the upper neck, dark glossy-green; below this, a white collar, divided on the nape by a narrow black line running to the back, which is also black; near the point of the wing a conspicuous tuft of white feathers broadly edged with black; the long falcated inner scapulars black, and the outer ones chiefly white; wing-patch white, barred with black; rump, flanks, and tail-coverts vermiculated with grey; lower neck pale chestnut-brown, streaked with black; under parts white; legs and toes reddish-orange.",
+     "differences": [
+      {
+       "text_layer": "with black: under",
+       "scan": "with black; under"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n743/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "nest1",
+     "habitat2",
+     "habitat3",
+     "voice1",
+     "range2",
+     "nest2",
+     "nest3",
+     "nest4",
+     "food1",
+     "size1",
+     "number1",
+     "size2",
+     "number2",
+     "number3",
+     "habits1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "habitat1",
+  "range1",
+  "nest1",
+  "habitat2",
+  "habitat3",
+  "voice1",
+  "range2",
+  "nest2",
+  "nest3",
+  "nest4",
+  "food1",
+  "size1",
+  "number1",
+  "size2",
+  "number2",
+  "number3",
+  "habits1",
+  "look1"
+ ]
+}

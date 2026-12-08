@@ -1,0 +1,26 @@
+{
+ "bird": "Anthus pratensis",
+ "files": {
+  "sections/wikipedia/Meadow_pipit.html": {
+   "url": "https://en.wikipedia.org/wiki/Meadow_pipit",
+   "fetched": "2026-12-06T15:18:42Z",
+   "bytes": 188410,
+   "sha256": "fe61408c7f70558388e0c777104e62965368ce0e96bfbf4b502310fb854b0bde",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26956.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26956.json",
+   "fetched": "2026-12-05T05:48:31Z",
+   "bytes": 177268,
+   "sha256": "0f7b706787359231e67aef56536f9b2b30fb575bf73b9db99ff9a191e531c5c3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26956.html": {
+   "url": "https://www.wikidata.org/wiki/Q26956",
+   "fetched": "2026-12-06T15:18:52Z",
+   "bytes": 638585,
+   "sha256": "f8fc4858b7e6f717d0b86122a0c2f0c75a3fef700ba9b201a59e1249646803e1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

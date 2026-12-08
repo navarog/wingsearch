@@ -1,0 +1,886 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand has only one truly alpine bird, a bird that belongs to the high mountains: the rock wren.",
+   "key_sha256": "fcfcd2d94a1db398370e8b6725eb02cd35a394be68e7355bed0e56f34ff2a61c",
+   "note": "The grounds say \"it is New […]\" and that it is confined to alpine […]. \"Belongs to the high mountains\" is a plain gloss of that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it lives: 900–2,500 m",
+   "key_sha256": "4ae49cf9d58389f29679084847ba4b1100d875bd962677d678e5dbb0b3c946e6",
+   "note": "The grounds say \"confined to alpine […])\". The number, the unit and the span all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many alpine birds move lower down for the winter. Rock wrens do not: it seems they find shelter and food among fallen rocks, beneath the snow.",
+   "key_sha256": "244698b1c98c7c99f6ed09976ffe5c308d1cb0e7337f1b3575099b1f1af1d3ae",
+   "note": "The grounds say \"unlike many alpine […]\". The hedge \"seem\" is kept as \"it seems\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "High up, where the plants grow only a few inches tall, an 1873 book says it was constantly to be seen:",
+   "key_sha256": "c1ac872672d4f3e3b67eff7d70a5c0d33b0888dec5bb728ebd2adacd4a666d09",
+   "note": "The book's sentence begins \"There, where the vegetation is reduced to a height of only a few inches\", and the grounds do not show what \"There\" refers to. The line's \"High up\" is not said in that sentence; the 8000-foot Black Peak record is a separate sentence.",
+   "rests_on": [
+    "size3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, typically: about 9 cm",
+   "key_sha256": "7f0cd87340e245745b0bdc52f9530e56a2f792a293d3dfc06b97e0a8bbf0ed6b",
+   "note": "The grounds say \"Its body length […]\". Both \"typically\" and \"about\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male: about 16 g",
+   "key_sha256": "1371da301fd6de3abee0063e7f8e2f01a2cdea1bbbfe5dfae327d4a25c1a5875",
+   "note": "The grounds say \"Males weigh around […]\". The figure is said of the male, and \"around\" is kept as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, also about: 20 g",
+   "key_sha256": "81c1aeb1a7429d970090d9987c1815e634c3d477da31d75e5bccc0d1812bea67",
+   "note": "The grounds say \"Males weigh around […]\". The hedge \"around\" carries over to the females in the same clause, so \"also about\" is fair.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very small bird with long legs and rounded wings, and it has almost no tail.",
+   "key_sha256": "b32769e09a69f534463d56b206ffe80831267898a8a4cfef7902722804070628",
+   "note": "The grounds say \"a very small […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is greenish; his underside is pale and his flanks are yellow. The female tends to be browner, but how much the two differ changes from place to place.",
+   "key_sha256": "05ec915fc32fd6fb707a208812541269c1462f14e99b738284a2599ff722189d",
+   "note": "The grounds say \"Males are greenish […]\". The line keeps both the facts and the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "claw",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book remarks on its hind toe: the claw is even longer than the toe itself, and much more developed than in X. longipes, a bird that frequents trees. The book sees in this a build specially fitted to the bird’s peculiar habits.",
+   "key_sha256": "41a8289933068aebc99ca23d4a0eeeb0f19542168c5073c16dfa4ca4cdb52658",
+   "note": "Buller 1873 says the hind claw is \"considerably more developed than in the tree-frequenting X. longipes, even exceeding the toe in length—a modification of structure specially adapted to the peculiar habits of the bird\". \"Much more\" fairly renders \"considerably more\", and the source year matches.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "tailbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book adds that nearly two thirds of the tail lies hidden under the feathers that cover it.",
+   "key_sha256": "bd4ab286ba4e6bdae7afc9a532c1782cce8f11182978449a0f5cc5d29be3d55e",
+   "note": "Buller 1873 says of the tail \"nearly two thirds of it being concealed by the coverts\". The line keeps \"nearly\" and puts coverts as the feathers that cover it.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The places it likes best lie near the treeline: low scrub, slopes of loose stones (scree) and fallen rocks.",
+   "key_sha256": "9201a2fd0fd5132a59dd300794b7831a551bb16a803fda19d92c7fc51ec4b8a6",
+   "note": "\"Their preferred habitat […].\" Leaving out fellfield is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its mountain home is full of rocks to shelter among and thick with plants, and not many rodents can survive there.",
+   "key_sha256": "b525a70cfdfe9aaabbc4ea977b9c505626a47d97ebc3c9d27c6d73d2e1cd73ca",
+   "note": "\"a habitat where […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: a Dr. Hector found it on mountain-sides in the Otago Province, among stunted plants.",
+   "key_sha256": "3fcaa9b07ebb178d1ca9a8b798e956b036fd55077bbfa65a667b3026761e128d",
+   "note": "Buller 1873, p. 118: \"Dr. Hector found it frequenting the stunted vegetation growing on the mountain-sides in the Otago Province\". The source kind and year match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old remains suggest that it also lived in lowland forest once, before Polynesian settlers came.",
+   "key_sha256": "89adc2d1ef18ad87c6eb2ccf33f36d86877d6a340bc9d6305e6afc7666067307",
+   "note": "\"Subfossil remains suggest […]\". The hedge \"suggest\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is invertebrates, small animals without a backbone, which it takes on the ground. Now and then it eats seeds or berries, and even the nectar of flax flowers.",
+   "key_sha256": "03030e18608e2e212fb124f38caf8c34408e03f603e858fdad57134c9dbffcea",
+   "note": "\"mostly eat invertebrates […]\". The hedges \"mostly\" and \"sometimes\" are kept as \"most\" and \"now and then\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very much a bird of the ground: it feeds among fallen rocks, on open scree and in low scrub.",
+   "key_sha256": "f27d0b063414376e947030cd2507033b58e9125d2b73acf5cd7004444ab43515",
+   "note": "\"highly terrestrial, feeding […]\" is restated without additions.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 3 eggs",
+   "key_sha256": "00613536c7a59be1fa92cccdba131ae171c0964ac4d74250311e15a54c07ffdb",
+   "note": "\"Around three eggs […]\" gives about 3, and the hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: 3 weeks",
+   "key_sha256": "13a9903aff06151210349821091d5d467a581b9ad8ec526f8c47f948cb9b7611",
+   "note": "\"incubated for three weeks\" gives 3 weeks.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a chick takes to fledge: about 24 days",
+   "key_sha256": "57312dfd46778abe4bfc0c99331a390a5c4260c6b5e05bd57d6d1ad851d13db5",
+   "note": "\"Chicks take about […]\" gives about 24 days, and the hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "fed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding the chicks, at least: 4 weeks",
+   "key_sha256": "2984bafa99d849eb8c38c4120d13d69d1d15be7a1fa56d540d4ce84b2082f2b1",
+   "note": "\"are fed for […]\": the line keeps the figure, the unit and the hedge \"at least\", and the name fits.",
+   "rests_on": [
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair keeps its territory all year round. Together the two build a large nest that is closed in, with a tunnel for the way in.",
+   "key_sha256": "77e6a0a0c111b4c7ce0e94c90a96edf09e883548eb43818791ca725a309cce17",
+   "note": "\"Pairs maintain a […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lining is feathers, and often they come from birds of other species.",
+   "key_sha256": "a7192ff091abfd099c60eaf9d49f0dc56579eee2c274d815e562d0c90d3e1044",
+   "note": "\"lined with feathers […]\": the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid late in spring.",
+   "key_sha256": "961f66c861f5ac1b1e1112457ffe17abf6b2d8b003b955188d1e46636c93a7a7",
+   "note": "\"laid in late spring\" carries the line; leaving out the number of eggs and the incubation is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying is not its strength. It rarely goes farther than 30 m through the air, or higher than 2 m above the ground.",
+   "key_sha256": "c58614e90b3025404681b549a41299322b7650b3f645ee240b6b6ec34aaa5a64",
+   "note": "\"a poor flier […]\": both figures and the hedge \"rarely\" are kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its long legs it would rather run and hop; its rounded wings serve for short flights only.",
+   "key_sha256": "b6e9fbad7a101762a2440f9cf798dd3d10ea4b10a55c745d132df28125cf77b8",
+   "note": "\"prefers to hop […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As it hops and runs it bobs and flicks its wings, in a way that marks it out.",
+   "key_sha256": "c8f8128a53a7d1e30a99c85ce48a933abcc31bfbbe08689fd0ca18e7c1c399a2",
+   "note": "\"prefers to hop […]\": \"marks it out\" renders \"distinctive\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three high-pitched notes make up its call. Now and then a pair calls as a duet.",
+   "key_sha256": "a0bb5058aac0e9b4e3206b3b68b2551c64da8486fe0c30442b438a3aac5bae44",
+   "note": "\"Its call is […]\": \"now and then\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two provinces are filled whole, though the 1873 book speaks only of their mountains. The Southern Alps and the Black Peak, which the book names too, are not drawn.",
+   "key_sha256": "d4bc41c2ce9175f6955125d3848904385e9d7d64d802b9aa057a6787b063573d",
+   "note": "The 1873 book names the Southern Alps (during a survey of the Canterbury Province), \"mountain-sides in the Otago Province\" and the Black Peak. The map fills Canterbury and Otago whole and lists the Southern Alps and Black Peak as named but not drawn, as the line says.",
+   "rests_on": [
+    "range1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s South Island is the only place in the world where it lives.",
+   "key_sha256": "500f45f8d3d74d946c4274ed1dab8b50ee53c551b3c3adcdff3f6a2a8d5634b3",
+   "note": "\"endemic to the […]\" carries \"the only place in the world where it lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is found only high up in three mountain areas: the Tasman Mountains, in Northwest Nelson; Westland’s Victoria Range; and the Southern Alps.",
+   "key_sha256": "b0c8370348ea6095b3a51ff9722fc405d2311bf668d3b5f2a40af98cce6e6546",
+   "note": "\"Currently confined to […] carries \"today… only high up in three mountain areas\". Leaving out the South Island is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going down, because mammals brought in by people prey on it. Mice and stoats threaten it most: they eat the eggs and the young.",
+   "key_sha256": "6ecfe1269fabc41ee1a99493fe40e82bc0a2d4a6a23dfd0c39265197a21656ca",
+   "note": "\"Numbers are declining […]\" and \"The main threats […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A warming climate is a threat in the long run too: rats will then be able to move higher up the mountains.",
+   "key_sha256": "fcc5a5fdd7405141051b00d6980c02505dfe7c51dc670a43449c48aafde55ac4",
+   "note": "\"The long-term […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation/p3/s6"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "decline",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drop in numbers in the Murchison Mountains, in two decades: 44%",
+   "key_sha256": "5e398b21622e6ab29c2d02eb931c9c8aac2773f9e46e6fe83abdc3a4e7f4f7ac",
+   "note": "\"44% decline in […]\" in the Murchison Mountains: the figure matches, and two decades is 20 years.",
+   "rests_on": [
+    "wp:Conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trapping predators has helped the wrens: their daily survival improved, and so did the share of eggs that hatched and of young that fledged.",
+   "key_sha256": "7b340f02b6c1fa4819fa4e2ed0f8ae0d6ed0df3ec71bc8e1011a3324737377b8",
+   "note": "\"Predator trapping improved […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 2008 to 2010, 40 rock wrens were moved to Secretary Island in Fiordland, where there are no rodents. A survey in 2010 found 12 birds without bands there, a sign that the wrens were breeding.",
+   "key_sha256": "39e9505eda590856057951b2c95f8ac07b3c09eb98b6fb21383561ce4dbcc34f",
+   "note": "\"In 2008–2010 […]\" and \"In 2010 a […]\" carry the line.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1930s Guthrie-Smith took 791 feathers out of a single nest. Most were weka feathers; some came from kea, kererū, kiwi and kākāpō.",
+   "key_sha256": "19c3c303ac4eeaa67a613187ff6b6a56b95af494d467d4e47c7aee6474b3c96a",
+   "note": "\"Guthrie-Smith recovered […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rock wrens gather feathers so eagerly that people who wanted to know whether kākāpō lived nearby have searched rock wren nests for the feathers of those endangered parrots.",
+   "key_sha256": "9df4cb0002aa45d765f8d463c93d12c9f78fea104f87c79f26d7be3bf5dbbe32",
+   "note": "\"Such assiduous collectors […]\" carries the line in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Herbert Guthrie-Smith, who wrote in the 1930s, was glad to think that the rock wren would probably survive. Even weasels and rats, he thought, would hardly find enough prey in such lonely heights; with its cover and its food unchanged, the bird could be counted relatively safe.",
+   "key_sha256": "16034983984951155a119ae924a6e7ca07724e0ec54a0728e91f2b049a01124b",
+   "note": "\"I am glad […]\", \"weasels and rats… hardly likely to […]\" and \"With cover and […]… relatively safe\" carry the paraphrase. \"Probably\" keeps the hedge of \"likely\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It did not come true.",
+   "key_sha256": "9697c80de07a21384f7740251660cc6373525aa0fb7f0e721f897bcee54097ae",
+   "note": "\"This was not […]\", said of Guthrie-Smith's hope, is what \"It did not come true\" says.",
+   "rests_on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For 2022, a vote made the rock wren New Zealand’s Bird of the Year.",
+   "key_sha256": "b0720057f432757e0b140f4b0449f58e957ae7405660fdfe98704eaec3642488",
+   "note": "The grounds say \"The rock wren […]\"; the line says the same in other words.",
+   "rests_on": [
+    "wp:Conservation/p5/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has several Māori names. Pīwauwau means “little complaining bird”. Tuke means “twitch”, after the way it bobs. Mātuitui is a third.",
+   "key_sha256": "066d53ec89fb2fec69486a14e9d424b9868a5d00ef21568de7d6630991e82595",
+   "note": "\"Its Māori names […])\" carries all three names and both glosses. \"Several\" does not overstate \"include\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Away from New Zealand it sometimes goes by the name rockwren, which tells it apart from North America’s rock wren, an unrelated bird.",
+   "key_sha256": "88afb96bbc7d12b3a1bf116559979aa56a7bbaffa88b90875aea36768284200e",
+   "note": "\"Outside New Zealand […]\" matches the line, and the line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it the Rock-Wren. Its writer got his first specimens from Dr. Haast, who had discovered the bird in the Southern Alps. He described it as a new species and named it Xenicus haasti,",
+   "key_sha256": "fc616ae175eaa99a2c004f60ffaeccde9b4de09b7f22f936a4060cf06b0cba46",
+   "note": "Buller's 1873 History heads the bird \"(ROCK-WREN.)\", says the first specimens came from Dr. Haast, \"who discovered it in the Southern Alps\", and that he \"described the species as new, and named it Xenicus haasti\". The line ends on a comma, as if cut short, but what it says is carried.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the New Zealand wrens, a family called Acanthisittidae. Only two of them survive: the rock wren and the rifleman.",
+   "key_sha256": "e10a2eec62e34c59a351fcd79a6695290a4a287e9507abe974e71c4111b27896",
+   "note": "\"small New Zealand […])\" and \"The rock wren […]\" carry both the family and the \"only two\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its closest relatives were the stout-legged wrens and, after them, the bushwren. All of them are extinct.",
+   "key_sha256": "9af1c7e3349a855f374d7f960067e17618d099483be26c113778ef8cf89e66f5",
+   "note": "\"closest relatives were […]\": both groups are called extinct, so \"All of them are extinct\" is carried.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “New Zealand rock wren”, the revision of 15 November 2026: no sentence, caption or box gives one. Wikidata, item Q135589, as it stood on 14 November 2026: no wingspan. Buller, 1873, pp. 117–118: the folded wing only (“wing, from flexure, 2·1”).",
+   "key_sha256": "31e72a0ffc4f63352c5d6d638e2bdebfb4f2e35732752478c8eecd9d6b84783e",
+   "note": "No sentence, caption, box row or list item of the article gives a wingspan. The Wikidata statements have no P2050. Buller gives only \"wing, from flexure, 2·1\"."
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy it is. The female is the heavier of the two.",
+   "key_sha256": "ea758a2aaa62ee23613cc588036574e48c10cdf970d16dc6d662a2bdd67006ac",
+   "note": "\"Males weigh around […]\": the female figure is the larger, so the female is the heavier.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1873 book. “Berries” and “seeds” are Wikipedia’s words; the bird takes those only sometimes.",
+   "key_sha256": "e26020e24d51967cffeee8581d11870d1db1126df00387df0d8be477d6ac07b4",
+   "note": "Buller 1873 has \"minute insects and their larvæ\", and the beetle picture is marked a stand-in for that word. Wikipedia has \"will sometimes take […]\", which carries \"only sometimes\".",
+   "rests_on": [
+    "size3",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Southern Alps”, and the map does not draw it: a range of mountains, not a land; no area of the map’s set has that name.",
+   "key_sha256": "fc5f6f7b9dbeec139ea0d574faa77f8be9ccb6fe0ba618266141d3d7024ed40f",
+   "note": "Buller says Haast found it \"in the Southern Alps\". That is a range of mountains, so under the rules no map area can be filled from it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Black Peak”, and the map does not draw it: a mountain peak; no area of the map’s set has that name.",
+   "key_sha256": "8eb9f70efc133b01d29e7a30130f8e288a7dc4c82464c5c25aedb17f1f2b6e82",
+   "note": "The book says Buchanan \"met with it on the Black Peak, at an elevation of 8000 feet\". That is a single mountain peak, and the map's set has no area of that name.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows the two provinces it names, Canterbury and Otago. The Tasman Mountains, the Victoria Range and the Southern Alps, named in the second line below, are not drawn.",
+   "key_sha256": "3e06b5a10402feeefb5239df3e3d235eda10e3fc59b40b725b448b582222d7b6",
+   "note": "The map lists \"Lives: Canterbury, Otago\" from Buller 1873, which names \"the Canterbury Province\" and \"the Otago Province\". The page line naming the Tasman Mountains, Victoria Range and Southern Alps is mountain ranges, which the map does not draw.",
+   "rests_on": [
+    "range1",
+    "size2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canterbury” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Canterbury Province”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea15e30329d5d8f5f7f54d1f10e03c199b79b1cca7e6bfdd7619818e7e7666fe",
+   "note": "Haast \"discovered it in the Southern Alps, during a topographical survey of the Canterbury Province\", so the book has the bird found within Canterbury. It means only the alpine part of the province, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Otago” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the Otago Province”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b7d865b7aeb4b0cb97fc6c98bc2c3de9983dd6c5d4be190dbaf0644bd2e815e",
+   "note": "Hector \"found it frequenting the stunted vegetation growing on the mountain-sides in the Otago Province\": the book says the bird is found there. It means only the mountain-sides, which is no fault under the rule.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4c17af0c3cfd80169fd28ba327c4e797e562eb1f02def4dcc3cf342f2c87c047",
+   "note": "The sentence calls kākāpō \"those endangered parrots\". That is another bird, so it states no Red List status of the rock wren.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it seen",
+   "key_sha256": "1c3cda7fad4296a572afc98831b9f6eb6a5e1aa7a1117fca6bf26ce46d30ad60",
+   "note": "Buller 1873 says Buchanan \"met with it on the Black Peak, at an elevation of 8000 feet\", which carries \"has it seen\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird of the high mountains",
+   "key_sha256": "ae5f9af0134fe58757dfa54cdbb36ef9a05d25a34bf01d13c84be6155c4ce989",
+   "note": "The article says it is \"confined to alpine […])\" and is \"New Zealand's […]\". This carries the title.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "size2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "size3",
+    "size2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "f6cca2f46661ba3cb94c0175a5ee9352bfa0668050aaae10b5ddf72adc3aa095",
+   "note": "The quoted measurement \"Total length 3·75 inches\" is from Buller's 1873 History of the Birds of New Zealand, p. 117.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "83ae8409e3eda366bbbacab65ecae43dbf580a998a8c1baf825dbf60d2f8d771",
+   "note": "The part under the title gives length, weight and plumage (\"Total length\", \"Males weigh around […]\", \"Males are greenish\", \"almost tailless\"). Those are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "habits2",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "01d900d8060ab5bc6dc739a27545aad5229e8c4cb779ddea64833ccc3f3d4347",
+   "note": "The source says the eggs are \"incubated for three weeks\". Incubation is sitting on the eggs.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\" under the label, so the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6130ca885c2d044de51a1825bd7da6fcd7b6de2d331f68784b1da2a30c60721d",
+   "note": "The lines under the title cover how it flies, hops and runs (\"poor flier\", \"prefers to hop […]\", \"bobbing and wing flicks\") and its call (\"three high-pitched notes\", \"pairs sometimes duet\"). That is behaviour and voice, and the title claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where the plants grow only a few inches tall, an 1873 book says, it was constantly to be seen:",
+   "key_sha256": "549dcf876b2e0529916d467e5711dead500feeb9e091c74cb8c9fd365a8704d8",
+   "note": "The 1873 Buller book says \"where the vegetation is reduced to a height of only a few inches, it was constantly to be seen\". The line says the same in plainer words and names the right kind of source and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A bird of the high mountains",
+   "key_sha256": "d226f18ab05373fd7c328e054290af0828365e34748a280f1d3a2a9bc51c01cf",
+   "note": "The Wikipedia sentence says the bird is \"confined to alpine […])\" and is \"New Zealand's […]\". So \"a bird of the high mountains\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "size2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "size3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Xenicus gilviventris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1873 book calls it the Rock-Wren. Its writer got his first specimens from Dr. Haast, who had discovered the bird in the Southern Alps. He described it as a new species and named it Xenicus haasti.",
+   "key_sha256": "92a661e9ed23f59e2397a233476794ddaccbd02d3f844044c5f49ee3129284c9",
+   "note": "Every part of the line is in the 1873 Buller text: the heading '(ROCK-WREN.)', 'My first specimens of this bird were received from Dr. Haast, F.R.S., who discovered it in the Southern Alps', and 'I described the species as new, and named it Xenicus haasti'. The source is correctly named as a book of 1873.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "name1"
+   ]
+  }
+ ]
+}

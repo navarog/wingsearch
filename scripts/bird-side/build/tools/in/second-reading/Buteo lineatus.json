@@ -1,0 +1,118 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "B. linea'tus. (Lat. lineatus, striped.) Red-shouldered Buzzard. Winter Hawk. “Chicken Hawk.” “Hen Hawk.”"
+  },
+  "f-1": {
+   "same": true,
+   "words": "B. l. e'legans. (Lat. elegans, choice.) Western Red-shouldered Buzzard. Red-bellied or Red-breasted Hawk."
+  },
+  "open-1": {
+   "same": true,
+   "words": "The adult of this handsome Hawk is unmistakable"
+  },
+  "look-1": {
+   "same": true,
+   "note": "Signs in print: male then female, spaced colon. 'chrome yellow' is two words without hyphen in print; 'fulvous' is italic.",
+   "words": "Adult ♂ ♀: Feet and cere chrome yellow; anterior tarsal scales tinged with greenish. General plumage of a rich fulvous cast."
+  },
+  "look-2": {
+   "same": true,
+   "words": "lesser wing-coverts rich orange-brown or chestnut, forming a conspicuous area on bend of wing."
+  },
+  "extm-1": {
+   "same": true,
+   "words": "Length of ♂ 18.00–20.00; extent about 40.00"
+  },
+  "extf-1": {
+   "same": true,
+   "words": "♀ 20.00–22.00; extent about 45.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Eastern N. Am., one of the commonest Hawks of the U. S., especially in winter, when it has retired from the extreme of its range in the adjoining British Provinces and along our northern border; S. into Mexico; breeds throughout range, from March to May, according to latitude"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 2–6, oftenest 3, next oftenest 4, next 2, rarely 5, most rarely 6"
+  },
+  "frange-1": {
+   "same": true,
+   "words": "Rocky Mts. to Pacific, British Columbia to N. Mexico; best developed in coast region"
+  },
+  "rt-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "B. borealis.",
+     "picture_has": "B. borea′lis.",
+     "class": "other"
+    }
+   ],
+   "note": "The bold heading name in the print carries a slanted stress mark after 'borea' (borea′lis); the words leave the stress mark out entirely. Everything else (the italic 'borealis' in the parenthesis, figures 466, 467, 468, the small-capital names and the curly quotation marks around Hen Hawk.) agrees.",
+   "words": "B. borealis. (Lat. borealis, northern. Figs. 466, 467, 468.) Red-tailed Buzzard. “Hen Hawk.”",
+   "then": "corrected: the heading's stress mark is now set (“B. borea'lis.”), as the print has it and as every heading of this book is set here, and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print sets the stress mark in borea'lis as a slanted stroke after 'borea' (words have straight ', allowed). Names are in small capitals in the print. Print has curly double quotation marks around HEN HAWK, with a thin printer's space after the opening mark; the words have curly marks too. All figures 466, 467, 468 read clearly.",
+    "words": "B. borea'lis. (Lat. borealis, northern. Figs. 466, 467, 468.) Red-tailed Buzzard. “Hen Hawk.”"
+   }
+  },
+  "food-1": {
+   "same": true,
+   "words": "food, general habits, and nidification similar to those of B. borealis"
+  },
+  "rt_quarry-1": {
+   "same": true,
+   "note": "The comma after 'crustaceans' is faint in the picture but reads as a comma.",
+   "words": "The quarry of the great Red-tail is humble, chiefly such small mammals as mice, moles, shrews, gophers, squirrels, or rabbits, much less often birds of any kind, or poultry; also many reptiles and batrachians, crustaceans, and a great variety of insects."
+  },
+  "rt_good-1": {
+   "same": true,
+   "words": "The bird is thus highly beneficial to the agriculturist, like other species of its genus."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Length of ♂ 18.00–20.00"
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "The decimal point in 'tarsus 2.75' is very faint in the picture (looks like '2 75'); the figures themselves agree.",
+   "words": "Length of ♂ 18.00–20.00; extent about 40.00; wing 11.50–13.50; tail 7.50–9.00; tarsus 2.75–3.25; ♀ 20.00–22.00"
+  },
+  "varies-1": {
+   "same": true,
+   "words": "There is much variation in size; Florida and Gulf specimens are very small."
+  },
+  "heavy-1": {
+   "same": true,
+   "words": "Nearly as long as borealis, but not nearly so heavy"
+  },
+  "quills-1": {
+   "same": true,
+   "note": "Single line; words stand after '\"HEN HAWK.\"' as 'Adult', male sign, female sign, colon (print goes on 'Feet and cere chrome yellow; anterior'). The two signs are set close together and a thin space stands before the colon; spacing only, not counted. Marks clear.",
+   "words": "Adult ♂ ♀:"
+  },
+  "tailbars-1": {
+   "same": true,
+   "note": "Single line; words stand after '\"HEN HAWK.\"' as 'Adult', male sign, female sign, colon (print goes on 'Feet and cere chrome yellow; anterior'). The two signs are set close together and a thin space stands before the colon; spacing only, not counted. Marks clear.",
+   "words": "Adult ♂ ♀:"
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young: Very different; little or no fulvous or orange-brown; above, plain dark brown"
+  },
+  "quills-2": {
+   "same": true,
+   "note": "Words begin on line 1 after 'on bend of wing.' and end with 'white' as the first word of line 2 (print goes on ' ; primaries and secondaries ...'). Hyphen in 'tail-feathers' printed mid-line; comma after 'black' clear.",
+   "words": "Quills and tail-feathers black, beautifully marked with white"
+  },
+  "tailbars-2": {
+   "same": true,
+   "note": "Words begin at the end of line 1 after 'wing-coverts ;' with 'tail crossed' and end on line 2 at 'tip white.' (print goes on 'Young : Very different; ...'). Comma after 'bars' and full stop after 'white' clear.",
+   "words": "tail crossed with several narrow white bars, and tip white."
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "bird": "Geopelia striata",
+ "fills": [
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Siam",
+   "fact": "map1"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Peninsular Malaysia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Singapore",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesian islands of Sumatra and Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Southern Tenasserim, Malay Peninsula, Greater and Lesser Sunda Islands, Celebes, Amboina",
+   "why": "five places named one after the other; no area of the map’s set has the name of any of them",
+   "fact": "nd1"
+  },
+  {
+   "words": "Luzon",
+   "why": "an island; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

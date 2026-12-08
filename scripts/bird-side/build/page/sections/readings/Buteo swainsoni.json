@@ -1033,6 +1033,51 @@
     "wp:Range_and_migration/p1/s3",
     "wp:Range_and_migration/p2/s3"
    ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "The book says “Western N. Am.”: the west of North America. For those words the map fills Canada, the main part of the United States and Alaska, each whole, which is more land than the book means.",
+   "key_sha256": "90b67f2ce2ab0b46b7c36aa50d8a9e3719281ee60d7a642d21bc0e103eaa637b",
+   "note": "The book's words are \"Western N. Am.\" and the map lists \"Lives: Canada, United States (main part), Alaska\". The line rightly says that filling each whole covers more land than the book's \"western\" means.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The north of the map is filled from a book of 1903: Canada and the United States with Alaska, each whole, though the bird breeds in the west. Argentina, Uruguay and Brazil are filled for a sentence of Wikipedia’s; Brazil is filled whole, though that sentence names only its south.",
+   "key_sha256": "07e938e440e3833682f1b40ebf332fbb68b4780db5ccfe51bbbb14cd79e818ca",
+   "note": "The book is Coues 1903 and the map fills Canada, the United States (main part) and Alaska. \"Their breeding habitat […]\" carries \"breeds in the west\". \"Argentina, Uruguay, and […]\" carries the winter fills and the remark that only the south of Brazil is named.",
+   "rests_on": [
+    "range",
+    "wp:Range_and_migration/p2/s3",
+    "wp:Range_and_migration/p2/s3",
+    "wp:Range_and_migration/p2/s3",
+    "wp:lead/p2/s1",
+    "wp:Range_and_migration/p1/s3",
+    "wp:Range_and_migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Brazil”.",
+   "key_sha256": "a855140d0eb6e65daa65189c4c4b0837521a183880c5561186d44b4fc1508ade",
+   "note": "\"Swainson's hawks mostly […]\" says the bird winters in Brazil. The sentence names only the south of Brazil, which the page's note admits.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s3"
+   ]
   }
  ]
 }

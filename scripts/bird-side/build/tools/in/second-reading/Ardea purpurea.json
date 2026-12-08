@@ -1,0 +1,85 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals, THE PURPLE HERON. Second line in capitals and small capitals (ARDEA PURPUREA with an acute accent on the second U), then Linnaeus with the ligature ae; the accent and the ligature agree with the words.",
+   "words": "THE PURPLE HERON. Ardea purpúrea, Linnæus."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The print divides nesting-places at the line end (nesting- / places), so the hyphen of the words cannot be confirmed from this cut-out as the word's own; everything else agrees.",
+   "words": "Its nesting-places nearest to our shores are in Holland, where it is still by no"
+  },
+  "habitat2-2": {
+   "same": true,
+   "note": "considerable is divided at a line end (con- / siderable).",
+   "words": "means uncommon, though lately interfered with by drainage; but, while principally a visitor on passage to Belgium, it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Small specks after 'the' (before swampy) and after 'on' (before the northern); they are not marks of punctuation.",
+   "words": "In the Spanish Peninsula it nests freely, as it does also from Central Germany to the swampy parts of Southern Russia; migrating, as a rule, in the cold season from all the countries on the northern side of the Mediterranean."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "localities is divided at a line end (locali- / ties); 9,000 ft., with comma, full stop and comma as in the words.",
+   "words": "It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa, while in Abyssinia it has been obtained at an elevation of 9,000 ft., and it inhabits suitable localities down to Cape Colony and Madagascar."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Its breeding-places are usually difficult of access, being situated in flooded swamps, or in the midst of dense masses of reeds."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Mr. Philip Crowley describes the nests at the Naarden Meer, near Amsterdam, as placed about three feet above the water, and made by bending down twelve or fifteen reeds to form a platform, on which some smaller pieces were arranged crosswise, and this agrees with my experience in Spain."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Raised points in 2·2 and 1·5, as in the words; measurements is divided at a line end.",
+   "words": "The bluish-green eggs, usually 3 in number, are smaller than those of the Common Heron: measurements 2·2 by 1·5 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "In its habits the Purple Heron is shy, and crepuscular or even nocturnal in its time of feeding."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "From the thinness of the long snake-like neck, the birds are with difficulty distinguished when they are standing in a reed-margined lake, nearly up to the belly in water; for their bodies, in the shimmering sunlight, exactly resemble tussocks of rushes."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note is more guttural than that of its congener."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The food consists of small mammals, reptiles, fishes (especially eels) and aquatic insects."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 14·25, followed by a full stop.",
+   "words": "Length about 33 in. (bill 6 in.); wing 14·25."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "bill 6 in."
+  },
+  "length1-1": {
+   "same": true,
+   "words": "Length about 33 in."
+  },
+  "wing1-1": {
+   "same": true,
+   "note": "Raised point in 14·25.",
+   "words": "Length about 33 in. (bill 6 in.); wing 14·25"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The adult has the crown and long plumes glossy purplish-black; cheeks and sides of the neck fawn-colour, streaked with bluish-black; back and wing-coverts dark slate-grey; elongated filamentous dorsal feathers chestnut; tail grey; neck reddish-buff with a line of black down each side, terminating in a mass of chestnut, grey and black elongated feathers; under wing-coverts chestnut; breast rich maroon-red; thighs rufous; bill yellow; toes very long."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes are alike in plumage, but the male is the larger."
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words give it. Second line set in capitals and small capitals (large A with acute, the rest small capitals, acute on the E of CINEREA); Linnæus in upper and lower case with the ligature.",
+   "words": "THE COMMON HERON. Árdea cinérea, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "A small faint dot stands in the left margin directly before 57° at the start of the third line (looks like '.57°'); it is lighter than the full stops and looks like a speck, but it cannot be told for certain that it is not print. The last n of Southern is broken (looks like 'Southerr:').",
+   "words": "On the coast of Norway it ranges to 68° N. lat., though it does not reach beyond 57° in Sweden and Russia; while southward it is found, in suitable localities, over the greater part of Europe, and considerable numbers breed in colonies in the marshes of Northern and Central Italy, the valley of the Danube, and Southern Russia."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The h of 'the' before Mediterranean is worn (looks like 'tlie'); the nought of 60° is an old-style figure the height of a small o.",
+   "words": "To the Spanish Peninsula, the Azores, Madeira, the Canaries, the Mediterranean basin, Africa as far as Cape Colony, Ascension Island, the islands of the Indian Ocean, and Australia, the Heron is either a winter-visitor or a wanderer; but it breeds throughout Asia, from about 60° N. down to Ceylon."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In January, if the season is very mild in England, but as a rule in February, Herons resort to their breeding-places, and these are often occupied for years in succession; while, like the Rooks, in whose vicinity they often build, they usually nest in company."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "According to circumstances they avail themselves of high trees, precipitous sea-cliffs, crags covered with ivy and shrubs, bare hill-sides, the walls of ruins, the level ground, low bushes, or reeds and bull-rushes."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Both decimal points are raised points (2·5, 1·7). The dash in 3–4 is a short dash, longer than the hyphens on the page. 'bluish-' stands at a line end, so the print cannot show whether the hyphen belongs to the word.",
+   "words": "The nest is flat, rather broad, and formed of sticks, with a lining of small twigs, roots and dry grass; the 3–4 eggs are uniform bluish-green: measurements 2·5 by 1·7 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Incubation lasts 25–26 days (W. Evans); and a second clutch of eggs is sometimes laid while the first brood is still in the nest."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "A small black blot stands high up directly after the comma of 'August,' (looks like 'August,▪and'); it is squarish and looks like an ink mark, not a quotation mark, but it cannot be read for certain.",
+   "words": "Heronries are occupied from spring to August, and are occasionally visited in the winter, but except in the breeding-season the bird is often solitary and shy."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food consists of reptiles, molluscs, crustaceans, worms, insects, small mammals—such as water-rats and field-mice, and still more largely of eels, pike, flounders and other coarse fish, but trout and the young of water-fowl are not despised."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "frank, frank, kronk and kraak are in italics.",
+   "words": "The alarm-note is a loud frank, frank, which is especially startling to other birds, but at the nest it is a prolonged kronk or kraak."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 17·25.",
+   "words": "Length 36 in.; wing 17·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 36 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 17·25.",
+   "words": "wing 17·25 in."
+  }
+ }
+}

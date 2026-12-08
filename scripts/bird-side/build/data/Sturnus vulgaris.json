@@ -1,0 +1,743 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sturnus vulgaris",
+ "common": "Common Starling",
+ "card": {
+  "id": 92,
+  "common": "Common Starling",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 38,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Large flocks of starlings move in unison - the flock is called a murmuration.",
+  "power": "Discard up to 5 [wild] from your supply. For each, tuck 1 [card] from the deck behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 413,
+   "page": "227",
+   "lines": [
+    [
+     413,
+     2
+    ],
+    [
+     413,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "227",
+     "text_layer": "THE STARLING. Sturnus vulgaris, Linnaeus.",
+     "text": "THE STARLING. Stúrnus vulgáris, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Sturnus vulgaris, Linnaeus",
+       "scan": "Stúrnus vulgáris, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Starling”, Stúrnus vulgáris, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n412/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 413,
+   "page": "227",
+   "lines": [
+    [
+     413,
+     4
+    ],
+    [
+     413,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "227",
+     "text_layer": "The Starling or Stare, now generally distributed throughout the United Kingdom, has materially increased during the last forty years both as regards numbers and range, in Wales, the west and north of England, and Ireland.",
+     "text": "The Starling or Stare, now generally distributed throughout the United Kingdom, has materially increased during the last forty years both as regards numbers and range, in Wales, the west and north of England, and Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n412/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 413,
+   "page": "227",
+   "lines": [
+    [
+     413,
+     12
+    ],
+    [
+     413,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "227",
+     "text_layer": "Large flocks arrive on our east coasts in autumn, at which season there is also a marked migration westward, and localities in the interior of this country which have been frequented during the summer are then almost deserted, while great numbers seek winter quarters in the south and west of Ireland.",
+     "text": "Large flocks arrive on our east coasts in autumn, at which season there is also a marked migration westward, and localities in the interior of this country which have been frequented during the summer are then almost deserted, while great numbers seek winter quarters in the south and west of Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n412/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n412/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     3
+    ],
+    [
+     414,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "In Norway the species occurs as high as Tromso, but eastward we find its northern extension gradually diminishing, until in the Urals and across Siberia it does not exceed 57\" N. lat.",
+     "text": "In Norway the species occurs as high as Tromsö, but eastward we find its northern extension gradually diminishing, until in the Urals and across Siberia it does not exceed 57° N. lat.",
+     "differences": [
+      {
+       "text_layer": "Tromso",
+       "scan": "Tromsö"
+      },
+      {
+       "text_layer": "57\"",
+       "scan": "57°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     6
+    ],
+    [
+     414,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "Throughout Europe our Starling is, with few exceptions, generally distributed, and breeds as far south as the central provinces of Italy; but throughout the greater part of the Mediterranean basin it is a visitor — often in vast numbers — during the cold season, when it reaches the Canaries.",
+     "text": "Throughout Europe our Starling is, with few exceptions, generally distributed, and breeds as far south as the central provinces of Italy; but throughout the greater part of the Mediterranean basin it is a visitor—often in vast numbers—during the cold season, when it reaches the Canaries.",
+     "differences": [
+      {
+       "text_layer": "visitor — often in vast numbers — during",
+       "scan": "visitor—often in vast numbers—during"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     15
+    ],
+    [
+     414,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "The nest is usually built in some hole in a tree, cliff, bank, or wall; also (as many persons know to their cost) in chimneys, waterpipes, and under eaves; more often than generally known it is open to the sky in a fir or other tree; while in places where suitable timber is wanting, holes in peat-stacks and even in the turf itself, heaps of stones for mending roads, rabbit-burrows &c., are selected.",
+     "text": "The nest is usually built in some hole in a tree, cliff, bank, or wall; also (as many persons know to their cost) in chimneys, water-pipes, and under eaves; more often than generally known it is open to the sky in a fir or other tree; while in places where suitable timber is wanting, holes in peat-stacks and even in the turf itself, heaps of stones for mending roads, rabbit-burrows &c., are selected.",
+     "differences": [
+      {
+       "text_layer": "waterpipes",
+       "scan": "water-pipes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     21
+    ],
+    [
+     414,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "A large untidy mass of dry grass or straw, sometimes with a little moss, wool and a few feathers for lining, forms a receptacle for the 4-7 pale blue eggs, which measure about V2 by \"85 in.",
+     "text": "A large untidy mass of dry grass or straw, sometimes with a little moss, wool and a few feathers for lining, forms a receptacle for the 4–7 pale blue eggs, which measure about 1·2 by ·85 in.",
+     "differences": [
+      {
+       "text_layer": "V2 by \"85",
+       "scan": "1·2 by ·85"
+      },
+      {
+       "text_layer": "4-7",
+       "scan": "4–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     23
+    ],
+    [
+     414,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "When successively removed, as many as forty eggs have been obtained from the same nest in the season.",
+     "text": "When successively removed, as many as forty eggs have been obtained from the same nest in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     25
+    ],
+    [
+     414,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "The Starling feeds principally upon worms, slugs, small molluscs, insects and their larvK; it also eats voles, the young and eggs of other birds, cultivated fruit and wild berries.",
+     "text": "The Starling feeds principally upon worms, slugs, small molluscs, insects and their larvæ; it also eats voles, the young and eggs of other birds, cultivated fruit and wild berries.",
+     "differences": [
+      {
+       "text_layer": "larvK",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     28
+    ],
+    [
+     414,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "Its song, imitative powers, habit of congregating in large flocks at roosting time, and aerial evolutions have been described at length elsewhere.",
+     "text": "Its song, imitative powers, habit of congregating in large flocks at roosting time, and aerial evolutions have been described at length elsewhere.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     31
+    ],
+    [
+     414,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "In summer, the adult male has almost the whole plumage glossy black, with rich metallic purple and green reflections; the feathers of the upper parts being tipped with triangular buff-coloured spots; quills and tail-feathers dark brown, with bufiish margins; bill lemon-yellow; legs and feet reddish-brown.",
+     "text": "In summer, the adult male has almost the whole plumage glossy black, with rich metallic purple and green reflections; the feathers of the upper parts being tipped with triangular buff-coloured spots; quills and tail-feathers dark brown, with buffish margins; bill lemon-yellow; legs and feet reddish-brown.",
+     "differences": [
+      {
+       "text_layer": "bufiish",
+       "scan": "buffish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     37
+    ],
+    [
+     414,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "Length 8\"6 in.; wing 5*2 in.",
+     "text": "Length 8·6 in.; wing 5·2 in.",
+     "differences": [
+      {
+       "text_layer": "8\"6",
+       "scan": "8·6"
+      },
+      {
+       "text_layer": "5*2",
+       "scan": "5·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     38
+    ],
+    [
+     414,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "wing 5*2 in.",
+     "text": "wing 5·2 in.",
+     "differences": [
+      {
+       "text_layer": "5*2",
+       "scan": "5·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "5·2",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 414,
+   "page": "228",
+   "lines": [
+    [
+     414,
+     37
+    ],
+    [
+     414,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "228",
+     "text_layer": "Length 8\"6 in.",
+     "text": "Length 8·6 in.",
+     "differences": [
+      {
+       "text_layer": "8\"6",
+       "scan": "8·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n413/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habits1",
+     "range4",
+     "range5",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food1",
+     "voice1",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 413,
+   "parts": [
+    [
+     "In Scotland also,",
+     "Hebrides {Cf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 413,
+   "parts": [
+    [
+     "In the Faeroes,",
+     "resident, the"
+    ],
+    {
+     "leaf": 414,
+     "p": "birds have, as a rule, large and particularly broad beaks.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 414,
+   "parts": [
+    [
+     "In the Spanish",
+     "closely-allied species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habits1",
+  "range4",
+  "range5",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food1",
+  "voice1",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

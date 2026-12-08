@@ -1,0 +1,101 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "r-1": {
+   "same": true,
+   "words": "TURDIDÆ—TURDINÆ: BLUEBIRDS."
+  },
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Wilson's Bluebird.",
+     "picture_has": "WILSON’S BLUEBIRD.",
+     "class": "quotes"
+    }
+   ],
+   "note": "Only difference is straight vs typographic (curly) apostrophe. The stress mark in 'si′alis' is a prime-like accent in print; words use a straight apostrophe there. Greek 'σιαλίς' agrees (acute on the second iota; final sigma). All other letters, figures and punctuation agree.",
+   "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Read at 250% and the Greek word at 600%. Print: \"S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) EASTERN BLUEBIRD. WILSON’S / BLUEBIRD. BLUE ROBIN.\" Acute on the second iota, no breathing; words write it as U+03AF (iota with tonos), which is the same letter as the acute. Curly apostrophe in WILSON’S.",
+    "words": "S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) Eastern Bluebird. Wilson’s Bluebird. Blue Robin."
+   },
+   "words": "S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) Eastern Bluebird. Wilson's Bluebird. Blue Robin."
+  },
+  "f-1": {
+   "same": true,
+   "note": "stress mark in print is a prime-like accent (azu′rea); words use a straight apostrophe in the same place",
+   "words": "S. s. azu'rea."
+  },
+  "f-2": {
+   "same": true,
+   "words": "Azure Bluebird."
+  },
+  "spring-1": {
+   "same": true,
+   "words": "Migratory, but breeds throughout its range, wintering in the Middle States and beyond, whence it comes as one of the early harbingers of spring, or during mild winter weather, bringing its bit of blue sky with cheery, voluble song."
+  },
+  "genus-1": {
+   "same": true,
+   "words": "They are strictly arboricole; frequent the skirts of woods, coppices, waysides, and weedy fields; nest in holes, and lay whole-colored eggs; readily become semi-domesticated; feed upon insects and berries; and have a melodious warbling song."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Sign in print is the male sign followed by a comma. 'black-ish' is divided at a line end in print.",
+   "words": "♂, in full plumage: Rich azure-blue; ends of wing-quills blackish; throat, breast, and sides of body chestnut; belly and crissum white or bluish-white."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 6.50–7.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "'extent' is divided 'ex-' / 'tent'; the line carrying 'ex-' is only half shown at the top edge of the picture but is readable",
+   "words": "extent 12.00–13.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Eastern U. S. and Canada; abundant and familiar, almost domestic; W. often to the Rocky Mts."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest in natural or artificial hollows of trees, posts, or bird-boxes, loosely constructed of the most miscellaneous materials"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 4–6, pale bluish, occasionally whitish, unmarked"
+  },
+  "frange-1": {
+   "same": true,
+   "words": "S. Arizona and southward."
+  },
+  "cap122-1": {
+   "same": true,
+   "words": "Fig. 122. — Bluebird, nat. size. (Ad"
+  },
+  "cap122-2": {
+   "same": true,
+   "note": "print really has a short hyphen-like mark after C ('E. C-)'), as in words",
+   "words": "nat. del. E. C-)"
+  },
+  "blue-1": {
+   "same": true,
+   "words": "Blue is the principal color of this beautiful genus, which contains 3 species and several subspecies."
+  },
+  "america-1": {
+   "same": true,
+   "note": "the word 'representatives' is divided at the line end in the print ('repre-' / 'sentatives'); the words have it in one piece",
+   "words": "Bluebirds are peculiar to America, and appear to have no exact representatives in the other hemisphere."
+  },
+  "broods-1": {
+   "same": true,
+   "words": "two or three broods in one season."
+  },
+  "young-1": {
+   "same": true,
+   "note": "the word 'shaft-lines' is divided at the line end in the print ('shaft-' / 'lines'); the words have it with the hyphen, so the print alone does not show whether the hyphen belongs to the word",
+   "words": "Young, newly fledged: Brown, becoming blue on wings and tail; back sharply marked with whitish shaft-lines."
+  }
+ }
+}

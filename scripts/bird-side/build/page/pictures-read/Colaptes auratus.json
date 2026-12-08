@@ -1,0 +1,25 @@
+{
+ "bird": "Colaptes auratus",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf79",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird clinging upright to a broken tree stump, seen from the side, with its long pointed bill raised. It has a dark stripe on its cheek, a dark crescent on its upper breast, round dark spots on its underside and dark bars on its back and wing.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a woodpecker clinging upright to the splintered top of a broken stump, seen from its right side, the long pointed bill tilted up to the upper right. The dark cheek stripe running back from the bill, the dark crescent across the upper breast, the round dark spots on breast and belly and the dark bars on back and wing are all there, and nothing is said that is not in the picture. It leaves out that the bird faces right, that its stiff tail is pressed against the stump as a prop while the feet grip the top of the wood, that the throat is pale, and that the stump is drawn only in light outline and runs off the lower edge with no ground or background.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-2-leaf79",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 599, in the middle of the page. The caption says “From Brehm”. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 599, beside the running head 'PICIDAE - PICINAE: WOODPECKERS', and the small caption under the figure reads 'Fig. 413. - Golden-winged Woodpecker, ... nat. size. (From Brehm.)', so the page number and the caption words hold. The figure is the only one on the page and lies across its middle, though more exactly it stands at the right-hand edge, set into the text, and reaches from just above the middle well into the lower part. I searched all four quarters and read no name, initials or monogram; the short wavy and V-shaped strokes at the foot of the stump, across the join of quarters 3 and 4, continue the bark lines and could not be read as letters. Coues as author, the year 1903 and 'vol. 2' cannot be seen on these pictures and were not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

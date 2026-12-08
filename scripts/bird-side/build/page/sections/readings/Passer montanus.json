@@ -958,6 +958,21 @@
    "rests_on": [
     "wp:Conservation_status/p2/s1"
    ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”.",
+   "key_sha256": "19b9f63479bbcf5a8887d156c986c1aa39ac1ed8b75e88c3d3b1413e38c32a49",
+   "note": "“seeds”, “caterpillars” and “insects” all appear in the quoted sentence of Saunders, An Illustrated Manual of British Birds, 1899, so “an 1899 book’s” is right. The picture under “insects” is a flying beetle judged a “stand-in”, which the note states plainly.",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
   }
  ]
 }

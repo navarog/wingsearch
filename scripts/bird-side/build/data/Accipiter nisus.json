@@ -1,0 +1,718 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Accipiter nisus",
+ "common": "Eurasian Sparrowhawk",
+ "card": {
+  "id": 116,
+  "common": "Eurasian Sparrowhawk",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 65,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Sparrowhawk populations declined with the introduction of agricultural insecticides.",
+  "power": "For each [rodent] in this bird's cost, you may pay 1 [card] from your hand instead. If you do, tuck the paid [card] behind this card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 413,
+   "page": "402",
+   "lines": [
+    [
+     413,
+     31
+    ],
+    [
+     413,
+     31
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "402",
+     "text_layer": "1247. Accipiter nisus. The Sparrow-Hawk.",
+     "text": "1247. Accipiter nisus. The Sparrow-Hawk.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Accipiter nisus, “The Sparrow-Hawk”: the card's bird",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     25
+    ],
+    [
+     414,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "Sexes very different in size. Length of female about 15; tail 7; wing 9*5; tarsus 2*4; mid toe without claw 1*6; bill from gape •85: in the male, length about 13; tail 6*5; wing 8; tarsus 2*1.",
+     "text": "Sexes very different in size. Length of female about 15; tail 7; wing 9·5; tarsus 2·4; mid toe without claw 1·6; bill from gape ·85: in the male, length about 13; tail 6·5; wing 8; tarsus 2·1.",
+     "differences": [
+      {
+       "text_layer": "9*5",
+       "scan": "9·5"
+      },
+      {
+       "text_layer": "2*4",
+       "scan": "2·4"
+      },
+      {
+       "text_layer": "1*6",
+       "scan": "1·6"
+      },
+      {
+       "text_layer": "•85",
+       "scan": "·85"
+      },
+      {
+       "text_layer": "6*5",
+       "scan": "6·5"
+      },
+      {
+       "text_layer": "2*1",
+       "scan": "2·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     28
+    ],
+    [
+     414,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "Throughout Europe and Northern Asia; a winter visitant to the Peninsula of India, China, and Northern Africa.",
+     "text": "Throughout Europe and Northern Asia; a winter visitant to the Peninsula of India, China, and Northern Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     30
+    ],
+    [
+     414,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "It is found in the Indian Peninsula in jungly and well wooded hilly tracts, not in dense forest nor in very open country; it is rare in Burma, and has not been hitherto obtained in Ceylon.",
+     "text": "It is found in the Indian Peninsula in jungly and well wooded hilly tracts, not in dense forest nor in very open country; it is rare in Burma, and has not been hitherto obtained in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     32
+    ],
+    [
+     414,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "It is resident and breeds on the Himalayas; the Himalayan race, which is rather large (wing in females 10 to 10*5) and very dark-coloured above, in females especially, having been distinguished by Hume as melanoschistus.",
+     "text": "It is resident and breeds on the Himalayas; the Himalayan race, which is rather large (wing in females 10 to 10·5) and very dark-coloured above, in females especially, having been distinguished by Hume as melanoschistus.",
+     "differences": [
+      {
+       "text_layer": "10*5",
+       "scan": "10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     38
+    ],
+    [
+     414,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "The Sparrow-Hawk is everywhere known for its swiftness and courage; it keeps principally to woodland tracts and glides amongst trees and bushes with marvellous ease.",
+     "text": "The Sparrow-Hawk is everywhere known for its swiftness and courage; it keeps principally to woodland tracts and glides amongst trees and bushes with marvellous ease.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     40
+    ],
+    [
+     414,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "It feeds -ehiefly on birds and captures them up to the size of a pigeon.",
+     "text": "It feeds chiefly on birds and captures them up to the size of a pigeon.",
+     "differences": [
+      {
+       "text_layer": "-ehiefly",
+       "scan": "chiefly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     41
+    ],
+    [
+     414,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "It is easily trained, and the female has been taught to take partridges and sand-grouse, hut is generally used for smaller prey.",
+     "text": "It is easily trained, and the female has been taught to take partridges and sand-grouse, but is generally used for smaller prey.",
+     "differences": [
+      {
+       "text_layer": "hut is",
+       "scan": "but is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     43
+    ],
+    [
+     414,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "It breeds in the Himalayas in May and June, builds a rough nest of sticks on a tree, or takes possession of a deserted crowds nest, and lays usually 4 eggs, but sometimes as many as 6 or 7.",
+     "text": "It breeds in the Himalayas in May and June, builds a rough nest of sticks on a tree, or takes possession of a deserted crow’s nest, and lays usually 4 eggs, but sometimes as many as 6 or 7.",
+     "differences": [
+      {
+       "text_layer": "crowds nest",
+       "scan": "crow’s nest"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 413,
+   "page": "402",
+   "lines": [
+    [
+     413,
+     44
+    ],
+    [
+     413,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "402",
+     "text_layer": "The European Sparrow-Hawk, Jerdon; Basha J, Bashin * <3, EL; Wamapa dega, Tel.",
+     "text": "The European Sparrow-Hawk, Jerdon; Basha ♀, Bashin* ♂, H.; Warnapa dega, Tel.",
+     "differences": [
+      {
+       "text_layer": "Basha J, Bashin * <3, EL;",
+       "scan": "Basha ♀, Bashin* ♂, H.;"
+      },
+      {
+       "text_layer": "Wamapa",
+       "scan": "Warnapa"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "soft",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     23
+    ],
+    [
+     414,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "Bill bluish grey; cere, legs, and toes yellow, claws black; irides yellow in young birds, orange in old.",
+     "text": "Bill bluish grey; cere, legs, and toes yellow, claws black; irides yellow in young birds, orange in old.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 414,
+   "page": "403",
+   "lines": [
+    [
+     414,
+     46
+    ],
+    [
+     414,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "403",
+     "text_layer": "These are bluish white, oval, much spotted and blotched with rufous-brown, especially towards the broader end, and measure about 1-7 by 1*3.",
+     "text": "These are bluish white, oval, much spotted and blotched with rufous-brown, especially towards the broader end, and measure about 1·7 by 1·3.",
+     "differences": [
+      {
+       "text_layer": "1-7 by 1*3",
+       "scan": "1·7 by 1·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names_note",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 413,
+   "page": "402",
+   "lines": [
+    [
+     413,
+     46
+    ],
+    [
+     413,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 413,
+     "page": "402",
+     "text_layer": "* As noticed by Blyth, J. A. S. B. xix, p 331, Basha is a masculine noun and, it may be added, Bashin is feminine. It is not probable that native falconers tnistake the sex of Hawks, as they evidently know those of Falcons.",
+     "text": "* As noticed by Blyth, J. A. S. B. xix, p 331, Basha is a masculine noun and, it may be added, Bashin is feminine. It is not probable that native falconers mistake the sex of Hawks, as they evidently know those of Falcons.",
+     "differences": [
+      {
+       "text_layer": "tnistake",
+       "scan": "mistake"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n413/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "habitat1",
+     "size3",
+     "habitat2",
+     "food1",
+     "food2",
+     "nest1",
+     "names",
+     "soft",
+     "eggs",
+     "names_note"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 413,
+   "parts": [
+    [
+     "Accipiter nisus, Blyth,",
+     "p. 51; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 413,
+   "parts": [
+    "Ibis, 1871, p. 243; Hume , Rough Notes , p. 124; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 413,
+   "parts": [
+    "B. M. i, p. 132; Hume, S. F. iv, p. 280; xi, p. 7; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 413,
+   "parts": [
+    [
+     "S. F. vi, p.",
+     "Bom, p. 24."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 413,
+   "parts": [
+    "Rough Notes, p. 128; Blanf."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 413,
+   "parts": [
+    "S. F. v, p. 482; Hume, S. F, vii, p. 333; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "habitat1",
+  "size3",
+  "habitat2",
+  "food1",
+  "food2",
+  "nest1",
+  "names",
+  "soft",
+  "eggs",
+  "names_note"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Fulica americana",
+ "files": {
+  "sections/wikipedia/American_coot.html": {
+   "url": "https://en.wikipedia.org/wiki/American_coot",
+   "fetched": "2026-12-06T16:58:58Z",
+   "bytes": 335139,
+   "sha256": "7a232097fcbe1e5a957c7b8cdd5b1c9ca5a5297a672b573ec3e3130371d49897",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q470016.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q470016.json",
+   "fetched": "2026-12-05T02:35:07Z",
+   "bytes": 157558,
+   "sha256": "b7d8dd6d675fcaf7cfbb5760cf278e0c0ec9e449f7c168456118a297f2009c88",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q470016.html": {
+   "url": "https://www.wikidata.org/wiki/Q470016",
+   "fetched": "2026-12-06T16:59:24Z",
+   "bytes": 576087,
+   "sha256": "08b7181047fb1824f0243701f53a069d2c1c58c2a2dc9d22305803f54a62645d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

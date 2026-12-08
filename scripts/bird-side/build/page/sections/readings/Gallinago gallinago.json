@@ -1,0 +1,833 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male flies high in circles, then drops in shallow dives. As he dives his tail feathers vibrate and make a sound called “drumming”.",
+   "key_sha256": "f9c86ee5ab3a7f5e10106c33d9ad8a2984c31138440689f9c1d14de00aab8dde",
+   "note": "Matches \"flying high in […]\". The line leaves out the name \"winnowing\", which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some have compared the sound to a goat or a sheep that bleats.",
+   "key_sha256": "62f4823a599ba5b126eed351423b93542e13e8882fa082da6e363c1b3d62eb4e",
+   "note": "\"Compared by others […]\" carries \"Some have compared the sound to a goat or a sheep that bleats\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Philip Manson-Bahr is given the credit for solving the puzzle of this sound: two tail feathers are held out at 90 degrees across the line of flight, and in a dive these feathers make the sound.",
+   "key_sha256": "90856a2515fe78fb8c48ae13586dec299896afcda380de942d2c8833bf52f072",
+   "note": "\"Credited with unravelling […]\" and \"When diving these […]\" all carry the line.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2",
+    "wp:Behaviour/p3/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has both sexes making the sound, on the wing and especially towards evening. To the book it appeared to come chiefly from the wings, with the spread tail feathers helping slightly.",
+   "key_sha256": "2ff80441d7d6b7730d2f9cf00fc21487b2595a3753c77a869baecd342821a59f",
+   "note": "Saunders' Illustrated Manual of British Birds, 1899, is the right kind of source and year. It says \"both sexes\", \"while on the wing and especially towards evening\", and \"appears to be chiefly due to the action of the wings, slightly assisted by the expanded tail-feathers\"; the hedge \"appears\" is kept.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 25–27 cm",
+   "key_sha256": "4c920df69a358bb05d062ee14385dc65bb28714182dbe6b8e16070f534ded241",
+   "note": "\"Adults are 25 […] ... in length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 44–47 cm",
+   "key_sha256": "21025f1e3a3ca05a1ac8af329156174615bda002eda72ff3e6e16c2532f9ce54",
+   "note": "\"a 44–47 cm ... wingspan\" is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 80–140 g",
+   "key_sha256": "5a6ad8df79cf5b5c099f6ecf974c3af5b3bcda09b1afd19a568d5c68e67ccc51",
+   "note": "\"a weight of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 5.5–7 cm",
+   "key_sha256": "5ae60b657ad5070c3ec9635ebec0ba362a25152e37bfb914e634026a11702afd",
+   "note": "\"a very long […] ...) straight dark bill\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it migrates: up to 180 g",
+   "key_sha256": "ce7954b3e36238180ebf79860290ea5b5a104395e10208cf053a89a3d40d0af8",
+   "note": "\"(up to 180 g ... pre-migration)\": the hedge \"up to\" and the time before migration are both kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mottled brown above, with straw-yellow stripes, and pale underneath. A dark stripe runs through the eye, between two light ones. The legs are short and greenish-grey; the bill is dark, straight and very long.",
+   "key_sha256": "c63728ca889d4b0a7ccd3bcc8e13e009e50446fc7a98bf5f40e9ba0914043f85",
+   "note": "\"mottled brown with […]\" and \"short greenish-grey […] ... straight dark bill\" carry every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in bogs and marshes, in wet meadows and on tundra.",
+   "key_sha256": "7f2abcb6eabf405bfe0815e98e46bc8951f323a3bbecfba0eb35259988b0c675",
+   "note": "The grounds say 'breeds in marshes […]'. The line gives the same four habitats in another order.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it was comparatively plentiful in the marshes of Suffolk, Norfolk and Lincolnshire, and went up to a considerable height in Scotland and Ireland.",
+   "key_sha256": "b146c1be5542cdde9de854ac71c8f55223b61ae36a0075763e351703be85d050",
+   "note": "Saunders 1899 says 'comparatively abundant in the marshes of Suffolk, Norfolk and Lincolnshire' and 'up to a considerable elevation in Scotland and Ireland'. 'Plentiful' and 'height' are plainer words for the same things, and the book and year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in soft mud: it probes, or it picks up what it sees.",
+   "key_sha256": "c6e4aef6616516ddf2c9a0544052443e98a5b0f967478ba6c7e523ab4d0c10a6",
+   "note": "The grounds say 'They forage in […]', which the line restates.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats insects and earthworms, with some plant matter too.",
+   "key_sha256": "cc2129148304e8fd28e62ecf37ff8f6065fdd68b49ec603bc3c052fdef6dff32",
+   "note": "The grounds say 'mainly eat insects […]'. 'Mostly' keeps the hedge of 'mainly'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names worms, insects and small molluscs as its food, and says a snipe often grows very thin when frost goes on for long.",
+   "key_sha256": "cc7898df4cb799959f8ea78fc111fcdb0422ada989b26ebf88d7d9ea31ff97eb",
+   "note": "Saunders 1899 says 'food consists of worms, insects and small molluscs' and 'often becomes very thin during a continuance of frost'. The line keeps the 'often' and the three foods.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4 eggs",
+   "key_sha256": "59c62fa3b24f2157f0b98edd9d413d775403d5f996d96f7ab6595ee934c6584e",
+   "note": "The grounds say 'laying four eggs', which matches the figure of 4 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18–21 days",
+   "key_sha256": "f926e238c3d5a3c23cad1690e24e6a9b5416545f23f0c91041fe22efc14ad0d6",
+   "note": "The grounds say 'incubated by the […]', which matches the figure and its span.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 10–20 days",
+   "key_sha256": "52d40faea18275d2623ef87168fc103da1881b98561772196a1abc24cc2dd53e",
+   "note": "The grounds say 'fledging in 10 […]', which matches the figure and its span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the ground, in a spot that is well hidden.",
+   "key_sha256": "8428635b8e6e31dcdd1acf224bd1fe50b4d5b85070163154d79d7993b8aa73cb",
+   "note": "The grounds say 'nest in a […]', which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: a slight nest is made in April, exceptionally in March, in a tuft of grass, heather or a bunch of rushes, or on the open moor.",
+   "key_sha256": "c6682723baa4d93637c8f8c5884859ffaa4e94743cdcadb085cb6bfd6a25915a",
+   "note": "Saunders 1899 says 'In April, though exceptionally in March, a slight nest in a tuft of grass, heather or bunch of rushes, or on the open moor, is prepared'. The line keeps the months, the hedge and the places.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are dark olive, with blotches and spots of rich brown; the female sits on them.",
+   "key_sha256": "cb5e74eda3c462aab55bf7b746df6fb9a66af6008e349e06d812c68b0825c847",
+   "note": "The ground says the eggs are 'of a dark […]'. The line leaves out the count and the days, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls them yellowish- or greenish-white with brown blotches, and very large for the size of the bird.",
+   "key_sha256": "c1ba466d9f6600af68a8d91bafd531ceb5f3f6f393b665fbefad4d507d1a3870",
+   "note": "Saunders 1899 says the eggs are 'very large for the size of the bird' and 'yellowish- or greenish-white, blotched somewhat obliquely with several shades of brown'. Source kind and year match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A snipe is usually shy. Well camouflaged, it hides close to the plants on the ground and flies up only when something comes very near.",
+   "key_sha256": "9157a171728546b79073624c4745f7f092f8b71b6de9fe79fca49fd7a4ae940a",
+   "note": "The line follows 'well camouflaged', 'usually shy', 'conceals itself close […]', and keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flushed, it gives a sharp call and flies off in zig-zags, to confuse a predator.",
+   "key_sha256": "73a9a46cd3ae658fee8446993f9ff3b6cc09e45ac5fd363453dae1854aa7cb7b",
+   "note": "The line follows 'When flushed, they […]'. Saying 'a predator' adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says a feeding snipe may sometimes be approached unawares, and will then try to escape notice by squatting.",
+   "key_sha256": "9090d67a3efc69796bc32a0da5263e8dfe71b6df0b2904cfa733c84bcea18ea4",
+   "note": "Saunders 1899: 'when feeding, however, the Snipe may be sometimes approached unawares, and will then try to escape notice by squatting'. The hedges 'may' and 'sometimes' are kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s words fill Europe whole, though it says northern and temperate Europe, down to Northern Italy. For its Siberia the map fills the part of Russia that lies in Asia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "f9d6cacfaef87d55b8c5577e7e9e34d732ad99e498c9d91878ec5cc2cf87ee6e",
+   "note": "The legend shows the book's 'throughout northern and temperate Europe' drawn as Europe and 'south of 70° N. in Siberia' drawn as Russia (in Asia). 'Named in the book, not drawn' lists Northern Italy, South Greenland and the other places, so the line describes the map correctly and says the book means only part of Europe.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern limit of its range runs from Iceland to northern Fennoscandia and on across Siberia. Eastward the range reaches Kamchatka and the Kuril Islands.",
+   "key_sha256": "22fda87f5a27289b5e60d8a0fae68527b19d2c98a8c04b520e713c29c5ece00e",
+   "note": "The grounds say the northern limit 'extends from […] ... northern Fennoscandia ... and Siberia' and 'In the east […] line only leaves places out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant. Europe’s birds winter in the south and west of Europe and in Africa, as far south as the Equator; Asia’s migrants move to the tropical south of Asia.",
+   "key_sha256": "9f7f3f240ddc523c3686477a058d2a5e44d75650310312c0f6c808ea0fa82acd",
+   "note": "The line follows 'It is migratory […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the southern edge of its European breeding range its numbers are falling, and in some areas it has died out locally, notably in parts of Germany and England.",
+   "key_sha256": "8c94c4df03aca85c2bebedbe062ca23a58b8413b21a3b280a89af8a9707ba543",
+   "note": "The line follows 'Populations on the […])'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main causes are the draining of fields and more intensive farming.",
+   "key_sha256": "f81713d4650965d0b171a72ab367ceca4cd94f2da8d6101798bb6a3f314ee6c2",
+   "note": "The ground says 'mainly due to […]'. 'The main causes' keeps the hedge 'mainly'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it still bred in England and Wales wherever drainage had not done away with the places that suit it.",
+   "key_sha256": "cec5e4b564eaa4a367780cbdb398e24ce982083200f2c23b75b049ff24ebab34",
+   "note": "The 1899 Saunders manual says it \"still breeds in England and Wales wherever drainage has not abolished the localities suited to its habits\"; the line follows this closely.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Philip Manson-Bahr showed how the sound is made before the British Ornithologists Union: he stuck two feathers of a snipe into a cork and swung it on a string round his head.",
+   "key_sha256": "4e7dc09fafc4a33d800a0f6514d14f66a4f221eafcdde38cc831a47aeac92586",
+   "note": "The grounds say he \"demonstrated this […]\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2",
+    "wp:Behaviour/p3/s3",
+    "wp:Behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents care for the young, and each takes charge of half of the brood.",
+   "key_sha256": "e4c86ced443d0f351452c71c741112c368dc530c75902ccede07f69f0bf97e7e",
+   "note": "The grounds say \"cared for by […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says many of the snipe that came to the British Islands in October and November were killed by striking the lanterns of lighthouses.",
+   "key_sha256": "3a3c15d99eb711f79998c6e08e97fae540a5213447bf52e0c5bcb6f4e4fe61d9",
+   "note": "The 1899 book speaks of those \"which annually visit us in October and November, when many are killed by striking against the lanterns of lighthouses\"; the line keeps \"many\".",
+   "rests_on": [
+    "visitors"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many languages call the snipe by a name that means “flying goat” or “heaven’s ram”, because of the bleating sound. In Finnish it is taivaanvuohi, “sky goat”, and in Scotland “heather-bleater”.",
+   "key_sha256": "3d2b1e7c305fb297d9d609ca749f95394a63f966a95840fce4c3f9525b8a5a45",
+   "note": "The grounds say \"in many languages […]'\", with \"heather-bleater\" in Scotland and Finnish \"taivaanvuohi, 'sky goat'\", all tied to the bleating comparison.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its old folk names are “heather bleat”, “horse gowk” and “mire snipe”; “snite” is a variant spelling.",
+   "key_sha256": "e1e7dca197d322a4568fb9df57d0476701a56ee0e698f27be65ccb1977dce20c",
+   "note": "The grounds say \"Old folk names […]'\".",
+   "rests_on": [
+    "wp:History/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758 under the name Scolopax gallinago.",
+   "key_sha256": "38d69f32c425140826682c72d13d978ec28ccff753454654f4888b5981535032",
+   "note": "The grounds say \"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wilson’s snipe of North America was once counted as the same species. One difference: the common snipe has seven pairs of tail feathers (an 1899 book says normally 14), Wilson’s snipe eight.",
+   "key_sha256": "c7e9f29983f4421a426ff2c57478d3c08e93a7dd1cd744c36e0f0dd51626623c",
+   "note": "The grounds say it was \"previously considered […] give \"seven pairs in […] 1899 book says \"The tail-feathers are normally 14 in number\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1899 book’s word.",
+   "key_sha256": "0f88ca372fb30037bf7295e02d948829afa2d9a0ed042562afb2a4cc5f435386",
+   "note": "The 1899 book's food list has \"worms, insects and small molluscs\", and the beetle picture is judged a stand-in for \"insects\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “is said to have occurred in South Greenland”, and the map does not draw it: the book only passes on that the bird is said to have occurred there, and it names only the south of that land.",
+   "key_sha256": "62553463f4d1f2b1e15fd301372fa26c65c32e800223c287a8135e68badd23cd",
+   "note": "The book says only that \"The Snipe is said to have occurred in South Greenland\", which is hearsay of an occurrence in the south of that land; the note's reasons for leaving it off the map match this.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the marshes of Northern Italy”, and the map does not draw it: a limit (“down to”): the book says how far south in Europe it breeds.",
+   "key_sha256": "fe88d78b573c3939ef25ac3a492853d514bb278b97a263b137e54b0ce011dc2a",
+   "note": "The book says the bird breeds \"throughout northern and temperate Europe down to the marshes of Northern Italy\". \"Down to\" is a southern limit of breeding in Europe, as the line says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Atlantic Islands, as well as on the African side of the Mediterranean basin”, and the map does not draw it: islands named only by their ocean, and a shore named only by its sea; no area of the map’s set has either name.",
+   "key_sha256": "f62ab826c9cba02b60f69d53e23ec1f696d2b465c77a90f93f19f0fdd53f95f1",
+   "note": "\"In the Atlantic Islands\" names islands only by their ocean, and \"on the African side of the Mediterranean basin\" names a shore only by its sea. Neither is the name of a single map area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it ascends the Nile valley to Abyssinia, and reaches Aden”, and the map does not draw it: a river valley followed up to a limit (“to Abyssinia”) and a place the bird reaches (“reaches Aden”): the ends of a journey, not lands the book fills.",
+   "key_sha256": "d2f5764982513bd45ddddde1bca45351c26f23359e25310c88bb05b6c321fb62",
+   "note": "\"Ascends the Nile valley to Abyssinia, and reaches Aden\" gives a river valley followed up to a limit, then a place reached. These are the ends of a journey, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it occurs in Senegambia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "6281bda7728a9797143884e5d7fd07a3c24e47f6ac039354ae72d811ec7c71f2",
+   "note": "The book says \"it occurs in Senegambia\". Senegambia is not the name of a single map area (it would cover two lands at once). The set's names are not among these grounds, so I take the line's claim about the set as given.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the lofty table-lands of Yarkand, crosses the great central ranges on migration, and is found in winter as far as the Moluccas”, and the map does not draw it: two limits (“down to”, “as far as”): the book says how far south it breeds and how far it goes in winter; between them it names ranges of mountains that the bird crosses.",
+   "key_sha256": "66890ebb150c8ca87a433f69ba7074ef30e9b31a776bfe6379fc546753cd9b57",
+   "note": "\"Breeds down to the lofty table-lands of Yarkand\" and \"found in winter as far as the Moluccas\" are two limits. \"Crosses the great central ranges on migration\" names mountain ranges the bird crosses, as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the three winter lands (Wikipedia’s), each filled whole: all Africa, though the second line below says only as far south as the Equator. Western Europe, where that line has birds wintering too, keeps the book’s “Breeds”.",
+   "key_sha256": "cf47c5d7fed1e10dc7fe881292ebecf713685a6cb0b49ad3ec20d0f08f45663f",
+   "note": "The map lists \"Winters: Southern Europe, Africa, Southern Asia\" (three lands) and \"Breeds: ... Europe\". Wikipedia's sentence says \"southern and western […])\", so Africa filled whole exceeds it and western Europe is left under Breeds, as the note says.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Iceland, the Færoes, and throughout northern and temperate Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "81afde2b02a2158150bf3cb14affd80dace5b9aee721b59cf2dc608de97e3d89",
+   "note": "The book says the bird is \"fairly abundant as a breeding-species in Iceland\", which names Iceland as a breeding land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Iceland, the Færoes, and throughout northern and temperate Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e6c5fe2c885823e55fcc93953fadc347078177a976b4e891ff2b03af02d1455",
+   "note": "\"Færoes\" is an older spelling of the Faroe Islands, named as a breeding land (\"as a breeding-species in ... the Færoes\").",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “in Iceland, the Færoes, and throughout northern and temperate Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be437e17124638377d43bb12d4d7bd650a592b10590a70b8f75d76f539dee0d6",
+   "note": "The book says the bird breeds \"throughout northern and temperate Europe\", which names Europe. It means only part of Europe, since the limit is \"down to the marshes of Northern Italy\"; under the rule a partial meaning is no fault, though the far south (e.g. Malta, southern Greece) lies beyond the book's words.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “south of 70° N. in Siberia, it breeds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebc80cf58e14dc70cb3790ef868cda69bbb27b1e00fe8f0e40c94320e117458e",
+   "note": "\"South of 70° N. in Siberia, it breeds\" names Siberia, a name for Asian Russia, as a breeding land. The book means only the part south of 70° N, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern and western Europe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "987e5f28ae195edb60bc07383c48e49eabf98a29b7959934bddf825ebf3f6f43",
+   "note": "The sentence says \"European birds wintering […]\", which names Southern Europe as a wintering place without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6a87971ce1e1ec4acb48ca5acd9b06b929c26f18f147000f8ce03e46f57460a5",
+   "note": "The sentence says the birds winter in \"Africa (south to […])\". That is only part of Africa, but under the stated rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Asia” is filled and listed under “Winters”, for these words of Wikipedia’s: “tropical southern Asia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "38aa20e2e66e0bbe02641607ff9284070abd936163ea3d92622b5d59afd3288a",
+   "note": "\"Asian migrants moving […]\" names part of Southern Asia as a wintering place, which the rule lets fill the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "09b3cf552bdf64c96bf65f89b668db5b9ecc491de527de4ff5a67ff5d26de9ae",
+   "note": "\"Overall, the species […]\" states no Red List category and no year, so it gives no other or newer Red List status.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The drumming dive",
+   "key_sha256": "62b01d3fc8c0caf6e4cb1ae1c167c1bcea171e33593aed728e6c7971af466535",
+   "note": "The grounds say the male flies high in circles […] takes \"shallow dives to […]\", and the part is about that sound. The 1899 book credits the wings more, but the title claims nothing against that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s2",
+    "wp:Behaviour/p3/s3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "45952b75ffed619c2277339154cc26df7f5ded4c40c3cb47e5b536bb62cb921b",
+   "note": "\"Adults are 25 […] ... in length\" matches the row name and the figure shown.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2cf4516db04f302c7c53e3e9a7c4f13d262e05c396ae4a632bfe770cb16457ac",
+   "note": "\"a 44–47 cm ... wingspan\" matches \"Its wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "974aee40a6f8b07e47777f395e8b6f1059be12fd4f650edb517e529b12685e09",
+   "note": "\"a weight of […]\" matches \"Its weight\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "08a71fdc6c6bfd55d391843116852086e67c95e1fdaaeefbb690eaec193cb498",
+   "note": "The grounds under the title give the length, wingspan, weight and bill length, and describe the plumage, eye stripes, legs and bill. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "c008f18773f83c7098186b1c7182c6f573bef5dbf189d6116a19189ed56061c0",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so it is a book of 1899, and it gives the eggs as \"usually 4 in number\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Gallinago gallinago",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label introduces what the game card prints, and the card's words are \"nest: ground\". It claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  }
+ ]
+}

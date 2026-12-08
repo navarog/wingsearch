@@ -1,0 +1,67 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with full stop; second line in small capitals with large initial T only, acutes on the A of TETRAO and the A of UROGALLUS clearly printed, comma before Linnaeus, ligature printed as one sort, closing full stop present.",
+   "words": "THE CAPERCAILLIE. Tetráo urogállus, Linnæus."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The print divides pine-/forests at a line end, so the cut-out alone cannot show whether the hyphen belongs to the word; the words give 'pine-forests'. Both long dashes present; 'Cock-of-the-wood' with small w.",
+   "words": "The Capercaillie—also known as the Wood-Grouse, and the male as the Cock-of-the-wood—was formerly an inhabitant of the pine-forests of the British Islands; but at some remote period it became extinct in England and Wales, while in Scotland and Ireland the same fate appears to have overtaken it in the second half of the last century."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "1837 clear; no comma after Stirlingshire in the print, as in the words.",
+   "words": "In 1837 its re-introduction from Sweden was successfully accomplished in Perthshire, and from that county, Forfarshire, and some other centres of distribution, it has now spread over the central districts as far as Loch Lomond, East Stirlingshire and Fife, while its further extension seems chiefly a question of time."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The hyphen in 'pine-forests' (mid-line) is short and faint but visible; kitchen-/middens is divided at a line end, the words give it with a hyphen; degree sign after 70 present.",
+   "words": "The Capercaillie inhabits the pine-forests of Scandinavia up to lat. 70°, and in Denmark its remains are found in the kitchen-middens of the prehistoric races who lived before the fir-woods had given way to the oak and the birch."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'Carpathians' is divided Carpa-/thians at a line end; one word.",
+   "words": "It is still abundant among the conifers of Russia, but is decreasing in those of Poland, Northern and Central Germany, the various branches of the Alps and Carpathians, the Balkans, the Pyrenees, and the Cantabrian range."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Double quotation marks are curly in the print as in the words; the comma stands inside the closing mark after spel; the three peller are in italics (not counted).",
+   "words": "Early in spring the male Capercaillie begins his love-song of peller, peller, peller, to attract the hens, at the same time erecting his tail and drooping his wings in a sort of ecstasy: a proceeding known as his “play” or “spel,” and which is repeated for a short time about Michaelmas."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Raised points in 2.2 and 1.5; short dash in 6-12.",
+   "words": "The nest is a hollow scraped in the ground under a tree or bush, the 6–12 eggs being pale reddish-yellow, with brown spots and blotches: measurements 2·2 by 1·5 in."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "No comma between 'worms' and '&c.' in the print, as in the words.",
+   "words": "The food of the adults consists of tender shoots of the Scotch fir (rarely of the spruce), with various berries in summer; the young eat insects, worms &c."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "Single quotation marks are curly in the print as in the words; chin-/feathers is divided at a line end, the words give it with a hyphen; gabur, coille, i.e., cabhar and gobur are in italics (not counted).",
+   "words": "The name Capercaillie is, I believe, derived from the Celtic gabur a goat—with allusion to the elongated chin-feathers of the male and his amorous behaviour in spring—and coille a wood: i.e., ‘goat of the wood’; but some authorities prefer cabhar an old man, or gobur a horse."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The adult male has a strong hooked bill; upper plumage chiefly dark slate-grey, nearly black on the tail; chest dark glossy-green; lower parts almost black; legs covered with hair-like brown feathers, short in summer, but overhanging the toes in winter."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised point in 14.5; no 'in.' after 14.5 in the print, as in the words.",
+   "words": "There is great variation in size: average length 35 in.; wing 14·5."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "average length 35 in."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Incubation lasts about a month, and the young are usually hatched early in June."
+  }
+ }
+}

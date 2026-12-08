@@ -203,7 +203,7 @@
     {
      "tiles": [
       {
-       "icon": "delapouite/plant-seed",
+       "icon": "delapouite/grain",
        "word": {
         "id": "eat1",
         "word": "food",
@@ -230,7 +230,7 @@
        }
       }
      ],
-     "tiles_note": "The words under the pictures are an 1899 book’s. A sprouting seed stands for “seeds”, a beetle for “insects”."
+     "tiles_note": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”."
     },
     {
      "line": {
@@ -498,6 +498,7 @@
     {
      "area": "PHL",
      "kind": "lives",
+     "rule": "named",
      "word": {
       "id": "mapw1",
       "wpw": "wp:Distribution_and_habitat/p2/s2",
@@ -507,6 +508,7 @@
     {
      "area": "US-MO",
      "kind": "lives",
+     "rule": "named",
      "word": {
       "id": "mapw2",
       "wpw": "wp:Description/p3/s3",

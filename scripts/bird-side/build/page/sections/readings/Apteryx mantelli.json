@@ -1,0 +1,918 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the size of its body, this kiwi lays some of the largest eggs there are.",
+   "key_sha256": "cecd81c1fcc16a92fdfb9b94cee9ccae5e64deb618317359ffefc88e94872d13",
+   "note": "The source says the eggs are \"among the […]\"; \"some of the largest … for the size of its body\" keeps that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg weighs: 430 g",
+   "key_sha256": "8434efdbde63a44fa856c7c840b7113acfb98459ec4c2c080e7bb3f2326155c1",
+   "note": "The source says eggs \"weigh 430 g\"; the number, unit and thing all match.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "femw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female weighs: 2.06–3.85 kg",
+   "key_sha256": "b39175764a5edcff4d6eed48327d18b0dce67544573d4ba9b9ad6c8fcd565d74",
+   "note": "The source says \"females weigh between […]\"; the span and unit match and the figure is given for the female.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "egglen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 12.5 cm",
+   "key_sha256": "d83b97c53242b9e72b52648a38a1a233670c3c3cac9d087771fc385234f92b1c",
+   "note": "The source says \"Eggs are 12.5 […] … in length and width\"; 12.5 cm is the length.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says that, until the fact was proved beyond all question, it seemed almost impossible that this bird had laid the very large eggs that were now and then brought in. Of one egg, obtained at Whangaroa, it gives the measure:",
+   "key_sha256": "73aec87aa5ddba1ac93ce90f3bd0dccda60037607787614de24c1c5443af211d",
+   "note": "Buller 1873 says \"till the fact was established beyond all question, it seemed almost impossible that the very large eggs occasionally brought in … were the produce of this bird\", and he gives the measurements of an egg \"obtained at Whangaroa\". The line leaves out \"by the natives\", which is no fault.",
+   "rests_on": [
+    "nest10",
+    "size16"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "malew",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 1.44–3.06 kg",
+   "key_sha256": "3bd7384ec0666192597975e19a681d68bc6b3de038d266fd1d2915da166d8040",
+   "note": "The source says \"The males weigh […]\"; this matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are visibly larger than males. An 1873 book says its own measurements show at once that the male is considerably smaller.",
+   "key_sha256": "412e8c1f2684187199263f69557a53793e74e6ab99a7dc90143e9d1c8b3a3ca7",
+   "note": "Wikipedia says \"the females are […]\", and Buller 1873 says \"As will be at once apparent from the above measurements, the male is considerably smaller than the female.\"",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "obs1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill’s length: 13–20.5 cm",
+   "key_sha256": "940c80824188d507beb71391ec1d576176cd86a71c9aac304775c230b75ff0cb",
+   "note": "The source says \"The long bill […] … in length\"; this matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This kiwi is large and brown, and its feathers are spiky and streaked. It cannot fly.",
+   "key_sha256": "53dead1898c34d11fdfac9aefda0580fc29e756322dfca90ae65066a4c4382a7",
+   "note": "The source says \"a large brown […]\" and calls it a \"flightless bird\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "wings",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says the wings are rudimentary and lie entirely hidden under the feathers of the body.",
+   "key_sha256": "9ddbf9816aa1bffbcb0327921a1358d1c1d4b3c19296f0ba29f8912c1fa66f7c",
+   "note": "Buller 1873 says \"The wings are rudimentary, and are entirely concealed by the plumage of the body\"; the line says the same.",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it appears, in general, to like native forest best: thick forest in the lowlands and near the coast. That is where the birds live most densely.",
+   "key_sha256": "cf1b3ec52b57a11ebbf5d2a841d8cec8f2db84d42f88256fecb906ad39570b26",
+   "note": "The line keeps the grounds' hedges: 'appear to generally […] ... native forest' and 'population densities are […]'. 'Today' stands for 'In modern day […]'.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After colonisation these forests were widely cut down and destroyed, so much less of the habitat it prefers is left.",
+   "key_sha256": "d81a0d9f0934952df7207d60d8dc1b62b64c5a57fb282822bbbb16f6004bb29c",
+   "note": "Matches 'widespread deforestation and […]' and 'availability and abundance […]'.",
+   "rests_on": [
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be found using other kinds of land too: sand dunes, scrub, shrubland, overgrown pasture, forests of exotic pine, forest that is growing back and remnants of forest.",
+   "key_sha256": "1ee37f5a4cc7d0b20446e30ef01181d360df7d8b9e9a79bcc1659556913e7b46",
+   "note": "The same list as 'exotic pine forests […]', in plainer words.",
+   "rests_on": [
+    "wp:Habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of its food that is invertebrates: 85–95%",
+   "key_sha256": "160e1733aa312542fcc35c89e10aff739f77e8d64ddf86bb542b002ff83bb48a",
+   "note": "'invertebrate species ... which make up […]': the number, span and thing match.",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is mainly invertebrates, such as spiders and worms. The rest is plant material.",
+   "key_sha256": "430c1999fefe19374d27207e34abc5d48b98e5954e00c1bf8412b599f93142de",
+   "note": "'primarily consists of […]' and 'plant material comprising […]'.",
+   "rests_on": [
+    "wp:Foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "worms",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls worms its chief food. The long, bendy bill is driven into soft ground, generally right up to its root. Once the worm is fairly out of the ground, the bird throws its head up with a jerk and swallows it whole.",
+   "key_sha256": "f713d20501fc9a6bf0b109eb5f10a5c26aec54f306cc69f6c8c639ce29d73abd",
+   "note": "Buller 1873 is the right kind of source and year. The line follows 'worms, which constitute its principal food', 'long, flexible bill is driven into the soft ground, generally home to the very root' and 'throws up its head with a jerk, and swallows it whole', and keeps the hedge 'generally'.",
+   "rests_on": [
+    "worms1",
+    "food13"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "senses",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With their sight reduced, kiwi such as this one must find prey by other senses, above all smell and “remote touch”. For that touch, an organ at the tip of the beak feels the vibrations that invertebrates living in the soil make underground.",
+   "key_sha256": "f6a935194ed1ac0e3b8f7dcdd75c49f9d517b79502788b8c0ff86025d8879fc4",
+   "note": "Follows 'reduction in their […] ... beaks' and 'sensitive to the vibrations ... soil dwelling invertebrates […]'.",
+   "rests_on": [
+    "wp:Foraging/p3/s1",
+    "wp:Foraging/p3/s2",
+    "wp:Foraging/p3/s3",
+    "wp:Foraging/p3/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "sniff",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: while it hunts for food it keeps up a sniffing sound through its nostrils, which sit at the very end of the upper half of the bill.",
+   "key_sha256": "338c0feb6674fd1d8ba0978f28cb5938a2f8cfd9042b0e6277b45a5fd1ea1512",
+   "note": "Buller 1873: 'While hunting for its food the bird makes a continual sniffing sound through the nostrils, which are placed at the extremity of the upper mandible'.",
+   "rests_on": [
+    "food8"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 5 eggs",
+   "key_sha256": "bf16bd3af03b0cc8df628f0167bf9cea2798544b8d465c4e924dae3c49f41e73",
+   "note": "'can lay up […]': the hedge 'up to' is kept and the figure is said of a clutch.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 74–84 days",
+   "key_sha256": "2dd582a4bb03b2e4e4dc412b3c5ddcb624f6376e37a7ce01f0987f1d0a43790a",
+   "note": "'the male ... solely provides incubation ... between 74 and […]'.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "clutch-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average clutch: 2 eggs",
+   "key_sha256": "065d9a16f7c02ab1ecb900c2c782c06e15f25833088411e5eddeac69800983da",
+   "note": "The source says two eggs \"is the average […]\".",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair spends about two months getting its nest ready inside its territory. The birds burrow, and they line the nest’s floor and walls with plant material, fern fronds for example.",
+   "key_sha256": "f4bba0a00f37be9211e6b51e7059097e8fe9c2477efba9f62e8a72612eb59923",
+   "note": "The source says the pair prepares the nest \"within their territory\" over \"around a 2 […]\", by \"burrowing and lining […]\".",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p2/s1",
+    "wp:Courtship_and_reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is typically under the ground, in a crack in rock, or in a hollow of a tree’s trunk or roots.",
+   "key_sha256": "6d66a1ba2b6a9110757f2e648958d72287b26ec03800e05ce93de5622bf3b4c2",
+   "note": "The source says nest sites are […]\", and the line keeps \"typically\".",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the male of a pair sits on the eggs. During that time the eggs are regularly turned.",
+   "key_sha256": "96d6996786e8c85936abb0601ded2f2405cf25bb6b240fcedcc086f1be13e2b7",
+   "note": "\"The male within […]\" carries \"only the male\". The source also says \"the eggs are […]\".",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s5",
+    "wp:Courtship_and_reproduction/p3/s7"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick hatches fully feathered and gets no further care from its parents. Generally it leaves the nest in its first ten days.",
+   "key_sha256": "26183fbb24e8a88fe1c94257e7257bbb718a73981dae4850dea3993ac1305d7c",
+   "note": "The source says chicks \"do not […]\".",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p5/s2",
+    "wp:Courtship_and_reproduction/p5/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is nocturnal: a bird that is active by night.",
+   "key_sha256": "f5b3c89d36778d484001b6ecc9fa3776ecc86e1100dddb97b6388fe7fc5b515f",
+   "note": "Wikidata gives \"diel cycle: nocturnal\" with a source, and the article calls the bird \"a nocturnal flightless bird\".",
+   "rests_on": [
+    "wd:P9566",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes the bird in an aviary: by day it stayed coiled up like a ball in a small dark chamber; at night it came out full of life and moved about without rest, tapping the walls with its long thin bill.",
+   "key_sha256": "82ca0fc0ea1e181c51f95694d20b8c2c2a28247ad68ef61c564ad8eac010a7d3",
+   "note": "Buller's 1873 book says \"retires into a small dark chamber, where it remains coiled up in the form of a ball\" and \"moves about the aviary unceasingly, tapping the walls with its long slender bill\". The line names the right kind of source and year.",
+   "rests_on": [
+    "day1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When provoked, an 1873 book says, it stands up straight, raises a foot to its breast and strikes downward with considerable force and speed: its sharp, powerful claws are its weapons of defence.",
+   "key_sha256": "c097a4ca224870aeeec2477162b2d46b006deb57f9a5e5e5c3f87dd7755d6697",
+   "note": "Buller's 1873 book says \"When provoked it erects the body, and, raising the foot to the breast, strikes downwards with considerable force and rapidity ... sharp and powerful claws as weapons of defence\".",
+   "rests_on": [
+    "defence1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most common distinctive sound is named the “whistle call”. A bird gives it alone, or two give it as a duet.",
+   "key_sha256": "862270d0fc95f8cde268748e4c92ab0399b81f00a4eb35b367758a0bcb6be0a2",
+   "note": "The source says the most common […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s calls are made of high-pitched notes, while a female’s notes are typically low. Observers have found that males call at a significantly higher rate than females.",
+   "key_sha256": "f322bb673b6401f09ee96421a8cd10b4118d78b03145d1961d693da74ee4ef19",
+   "note": "The source says males produce \"high-pitched ... multi-harmonic notes\" and \"females typically emit […]\". It also says \"males have been […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p3/s2",
+    "wp:Vocalisations/p3/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly, it has been found, a bird keeps one mate, and the pair stays together for a long time.",
+   "key_sha256": "ddeac4acaec49e8fde2807d253cb96afa4aeaa03a152be5f85c9f33466938126",
+   "note": "The ground says it 'has been found […]'. 'Mostly' keeps the hedge 'primarily'.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island is filled whole, though the 1873 book speaks there of a single locality in it. Wanganui, the Hokianga district and Whangaroa are named in the book too and are not drawn.",
+   "key_sha256": "33e44707d37974e04e18c528373c4fe5d9534a7d9210e33bfcd0531929eb5d2a",
+   "note": "The book speaks of birds 'all obtained from the same locality, which appears to be the last stronghold of the Apteryx in the North Island', and the map fills North Island whole. The line says so, and rightly lists Wanganui, Hokianga district and Whangaroa as named in the book but not drawn.",
+   "rests_on": [
+    "range3",
+    "habitat1",
+    "size16"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only in New Zealand. Its populations are cut off from one another and broken up; they are found on the North Island and on islands next to it.",
+   "key_sha256": "e0ea928aa16008068a47d5d665553766d7ca29d4cbe193e49990ad977399d85f",
+   "note": "Wikidata gives 'endemic to: New Zealand'. The article says 'Various isolated and […]'.",
+   "rests_on": [
+    "wd:P183",
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is most plentiful in Northland. It is thinly spread, too, between Tongariro and Taranaki, from Gisborne to the north of the Ruahine Range, in the Bay of Plenty and on the Coromandel Peninsula.",
+   "key_sha256": "c5374c919803d038c969ccf1534ed202e56078db72ec13aae0e33910734696f6",
+   "note": "This matches 'most abundant in […]'.",
+   "rests_on": [
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says they had been very plentiful in former years in the mountainous part of the Hokianga district, north of Auckland, but by all accounts were by then comparatively scarce there.",
+   "key_sha256": "3dd12e2dd5aa70eb69064f613065c211f90bbe602499a0debdb401396476978a",
+   "note": "Buller's 1873 book says 'In former years they were very abundant in the mountainous part of the Hokianga district, north of Auckland; but according to all accounts they are now comparatively scarce'. The kind of source and the year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Red List first assessed this kiwi as Endangered, in 2014; a later assessment, in 2017, made it Vulnerable.",
+   "key_sha256": "c7056d8f87e29f6a5986ba93d09a24337d320ac39f92ded5936cf1c43c24ef53",
+   "note": "This matches 'first assessed to […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Predators are the major threat to it: dogs, cats, stoats and ferrets, for example.",
+   "key_sha256": "f5971f82d653bf3a55c9d797e0422d37d35c498c7c9ef93ae7be717f10736aae",
+   "note": "This matches 'The major threat ... comes from predators […] ... and ferret'. 'For example' keeps 'such as'.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One predator alone can hit a population hard: a single dog once killed about 500 birds within six weeks.",
+   "key_sha256": "a591497ba3b9726b47d7428e6cc18f17bbb466a0d23d84989032ce7c8c69046a",
+   "note": "This matches 'a single dog […]'. 'About' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "chicks94",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks that died before breeding age without mammal pest control (1996 study): 94%",
+   "key_sha256": "1423f1c022881e704abea7d8ce9195c19821b166fcb823245c618424c9be8224",
+   "note": "This matches 'A study in […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "fall90",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Likely fall in numbers since 1900, at least: 90%",
+   "key_sha256": "8f0f60836c3e58d46ae5c9721807f9631fe8a753e1ee055d940aa4baa25e2365",
+   "note": "This matches 'The population has […]'. Both hedges, 'likely' and 'at least', are kept.",
+   "rests_on": [
+    "wp:Range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the species of kiwi, this one is the commonest. An estimate for 2015 put its numbers at around 26,600, down from an estimated 35,000 in 1996.",
+   "key_sha256": "550be50cb354fbf9ef3e30b39542976ece3f13ef59a5571eb4c47ea44499f0fc",
+   "note": "The grounds say \"the most common […]\" and give \"around 26,600 estimated […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s7"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where pests are actively managed, survival can be far higher: of 32 chicks radio-tagged before a poison operation of 2006 in Tongariro forest, 18 lived to be adults.",
+   "key_sha256": "6eef2822abe213c84dc3a37a268b830f8852a831c49fa85222964719fd51aa88",
+   "note": "The grounds give \"survival rates ... can be far higher\" under active pest management, and say that \"prior to\" the 2006 1080 operation in Tongariro forest 32 chicks were radio […]\". The line matches.",
+   "rests_on": [
+    "wp:Conservation/p2/s2",
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A newly hatched chick eats up what is left of its shell and of the egg’s contents, because they are highly nourishing.",
+   "key_sha256": "e70ceb9d317b2c664a018c5cda0748c5f649d79d52603e4f1e75fc79fc78d609",
+   "note": "The grounds say it \"consumes the […]\". The line matches.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p5/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male who leaves his nest to look for food often hides its entrance, using dirt, plant litter and plant material from round about.",
+   "key_sha256": "912769016d05b95e7c9a0dc6c1a0da56e93901c5a8c8e17e54079478c82bc9d9",
+   "note": "The grounds say males \"often conceal the […]\" when they leave to forage. The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2022, after 100 years without them, eleven of these kiwi were set free on Wellington’s south coast.",
+   "key_sha256": "312037ea24e66638438478af8f13a7b6c539b340cd379a0bf18a6adaa4bb7da2",
+   "note": "The grounds say that \"In 2022, eleven ... were released on […].\" The line matches.",
+   "rests_on": [
+    "wp:Conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Abraham Dee Bartlett, an English zoologist, formally described the bird in 1852 and coined the name Apteryx mantelli. The specimen he described it from had been collected by Walter Mantell’s son; “mantelli” honours the collector’s father.",
+   "key_sha256": "dcfd03fa3fb039268ccaac353ead3c64bd1d32f40d3bac38f564d4508369f8e8",
+   "note": "The grounds say the bird was described in 1852 […] Bartlett, from a specimen \"collected by the […]\". The epithet was chosen […]\". The line follows these words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account with two names, Apteryx mantelli and North-Island Kiwi, and gives the native names as Kiwi and Kiwi-parure.",
+   "key_sha256": "78910a4da88a233cf1b9a370fa168e1b35c5d0d39a89ae6cb434e4b82cbac3a2",
+   "note": "Buller 1873, p. 358, heads the account \"APTERYX MANTELLI. (NORTH-ISLAND KIWI.)\" and gives \"Native names.—Kiwi and Kiwi-parure.\" The book kind and year match.",
+   "rests_on": [
+    "H:s",
+    "names1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first the “brown kiwi” was thought to take in the tokoeka and the rowi as well. Genetic tests, in 1994 and in 2003, showed each of those two to be a separate species.",
+   "key_sha256": "b17a6941253c239b2aa6f9518d30d45104f6bb854adb6c051ffc13cec6b3d350",
+   "note": "The grounds say the brown kiwi was \"originally thought […] ... and the tokoeka\". The 1994 genetic testing made the tokoeka \"a separate, distinct taxon\", later \"its own species\", and the 2003 tests showed the rowi \"also a separate species\".",
+   "rests_on": [
+    "wp:Taxonomy_2/p2/s1",
+    "wp:Taxonomy_2/p2/s2",
+    "wp:Taxonomy_2/p2/s3",
+    "wp:Taxonomy_2/p2/s4"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book measured each bill along its ridge. Its male’s bill, 10.8 cm, is shorter than 13 cm, where the span of the bill’s length begins.",
+   "key_sha256": "ae4a6a5eb647c0b055e107394b1a5547612090cea2c341e0aaef811405ca2e6c",
+   "note": "The book gives the male's \"bill, along the ridge 4·25\" inches, which is about 10.8 cm, and the female's \"bill along the ridge 6\". The article's span is \"13–20.5 cm\", so 10.8 cm lies below its start.",
+   "rests_on": [
+    "lenm",
+    "lenf",
+    "wp:Description/p1/s4",
+    "billm",
+    "billf"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two eggs also make a full brood, one that can be sat on properly.",
+   "key_sha256": "0851fe4cee704ce0909067203af7672508c205754e8ba56c7ce4dd4faf2cfbeb",
+   "note": "The grounds say \"a complete brood […]\". This matches the note and the average clutch of 2 shown beside it.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s2",
+    "wp:Courtship_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “my residence in Wanganui”, and the map does not draw it: where the writer was living, not a place where the book puts the bird; the birds came from a locality that these words do not name.",
+   "key_sha256": "0221c98f3a17cfe419b45c605d35e72419c85067073e59fb2f077d8c9bf187dd",
+   "note": "The book's words are 'During my residence in Wanganui', which is where the writer lived. The birds were 'all obtained from the same locality', and that locality is not named in these words.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Hokianga district, north of Auckland”, and the map does not draw it: no area of the map’s set has the name Hokianga, and Auckland is named only to give a direction (“north of”).",
+   "key_sha256": "f3e9996aa0ab27cd7bcc733044bc40df7877b4ab92ca06a775b443fb4fbd12fa",
+   "note": "The book says they were 'very abundant in the mountainous part of the Hokianga district, north of Auckland'. Hokianga is not an area of the map's set; going by the map text, the set has 'North Island (New Zealand)'. Auckland is used only for direction ('north of').",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “obtained at Whangaroa”, and the map does not draw it: the place one egg came from; no area of the map’s set has that name.",
+   "key_sha256": "c011c87efc5f2b4827053a03ac219e195e87613f578783d45028d02ad24151ca",
+   "note": "The words are 'An egg of this species, obtained at Whangaroa', so this is the source of one egg. Whangaroa is not an area of the map's set.",
+   "rests_on": [
+    "size16"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873, and the whole North Island is coloured. The lines below speak of separate populations and name the places where the bird is found; the map does not show those places one by one, nor the islands nearby.",
+   "key_sha256": "f3692b651ca50c184336c9f8c8a4997866346b66a78a26ab682796516d0f842b",
+   "note": "The map text gives 'Lives: North Island (New Zealand)' from the 1873 book, and the picture covers only the North Island. The article speaks of 'isolated and framented populations' on the 'North Island and […]' and names places such as Northland and Coromandel.",
+   "rests_on": [
+    "range3",
+    "wd:P183",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the last stronghold of the Apteryx in the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a55d9d40d6dbfc4352a3da214e4099baaff28782db4736f6942ea5f02854efc5",
+   "note": "The book places the birds' locality, 'the last stronghold of the Apteryx in the North Island', and says birds were obtained there, so they are found there ('Lives'). The book means only one locality within the North Island, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s full length, 1873 book",
+   "key_sha256": "f53c1b1dcc6190bccb5b82b294deab7273fbba5880a550bdc2188340b472906f",
+   "note": "The book gives 'Female. Extreme length, following the curvature of the body, 27·5 inches', which is about 69.8 cm. 'Full length' and '1873 book' fit.",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The enormous egg",
+   "key_sha256": "d9f0bdd34228f897af9582af4cadb462839a58bfb44e070fa47ba9d5256cc36d",
+   "note": "The book speaks of 'The enormous size of the Kiwi's egg', and the article says the eggs 'are among the […]'. The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Courtship_and_reproduction/p3/s3",
+    "wp:Description/p1/s3",
+    "wp:Courtship_and_reproduction/p3/s3",
+    "lenf",
+    "nest10",
+    "size16",
+    "size16"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight",
+   "key_sha256": "d31680ad8986fd81447838e880e3ca620cc27ba65e4804d87b9742a34e9a7ff8",
+   "note": "The article says 'females weigh between […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s full length, 1873 book",
+   "key_sha256": "5d9e7b2331d469c9eff4513c04162a463d6b4da8736574834c3f743ad9afcbd5",
+   "note": "The book gives 'Male. Extreme length, following the curvature of the back 23 inches', which is about 58.4 cm. 'Full length' and '1873 book' fit.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s full length, 1873 book",
+   "key_sha256": "310ebc8339ac79e03d4e9b3ff6e609f64de17dbd30aa28214a2da18caa394abb",
+   "note": "The book gives 'Female. Extreme length, following the curvature of the body, 27·5 inches', which is about 69.8 cm.",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s bill, 1873 book",
+   "key_sha256": "af365679a8fedff553b8ac0e39f76e8558f352b00d891259a98992621e109900",
+   "note": "Buller 1873 gives for the male 'bill, along the ridge 4·25' inches, which is 10.8 cm, so the row name matches what stands under it.",
+   "rests_on": [
+    "billm"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s bill, 1873 book",
+   "key_sha256": "3c6b242a556284a95f2f95717e66bb4d63eb6ee64f2be639bbb98ff80e779edd",
+   "note": "Buller 1873 gives for the female 'bill along the ridge 6' inches, about 15.2 cm, so the row name matches.",
+   "rests_on": [
+    "billf"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ba0e8a6c5fd943f1272c946a78c66ae711bbc6e3d130a9a31efb6b6cfdb88f21",
+   "note": "Under the title stand weights, sexual dimorphism, lengths, bill measures, plumage ('large brown kiwi […]'), flightlessness and wings, all of which are size and look; the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "obs1",
+    "lenm",
+    "wp:Description/p1/s4",
+    "billm",
+    "billf",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most in one clutch",
+   "key_sha256": "0eb8ed50f4de28d87f6aef8081b4f15afa6845374da85ba1b99a48649f5ee19a",
+   "note": "'can lay up […]' supports a row named 'The most in one clutch' over 'up to 5 eggs'.",
+   "rests_on": [
+    "wp:Courtship_and_reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The card prints 'nest: wild', and the words only introduce what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Apteryx mantelli",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c90b6d972679eec71dae59b67fe407b1162c38487a3c2443701aafc0945cc3d7",
+   "note": "Under the title stand nocturnal activity, aviary and defence behaviour, the 'whistle call' and sex differences in calls, and monogamous pairing; all are behaviour or voice, so the title claims nothing beyond its grounds.",
+   "rests_on": [
+    "wd:P9566",
+    "wp:lead/p1/s1",
+    "day1",
+    "food1",
+    "defence1",
+    "wp:Vocalisations/p1/s2",
+    "wp:Vocalisations/p3/s2",
+    "wp:Vocalisations/p3/s4",
+    "wp:Courtship_and_reproduction/p1/s1"
+   ]
+  }
+ ]
+}

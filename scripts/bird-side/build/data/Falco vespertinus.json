@@ -1,0 +1,827 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco vespertinus",
+ "common": "Red-Footed Falcon",
+ "card": {
+  "id": 519,
+  "common": "Red-Footed Falcon",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 70,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Red-footed falcons prefer taking over magpies' nests to making their own.",
+  "power": "If another player has any [rodent] in their personal supply, gain 1 [rodent] from the general supply.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 577,
+   "page": "353",
+   "lines": [
+    [
+     577,
+     2
+    ],
+    [
+     577,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 577,
+     "page": "353",
+     "text_layer": "THE RED-FOOTED FALCON. Falco vespertinus, Linnaeus.",
+     "text": "THE RED-FOOTED FALCON. Falco vespertínus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Falco vespertinus, Linnaeus",
+       "scan": "Falco vespertínus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red-footed Falcon”, Falco vespertinus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n576/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 577,
+   "page": "353",
+   "lines": [
+    [
+     577,
+     4
+    ],
+    [
+     577,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 577,
+     "page": "353",
+     "text_layer": "This small species (sometimes misnamed the Orange-legged Hobby, though it is more nearly akin to the Kestrel) is merely a summer-visitor to Europe, in the eastern portions of which it has an extensive northerly range, though in the west its appearance is irregular.",
+     "text": "This small species (sometimes misnamed the Orange-legged Hobby, though it is more nearly akin to the Kestrel) is merely a summer-visitor to Europe, in the eastern portions of which it has an extensive northerly range, though in the west its appearance is irregular.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n576/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 577,
+   "page": "353",
+   "lines": [
+    [
+     577,
+     21
+    ],
+    [
+     578,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 577,
+     "page": "353",
+     "text_layer": "It has been E E",
+     "text": "It has been",
+     "differences": [
+      {
+       "text_layer": "It has been E E",
+       "scan": "It has been"
+      }
+     ]
+    },
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "found in the south of Sweden, and as far north as lat. 65° in Finland; but Dr. Menzbier thinks that it has only extended its migration to the northern provinces of Russia within the last fifty years.",
+     "text": "found in the south of Sweden, and as far north as lat. 65° in Finland; but Dr. Menzbier thinks that it has only extended its migration to the northern provinces of Russia within the last fifty years.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n576/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n576/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     10
+    ],
+    [
+     578,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "The Red-footed Falcon breeds in Siberia as far as Yeneseisk and even Lake Baikal; but eastward the representative is F. anmrensis (the adult male of which is white beneath the wing instead of grey), and this visits Lidia.",
+     "text": "The Red-footed Falcon breeds in Siberia as far as Yeneseisk and even Lake Baikal; but eastward the representative is F. amurensis (the adult male of which is white beneath the wing instead of grey), and this visits India.",
+     "differences": [
+      {
+       "text_layer": "anmrensis",
+       "scan": "amurensis"
+      },
+      {
+       "text_layer": "Lidia",
+       "scan": "India"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     13
+    ],
+    [
+     578,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "On migration our species is found in Asia Minor and South-eastern Europe; while in the Danubian provinces and Hungary it breeds in considerable numbers; but westward it is only a straggler, and in Spain it is rare, though it has visited the Canaries in spring.",
+     "text": "On migration our species is found in Asia Minor and South-eastern Europe; while in the Danubian provinces and Hungary it breeds in considerable numbers; but westward it is only a straggler, and in Spain it is rare, though it has visited the Canaries in spring.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     17
+    ],
+    [
+     578,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "In winter it is found in Africa down to Damara Land.",
+     "text": "In winter it is found in Africa down to Damara Land.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     19
+    ],
+    [
+     578,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "In May or June this species appropriates the old nest of a Crow, Magpie or Rook, in which it deposits 4-6 eggs, of a yellower red than those of the Kestrel and smaller in size: measurements i \"45 by I '15 in.",
+     "text": "In May or June this species appropriates the old nest of a Crow, Magpie or Rook, in which it deposits 4–6 eggs, of a yellower red than those of the Kestrel and smaller in size: measurements 1·45 by 1·15 in.",
+     "differences": [
+      {
+       "text_layer": "i \"45 by I '15",
+       "scan": "1·45 by 1·15"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     22
+    ],
+    [
+     578,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "Five or six nests so occupied maybe found in one tree; and in its general habits this Falcon is remarkably gregarious, numbers roosting close together.",
+     "text": "Five or six nests so occupied may be found in one tree; and in its general habits this Falcon is remarkably gregarious, numbers roosting close together.",
+     "differences": [
+      {
+       "text_layer": "maybe found",
+       "scan": "may be found"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     24
+    ],
+    [
+     578,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "The food consists chiefly of dragonflies, large moths, beetles, grasshoppers and other insects; also of lizards, shrews and field-mice.",
+     "text": "The food consists chiefly of dragonflies, large moths, beetles, grasshoppers and other insects; also of lizards, shrews and field-mice.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     26
+    ],
+    [
+     578,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "The flight resembles that of the Kestrel, and lacks the dash of that of the Hobby; the note is a clear, shrill ki, often repeated, especially towards evening, at which time the bird usually seeks its prey.",
+     "text": "The flight resembles that of the Kestrel, and lacks the dash of that of the Hobby; the note is a clear, shrill ki, often repeated, especially towards evening, at which time the bird usually seeks its prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     30
+    ],
+    [
+     578,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "The adult male has the head, shoulders, breast and tail nearly black; mantle and under wing-coverts lead-grey; quills paler, with black shafts; thighs, vent and under tail-coverts rich chestnut; bill dark horn-colour; cere, orbits, legs and feet reddish; claws nearly white.",
+     "text": "The adult male has the head, shoulders, breast and tail nearly black; mantle and under wing-coverts lead-grey; quills paler, with black shafts; thighs, vent and under tail-coverts rich chestnut; bill dark horn-colour; cere, orbits, legs and feet reddish; claws nearly white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     34
+    ],
+    [
+     578,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "The female has the head, nape and under wing-coverts chiefly chestnut; mantle and tail slate-grey, with darker bars; principal quills brownish, barred on the inner webs with bufifish-white; length 12 in.; wing 10 in.",
+     "text": "The female has the head, nape and under wing-coverts chiefly chestnut; mantle and tail slate-grey, with darker bars; principal quills brownish, barred on the inner webs with buffish-white; length 12 in.; wing 10 in.",
+     "differences": [
+      {
+       "text_layer": "bufifish-white",
+       "scan": "buffish-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     37
+    ],
+    [
+     578,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "length 12 in.",
+     "text": "length 12 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     37
+    ],
+    [
+     578,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "wing 10 in.",
+     "text": "wing 10 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "label": "Wing, female",
+   "value": "10",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     34
+    ],
+    [
+     578,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "Length w$; wing 97 in.",
+     "text": "Length 11·5; wing 9·7 in.",
+     "differences": [
+      {
+       "text_layer": "w$",
+       "scan": "11·5"
+      },
+      {
+       "text_layer": "97",
+       "scan": "9·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number3",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 578,
+   "page": "354",
+   "lines": [
+    [
+     578,
+     34
+    ],
+    [
+     578,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 578,
+     "page": "354",
+     "text_layer": "wing 97 in.",
+     "text": "wing 9·7 in.",
+     "differences": [
+      {
+       "text_layer": "97",
+       "scan": "9·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n577/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "9·7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range4",
+     "habitat1",
+     "range5",
+     "range6",
+     "nest2",
+     "nest3",
+     "food1",
+     "food2",
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "size3",
+     "number3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 577,
+   "parts": [
+    [
+     "Most of these",
+     "been visited."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 577,
+   "parts": [
+    [
+     "Most of the authenticated",
+     "winter months."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 578,
+   "parts": [
+    [
+     "During the same",
+     "to departure."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range4",
+  "habitat1",
+  "range5",
+  "range6",
+  "nest2",
+  "nest3",
+  "food1",
+  "food2",
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "size3",
+  "number3"
+ ]
+}

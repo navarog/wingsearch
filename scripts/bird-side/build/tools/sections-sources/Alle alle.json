@@ -1,0 +1,26 @@
+{
+ "bird": "Alle alle",
+ "files": {
+  "sections/wikipedia/Little_auk.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_auk",
+   "fetched": "2026-12-06T15:18:57Z",
+   "bytes": 292211,
+   "sha256": "c5431d0d4f72f706699779d1b31214532ce3756df6fee48ce6e1a10e9768a79b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26470.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26470.json",
+   "fetched": "2026-12-05T05:44:44Z",
+   "bytes": 174278,
+   "sha256": "68c702fd4451e1fbf6b8b88657503b739150fc02ee94601d4b055c59ada8fe9c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26470.html": {
+   "url": "https://www.wikidata.org/wiki/Q26470",
+   "fetched": "2026-12-06T15:19:08Z",
+   "bytes": 633291,
+   "sha256": "6b839d75cf50476a20387a5440b37bbb1714de740e3d63c28f3fdeab3132f40c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

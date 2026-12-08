@@ -1,0 +1,868 @@
+{
+ "bird": "Sterna forsteri",
+ "slug": "forsters-tern",
+ "name": "Forster's Tern",
+ "sources": {
+  "wikipedia": "Forster%27s_tern",
+  "wikidata": "Q430529"
+ },
+ "why": [
+  "The lead is the likeness to the common tern: the article names that tern as the one most like it and says when the two can be told apart, the 1903 book describes this tern by setting it beside another, and the bird carries the name of the man who first thought it a bird of its own.",
+  "Where the sources give numbers they are drawn: the article’s length and wingspan stand on one ruler with the 1903 book’s. The book’s passages come first in the look, the nest, the eggs, the nestlings and the old names. The map is the book’s North America, with three lands marked for one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The common tern’s look-alike",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The bird it looks most like is the common tern. Its upper side is pale grey and its underside white.",
+      "on": [
+       "wp:lead/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "In winter the two are unlikely to be mixed up, for this tern then has a black mask at the eye. In breeding plumage they look much more alike.",
+      "on": [
+       "wp:lead/p6/s1",
+       "wp:lead/p5/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it similar to a bird it names S. hirundo, but larger: the bill longer and stouter, the wings shorter, the tail longer, the feet larger.",
+      "on": [
+       "like"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The same book tells what first drew attention to this tern: its two streamers are white on the outer web and dusky grey on the inner, exactly the reverse of hirundo’s. Writers, it adds, have perhaps made too much of so handy a mark.",
+      "on": [
+       "streamers"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is named for Johann Reinhold Forster, a German naturalist: he was the first to suggest that this tern was a different bird from the common tern.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "33–36",
+        "unit": "cm",
+        "as": "33–36 cm",
+        "on": [
+         "wp:lead/p5/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "78–80",
+        "unit": "cm",
+        "as": "78–80 cm",
+        "on": [
+         "wp:lead/p5/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "130–190",
+        "unit": "g",
+        "as": "130 to 190 g",
+        "on": [
+         "wp:lead/p5/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "“Extent” in the 1903 book",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "The 1903 book’s length is greater than Wikipedia’s, and its “extent” a little less than Wikipedia’s wingspan. “Extent” is the book’s word; this page reads it as the spread of the wings."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book on the breeding adult: the bill is orange-yellow, black for nearly its end half, and yellowish at the very tips. The black cap barely takes in the eye, whose lower lid is white.",
+      "on": [
+       "bill",
+       "cap"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Wikipedia’s article gives the breeding bird a deep black cap that runs down the neck, and bright orange legs.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In winter plumage, the book says, the black cap is more or less mixed with white. There is always a good deal of black on the nape, and a clear black bar runs along the sides of the head and takes in the eyes.",
+      "on": [
+       "wintercap"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The article’s bird, when not in breeding plumage, has a white crown, a black bill and legs of a dull brownish red.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "This is a tern of the marshes. The water may be fresh, brackish or salt.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Often it is found above water that is shallow and open, far inside a marsh.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its main homes are marshes and salt marshes, estuaries, islands, and marshy ground around lakes and streams.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p4/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s4",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_feeding/p1/s4",
+        "from": "insect larvae"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fish are the main part of its food.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In fresh water its common prey includes trout, perch, carp, sunfish and minnows. In brackish or sea water it often eats herring, menhaden and pompano.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Insects are often eaten too, such as grasshoppers, dragonflies and caddisflies. Crustaceans, amphibians and the larvae of water insects can add to the diet.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It catches fish by plunge-diving, though it does not go deep. Usually it hovers first, then dives head first with its wings partly folded back.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Behavior/p1/s2",
+       "wp:Diet_and_feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Reproduction/p2/s1",
+        "from": "two to four"
+       },
+       "whose": "The typical clutch.",
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "2–3",
+         "to": "2–3"
+        }
+       }
+      },
+      {
+       "kicker": "Sitting on the eggs may last",
+       "stat": {
+        "id": "incub",
+        "fig": "24–25",
+        "unit": "days",
+        "as": "24 or 25 days",
+        "on": [
+         "wp:Reproduction/p2/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "From hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "28",
+        "unit": "days",
+        "as": "28 days",
+        "on": [
+         "wp:Reproduction/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1903 book says the nest is commonly in marshes, and that the eggs are commonly laid on grass or seaweed.",
+      "on": [
+       "nest",
+       "laid"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "By the article, nests are built of the marsh plants next to them. Many count as floating nests: marsh grasses resting on top of plants, or on rafts of plants that float.",
+      "on": [
+       "wp:Nest/p1/s3",
+       "wp:Nest/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, by the 1903 book: of varying tone, from buffy or pale brownish to olive-coloured, freely but unevenly spotted and dashed with shades of brown and blackish.",
+      "on": [
+       "eggs",
+       "eggslook"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "Usually the chicks are four days old when they leave the nest with their parents, for places where plants grow thicker.",
+      "on": [
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "The nestlings, says the 1903 book, are buffy-brown, turning white on the belly, with black blotches on the upper parts.",
+      "on": [
+       "nestlings"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It nests in colonies. One may hold just a few pairs, another a thousand birds.",
+      "on": [
+       "wp:Behavior/p2/s1",
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Disturb a nest, and the colony mobs whoever did it: the terns dive at the intruder, calling loudly.",
+      "on": [
+       "wp:Mobbing/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Both parents care for the brood. By day it tends to be the male who guards the nest more often; at night the female is present more.",
+      "on": [
+       "wp:Behavior/p3/s1",
+       "wp:Behavior/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its common call is a falling “kerr”. Attacking in defence, it gives a threat call: a low, harsh “zaar”.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "In courtship the male offers the female fish, and she begs for food with a run of “kerr” calls.",
+      "on": [
+       "wp:lead/p4/s4",
+       "wp:Vocalization/p1/s3",
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "breeds locally from Texas",
+       "to": "the Fur countries"
+      },
+      "why": "a limit (“from … to”): Texas is one end of it, and no area of the map’s set is named “the Fur countries”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "winters as far as Guatemala",
+       "to": "even Brazil"
+      },
+      "why": "a limit (“as far as”): the two names after it are ends of the winter range, not places of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for the book’s “North America at large”. The book’s words on where the bird breeds and where it winters name only the ends of each range, and are not drawn; so Brazil is not filled. “About this map” lists them.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "southern Canada"
+     }
+    },
+    {
+     "area": [
+      "MEX",
+      "sub-caribbean"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Mexico, the Caribbean"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled from a book of 1903. Canada is marked “Breeds”, and Mexico and the Caribbean “Winters”, for one sentence of Wikipedia’s; Canada is filled whole, though that sentence names only its south. The United States stays “Lives”: the first line below has the bird breed in its north and winter in its south. Western Europe, in the third line, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding grounds lie inland: the south of Canada and the north of the United States. For the winter it moves south: to Mexico, the Caribbean, the southern United States and the north of Central America.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book calls it common in North America at large: breeding locally from Texas to the “Fur countries”, both along the coasts and inland, and wintering as far as Guatemala and even Brazil.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In western Europe it is a rare stray, yet one turns up every year or nearly so. A number of times it has spent the winter in Great Britain and in Ireland.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Habitat_and_distribution/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The spoiling of its marshes may be a threat. Boating may also affect the plants of the nests and add to erosion, and that may spoil the terns’ nesting grounds further.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Under a U.S. act, “Migratory Birds Treaty”, it is a listed species. It is an endangered bird in Wisconsin and Illinois, and one of special concern in Minnesota and Michigan.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con4",
+      "say": "Protecting wetlands and adding man-made nesting sites may help it where the risk is high.",
+      "on": [
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con4b",
+      "say": "In Wisconsin, most notably, people built platforms for nesting, and terns were recorded using them, with overall success.",
+      "on": [
+       "wp:Nest/p4/s1",
+       "wp:Nest/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Ducks and grebes with nests nearby often benefit when the terns turn on a possible predator.",
+      "on": [
+       "wp:Mobbing/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Yellow-headed blackbirds that share the terns’ nesting places have been known to join in the mobbing of a predator.",
+      "on": [
+       "wp:Mobbing/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Manitoba, its nests are strongly tied to muskrat houses, which are much sought after as places to nest.",
+      "on": [
+       "wp:Nest/p1/s5",
+       "wp:Nest/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It may drop a fish and catch it again before it swallows it.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Thomas Nuttall gave the tern Forster’s name. A 1903 book adds a second English name for it: Havell’s Tern.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Of the adult in winter plumage the same book says: in this plumage the bird is “S. havelli Aud.”",
+      "on": [
+       "havelli"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Sterna, the name of its genus, comes from “stearn”, an Old English word for a tern.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book has a figure of the tail, which this page does not show; the caption under it reads “Fig. 694. — Tail of Forster’s Tern”.",
+   "on": [
+    "cap694"
+   ],
+   "why": "a caption without its figure tells a child nothing; the line on the streamers says what the tail is known for"
+  },
+  {
+   "say": "The 1903 book gives the size of the eggs as “1.75–1.85 × 1.25–1.35” and names no unit there.",
+   "on": [
+    "eggslook"
+   ],
+   "why": "a measure without a unit; the book’s words on the eggs’ colour are shown"
+  },
+  {
+   "say": "The middle of its white tail is grey, and its upper wings are whiter than the common tern’s, with no darker wedge.",
+   "on": [
+    "wp:lead/p6/s2"
+   ],
+   "why": "the lead is full; the book’s mark of the tail stands there, and the wedge needs the word “primaries” explained"
+  },
+  {
+   "say": "Young birds look like winter adults, but the back and the wing coverts carry a scaly, ginger-brown pattern.",
+   "on": [
+    "wp:lead/p5/s5",
+    "wp:Description/p4/s1"
+   ],
+   "why": "Size and look has four tiles; the book’s nestlings stand under Nesting"
+  },
+  {
+   "say": "In winter it usually feeds in salty waters, as most terns of its genus do.",
+   "on": [
+    "wp:lead/p4/s2"
+   ],
+   "why": "the page ran long; Habitat says the water may be fresh, brackish or salt"
+  },
+  {
+   "say": "Now and then it may catch insects on the wing, and it swallows prey in the air.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s3"
+   ],
+   "why": "the page ran long; Food has four tiles"
+  },
+  {
+   "say": "In some areas it tends to prefer cloudy water for hunting.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s5",
+    "wp:Diet_and_feeding/p2/s6"
+   ],
+   "why": "the article gives two guesses at the reason and settles on neither"
+  },
+  {
+   "say": "A hunting bird points its head down; a travelling bird points it forward.",
+   "on": [
+    "wp:Behavior/p1/s3"
+   ],
+   "why": "a good small fact; three fun facts are on the page"
+  },
+  {
+   "say": "Gulls are often its rivals for places to nest, and on many occasions a yellow-headed blackbird shares them.",
+   "on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s3"
+   ],
+   "why": "the blackbird stands among the fun facts for what it does there"
+  },
+  {
+   "say": "Each pair keeps only a very small territory round its nest, and nests usually stand in clumps.",
+   "on": [
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "the page ran long; the line on colonies says how many nest together"
+  },
+  {
+   "say": "On the Gulf Coast breeding can begin as early as April; elsewhere it runs from May to the middle of June, depending on latitude.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "Nesting has four tiles and three figures already"
+  },
+  {
+   "say": "A chick has an egg tooth on the upper and on the lower half of its bill, and loses them when it is three to five days old.",
+   "on": [
+    "wp:Reproduction/p2/s4"
+   ],
+   "why": "a fun fact that was weighed; “egg tooth” needs explaining and no source in hand explains it"
+  },
+  {
+   "say": "A newly hatched chick that is disturbed tends to crouch and keep silent.",
+   "on": [
+    "wp:Behavior/p3/s3"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "The terns grow more aggressive just before the chicks hatch and while they hatch.",
+   "on": [
+    "wp:Mobbing/p1/s2"
+   ],
+   "why": "the page ran long; the line on mobbing says what the colony does"
+  },
+  {
+   "say": "Western grebes know the tern’s alarm call.",
+   "on": [
+    "wp:Mobbing/p2/s2"
+   ],
+   "why": "the fun fact on ducks and grebes has its second line already; the article’s term for it is a hard one"
+  },
+  {
+   "say": "Where a colony is large and room runs short, it nests on mud, gravel or sand, in a hollow that may be lined with grass.",
+   "on": [
+    "wp:Nest/p2/s1",
+    "wp:Nest/p2/s2",
+    "wp:Nest/p2/s3"
+   ],
+   "why": "the page ran long; the nest line keeps to the marsh, where the book and the article both put it"
+  },
+  {
+   "say": "Weather is the main reason why nests fail and eggs are lost; storms bring waves, wind and floods.",
+   "on": [
+    "wp:Nest/p3/s2",
+    "wp:Nest/p3/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Eggs laid earlier are usually larger, greener and paler; whitish or cream ones have been reported too.",
+   "on": [
+    "wp:Eggs/p1/s3",
+    "wp:Eggs/p1/s5"
+   ],
+   "why": "the book’s line on the eggs stands; the article does not say what “earlier” is counted from"
+  },
+  {
+   "say": "Falcons, hawks, owls and crows may take adults and young; gulls and Caspian terns take eggs; where the two live side by side, the marsh rice rat is possibly the best egg thief of all.",
+   "on": [
+    "wp:Predator/p1/s1",
+    "wp:Predator/p1/s3",
+    "wp:Predator/p2/s1"
+   ],
+   "why": "a long list of other animals; the page keeps to what the tern does about them"
+  },
+  {
+   "say": "Like many fish-eating birds it takes up pollutants; much mercury may harm its health, and carp that damage marsh plants may leave it less room.",
+   "on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2",
+    "wp:Status_and_conservation/p2/s1"
+   ],
+   "why": "Conservation has four tiles; the chemistry is hard for a child of ten"
+  },
+  {
+   "say": "It belongs to the family of gulls and terns, Laridae; some put the terns in a family of their own. Its nearest kin: the snowy-crowned tern, a bird of South America.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the names a child can follow"
+  },
+  {
+   "say": "In summer it nests on both coasts, the Atlantic and the Pacific, and also on the Great Lakes and in the Prairies.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ],
+   "why": "the page ran long; the first line under the map says where it breeds"
+  },
+  {
+   "say": "Its call is like the common tern’s, with some harsher sounds that recall a small gull.",
+   "on": [
+    "wp:lead/p5/s6"
+   ],
+   "why": "the two calls the article writes out are shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 33–36 cm, the 1903 book “about 15.00”, which the data turns into about 38.1 cm and which lies above Wikipedia’s span. Both stand on one ruler, and the line under it says so.",
+  "The wingspan: Wikipedia gives 78–80 cm; the book’s “extent” of 30.00 is 76.2 cm, a little less. The page takes “extent” for the spread of the wings and says so under the ruler. The card prints 79. Wikidata’s 77.5 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies: not shown.",
+  "The clutch: the article’s section on reproduction has two to four as the typical clutch, its opening says only two or more, and the book says 2–3. The figure is the article’s span in the article’s own words, named as the typical clutch in the small line under it (a second reader doubted the bare figure “2–4 eggs”, which had lost that word), with the book’s under it. Wikidata’s “litter size” is 2.4, a number with a fraction and so by its look a mean: not shown.",
+  "The bill and legs of the breeding bird: the opening of the article calls both red, with a black tip to the bill; its section Description calls the bill orange with a black tip and the legs bright orange; the book calls the bill orange-yellow, black for nearly its outer half. The page shows the book’s bill and the Description’s legs, each named for its source, and leaves the opening’s red out.",
+  "The book’s “S. hirundo”: no source in hand says which tern the book means by that name, so the page does not call it the common tern; it says “a bird it names S. hirundo”.",
+  "The book’s “streamers”: the passage does not say what they are. The page keeps the word; the caption of the book’s Fig. 694 (a tail) is among the candidates and not shown.",
+  "The eggs’ size in the book, “1.75–1.85 × 1.25–1.35”, has no unit in the passage; it is not shown.",
+  "The book’s “Fur countries” is an old name that no area of the map has; the line keeps it in quotation marks and the map does not draw it.",
+  "The size of a colony: one sentence counts from a few couples up to a thousand birds, another from one nest to a thousand. The page says a few pairs to a thousand birds, after the first.",
+  "The stray birds in Europe: the opening calls the bird rare but annual there, a later section near-annual; the page says every year or nearly so. Great Britain and Ireland are named for winters now and then and are not filled on the map.",
+  "The winter range: the opening has the bird winter in northern Central America; a later sentence says only that it sometimes gets as far as the northern end of Central America; the book of 1903 has it winter as far as Guatemala and even Brazil. The line under the map follows the opening; the book’s words stand in the second line as the book’s.",
+  "The map, North America: the book’s “North America at large” fills the continent as the map’s set has it, which holds Greenland, Central America and the Caribbean. No sentence takes any of them out.",
+  "The map, from sentences: Canada is marked “Breeds” (clause “part”: the sentence says southern Canada), Mexico and the Caribbean “Winters” (clause “named”). The United States is named in the same sentence for breeding in its north and wintering in its south; one land cannot carry both, so it stays the book’s “Lives”. Central America is not marked: the sentence names its north alone and another sentence hedges it. Manitoba and Wisconsin, named for nests, lie inside lands the map already fills.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says “of little concern” and names no year; it also names listings of four states of the United States, which stand in a line of Conservation and are no Red List status.",
+  "“Sitting on the eggs may last 24–25 days”: the article’s sentence says “may last”, and the name over the figure keeps it.",
+  "The “kerr” and “zaar” calls are spelt as the article spells them.",
+  "The winter name: the book’s passage says only that in winter plumage the bird is “S. havelli Aud.”; the page quotes it and draws no conclusion about who gave that name or when."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "says that by the IUCN the bird is of little concern, which is Wikidata’s Least Concern in other words; it names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s4",
+   "why": "a United States act and the listings of four states, not the Red List; told in a line of Conservation"
+  }
+ ]
+}

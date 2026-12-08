@@ -1,0 +1,1053 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Arenaria interpres",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird often flips stones and other things over to reach the prey hiding under them. That habit gave it the name “turnstone”.",
+   "key_sha256": "355f88dfb04870e0899f05b749362d703c6358aa8988aa4ca77f35ee7040ff59",
+   "note": "Matches \"It often flips […]'\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it may be seen turning over stones or examining seaweed, sometimes in parties, in search of small crustaceans and molluscs.",
+   "key_sha256": "60f3400777ac9e2398469aed7c6eef9ca95c3592a06ee0f4b93caef14c14f961",
+   "note": "Saunders 1899 says \"in search of which it may be seen—sometimes in parties—turning over stones or examining sea-weed\", the prey being \"small crustaceans and molluscs\". The hedges \"may\" and \"sometimes\" and the year are kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22–24 cm",
+   "key_sha256": "d0c95b76db6fc1cf11d158a9461c4d6804752d7e77ebd0294ef0269f8ed54070",
+   "note": "\"22–24 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 50–57 cm",
+   "key_sha256": "deeab5a876b601044060ea297fbcd9f8687d406b76066eb90e6b77217e12d92d",
+   "note": "\"a wingspan of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 85–150 g",
+   "key_sha256": "d223e42c2045bb5f4edfc521d0798e332c1f63da00cc55cffb030a515efd1eaf",
+   "note": "\"a weight of […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 2–2.5 cm",
+   "key_sha256": "3ed00e90cd3a5300d6556243a5946a74e9cb1be08820d5ad5a415d9029e2d533",
+   "note": "\"The dark, wedge […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year round its plumage is mostly a harlequin-like patchwork of black, white and brown.",
+   "key_sha256": "f94b53e92e61ff3976e70f0d8d468542a653c979733a8edeffb8cfb85dea9452",
+   "note": "\"In all seasons […]\". \"Mostly\" fairly renders \"dominated by\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A breeding bird is reddish-brown above with black marks; its head is mainly white and its breast mainly black.",
+   "key_sha256": "ca249af5f65a34a382488b0e722fc16d84c0f3d4e6670e7448a5b1db95ad5b5a",
+   "note": "Only the first sentence names breeding birds (\"Breeding birds have […]\"). The head (\"mainly white\") and breast (\"mainly black\") sentences do not say they describe breeding birds, though they likely continue that description.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nesting grounds usually lie within a few kilometres of the sea. Typically they are open tundra, where water is close at hand.",
+   "key_sha256": "144f246779a6f9fc83d1eaaf1f8d399b3387c8bd49b0c9fbf653b98d8b188f0d",
+   "note": "\"usually no more […]\" and \"The typical breeding […]\". The hedges \"usually\" and \"typical\" are kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it lives along coasts, above all rocky or stony ones. An 1899 book on British birds adds that it comes at times to the margins of lakes and large rivers.",
+   "key_sha256": "505e7ad3dec9eaa7e143fa4a179d8fb5fc1cfe6c6f62990e7fe39068fc82b45d",
+   "note": "\"Outside the breeding […]\". Saunders 1899, a manual of British birds, says \"at times to the margins of lakes and large rivers\".",
+   "rests_on": [
+    "wp:Ecology/p1/s3",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Invertebrates are its main food, but its diet is a varied one: fish, eggs, carrion and plant matter are part of it.",
+   "key_sha256": "b1b24886935b0dbec75527437dc7c77bdb2b8104a79d10a91eb9b554c912954f",
+   "note": "The ground says 'a varied diet […]'. The line keeps both the 'mainly' and the list.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects, larvae included, are especially important to it in the breeding season; at other times it eats worms, molluscs, spiders and crustaceans as well.",
+   "key_sha256": "a0b64bc18fb9dc4923bb76549fa0577be4e6737fdcb981001160a20d89312247",
+   "note": "The grounds say 'Insects and their […]' and 'At other times […]'. The line matches both.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s2",
+    "wp:Feeding_and_diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "392c0e35b6f62a644a0ac94a41a887361187062e1f4efdaf344fdbbcc57ca2bb",
+   "note": "The ground says 'A single clutch […]', which matches 2–5 eggs.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 22–24 days",
+   "key_sha256": "27369c1d2f3ec506c514a85ea0c25581ce978d8debfaecdc59a45892696a35a9",
+   "note": "Incubation 'lasts for about […]'. The line keeps the hedge 'about' and the span.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shallow scrape serves as the nest, and leaves often line it. It may be made among plants or on bare ground, stony or rocky.",
+   "key_sha256": "edf887e8648e68503b5d2c2a3772907298517eb92f220137431a83b40f650407",
+   "note": "The grounds say 'a shallow scrape […]' and 'may be built […]'. The line keeps both 'often' and 'may'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book puts the nest close to high-water mark, often under the shelter of bushes or on ledges of rock on islets.",
+   "key_sha256": "d56fed9ad62d5999698efb632d8a7de63c9810b5c491bc9de2c6774b1593ab8b",
+   "note": "Saunders 1899 says the nest is 'close to high-water mark' and 'often … under the shelter of bushes or scanty herbage … or upon ledges of rock on their islets'. The line leaves out the herbage and the Iceland/Kolguev/Novaya Zemlya exception, which is allowed, and the book and year are right.",
+   "rests_on": [
+    "place1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour varies. A common kind is pale green-brown, marked in dark brown most thickly at the larger end.",
+   "key_sha256": "3068da397e408d7aa8a1d389780d55f4bdd59532ece41f06af284adce21c2567",
+   "note": "The ground says the eggs are 'variable in […]'. The line matches, keeping 'commonly' as 'a common kind'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding turnstones take up different postures that show how dominant each bird is. A hunched stance with the tail held low is linked to aggression and chasing, and so to a dominant bird.",
+   "key_sha256": "f0b68a50dd939e404a67e4cf3ff6f58732f37f3310576d2d07d2c74654f3751d",
+   "note": "The grounds say 'When foraging, turnstones […]' and 'A lowered tail […]'. The line is faithful to both.",
+   "rests_on": [
+    "wp:Aggression_and_territory_defence/p1/s1",
+    "wp:Aggression_and_territory_defence/p1/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a staccato rattle. It also has a chattering alarm call, given mainly in the breeding season.",
+   "key_sha256": "927ce02fad713a5943061f914b7e6b9ecc8bbbd9b4cf64721d322818640451cd",
+   "note": "The ground says 'staccato, rattling call […]'. The line keeps the 'mainly'.",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the note a clear whistle, and says a loud twittering is often uttered on the wing.",
+   "key_sha256": "1d549712caee115580ac9de745f49b9c4457cf3c240464169cdaa04dab1ce5ed",
+   "note": "Saunders 1899 says 'The note is a clear whistle, but a loud twittering is often uttered by the bird when on the wing'. The line matches, and the book and year are right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Soon after hatching the young can leave the nest. They can feed themselves, but the parents protect them, the male in particular.",
+   "key_sha256": "0d49cbe23ed8b82fff6595e2e96b5ffe0be7f9ab996b1dbd55b4a934c03761e4",
+   "note": "The line matches \"able to leave […]\" and \"able to feed […].\"",
+   "rests_on": [
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book speaks of Europe’s coast line, of North America in general and of Asia in the cold season; each of the three is filled whole. Greenland is filled whole for its west, and Scotland and England for parts of them. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "1d1623c724129e592a350ac2e16a21487a7ac9ccb943c91eeb24bbe32d4cbd21",
+   "note": "The book's words (\"entire coast line of Europe\", \"generally distributed in North America\", \"During the cold season it ranges over Asia\", \"West Greenland\", \"east side of Scotland … south and west of England\") match the map's legend as the line describes it. The not-drawn list is given as stated; the grounds show the book is 1899, but the line names no year.",
+   "rests_on": [
+    "nest2",
+    "nest4",
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird has two subspecies. One breeds in western Alaska, Greenland, Norway, Sweden, Denmark and northern Russia, among other lands. The other occurs in Arctic Canada, east as far as Baffin Island, and in northern Alaska.",
+   "key_sha256": "f61eb241ab25e9efdb549faf897fcdb772b069e9f32a5ac4da39b2146c04f23c",
+   "note": "The grounds say \"Two subspecies are recognised\". A. i. interpres […] the lands named, and the line marks the omitted ones (Ellesmere Island, Finland, Estonia) with \"among other lands\". Morinella \"occurs in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A highly migratory bird, it flies south for the winter, to coasts almost all over the world.",
+   "key_sha256": "e015c7764fc8ecbed1aa1c046e729a36ac1a0015d21157d81f94595f92fd6d69",
+   "note": "The line matches \"highly migratory bird … flying south to […]\"; it keeps the hedge \"almost\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the south of Asia it is widespread; its winter range reaches north to Japan and southern China. Southward it gets to New Zealand and Tasmania, and many Pacific islands have it too.",
+   "key_sha256": "63835889825c6f98241919c61618e5c20c6b26928bdefc7cbbe926d055c6554d",
+   "note": "The line matches \"widespread in the […]\" and \"south to Tasmania […] … many Pacific islands\". Leaving out \"mainly in the […]\" is an omission, not a gain in claim.",
+   "rests_on": [
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "World total, an estimate: 449,000 birds",
+   "key_sha256": "bcd0340314689aa42e8f94cc46ab121e94d1c15686f0366afa4029853ad706b9",
+   "note": "The line matches \"The Canadian Wildlife […] … is 449,000\"; the figure is kept and so is the word \"estimate\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "According to the IUCN its numbers are very stable at present. Yet surveys by Environment Canada suggest they have fallen since the 1970s, by up to 50% on one estimate.",
+   "key_sha256": "256fef24f4d73f6e59938d1bd37a0d5c7e68bf0799d9d3bed21c938ad8b32bfb",
+   "note": "The line matches \"According to the … IUCN … population is currently […]\" and \"Environment Canada surveys suggest … decreased … relative to the […])\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average life span: 9 years",
+   "key_sha256": "07028ef3cd1d00536b2df83e02d5dd57124fa76757755c7eaac53cf29f1868a4",
+   "note": "The line matches \"Their average lifespan […]\".",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest on record: 20 years",
+   "key_sha256": "5050bbc867522de283eeb4e53f993b8e5b65cd757e737c01c860b320e916383b",
+   "note": "The line matches \"20 years being […]\".",
+   "rests_on": [
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Turnstones have been seen to prey on other birds’ eggs: those of gulls, terns and ducks, even those of other turnstones. It is uncommon, though.",
+   "key_sha256": "fc6316b44bb86f81b32b3f0ecfc478ad2089315b9c07fe929fbacfbe054d9e2e",
+   "note": "The line matches \"observed preying on […].\"",
+   "rests_on": [
+    "wp:Feeding_and_diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each turnstone’s plumage pattern is its own, and the birds use the patterns to recognise one another and to tell a neighbour from an intruder.",
+   "key_sha256": "bb892e73f75ab277ab6715394a0d1430951ad3034e807b62ccc572d59a94ab11",
+   "note": "The grounds say \"Turnstones use these […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Aggression_and_territory_defence/p2/s2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Put a fake fibreglass turnstone in a bird’s territory, and the owner is less likely to react aggressively to one painted with a neighbour’s plumage pattern.",
+   "key_sha256": "a76fc751b5eb540dc1d619de1d19946905644c2a74047835aa849e3f8df2485f",
+   "note": "The line matches \"fake fiberglass turnstone model\", \"less likely to […]\" and \"plumage pattern of […]\".",
+   "rests_on": [
+    "wp:Aggression_and_territory_defence/p2/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the place where it winters a turnstone is especially faithful. A study that came out in 2009 looked at turnstones wintering on part of the coast of the Firth of Clyde: of the birds living there when winter ended, 95% were back the next autumn.",
+   "key_sha256": "e330f55448c306bcb4fb358c3bd823f1ba6281aa766330d545ccc45d158a1568",
+   "note": "\"Particularly faithful\", \"study published in 2009\", \"a stretch of […]\" and \"95% of birds […]\" are all kept.",
+   "rests_on": [
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p2/s2",
+    "wp:Ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and named it Tringa interpres. The word interpres means “messenger”.",
+   "key_sha256": "a88383bdcf0587d4eeec570d431c0e5b4d80eb2ab64107fac37b3ec02a50caa4",
+   "note": "The grounds say Linnaeus described it \"in 1758 ... under the binomial […]\" and that \"The specific interpres […]'\". Leaving out the edition is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a visit to Gotland in 1741 Linnaeus took the Swedish word Tolk, “interpreter”, for this bird’s name. In the dialect there, though, Tolk means “legs” and is a name for the redshank.",
+   "key_sha256": "dbcc4466872dfe8431147a7881ddbd62d52fd8d3c3dfcab4cbed18001ea0e412",
+   "note": "The grounds say \"when visiting Gotland […]\". The line keeps this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of its range no other species of turnstone lives, and it is often known as plain “turnstone”.",
+   "key_sha256": "09ad1aa18e1ac7111b2482a001288cbc5dd3a6c009719e7524f412103fa4257e",
+   "note": "The grounds say \"the only species […]\". Both \"much of\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Turnstone”, and says that turning over stones and examining seaweed earned the bird the Norfolk name “Tangle-picker”.",
+   "key_sha256": "220193d4cd185d05b79433742d5c0198643df5ddd73c88f184d0f5774a1e1c3e",
+   "note": "The ground's citation shows Saunders, 1899, with the heading \"THE TURNSTONE.\" The book says \"turning over stones or examining sea-weed, whence its Norfolk name of 'Tangle-picker'\".",
+   "rests_on": [
+    "H:s",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “Insects”, Wikipedia’s word, and a shrimp for “small crustaceans”, the words of an 1899 book.",
+   "key_sha256": "62be1673d2ace16da9688a4be249a462c0ad20eb5ec375cf420dd2760fb93548",
+   "note": "\"Insects\" comes from a Wikipedia sentence and \"small crustaceans\" from Saunders 1899. The pictures are delapouite/flying-beetle and delapouite/shrimp, as the note says.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “perhaps in the Færoes”, and the map does not draw it: the book says only “perhaps”.",
+   "key_sha256": "50244a2a9e3020285818f200bc84aaa87716e3769bcf4670e93fef1c012eb28f",
+   "note": "The book says \"and perhaps in the Færoes\". That hedge is the reason the note gives for not drawing it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the coasts and islands of Scandinavia”, and the map does not draw it: a name for several lands together; no area of the map’s set has it.",
+   "key_sha256": "8cc8b03778fecd141ade33c72cbcd3cf0ebf0bb9c34e5e0f8b4add5393f1c9d9",
+   "note": "The book's words are \"the coasts and islands of Scandinavia\". Scandinavia names several lands together, so it does not match one area of the map's set.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Baltic”, and the map does not draw it: a sea, not a land.",
+   "key_sha256": "1551e2e528b05283d9553c150c7522e47a57836ae753124bb2f1293a1fdcf1c1",
+   "note": "The book's \"nesting-places are on the coasts and islands of Scandinavia, Denmark, and the Baltic\" names the Baltic, which is a sea and not a land the map can fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on Kolguev and on the South Island of Novaya Zemlya, while it was obtained on Franz Josef Land in May, and is found in summer along the northern coast of Siberia as far as Bering Strait”, and the map does not draw it: islands of the Arctic and a stretch of coast with a limit (“as far as”); none of them is an area of the map’s set.",
+   "key_sha256": "97662b0fbcd645317bd2ea7210938488acf7dece5f854cc7544dacb459a04d4e",
+   "note": "Kolguev, the South Island of Novaya Zemlya and Franz Josef Land are Arctic islands. \"Along the northern coast of Siberia as far as Bering Strait\" is a stretch of coast with a limit, and Siberia is not given as an area of the set.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to Australia, Tasmania, New Zealand, Polynesia, South America and the African region”, and the map does not draw it: ends of its range in the cold season (“down to”), which the map’s rule does not fill.",
+   "key_sha256": "a4ab5696eefc0415b6bbe57cb3761605108ba3d3a33bd4b82b2defafcdd05da0",
+   "note": "\"During the cold season it ranges over Asia, and down to Australia...\" gives these lands as the reach of the winter range with \"down to\", which is a limit of the kind the rule does not fill.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Arctic regions”, and the map does not draw it: a region of the far north; no area of the map’s set has that name.",
+   "key_sha256": "61f20bb846087215185f06ddbcf380f43b74a9e44231d176f3794d1ca0f5caef",
+   "note": "\"Breeding in the Arctic regions\" names a far-northern region, not an area by name.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the map is filled from a book of 1899. Norway, Sweden, Russia, Alaska, Africa and South America are filled for sentences of Wikipedia’s; Russia and Alaska whole, though the sentence names only northern Russia and western Alaska. New Zealand, Tasmania and the Pacific islands, named in a line below, are not drawn.",
+   "key_sha256": "80c44eb6e7f8e3589207a722c4d18bf0d24e528ee6a93deb512f25bdc6a195fa",
+   "note": "The book fills eight areas (Greenland, Iceland, Denmark, Europe, North America, Scotland, England, Asia); Wikipedia fills six (Norway, Sweden, Russia, Alaska, Africa, South America), so \"most\" holds. The note states that the sentence names only \"western Alaska\" and \"northern Russia\", and that New Zealand, Tasmania and \"many Pacific islands\" are named in a line but not drawn.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "nest4",
+    "range1",
+    "range3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in West Greenland up to lat. 77°, Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "15580c3916da02489d457f14837982a836eec3e5a8923aa99e6062818f56a4e4",
+   "note": "\"It breeds in West Greenland up to lat. 77°\" names Greenland as a breeding place. The book means only the west part, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in West Greenland up to lat. 77°, Iceland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d30eea4ce938d4e07fec7c5448c57cdb7bcc5ceb7bd4dfdbf5b022fee453fc6",
+   "note": "\"It breeds in ... Iceland\" names Iceland as a breeding place.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Denmark”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c32a5df9446154eda6675a97e6ca8c46f891e3085f83380d454a60514216f683",
+   "note": "\"Its most accessible nesting-places are on the coasts and islands of ... Denmark\" says it nests there. The book means the coasts and islands only, which the rule allows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "05be93ac4804b381d7a378d29a88e7fda73fa2785062b283dae1bada85a05553",
+   "note": "\"On migration the Turnstone is found along the entire coast line of Europe and on many inland waters\" says it is found in Europe, which fits \"Lives\". The book means the coasts and some inland waters, a part only, which the rule allows.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cf7799a8278c56ea9dd260aea2c4db2f41691c39f26ca2c4405477e640b86a9a",
+   "note": "\"It is generally distributed in North America\" says it is found there, which fits \"Lives\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “on the east side of Scotland, as well as in the south and west of England, many stay throughout the winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b06d83960f511d5281ded8ae23bd3f84b15213016911518727dc84d4f8d9377",
+   "note": "The book says that 'in sheltered situations on the east side of Scotland … many stay throughout the winter', which carries Winters. The book means only a part of Scotland, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “on the east side of Scotland, as well as in the south and west of England, many stay throughout the winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2a786d6ad5311cea91447dbd6bbc29b866665340bfd74215cf8cd1bcb1545a5",
+   "note": "The book says that 'in the south and west of England, many stay throughout the winter', which carries Winters. It means only a part of England, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Winters”, for these words of the book: “During the cold season it ranges over Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0744c0d931b6492355d1bd4c86c197f8f7ac8eaef4b3fc2f51401eb0445b131",
+   "note": "'During the cold season it ranges over Asia' names Asia as a place where the bird spends the winter, so it carries Winters for the whole area.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Norway, Denmark, Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4d5bb46079ba1b8a4ab2fd72198f294e4251a8731b11f44cd05a9b418d153f51",
+   "note": "'A. i. interpres […] … Norway, Denmark, Sweden' names both lands outright as breeding places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Russia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0b4b1f8d835e118dc7e543b7aedc5258069b2b9ef4ad4ab76147310bf6380830",
+   "note": "'breeds in … northern Russia' names a part of Russia as a breeding place, and the stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “western Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e8f9fdd5cb81894adee67aa4340e7b17d4fb3f0565b963fcd372d2af3a23f8d9",
+   "note": "'breeds in western Alaska' names a part of Alaska as a breeding place, and the stated clause lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2e5b2ec22b899c8abd3c52e33406ff4da3f994303c7039b9a8d572f6e6b790e3",
+   "note": "'In Africa, it […]' says the bird is found across Africa, which carries Lives.",
+   "rests_on": [
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "5c4415f212191ce9b655b92de21a59c285e26d0e2020aacd5d82743e83ffac91",
+   "note": "'winters on coastlines […]' puts South America inside the winter range, not only at its edge. The hedge 'scarce in southern […]' still leaves the bird wintering there.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0142420953c6b6c97e2f85f71702fa957c3edde49d9772a2cf279ec7aa5665b7",
+   "note": "The sentence says only that 'the ruddy turnstone […]'. It states no Red List category and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The stone-turner",
+   "key_sha256": "c8f16cab1e9d8767799060552fbe04a55dfc08232d216a0e26e0fe7f8fc430cf",
+   "note": "The title is carried by 'It often flips […]\"' and by the book's 'turning over stones'.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e6513fb96cb15d6b3e8a056e622f1726e6dee7c628eb1f3a4d099c000a0f0b63",
+   "note": "The sentence gives the bird as \"22–24 cm […]\", so the row name \"Its length\" fits the figure beneath it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aa2acd510b0d83665c26a3155e235e2f1a391cfb4bf4d676d0f5a4954f70dd80",
+   "note": "What stands under the title is body size (length, wingspan, weight, bill) and plumage (\"harlequin-like pattern\", breeding upper parts, head, breast). \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four is the most common number.",
+   "key_sha256": "9cf2776db6fbc26e880512b162b7c1da48e4f09a61951e900f9f4b9c83e0570a",
+   "note": "The ground says \"two to five […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "92cf40c8c7b139fb030d13ae4b03aecd4d97b826da6062e1dcbafcb5f764752d",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so \"An 1899 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which the label introduces as such.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "12f55b175a7e0fb6a19cf437b581cb914dd655d1c56ca5e24f7b99cfd2769366",
+   "note": "Under the title stand foraging postures, the calls (staccato rattle, alarm call, Saunders' \"clear whistle\") and parental care of the young. These are behaviour and voice, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Aggression_and_territory_defence/p1/s1",
+    "wp:Aggression_and_territory_defence/p1/s2",
+    "wp:Description/p5/s1",
+    "voice2",
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p3/s3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "31e0165059dbd3b4e473d89b9f5f2896f6022154826869e05e534251d9732d2e",
+   "note": "Under the title stand the Red List status from Wikidata, the population estimate and trend, and lifespan (\"average lifespan is […]\"). \"Conservation and life span\" fits these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Ecology/p2/s5",
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Breeding birds are reddish-brown above, with black marks. The head is white for the most part, and the breast mostly black.",
+   "key_sha256": "b835c59c9a40de61a4800224d3e300b357840fa05fca572dcbc84a8aa70431b0",
+   "note": "'reddish-brown upper […]', 'head is mainly white' and 'breast is mainly black' are restated faithfully, with each 'mainly' kept as 'for the most part' or 'mostly'.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "968ae450af0cd70c4a4d10317ef3df5aa68a80d1aee20421cc22b9df512b139c",
+   "note": "Everything under the title is a size figure (length, wingspan, weight, bill length) or a description of the plumage, so 'Size and look' claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "651",
+   "verdict": "true",
+   "line": "A beetle stands for “Insects”, Wikipedia’s word, and a shrimp for “small crustaceans”, the words of an 1899 book.",
+   "key_sha256": "accc2f1c118779cfbbe6ee29fc8a824c489e41401e792c1e44a359bf7270d445",
+   "note": "The page shows \"Insects\", which is Wikipedia's word (\"Insects and their […]…\"), and \"small crustaceans\", which is Saunders's word in the 1899 Illustrated Manual (\"feeds chiefly on small crustaceans and molluscs\"). The pictures were read as a beetle and a shrimp, and both fit their words.",
+   "rests_on": [
+    "wp:Feeding_and_diet/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An 1899 book puts the nest close to high-water mark, often under the shelter of bushes or on ledges of rock on islets; in Iceland, Kolguev and Novaya Zemlya, it adds, the birds chose fells some way from the sea.",
+   "key_sha256": "3def3f6d6dc5b1f8b5b2097530fafa6e0087332a411c44728fc187545e6b6ec0",
+   "note": "The 1899 Saunders book says the nest is \"close to high-water mark\", \"often\" a depression \"under the shelter of bushes or scanty herbage\" or \"upon ledges of rock on their islets\". It adds that in \"Iceland, Kolguev and Novaya Zemlya\" Slater found \"fells at some distance from the sea were preferred\". Leaving out Slater's name and saying \"chose\" for \"preferred\" adds nothing.",
+   "rests_on": [
+    "place1"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book speaks of Europe’s coast line, of North America in general and of Asia in the cold season; each of the three is filled whole. Greenland is filled whole for its west, and Scotland and England for parts of them. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "a932316a0f815e8a21805bb10878bd7b98c6d37907bdc7f653ea1766b9c1ba2d",
+   "note": "The book's words are \"entire coast line of Europe\", \"generally distributed in North America\" and \"During the cold season it ranges over Asia\"; the legend fills each of these whole. Greenland is filled for \"West Greenland\", and Scotland and England for \"the east side of Scotland\" and \"the south and west of England\". The map lists \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest2",
+    "nest4",
+    "range1",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "Most of the map is filled from a book of 1899. Norway, Sweden, Russia, Alaska, Africa and South America are filled for sentences of Wikipedia’s; Russia and Alaska whole, though the sentence names only northern Russia and western Alaska. New Zealand, Tasmania and the Pacific islands, named in a line below, are not drawn.",
+   "key_sha256": "ba8e34cd2578d6bcea71ceddc1a93dcd3f1a327e85b429ef59c4553fd5e9ee0a",
+   "note": "Eight of the fourteen filled areas come from the 1899 book. The other six come from the Wikipedia sentences on \"western Alaska ... northern Russia\", \"In Africa\" and \"southern tip of […]\"; Russia and Alaska are filled whole. Tasmania, New Zealand and the Pacific islands appear in the line below (\"present on many […]\") and are not among the drawn areas.",
+   "rests_on": [
+    "nest2",
+    "nest2",
+    "nest4",
+    "range1",
+    "range3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s5",
+    "wp:Distribution/p2/s6"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “On migration the Turnstone is found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e56128390afb3a6e008359a04ff0b86379fd2b94804df34075462597aa3b580e",
+   "note": "The book says \"On migration the Turnstone is found along the entire coast line of Europe and on many inland waters\", so the bird is found in Europe, which fits \"Lives\". The book means only the coasts and inland waters, which the rule allows.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Arenaria interpres",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “On migration the Turnstone is found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5d609db5d3313d23d22d683ce66f25ab20daad36904cd97a5d4f6d6c890d9647",
+   "note": "The book says the bird \"is generally distributed in North America\", so it is found there, which fits \"Lives\". Whether the book means every land the area holds (such as the Caribbean islands) is not shown, but the rule allows a whole fill.",
+   "rests_on": [
+    "nest4"
+   ]
+  }
+ ]
+}

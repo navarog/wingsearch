@@ -168,9 +168,14 @@ jobs:
   # Two things move these numbers. GitHub's machines differ: the same tests took between
   # two thirds and four thirds of the time from one of those two runs to the other. And a
   # test added anywhere before the slow ones moves the cuts: the slowest of nineteen can
-  # come to a little over 8 minutes, and that of twelve to 10. The limit is for a stuck
+  # come to a little over 8 minutes, and that of twelve to 10. Every number above is of
+  # the list with the part about the bird on twenty birds. With 110 the list is a quarter
+  # longer and takes a quarter more time in all, and one machine's times laid on both
+  # lists make the slowest shard longer by an eighth to a third at those numbers of
+  # shards and by a quarter as nineteen: about 9 minutes of tests, with three more shards
+  # near it, which no run of the workflow has timed. The limit is for a stuck
   # run, not for a slow machine or a suite that has grown: it is four to five times the 8
-  # or 9 minutes expected for the slowest job. A shard that is slow by the three files
+  # to 10 minutes expected for the slowest job. A shard that is slow by the three files
   # named above gets shorter only when their tests do. When a shard that holds none of
   # them takes over 8 minutes, add shards.
   browser-tests:

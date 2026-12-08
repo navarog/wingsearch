@@ -1,0 +1,26 @@
+{
+ "bird": "Podargus strigoides",
+ "files": {
+  "sections/wikipedia/Tawny_frogmouth.html": {
+   "url": "https://en.wikipedia.org/wiki/Tawny_frogmouth",
+   "fetched": "2026-12-06T16:58:06Z",
+   "bytes": 275560,
+   "sha256": "ccfb1ea516f4c77e52d70282621d7e39465042bebc547ad40cbb8707b59a00ce",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q788512.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q788512.json",
+   "fetched": "2026-12-05T03:07:00Z",
+   "bytes": 126631,
+   "sha256": "15b06b81f280271c744ec2f9d2807b8598dc218357275eb835c88f7f0298cf8b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q788512.html": {
+   "url": "https://www.wikidata.org/wiki/Q788512",
+   "fetched": "2026-12-06T16:58:32Z",
+   "bytes": 460092,
+   "sha256": "e35bccab0d37c0c3d0f6e16a6d9790910f810e02517c6bf1cff72a6cb1db20c2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

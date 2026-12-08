@@ -1,0 +1,53 @@
+{
+ "id": "coues1903-1-leaf333",
+ "volume": "coues1903-1",
+ "leaf": 333,
+ "page": "277",
+ "page_from": "the scan data",
+ "source": "keytonorthameric01coue/n330_w1200.jpg",
+ "source_sha256": "31f25cbce73506788c9d69543b9344ed18600fac1f608568e30b19411206ab87",
+ "source_size": [
+  2195,
+  3532
+ ],
+ "box_set_by_eye": [
+  1245,
+  462,
+  2060,
+  1024
+ ],
+ "cut": [
+  1245,
+  462,
+  2060,
+  1024
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-1-leaf333.webp",
+ "size": [
+  480,
+  331
+ ],
+ "bytes": 16334,
+ "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+ "lettering": "Ad. nat. del. E. C. (in the caption)",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; Elliott Coues died in 1899",
+  "makers": [
+   "coues"
+  ],
+  "published": 1903
+ }
+}

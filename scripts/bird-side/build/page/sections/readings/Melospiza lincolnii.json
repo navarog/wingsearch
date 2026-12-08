@@ -1,0 +1,799 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small sparrow often keeps out of sight beneath thick cover on the ground. It can be told by its song, which is sweet and like a wren’s.",
+   "key_sha256": "91db50522929b914f789eeaaa504d2d7db6f650fccf7e64ad6209102120f730f",
+   "note": "The grounds say \"small sparrow\" and \"often stays hidden […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very secretive bird. Even where it is common, people often neither see nor hear it.",
+   "key_sha256": "168063610c43a51f64cc80268ea7e4f7133253c3fb4474112d4ea5da168d0994",
+   "note": "The grounds say \"a very secretive […]\". The line keeps \"very\" and \"often\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its skulking, and its liking for places thick with cover, make it hard to say exactly how far its range goes.",
+   "key_sha256": "e454996197185923cdfab30a7b211fe48d9b2ccaa97b259e80dc52642e782102",
+   "note": "The grounds say \"skulking behavior ... preference for densely […]\". The line paraphrases this faithfully.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a peculiar species, not so well known as it might be”, and says it keeps very close in shrubbery.",
+   "key_sha256": "7e4b06c1c3a0415ff3967af0078380d136398ed6f640447d131fe10cfb40fb8b",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: \"a peculiar species, not so well known as it might be ... keeping very close in shrubbery\". The quote and the year match.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female have the same plumage. A grown bird is olive-brown above, streaked with dark; its breast is light brown with fine streaks, its throat and belly white.",
+   "key_sha256": "bbe4019ae75871acf0114dc146478dc86933b28077c7a3bbcec9fe0d528feb6b",
+   "note": "The grounds say \"dark-streaked olive […]\" and \"Males and females […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: how far the buff colour spreads varies a great deal, but a band across the breast always shows.",
+   "key_sha256": "76288ace15bfab2084c9dbf5b276ca22db617935a9d39325334cf9570dd0bac4",
+   "note": "Coues 1903 says \"extent and intensity of this buff very variable ... but a pectoral band is always evident\". Leaving out \"intensity\" is only an omission.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is brushy country with plenty of cover, often close to water.",
+   "key_sha256": "dbeb1b3aff8a3b3e7879498c5bf30db70d2d6a6c6099946d761db427508a7f55",
+   "note": "The grounds say \"well-covered brushy […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly found in wet thickets, in bogs with shrubs, and in places where moss is the main plant.",
+   "key_sha256": "5b4b772568ff018fef6aac69c106c9226a978e2c1f4a8504c8c152b00259c94a",
+   "note": "The grounds say \"found mainly in […]\". The line keeps \"mainly\", and \"moss is the main plant\" renders \"moss-dominated\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it migrates, bushes and thickets are its home, especially along rivers and streams.",
+   "key_sha256": "a8b61a0e41d0eb9ad905ec81fef27254d65ca05de2394a714ec583b2cc7938dc",
+   "note": "The grounds say \"During migration, it […]\". \"Along rivers and streams\" is a plain rendering of \"riparian\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives mostly on small seeds, from grasses and weeds. In the breeding season it feeds mainly on arthropods, such as moths, flies, beetles, spiders and mayflies.",
+   "key_sha256": "99bf5492c0fa5bf1b28ff363b7376d6838a6c52a89f6faca2e177bb50336075d",
+   "note": "The grounds say \"the majority of […]\" and \"mainly feed on […] ... spiders, beetles, flies, moths ... mayflies\". Every example the line names is in the source list.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly feeds on the ground, among dense plants. It catches prey in its bill while hopping, and typically swallows it whole.",
+   "key_sha256": "d412973203c882fb5dd8838c2c5870474a3bc267dbdf6a25549a1ca8983f4f82",
+   "note": "The grounds say \"mostly forage on […]\". The hedges \"mostly\" and \"typically\" are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "15701c46f5e5d5c19dd2f8ccd8e7873b8ace880bcd2efe854ace46bd7121b518",
+   "note": "The grounds say \"Clutch size is […]\", and \"usually\" keeps the hedge of \"typically\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12–14 days",
+   "key_sha256": "6f4172a802428c8bab9330904e90b7122347d3478289a0f33ad66abb7605b6c4",
+   "note": "The grounds say \"Incubation lasts for […]\". The figure, the unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: about […]",
+   "key_sha256": "68d809ba2c5d1ee431416369b3cb820ab13601a61f7ef2d4295d8940b8432493",
+   "note": "The grounds say the young \"leave the nest […]\", which matches the figure, the hedge and the label.",
+   "rests_on": [
+    "wp:Reproduction/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest in early June. It lies on the ground, under thick grass or shrubs: a shallow open cup made of grasses or sedges, well covered.",
+   "key_sha256": "20e54ab87de2fbc103805348e948329f540b5081c73f04e9dd61a6f4ee63cfb9",
+   "note": "The grounds say \"In early June […]\" and \"a well-covered […]\". The line leaves out the \"usually inside…\" detail, and that is allowed.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: greenish-white to pale green, with reddish-brown spots. The eggs are oval.",
+   "key_sha256": "9611ff89002382024cdfe51cbb460b9de9ef542f246cb2018a043c8350089d00",
+   "note": "The grounds say the eggs are \"oval in […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: they cannot be told with certainty from a Song Sparrow’s eggs, though on average they are smaller.",
+   "key_sha256": "39e3134925d2d8a3c599d3047efdbc5a11e018b8665cd98bc67fcf62196a7615",
+   "note": "The source is Coues, Key to North American Birds, 1903, a book, so \"A 1903 book\" is right. It says the eggs are \"not distinguishable with certainty\" from the Song Sparrow's and \"they average smaller\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays an egg a day and starts to sit before the last is laid. The male does not sit.",
+   "key_sha256": "11a44f851bf8a3421cec46df1dc6d15d1f09f36526252d7c2066583f21bf75d5",
+   "note": "The grounds say \"One egg is […]\", which carries every part of the line.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As far as is known, only males sing. Their song is sweet and gurgling, like a wren’s; within its genus, Melospiza, it is unique.",
+   "key_sha256": "fd62891d436079f0fae55c367074cab328d5f9cc46d4906aac7030f5d25b3a78",
+   "note": "The grounds say \"Only the males […]\", which carries \"As far as is known\". They also say the song is \"unique […]\" and \"a sweet, wrenlike […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "song1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it opens with several quick, high notes, then turns into a trill that begins low, jumps up suddenly and then drops.",
+   "key_sha256": "ea5e074346ff1ef5241771fb8a77cb6ab4ee6d88f70ac9845a960c79553e6379",
+   "note": "The grounds say \"there are often […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "types",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song types of one bird, on average: 3.7 types",
+   "key_sha256": "86ec8460e8349559ab30a7e5b8c0b6ca593bdb67394cc4d18f7e9b543cb4b1a3",
+   "note": "The ground says \"an average of […]\". The figure, the unit and the hedge \"on average\" all match.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "sing1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings only when the breeding season begins, before the eggs are sat on, and most often in the morning.",
+   "key_sha256": "f5f9dfba79fb8d003210674650d31026643623890ea51932813702d5e7088477",
+   "note": "The ground says \"most frequently in […]\". The line keeps both the \"only\" and the \"most often\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s7"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole for the book’s “N. Am. at large”, and the South of the United States for its “the South”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9f3b91f070cebb33ac6bdb096ca8df1766c164e57ca0af6cfb151d44a6a7de3b",
+   "note": "The legend fills North America under Lives for \"N. Am. at large\" and the South (United States of America) under Winters for \"winters in the South\". The ground lists the book's other places as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "name1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in mountain zones, the subalpine and the montane, across Alaska, Canada, and the west and north-east of the United States. Towards the east of its range it is less common.",
+   "key_sha256": "3593220adb95560a2f4090097671e113fd1bab99a76d009bfd2245705f676651",
+   "note": "The ground says \"subalpine and montane […]\" and \"less common in […]\". The line restates both faithfully.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it less numerous in the Atlantic States than in the interior and the West.",
+   "key_sha256": "1fb9a535761674580367fdfd70b90669ea0da9d72fcbd5c75a56d5299859dc60",
+   "note": "Coues 1903 says \"less numerous in the Atlantic States than in the interior and West\". The kind of source and the year are right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it goes to the southern United States, and on down to Mexico and the north of Central America.",
+   "key_sha256": "267fd9346dbdd55338ecc8cef93370d66bbb5e1ba330c7a25b20608fb28380ac",
+   "note": "The ground says \"wintering range extends […]\". Leaving out the passage-migrant clause is not a fault.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it going south in winter as far as Panama.",
+   "key_sha256": "fa0c345d186d949cd21e62b08d2045311c0b17ef6f221ddceeb346e4b56daa9f",
+   "note": "Coues 1903 says \"S. in winter to Panama\", which the line matches.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a less common bird. It says little has been recorded about it, because it is secretive and breeds only in boreal regions.",
+   "key_sha256": "12caf9930e71cddf9ac7a522e21ed893b763a712ea5bb18e06cc8586a5cd1011",
+   "note": "The grounds say \"a less common […]\" and \"poorly documented because […]\". The line's \"only\" renders \"solely\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How good a male’s songs are is linked to the shape of his bill: the lower the bill is for its width, the poorer the songs.",
+   "key_sha256": "8b04f6aa1737e9753ed2ceb4509a8c66106f64e19f2fb04ca2a37ca13a525abf",
+   "note": "The ground says \"male bill shape […]\". The line restates this correctly.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male hatched later in the season tends to have a bill less fit for the kind of song that draws females, and so breeds less well.",
+   "key_sha256": "9483902a2b2d2fb77b716b7127d2c730f72549747269c635d692960a9c0b8faa",
+   "note": "The ground says males hatched later \"tend to have […]\". The line keeps the hedge \"tends\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its first day out of the nest a young bird mostly cannot fly. It learns fast: by day six it manages over 10 metres in one flight.",
+   "key_sha256": "63c40b0292e85cf4336095a982a98995ba4540aa67c793493477777d2e7d00a6",
+   "note": "The line matches \"mostly flightless their […] … quickly improve … by day six […]\"; the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Lincoln of the name is Thomas Lincoln, from Dennysville in Maine. His friend John James Audubon named the bird after him.",
+   "key_sha256": "61ecbacfa09b9da39bc5a4936784be12ead72db601da33f34f2ed8191b5ce3f9",
+   "note": "The line matches \"named by John […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says Lincoln shot the bird in Nova Scotia in 1834, on a trip he made with Audubon.",
+   "key_sha256": "e5605abfefec9d0bec93829fc9b203f26f7c149727ae9e111dd1a42318083c8a",
+   "note": "The ground says \"Lincoln shot the […] it is a sentence of the Wikipedia article as the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, which calls the bird Lincoln’s Song Sparrow, says the name is for Thomas Lincoln, “who accompanied Audubon to Labrador in 1833”: another place, and a year earlier.",
+   "key_sha256": "6e7aeaf11603b7f4acb46d4f3b4ef7a9ddc28c10562a8295ba189f18971ff536",
+   "note": "Coues 1903, p. 416 reads \"To Thomas Lincoln, who accompanied Audubon to Labrador in 1833 … Lincoln’s Song Sparrow\". Set against Wikipedia's \"Nova Scotia in 1834\", Labrador is another place and 1833 is a year earlier.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Melospiza is a genus of three species. The other two are the song sparrow and the swamp sparrow.",
+   "key_sha256": "28de4f6cea97108033e727dd748a588d8daf952814592a1694c96b72021462a0",
+   "note": "The line matches \"one of three […] … and the swamp sparrow\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Lincoln's sparrow”, the revision of 6 August 2026: no sentence speaks of either. Wikidata, item Q692323, as it stood on 14 November 2026: the status, and nothing on either. Coues, 1903, vol. 1, pp. 416–417: nothing on either.",
+   "key_sha256": "3c479e73922e0fa2cbc5f85c11236f70b4deb892d3f4c43e994e090b9bcd8745",
+   "note": "No sentence, list or box row of the article names a threat or a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only P141 least concern. Coues' \"less numerous in the Atlantic States\" is about where the bird is common, not a trend."
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds at least from N. New York and New England to Arctic regions”, and the map does not draw it: a limit (“from … to …”): the book says from where to where it breeds, not that it fills those lands.",
+   "key_sha256": "2a02079ec9d73e5c71677d06215c3d5aa88af078816931ade6a96ec7654f23a2",
+   "note": "\"breeds at least from N. New York and New England to Arctic regions\" is a from–to limit of the breeding range. The map's list \"Named in the book, not drawn\" holds it.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the West S. at least to mountains of Colorado and California”, and the map does not draw it: a direction and a limit (“S. at least to”), and what the limit names is mountains.",
+   "key_sha256": "373f68b2aab1b56e836bfcd39dff29784d68ed34a595a0cb9e22ba827a3207a5",
+   "note": "\"in the West S. at least to mountains of Colorado and California\" is a direction and a limit, and what it names is mountains. The map lists it as not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. in winter to Panama”, and the map does not draw it: a limit (“S. … to”): the book says how far south it goes in winter.",
+   "key_sha256": "9cad300f2666f428798c54e2b6245d8f7b422e2e20d4a446b8836bdd0a52cf8c",
+   "note": "\"S. in winter to Panama\" is a southward limit of the winter range. The map lists it as not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are a 1903 book’s, but for Canada, Alaska and the Northeast of the United States as breeding lands and Mexico as a winter land, which two sentences of Wikipedia’s add. The west of the United States, where the first line below also has the bird breeding, is not marked as a breeding land.",
+   "key_sha256": "02596c6b850fddb4b9afd36d1f39dbfca9db6191c9a6150d1e0a13ec3c3dfed8",
+   "note": "The map's Lives: North America and Winters: South (US) follow the book's \"N. Am. at large\" and \"winters in the South\". Canada, Alaska and the Northeast as breeding lands and Mexico as a winter land rest on the two Wikipedia sentences. The west of the US is named for breeding in the line \"the west and north-east of the United States\" but is absent from Breeds, as the note says.",
+   "rests_on": [
+    "name1",
+    "habitat2",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p3/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am. at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7704ca392ce2c98ed367e999bb8791ac0f3023eb53cc79b13d46af9c445ec048",
+   "note": "The 1903 book says \"N. Am. at large\", which names North America as a place where the bird is found. That fits \"Lives\"; under the rule the whole area is filled even though the book's \"N. Am.\" need not cover every land listed.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South (United States of America)” (a region of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in the South”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c67c80aa7912cdca00cd827797495d494eb460bc654fa389496439e3a1963192",
+   "note": "The book says \"winters in the South\", which in this key to North American birds is a short name for the southern United States. It is a wintering statement, so \"Winters\" fits.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "31e1017d337261cb93f658edb173f79e9318b6d5613d6c4392b1dc0d93dc560a",
+   "note": "\"Its breeding habitat […]\" names Canada as a breeding place with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c9680796ed0d7a1033e80fac860a7315415ee6f00a1a5829b7a396c616d75f1e",
+   "note": "The same sentence names \"Alaska\" in the breeding habitat with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northeast (United States of America)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northeastern and western United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e1f87c6c308df35db8d2d358be805ac3310e57f27861fd4d03366d23d3160188",
+   "note": "\"the northeastern and […]\" is in the breeding habitat. \"less common in […]\" speaks of numbers, not absence, so it does not unsay breeding.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b99183ae3daa378bca6d2f3cbdace10e6f04d016f856618b569f78bcee436f35",
+   "note": "\"Its wintering range […]\" puts Mexico inside the wintering range.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The secretive sparrow",
+   "key_sha256": "8b75c48da5e623387001b3fa491f71e3ff0a023f90aa986a3b231dcdbf772af7",
+   "note": "The article says \"Lincoln's sparrow is […]\" and \"often stays hidden […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Vocalizations/p1/s1",
+    "wp:Habitat_and_distribution/p3/s3",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "1bd1e87916266bfad012228ec550f467d9597135606d291165a53a1cf2a6bc21",
+   "note": "Coues gives \"Length 5.50–6.00\" for ♂ ♀. In inches this is 14.0–15.2 cm, a length.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "8e3340c06e748f64cd8356f2677bd6c64596683fd21989c1e81dfa438a1ca620",
+   "note": "The figure comes from Coues, Key to North American Birds, vol. 1, 1903, p. 416, so \"a 1903 book\" is the right kind of source and year.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "9056afc88f690c477cde124348570e89ab03d9032fa0c858341095ff4ed66c81",
+   "note": "Coues gives \"extent 7.75–8.25\", the spread of the wings. In inches this is 19.7–21.0 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the same book.",
+   "key_sha256": "adc326a2264c86968c51a3814f0294b82e9781ce069872d3872654c842907853",
+   "note": "The wingspan figure comes from Coues, Key to North American Birds, 1903, p. 416 ('extent 7.75–8.25'). That is the same book as the length row, and 7.75–8.25 in converts to 19.7–21.0 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, full-grown",
+   "key_sha256": "a508452761bb74111c84123742e7a1813def79deac02d391d7f0a4c3fa64ca33",
+   "note": "Wikidata gives 'mass: 18.8 gram' with the role 'adult weight', which carries 'How heavy, full-grown'.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "457e3dc8c68a622068a6909ef39d0c35116d9592762500e861188d0b3d087300",
+   "note": "The 18.8 g figure stands as a statement in Wikidata's item Q692323, so 'Wikidata's figure' is correct.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "9235fef1fccc92192db1a9c9c1133132d98269adafad2f7afcfeee0dd86455df",
+   "note": "Coues gives 'Length 5.50–6.00' for both sexes, which is 14.0–15.2 cm, so the row name 'Its length' fits.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8c09823857a4a2322a0861acaa9288f6775f23e38bf10e623ad267eabfa565db",
+   "note": "Coues's 'extent 7.75–8.25' is the spread of the wings, 19.7–21.0 cm, so 'Its wings, spread' fits.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aa4e500610e2cf59ed706ba990e23c4aa89d5c3fd0f96b8f182e4bdc4b62c726",
+   "note": "What stands under the title is length, wingspan and weight figures plus plumage descriptions from Wikipedia and Coues, so 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which the page shows after the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two calls, in Wikipedia’s words",
+   "key_sha256": "607b4cc53c6a292f5fe827c41f25098d8830e19c80102f67064c2492ef84c8e3",
+   "note": "Wikipedia says 'This bird has […]'. The block quotes those words.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melospiza lincolnii",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song and calls",
+   "key_sha256": "849e2a60b2b767475e1cdc1dd483fea0c7639590721fe488f962c58463c357fa",
+   "note": "The section holds the song sentences ('sweet, wrenlike, gurgling song', '3.7 different song types', when it sings) and the two calls ('tup or chip', 'zeet'), so 'Song and calls' fits.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4",
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s7",
+    "wp:Vocalizations/p2/s1"
+   ]
+  }
+ ]
+}

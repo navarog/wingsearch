@@ -1,0 +1,66 @@
+{
+ "bird": "Aquila nipalensis",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "A winter visitor to Northern India",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-eastern-europe",
+   "kind": "lives",
+   "words": "Eastern Europe",
+   "fact": "map2"
+  },
+  {
+   "area": "MNG",
+   "kind": "lives",
+   "words": "Mongolia, Southern and Eastern Siberia, and China",
+   "fact": "map4"
+  },
+  {
+   "area": "RU-region-siberian",
+   "kind": "lives",
+   "words": "Mongolia, Southern and Eastern Siberia, and China",
+   "fact": "map4"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Mongolia, Southern and Eastern Siberia, and China",
+   "fact": "map4"
+  },
+  {
+   "area": "KAZ",
+   "kind": "breeds",
+   "words": "Kazakhstan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SAU",
+   "kind": "winters",
+   "words": "Saudi Arabia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "ranging south as far as Khandesh, Seoni, and Raipur",
+   "why": "a limit (“as far as”): the book says how far south in India the bird goes, and none of the three names is an area of the map’s set",
+   "fact": "nd1"
+  },
+  {
+   "words": "North-eastern Africa",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "parts of Central Asia",
+   "why": "the book names only “parts” of it, among them Mongolia, Southern and Eastern Siberia, and China",
+   "fact": "nd3"
+  }
+ ]
+}

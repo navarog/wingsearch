@@ -1,0 +1,26 @@
+{
+ "bird": "Larus dominicanus",
+ "files": {
+  "sections/wikipedia/Kelp_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Kelp_gull",
+   "fetched": "2026-12-06T16:54:27Z",
+   "bytes": 199582,
+   "sha256": "1ec523874bd080660db5f20dc9472fbe995413c0abc24c0d3d5102bdabf40f3f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1127687.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1127687.json",
+   "fetched": "2026-12-05T03:02:58Z",
+   "bytes": 158235,
+   "sha256": "f9e74f67fcf66fbc233770c557f6b7f6542137e103f890ac7119efc2722cd9b9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1127687.html": {
+   "url": "https://www.wikidata.org/wiki/Q1127687",
+   "fetched": "2026-12-06T16:54:43Z",
+   "bytes": 577239,
+   "sha256": "d1d349d228dd983e9a54cf8f5e641ff2411d58a962d6297845263b057ccd260f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

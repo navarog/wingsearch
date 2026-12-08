@@ -1,0 +1,816 @@
+{
+ "bird": "Garrulus glandarius",
+ "slug": "eurasian-jay",
+ "name": "Eurasian Jay",
+ "sources": {
+  "wikipedia": "Eurasian_jay",
+  "wikidata": "Q25354"
+ },
+ "why": [
+  "The lead is the buried acorn: the article has the jay hoarding acorns by habit and names it as what mainly spread the European oak before people planted it; the second word of its scientific name means “of acorns”. The one figure of the lead is how far an acorn was carried.",
+  "Where the sources give numbers they are drawn: the length against the spread wings and the 1899 book’s wing, the days on the eggs against the days before the young fledge. The map is the 1899 book’s and shows Europe alone; the line under it says what is missing. The oldest bird on record stands under Conservation, beside the book’s account of why the jay had grown scarcer."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The buried acorns",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The jay is a habitual hoarder of acorns, the seeds of oak trees: it buries them to use in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "It hides food at every time of year, but most busily in autumn.",
+      "on": [
+       "wp:Diet/p1/s2",
+       "wp:Diet/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "On record: one acorn carried as far as",
+       "stat": {
+        "id": "carry",
+        "fig": "20",
+        "unit": "km",
+        "as": "as far as 20 km",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Jays were once the main means by which the European oak moved about and multiplied. That was before people began to plant the tree widely as a business.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "One jay is able to spread over a thousand acorns in a year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Jays get the credit for how quickly oaks spread north once the last ice age was over.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "34–35",
+        "unit": "cm",
+        "as": "34–35 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "52–58",
+        "unit": "cm",
+        "as": "52–58 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its plumage is pinkish brown, with a white rump and a mainly black tail. The whitish throat has a bold black moustache stripe along either side.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On its upper side the wing carries a patch of bright blue with fine bars of black, and bars of white and black besides.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a woodland bird. It lives in mixed woods, above all where there are oaks.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In recent years jays have started to move into towns and cities. A possible reason is that their woodland home keeps being worn away.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1899 book calls it an inhabitant of woodlands, wary and given to wandering.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "acorns",
+        "to": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for food up in the trees and down on the ground. Invertebrates of many kinds are on its list, many insect pests among them.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also takes seeds, such as those of beech, and fruits: rowan berries and blackberries, for example. Eggs, young birds, bats and small rodents are taken too.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "3–6 eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "5–6 eggs",
+         "to": "5–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "What an egg weighs",
+       "stat": {
+        "id": "eggw",
+        "fig": "8.5",
+        "unit": "g",
+        "as": "around 8.5 g",
+        "on": [
+         "wp:Breeding/p1/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "16–19",
+         "unit": "days",
+         "as": "16–19 days",
+         "on": [
+          "wp:Breeding/p1/s9"
+         ],
+         "others": [
+          {
+           "id": "incub-wd",
+           "wd": "P7770"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Days before the young fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "19–23",
+         "unit": "days",
+         "as": "19–23 days",
+         "on": [
+          "wp:Breeding/p1/s11"
+         ]
+        }
+       }
+      ],
+      "note": "The female sits on the eggs. Both parents feed the young and look after them."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female both build the nest. It usually sits in a tree, on a branch or in a fork near the main trunk, 2 to 5 m up.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: an open cup of short twigs, lined with fine roots and grasses.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale, between green and olive brown, with fine darker speckles. One is laid each day, as a rule early in the morning.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The parents feed the fledged young up to an age of 6–8 weeks. Only one brood is raised in a year.",
+      "on": [
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call most typical of a jay is a screech, harsh and rasping. The bird gives it on sighting predators of various kinds; it is an advertising call too.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mimic1",
+      "say": "The jay is a well-known mimic. Often it sounds so much like some other species that you can hardly tell what it really is unless you see it.",
+      "on": [
+       "wp:Voice/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "mimic1b",
+      "say": "It imitates birds of prey: a common buzzard’s mew, for example, or the cackle of a Eurasian goshawk.",
+      "on": [
+       "wp:Voice/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "found throughout the suitable wooded portions of Europe",
+       "to": "found throughout the suitable wooded portions of Europe"
+      }
+     },
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "tolerably common throughout England and Wales",
+       "to": "tolerably common throughout England and Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "In Scotland the Jay is very local",
+       "to": "In Scotland the Jay is very local"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "In Ireland it is very local",
+       "to": "In Ireland it is very local"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "now reaches to Glengarry, Inverness-shire",
+       "to": "now reaches to Glengarry, Inverness-shire"
+      },
+      "why": "a limit (“reaches to”): how far north in Scotland the range had come; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "South of the Arctic circle in Scandinavia",
+       "to": "as far east as the valley of the Volga"
+      },
+      "why": "limits of the range in the north and the east: two lines of latitude and the valley of a river; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "down to the Mediterranean and Black Seas",
+       "to": "down to the Mediterranean and Black Seas"
+      },
+      "why": "a limit (“down to”), and two seas, not lands"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole. The book means less: its suitable wooded parts, south of the Arctic circle in Scandinavia and of about 63° N. in Russia. In Scotland and Ireland it calls the jay very local, and in Ireland has it almost only in the east and south.",
+    "on": [
+     "habitat2",
+     "range1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The fills are from a book of 1899: Europe, filled whole though the book sets it limits in the north and the east, and inside it England, Wales, Scotland, Ireland and Northern Ireland. North-west Africa and the parts of Asia that a line below names are not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range is vast. It starts in north-west Africa and western Europe, reaches the Indian subcontinent, runs on to Asia’s east coast and, farther south, into south-east Asia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Over so wide a range the jay has evolved into several distinct forms, or races. They differ in looks, most of all between the far ends of the range.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1899 book says the jay had become less abundant than before, chiefly because it was disliked for stealing eggs, and partly because its blue wing feathers were prized for making artificial flies.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Even so, the book says, it manages to hold its own.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "The greatest age on record is 16 years plus 9 months: a jay of Skelton, York, in the United Kingdom, ringed in 1966; it was found dead in 1983.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "split1",
+      "say": "The IUCN and BirdLife International treat this jay as three species, not one.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A jay lies down on top of an anthill, wings spread, and lets formic acid be sprayed over its feathers. It does this so that its plumage stays free of parasites.",
+      "on": [
+       "wp:Health/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Reports say that jays, like other corvids, plan for needs still to come.",
+      "on": [
+       "wp:Intelligence/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When a male shares food with his mate as part of courtship, he takes into account what she wants.",
+      "on": [
+       "wp:Intelligence/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Latin. Garrulus means “chattering”, “babbling” or “noisy”; glandarius means “of acorns”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the jay in 1758 and named it Corvus glandarius.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognised in 1994, in eight groups",
+       "stat": {
+        "id": "subs",
+        "fig": "33",
+        "unit": "subspecies",
+        "as": "33 subspecies",
+        "on": [
+         "wp:Taxonomy_and_systematics/p2/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The National Trust names jays as a major spreader of the holm oaks of the Isle of Wight (at Ventnor), the biggest population of that tree in Northern Europe; they bury acorns of oaks other than the European oak too.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the lead has four tiles and the page ran long; the European oak and the ice age carry the point"
+  },
+  {
+   "say": "Its diet shifts with the seasons; what stands out is how much food it stores for winter and spring, above all acorns and beechnuts.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the lead says the same of the acorns"
+  },
+  {
+   "say": "An 1899 book lists worms, nuts, beechmast and fruit among its chief foods too, and says it takes the eggs and young of other birds to some extent.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; three of the book’s food words stand under the pictures"
+  },
+  {
+   "say": "For a corvid, a bird of the family Corvidae, it is fairly small: about the size of a western jackdaw.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page ran long, and the comparison helps only a child who knows a jackdaw and the word corvid; the figures and the ruler give the size"
+  },
+  {
+   "say": "The crown and the forehead are whitish, striped with black; an 1899 book speaks of a whitish crest, each feather tipped or striped with black.",
+   "on": [
+    "wp:Description/p1/s4",
+    "size2"
+   ],
+   "why": "the page ran long; the look has three lines already"
+  },
+  {
+   "say": "An 1899 book describes the adult male feather by feather: back light vinous-brown, wing-coverts barred with black, white and pale blue, under parts buffish-white.",
+   "on": [
+    "size2"
+   ],
+   "why": "a list of feather tracts in old terms; the article’s plainer words stand on the face"
+  },
+  {
+   "say": "The nest’s base is of twigs 3 to 15 mm thick; its lining is of moss, leaves, grass, roots and thinner twigs.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the 1899 book’s line under the nest names the stuff of the nest; Nesting is full"
+  },
+  {
+   "say": "Very occasionally a nest stands on a building.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "Jays normally breed for the first time at two years old, now and then at one.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "While the female sits, her food is brought by the male.",
+   "on": [
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "Nesting is full; the note under the ruler says who sits and who feeds the young"
+  },
+  {
+   "say": "An egg measures 31.3 mm by 23.0 mm; some eggs have streaks, black or brown, gathered at the broad end.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the egg’s weight is the figure a child can picture; Nesting is full"
+  },
+  {
+   "say": "An 1899 book: the eggs are greenish-grey and measure 1·2 by ·9 inches; the nest is often begun early in April and is fairly well hidden.",
+   "on": [
+    "nest2",
+    "size1"
+   ],
+   "why": "the article gives colour and size of the eggs in newer figures; the book’s clutch and its nest stand on the face"
+  },
+  {
+   "say": "An 1899 book found it still fairly common all over England and Wales, but very local in Scotland, where its numbers had gone down though its range had spread northward with the plantations, as far as Glengarry in Inverness-shire.",
+   "on": [
+    "habitat1",
+    "range1"
+   ],
+   "why": "the page ran long; the map’s legend has the book’s own words for England, Wales, Scotland and Ireland, and the box “About this map” names Glengarry"
+  },
+  {
+   "say": "For the IUCN one subspecies is a species of its own, the white-face jay, and a group of six subspecies another, the plain-crowned jay.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ],
+   "why": "names of two other birds; the line on the three species is enough for a child"
+  },
+  {
+   "say": "A male also thinks of what his mate wants when he guards food from other jays that would steal it.",
+   "on": [
+    "wp:Intelligence/p1/s2"
+   ],
+   "why": "the fun fact keeps to the sharing of food"
+  },
+  {
+   "say": "Mathurin Jacques Brisson, a zoologist from France, set up the genus Garrulus in 1760; today it holds three species, this jay among them.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ],
+   "why": "a fact of classification; Its names keeps to what the two words mean and who gave them"
+  },
+  {
+   "say": "Linnaeus gave “Europa” as the bird’s home; in 1903 Ernst Hartert narrowed that to Sweden.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "a point of naming rules, not for a child of ten"
+  },
+  {
+   "say": "An 1899 book says its natural note is a harsh screech, but that the bird has considerable powers of imitation.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the two lines of the article say the same of the screech and of the mimicry"
+  },
+  {
+   "say": "An 1899 book heads its account “The Jay” and gives the scientific name Garrulus glandarius.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page ran long; the heading tells no more than the page’s own title and the name Linnaeus’s line leads to"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight of the grown bird. The article has none; the one weight it gives is an egg’s, which stands under Nesting.",
+   "looked": "Wikipedia, “Eurasian jay”, the revision of 18 November 2026: one sentence of the section Breeding (paragraph 1, sentence 8) gives the weight of an egg, and nothing in the article gives the weight of a grown bird. Saunders, 1899, pp. 235–236: none. Wikidata, item Q25354, as it stood on 3 December 2026: one mass, 8.5 gram, marked “birth weight”; none of a grown bird.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 34–35 cm, the 1899 book about 14·25 inches, which is 36.2 cm and lies above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia’s 52–58 cm stands alone. Wikidata’s 0.54 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 56.",
+  "Days on the eggs: Wikipedia has 16–19 days, Wikidata 20 days (its source: the British Trust for Ornithology). Wikipedia’s stands on the ruler, Wikidata’s behind its “i” as another source.",
+  "The clutch: Wikipedia has 3–6 eggs, the 1899 book 5–6, which lies inside it; both are shown. Wikidata’s “litter size” is 4.6: no whole number, by its look a mean, and not shown.",
+  "The weight: no source in hand weighs a grown bird. The article weighs the egg (around 8.5 g, shown under Nesting); Wikidata’s only mass is 8.5 gram, marked “birth weight”, and is not shown. The generator finds the egg’s weight by its words, so the note in the sources has the form “Not shown:” and says what the article does have.",
+  "The egg’s colour: the article has pale eggs, from green to olive brown, with darker speckles; the 1899 book has greenish-grey. The article’s stands on the face, the book’s among the candidates.",
+  "A thousand acorns: the article writes the number as a word, which the generator cannot read as a figure, so it stands in a line and not as a large figure. A request is written.",
+  "The 20 km: the article’s hedge is “as far as”, which the generator does not know as a hedge; it is kept in the name over the figure.",
+  "The lead: the hoarding of acorns is taken as what the bird is known for; the blue wing patch and the mimicry stand under Size and look and under Behaviour and voice.",
+  "The map, Europe: the book’s words fill the continent, which in the map’s set holds Iceland, the Faroe Islands and the far north of Scandinavia and Russia, where the book does not have the bird. No sentence of the article names a land to take out.",
+  "The map, Britain and Ireland: England, Wales, Scotland and Ireland are listed as the book names them, though all lie inside the filled Europe and change nothing in the picture. The Ireland of 1899 is the whole island, so Ireland and Northern Ireland are both listed, as on the other pages of this half; the book has the bird almost only in the east and south of the island.",
+  "The map, Asia and Africa: no place is filled for a sentence of the article. The one sentence that gives the range names western Europe (inside the book’s fill), north-west Africa and the Indian subcontinent (no area of the set has either name), Asia only by its eastern seaboard, and south-east Asia as an end that would stand apart from the other fills. A whole continent is not filled for one seaboard; the line under the map says that these lands are not drawn. The lands in the article’s list of racial groups and in its captions are not sentences and are not cited.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says that the IUCN and BirdLife International divide the bird into three species, so that status may be meant for a narrower bird than the article’s; no source in hand settles it. The article’s box gives the same status without a year.",
+  "The subspecies: 33 in eight groups is one count, of 1994, as the article gives it; the article’s box repeats it.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The picture: the packet names no figure of the book for this bird, so the page has none and opens with its lead."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Taxonomy_and_systematics/p3/s1",
+   "why": "it says only that the IUCN and BirdLife International divide the bird into three species; it names no status and no year"
+  }
+ ]
+}

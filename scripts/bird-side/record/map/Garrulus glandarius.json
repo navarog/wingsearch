@@ -1,0 +1,58 @@
+{
+ "bird": "Garrulus glandarius",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "found throughout the suitable wooded portions of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "tolerably common throughout England and Wales",
+   "fact": "map2"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "tolerably common throughout England and Wales",
+   "fact": "map2"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In Scotland the Jay is very local",
+   "fact": "map3"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland it is very local",
+   "fact": "map4"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "lives",
+   "words": "In Ireland it is very local",
+   "fact": "map4"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "now reaches to Glengarry, Inverness-shire",
+   "why": "a limit (“reaches to”): how far north in Scotland the range had come; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga",
+   "why": "limits of the range in the north and the east: two lines of latitude and the valley of a river; the map draws whole areas and no such line",
+   "fact": "nd2"
+  },
+  {
+   "words": "down to the Mediterranean and Black Seas",
+   "why": "a limit (“down to”), and two seas, not lands",
+   "fact": "nd3"
+  }
+ ]
+}

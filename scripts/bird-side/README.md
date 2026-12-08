@@ -51,6 +51,14 @@ it, and a second run changes nothing. Read what the command says changed; where 
 words of the pages changed, run `add-labels.py` (below); then `npm run test:data`, and `npm run
 build-pages && npm run test:e2e`. A file of a hand-over that the tool neither takes nor knows to leave
 stops it before it writes anything: somebody has to say which it is (`TAKE` and `LEFT` in the tool).
+A `*` in a name of those two lists stands for one name and never reaches into a folder below
+(`build/page/sections/links/*.json` is a file a bird in that folder, and nothing below it), so a kind
+of file that a later batch brings in a folder of its own is asked about and never passed in silence;
+only a folder that is left whole is named with `**`. And a third list, `NEVER`, stands over `TAKE`: a file that a name of `TAKE` fits is
+refused all the same when it is a book's text layer or scan record, a picture of a book's page,
+anything in a folder of pinned sources or a layer of the map's source. `test_take_in.py` plants a file
+of each of those kinds among the files that are taken, and a page's picture and a folder of sources
+where neither list speaks, and requires each refusal.
 
 ## Where things lie
 
@@ -62,7 +70,8 @@ stops it before it writes anything: somebody has to say which it is (`TAKE` and 
 | `test_check.py` | plants faults in memory, one after the other, and fails when the check does not name one, at its place where it has one |
 | `test_take_in.py` | makes a hand-over of the repository's own pages in a folder of temporary files and holds the way in to it and to changed copies |
 | `with-sources.py` | the checks that need the pinned sources; run by hand where they are (below) |
-| `site-maps.py` | the build's measure of a map's pixels, on pictures the site's browser test takes of the site's own page |
+| `site-maps.py` | the build's measure of a map's pixels, on pictures the site's browser test takes of the site's own page; it answers the measure's one costly question, which paths hold a point, sooner than the build's tool and the same |
+| `test_site_maps.py` | holds that answer of `site-maps.py` to the build's own |
 | `add-labels.py` | adds the fixed words of the pages to the translation workbooks and makes the language files again |
 | `game-icons-license.txt` | the licence file of the collection the food icons are from, as it was fetched |
 | `record/facts/<bird>.tsv` | **the record**: every statement of the bird's page, one line for each thing it rests on |
@@ -88,7 +97,8 @@ sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every 
 | the build's own `test_map.py`, `test_page_maps.py`, `test_borders.py` (but for its one test that reads Natural Earth's layers) | inside `check.py` | `python3` |
 | `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`, in the workflow | `python3` |
 | `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`, in the workflow | `python3` |
-| `test/bird-side.test.mjs`: the three above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
+| `test_site_maps.py`: which paths hold a point, as `site-maps.py` answers it, is what the build's own tool answers, on rings made up for the test and on the base's own, and the build's function finds the same edges with either | `npm run test:data`, in the workflow | `python3` |
+| `test/bird-side.test.mjs`: the four above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
 | `tools/card-pages/bird-side.test.mjs`: the build serves the repository's files and fetches none ahead of time | `npm run test:pages`, in the workflow | a build |
 | `e2e/bird-side.spec.ts`: the part as a browser draws it, against the record and against the handed-over page; `site-maps.py` on pictures of every bird's map | `npm run test:e2e`, in the workflow | a build, `python3` |
 | `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |

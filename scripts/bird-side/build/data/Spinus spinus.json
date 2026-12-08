@@ -1,0 +1,781 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spinus spinus",
+ "common": "Eurasian Siskin",
+ "card": {
+  "id": 509,
+  "common": "Eurasian Siskin",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Subordinate Eurasian siskins regurgitate food for the dominant members of the flock.",
+  "power": "Each other player may give you 1 [wild] to lay 2 [egg] on any of their birds. If you receive fewer than 3 [wild], also tuck 2 [card] from the deck behind this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 339,
+   "page": "175",
+   "lines": [
+    [
+     339,
+     3
+    ],
+    [
+     339,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 339,
+     "page": "175",
+     "text_layer": "THE SISKIN. Carduelis spinus (Linnreus).",
+     "text": "THE SISKIN. Carduélis spínus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Carduelis spinus (Linnreus)",
+       "scan": "Carduélis spínus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Siskin”, Carduelis spinus (Linnæus): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 339,
+   "page": "175",
+   "lines": [
+    [
+     339,
+     5
+    ],
+    [
+     339,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 339,
+     "page": "175",
+     "text_layer": "The Siskin, or Aberdevine as it has been called since the time of Albin, is principally known in England and Wales during winter and on its migrations to and from its more northern breedingquarters; but there is evidence that it has bred, exceptionally, in Surrey, Sussex, and perhaps some other southern counties.",
+     "text": "The Siskin, or Aberdevine as it has been called since the time of Albin, is principally known in England and Wales during winter and on its migrations to and from its more northern breeding-quarters; but there is evidence that it has bred, exceptionally, in Surrey, Sussex, and perhaps some other southern counties.",
+     "differences": [
+      {
+       "text_layer": "breedingquarters",
+       "scan": "breeding-quarters"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 339,
+   "page": "175",
+   "lines": [
+    [
+     339,
+     12
+    ],
+    [
+     339,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 339,
+     "page": "175",
+     "text_layer": "From Perthshire northward, it nests freely in some of the old fir-wood districts, and suitable localities up to Caithness; in East Sutherland it is said to be resident, and it breeds in Ross-shire; but on the western side generally it is only a somewhat rare winter-visitor, and has not yet been traced to the Outer Hebrides nor the Orkneys, although it occurs on both passages in the Shetlands.",
+     "text": "From Perthshire northward, it nests freely in some of the old fir-wood districts, and suitable localities up to Caithness; in East Sutherland it is said to be resident, and it breeds in Ross-shire; but on the western side generally it is only a somewhat rare winter-visitor, and has not yet been traced to the Outer Hebrides nor the Orkneys, although it occurs on both passages in the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 339,
+   "page": "175",
+   "lines": [
+    [
+     339,
+     21
+    ],
+    [
+     340,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 339,
+     "page": "175",
+     "text_layer": "In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth; and southward, the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria, and",
+     "text": "In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth; and southward, the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria, and",
+     "differences": []
+    },
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "the Caucasus; while it is found on migration down to the Mediterranean, and in winter sometimes visits Morocco, Algeria and Tunisia.",
+     "text": "the Caucasus; while it is found on migration down to the Mediterranean, and in winter sometimes visits Morocco, Algeria and Tunisia.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n338/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     3
+    ],
+    [
+     340,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "Eastward it has been met with in Asia Minor, Northern Persia, and across Siberia to Northern China and Japan, being a favourite cage bird in the last country.",
+     "text": "Eastward it has been met with in Asia Minor, Northern Persia, and across Siberia to Northern China and Japan, being a favourite cage bird in the last country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     7
+    ],
+    [
+     340,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "The Siskin generally produces two broods in the year, and St. John found well-fledged young near Nairn as early as April 26th.",
+     "text": "The Siskin generally produces two broods in the year, and St. John found well-fledged young near Nairn as early as April 26th.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     9
+    ],
+    [
+     340,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "Firs of some kind or birches are the trees usually selected, and the nest, while occasionally placed at the top against the main-stem, is generally high up and at the end of a long lateral branch; yet sometimes it is built in gorse and other bushes. Fir twigs, fine roots and green moss are the materials employed to form a tolerably neat structure, which is lined with horsehair and a few feathers.",
+     "text": "Firs of some kind or birches are the trees usually selected, and the nest, while occasionally placed at the top against the main-stem, is generally high up and at the end of a long lateral branch; yet sometimes it is built in gorse and other bushes. Fir twigs, fine roots and green moss are the materials employed to form a tolerably neat structure, which is lined with horsehair and a few feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     14
+    ],
+    [
+     340,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "The eggs, usually 5 in number, are slightly smaller than those of the Goldfinch, rather bluer in ground-colour, and speckled with dull lilac and reddish-brown: measurements •65 by \"47 in.",
+     "text": "The eggs, usually 5 in number, are slightly smaller than those of the Goldfinch, rather bluer in ground-colour, and speckled with dull lilac and reddish-brown: measurements ·65 by ·47 in.",
+     "differences": [
+      {
+       "text_layer": "•65 by \"47 in.",
+       "scan": "·65 by ·47 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     17
+    ],
+    [
+     340,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "Siskins not unfrequently breed in captivity, but there is a difficulty in rearing the young, as in the earlier stages they appear to require Aphides^ such as infest the leaves and green shoots of the alder.",
+     "text": "Siskins not unfrequently breed in captivity, but there is a difficulty in rearing the young, as in the earlier stages they appear to require Aphides, such as infest the leaves and green shoots of the alder.",
+     "differences": [
+      {
+       "text_layer": "Aphides^",
+       "scan": "Aphides,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     20
+    ],
+    [
+     340,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "Later in the year, beechmast, and seeds of rag-weed and other plants are eaten.",
+     "text": "Later in the year, beechmast, and seeds of rag-weed and other plants are eaten.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     22
+    ],
+    [
+     340,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "The call-note is loud and clear, resembling the word zeisig, whence the bird's German name; the song is pretty and varied.",
+     "text": "The call-note is loud and clear, resembling the word zeisig, whence the bird’s German name; the song is pretty and varied.",
+     "differences": [
+      {
+       "text_layer": "bird's",
+       "scan": "bird’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     24
+    ],
+    [
+     340,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "The adult male has the crown, chin, and lores black",
+     "text": "The adult male has the crown, chin, and lores black",
+     "differences": []
+    },
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "above and behind each eye to the nape runs a broad streak of yellow",
+     "text": "above and behind each eye to the nape runs a broad streak of yellow",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     33
+    ],
+    [
+     340,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "Length 4-6; wing 2-8 in.",
+     "text": "Length 4·6; wing 2·8 in.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4·6"
+      },
+      {
+       "text_layer": "2-8",
+       "scan": "2·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     33
+    ],
+    [
+     340,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "Length 4-6; wing 2-8 in.",
+     "text": "Length 4·6; wing 2·8 in.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4·6"
+      },
+      {
+       "text_layer": "2-8",
+       "scan": "2·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "4·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 340,
+   "page": "176",
+   "lines": [
+    [
+     340,
+     33
+    ],
+    [
+     340,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 340,
+     "page": "176",
+     "text_layer": "wing 2-8 in.",
+     "text": "wing 2·8 in.",
+     "differences": [
+      {
+       "text_layer": "2-8",
+       "scan": "2·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n339/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "2·8",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "nest3",
+     "range1",
+     "nest4",
+     "nest5",
+     "nest6",
+     "range2",
+     "food1",
+     "voice2",
+     "look",
+     "size",
+     "len",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 339,
+   "parts": [
+    [
+     "In the north,",
+     "in Scotland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 339,
+   "parts": [
+    [
+     "In Ireland it",
+     "tolerably common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 340,
+   "parts": [
+    [
+     "An example of",
+     "p. 396)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "nest3",
+  "range1",
+  "nest4",
+  "nest5",
+  "nest6",
+  "range2",
+  "food1",
+  "voice2",
+  "look",
+  "size",
+  "len",
+  "wing"
+ ]
+}

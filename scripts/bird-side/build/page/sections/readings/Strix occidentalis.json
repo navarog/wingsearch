@@ -1,0 +1,1060 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Strix occidentalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This owl is a resident bird. Its home is old-growth forest in the west of North America.",
+   "key_sha256": "a26e106466e2867b3cb4a2eeba7c9ebfb367b35939ef24167e7928e2afa8c8eb",
+   "note": "The line matches \"a resident species […]\" and leaves out the nesting sites.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It occurs in forests of many kinds, hardwood and conifer alike. But it prefers old-growth forests and forests late in their growth, with a closed canopy and trees of uneven ages.",
+   "key_sha256": "4e2d17a00144a8d0a315b339d79383c89a1c268b695af5bf0b8aaf6625cd84b4",
+   "note": "The line follows \"occur in a […]\"; \"late in their growth\" is a plain rendering of late-successional.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main threat is generally taken to be the loss of habitat to timber cutting.",
+   "key_sha256": "7a6624aa4fbb63d2078f95bb67ddd4e17e039b4bd2a5c3afad2890ab2e27d055",
+   "note": "The line matches \"Habitat loss due […]\" and keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of its subspecies is often the subject of a dispute: conservationists on one side; developers, cattle grazers, loggers and other groups whose work can affect forest conservation on the other.",
+   "key_sha256": "86b0e094305b59e7c6d8ac857e698ec5ff1491cbf02a319f92bf04fc69e97d10",
+   "note": "\"Often the subject\" renders \"a frequent subject […]\", and the two sides are the groups the sentence names.",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book thought it “probably not so rare as has been supposed”. Wikipedia’s article says that every study of the trend in its numbers has found a decline.",
+   "key_sha256": "f017a634ec812b066777bbcfec99aaf3adaa514d0fd6191b8de60e6a3d7b13db",
+   "note": "The quote \"probably not so rare as has been supposed\" is Coues's, 1903, a book as the line says. \"All studies assessing […]\" carries the second sentence.",
+   "rests_on": [
+    "range",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, on average: 43 cm",
+   "key_sha256": "ed6b5bd65088d1889fba82ba05adf201b660636f88f2dd239c34654ffbb95fd4",
+   "note": "The sentence gives \"an average length […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, on average: 114 cm",
+   "key_sha256": "dd6a3ae5091a285b0a67a798c10bc87cb1c727b688ff3b2d944d18fc658d4b5e",
+   "note": "The sentence gives an average \"wingspan of 114 cm\", and the line names it as the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, on average: 600 g",
+   "key_sha256": "2ee0884cbacd2f9b7fe4fe2fa7a227dd23bd867602c5343f3d150e0fa0a1a709",
+   "note": "The sentence gives an average \"weight of 600 g\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the barring of its upper parts is mostly broken up into spots. On the head these are small, round and white.",
+   "key_sha256": "4139e8bf5c5cf7e93fe198449ae26e9ddeb921f8d1fb68cb4a2563d9c055d4db",
+   "note": "The line keeps the hedge of \"the barring broken up into spotting, for the most part\" as \"mostly\" and follows \"on head making small round white spots\"; the book is Coues, 1903.",
+   "rests_on": [
+    "spots"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below, the book finds bars everywhere, with little difference in pattern between belly and breast. The lining of the wings is tawny, fully spotted with dusky.",
+   "key_sha256": "4c52cc52c222887cac00f88f5084df7d54c3e958c043b3f94817e69021071eba",
+   "note": "The line matches \"markings being in bars everywhere, with little difference in pattern between the belly and the breast\" and \"lining of the wings is fully spotted with dusky on a tawny ground\".",
+   "rests_on": [
+    "under",
+    "lining"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book holds it against another species, which it calls “S. nebulosa”: “Decidedly smaller than that species”, it says, and the general brown “on the whole warmer”.",
+   "key_sha256": "481ba22ae1b0951b96227787cce53a64258a7410944993692c543516bccc6ad6",
+   "note": "Coues 1903 p. 629 says \"Decidedly smaller than that species\" of S. nebulosa and \"The general brown color of the bird is on the whole warmer than that of nebulosa\". The line names no year, so there is none to check.",
+   "rests_on": [
+    "smaller",
+    "warmer"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article sets it beside the barred owl, a similar-looking bird that is larger and greyer. The spotted owl’s marks below are cross-shaped; the barred owl has bars on the breast and streaks on the belly.",
+   "key_sha256": "434efdd455b04d38c96047cfc03f38001c30bf5d6459f9c97053ddaecae24bad",
+   "note": "The grounds say it is \"similar in […]\" with \"cross-shaped markings […]\". They give the barred owl as \"barred on the […]\" and \"larger and grayer\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "elev-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elevation, northern subspecies: 21–2,012 m",
+   "key_sha256": "93ac6b33fe3fb0fa941cdd2e2ee2709ec351a7a278f7c21b425d9e888605156c",
+   "note": "The sentence gives \"70–6,600 feet […]\".",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "elev-c",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elevation, California subspecies: 300–2,590 m",
+   "key_sha256": "03fd02d79c48c2367b36ce62bfbfb21104ccf9cc16b41a97548613e543f0bc3b",
+   "note": "The sentence gives \"1,000–8,500 feet […]\".",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "elev-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elevation, Mexican spotted owl: 1,800–2,600 m",
+   "key_sha256": "ffdb89604b1228709897b5128da8f8151aba861f3e47abd27d7c98731788224f",
+   "note": "The sentence gives \"(6,000–8,500 feet […]\".",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big trees seem to be what all three subspecies prefer for nesting and for roosting. They generally seek a canopy that covers more than 40%, often more than 70%.",
+   "key_sha256": "c7b9c3f1bba051d1c9f63e1fb73849762156871c276bd74b379543ee06a1e8f7",
+   "note": "The line keeps the hedges \"seem to constitute […]\".",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chaparral and pinyon woodland may serve the Mexican subspecies too, including places in deep canyons with steep walls and little canopy cover.",
+   "key_sha256": "d64b210677e0f6c60b128cd3d452c540ed24b8d08e8ba64f8f9c9eab5ab8fb9a",
+   "note": "The line keeps the hedge in \"The Mexican subspecies […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Woodrats are its most common prey overall. Northern flying squirrels are also among the animals it takes most often; they may make up more than 30% of its prey.",
+   "key_sha256": "6cec9594c95ddc097d177bd09b1d6e60b939a070dcadc9a88b173bafe1cff98b",
+   "note": "The grounds say \"Species taken most […])\".",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s5"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food varies from place to place, yet most of it is a few kinds of mammal. In some parts of the range, other mammals make up much of it: rabbits, snowshoe hares, voles, pocket gophers, deer mice and several kinds of squirrel, for example.",
+   "key_sha256": "ed5cdd1ead5ebd057ba8af784f45fb954ea15925092e7cfa7929cd9f9a3567a2",
+   "note": "The grounds say \"Although diet varies […]\". They also say \"In some portions […]\", and the listed animals match.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s4",
+    "wp:Lifespan_and_mortality/p3/s6"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bats, and prey that are not mammals, are taken less: birds such as jays, woodpeckers and smaller owls, and also insects, reptiles and amphibians.",
+   "key_sha256": "e9bbe0d14053599dd57b7ff371ff41a468a8e6f88c46101249f6dea37e35a5b2",
+   "note": "The grounds say \"Bats and non […]...), amphibians, reptiles, and insects\". Leaving out passerines is no fault.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s7"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "97db727283fac2cbf9917550b6befc336daa6301415bf6345c8313b05801f998",
+   "note": "\"usually contain two eggs\": the figure and its hedge \"usually\" are both kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high a nest can be: 12–60 m",
+   "key_sha256": "759289caf8e95f348060fdc12b825baf1766f31dd103f3bcb9a491e31caffb55",
+   "note": "\"Nests can be […] ... from the ground\": the span, the unit and the hedge \"can be\" match.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest in the hollow of a tree, or built on a branch, of small sticks, bark, hay and feathers.",
+   "key_sha256": "5e7d6f04b87f52fa1392b14c4e9ef1f286bb19847832497fa4d7dcb3497ab009",
+   "note": "The words match \"nest in the hollow of a tree, or built on a branch, of small sticks, bark, hay and feathers\", and the source is Coues's 1903 Key, a book.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says it builds no nest of its own. It uses holes in trees, dead wood and snags, or a nest that a bird of prey or a squirrel has left.",
+   "key_sha256": "e293b3d3e158a8acff7de9b1697e7e1f1903332ff693b84c1ca694a2637fe208",
+   "note": "\"do not build […]\" is faithfully restated.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book knew of eggs laid in April. It gives their size as “about 2.05 × 1.80”, names no unit, and calls the shape well rounded.",
+   "key_sha256": "8996ade33dbc391c4b5a479e88fce6eb3d7a4bb3ae77a72cbd0f351f0cd55c56",
+   "note": "\"to be laid in April\" and \"size about 2.05 × 1.80, and shape thus well rounded\" match; the book gives no unit, and \"about\" is kept.",
+   "rests_on": [
+    "eggs",
+    "season",
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By Wikipedia’s article the eggs are smooth and white, slightly grainy in texture, and just over 50 mm long. Some nests hold as many as four.",
+   "key_sha256": "38fc26403ffba11fbe902cfa17c5ed497d7c957f7cf5ac3b8f8e9af4c55353e9",
+   "note": "\"a little over […]\" and \"some contain as […]\" match.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brooding the eggs and tending the young falls to the female; her mate supplies the food.",
+   "key_sha256": "4be470e2f0e836f6365006fe2175f1851b7fb37b336f0c8d0046a85d53a660b9",
+   "note": "\"The female sits […]\" is the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reports from western Oregon put the time on the eggs at about a month. After fledging, a chick takes three to four months to become independent.",
+   "key_sha256": "ed1d90a86234ddbed83ed172dff24540e66b1f3b7af6abb6090a3e52fd6e383b",
+   "note": "\"Egg incubation times […]\" and \"between three and […]\" from fledging to independence match, with \"about\" kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its habits, as far as they were known, did not differ from the Barred Owl’s.",
+   "key_sha256": "a3eebba93fbd74362e463876355fb55303b9dd147270c82951b07a0942606bb0",
+   "note": "\"Habits as far as known not different from those of the Barred Owl\" is from the 1903 Coues book and is kept with its hedge.",
+   "rests_on": [
+    "habits"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hunter of the night that sits and waits. Often it hunts from a perch, swooping or pouncing on its prey; it may also take tree-living prey off trunks and limbs.",
+   "key_sha256": "8e04a953c0fa29d233d964ea7ba86af6ed3053eaf2eec59f0f62c4231ab1b559",
+   "note": "\"nocturnal, sit-and […]\" and \"often hunt from […]\" match, with \"often\" and \"may\" kept.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s1",
+    "wp:Lifespan_and_mortality/p3/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it hunts by day.",
+   "key_sha256": "5d67cfb62e7a74fecda69fd9f95822f8d60fe0efe6d3ac8fe44e204f19d49713",
+   "note": "\"They do occasionally […]\" carries \"Now and then it hunts by day\".",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair is monogamous. When a breeding attempt fails, the two rarely nest again.",
+   "key_sha256": "c2991f972f32afe70d335c7de410a9b5ed37aee138a306cb2bb564689807f14c",
+   "note": "\"pairs are monogamous […]\" matches the line, and the hedge \"rarely\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The four states and Mexico are each filled whole, though the book says only “some parts” of Mexico. For “Lower California” the map fills Baja California and Baja California Sur. “Western U. S., southerly” is not drawn as a land of its own.",
+   "key_sha256": "f2021d1aaa6e5289645d2ade97808587bd094852372e76c732613589d1a0bdc8",
+   "note": "The legend fills Colorado, New Mexico, Arizona, California and Mexico, and fills Baja California and Baja California Sur for \"Lower California\". It also lists \"Western U. S., southerly\" as \"Named in the book, not drawn\". The line rightly says the book has only \"some parts\" of Mexico.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in the western United States, southerly. It had been found in Colorado, New Mexico, Arizona, California, Lower California and some parts of Mexico; the original specimen came from Fort Tejon.",
+   "key_sha256": "51f81e26be27a9559f00480153a8b6806abafe376da86f3c1071499c2893d6c7",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, so \"a 1903 book\" is right. The places and \"original specimen from Fort Tejon\" match \"has been found in…\"; leaving out \"probably not so rare\" is only an omission.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By Wikipedia’s article the northern spotted owl’s range is nearly unbroken: it starts in the south-west of British Columbia, goes on by way of western Washington and Oregon, and ends at Marin County in California.",
+   "key_sha256": "140735bfffbcee03bdabf8dbb3778fadc685cfbd304f75510d5d4b14d5bd5041",
+   "note": "\"nearly contiguous range […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The California spotted owl lives from the southern Cascade Range, through the Sierra Nevada’s western side, as far as Tulare County. Separate groups live in mountain areas near the coast and in the south of California, between Monterey County and the north of Baja California.",
+   "key_sha256": "9f2d0e61539591b3b56b83b9d6bd437a243e756bddba3114fa1720d8ed252756",
+   "note": "The range \"in the […]\" matches. So do \"discrete populations in […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Mexican spotted owl lives in separate groups, in canyons and mountain ranges. In the south-west of the United States it is found in Arizona, New Mexico, Colorado, Utah and the far west of Texas, among other places; in western Mexico, in Chihuahua, Sonora, eastern Coahuila and Nuevo León.",
+   "key_sha256": "6a7c59a13e5ba5bd5958d8cd0d183020911d6b4d5691540744ad08dc2b3f85dd",
+   "note": "\"disjunct populations in […]\" matches \"separate groups\". \"including Utah, Colorado […]\" is carried by \"among other places\". The Mexican states match; leaving out the Sierra Madre is only an omission.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States, the Endangered Species Act lists the northern and the Mexican subspecies as threatened. NatureServe rates the species as Vulnerable.",
+   "key_sha256": "a84e180ccc4bb0bf602272e665a1a119dfde589373a96935b8a0791ca3788ac4",
+   "note": "The northern and Mexican subspecies are \"listed […]\", and \"NatureServe considers the […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent years barred owls have pushed out the northern and the California subspecies. Barred owls are more aggressive, eat a wider range of food and live in more kinds of habitat.",
+   "key_sha256": "3747e25ec2213d1a9de1ec06bbec88fa02e439a0a5654250bd38a32eb703f614",
+   "note": "\"In recent years […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a trial that began in 2009, barred owls were removed from chosen areas. Without them, the studies found, spotted owl numbers did not fall and could recover.",
+   "key_sha256": "956f95962ca6883b3e0690390339c3687e86dba742b2532bcc762a7059529706",
+   "note": "\"Work began in […]\" carries the trial and its year. \"in the absence […]\" carries the finding.",
+   "rests_on": [
+    "wp:Conservation/p5/s1",
+    "wp:Conservation/p5/s2",
+    "wp:Conservation/p5/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fast decline of the northern spotted owl, in the far north of its range, was reported by 2006. In that year Canada was thought to have under 30 breeding pairs.",
+   "key_sha256": "1220b5f8927d8b200da5194ff5c29163cf83cfe24ecb5ebf16706aed902a1acf",
+   "note": "The grounds say the northern spotted […]' by 2006. They also say 'Fewer than 30 […]'.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where barred owls are pushing spotted owls out, the two may breed with each other, though their genes are quite distinct. The mixed owl is called a “sparred owl”.",
+   "key_sha256": "5169657e9913350a681172b36102c9ea30b99c8245158d8fe0003657cc05171c",
+   "note": "The grounds say 'genetically quite distinct', 'may hybridize in […]' and 'referred to as […]\"'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The northern spotted owl is among a few cases in which the “God committee” has been called on, as the Endangered Species Act provides. It was to decide whether more federal forest should be opened up to commercial logging.",
+   "key_sha256": "e821d8204a42568bd8ccca8e4fab26a0e8429bf914a0085b4eafb261e334198e",
+   "note": "The grounds say 'one of a […]'.",
+   "rests_on": [
+    "wp:Conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Papers on managing forests and spotted owls often blame severe wildfire for recent declines. Yet when the studies were reviewed systematically and analysed together, fires were found to bring spotted owls more benefits than costs.",
+   "key_sha256": "c5edfe43b6645052b7ee4010ced3b4a854423b3d9deced4b5ac7ef735635f5b0",
+   "note": "The grounds say 'documents often state […]' and 'a systematic review […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with three English names: Western Barred Owl, Spotted Owl and Xanthus Owl.",
+   "key_sha256": "993454c4fe2a42869580cff21c7da9f38463e2c971cc4c1acc7d2441855f4247",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, heads the entry 'Western Barred Owl. Spotted Owl. Xanthus Owl.'",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gives the Latin word occidentalis as meaning western.",
+   "key_sha256": "e16af40f9273a2ea4c6620dcab653d8ba0ec90c12be73a2f6a8938c633ea5eeb",
+   "note": "The book says '(Lat. occidentalis, western.)'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a true owl with three recognised subspecies, the northern, the California and the Mexican spotted owl, which range from British Columbia as far as Mexico.",
+   "key_sha256": "70dfed15f8bac62a7b519844081b47214eb4ec815a799267b6b429c749ee929c",
+   "note": "The grounds say 'a species of […]' and 'Three subspecies are […]'. They name the northern, the California and the Mexican spotted owl.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heights at which each of the three can be found. The Mexican one lives rather higher than the other two.",
+   "key_sha256": "36b74cd31487ce3455d8b5e63c5474d1f9d5874b2c761884259bd61bff837460",
+   "note": "The sentence gives 21–2,012 m, 300–2,590 m and 'rather higher […]'. The note keeps 'rather higher'.",
+   "rests_on": [
+    "wp:Habitat/p2/s3",
+    "wp:Habitat/p2/s3",
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “woodrats” and a squirrel for “northern flying squirrels”. Both are Wikipedia’s words.",
+   "key_sha256": "f090d6f3388da97a134ec13276555fb7f3d2f23e07ceb3456b10ea9e0f620883",
+   "note": "Both 'woodrats' and 'northern flying squirrels' stand in the Wikipedia sentence 'Species taken most […] ... and woodrats'.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s5",
+    "wp:Lifespan_and_mortality/p3/s5"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Western U. S., southerly”, and the map does not draw it: a part of a country, told by two directions; the map fills the four states the book goes on to name.",
+   "key_sha256": "1e3f7e9ebb5f16e6f9760b5b34303839d6a9759ad218f0ef85e2d6b078bc0c7b",
+   "note": "'Western U. S., southerly' is a part of a country told by directions. But the book goes on to name Colorado, New Mexico, Arizona, California, Lower California and 'some parts of Mexico', so 'the four states the book goes on to name' is unclear. The grounds also do not show what the map fills.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “original specimen from Fort Tejon”, and the map does not draw it: the place one specimen came from; no area of the map’s set has that name, and the book sets it under California, which is filled.",
+   "key_sha256": "638833f73c5ece1d5f91cdd042ea2dc0ca74faed9a39ee1f0228d1f48e93adbc",
+   "note": "The book gives \"California (original specimen from Fort Tejon)\", so Fort Tejon is a specimen locality set under California. California is among the map's filled areas.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for British Columbia, Washington and Oregon, which a sentence of Wikipedia’s adds. Utah and Texas, named in the last line below for separate groups of the bird, are not filled. In Mexico that line names only four states; the map fills the whole country.",
+   "key_sha256": "722caf7e16f3ed607f373162a343ef627e153af1e3c0107f2efe021b0ad0ced1",
+   "note": "The map's Lives list holds the book's areas plus British Columbia, Washington and Oregon from the northern spotted owl sentence. Utah and Texas are not in it, and Mexico is filled whole, while the Mexican spotted owl sentence names only Sonora, Chihuahua, Nuevo […].",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Colorado, New Mexico, Arizona, California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e7d50af738d177063637bfbb9b870da35bb97444db46b5e8a9e8e34822f689a4",
+   "note": "The book says the bird \"has been found in Colorado\", which carries Lives.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Colorado, New Mexico, Arizona, California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7b26bccec2c9cf81f86ccb27c008f02a5fb4c04f68911ed51ff37b2eb3f9098b",
+   "note": "The book says the bird \"has been found in … New Mexico\", which carries Lives.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Colorado, New Mexico, Arizona, California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fbefc581f6c1c261e8393307fa90ec4d94ff1b675a4e147a4dbe3a45122cef7f",
+   "note": "The book says the bird \"has been found in … Arizona\", which carries Lives.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Colorado, New Mexico, Arizona, California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a1abfb7ca367e7cf220b336a2bf4ca4f6e4cad6c343b5abaa97cf22ca4dc7a0d",
+   "note": "The book says the bird \"has been found in … California (original specimen from Fort Tejon)\", which carries Lives.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "30aea0d36cd2d4c87258c446bbc28c30d44ff3f21cbf90954aaf98d6c6377f91",
+   "note": "The book says the bird \"has been found in … Lower California\". That is the older name of the Baja California peninsula, which holds this state; the book may mean only a part of it, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California Sur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Lower California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0b4b2ed672d217e1a69bed1434899cb8f80ae0c6d32e8580b506b9aaf9f6542a",
+   "note": "\"Lower California\", the older name of the whole peninsula, takes in Baja California Sur, so the area holds no land outside the book's words. The book may mean only a part of it, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “some parts of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ba441dd4b1bb044554ef4df2ddd4aeac355dcff7cf323cf22983646c9daf540d",
+   "note": "The book says the bird \"has been found in … some parts of Mexico\". The rule fills the whole area when the book means only a part of it.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "885b4a3dbc96a63436f5d87871ca54b001d19997df403e24b08e985c8270ef94",
+   "note": "The sentence says the northern spotted owl's range runs \"from southwestern British Columbia\". That is a part of the land where the bird lives, and under the stated clause a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Washington” and “Oregon” are filled and listed under “Lives”, for these words of Wikipedia’s: “Washington and Oregon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "52d7bde67e32beac445876bc7fd1028b5ca5919ef892205ca084b4172e204f1e",
+   "note": "The sentence gives the northern spotted owl's range as \"south through western […]\". It names only the western part of each state, which the stated clause lets fill the land whole; the sentence speaks of the northern subspecies, which is a part of the bird.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ed3e10e640b690c4456ebc4707670895c3d3226078ddf872fa5b1206d9103f59",
+   "note": "\"Currently classified as […]\" agrees with Wikidata's status and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "185b7eddde711f23f2de97f17b3323ecebe5444faf719283ab51e0a3a572795e",
+   "note": "\"IUCN Red List status ... is near threatened\" agrees with Wikidata's status; no year is given.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "53d1f80d24d5d7233d559486f4021a732bb1457a0d593eed73dc12e921fc75e2",
+   "note": "The sentence speaks of a proposed listing under the US Endangered Species Act for the California subspecies. That is not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "94e184d849d91208138b77fc254efa9f9b410c686a58b9e60f9f73710bef6780",
+   "note": "The endangered and threatened statuses are proposed under US law for distinct population segments. They are not Red List statuses of the species.",
+   "rests_on": [
+    "wp:Conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bf58d30ef854cdc55e8cb6f04132bce13b5b8ff034d398b8c4ed1db5cd72e01f",
+   "note": "The sentence speaks of the Endangered Species Act's \"God committee\" and states no Red List status.",
+   "rests_on": [
+    "wp:Conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An owl of old forests",
+   "key_sha256": "dca91466e1d4b3cdb952ea4ec03244f9ef614dcc9b49f834c28746abd266a74c",
+   "note": "The grounds say \"a resident species […]\" and \"prefers ... late-successional, and […]\"; the title claims no more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat/p1/s1",
+    "wp:Conservation/p1/s4",
+    "wp:Conservation/p3/s1",
+    "range",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, on average",
+   "key_sha256": "242714e6dc51f18c44f37ae9da1ac902fcdc3cf24b7979742dec9387502a8fa5",
+   "note": "\"has an average […]\" matches the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, on average",
+   "key_sha256": "79377254ba9cb554d2c905ca5e093f9027d5b0a205672b119563fc1e8b17e700",
+   "note": "\"average length of […]\": the word \"average\" governs the whole list, so the wingspan is an average spread of the wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "5547113784bff90ee26aa4da7a3a798e96e8367827339c19f6875acabe5cb6cd",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which gives \"Length 16.00 or more\"; the name gives the right year and kind of source. The quoted words show no unit, so the conversion to 40.6 cm assumes inches.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8a5ffd0a2d15f12bb3df0e07da950580d28820d4df9091d7b2dc48093555d009",
+   "note": "Everything under the title is about size (length 43 cm, wingspan 114 cm, weight 600 g, Coues's 'Length 16.00 or more') or appearance (spotting, barring, wing lining, comparison with nebulosa and the barred owl). 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "spots",
+    "under",
+    "lining",
+    "smaller",
+    "warmer",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book:",
+   "key_sha256": "dbb3af01acd82b8d892957cb8a482059d8deae0ff68c3378a6b17d591d9ba347",
+   "note": "The quotation 'eggs known to be 4 in one case' is cited to Elliott Coues, Key to North American Birds, vol. 2, 1903, so 'A 1903 book' names the right kind of source and year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', which the label introduces correctly as the card's nest entry.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Western U. S., southerly”, and the map does not draw it: a part of a country, told by two directions (western, southerly).",
+   "key_sha256": "6f6917e07f9cd688ed28c0487dc6d2ac00f5fefdf500ed3e6cb86d4e38a60be2",
+   "note": "The book's words \"Western U. S., southerly\" name a part of a country only by the directions western and southerly. The note says just that, and that the map does not draw it, which matches the grounds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A rat stands for “woodrats” and a squirrel for “northern flying squirrels”. Both are Wikipedia’s words.",
+   "key_sha256": "0424c468932aee475f8e65b5de103c9cde32abfdc8f48df926d49d0199ad8145",
+   "note": "The sentence names both \"northern flying squirrels\" and \"woodrats\" as prey taken most often, so both labels are Wikipedia's words. The pictures are a rat and a squirrel, which the note rightly calls stand-ins (\"stands for\") and does not present as the exact species.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p3/s5",
+    "wp:Lifespan_and_mortality/p3/s5"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book holds it against another owl: “Decidedly smaller than that species”, it says, and the general brown “on the whole warmer”.",
+   "key_sha256": "0ab19524036394d2e690138a6fe602383a1c0641c2e828c1a10dcfc20958508d",
+   "note": "The grounds compare it with S. nebulosa, another owl: \"Decidedly smaller than that species\" and \"The general brown color of the bird is on the whole warmer than that of nebulosa.\" The line quotes both exactly.",
+   "rests_on": [
+    "smaller",
+    "warmer"
+   ]
+  },
+  {
+   "bird": "Strix occidentalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "99997caa633fa0a38fd0aea50d6b536342f6f5ff1a489dbb95de4b84e7fccab6",
+   "note": "Everything under the title is size (average length 43 cm, wingspan 114 cm, weight 600 g, \"Length 16.00 or more\") or look (spotting above, bars below, wing lining, comparison with nebulosa and the barred owl). \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "spots",
+    "under",
+    "lining",
+    "smaller",
+    "warmer",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  }
+ ]
+}

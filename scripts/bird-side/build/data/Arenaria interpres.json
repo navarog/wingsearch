@@ -1,0 +1,849 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Arenaria interpres",
+ "common": "Ruddy Turnstone",
+ "card": {
+  "id": 562,
+  "common": "Ruddy Turnstone",
+  "set": "promoUK",
+  "points": 3.0,
+  "wingspan_cm": 55,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "This bird is named for its stone-turning behavior, which it uses to hunt for prey hiding underneath.",
+  "power": "Draw and discard 1 [card] from the deck. If it has [invertebrate] in its food cost, gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 853,
+   "page": "557",
+   "lines": [
+    [
+     853,
+     2
+    ],
+    [
+     853,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 853,
+     "page": "557",
+     "text_layer": "THE TURNSTONE. Strepsilas interpres (Linnaeus).",
+     "text": "THE TURNSTONE. Strépsilas intérpres (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Strepsilas interpres",
+       "scan": "Strépsilas intérpres"
+      },
+      {
+       "text_layer": "Linnaeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Turnstone”, Strepsilas interpres (Linnæus): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 853,
+   "page": "557",
+   "lines": [
+    [
+     853,
+     4
+    ],
+    [
+     853,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 853,
+     "page": "557",
+     "text_layer": "This species, conspicuous by the variety of its plumage, is a regular visitor to our sea-coasts, and at times to the margins of lakes and large rivers.",
+     "text": "This species, conspicuous by the variety of its plumage, is a regular visitor to our sea-coasts, and at times to the margins of lakes and large rivers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 853,
+   "page": "557",
+   "lines": [
+    [
+     853,
+     6
+    ],
+    [
+     853,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 853,
+     "page": "557",
+     "text_layer": "Some birds make their appearance by the latter part of July, but the bulk of the migrants from the north do not arrive till August; while in sheltered situations on the east side of Scotland, as well as in the south and west of England, many stay throughout the winter.",
+     "text": "Some birds make their appearance by the latter part of July, but the bulk of the migrants from the north do not arrive till August; while in sheltered situations on the east side of Scotland, as well as in the south and west of England, many stay throughout the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 853,
+   "page": "557",
+   "lines": [
+    [
+     853,
+     19
+    ],
+    [
+     853,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 853,
+     "page": "557",
+     "text_layer": "It breeds in West Greenland up to lat. 77°, Iceland, and perhaps in the Fseroes; but its most accessible nesting-places are on the coasts and islands of Scandinavia, Denmark, and the Baltic.",
+     "text": "It breeds in West Greenland up to lat. 77°, Iceland, and perhaps in the Færoes; but its most accessible nesting-places are on the coasts and islands of Scandinavia, Denmark, and the Baltic.",
+     "differences": [
+      {
+       "text_layer": "Fseroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 853,
+   "page": "557",
+   "lines": [
+    [
+     853,
+     22
+    ],
+    [
+     854,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 853,
+     "page": "557",
+     "text_layer": "It also breeds on Kolguev and on the South Island of Novaya Zemlya, while it was obtained on Franz Josef Land in May, and is found in summer",
+     "text": "It also breeds on Kolguev and on the South Island of Novaya Zemlya, while it was obtained on Franz Josef Land in May, and is found in summer",
+     "differences": []
+    },
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "along the northern coast of Siberia as far as Bering Strait.",
+     "text": "along the northern coast of Siberia as far as Bering Strait.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n852/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     2
+    ],
+    [
+     854,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "During the cold season it ranges over Asia, and down to Australia\" Tasmania, New Zealand, Polynesia, South America and the African region.",
+     "text": "During the cold season it ranges over Asia, and down to Australia, Tasmania, New Zealand, Polynesia, South America and the African region.",
+     "differences": [
+      {
+       "text_layer": "Australia\" Tasmania",
+       "scan": "Australia, Tasmania"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     11
+    ],
+    [
+     854,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "On migration the Turnstone is found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America, breeding in the Arctic regions.",
+     "text": "On migration the Turnstone is found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America, breeding in the Arctic regions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     20
+    ],
+    [
+     854,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "The eggs, 4 in number, are very distinct from those of any other species, being of a greenish-grey colour, spotted and streaked somewhat spirally with bluish-ash and brown: measurements i-6 by n in.",
+     "text": "The eggs, 4 in number, are very distinct from those of any other species, being of a greenish-grey colour, spotted and streaked somewhat spirally with bluish-ash and brown: measurements 1·6 by 1·1 in.",
+     "differences": [
+      {
+       "text_layer": "i-6 by n in",
+       "scan": "1·6 by 1·1 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     23
+    ],
+    [
+     854,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "Incubation, shared by both sexes, takes place about the middle of June, only one brood being reared in the season.",
+     "text": "Incubation, shared by both sexes, takes place about the middle of June, only one brood being reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     25
+    ],
+    [
+     854,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "The Turnstone feeds chiefly on small crustaceans and molluscs, in search of which it may be seen— sometimes in parties— turning over stones or examining sea-weed, whence its Norfolk name of \" Tangle-picker.\"",
+     "text": "The Turnstone feeds chiefly on small crustaceans and molluscs, in search of which it may be seen—sometimes in parties—turning over stones or examining sea-weed, whence its Norfolk name of “Tangle-picker.”",
+     "differences": [
+      {
+       "text_layer": "seen— sometimes",
+       "scan": "seen—sometimes"
+      },
+      {
+       "text_layer": "parties— turning",
+       "scan": "parties—turning"
+      },
+      {
+       "text_layer": "\" Tangle-picker.\"",
+       "scan": "“Tangle-picker.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     31
+    ],
+    [
+     854,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "The note is a clear whistle, but a loud twittering is often uttered by the bird when on the wing.",
+     "text": "The note is a clear whistle, but a loud twittering is often uttered by the bird when on the wing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     33
+    ],
+    [
+     854,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "In spring, as shown in the illustration, the adult male has the head, neck, upper breast and shoulders variegated with black and white; mantle streaked with chestnut and black; rump conspicuously white, followed by a dark brown patch on the coverts, most of the tail-feathers being of the same colour; under parts white; legs and feet orange-red, hind-toe turning inwards and not backwards.",
+     "text": "In spring, as shown in the illustration, the adult male has the head, neck, upper breast and shoulders variegated with black and white; mantle streaked with chestnut and black; rump conspicuously white, followed by a dark brown patch on the coverts, most of the tail-feathers being of the same colour; under parts white; legs and feet orange-red, hind-toe turning inwards and not backwards.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "place1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     15
+    ],
+    [
+     854,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "The nest, close to high-water mark, is often a shallow depression lined with a few dry leaves and bents, under the shelter of bushes or scanty herbage on the coasts of the Northern seas or upon ledges of rock on their islets; but in Iceland, Kolguev and Novaya Zemlya the Rev. H. H. Slater found that fells at some distance from the sea were preferred.",
+     "text": "The nest, close to high-water mark, is often a shallow depression lined with a few dry leaves and bents, under the shelter of bushes or scanty herbage on the coasts of the Northern seas or upon ledges of rock on their islets; but in Iceland, Kolguev and Novaya Zemlya the Rev. H. H. Slater found that fells at some distance from the sea were preferred.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "length1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     39
+    ],
+    [
+     854,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "Length 9 in.",
+     "text": "Length 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Length",
+   "value": "9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     39
+    ],
+    [
+     854,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "wing 6 in.",
+     "text": "wing 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Wing",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 854,
+   "page": "558",
+   "lines": [
+    [
+     854,
+     39
+    ],
+    [
+     854,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 854,
+     "page": "558",
+     "text_layer": "The female is a trifle larger, but slightly duller in colour, and in autumn the chestnut tint is much reduced in both sexes.",
+     "text": "The female is a trifle larger, but slightly duller in colour, and in autumn the chestnut tint is much reduced in both sexes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n853/mode/1up"
+   ],
+   "heading_note": "the line “TURNSTONE.” at the head of leaf 854 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "nest2",
+     "range2",
+     "range3",
+     "nest4",
+     "nest6",
+     "nest7",
+     "food1",
+     "voice2",
+     "size1",
+     "place1",
+     "length1",
+     "wing1",
+     "female1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 853,
+   "parts": [
+    [
+     "In May the return",
+     "for reproduction."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 853,
+   "parts": [
+    [
+     "Nevertheless authenticated eggs",
+     "in England."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 854,
+   "parts": [
+    [
+     "There lias been",
+     "many months."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 854,
+   "parts": [
+    "No eggs have, however, been taken south of the Baltic."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 854,
+   "parts": [
+    [
+     "The nest, close",
+     "the Rev."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 854,
+   "parts": [
+    [
+     "It is easily",
+     "p. 387)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range1",
+  "nest2",
+  "range2",
+  "range3",
+  "nest4",
+  "nest6",
+  "nest7",
+  "food1",
+  "voice2",
+  "size1",
+  "place1",
+  "length1",
+  "wing1",
+  "female1"
+ ]
+}

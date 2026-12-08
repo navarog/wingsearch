@@ -1,0 +1,25 @@
+{
+ "bird": "Ardea purpurea",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf599",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a tall bird with a long thin neck, a long pointed bill and very long legs and toes, stepping along the edge of water. The top of its head is dark, thin plumes hang down behind its neck, dark streaks run down the neck, and long loose feathers hang from its breast and back.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving on cream paper of a heron in profile with a long thin S-curved neck, a long pointed bill, very long legs and toes, one leg planted on the shore and the other lifted in mid-stride at the edge of water. The crown is dark, two thin plumes hang from the back of the head down behind the neck, broken dark streaks run down the neck, and long loose feathers hang from the lower breast and from the back over the wing; nothing in the line is absent from the picture. It leaves out that the bird faces left, that a dark stripe runs across the face below the eye, that the far leg is the lifted one with its toes hanging down, and that a rock or bank stands behind the bird with a small stone in the water at lower left.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf599",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 369, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The page number printed at the top of the page is 369, beside the running head ARDEIDAE, and the figure fills the upper part of the page, above the heading THE PURPLE HERON and the text. I searched all four quarters and found no name, initials or monogram: the only small marks, at lower right near the standing foot and along the right edge, are zigzag and dash strokes for grass and ground, not letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

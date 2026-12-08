@@ -1,0 +1,860 @@
+{
+ "bird": "Calidris pygmaea",
+ "slug": "spoon-billed-sandpiper",
+ "name": "Spoon-Billed Sandpiper",
+ "sources": {
+  "wikipedia": "Spoon-billed_sandpiper",
+  "wikidata": "Q28065684"
+ },
+ "why": [
+  "The lead is the bill: Wikipedia calls it the bird’s most distinctive feature, and the 1903 book measures its “spoon” and guesses what it is for. Wikipedia’s figures for the bill stand on the face, the book’s one measured female right under them.",
+  "The book’s account is short (one female described, a line of range, a note on how few specimens were known), so every passage of it is used, each named as the book’s. The numbers of the article are drawn where they share a unit: the bird against its bill, the pairs of two counts, the survival that headstarting was hoped to bring. The map is the book’s, with nine winter lands from one sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf292",
+  "alt": "An old black-and-white drawing of a small wading bird standing at the edge of water, with tall grass behind it. The bird leans forward with its head lowered; its dark bill, which widens into a flat rounded tip, points down at the ground.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap569"
+  },
+  "credit": "From Coues, 1903, p. 812, in the middle of the page. The picture is signed Edwin Sheppard."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bill with a spoon",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "What most sets this small wader apart is its bill, which is shaped like a spatula.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its bill",
+       "stat": {
+        "id": "bill",
+        "fig": "19–24",
+        "unit": "mm",
+        "as": "19–24 mm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "A grown female in a 1903 book:",
+        "stat": {
+         "id": "bill-book",
+         "number": "bill"
+        }
+       }
+      },
+      {
+       "kicker": "Bill tip, across",
+       "stat": {
+        "id": "tip",
+        "fig": "10–12",
+        "unit": "mm",
+        "as": "10–12 mm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "The spoon of a grown female, in a 1903 book:",
+        "stat": {
+         "id": "spoon-book",
+         "number": "spoon"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "feed1",
+      "say": "It feeds while walking: head held low, bill swinging from one side to the other.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "sifter1",
+      "say": "A 1903 book calls the bill a “singular instrument” and guesses that it probably works as a sifter or strainer, rather than as a shovel, when the bird dabbles in soft mire.",
+      "on": [
+       "bill",
+       "spoon",
+       "sifter"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "14–16",
+         "unit": "cm",
+         "as": "14–16 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "A grown female in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "bill-book",
+        "label": "Her bill",
+        "other": true
+       },
+       {
+        "of": "spoon-book",
+        "label": "Her “spoon”, across",
+        "other": true
+       }
+      ],
+      "note": "The three lower bars are one grown female’s, from a 1903 book."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Wing",
+        "stat": {
+         "id": "wing",
+         "fig": "98–106",
+         "unit": "mm",
+         "as": "98–106 mm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "of": "bill",
+        "label": "Bill"
+       },
+       {
+        "of": "tip",
+        "label": "Bill tip, across"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In the breeding season a grown bird is red-brown on the head, the neck and the breast, streaked with dark brown. Above it is blackish, the feathers fringed with pale rufous and buff.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown bird outside the breeding season has none of the reddish colour; its upperparts are a pale brownish grey. Below, the bird is white, and its legs are black.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "A 1903 book describes one grown female in breeding plumage. She looked like a stint and was little bigger. Her upper feathers were black, with light chestnut-red edges and mostly greyish-white tips; her crown was streaked with reddish and black.",
+      "on": [
+       "like",
+       "upper",
+       "nelson"
+      ]
+     },
+     "more": {
+      "id": "book1b",
+      "say": "Below she was white, with bright chestnut laid over the whole throat, the breast and the sides of the neck, and with dusky spots behind that on the breast and on the sides of the body. Her bill and feet were black.",
+      "on": [
+       "chest",
+       "billfeet"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on sea coasts and on the land just behind them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Key habitat destroyed in China and the two Koreas",
+       "stat": {
+        "id": "lost",
+        "fig": "65",
+        "unit": "%",
+        "as": "up to 65%",
+        "on": [
+         "wp:Conservation/p1/s4"
+        ],
+        "q": "up to"
+       },
+       "whose": "By reclamation, as long-term studies by remote sensing have shown."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Saemangeum in South Korea has been an important staging area on migration. Part of it is reclaimed already, and the wetlands still left there are seriously threatened with the same before long.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Conservation/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s4",
+        "from": "shrimp"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "On the tundra it eats moss, and small animals as well, such as spiders, beetles, flies and mosquitoes.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "At certain times it also eats sea animals without backbones, such as worms and shrimp.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in June and July. The nest is on tundra near the coast, at a grassy place close to freshwater pools.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Headstarting means that eggs are hatched artificially and the young are reared in captivity. Taking the eggs away was expected to make the parents rear a second clutch.",
+      "on": [
+       "wp:Conservation/p4/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Survival rate before",
+        "stat": {
+         "id": "surv-a",
+         "fig": "25",
+         "unit": "%",
+         "as": "less than 25%",
+         "on": [
+          "wp:Conservation/p4/s3"
+         ],
+         "q": "under"
+        }
+       },
+       {
+        "label": "Expected with headstarting",
+        "stat": {
+         "id": "surv-b",
+         "fig": "75",
+         "unit": "%",
+         "as": "over 75%",
+         "on": [
+          "wp:Conservation/p4/s3"
+         ],
+         "q": "over"
+        },
+        "other": true
+       }
+      ],
+      "note": "The rise is what headstarting was expected to bring."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and display",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Two of its contact calls are a “preep”, which is quiet, and a “wheer”, which is shrill.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "voice2",
+      "say": "In display it sings an on-and-off buzzing and falling trill: “preer-prr-prr”.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "The male’s display flight has short hovers, circling and fast dives, and he sings as he flies.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-asia",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Asia, especially India",
+       "to": "Asia, especially India"
+      }
+     },
+     {
+      "area": [
+       "su-RUA",
+       "su-USK"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "breeding on the eastern Arctic coast of Siberia",
+       "to": "Arctic coast of Alaska"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Asia is filled whole; India, which the book names specially, lies inside it. Russia in Asia and Alaska are filled whole as “Breeds”, though the book names only an Arctic coast of each.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IND",
+      "BGD",
+      "LKA",
+      "MMR",
+      "THA",
+      "VNM",
+      "PHL"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Peninsular Malaysia"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Singapore"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1903, but for nine winter lands that one sentence of Wikipedia’s adds, each filled whole. The first line below, from Wikipedia, names the Chukchi Peninsula and Kamchatka’s isthmus as breeding grounds, and not Alaska. Japan, Korea and China, passed on migration, have no mark of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds beside the Bering Sea: along the shores of the Chukchi Peninsula and in the land just behind them, and southwards from there along Kamchatka’s isthmus.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it breeding on the eastern Arctic coast of Siberia, and on the Arctic coast of Alaska as well.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its main winter grounds lie in the south and southeast of Asia. To get there it goes down the Pacific coast, passing Japan, Korea and China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book tells of “the original North American record”: a specimen in the Barrow collection, taken in the summer of 1849 by Captain Moore of the ship “Plover” on Choris Peninsula, Kotzebue Sound, Alaska.",
+      "on": [
+       "moore"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The book’s own description was made from No. 92,281 of the Smithsonian’s museum: Plover Bay, eastern Siberia, 26 June 1881, E. W. Nelson.",
+      "on": [
+       "nelson"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN classed it as Endangered before; in 2008 it was moved up to Critically Endangered.",
+      "on": [
+       "wp:Conservation/p3/s1",
+       "wp:Conservation/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimate for 2009–2010",
+        "stat": {
+         "id": "pairs-a",
+         "fig": "120–200",
+         "unit": "pairs",
+         "as": "120–200 pairs",
+         "on": [
+          "wp:Conservation/p3/s3"
+         ]
+        }
+       },
+       {
+        "label": "Estimate for 2016, at most",
+        "stat": {
+         "id": "pairs-b",
+         "fig": "228",
+         "unit": "pairs",
+         "as": "228 pairs",
+         "on": [
+          "wp:Conservation/p2/s2"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Both are estimates. The earlier one perhaps shows a fall of 88% since 2002."
+     }
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "By 2000 the breeding population was put at 350–500. The estimate for 2016 was 240–456 mature birds in the whole world.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Conservation/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "pop1b",
+      "say": "It is said that breeding birds have become markedly fewer since the 1970s.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Two main threats: its breeding grounds are losing habitat, and tidal flats are being lost along its migration route and in its winter range.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Traditional bird trappers in Burma hunt it too: a study of 2010 suggests this is one of the chief causes of its decline.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Thirteen of these sandpipers arrived at a Wildfowl and Wetlands Trust reserve at Slimbridge, in the United Kingdom, in November 2011. A breeding programme was to start with them.",
+      "on": [
+       "wp:Conservation/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "They had hatched from eggs gathered on remote tundra in north-eastern Russia. Before the 8,000 km journey they spent 60 days in quarantine at Moscow Zoo.",
+      "on": [
+       "wp:Conservation/p4/s1",
+       "wp:Conservation/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1884, writes the author of a 1903 book, only some 25 to 30 specimens of this bird were known, mostly from India. By 1903 others had been taken, but it was still a rare bird in collections.",
+      "on": [
+       "rare"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1758 Carl Linnaeus proposed the scientific name Platalea pygmea for it. Sven Nilsson moved it to Eurynorhynchus in 1821.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Today it is counted among the calidrid sandpipers. Its closest relative in the genus Calidris is the red-necked stint.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists it as “E. pygmæus” and explains that pygmæus is Latin for dwarf. Beside “Spoon-billed Sandpiper” it gives one more English name: “Spathebill”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Under its two pictures a 1903 book prints the name in two ways: “Spoon-billed Sandpiper” and “Spoon-bill Sandpiper”.",
+      "on": [
+       "cap568",
+       "cap569"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (critically endangered); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikipedia’s list of measures also has the tail (37 to 39 mm) and the tarsus (19 to 22 mm).",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "two more measures of the same list; the ruler keeps the wing and the two measures of the bill, and “tarsus” would need explaining"
+  },
+  {
+   "say": "The article also puts today’s number under 2,500 grown birds, and probably under 1,000.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "it names no year; the estimate for 2016, which is shown, says more"
+  },
+  {
+   "say": "The article warns that the species may die out within 10 to 20 years.",
+   "on": [
+    "wp:Conservation/p3/s5"
+   ],
+   "why": "the sentence gives no year to count from, so a reader cannot tell which years are meant"
+  },
+  {
+   "say": "The 2009–2010 estimate would mean a yearly fall of 26%.",
+   "on": [
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "the fall of 88% since 2002 stands under the ruler; a second rate says the same thing again"
+  },
+  {
+   "say": "Among the protected places where it rests or winters: Chilka lake and Point Calimere (India), the Mai Po Marshes (Hong Kong), Yancheng (China).",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "a list of four places; the page was at 60 statements"
+  },
+  {
+   "say": "In 2013 twenty chicks were hatched by conservationists in Chukotka.",
+   "on": [
+    "wp:Conservation/p4/s5"
+   ],
+   "why": "the page was at 60 statements; the birds of 2011 are the fuller story"
+  },
+  {
+   "say": "In 2019 the first two birds were born in the breeding programme in the United Kingdom.",
+   "on": [
+    "wp:Conservation/p4/s4"
+   ],
+   "why": "the sentence is not clear about which two birds it means; not shown"
+  },
+  {
+   "say": "A teaching kit about the bird exists in English, Japanese, Burmese and two forms of written Chinese.",
+   "on": [
+    "wp:Conservation/p5/s1"
+   ],
+   "why": "a third fun fact; left out to keep the page at 60 statements"
+  },
+  {
+   "say": "A draft plan of 2025 would turn two plots at Tongzhou Bay, which conservationists call important stopover sites, into a port base and industrial land.",
+   "on": [
+    "wp:Conservation/p6/s1",
+    "wp:Conservation/p6/s2"
+   ],
+   "why": "news of one plan, with hard words for a child; and the page was at 60 statements"
+  },
+  {
+   "say": "Wetlands along the coast of Nantong are a stop for nearly 80 species of migrating waterbirds.",
+   "on": [
+    "wp:Conservation/p6/s4",
+    "wp:Conservation/p6/s5"
+   ],
+   "why": "about a coast and many birds, not about this one"
+  },
+  {
+   "say": "A study of the whole mitochondrial genome set Korean and Chinese birds close to the turnstone.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "hard for a child of ten, and the sentence itself is not clear"
+  },
+  {
+   "say": "In March 2024 one was seen on a mudflat at Balanga, Bataan, in the Philippines.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "one sighting; the page was at 60 statements, and the Philippines are on the map"
+  },
+  {
+   "say": "Outside the breeding season the wing-coverts have whitish fringes.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "“wing-coverts” would need explaining, and no source in hand explains it"
+  },
+  {
+   "say": "Hunting on the winter grounds in Burma has become a serious threat.",
+   "on": [
+    "wp:Conservation/p3/s4"
+   ],
+   "why": "the line on the trappers of Burma says as much, with its study"
+  },
+  {
+   "say": "Research shows its numbers falling faster and faster.",
+   "on": [
+    "wp:Conservation/p3/s1"
+   ],
+   "why": "the ruler of pairs and its note show the fall in numbers"
+  },
+  {
+   "say": "Mosquitoes, as a picture among the foods.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "no reader has held the build’s one mosquito picture against the word; mosquitoes are named in the line"
+  },
+  {
+   "say": "In 1884 there was scarcely another specimen in the writer’s country than the female he described.",
+   "on": [
+    "rare"
+   ],
+   "why": "the fun fact keeps the count of specimens; “this country” is not named in the passage"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Spoon-billed sandpiper”, the revision of 23 November 2026: no sentence, list, caption or box gives a weight. Wikidata, item Q28065684, as it stood on 21 August 2026: no mass. Coues, 1903, pp. 812–813, the passages of the bird’s account: a length, the bill and its spoon; no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Spoon-billed sandpiper”, the revision of 23 November 2026: its list of measurements has the wing (98–106 mm), which is one wing and not the spread of both. Wikidata, item Q28065684, as it stood on 21 August 2026: no wingspan. Coues, 1903, pp. 812–813, the passages of the bird’s account: no measure of a wing."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs are in a clutch. Wikipedia speaks once of a second clutch and gives no number of eggs.",
+   "looked": "Wikipedia, “Spoon-billed sandpiper”, the revision of 23 November 2026: the word “clutch” stands once, in the section Conservation, where taking eggs is expected to bring a second clutch; no sentence, list or caption says how many eggs a clutch has. Wikidata, item Q28065684, as it stood on 21 August 2026: no clutch size. Coues, 1903, pp. 812–813, the passages of the bird’s account: nothing on eggs.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The book’s measures: the passages give bare numbers (length about 6.00, bill 0.90, the spoon 0.45 wide) and no unit. The data file takes them as inches, the unit of this book’s measures, and the page shows them in centimetres. All three are of the one adult female that the book describes; the page says so at each number.",
+  "The bill: Wikipedia gives 19–24 mm and a tip 10–12 mm broad; the 1903 book’s female has 2.3 cm and a spoon of 1.1 cm, both inside Wikipedia’s spans. The length: 14–16 cm against about 15.2 cm. No disagreement; both are shown, Wikipedia’s on the face.",
+  "The passage on the first North American record reads “of this specimen”, yet the female that the book describes is dated 1881 and is from Siberia. The page quotes the book’s words for the record of 1849 and does not say which bird the description is of beyond the museum number.",
+  "The specimen’s line (No. 92,281, Plover Bay, 1881, E. W. Nelson) is a list in the book; the page keeps it a list and does not say that Nelson took the bird. “Mus. Smiths. Inst.” is written out as the Smithsonian’s museum.",
+  "Breeding in Alaska stands in the 1903 book alone. No sentence of the article names Alaska; the map fills it for the book, and the line under the map says that Wikipedia’s line does not name it.",
+  "The map, Siberia: the book’s “eastern Arctic coast of Siberia” fills Russia in Asia whole as “Breeds” (a part fills its land; Siberia is taken as the older name of that land, as on the Smew’s and the Snow Bunting’s maps). That is far more land than the coast the book means. The Chukchi okrug and Kamchatka, which the article names, lie inside it and get no fill of their own.",
+  "The map, Asia and India: the book’s first word fills the continent as “Lives”. India is not filled a second time for the book: it lies inside Asia, and a fill of the same kind would change nothing but would bar the winter fill from Wikipedia.",
+  "The map, the winter lands: nine countries are filled as “Winters” for the one sentence that lists where the bird has been recorded in its main wintering grounds: Singapore, Malaysia (the sentence says Peninsular Malaysia; clause “part”), the Philippines, Vietnam, Thailand, Myanmar (the sentence says Burma), Sri Lanka, Bangladesh and India. That is more than the six areas the guide asks for; fewer would be an arbitrary choice among the lands of one list. “Recorded from” is read as a place of the bird, not as a hedge. Southeast Asia as a whole (the opening sentence) is not filled: the countries are the smaller areas.",
+  "Not filled from Wikipedia: Japan, Korea and China (lands passed on migration; they lie inside the filled Asia), the two Koreas for the lost habitat, Hong Kong for Mai Po, the United Kingdom for the breeding programme.",
+  "The numbers of birds: the article has five counts that are not of one kind (350–500 by 2000 with no unit; under 2,500 and probably under 1,000 grown birds with no year; for 2009–2010, 120 to 200 pairs; 240–456 grown birds or at most 228 pairs as of 2016). The ruler shows the two in pairs; the line beside it gives the count of 2000 without a unit, as the sentence has it, and the grown birds of 2016.",
+  "Saemangeum: one sentence says the staging area is partly reclaimed and the rest under threat, another that reclamation removed the staging point. The page says the first and cites both.",
+  "The status: Wikidata’s Critically Endangered is of the Red List’s edition 2021.3. The article says the same, and that the bird was Endangered before and was moved up in 2008; that stands under the status as Wikipedia’s.",
+  "The song: the article’s words can be read as one trill that is intermittent, buzzing and descending, or as a buzzing and a trill. The page keeps the article’s order of words in plainer ones.",
+  "Headstarting: the sentence says what was expected (survival from under 25% to over 75%, a second clutch), not what was found; the page says “expected” in the line, in the row’s name and under the ruler. It does not say to what age the survival is counted.",
+  "The clutch: no source in hand says how many eggs are laid. The article has the word once (a second clutch after eggs are taken), so the note reads “Not shown” by the generator’s rule, though no number stands there.",
+  "The card prints a wingspan of 35 cm and foods; a page shows only the card’s nest. Wikipedia’s “wing 98–106 mm” is one wing; the ruler’s row is named “Wing” as the article has it.",
+  "Not used from Wikidata: the range map image and “habitat: mudflat”, which name no source.",
+  "The book quotes another writer on the winter plumage; that passage is not among the proved passages and is not shown. The book’s other figure (Fig. 568, the bill and head from above) is not shown: the packet names only Fig. 569. Its caption is used for the spelling of the name.",
+  "The food pictures: “flies” and “beetles” are pairs a reader has held (the beetle as a stand-in); “shrimp” under the shrimp picture is a new pair for the reader of pictures. Moss, spiders, mosquitoes and worms have no picture and are said in the lines.",
+  "Length: 60 statements and about 1,270 words on the face, above the guide’s aim; the map’s legend with its two lines, four rulers and the long passages of the book’s description take most of it. What was cut for length is among the candidates."
+ ]
+}

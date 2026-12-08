@@ -1,0 +1,971 @@
+{
+ "bird": "Panurus biarmicus",
+ "slug": "bearded-reedling",
+ "name": "Bearded Reedling",
+ "sources": {
+  "wikipedia": "Bearded_reedling",
+  "wikidata": "Q192817"
+ },
+ "why": [
+  "The lead is the moustache: the bird is named for a beard it does not have, and both the article and the 1899 book describe the male’s black moustache; the article adds what its length tells other birds. The book’s account holds no figure the page may show, so the page opens with its lead and, in the next part, a ruler of the bird’s length against its spread wings.",
+  "Where the sources give numbers they are shown: the clutch, the broods of a season in the article’s own words, the highest record from China, and the pairs counted in England and at one Scottish site. The map is the 1899 book’s, with three places from the article for the west and for the spread to the north. What only the book has stands as the book’s: the molluscs found in summer, the stuff of the nest, the colour of the eggs, two hens in one nest."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The moustache",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The grown male’s head is grey, and he has black “moustaches”. A beard, for all the bird’s name, he has not.",
+      "on": [
+       "wp:Appearance_and_voice/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "When males compete for food, the one whose moustaches are longest usually wins. Females, too, prefer males with longer ones.",
+      "on": [
+       "wp:Life_cycle/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book: on the grown male a black patch slants down from below the eye and ends in a pointed moustache.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14.5–17",
+        "unit": "cm",
+        "as": "14.5–17 cm",
+        "on": [
+         "wp:Appearance_and_voice/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure for an adult."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small bird with a long tail. Most of it is orange-brown; throat and chest are whitish, and the tail feathers have white edges.",
+      "on": [
+       "wp:Appearance_and_voice/p1/s1",
+       "wp:Appearance_and_voice/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The grown female is generally paler. Her head is more brownish, and she has no black moustaches.",
+      "on": [
+       "wp:Appearance_and_voice/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a specialist of reed beds, above all those of common reed, by lakes, swamps or rivers with fresh or brackish water.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Typically it perches or climbs on reeds and plants like them. It also hops readily on the ground, above all in swampy places.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Recorded in China, above sea level",
+       "stat": {
+        "id": "alt",
+        "fig": "3,050",
+        "unit": "m",
+        "as": "up to 3,050 m",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer it mostly eats insects (as adults, pupae or larvae) and other small invertebrates, spiders and snails among them.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In late autumn and winter it mostly feeds on seeds, such as those of rushes, common nettle and common reed.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1899 book: in summer the crops of some birds were found closely packed with small molluscs in shells.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "(usually 4 to 8) eggs",
+        "on": [
+         "wp:Life_cycle/p5/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "5–7 eggs",
+         "to": "5–7 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "Broods in one season",
+       "stat": {
+        "id": "broods",
+        "wpw": "wp:Life_cycle/p3/s2",
+        "from": "typically two or three",
+        "to": "rarely five"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the cup-shaped nest together. It is fixed to reeds or similar plants, at most about 0.7 m up.",
+      "on": [
+       "wp:Life_cycle/p5/s1",
+       "wp:Life_cycle/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: the nest is made of flat grass-blades, sedges and dead flags, and lined with the flower of the reed.",
+      "on": [
+       "habitat5",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "There can be 3 to 11 eggs. Both parents sit on them for up to two weeks; the young then spend up to about two weeks in the nest.",
+      "on": [
+       "wp:Life_cycle/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book: the eggs are shining creamy-white, with a few short wavy streaks of reddish-brown.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Young birds pair up just a few weeks after they have fledged. A pair generally lasts for life: the two stay together all year and sleep close together.",
+      "on": [
+       "wp:Life_cycle/p2/s1",
+       "wp:Life_cycle/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is social. Outside the breeding season one usually sees it in groups of a few tens at most, exceptionally of as many as two hundred.",
+      "on": [
+       "wp:Life_cycle/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1899 book: in winter they may be seen in flocks of forty or fifty.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is easy to overlook in the dense reeds. Often a metallic “ping” gives it away: the call with which the birds keep in contact.",
+      "on": [
+       "wp:Appearance_and_voice/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "DEU",
+       "NLD"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "rare in Holstein and Germany east of the Moselle",
+       "to": "the great reed-beds of Holland"
+      }
+     },
+     {
+      "area": [
+       "POL",
+       "AUT",
+       "HUN",
+       "su-RUE",
+       "su-RUA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat4",
+       "from": "It is found in suitable situations in Poland",
+       "to": "Southern Siberia"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "a resident species in England",
+       "to": "a resident species in England"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "the former breeding-grounds",
+       "to": "even in Suffolk"
+      },
+      "why": "the book says its breeding-grounds there were destroyed; these are counties, for which the map’s set has no areas"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "the Broad-district of Norfolk",
+       "to": "one locality in Devonshire"
+      },
+      "why": "a district of one county and, with a “perhaps”, one spot in another; the map’s set has no area for either county"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "An exceptional wanderer to Heligoland",
+       "to": "An exceptional wanderer to Heligoland"
+      },
+      "why": "the book has it there only as an exceptional wanderer, a straggler; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat4",
+       "from": "especially in the marshes of the Black and Caspian Seas",
+       "to": "Turkestan, Yarkand"
+      },
+      "why": "marshes beside two seas, and two names that no area of the map’s set has"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat4",
+       "from": "from England eastward to Central Asia",
+       "to": "from England eastward to Central Asia"
+      },
+      "why": "a direction with its two ends (“from … eastward to”), said of how the colour of specimens changes; England is filled for other words of the book, Central Asia is not filled"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "visiting Belgium in autumn and Luxembourg in winter",
+       "to": "visiting Belgium in autumn and Luxembourg in winter"
+      },
+      "why": "the book has the bird only visit these two lands, the one in autumn and the other in winter; the map has no colour for a visit"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Belgium and Luxembourg, which the book has the bird only visit, are not drawn. “About this map” lists the other places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "habitat4",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "ESP",
+      "FRA"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Spain, France"
+     }
+    },
+    {
+     "area": [
+      "DNK",
+      "SWE"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Conservation_status/p3/s2",
+      "from": "Denmark and Sweden"
+     }
+    },
+    {
+     "area": "FIN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Conservation_status/p3/s4",
+      "from": "Finland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is temperate Europe and Asia, from the British Isles, France and Spain as far as the Manchurian region. The range tends to be quite patchy.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "During the latter half of the twentieth century it spread north. Denmark and Sweden got it as a breeder late in the 1960s, Finland late in the 1980s.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Conservation_status/p3/s2",
+       "wp:Conservation_status/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Europe alone is estimated to hold around 500,000 adults or more. By far most of the range is in Asia, so the adults in all are presumed to number at least 3,000,000.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "After a run of hard winters only a few birds were left, at a few places in the south-east of England. The severe winter of 1946–47 almost wiped those out: the summer after, Norfolk and Suffolk had around six pairs at the most.",
+      "on": [
+       "wp:In_the_United_Kingdom_and_Ireland/p2/s2",
+       "wp:In_the_United_Kingdom_and_Ireland/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "An 1899 book: draining the reedy fens and meres had destroyed its former breeding-grounds in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Pairs in England, as of 2019",
+        "stat": {
+         "id": "eng",
+         "fig": "500",
+         "unit": "pairs",
+         "as": "more than 500 pairs",
+         "on": [
+          "wp:In_the_United_Kingdom_and_Ireland/p3/s1"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Scotland’s Tay mouth, possibly over",
+        "other": true,
+        "stat": {
+         "id": "tay",
+         "fig": "250",
+         "unit": "pairs",
+         "as": "possibly in excess of 250 pairs",
+         "on": [
+          "wp:In_the_United_Kingdom_and_Ireland/p3/s3"
+         ]
+        }
+       }
+      ],
+      "note": "The Tay site is the United Kingdom’s largest; the bird first settled there early in the 1990s."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Between about September and December it swallows grit, such as coarse sand or small grains of gravel. It helps to grind the tough seeds.",
+      "on": [
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book: sometimes two hens share one nest, each laying an egg a day until there are 10.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book saw little hope that migrants from the Continent would replace England’s own birds if they were wiped out.",
+      "on": [
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In 1965 several birds turned up in Great Britain that had been ringed in the Netherlands: the first proof that it can cross the English Channel.",
+      "on": [
+       "wp:In_the_United_Kingdom_and_Ireland/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People frequently call it the bearded tit, occasionally the bearded parrotbill: it was once believed a close relative of tits or parrotbills.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is now known to have no close relatives; its family, Panuridae, holds no other species.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word biarmicus comes from Bjarmaland, today a part of Russia. It rests on a confusion from when the bird was first described: its range does not reach there.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book calls it the Bearded Titmouse, and says that on the Norfolk Broads it is called the “Reed Pheasant”.",
+      "on": [
+       "H:s",
+       "nest3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1899 book measures the wing at 2·25 inches, which is 5.7 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing; the ruler keeps to the length and the spread wings"
+  },
+  {
+   "say": "In the breeding season above all it shuns the parts of a wetland that are dry or cannot flood.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long; Habitat keeps to the reed beds"
+  },
+  {
+   "say": "Bulrushes and true sedges near the reeds hold it too.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It picks seeds off the plant or off the ground: it scratches, turns leaves over, even probes snow.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "the page ran long; Food has two lines and the book’s"
+  },
+  {
+   "say": "A hard or wet winter can shut the seeds away under snow, ice or flood water, and birds starve.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the winter of 1946–47 under Conservation tells it by one case"
+  },
+  {
+   "say": "A pair nests alone or in a small loose colony, six pairs on average, a few metres from nest to nest.",
+   "on": [
+    "wp:Life_cycle/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The nest measures 7.5 to 17 cm across.",
+   "on": [
+    "wp:Life_cycle/p5/s1"
+   ],
+   "why": "a plain measure; Nesting is full"
+  },
+  {
+   "say": "A nest is typically built in five days; from the first building to young that manage alone, about forty days pass on average.",
+   "on": [
+    "wp:Life_cycle/p5/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In a good year a pair probably has more young in a season than any other passerine of Europe.",
+   "on": [
+    "wp:Life_cycle/p5/s9"
+   ],
+   "why": "it needs the word passerine explained to a child; the figure of the broods says how many young there can be"
+  },
+  {
+   "say": "A pair may begin the next brood in a new nest close by before the earlier young are out; the female then tends only the newer brood, while her mate shares his time.",
+   "on": [
+    "wp:Life_cycle/p5/s7",
+    "wp:Life_cycle/p5/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The young often leave the nest before they can fly, and the parents feed them up to about two weeks more.",
+   "on": [
+    "wp:Life_cycle/p5/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A bird hatched early might itself breed before that season is over; the article calls that exceptional and not confirmed in the wild.",
+   "on": [
+    "wp:Life_cycle/p5/s10"
+   ],
+   "why": "the article hedges it heavily; the card’s fact line, which says they sometimes do, is not shown on a page"
+  },
+  {
+   "say": "On average it lives two or three years; the oldest on record reached seven years plus three months.",
+   "on": [
+    "wp:Life_cycle/p6/s1"
+   ],
+   "why": "the page ran long, and a record by itself is no fun fact"
+  },
+  {
+   "say": "Mating outside the pair is not uncommon: a female calls, flies up with males after her, and lets the fastest mate with her.",
+   "on": [
+    "wp:Life_cycle/p2/s4",
+    "wp:Life_cycle/p4/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Both sexes, females above all, also like a partner with a longer tail.",
+   "on": [
+    "wp:Life_cycle/p2/s6"
+   ],
+   "why": "the lead keeps to the moustache"
+  },
+  {
+   "say": "In the wild it defends no territory at all.",
+   "on": [
+    "wp:Life_cycle/p4/s5"
+   ],
+   "why": "the page ran long; Behaviour keeps the pair, the flock and the call"
+  },
+  {
+   "say": "Unlike most birds a young one changes all its feathers in its first late summer and autumn, and then cannot be told from an old bird.",
+   "on": [
+    "wp:Appearance_and_voice/p3/s4",
+    "wp:Appearance_and_voice/p3/s5"
+   ],
+   "why": "the page ran long; it would need the moult explained"
+  },
+  {
+   "say": "Young birds look like the female but are buffier, with a patch of black on their backs and much black in the tail.",
+   "on": [
+    "wp:Appearance_and_voice/p3/s1"
+   ],
+   "why": "the page ran long; Size and look keeps the grown male and female"
+  },
+  {
+   "say": "The song of the male has been written out in letters, and in flight the short wings whirr.",
+   "on": [
+    "wp:Appearance_and_voice/p4/s2",
+    "wp:Appearance_and_voice/p4/s3"
+   ],
+   "why": "the song would need Wikipedia’s own words in a marked block; the ping is the call a child can listen for"
+  },
+  {
+   "say": "An 1899 book writes the note as a clear, ringing ping, ping, and a plaintive ee-ar, ee-ar when the nest is approached.",
+   "on": [
+    "nest7"
+   ],
+   "why": "the article’s line has the ping already; the page ran long"
+  },
+  {
+   "say": "An 1899 book: on the Norfolk Broads it often begins to lay early in April, and the nest is near the water and never hung from the stems.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a local date; the placing of the nest is told in the doubts, where it meets the article’s"
+  },
+  {
+   "say": "An 1899 book: in winter its food is largely the seed of the reed.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line on seeds says as much; the book’s molluscs are shown"
+  },
+  {
+   "say": "Numbers in one place swing greatly between one year and the next; after a hard winter a region may lose every bird and be settled again from elsewhere.",
+   "on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s2"
+   ],
+   "why": "the page ran long; one winter is told under Conservation"
+  },
+  {
+   "say": "The 1930s and 1940s brought hard winters that had already left few birds in the south-east of England before 1946–47.",
+   "on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p2/s2"
+   ],
+   "why": "the page ran long; the line keeps the last winter and its count"
+  },
+  {
+   "say": "Exact counts are hard to get, for the way the bird lives.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "One subspecies, known for certain from a single lake in Turkey that has been drained, was last recorded in 1962.",
+   "on": [
+    "wp:Conservation_status/p2/s4"
+   ],
+   "why": "about one subspecies, and hedged; the map does not fill Turkey for it"
+  },
+  {
+   "say": "Milder winters will likely let it spread further, while droughts and winter floods will likely hurt some populations.",
+   "on": [
+    "wp:Conservation_status/p3/s5",
+    "wp:Conservation_status/p3/s6"
+   ],
+   "why": "a forecast, not a fact about the bird today"
+  },
+  {
+   "say": "As of 2019 the United Kingdom had nearly a hundred breeding sites that are known; Wales has one place, in Gwent, since 2005, and Ireland has had, since 2011, a very small population in County Wexford.",
+   "on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p3/s1",
+    "wp:In_the_United_Kingdom_and_Ireland/p3/s4",
+    "wp:In_the_United_Kingdom_and_Ireland/p4/s2"
+   ],
+   "why": "a list of places; the ruler shows the two large counts"
+  },
+  {
+   "say": "An 1899 book: by then it could be seen in the nesting season mostly in the Broads of Norfolk.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the line on the drained fens tells the loss; the map’s box names Norfolk"
+  },
+  {
+   "say": "Estonia had its first record in 1978, and breeding was verified soon after.",
+   "on": [
+    "wp:Conservation_status/p3/s4"
+   ],
+   "why": "Range names Denmark, Sweden and Finland; the map does not fill Estonia"
+  },
+  {
+   "say": "Mostly it stays all year; some populations of Europe tend to winter south or south-west of where they breed, a few hundred kilometres off at most.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Range keeps two lines under the map"
+  },
+  {
+   "say": "Now and then it visits Cyprus and Iran without breeding, and strays have rarely reached Korea, Japan, Pakistan, Kuwait, Israel, North Africa and Portugal.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "visitors and strays; the map does not fill a land named so"
+  },
+  {
+   "say": "Linnaeus described it in 1758, put it among the tits and named it Parus biarmicus.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "Its names keeps the names a child may hear, and the mix-up behind biarmicus"
+  },
+  {
+   "say": "Panurus, a name of 1816, is made of Ancient Greek words for exceedingly and tail.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ],
+   "why": "the page ran long; the sentence writes one word in Greek letters, which a page does not show"
+  },
+  {
+   "say": "Its nearest relatives are the larks, from which its family parted in the Early Miocene.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ],
+   "why": "hard for a child of ten; the line that it has no close relatives stands"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 14.5–17 cm, the 1899 book 6·75 inches, which is 17.1 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: no sentence of the article gives one. Wikidata’s 17 centimetre (its source is a page of the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 17 too. The book measures the folded wing only.",
+  "The weight: the article gives none. Wikidata’s 15.3 gram, marked “adult weight”, is shown and named as Wikidata’s; its 1.88 gram, marked “birth weight”, is not shown.",
+  "The clutch: the article says from 3 up to 11, and usually 4 to 8; the 1899 book 5–7. The usual span stands as the figure, the book’s under it, and the line on the eggs gives the whole span. Wikidata’s “litter size” is 5.7, a number with a fraction: by its look a mean, and not shown. The card’s egg limit is 6.",
+  "Days on the eggs: the article says up to two weeks, in a line; Wikidata’s 12 days (its source: the British Trust for Ornithology) is shown as the figure and named as Wikidata’s. The two agree.",
+  "The nest: the article has it fixed to reeds or plants like them, up to about 0.7 m high. The 1899 book, speaking of the Norfolk Broads, has it placed near the water in sedge, crushed-down reeds or water plants, and never hung from the stems. That can be read against the article. The page shows the article’s placing and, from the book, only what the nest is made of; the book’s placing is among the candidates.",
+  "The card calls the nest a bowl, the article a cup. Both are shown, the card’s as the card’s.",
+  "The broods: the article’s own words stand as the figure, because they are no span. The card’s fact line (not shown on a page) speaks of up to 4 broods and of birds that breed in the year they were born; the article calls a fifth brood rare and breeding in the first year exceptional and unconfirmed in the wild.",
+  "The winter of 1946–47: the article counts the pairs of the next summer as half a dozen at most, with “around”. The page says “around six pairs at the most”: a run of the article’s words would otherwise stand on the page.",
+  "The lead: the moustache is taken as what the bird is known for. That it is the one species of its family stands under Its names, its many broods under Nesting, its reed beds under Habitat.",
+  "The map, England: “All year” for the book’s resident species. The article has the bird breed in Scotland (three sites, one of them the largest of the United Kingdom), in one place in Wales and, in very small numbers, in Ireland. None of the three is filled: Wales and Ireland are named for one place or a very small population, and Scotland was left out to keep the places from the article to five lands. The line under the map says that only England is filled.",
+  "The map, Germany and Holland: the book has the bird rare in Holstein and in Germany east of the Moselle; Germany is filled whole as “Lives”, since the book says the bird is found there, and Holstein is no area of the set. Holland is drawn as the area Netherlands, the whole land, as the guide rules where the book names no far parts by themselves.",
+  "The map, Belgium and Luxembourg: the book has the bird visit them, in autumn and in winter. They are not drawn: the map has no colour for a visit, and the same choice is made on every page of this half.",
+  "The map, Austro-Hungary: drawn as Austria and Hungary, the two lands the name is made of. The empire of 1899 held more (lands that are the Czech Republic, Slovakia, Croatia and others today); those are not filled, and the line under the legend says how the name is drawn.",
+  "The map, Russia: the book’s South Russia is drawn as Russia in Europe; the South Russia of 1899 reached into what is Ukraine today, which is not filled. Southern Siberia is drawn as Russia in Asia, as the first layout drew a book’s “Siberia” and as every page of this half does.",
+  "The map, Turkestan and Yarkand: not drawn. No area of the set has either name; Turkestan covers about what the set calls Central Asia and a part of western China, and the book names Central Asia itself only as the far end of a change in colour. The article’s sentences name no land there that the map could fill.",
+  "The map, from the article: Spain and France are filled as “Lives”, each as the whole land of the set, by the clause “end” (the sentence has the range run from them, and France touches the lands the book fills). Denmark and Sweden, and Finland, are “Breeds” by the clause “named”. Not added: the British Isles of the same sentence (two lands, and England is filled), Estonia, the Netherlands (filled for the book), China (named for a height record), the Manchurian region (no area has that name, and it would stand apart), Turkey and Syria (one subspecies, possibly gone), Cyprus, Iran and the lands of strays.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s one sentence on it says the bird is not thought to be threatened and names no year; the article’s box, which is no sentence, says Least Concern.",
+  "The 1899 book’s doubt that birds from the Continent would ever replace England’s, and the article’s ringed birds of 1965, stand together as one fun fact, each with its own source; the book’s is told as the book’s view.",
+  "Not used from Wikidata: the range map image (it names no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 58 statements; the words on the face are above the guide’s aim. The map with its legend and its two lines under it takes about a quarter of them: two rows of the legend are long stretches of the book’s own words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "it says only that the bird is not counted as threatened; it names no Red List category and no year"
+  }
+ ]
+}

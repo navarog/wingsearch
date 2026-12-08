@@ -1014,6 +1014,20 @@
     "wp:Distribution_and_movements/p2/s1",
     "wp:Feeding/p1/s1"
    ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "a151533fe1d5bd8820b380da13149ad343a0c6a4221920e00f46636bcba90b0a",
+   "note": "The picture under “insects” is described as “a scarab beetle … wings spread” and judged a “stand-in”, so the note rightly says a beetle stands for “insects”, which the grounds name as food (“mainly eat seeds […]”).",
+   "rests_on": [
+    "wp:Distribution_and_movements/p2/s1",
+    "wp:Feeding/p1/s1"
+   ]
   }
  ]
 }

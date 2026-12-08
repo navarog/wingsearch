@@ -1,0 +1,721 @@
+{
+ "bird": "Podiceps cristatus",
+ "slug": "great-crested-grebe",
+ "name": "Great Crested Grebe",
+ "sources": {
+  "wikipedia": "Great_crested_grebe",
+  "wikidata": "Q25422"
+ },
+ "why": [
+  "The article opens with two things: the bird’s striking summer dress and the dance of its courtship. The 1873 book is at its best on the same dress, the crests and the ruff of the male. So the lead is the crest and the dance; the page has no picture, because the packet names no figure of the book, and opens with its lead and a ruler of the bird’s length against its spread wings.",
+  "The book gives this bird few passages (the male, the nestling, the eggs, and whose species it is), so the article carries most of the page and the book stands beside it where it saw the bird itself. Where the sources give numbers they are drawn, and where they do not agree both are shown: the length, the wings, the weights. The map is the book’s Europe and Australia, with Kenya from a sentence of the article; New Zealand, whose birds the book describes, is not drawn, because no words in hand name it as a place of the bird."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crest and the dance",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Two things mark this bird out: striking feathers of white, black and orange-brown, and an elaborate courtship in which the birds dance and display in time with each other.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In summer a grown bird cannot be mistaken, thanks to the decorations on its head and neck. In winter it has a pink bill and white over the eye.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1873 book describes a grown male: the feathers of its nape form two black crests, nearly 2 inches long, and those of its neck a thick, silky ruff, bright chestnut in front and then jet black.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "46–51",
+         "unit": "cm",
+         "as": "46–51 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A grown male in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "59–73",
+         "unit": "cm",
+         "as": "59–73 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its wings spread, in Wikidata",
+        "kind": "span",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      ],
+      "note": "The sources do not agree: the book and Wikidata each give more than Wikipedia."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In 1914 Julian Huxley described how this grebe courts. His paper is one of the landmark works in the study of how birds behave.",
+      "on": [
+       "wp:Relationship_to_humans/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.9–1.5",
+        "unit": "kg",
+        "as": "0.9 to 1.5 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male, in Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female, in Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "No grebe of the Old World is larger. In the Americas there are some bigger kinds.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A chick’s head is boldly striped in black and white, as with most grebe chicks. The stripes are lost in the bird’s first winter, as it matures.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1873 book describes a nestling: soft down, pale buff on head, neck and upper parts with many black stripes running lengthwise, and a yellow bill crossed with black.",
+      "on": [
+       "nestling"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it picks freshwater lakes, in places where plants grow.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It spends the winter on the coast, or on reservoirs and freshwater lakes.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly fish. Newts, small frogs, insects and small crustaceans are on its menu too.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "small frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "small crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a shrimp for “small crustaceans”. Fish, the main food, have no picture here."
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s4",
+        "from": "averages four"
+       }
+      },
+      {
+       "kicker": "Days until hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "27–29",
+        "unit": "days",
+        "as": "27 to 29 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "An egg’s weight, on average",
+       "stat": {
+        "id": "egg-w",
+        "fig": "42",
+        "unit": "g",
+        "as": "42 g",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An average egg, long",
+        "stat": {
+         "id": "egg-l",
+         "fig": "54",
+         "unit": "mm",
+         "as": "54 mm",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "An average egg, across",
+        "other": true,
+        "stat": {
+         "id": "egg-b",
+         "fig": "37",
+         "unit": "mm",
+         "as": "37 mm",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "As every grebe does, it nests at the edge of the water. Male and female both build the nest.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are chalky white. Both parents sit on them, starting with the first one laid, and the chicks do not all hatch at the same time.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "In the experience of an 1873 book’s writer the eggs are greenish white, thickly smeared and stained with yellowish brown, and often look very dirty: 2·25 inches long by 1·45 broad.",
+      "on": [
+       "eggs"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It swims and dives excellently, and chases fish under the water.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The young can swim and dive almost as soon as they hatch. Both parents feed them and care for them.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a loud bark: rah-rah-rah. It can also give a clicking kek, and deep growls.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the well-known Podiceps cristatus of Europe",
+       "to": "the well-known Podiceps cristatus of Europe"
+      }
+     },
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "name1",
+       "from": "that inhabiting Australia",
+       "to": "that inhabiting Australia"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Australia are each filled whole: the 1873 book names them, not where in them the bird lives. New Zealand, whose birds the book describes, is not filled: its words here do not name it.",
+    "on": [
+     "range1",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "KEN",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p1/s6",
+      "from": "Kenya"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe and Australia are filled from a book of 1873, Kenya for a sentence of Wikipedia’s. The lands east of Europe and the rest of Africa and Australasia, of which the first line below speaks, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "One of its three subspecies lives across Europe, and from there eastward across the Palearctic. Africa has a subspecies of its own, and so has Australasia.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Distribution/p1/s2",
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Where the west of that range is milder, it stays all year; birds of the colder regions migrate.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The African and the Australasian subspecies mostly stay put.",
+      "on": [
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "During the 19th century, hunters in the United Kingdom all but wiped it out. They were after the plumes of its head, used as decoration on hats and garments for ladies.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The RSPB, a Royal Society whose work is protecting birds, was founded to help protect this very bird. It is a common sight once more.",
+      "on": [
+       "wp:Relationship_to_humans/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Conservation work has been under way since 2013 on Lake Wānaka, in New Zealand.",
+      "on": [
+       "wp:Relationship_to_humans/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A parent gives swimming and diving lessons from its back: it carries the chicks, dives, and leaves them floating on the water.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Then it comes up a few feet off, and the chicks get the chance to swim back and climb on again.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People often call its chicks “humbugs”, because they look like humbug sweets.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In November 2023 John Oliver, a comedian, named himself “campaign manager” for this bird in the Bird of the Year contest held in New Zealand.",
+      "on": [
+       "wp:Relationship_to_humans/p4/s1",
+       "wp:Relationship_to_humans/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "It won, under its Māori name: the result was announced as “Pūteketeke pandemonium prevails”.",
+      "on": [
+       "wp:Relationship_to_humans/p4/s1",
+       "wp:Relationship_to_humans/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and called it Colymbus cristatus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Cristatus means “crested”. Podiceps is put together from Latin words for “vent” and “foot”, because a grebe’s legs sit far back on its body.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book of New Zealand’s birds calls the species it describes no doubt the same as Australia’s, which Mr. Gould had named Podiceps australis.",
+      "on": [
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its writer compared specimens, saw no reason to separate it from Europe’s well-known Podiceps cristatus, and took that name.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "New Zealanders also call it pūteketeke, a Māori name.",
+      "on": [
+       "wp:Relationship_to_humans/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Sweden is its type locality.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a term of naming that the page cannot explain from its sources; not for a child of ten"
+  },
+  {
+   "say": "Of the genus Podiceps it is the type species.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the same: a term of naming; the page keeps who set up the genus, and when"
+  },
+  {
+   "say": "Linnaeus’s description stands in his Systema Naturae, in its tenth edition.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; the line keeps the man, the year and the name he gave"
+  },
+  {
+   "say": "Where it is warm, in Kenya for one and in parts of Australia, birds that stay all year wear breeding dress the whole year or nearly so, with less of a winter dress or none.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "cut for length when the page stood at 1,062 words; hard words for a child of ten (tropics, resident, plumage). The sentence still fills Kenya on the map"
+  },
+  {
+   "say": "John Latham, an English naturalist, set up its present genus, Podiceps, in 1787.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "cut for length; Its names keeps Linnaeus, the meaning of the two words, the book’s view and the Māori name"
+  },
+  {
+   "say": "Wikidata has a litter size of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction, by its look a mean, and the item does not say so: the generator refuses it; the article’s clutch stands in the article’s own words"
+  },
+  {
+   "say": "Wikidata has a weight of 39.5 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight at hatching to set beside it; the egg’s 42 g stands"
+  },
+  {
+   "say": "Wikidata’s word for its habitat is wetland.",
+   "on": [
+    "wd:P2974"
+   ],
+   "why": "the two lines of Habitat say which waters; the card prints the same word, and of the card only the nest is shown"
+  },
+  {
+   "say": "An 1873 book gives the male’s wing from the flexure as 7·5 inches, its bill along the ridge as 2·4 and its tarsus as 2·75.",
+   "on": [
+    "size3"
+   ],
+   "why": "measures of one skin that stand inside a quotation and not as numbers: no ruler can draw them, and a line of them is not worth a child’s while"
+  },
+  {
+   "say": "An 1873 book heads its account “Podiceps cristatus. (Great Crested Grebe.)”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same two names as the page’s own head"
+  },
+  {
+   "say": "John Oliver spoke of the vote in an episode of the show Last Week Tonight.",
+   "on": [
+    "wp:Relationship_to_humans/p4/s1"
+   ],
+   "why": "the name of a show says little to a child; the fun fact keeps the man, the month and what he called himself"
+  },
+  {
+   "say": "The call, written out, as a marked block of Wikipedia’s own words.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the article is short and the page may show 35 of its words; they are spent on the figures, the food words and the map’s one land, and the call is told in a line"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The length: Wikipedia has 46–51 cm; the 1873 book’s adult male measures 22 inches, 55.9 cm, above Wikipedia’s span. Both stand on the lead’s ruler, and the line under it says they do not agree.",
+  "The wingspan: Wikipedia has 59–73 cm; Wikidata has 88 cm (its source is the British Trust for Ornithology’s BirdFacts); the card prints 65 cm. Wikipedia’s and Wikidata’s stand on the same ruler, each row named for its source; the card’s is not shown (of the card only the nest is).",
+  "The weight: Wikipedia has 0.9 to 1.5 kg. Wikidata has 920 g for a male and 830 g for a female, each marked as an adult weight; the female’s lies under Wikipedia’s span and the male’s at its lower end. Wikipedia’s stands as the figure, Wikidata’s two on a ruler of male and female beside it; Wikidata does not say whether they are means.",
+  "The clutch: the article says the clutch averages four. “Averages” is a hedge the generator does not know, and the name over the figure is fixed, so the figure stands as Wikipedia’s exact words (“averages four”). Wikidata’s litter size of 3.9 is a fraction and is not shown.",
+  "Days until hatching: Wikipedia’s 27 to 29 days stands; Wikidata’s 28 days (an incubation period; its source: the British Trust for Ornithology) lies inside it and stands under it. The figure was first named “Days the eggs are sat on”; the second reader doubted that name in round 601, since the article’s sentence gives the span only as the time after which the eggs hatch, so the name now says no more than that.",
+  "The eggs: the article calls them chalky white and gives an average of 54 mm by 37 mm; the 1873 book’s writer found them greenish white, smeared and stained with yellowish brown, 2·25 inches by 1·45 (about 57 mm by 37 mm). Both are shown; the book’s measure stands in a line in the book’s own units, because the passage holds it inside a quotation and not as a number.",
+  "The chicks: the article gives the head black and white stripes; the 1873 book’s nestling is pale buff with black stripes. Both are shown, the book’s under the article’s.",
+  "The crests: the book’s “nearly 2 inches” stands in a line in the book’s own unit; the passage holds it inside a quotation, so it is no figure and no row of a ruler.",
+  "The map, the book: the held passages of the 1873 book name two lands. Australia is filled as the country (the book names no far part of it by itself) for the words that the species inhabiting Australia is no doubt the same; Europe is filled as the continent for the words that call Podiceps cristatus the well-known bird of Europe and take its name for the book’s bird. The book is a history of New Zealand’s birds, but no held passage of this account names New Zealand, so the book fills nothing there.",
+  "The map, the article: Kenya is filled as “All year” for the sentence that names it among the warm regions where resident birds keep their breeding plumage (clause “named”). Australia is named in the Kenya sentence too (for parts of it), but the book’s fill of Australia stands and the generator lets no sentence paint over it. Not added: Sweden (the type locality) and the United Kingdom (the hunting), which lie inside the filled Europe.",
+  "The map, New Zealand: not drawn. The first build filled it as “Lives” (clause “part”) for the sentence on the conservation work at one of its lakes; in round 601 the second reader doubted the place, since that sentence only implies that the bird lives there. The one other sentence that names the country gives a name the bird has there, and a name is no place. The fill was taken out. The line under the legend says that the book, a book of New Zealand’s birds, does not name the land in the words in hand; the line under the map counts it with the rest of Australasia.",
+  "The map, what is missing: the article has one subspecies eastward across the Palearctic, another in Africa and a third in Australasia, and the card prints Asia, Africa and Oceania among its continents. No sentence names a land of the map’s set there as a place of the bird but Kenya, so Asia, the rest of Africa and New Zealand stay plain; the line under the map says so.",
+  "The Palearctic: the page keeps the article’s word and cannot explain it from its sources.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so there is no second line and no status_read.",
+  "The society: the article gives the society that was set up for this bird by its full name, seven words long (a Royal Society, for protecting birds). A line of the page’s own that holds those seven words in a row is refused as close to the article, so the page gives the society by its initials, RSPB, which the article does not print, and says in its own words what it is. The second reader passed the line.",
+  "The call: the article writes it out. The page tells it in a line of its own and keeps the three syllables and the one-syllable click as the article spells them; no marked block, for the sake of the 35 words.",
+  "Food pictures: “small frogs” under the frog and “small crustaceans” under the shrimp are new pairs for this bird, to be read by the reader of pictures; “insects” under the beetle was read before (a stand-in). Fish, the main food, has no picture in the build and is said in a line; newts have none either.",
+  "Huxley’s paper: the article’s “avian ethology” is given as the study of how birds behave.",
+  "Whose species it is: the 1873 book says its bird is no doubt Gould’s Podiceps australis of Australia and cannot be separated from Europe’s Podiceps cristatus; the article today has australis as the name of the Australasian subspecies. The book’s view stands under Its names as the book’s.",
+  "The Bird of the Year: a first wording of the fun fact could be read to date the vote itself to November 2023; the article dates only what John Oliver did. The second reader doubted it in round 601, and the line now sets the month before his name.",
+  "Length: 54 statements and 998 words on the face. The first build had 57 statements and 1,062 words; the line on the breeding dress of birds in warm lands and the line on Latham’s genus were cut and stand first among the candidates, and the fill of New Zealand went after round 601."
+ ]
+}

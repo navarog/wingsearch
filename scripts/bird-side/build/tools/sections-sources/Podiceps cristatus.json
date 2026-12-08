@@ -1,0 +1,26 @@
+{
+ "bird": "Podiceps cristatus",
+ "files": {
+  "sections/wikipedia/Great_crested_grebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_crested_grebe",
+   "fetched": "2026-12-06T15:13:14Z",
+   "bytes": 260201,
+   "sha256": "e34514b9c0519d4cc293ee1eca51e6ba45f961c391cf0ab5c37c043bf3cefac1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25422.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25422.json",
+   "fetched": "2026-12-06T15:13:35Z",
+   "bytes": 227353,
+   "sha256": "4434053748b36df6199c8f667ecdc36e8aa0d59a48c6425679cc3ad92afaf58a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25422.html": {
+   "url": "https://www.wikidata.org/wiki/Q25422",
+   "fetched": "2026-12-06T15:13:24Z",
+   "bytes": 803012,
+   "sha256": "cebeefd851a9ff1ba2c9229ff8dc582288f66fcb45ba3f171621eaf3e2d778b6",
+   "licence": "CC0 1.0"
+  }
+ }
+}

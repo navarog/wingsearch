@@ -1,0 +1,14 @@
+{
+ "bird": "Acanthisitta chloris",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "maggots",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "on a closer look a fat grub (a beetle larva) curled into a C, seen from the side: a lumpy, bulging back running round the outside, a few short legs on the inner side near the front, an egg-shaped head at the right with small jaws under it; at a glance it is only a knobbly ring-shaped blob (could also be: at a glance a cloud, a head of broccoli or the crown of a tree, or a wreath; on a closer look also a curled caterpillar or maggot; a curled grub is likelier, but I had to puzzle over it)",
+   "verdict": "stand-in",
+   "note": "On a closer look the picture shows a fat curled grub with short legs and a distinct head with jaws, which is an insect larva of the same sort but not a maggot (a maggot has no legs and no such head), and at a glance the shape is hard to read at all (it can pass for a cloud or a head of broccoli), so it is the weakest picture of the sheet.",
+   "round": "701"
+  }
+ ]
+}

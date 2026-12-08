@@ -1,0 +1,122 @@
+{
+ "bird": "Cisticola exilis",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "Its natural habitat is New South Wales and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "Its natural habitat is New South Wales and South Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "lives",
+   "words": "Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TLS",
+   "kind": "lives",
+   "words": "Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TWN",
+   "kind": "lives",
+   "words": "Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "I have never received it from either of the other colonies",
+   "why": "the book says its writer never had the bird from them, and it names none of them",
+   "fact": "nd1"
+  }
+ ]
+}

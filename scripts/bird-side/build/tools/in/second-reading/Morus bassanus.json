@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "bassa'na",
+     "picture_has": "bassa′na",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is in the words and at the right place (after the second a), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters and punctuation agree. The names are printed in capitals and small capitals, taken as type style; van in JAN VAN GENT is all small capitals (lower case) and or between SOLAN and SOLAND is in lower case, as in the words.",
+   "words": "S. (D.) bassa'na. (Of Bass Rock, Firth of Forth.) Common Gannet. White Gannet. Solan or Soland Goose. Jan van Gent. Grand Fou.",
+   "then": "kept: the mark after “bassa” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "bare-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Bill pale grayish, tinged with greenish or bluish; nasal groove, lores, and gular sac blackish; feet black, with greenish or bluish scutella; claws pale gray; iris white or pale yellowish."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "look-2": {
+   "same": true,
+   "words": "Plumage white; primaries and their coverts black; head washed with amber-yellow."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length 3 feet or more"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 6 feet, more or less"
+  },
+  "wing-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "wing-2": {
+   "same": true,
+   "words": "wing 17.00–21.00 inches"
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young:"
+  },
+  "young-2": {
+   "same": true,
+   "note": "below is divided be-low at the line end.",
+   "words": "Plumage dark brown, spotted with white, below from neck grayish-white, each feather darker-edged (character much as in a young Night-heron); wing-quills and tail-feathers blackish."
+  },
+  "clears-1": {
+   "same": true,
+   "words": "Young:"
+  },
+  "clears-2": {
+   "same": true,
+   "words": "This dusky, sharply-spotted plumage gradually clears up white, the changes beginning on the head, neck, and under parts, which become white while the back is still brown and more or less spotted; the change is completed at the end of the 3d year."
+  },
+  "range-1": {
+   "same": true,
+   "words": "North Atlantic coasts, swarming in summer at certain northern breeding-places, as Bass Rock in the Firth of Forth, and Bonaventure Island and Gannet Rock in the Gulf of St. Lawrence; S. to Africa and the Gulf of Mexico in winter."
+  },
+  "eggone-1": {
+   "same": true,
+   "words": "Nest of seaweed; egg single"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest of seaweed; egg single, 3.00 × 2.00, pale greenish-blue flaked over with white chalky substance."
+  },
+  "hatch-1": {
+   "same": true,
+   "words": "Young hatch naked, blackish, pot-bellied; later covered with thick white or pale yellowish down."
+  }
+ }
+}

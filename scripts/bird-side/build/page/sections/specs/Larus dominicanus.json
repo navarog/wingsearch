@@ -1,0 +1,791 @@
+{
+ "bird": "Larus dominicanus",
+ "slug": "kelp-gull",
+ "name": "Kelp Gull",
+ "sources": {
+  "wikipedia": "Kelp_gull",
+  "wikidata": "Q1127687"
+ },
+ "why": [
+  "The lead is the shell trick. The 1873 book tells at length how the gull carries a bivalve up and lets it fall on hard sand, and the article has the same thing seen on the rocks of Southern Africa: two sources that agree, and a thing a child can picture and repeat.",
+  "The bird has a book and no picture, and the book names no land of the map’s set, so the map is filled for two sentences of the article alone. Where the sources give numbers they are drawn: the length against the spread wings, the male’s weight against the female’s. The book’s own measures stand in its own words and inches. The whales are a fun fact, not the lead: one source has them, and they are grim."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shell trick",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "To open a shellfish, this gull carries it up into the air and lets it fall on hard ground, so that the shell breaks.",
+      "on": [
+       "wp:Behaviour/p1/s6",
+       "size5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1873 book on the birds of New Zealand tells how. The gull takes the shell in its bill, runs a few steps, spreads its wings and rises. Then it lets the shell drop on the hard sandy beach and comes down to pick the animal out of the pieces.",
+      "on": [
+       "size5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "size5",
+      "from": "mounts in the air",
+      "to": "thirty feet or more"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The same can be watched on rocky shores of Southern Africa, Boulders Beach at Cape Town for one: again and again a gull flies up several metres with a shellfish and lets it drop on the rocks.",
+      "on": [
+       "wp:Behaviour/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "54–65",
+        "unit": "cm",
+        "as": "54 to 65 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size2",
+         "from": "Length 24·5 inches",
+         "to": "Length 24·5 inches"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "128–142",
+        "unit": "cm",
+        "as": "128 to 142 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "540–1,390",
+        "unit": "g",
+        "as": "540 to 1,390 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "A grown male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "1,000",
+         "unit": "g",
+         "as": "1,000 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "others": [
+          {
+           "id": "w-m-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A grown female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "900",
+         "unit": "g",
+         "as": "900 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "others": [
+          {
+           "id": "w-f-wd",
+           "wd": "P2067:3"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is black above and on its wings. Its head, underside and tail are white, and so are the small “mirrors” on its wing tips.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On its yellow bill there is a red spot. Its legs are a greenish yellow, which is brighter in the breeding season and duller out of it.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1873 book on the birds of New Zealand calls it extremely plentiful on all the coasts there. It liked smooth sea beaches best, and the sandy spits where tidal rivers meet the sea.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "In very stormy weather it often travels some miles inland, an 1873 book says.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book has it breeding on the open sea-shore, in remote or little-visited parts of the coast, or on shingle banks far up the rivers.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "Small crustacea",
+        "to": "Small crustacea"
+       }
+      }
+     ],
+     "tiles_note": "Both are words of an 1873 book. A shrimp stands for “Small crustacea”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like most Larus gulls it is an omnivore. It will scavenge, and it will also look for small prey that suits it.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1873 book calls it omnivorous and voracious: small crustacea, sandhoppers, dead fish and carrion of all kinds were eaten too.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "On the sea-shore, an 1873 book says, it lives chiefly on one kind of bivalve, a mollusc in a hard shell.",
+      "on": [
+       "size5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "On pastures some way from the coast, an 1873 book adds, it does the farmer good service by eating many caterpillars and other insect pests.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "usually lays 2 or 3 eggs",
+        "on": [
+         "wp:Behaviour/p2/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size7",
+         "from": "generally two in number (sometimes three)",
+         "to": "generally two in number (sometimes three)"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hollow in the ground, not deep, lined with plants and feathers.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book saw nests of dry seaweed, grass tussocks torn up by the roots and other rough stuff, carefully lined inside. Now and then the eggs lay on bare sand.",
+      "on": [
+       "nest3",
+       "size7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1873 book says the eggs are generally a warm greenish grey, with spots, streaks and blotches of dark umber all over.",
+      "on": [
+       "size7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "quote": "size7",
+      "from": "measuring 2·8 inches in length",
+      "to": "measuring 2·8 inches in length"
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The young are fed by both parents. Growing up takes them three or four years.",
+      "on": [
+       "wp:Behaviour/p2/s3",
+       "wp:Description/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A young bird is grey-brown all over, its feathers closely edged with whitish. It has a black bill, dull legs and a dark band on its tail.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call, a strident one, is written “ki-och”.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1873 book heard a loud laughing note from a grown bird that was alarmed or excited, and at other times a short, peevish whistle.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1873 book met it alone or in large flocks, mixing freely with smaller gulls, terns, oyster-catchers and other shore birds.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It nests in large companies, an 1873 book says, and comes back to the same breeding place season after season.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "South America"
+     }
+    },
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "parts of Australia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "sub-southern-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Southern Africa"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "All of Australia is filled, though the sentence says parts of it. South America and Southern Africa are filled whole, though the sentences place the bird around them.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s, which name four lands. Other coasts and islands of the Southern Hemisphere have no fill of their own; nor has the United States, where the bird is a rare stray.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding places are coasts and islands, over a large part of the Southern Hemisphere.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1873 book has it ranging over the whole southern hemisphere.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One form of the bird is found around South America, in parts of Australia and in New Zealand. Another form, called the Cape gull, lives around Southern Africa.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the United States it is a rare stray. The first on record came in 1989, on the Chandeleur Islands of Louisiana.",
+      "on": [
+       "wp:Subspecies/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeding pairs in Southern Africa, an estimate",
+       "stat": {
+        "id": "pairs",
+        "fig": "11,000",
+        "unit": "pairs",
+        "as": "11,000 breeding pairs",
+        "on": [
+         "wp:Cape_gull_(Larus_dominicanus_vetula_or_Larus_vetula)/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Southern Africa the bird’s numbers are growing.",
+      "on": [
+       "wp:Cape_gull_(Larus_dominicanus_vetula_or_Larus_vetula)/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Kelp gulls gather on landfills. A sharp rise in their numbers is therefore taken as a sign that the environment is damaged.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Since at least 1996, people have watched this gull feed on right whales that were alive.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "With its strong beak it pecks centimetres deep into skin and blubber, and often leaves the whale with big open sores. This has been recorded in the waters of Argentina.",
+      "on": [
+       "wp:Behaviour/p1/s4",
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A warehouse roof in Milwaukee, Wisconsin, was the home of one kelp gull in 2025.",
+      "on": [
+       "wp:Subspecies/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "By April 2026 it seemed to have come back to the same place.",
+      "on": [
+       "wp:Subspecies/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On the Chandeleur Islands of Louisiana, kelp gulls have bred with American herring gulls, and the young were in-between birds.",
+      "on": [
+       "wp:Subspecies/p2/s1",
+       "wp:Subspecies/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name ends in dominicanus. The word comes from the Dominican friars, an order whose members dress in black and white.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Dominican gull” is another name for it.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Karoro is its Māori name. In New Zealand people also call it the black-backed gull; “mollyhawk” is used above all for the young ones.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1873 book on the birds of New Zealand heads its account “Southern Black-backed Gull”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The gulls around Southern Africa are known as Cape gulls. They are sometimes counted as a species of their own.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It looks much like two black-backed gulls of the Atlantic further north, the lesser and the great, and in size it stands between the two.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "needs two northern gulls that a child may not know and the page does not show; Size and look has its four tiles"
+  },
+  {
+   "say": "The article also measures the folded wing, the bill and the tarsus, each as a span in centimetres.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page may show 36 of Wikipedia’s own words and spends them on the length, the wings, the weight, the clutch and the pairs"
+  },
+  {
+   "say": "The 1873 book’s other measures, in inches: the folded wing, the tail, the bill along its ridge and along the lower edge, the bare tibia, the tarsus, the middle toe with its claw.",
+   "on": [
+    "size2"
+   ],
+   "why": "only the length has a figure of today to stand beside; a row of seven old measures is not for a child of ten"
+  },
+  {
+   "say": "On Namibia’s coast the gulls are reported to peck out the eyes of young seals and then, as a group, to set upon the blinded animals.",
+   "on": [
+    "wp:Behaviour/p1/s7"
+   ],
+   "why": "too grim for a children’s page; the whales among the fun facts are grim enough"
+  },
+  {
+   "say": "Some of the sores on the whales have been seen to be half a metre across.",
+   "on": [
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "the fun fact already says the sores are big and open; one more line would make it a part on wounds"
+  },
+  {
+   "say": "The gulls of the Chandeleur Islands and their hybrids were driven off by a hurricane in 2005; birds thought to be hybrids have been reported from other places since.",
+   "on": [
+    "wp:Subspecies/p2/s3"
+   ],
+   "why": "a detail of one island group in a land where the bird is only a stray; the hybrids themselves are a fun fact"
+  },
+  {
+   "say": "The kelp gull has five subspecies.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the page passed 60 statements; Range tells of the two forms the article places on the map, and the other three are not named in its sentences"
+  },
+  {
+   "say": "In Australia its range overlaps that of the Pacific gull.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page passed 60 statements; a second gull that the page does not show"
+  },
+  {
+   "say": "A grown Cape gull has a dark eye; the form of South America, Australia and New Zealand usually has a pale one.",
+   "on": [
+    "wp:Subspecies/p1/s4",
+    "wp:Cape_gull_(Larus_dominicanus_vetula_or_Larus_vetula)/p1/s1"
+   ],
+   "why": "the page passed 60 statements; a mark for telling two forms apart, not for a child of ten"
+  },
+  {
+   "say": "A young Cape gull looks almost the same as a young kelp gull of like age.",
+   "on": [
+    "wp:Subspecies/p1/s5"
+   ],
+   "why": "says that two things do not differ; nothing to show"
+  },
+  {
+   "say": "A young bird soon gets a pale base to its bill, and its head and underside turn mostly white.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "the line on the young bird was long enough with its first plumage"
+  },
+  {
+   "say": "In the breeding season it now and then goes far up a river in search of a safe place to nest, says the 1873 book.",
+   "on": [
+    "nest1"
+   ],
+   "why": "cut for length; the line on where it breeds already has the shingle banks far up the rivers"
+  },
+  {
+   "say": "The 1873 book says the bird shows much ingenuity in breaking the shell.",
+   "on": [
+    "size5"
+   ],
+   "why": "the book’s praise; the lead tells what the bird does and lets the reader judge"
+  },
+  {
+   "say": "The 1873 book gives the egg’s shape as broadly ovoido-conical and its breadth as 2 inches, and says the ground colour is in some eggs tinged with light brown.",
+   "on": [
+    "size7"
+   ],
+   "why": "hard words for a child; the book’s length of the egg is quoted, and the passage spells the word for breadth “breath”, which the page does not show"
+  },
+  {
+   "say": "Some nests, the 1873 book says, are far less finished than others.",
+   "on": [
+    "size7"
+   ],
+   "why": "cut for length; the line on the nest says that the eggs now and then lie on bare sand"
+  },
+  {
+   "say": "At Boulders Beach the gulls that drop shellfish are Cape gulls, the form of Southern Africa.",
+   "on": [
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "the lead is about the species; the Cape gull is told under Range and Its names"
+  },
+  {
+   "say": "Wikidata has a mass of 84.2 gram marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "one figure of a newly hatched bird, with no line of the sources to stand beside; Nesting has its four tiles"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the shell trick is taken as what the bird is known for, because both the 1873 book and the article tell it. The article gives more room to the gulls that feed on living whales; that stands among the fun facts. Another writer might have made the black back of the southern seas the lead.",
+  "The length: Wikipedia’s span of 54 to 65 cm stands on the face. The 1873 book’s 24·5 inches is 62.2 cm and lies inside it; it stands under the figure in the book’s own words, since the book’s measures are no figures of the proved data.",
+  "The wingspan: Wikipedia’s 128 to 142 cm stands alone. Wikidata’s 135 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown; the card prints 135 too. Both lie inside Wikipedia’s span.",
+  "The weights of male and female: Wikipedia gives averages of 1,000 g and 900 g; Wikidata, from the Handbook of Australian, New Zealand and Antarctic Birds, has 1.05 kg for a male and 832 g for a female and does not say they are averages. Wikipedia’s stand on the ruler, Wikidata’s behind the “i” of each row as another source. All four lie inside Wikipedia’s span of 540 to 1,390 g.",
+  "The clutch: Wikipedia has usually 2 or 3, the 1873 book generally two and sometimes three. Both are shown. Wikidata’s “litter size” of 2.35 is no whole number, by its look a mean, and is not shown.",
+  "Days on the eggs: no sentence of the article gives them and the book gives none. Wikidata’s 27 days names the Handbook of the Birds of the World as its source and may not be shown. The page has no such figure.",
+  "The Cape gull’s bill: one sentence of the article (Subspecies, the third) gives the African form a smaller, shorter bill, another (the first of the Cape gull’s own section) a larger body and bill. The article is at odds with itself; the page says neither.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so status_read is empty and the tile has no second line.",
+  "“On all our coasts”: the 1873 book is a history of the birds of New Zealand, and the page reads “our coasts” and “our tidal rivers” as that country’s.",
+  "The map: the book names no land of the map’s set (the whole southern hemisphere, and “our coasts”), so nothing is filled from it. Four lands are filled as “Lives” for two sentences of the article: South America (the continent, clause “named”), Australia (clause “part”), New Zealand (“named”) and Southern Africa (the subregion of the set, “named”). The sentences speak of two subspecies found around these lands; each is filled whole by the rule, far inland too, also Bolivia, Paraguay and Botswana, where a gull of the coasts is hardly at home. The line under the legend says so.",
+  "Not filled: the United States and Louisiana (a rare vagrant), Wisconsin (one bird on a roof), Namibia and South Africa by themselves (inside the filled Southern Africa), Argentina (the sentence has only the adjective, of its waters; inside the filled South America). The article names no island of the southern oceans and not Antarctica, so the southern end of the range is not on the map.",
+  "The food pictures: the build has no picture of a shellfish, a fish or carrion, the bird’s chief foods in the sources; those are told in lines. The two pictures stand under two of the 1873 book’s words. The shrimp under “Small crustacea” is a new pair and waits for the reader of pictures.",
+  "“Strident”: the article’s one word for the call is kept; the page does not gloss it, since a gloss would be the page’s own.",
+  "Not used from Wikidata: the range map image and the three “main food source” statements (no source), the wingspan and the incubation period (a link-only source), the litter size (a fraction), the birth weight (among the candidates).",
+  "Length: 59 statements and about 1,100 words on the face, above the guide’s aim; the map’s legend, three rulers and the lines that tell the old book’s account carry it. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

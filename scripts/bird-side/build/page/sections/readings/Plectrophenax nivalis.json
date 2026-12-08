@@ -893,6 +893,20 @@
     "wp:Description/p1/s4",
     "wp:Description/p1/s7"
    ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”.",
+   "key_sha256": "97615fc345efd03083396cf09a84a0812cc085467719a636dc0174b3d8d0fc80",
+   "note": "Both words, \"insects\" and \"seeds\", come from Saunders, An Illustrated Manual of British Birds, 1899, so \"an 1899 book’s\" holds. The picture under \"insects\" is a scarab beetle judged a stand-in, which matches \"A beetle stands for 'insects'\".",
+   "rests_on": [
+    "food",
+    "food"
+   ]
   }
  ]
 }

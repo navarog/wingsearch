@@ -1,0 +1,26 @@
+{
+ "bird": "Anthus trivialis",
+ "files": {
+  "sections/wikipedia/Tree_pipit.html": {
+   "url": "https://en.wikipedia.org/wiki/Tree_pipit",
+   "fetched": "2026-12-06T15:14:11Z",
+   "bytes": 176198,
+   "sha256": "604237ea8a2164482697f0e332a70507fdaa41b44602d46f46ec0997ad073e2e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q143313.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q143313.json",
+   "fetched": "2026-12-05T05:52:28Z",
+   "bytes": 203493,
+   "sha256": "92b529abb97498e95a7aa76f6b8b42ccd542382129f9897cb81b7d20c29c9197",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q143313.html": {
+   "url": "https://www.wikidata.org/wiki/Q143313",
+   "fetched": "2026-12-06T15:14:21Z",
+   "bytes": 728701,
+   "sha256": "99b7154504bdc0b5a0c7c750b5273af25c587005e05a0f50273a475cc7eb6ff1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

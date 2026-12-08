@@ -83,9 +83,14 @@ def on_page(part, row):
     return None
 
 
-def a_row(pick):
+def later(slug):
+    """A bird after the first twenty: it has no page in the first layout, and the build reads its data file alone."""
+    return not REPO.has('%s/%s.json' % (check.SPECS_FIRST, NAME[slug]))
+
+
+def a_row(pick, birds=None):
     """(slug, the row, its statement in the part) of the first statement that fits and stands plainly on its page."""
-    for slug in BIRDS:
+    for slug in BIRDS if birds is None else birds:
         head, all_rows = rows(facts(slug))
         part = doc(slug)['part']
         for r in all_rows:
@@ -292,6 +297,11 @@ def f_books_passage_in_the_record():
     return slug, changed_row(slug, r['fact'], lambda x: x.update(passage=other_word(x['passage']))), ' %s:' % r['fact']
 
 
+def f_later_birds_passage_in_the_record():
+    slug, r, _ = a_row(lambda r: r['source_kind'] == 'book' and r['passage'], [b for b in BIRDS if later(b)])
+    return slug, changed_row(slug, r['fact'], lambda x: x.update(passage=other_word(x['passage']))), ' %s:' % r['fact']
+
+
 def f_books_figure_changed_on_both():
     slug, r, piece = a_row(lambda r: r['kind'] == 'number' and r['source_kind'] == 'book' and re.search(r'\d', r['shown']))
     return slug, both(slug, r, piece, re.sub(r'\d', lambda m: str((int(m.group(0)) + 3) % 10), r['shown'], count=1)), ' %s:' % r['fact']
@@ -371,6 +381,30 @@ def f_base_with_a_border():
 def f_maps_reading_turned_to_doubt():
     slug, _ = a_map(WITH_WIKIPEDIA)
     return slug, reading_changed(slug, lambda x: x['kind'] == 'map', lambda x: x.update(verdict='doubt'))
+
+
+BOOK_FILLS = lambda bm: any(f.get('source') != 'wikipedia' for f in bm.get('fills', []))
+
+
+def fixed_words_changed(slug, was, now):
+    """The file the site is given, with one of the map's fixed words changed wherever it stands (the part or the boxes)."""
+    d = doc(slug)
+    if html.escape(was) not in d['part'] + d['boxes']:
+        raise CannotPlant('the page does not hold “%s …”' % was[:40])
+    d['part'], d['boxes'] = (d[k].replace(html.escape(was), html.escape(now)) for k in ('part', 'boxes'))
+    return {app(slug): as_file(d)}
+
+
+def f_map_no_book_fills_speaks_of_the_book():
+    slug, _ = a_map(lambda bm: bm.get('fills') and not BOOK_FILLS(bm))
+    sections = check.build().sections
+    return slug, fixed_words_changed(slug, sections.MAP_WITHOUT_A_BOOK[sections.MAP_DRAWS_NO_BORDERS], sections.MAP_DRAWS_NO_BORDERS)
+
+
+def f_map_a_book_fills_speaks_of_the_sentence_alone():
+    slug, _ = a_map(BOOK_FILLS)
+    sections = check.build().sections
+    return slug, fixed_words_changed(slug, sections.MAP_LIVES_WORDS, sections.MAP_WITHOUT_A_BOOK[sections.MAP_LIVES_WORDS]), 'do not say whose words fill it'
 
 
 def f_no_borders_sentence():
@@ -479,6 +513,15 @@ def f_machine_path():
     return slug, {app(slug): as_file(d)}, path
 
 
+def f_machine_path_in_a_working_list():
+    rels = sorted(r for r in MANIFEST['files'] if r.startswith(pieces.BUILD + '/tools/') and r.endswith('.json'))
+    if not rels:
+        raise CannotPlant('no working list of the build was taken in')
+    rel = next((r for r in rels if '/tools/in/' in r), rels[0])
+    path = '/' + 'home' + '/reader/scans'
+    return BIRDS[0], {rel: REPO.text(rel).replace('{', '{"kept at": "%s", ' % path, 1)}, rel
+
+
 def f_file_changed_by_hand():
     rel = sorted(r for r in MANIFEST['files'] if r.startswith(pieces.BUILD + '/page/sections/specs/'))[0]
     return BIRDS[0], {rel: REPO.text(rel).replace('"', '“', 1)}, rel
@@ -548,6 +591,7 @@ FAULTS = (
     ('Wikipedia: the place of the sentence changed in a line of the record', ('source',), f_wikipedias_place_in_the_record),
     ('a book: exact words changed on the page and in the record alike', ('source',), f_books_words_changed_on_both),
     ('a book: the passage changed in a line of the record', ('source',), f_books_passage_in_the_record),
+    ('a book, of a bird after the first twenty: the passage changed in a line of the record', ('source',), f_later_birds_passage_in_the_record),
     ('a book: a figure changed on the page and in the record alike', ('source',), f_books_figure_changed_on_both),
     ('Wikidata, the status: changed on the page and in the record alike', ('source',), f_status_changed_on_both),
     ('Wikidata, the status: what it means reworded on the page', ('source',), f_what_the_status_means),
@@ -559,6 +603,8 @@ FAULTS = (
     ('the map: a stroke on the lands in the base the site serves', ('map',), f_base_with_a_border),
     ('the map: the reader’s “true” on a place that rests on Wikipedia turned to “doubt”', ('reading',), f_maps_reading_turned_to_doubt),
     ('the map: the sentence that the map draws no borders changed', ('map',), f_no_borders_sentence),
+    ('the map: a map that no book fills given the first sentence of a map a book fills', ('map',), f_map_no_book_fills_speaks_of_the_book),
+    ('the map: a map that a book fills says what its kinds mean in the words of a map no book fills', ('map',), f_map_a_book_fills_speaks_of_the_sentence_alone),
     ('markup: a script', ('markup',), f_script),
     ('markup: a handler on a button (onclick)', ('markup',), f_handler),
     ('markup: a handler on a picture (onerror)', ('markup',), f_handler_on_a_picture),
@@ -571,6 +617,7 @@ FAULTS = (
     ('markup: a rule for the page’s own bar in a map’s style', ('markup',), f_maps_style_reaches_the_page),
     ('markup: a rule in a map’s style that lays the map over the page', ('markup',), f_maps_style_lays_the_map_over_the_page),
     ('a path of a machine on the page', ('path',), f_machine_path),
+    ('a path of a machine in a working list of the build', ('path',), f_machine_path_in_a_working_list),
     ('a file of the build changed by hand', ('files',), f_file_changed_by_hand),
     ('a file put into the folder the site serves', ('files',), f_stray_file),
     ('a picture replaced by another', ('page',), f_picture_swapped),
@@ -581,11 +628,32 @@ FAULTS = (
 )
 
 
+# Two measures of the check that no planted page can hold, tried on words of their own: when a reading's line with a
+# row cut out is the present words, and what the check takes for an address that carries its own content.
+MEASURES = (
+    ('a cut line fits the words it was cut from', check.fits('It nests in a hole […] of a tree.', 'It nests in a hole that it digs in the trunk of a tree.')),
+    ('a cut that follows a figure fits where the words go on without a space', check.fits('The young fly within: 6 […]', 'The young fly within: 6–7 weeks')),
+    ('a cut line does not fit other words before the cut', not check.fits('The young fly within: 6 […]', 'The young fly within: 7–8 weeks')),
+    ('a cut line does not fit where nothing stands in the cut’s place', not check.fits('The young fly within: 6 […]', 'The young fly within: 6')),
+    ('a line without a cut fits its own words alone', check.fits('It sings.', 'It sings.') and not check.fits('It sings.', 'It sings at night.')),
+    ('a word of the page that ends in “data” before a colon is no address', not check.markup_problems('<p data-label>its weight on Wikidata:</p>', '')),
+    ('an address that carries its own content is named', any('data:' in w for w in check.markup_problems('<a href="data:text/html,planted">x</a>', ''))),
+    ('so is one in a style', any('data:' in w for w in check.markup_problems('<p style="background:url( data:image/png;base64,AAAA)">x</p>', ''))),
+)
+
+
 def main(argv):
     if '--list' in argv:
         for words, kinds, _ in FAULTS:
             print('%s  [%s]' % (words, ', '.join(kinds)))
         return 0
+    off = [words for words, right in MEASURES if not right]
+    if off:
+        print('test_check: a measure of the check is not what it should be:')
+        for words in off:
+            print('  NOT SO  %s' % words)
+        return 1
+    print('test_check: %d measures of the check tried on words of their own' % len(MEASURES))
     clean = check.problems(REPO, only=BIRDS[:1])
     if clean:
         print('test_check: the repository is not clean before any fault is planted:')

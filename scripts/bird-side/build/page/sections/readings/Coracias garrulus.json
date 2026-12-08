@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coracias garrulus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird gets its English name from its display flight, which is full of twists and turns.",
+   "key_sha256": "3204cdbb95e56b795609644f4ec128c0a8cfc52e7cf6a6507ee6c9a5ab828389",
+   "note": "The grounds say \"The aerial-display […]\"; the line only puts this in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 29–32 cm",
+   "key_sha256": "f52b9f7319ac6d9095a49a1d3a77d35c16011a05cc08bf61904bf63c4fee53f1",
+   "note": "The grounds give \"29–32 cm […]\"; the number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 52–58 cm",
+   "key_sha256": "8b68b8566b6983010078440c7d14e374233b85d2aac5e18f6034872cef68464c",
+   "note": "The grounds give \"a 52–58 […]\", and the figure is named as the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "lead-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book tells of its habit of tumbling about in the air, and says the name Roller comes from that.",
+   "key_sha256": "f647ad0cb58dbb94c9fcea05daa0ad796ac9ec416b8b6e45d0135550bff0d715",
+   "note": "Blanford's 1895 Fauna of British India says \"the same habit of tumbling about in the air (whence the name of Roller)\"; the kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the birds in the roller family, this is the only one that breeds in Europe.",
+   "key_sha256": "47b4d7dc1a47644bba8289c957a727259760cf38857e70e515614eb0641ed5d9",
+   "note": "The grounds say it is \"the only […]\", so the \"only\" is carried.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A stocky bird, as big as a Eurasian jay. Most of it is blue; the back is orange-brown.",
+   "key_sha256": "e66948f34f43e526fc57b3404e1b564e97d050fb1d39726b5091330463dda45e",
+   "note": "The grounds say \"stocky bird, the […]\" and \"mainly blue with […]\"; \"most of it is blue\" keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes the head, neck and underparts as pale blue with a greenish tinge, and the bill as black.",
+   "key_sha256": "2f51effd7cc8066fd753dc10a318b3d66290ca7eaf8ef91e66d0362e230badb6",
+   "note": "The 1895 book says \"head, neck, and lower parts... pale blue with a greenish tinge\" and \"Bill black\"; the line says no more than that.",
+   "rests_on": [
+    "look",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies strongly and straight. Then the bright blue shows up against the blue-black tips of its flight feathers.",
+   "key_sha256": "a6a9d49c1c3155fc95814dea1583f030ca127a557430b8f91c9d5710023a1592",
+   "note": "The grounds say \"strong direct flight […]\"; the line restates this plainly.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is open country that is warm and dry and has trees here and there. It prefers lowlands, and it keeps away from plains without trees.",
+   "key_sha256": "3cf18e07a398b51e8b0d3e4302df51d0f1466c74dc1d62c3b69f04de605bd7ad",
+   "note": "The grounds say \"warm, dry, open […]\" and \"avoids treeless plains\"; the line leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "alt-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Europe: up to 1,000 m",
+   "key_sha256": "4f484db1e6d7134abd65a607c6e5df0c2af732da779bb4f2940902be6c271308",
+   "note": "The grounds say it \"occurs up to […]\"; the line keeps \"up to\" and the name fits the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "alt-ma",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Morocco: 2,000 m",
+   "key_sha256": "a6b159b169b386c101928ec31e5ab7e1052e6b21b1b01d708e35ccd1bed436bb",
+   "note": "The source says 'occurs up to ... 2,000 m (6,600 […]'. The figure, unit and the meaning of 'highest' match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it likes best woods of pine and oak that have open spaces.",
+   "key_sha256": "c79620e4c932c6ea17117e9cf0e92335d17bb246765b2f1957471aba2bcb933f",
+   "note": "'Oak and pine […]' supports 'likes best'. Leaving out the other habitats the source names is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A roller often perches in plain view on a wire, a post or a tree, like a giant shrike, watching for large insects, frogs, rodents and small reptiles.",
+   "key_sha256": "fab8f140e50df89a87cbf5591ad0e5f65376186baafb4327a9ada6aeb93d9e90",
+   "note": "'often perch prominently […]'. The line keeps 'often' and the whole prey list.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown rollers eat beetles above all. Their nestlings mostly get bush crickets, grasshoppers and insects of that kind.",
+   "key_sha256": "2a5fea76097096eff23247eca90f0a2c56d70e38e2d39a32c2fac590479a919d",
+   "note": "'diet of adult […]'. The line keeps 'mostly', and 'insects of that kind' is a fair plain word for Orthoptera.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "95ba70dc0e497d2b6275b80c1493ac233cab340af2168125b64df3b8d1d228ca",
+   "note": "'The clutch is […] ... eggs' matches 2–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 17–19 days",
+   "key_sha256": "fb30a4203f3a9a01df168522929007064b0861bff827edae9f5eb0c827abd204",
+   "note": "'They hatch after […]' matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: 26–27 days",
+   "key_sha256": "4cb40b9e0e5f912ab2af2e43936c8dbd9e6e8da9cc6da7ac75bb74bab16fbafd",
+   "note": "'The nestlings fledge […]' matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is usually a natural hollow in a tree, or a hole a woodpecker dug, typically 5 to 10 metres up. It has no lining.",
+   "key_sha256": "66105a37e08e738c55becb75a885ca43227f90bd83a44a90126f18787c475a74",
+   "note": "The line keeps the hedges 'usually' and 'typically' and the span '5–10 m'. 'The hole is unlined' matches 'no lining'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has it nesting often in cliffs, sandy banks or mud walls, sometimes in holes in trees, occasionally in ruins.",
+   "key_sha256": "b78935fa8dc6a8c04a4eb4299a01024e37149f06efeab9310846ce6c06cc0df5",
+   "note": "Blanford's Fauna of British India, 1895, says 'sometimes in holes or hollows in trees, often in cliffs or sandy banks, or mud walls, occasionally in ruins'. The line keeps each hedge and gives the right kind of source and year.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, smooth and glossy.",
+   "key_sha256": "96968646fd7196f059ca58380d207ed3b04b5b501a250c158035baaf121393fd",
+   "note": "'2 to 6 […]' matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "eggs-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says they are laid from May to July.",
+   "key_sha256": "9dec6b3ce77fe37723696de3f7e6e020f05d7a8b45b0e9ef1ef1adcf36def351",
+   "note": "The 1895 Blanford book says it \"lays from May to July\", and the source kind and year match.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call sounds harsh, rather like a crow. When alarmed it lets out a string of raucous calls.",
+   "key_sha256": "d50d2addedfe65e07ab682accf962448d15c9e61cebaa1703a47afc62ccd460d",
+   "note": "The grounds say \"a harsh crow […]\" and \"a raucous series […]\"; the line rewords these faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, but mainly the female. Both look after the young, though usually the male hands the food over to the female.",
+   "key_sha256": "8261359d8c44d768ccc66f27da06e70a7737ee35c9b94819dce7644e7aad08cf",
+   "note": "The grounds say \"incubated by both […]\" and \"usually the male […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe, Africa and Central Asia are each filled whole for the book’s one name, and Iran for its old name, Persia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "f66118394f47b60f59d642138a3b17d0936696f225760a4ea194073ab91014a7",
+   "note": "The book does name Europe, Central Asia, Persia and Africa with the legend's words. But the map also lists Sweden, Germany and Estonia, which lie within Europe, as \"Not here\", so \"Europe … filled whole\" is not clearly what the map does. The not-drawn list in \"About this map\" also holds garbled fragments (\"as far east as Dhulia in\").",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the south and east-centre of Europe and in North Africa between Morocco and Tunisia. Further east it breeds in Iraq, in north-western and southern Iran, in Kashmir and southern Kazakhstan, and as far as south-western Siberia and Xinjiang.",
+   "key_sha256": "2260f39600848ef8f47eb9558b2b0552acfd33bebd1bfb899c8c97e7d3df27ca",
+   "note": "The line merges the two subspecies' ranges: \"Morocco to Tunisia, southern and east […]\" and \"Iraq and southern […]\". It adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates a long way. It winters in two separate parts of Africa, both south of the Sahara: one runs from Ethiopia west to Congo and down to South Africa, the other from Senegal across to Cameroon.",
+   "key_sha256": "87653139ad00d389c420ad0d90e98d8c78bee988a4589ed68579071eec5ac36e",
+   "note": "The grounds say \"long-distance migrant […]. The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2005 it was put down as near threatened; in 2015 that was changed to least concern.",
+   "key_sha256": "a1fde9abdc00c8d7e59b79c42def1cf58e96aca927afa73ad9844d5c9c108c26",
+   "note": "The grounds say it was \"classified as near threatened … in 2005\" and \"downlisted to least […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "pop-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s breeding birds, an estimate: 159,000–330,000 birds",
+   "key_sha256": "e7219d876a0d52387b8590935305cc228e8f10564e2db8c191077fdf39bf2489",
+   "note": "The grounds say the \"European breeding population […]\". The figure, unit and hedge are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "pop-all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world total, Asia’s breeders added: 277,000–660,000 birds",
+   "key_sha256": "b9f5537af0604148503575dfcc170f0960d1f15a5b84c5e09676fbebf0d1a993",
+   "note": "The grounds say \"When Asian breeders […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1990 to 2000 Europe lost 25% of its rollers.",
+   "key_sha256": "cb092bcd43c7e815d6cb9da8c91332bbc6d2c5fc95fcfe8f128daf3ae36219a6",
+   "note": "The grounds say \"The European population […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is hunted on migration round the Mediterranean; in Oman many, possibly thousands, are killed to be eaten. Farming has cost it trees and hedges where it could nest or perch to hunt, and pesticides have left it fewer insects.",
+   "key_sha256": "dd5ace441a53a929afee17b21199fc78a9cdd9a5f41ab812374a308fb78ff095",
+   "note": "Matches \"hunting while on […]\"; the hedge \"possibly\" is kept. \"Loss of trees […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where food is plentiful, nest boxes can help for a while; elsewhere it matters more to restore its feeding grounds.",
+   "key_sha256": "48011b34053f39a08ad0b1f174e3988542f78968394b1c6fa178b511d4c29e63",
+   "note": "\"Where foraging resources […]\" is carried, with \"can\" and \"short-term\" kept.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To put off a predator, a roller chick throws up a stinking orange liquid all over itself.",
+   "key_sha256": "ea1742e28abaec2892a533562a651bdf30c195e91619713f8d4f6ed53724aa0f",
+   "note": "\"The European roller […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the parents come back to the nest, the smell warns them too.",
+   "key_sha256": "f0eb03950adaa09d9463101bd8273e5f488bb44240e4769622fe2cb269da6989",
+   "note": "\"The smell also […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east, rollers that breed farthest north, in Latvia, tend to winter further south than those that breed farthest south, in Cyprus: a leap-frog migration.",
+   "key_sha256": "1700d0efa7518a57ae0348a8c71ddb67cb23b8ea669dc345d3fd21dada9fc986",
+   "note": "\"In the east […]\"; the line keeps \"tend to\".",
+   "rests_on": [
+    "wp:Migration/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A helicopter of the Israel Police is called “Kahal”, which is this bird’s name in Hebrew.",
+   "key_sha256": "88e44aacc0d374b61d7b15b08337b0375bdff5dca8b097e2d8ec06c088fa36b3",
+   "note": "\"The Israel Police […]).\"",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, gave it its scientific name, Coracias garrulus, in 1758.",
+   "key_sha256": "9640c5d2abfc09b987f6dbe2cf8bf9b9820c7cb29989b026310b449517aec337",
+   "note": "\"formally described by […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Garrulus is Latin for “chattering”, after the bird’s calls. Coracias goes back to korakias, a Greek word for some bird of the crow family, maybe the red-billed chough.",
+   "key_sha256": "8443bf6f481a04ce608405d3ef30caa2268294fee74426955319f41a8bfbbf5a",
+   "note": "\"garrulus is from […]\" and \"derives from Greek […]\"; the hedge \"perhaps\" is kept as \"maybe\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book heads its account “Coracias garrula. The European Roller”, and gives Nila Kras as a name from Kashmir.",
+   "key_sha256": "ce3f90fef69a365a54723dd03398b1921cb29c2c973297656e009786fa6f3b15",
+   "note": "Blanford's Fauna of British India, Birds vol. III, 1895, p. 106 gives \"1024. Coracias garrula. The European Roller.\" and \"Nila Kras, Kashmir.\" The line drops only the number 1024.",
+   "rests_on": [
+    "H:s",
+    "names"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “European roller”, the revision of 18 November 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q179367, as it stood on 29 November 2026: no mass. Blanford, 1895, pp. 106–107: lengths only, no weight.",
+   "key_sha256": "6022bd33cc7a370994d5e1cb4507ad4363f8c70c3942784d8037968b782b5581",
+   "note": "No weight or mass appears in the article's sentences, lists, tables, captions or box, and the Wikidata statements have no P2067. The Blanford passages give only lengths (\"Length about 12; tail 5; wing 7·8...\") and egg measurements, all from pp. 106–107."
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”, a rat for “rodents”.",
+   "key_sha256": "74bfb59693baaef9669f7622fe89ea23d1cefe46668f76ddec9a1716e6b9246b",
+   "note": "The reader saw the beetle picture as 'it looks like an Egyptian scarab' and the rat picture as 'a small rodent', and both were held as stand-ins. The words 'beetles' and 'rodents' are the diet words on the page.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Turkestan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "b736e5ded12d2ce1616090a2ffc0660b09a85197cf57eb7685b82e77d3a80420",
+   "note": "The book says 'Central Asia (Persia, Turkestan)'. Turkestan is not among the areas the items show, and Central Asia holds only Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan. The full set of names is not given here.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Peshawur Valley, and is found during migration in Sind”, and the map does not draw it: a valley, and a land called Sind; no area of the map’s set has either name.",
+   "key_sha256": "9f01a93b9b51390c7574a8b82dadf7f387b7ba7be19bc458f4f2af6fea53dc3e",
+   "note": "The book says the bird 'is found during migration in Sind and throughout the Punjab'. The map fills Punjab under Lives for the same words, so the set seems to hold provinces of that region, and Sindh (another spelling of Sind) may well be in it. The claim that no area has that name is not carried by what is shown.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far east as Dhulia in”, and the map does not draw it: a limit (“as far east as”): the book says how far east specimens have been collected; no area of the map’s set has the name Dhulia.",
+   "key_sha256": "a9ed2fc86dcf978901fd4298a5fa045c6120f41c701f6c8e64e717cb0e171e23",
+   "note": "'Specimens have been collected as far east as Dhulia in' is a limit of where specimens were taken. Dhulia is not shown as an area of the map's set.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál”, and the map does not draw it: a list of places and hills; no area of the map’s set has any of these names.",
+   "key_sha256": "93ed8d29e3c16e0e9f3f10767b44c3fc8ff81bed9fc21bcf481a13ca4eed1243",
+   "note": "'Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál' are towns, districts and hills. None of them is shown as an area of the map's set.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Morocco and Tunisia (Wikipedia’s). All Europe and all Africa are filled for the book’s two words, though the lines below name only parts of them. Sweden, Germany and Estonia are left plain: it no longer nests there. Iraq, Siberia and Xinjiang, named in the first line below, are not drawn.",
+   "key_sha256": "8606b47937c4260023b9f6c76eb528d05f5bcff2abac36a5a1c272dd6b0da22e",
+   "note": "The map is filled from Blanford 1895, with 'Morocco to Tunisia' taken from Wikipedia. The book's 'Europe' and 'Africa' are filled whole, and Sweden, Germany and Estonia are left plain for 'extinction as a […]'. Iraq, Siberia and Xinjiang stand in the first line below and are not among the filled areas.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation_status/p1/s5",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc24aeb1fdb158966f7245ddb4bebb2fcd70bf44f3c5ffb914add359486a55cb",
+   "note": "The book says 'passing the summer and breeding in Europe', which names Europe as a breeding area. Under the rule the whole area is filled, though the book likely means only part of it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” (a subregion of the map’s set; it holds: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) is filled whole and listed under “Breeds”, for these words of the book: “passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8379ec65da8eedb6e666d517695cf5bacb1d5371ebf6ab32226d5d90bd472dab",
+   "note": "The book says 'breeding in Europe and Central Asia (Persia, Turkestan)', which names Central Asia as a breeding area. The book's Central Asia means only part of the area (Turkestan roughly) and includes Persia, which is outside it; under the rule this is no fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a61ec5d8dc1399d6c80f4923a28a6e61d018f4ebabddb6ca80a7948755120016",
+   "note": "The book says 'breeding in ... Central Asia (Persia, ...)'. Persia is the older name of Iran, so the book says the bird breeds there.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “wintering in Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fd518e6dbc4ca6b17d7fde934fd40a5064fc03299b2533ccf953081ffe4ccb5c",
+   "note": "The book says 'wintering in Africa', which names Africa as a wintering area. Under the rule the whole continent is filled even if only part is meant.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jammu and Kashmir” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeds commonly in Kashmir”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "03177382135a6dfeebf4ef6c99e8efb2ba32e2328078d03b4ba9a4d06b58a63f",
+   "note": "The book says \"breeds commonly in Kashmir\", and Kashmir is a shorter name for Jammu and Kashmir, so \"Breeds\" fits. The book may mean only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Punjab” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found during migration in Sind and throughout the Punjab”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f23ea1a223a2cea1699f924bbdd48b9078197e65352061aa1d6ea3a9b0d5a5bf",
+   "note": "The book says the bird \"is found during migration ... throughout the Punjab\", which fits \"Lives: it is found there\". The book's Punjab of 1895 covers the map's Punjab.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco” and “Tunisia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Morocco to Tunisia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "d107bd21e2f17f380f6d18320eb1c0822e30e1118e9d2c854d5688905b05adf0",
+   "note": "The sentence says \"breeds in northern […]\". Both are ends of the breeding range, so they are filled under the clause the item names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Sweden” and “Germany” are left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Sweden and Germany”.",
+   "key_sha256": "2db94ee967bd6c19c89c424237c6e474183949fd4d6a6f5f13be870c61fd64f7",
+   "note": "The sentence says only \"extinction as a […]\", meaning the bird no longer breeds there. \"The bird is missing there\" can be read as saying it is absent altogether, which is more than the sentence says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Estonia” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Estonia”.",
+   "key_sha256": "7663647d2e4045001df84eeba8e4e67c07451694215c84cc2596140118c6dcde",
+   "note": "The sentence says \"no birds left […]\", meaning the bird no longer breeds there. \"The bird is missing there\" can be read as saying it is absent altogether, which is more than the sentence says.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for its tumbling flight",
+   "key_sha256": "c740d3a9ccd701f98233ec44f5deb3f780a9ae4d921a25d9f56df267719bbb7c",
+   "note": "Wikipedia says \"the aerial-display […]\". The 1895 book says \"tumbling about in the air (whence the name of Roller)\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "food1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it looks",
+   "key_sha256": "0c7fe3f7807b9a82dfc9815e1264538e0c11f2e7bb2d5a676559624f47fdbdc7",
+   "note": "Every line under the title tells of size, colour or how the bird looks in flight. The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "look",
+    "size1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "44acf58f0ac2eb1b272189c340d1bcfa6a1d1c84d63efc9c13b098f201c3177a",
+   "note": "The quoted words come from Blanford, The Fauna of British India: Birds, vol. III, 1895, p. 107, which is a book of 1895.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s Europe, Africa and Central Asia are each filled whole, and Iran for the book’s Persia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "1d6f539cd4183956df51815bcb181c1015b060804b300da572dbc67555569267",
+   "note": "The map's rule fills Europe, Central Asia and Iran under Breeds and Africa under Winters, for \"breeding in Europe and Central Asia (Persia, Turkestan)\" and \"wintering in Africa\". The book's names that are not drawn (Turkestan, Peshawur Valley, Dhulia and others) are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It has gone as a nesting bird from Sweden and Germany, and Estonia has no breeding birds left.",
+   "key_sha256": "0046e00cff92acf251aaf34a09127e7ce818ae36995601e8052fb6ebfe740edf",
+   "note": "The grounds say \"extinction as a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Peshawur Valley, and is found during migration in Sind”, and the map does not draw it: no area of the map’s set is named Peshawur or Sind; the set does have a Punjab, which is filled for the words that follow.",
+   "key_sha256": "d3b4d973e2ff39b2dcc3774042560dbe08489e87e2216d6faa4ca21dc6ddea03",
+   "note": "The map lists \"the Peshawur Valley, and is found during migration in Sind\" among the names not drawn, and fills Punjab for \"throughout the Punjab\", the words that follow. The set of area names is not among the grounds, so the absence of a Peshawur or Sind area rests on the map's not-drawn list.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “as far east as Dhulia”, and the map does not draw it: a limit (“as far east as”): the book says how far east specimens have been collected; no area of the map’s set has the name Dhulia.",
+   "key_sha256": "b6555ae03ed932a48dcfbb96676db6b6358ee1ce9cb4fb9a57d3af43adf48078",
+   "note": "The book's \"Specimens have been collected as far east as Dhulia\" is a limit of collection, not a range, and the map lists it as not drawn. The set of area names is not given in the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Morocco and Tunisia (Wikipedia’s). All Europe and all Africa are filled for the book’s two words, though the lines below name only parts of them. Sweden, Germany and Estonia keep the book’s fill; the small line below says it no longer nests there. Iraq, Siberia and Xinjiang, named in the first line below, are not drawn.",
+   "key_sha256": "f325f396e9bf69961107041a785fa5b96bb21d523fc5718020e82c2eb5584afb",
+   "note": "Every fill comes from the 1895 book except Morocco and Tunisia, which come from Wikipedia's \"Morocco to Tunisia\". Europe and Africa are filled whole, while the lines below name parts (\"south and east-centre of Europe\", two regions south of the Sahara). The line on lost breeding names Sweden, Germany and Estonia. Iraq, Siberia and Xinjiang stand in the first line below and are not among the map's filled areas.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation_status/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”, a rat for “rodents”.",
+   "key_sha256": "5065c25561dae7fabb8260dd4d25b762a849e1fc7b6b4e0367506882c7d1320f",
+   "note": "The reader saw the 'beetles' picture as a beetle that 'looks like an Egyptian scarab', and the 'rodents' picture (delapouite/rat) as a rodent that 'could be a mouse or a rat'. Both were judged stand-ins, so calling them a scarab beetle and a rat standing for those words is carried by the grounds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "631",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1895, but for Morocco and Tunisia (Wikipedia’s). All Europe and all Africa are filled for the book’s two words, though the lines below name only parts of them. Sweden, Germany and Estonia keep the book’s fill; the small line below says it no longer nests there. Iraq, Siberia and Xinjiang, named in the first line below, are not drawn. Algeria, between Morocco and Tunisia, is not filled as a breeding land and keeps Africa’s colour.",
+   "key_sha256": "54c016cdeb6a4c59e2afd2775ed0ca163e3e191df2214d092ed3558406929328",
+   "note": "Most of the note matches the map's lists. 'Breeds: Europe, Central Asia, Iran, Jammu and Kashmir, Morocco, Tunisia' and 'Winters: Africa' rest on the book's 'wintering in Africa, … breeding in Europe and Central Asia (Persia …)', and Iraq, Siberia and Xinjiang appear in no map list. But Algeria is named in no ground at all, so the grounds do not show that it lies 'between Morocco and Tunisia' or what colour the map gives it.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation_status/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coracias garrulus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "632",
+   "verdict": "true",
+   "line": "Filled from a book of 1895, but for Morocco and Tunisia (Wikipedia’s). All Europe and all Africa are filled for the book’s two words, though the lines below name only parts of them. Sweden, Germany and Estonia keep the book’s fill; the small line below says it no longer nests there. Iraq, Siberia and Xinjiang, named in the first line below, are not drawn. Of “Morocco to Tunisia” only the two ends are filled as breeding lands; the land between them is not.",
+   "key_sha256": "b22cb3220a5ce9dcaff3aa9e80108c7eebb36711a270789b6753fe541fd0b860",
+   "note": "The map's own line bears this out: Breeds lists Europe, Central Asia, Iran (the book's Persia), Jammu and Kashmir, Morocco and Tunisia; Winters lists Africa; and Iraq, Siberia and Xinjiang do not appear. The Wikipedia lines confirm the loss of nesting birds in Sweden, Germany and Estonia, and that the breeding range runs 'from Morocco to Tunisia'. Unclear: whether the drawn 'Central Asia' covers Xinjiang, which the grounds do not show.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Conservation_status/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

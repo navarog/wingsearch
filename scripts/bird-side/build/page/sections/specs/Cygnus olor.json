@@ -1,0 +1,1109 @@
+{
+ "bird": "Cygnus olor",
+ "slug": "mute-swan",
+ "name": "Mute Swan",
+ "sources": {
+  "wikipedia": "Mute_swan",
+  "wikidata": "Q25402"
+ },
+ "why": [
+  "The lead is the name: Wikipedia explains “mute” by the bird’s being quieter than other swans and then tells what it does sound like, and the 1899 book gives the wild bird a trumpet-like note. The sound of the wings, which carries a kilometre or two, stands as a figure.",
+  "Where the sources give numbers they are drawn: the weights of males and females against one very heavy Polish bird, and an egg against a cygnet just hatched. Habitat was thin (one line of the page) and stands with Range under “Where it lives”. The map is the 1899 book’s, with four places from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf667",
+  "alt": "An old black-and-white engraving of a swan’s head and curved upper neck, seen from the side and facing right, against a shaded oval of fine lines. The bird is white with a dark eye; a black patch joins the eye to the bill, with a dark bump where the bill meets the forehead, and the bill has a dark tip.",
+  "credit": "From Saunders, 1899, p. 417, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The swan called mute",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is called “mute” because it is less noisy than other swans. Its sounds are often described as grunts, snorts and hoarse whistles.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its wings in flight are heard from",
+       "stat": {
+        "id": "wingsound",
+        "fig": "1–2",
+        "unit": "km",
+        "as": "1 to 2 km",
+        "on": [
+         "wp:Behaviour/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Best known is the throb of its wings in flight, a sound unique to this species.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book: the wild bird’s note at pairing time is loud and trumpet-like, but fainter in tame birds.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "140–160",
+        "unit": "cm",
+        "as": "typically range from 140 to 160 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "200–240",
+        "unit": "cm",
+        "as": "200 to 240 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males, in British studies",
+        "stat": {
+         "id": "mass-m",
+         "fig": "9.2–14.3",
+         "unit": "kg",
+         "as": "9.2–14.3 kg",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Females, in British studies",
+        "other": true,
+        "stat": {
+         "id": "mass-f",
+         "fig": "7.6–10.6",
+         "unit": "kg",
+         "as": "7.6–10.6 kg",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "One very large Polish cob",
+        "stat": {
+         "id": "mass-max",
+         "fig": "23",
+         "unit": "kg",
+         "as": "almost 23 kg",
+         "on": [
+          "wp:Description/p2/s3"
+         ],
+         "q": "nearly"
+        }
+       }
+      ],
+      "note": "Males are known as cobs. No heavier flying bird than the Polish one has ever been verified, though some doubt it could still take off."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown mute swan is white, with dark grey legs. Its bright orange beak has a black nail and a marked knob on top, bigger on a male.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s6",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cyg1",
+      "say": "The young, known as cygnets, are not bright white, and for their first year the bill is a dull greyish black.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of plants: its long neck reaches water plants under the surface, and it grazes on land too.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Farm crops such as wheat and oilseed rape are commonly eaten too. Winter flocks may badly damage a crop, often as much by trampling it as by eating.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Frogs, fish and water insects make up small shares of what it eats. An 1899 book’s list adds grain, and bread.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–8",
+        "unit": "eggs",
+        "as": "typically 5–8 eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "36",
+        "unit": "days",
+        "as": "around 36 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One egg",
+        "stat": {
+         "id": "eggw",
+         "fig": "294–396",
+         "unit": "g",
+         "as": "294–396 g",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "A cygnet just hatched",
+        "other": true,
+        "stat": {
+         "id": "hatchw",
+         "fig": "180–248",
+         "unit": "g",
+         "as": "180–248 g",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Even the heaviest new cygnet weighs less than the lightest egg."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a large mound of waterside plants in shallow water, on an island in a lake or at its very edge.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A pair often uses the same nest again each year. An 1899 book, citing a Mr. Stevenson, says swans build a fresh one each season.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book calls the eggs dull greenish-white; a female begins with 3–5, it says, and later sometimes lays 10–12.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Usually mute swans are strongly territorial: a smaller lake has just one pair.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A mute swan can be very aggressive when defending its nest. Most often it hisses loudly first; if that fails, it strikes with bony spurs in its wings and bites.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2",
+       "wp:Breeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A common threat display is called busking: the swan half raises its wings and curves its neck back.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "To escape rivals or capture it can dive several metres under water and travel 40–50 m that way.",
+      "on": [
+       "wp:Behaviour/p4/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Speed in flight",
+       "stat": {
+        "id": "fly",
+        "fig": "88.5",
+        "unit": "km/h",
+        "as": "up to 88.5 km/h",
+        "on": [
+         "wp:Description/p2/s4"
+        ],
+        "q": "up to"
+       },
+       "whose": "Running to take off, it reaches around 48 km/h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "it is found in many parts of Germany",
+       "to": "it is found in many parts of Germany"
+      }
+     },
+     {
+      "area": [
+       "DNK",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "still breeds in a perfectly wild state",
+       "to": "Denmark and the south of Sweden"
+      }
+     },
+     {
+      "area": [
+       "RUS",
+       "GRC"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "nest1",
+       "from": "Thoroughly wild birds nest",
+       "to": "some of the lakes in Greece"
+      }
+     },
+     {
+      "area": [
+       "con-europe",
+       "DZA",
+       "EGY"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "habitat2",
+       "from": "In winter the Mute Swan occurs",
+       "to": "the lakes of Algeria and Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits1",
+       "from": "throughout the British Islands",
+       "to": "in some of the Outer Hebrides"
+      },
+      "why": "“the British Islands” is a name over two lands of the map’s set, the United Kingdom and Ireland, and names neither by itself; the Outer Hebrides are islands whose name no area of the set has"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "especially in East Prussia",
+       "to": "especially in East Prussia"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "on the Lower Danube",
+       "to": "on the Lower Danube"
+      },
+      "why": "a river, not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "in the vicinity of the Black and Caspian Seas, and in Turkestan",
+       "to": "in the vicinity of the Black and Caspian Seas, and in Turkestan"
+      },
+      "why": "two seas, which are no lands, and a name that no area of the map’s set has"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "traced through Asia to Mongolia, and to North-west India",
+       "to": "traced through Asia to Mongolia, and to North-west India"
+      },
+      "why": "a direction and its two ends (“through … to”): the book does not say in which lands of Asia the bird is found"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, even where the book names a part of it. The book’s “British Islands” name no single land of the map and are not drawn from its words: the United Kingdom and Ireland are filled for sentences of Wikipedia’s. “About this map” lists what else the book names.",
+    "on": [
+     "habits1",
+     "range1",
+     "nest1",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GBR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Native_populations/p2/s1",
+      "from": "United Kingdom"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Migration/p1/s7",
+      "from": "Ireland"
+     }
+    },
+    {
+     "area": "MNG",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Migration/p1/s2",
+      "from": "Mongolia"
+     }
+    },
+    {
+     "area": "su-CHI",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Migration/p1/s2",
+      "from": "China"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is the 1899 book’s; sentences of Wikipedia’s add the United Kingdom, Ireland, Mongolia and China. Europe beyond the lands named one by one is shown only as a winter land. North America, southern Africa and Australasia, named below, are not drawn.",
+    "of": [
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The mute swan’s native home is a large part of Europe, with parts of Asia eastward to Primorsky Krai. It is a rare winter visitor to Africa’s far north.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "People took it to North America, which now has the largest numbers outside the native range, and to southern Africa and Australasia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Britain, Ireland and the north-west and centre of Europe, they typically stay put; severe weather may bring short moves.",
+      "on": [
+       "wp:Migration/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Swans that breed in China, Mongolia and eastern Russia fly thousands of kilometres south-east for the winter. The journey takes 30–32 days.",
+      "on": [
+       "wp:Migration/p1/s2",
+       "wp:Migration/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Mute swans generally live on fresh water, such as lakes, lagoons and slow rivers, and prefer medium to larger waters.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The native population, young included",
+       "stat": {
+        "id": "pop",
+        "fig": "500,000",
+        "unit": "birds",
+        "as": "about 500,000 birds",
+        "on": [
+         "wp:Native_populations/p1/s1"
+        ],
+        "q": "about"
+       },
+       "whose": "Counted when breeding is over. Russia has up to 350,000 of them."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunting wiped out most mute swans of Western Europe between the 13th and 19th centuries. Better protected in the late 1800s and early 1900s, they won back most of their old range, or all of it.",
+      "on": [
+       "wp:Native_populations/p4/s1",
+       "wp:Native_populations/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "con5",
+      "say": "In North America its numbers have grown greatly, and it is now seen as an invasive species there.",
+      "on": [
+       "wp:Introduced_populations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Between about 1960 and the early 1980s, swan numbers over many parts of England fell markedly again, chiefly from lead poisoning: the birds swallowed lead shot and thrown-away lead fishing weights. Once most of that lead was replaced, numbers quickly rose again.",
+      "on": [
+       "wp:Native_populations/p4/s3",
+       "wp:Native_populations/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At the Bishop’s Palace in Wells, England, mute swans of the moat have for centuries been taught to beg for food by ringing bells with strings tied to them. Two can still ring for lunch.",
+      "on": [
+       "wp:In_popular_culture/p4/s1",
+       "wp:In_popular_culture/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the busking pose, wings half raised, a swan may let the wind carry it several hundred metres: so-called windsurfing.",
+      "on": [
+       "wp:Behaviour/p3/s3",
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says the mother often carries her young on her back, sometimes lifting them up with her foot as she sinks low in the water.",
+      "on": [
+       "young1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A male is known as a cob, a female as a pen, a young bird as a cygnet.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book calls the black lump at the base of the male’s bill the “berry”.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "For many centuries Great Britain’s mute swans were kept for food and marked, by nicks in beak or foot webs, to show the owner. Unmarked birds were the Crown’s, hence the name “Royal Bird”.",
+      "on": [
+       "wp:Native_populations/p3/s1",
+       "wp:Native_populations/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book calls it the Mute or Tame Swan, and repeats, without vouching for it, a story that Richard I brought it to England from Cyprus.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Peat beds in East Anglia, in Great Britain, have yielded remains of mute swans that date back 6,000 years.",
+      "on": [
+       "wp:Evolution/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In extreme cases a grown bird measures as little as 125 cm or as much as 170 cm.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the usual span stands as the figure; the extremes add little for a child"
+  },
+  {
+   "say": "On average only the trumpeter swan is a larger waterfowl, and a male mute swan can weigh as much as a male trumpeter or more.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "needs the other swan explained; the ruler of weights carries the size"
+  },
+  {
+   "say": "It is among the heaviest birds alive that can fly.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the note under the ruler says as much of the Polish bird"
+  },
+  {
+   "say": "A big male’s top normal weight is roughly 15 kg.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the ruler shows the range of the males that were weighed"
+  },
+  {
+   "say": "The water’s tannins and iron often stain the feathers orange-brown, above all on neck and head.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "the page ran long; Size and look has four tiles"
+  },
+  {
+   "say": "A cygnet is near the size of a grown bird about three months after hatching.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Cygnets’ down may be white, grey or buff; the white ones, and the form called the Polish swan, carry a gene for leucism.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Polish_swan/p1/s1",
+    "wp:Polish_swan/p1/s2"
+   ],
+   "why": "needs genes and colour forms explained; not for a child of ten"
+  },
+  {
+   "say": "Where there is a large area of good feeding, in a few places, they can live in colonies; the largest have over 100 pairs, with nests as near as 2 m.",
+   "on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; Behaviour keeps the rule, not the exception"
+  },
+  {
+   "say": "Young birds without a mate, up to three or four years old, commonly gather in flocks of up to several hundred; one flock on the Tweed was counted at 787.",
+   "on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In courtship the birds utter a rhythmic song that helps them move heads and necks in time.",
+   "on": [
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "the page ran long; the lead keeps to the name and the wing sound"
+  },
+  {
+   "say": "It usually hisses at rivals and intruders that try to get into its territory.",
+   "on": [
+    "wp:Behaviour/p2/s4"
+   ],
+   "why": "the line on defence under Behaviour tells of the hiss"
+  },
+  {
+   "say": "Cygnets are very vocal: they whistle and chirp when content, and chirp more harshly when lost or in distress.",
+   "on": [
+    "wp:Behaviour/p2/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A cygnet can dive from the age of three weeks.",
+   "on": [
+    "wp:Behaviour/p4/s3"
+   ],
+   "why": "the page ran long; the adult’s dive is told"
+  },
+  {
+   "say": "It does not dive to find its food.",
+   "on": [
+    "wp:Behaviour/p4/s2"
+   ],
+   "why": "the page ran long; the line on food says how it reaches water plants"
+  },
+  {
+   "say": "The male will sometimes go for a small boat, a canoe for example, if he feels it endangers his young.",
+   "on": [
+    "wp:Breeding/p4/s7"
+   ],
+   "why": "the page ran long; the line on defence stands"
+  },
+  {
+   "say": "Ducks, geese and other swans that come into a territory may be drowned; smaller water birds are usually seized in the bill, then thrown or dragged away.",
+   "on": [
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "grim, and the line on defence says enough for a child"
+  },
+  {
+   "say": "Its wings are very powerful, but the common saying that they can break a grown man’s leg is not true.",
+   "on": [
+    "wp:Predators_and_mortality/p1/s4"
+   ],
+   "why": "a fourth fun fact; the three shown are things the bird does"
+  },
+  {
+   "say": "It is known as a bird that grieves for a mate or a cygnet it has lost.",
+   "on": [
+    "wp:Predators_and_mortality/p4/s1",
+    "wp:Predators_and_mortality/p4/s2"
+   ],
+   "why": "the page ran long, and the article says it of swans in general as well"
+  },
+  {
+   "say": "An egg is 9–12.2 cm long and 5.9–8 cm wide; the 1899 book gives 4 in. by 2·9 in. on average.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "nest3"
+   ],
+   "why": "the egg’s weight is drawn against the cygnet’s; a second measure of the egg would crowd the part"
+  },
+  {
+   "say": "One exceptionally large egg weighed over 500 g.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long; the ruler keeps the usual egg and the new cygnet"
+  },
+  {
+   "say": "The young can fly at 60–65 days, and the same sentence puts fledging at 120–150 days.",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "two figures for what reads as one step; not clear enough to show"
+  },
+  {
+   "say": "Very young cygnets that tire on the water may climb onto a parent’s back and be carried.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the fun fact tells it in the 1899 book’s words, which add the mother’s foot"
+  },
+  {
+   "say": "Male and female both look after the nest.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book: a female lays no eggs until her second year, some not until the third or fourth.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page ran long; the line on the eggs keeps the book’s clutch"
+  },
+  {
+   "say": "An 1899 book: wild birds begin to sit in May, half-tame ones earlier.",
+   "on": [
+    "range2"
+   ],
+   "why": "the page ran long; the article has the young normally hatch between May and July"
+  },
+  {
+   "say": "An 1899 book has the young hatch in about 36 days.",
+   "on": [
+    "young1"
+   ],
+   "why": "the same figure as the article’s, which stands on the face"
+  },
+  {
+   "say": "An 1899 book: the male’s bill is reddish-orange for the greater part, and legs and feet are black.",
+   "on": [
+    "size1"
+   ],
+   "why": "against the article’s dark grey legs; told in the doubts"
+  },
+  {
+   "say": "An 1899 book gives the wing as 27 in.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing, which a child would take for the wings spread; the article’s wing chord is 53–62.3 cm"
+  },
+  {
+   "say": "Wild boars and crows take eggs; foxes, pike and mink now and then take cygnets; a healthy grown swan is rarely taken.",
+   "on": [
+    "wp:Predators_and_mortality/p1/s1",
+    "wp:Predators_and_mortality/p1/s2",
+    "wp:Predators_and_mortality/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Many die through what people do: lead poisons them, and they fly into power lines.",
+   "on": [
+    "wp:Predators_and_mortality/p3/s1",
+    "wp:Predators_and_mortality/p3/s2"
+   ],
+   "why": "the line on lead under Conservation tells the larger story"
+  },
+  {
+   "say": "The United Kingdom had about 22,000 birds in the winter of 2006–2007, somewhat fewer than at the peak of 1990.",
+   "on": [
+    "wp:Native_populations/p2/s1"
+   ],
+   "why": "one country’s count; the page keeps the total"
+  },
+  {
+   "say": "The Volga Delta holds the largest single breeding gathering, of 11,000 pairs.",
+   "on": [
+    "wp:Native_populations/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Pairs counted in Germany, Denmark, Poland, the Netherlands, Ireland and Ukraine.",
+   "on": [
+    "wp:Native_populations/p2/s3"
+   ],
+   "why": "a list of six counts; too much for the part"
+  },
+  {
+   "say": "The populations brought to Japan, New Zealand, Australia and South Africa stay small, at about 200 birds or fewer each.",
+   "on": [
+    "wp:Introduced_populations/p1/s2"
+   ],
+   "why": "small populations cut off from the rest, which the map does not fill either"
+  },
+  {
+   "say": "On the lower Great Lakes its numbers grew by at least a tenth a year from 1971 to 2000.",
+   "on": [
+    "wp:Introduced_populations/p2/s3"
+   ],
+   "why": "the page ran long; the line says the numbers have grown greatly"
+  },
+  {
+   "say": "The United States declared it non-native and unprotected in 2005; New Zealand lowered its protection in June 2010.",
+   "on": [
+    "wp:Introduced_populations/p3/s4",
+    "wp:Introduced_populations/p5/s1"
+   ],
+   "why": "the laws of two countries; hard for a child of ten"
+  },
+  {
+   "say": "Denmark’s national bird since 1984.",
+   "on": [
+    "wp:In_popular_culture/p1/s1"
+   ],
+   "why": "about people more than about the bird; Its names is full"
+  },
+  {
+   "say": "Andersen’s tale of the ugly duckling is about a cygnet.",
+   "on": [
+    "wp:In_popular_culture/p2/s1",
+    "wp:In_popular_culture/p2/s2"
+   ],
+   "why": "the article tells the tale without saying that its swan is a mute swan"
+  },
+  {
+   "say": "The British monarch still has the right to every unmarked mute swan on open water, and the king uses it only on parts of the Thames.",
+   "on": [
+    "wp:In_popular_culture/p3/s1"
+   ],
+   "why": "the page ran long; the line on the Royal Bird stands"
+  },
+  {
+   "say": "Olor and cygnus are both Latin for swan; Gmelin named the bird Anas olor in 1789.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "It is nearest of kin to the black-necked swan and the black swan, not to the other swans of the north.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Many birds of West and Central Asia go south for the winter to the Caspian Sea, some reaching Afghanistan and Iran; those nesting in Russia, Ukraine and Hungary often go to the Black Sea.",
+   "on": [
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ],
+   "why": "the page ran long; Range keeps two lines on migration"
+  },
+  {
+   "say": "The East Asian swans winter by the lower Yellow River, the western Yellow Sea and on North Korea’s east coast.",
+   "on": [
+    "wp:Migration/p1/s2"
+   ],
+   "why": "three more place names in a long line; the line keeps the direction and the days"
+  },
+  {
+   "say": "A study of 2026 in Poland found fewer young where mute swans compete with whooper swans.",
+   "on": [
+    "wp:Breeding/p6/s1"
+   ],
+   "why": "one study, and hard to say plainly"
+  },
+  {
+   "say": "Outside the breeding season it may also use land, above all land near water.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the page ran long; the line on its waters stands"
+  },
+  {
+   "say": "How far the wing sound carries is taken as a sign of its worth for keeping flying birds in contact.",
+   "on": [
+    "wp:Behaviour/p2/s5"
+   ],
+   "why": "the page ran long; the lead keeps the sound and its reach"
+  },
+  {
+   "say": "What hunting left in Western Europe were half-tame birds that large landowners kept as poultry.",
+   "on": [
+    "wp:Native_populations/p4/s1"
+   ],
+   "why": "the page ran long; the line keeps the loss and the return"
+  },
+  {
+   "say": "The trampling of crops is done with large webbed feet.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "the page ran long; the line keeps the trampling"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia has the bird typically 140–160 cm long; the 1899 book’s 56–60 inches (142.2–152.4 cm) lie inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 200–240 cm stands alone. Wikidata’s 230 cm (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 220.",
+  "The weight: the ruler shows the ranges of the British studies, not their averages. Wikidata’s two masses (11.8 kg for a male, 9.67 kg for a female, from a paper on bird body sizes) lie inside the ranges and are not shown.",
+  "The heaviest bird: the article itself says that the Polish bird’s power of flight has been questioned; the note under the ruler says so.",
+  "The clutch: Wikipedia has typically 5–8 eggs; the 1899 book has a female begin with 3–5 and later sometimes lay 10–12. Both are shown, the book’s in the line on the eggs.",
+  "Days on the eggs: Wikipedia’s figure of around 36 days and the 1899 book’s of about 36 days agree; the book’s is not shown a second time.",
+  "The nest: Wikipedia has a pair often use the same nest again; the 1899 book, after a Mr. Stevenson, has swans build a fresh one each season. Both are told in one line.",
+  "The legs: dark grey in the article, black (legs and feet) in the 1899 book. The page says dark grey; the book’s word is not shown.",
+  "The bill: bright orange in the article, reddish-orange for the greater part (of the adult male) in the book. The page says bright orange.",
+  "How the bird came to Britain: the 1899 book repeats a story that Richard I brought it from Cyprus and does not vouch for it; the article knows remains 6,000 years old from East Anglia. Both are shown under Its names, the remains right under the story.",
+  "The voice: the book’s loud, trumpet-like note is said of the wild bird in pairing time; the article calls the bird quieter than other swans and lists grunts, whistles and snorts. Both stand in the lead.",
+  "The lead keeps the wing sound to what it is and how far it carries. That its reach shows its worth for keeping flying birds in contact, as the article has it, is among the candidates: a first wording (“seems to serve”) was softer than the article’s and was cut before any reading.",
+  "The word “cob” stands on the ruler’s third row because the sentence of that figure says cob and not male; the note under the ruler and Its names say what a cob is.",
+  "The map, the British Islands: the first wording filled the United Kingdom and Ireland under “Lives” for the book’s “British Islands”. A second reader doubted both: the name covers two lands of the map’s set and is the name of neither. The book’s words now stand among the places not drawn, and the two lands are filled under “Lives” for sentences of Wikipedia’s that name the United Kingdom (its count of birds there) and Ireland (birds there that do not migrate). The Isle of Man and the Channel Islands, small areas of the set, are not filled.",
+  "The map, Denmark and Sweden: the book says the bird breeds wild no farther off than Denmark and the south of Sweden. The page reads that as two lands where it breeds, not as a limit.",
+  "The map, Russia: the book’s central and southern Russia fill the whole country, Siberia included, by the rule of names. The article’s eastern end of the range, Primorsky Krai, lies in that fill.",
+  "The map, Europe: the book’s winter waters over the greater part of Europe fill the continent as “Winters”; the lands the book names one by one keep their own word. So France, Spain or Poland show as winter lands only, though the article has the bird at home and nesting in much of Europe. The line under the map says so.",
+  "The map, Algeria and Egypt: listed under “Winters” because the book’s sentence begins “In winter” and goes on to the regular visits to those lakes; the article calls the bird a rare winter visitor to Africa’s far north.",
+  "The map, not drawn: the British Islands and the Outer Hebrides, East Prussia, the Lower Danube, the Black and Caspian Seas, Turkestan, and the book’s line through Asia to Mongolia and north-west India. Cyprus is not listed there: the book names it only in the story of where the tame bird came from, not as a place of the bird.",
+  "The map, Wikipedia’s places: the United Kingdom and Ireland (see above), and Mongolia and China, filled as “Breeds” for the sentence on the East Asian migrants (clause “named”); eastern Russia, named with them, lies in the book’s fill. Not added: North Korea (a winter coast), Iran and Afghanistan (ends of a winter movement that would stand apart), Hungary, Ukraine, Poland, the Netherlands (inside the filled Europe; they would bring the list to ten), and the lands where people brought the bird (North America is a continent; the others hold small cut-off populations).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s running text names no Red List status and no year of one, and the generator found no sentence that speaks of a status. Its sentences on laws (the United States in 2005, New Zealand in 2010, British law) tell of legal protection, not of a status, and are not shown.",
+  "Not used from Wikidata: the length (no source), the range map image (no source, and a page reads nothing from a map of someone else’s), and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Food pictures: none. The main food, water plants, has no picture in the build, and a picture of grain or of a beetle alone would mislead; the foods are said in lines.",
+  "The fledging sentence gives 60–65 days for flying and 120–150 days for fledging; the page shows neither.",
+  "Length: 60 statements and about 1,230 words on the face, above the guide’s 900 to 1,000. Where it lives takes about 330 of them: the legend keeps the book’s own words for each place, three of them long. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

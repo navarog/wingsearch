@@ -1,0 +1,26 @@
+{
+ "bird": "Tyrannus tyrannus",
+ "files": {
+  "sections/wikipedia/Eastern_kingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_kingbird",
+   "fetched": "2026-12-06T15:19:02Z",
+   "bytes": 174061,
+   "sha256": "94ddf390b8c55f0592bf020603eebd17f400c0b1fcbfcd29f40e959cb6409b35",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1071571.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1071571.json",
+   "fetched": "2026-12-05T02:41:08Z",
+   "bytes": 157975,
+   "sha256": "05fc2d68899b1f55da03868935f8ba895540e46cc1a7ce78e4cbc692fdffbf57",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1071571.html": {
+   "url": "https://www.wikidata.org/wiki/Q1071571",
+   "fetched": "2026-12-06T15:19:13Z",
+   "bytes": 580783,
+   "sha256": "5f4c8a2db52238aa1a6260f01c057fbdc1e299248bfe1540c5ac59e545e34eaf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

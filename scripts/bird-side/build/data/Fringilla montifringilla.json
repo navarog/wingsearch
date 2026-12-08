@@ -1,0 +1,801 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fringilla montifringilla",
+ "common": "Brambling",
+ "card": {
+  "id": 368,
+  "common": "Brambling",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 26,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Bramblings form large flocks in the winter, when they especially like the seeds of beech trees.",
+  "power": "Draw 2 [card] from the deck and add them to your hand. Then, tuck up to 2 [card] from your hand behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 353,
+   "page": "185",
+   "lines": [
+    [
+     353,
+     2
+    ],
+    [
+     353,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "185",
+     "text_layer": "THE B RAMBLING. Fringilla montifringi'lla, Linnaeus.",
+     "text": "THE BRAMBLING. Fringílla montifringílla, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "THE B RAMBLING.",
+       "scan": "THE BRAMBLING."
+      },
+      {
+       "text_layer": "Fringilla montifringi'lla, Linnaeus",
+       "scan": "Fringílla montifringílla, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Brambling”, Fringilla montifringilla, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 353,
+   "page": "185",
+   "lines": [
+    [
+     353,
+     9
+    ],
+    [
+     353,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "185",
+     "text_layer": "Throughout October many arrive annually on the north-east coast of England, especially the Humber district, but further south the relative abundance of the Brambling — or Mountain-Finch as it is sometimes called — depends upon the severity of the weather on the Continent.",
+     "text": "Throughout October many arrive annually on the north-east coast of England, especially the Humber district, but further south the relative abundance of the Brambling—or Mountain-Finch as it is sometimes called—depends upon the severity of the weather on the Continent.",
+     "differences": [
+      {
+       "text_layer": "Brambling — or",
+       "scan": "Brambling—or"
+      },
+      {
+       "text_layer": "called — depends",
+       "scan": "called—depends"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 353,
+   "page": "185",
+   "lines": [
+    [
+     353,
+     13
+    ],
+    [
+     353,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "185",
+     "text_layer": "In hard winters the species may be very numerous, especially in the vicinity of beech-woods, but in other years it is not noticed; while in Cornwall and Wales its appearance is very uncertain.",
+     "text": "In hard winters the species may be very numerous, especially in the vicinity of beech-woods, but in other years it is not noticed; while in Cornwall and Wales its appearance is very uncertain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 353,
+   "page": "185",
+   "lines": [
+    [
+     353,
+     16
+    ],
+    [
+     353,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 353,
+     "page": "185",
+     "text_layer": "By the middle of March almost all have returned to their northern breeding-grounds, but exceptionally a few birds have been known to remain behind.",
+     "text": "By the middle of March almost all have returned to their northern breeding-grounds, but exceptionally a few birds have been known to remain behind.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n352/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     3
+    ],
+    [
+     354,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "On the mainland it breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka; while on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe; but it is only in very severe winters that it pushes its wanderings to the African side of the Mediterranean.",
+     "text": "On the mainland it breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka; while on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe; but it is only in very severe winters that it pushes its wanderings to the African side of the Mediterranean.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     12
+    ],
+    [
+     354,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "As a rule, the Brambling breeds at higher altitudes than those frequented by the Chafifinch; and its nest, usually placed where a branch meets the stem of a birch- or fir-tree, but sometimes in small juniper bushes, is bulkier, less compact, and largely composed of birch-bark.",
+     "text": "As a rule, the Brambling breeds at higher altitudes than those frequented by the Chaffinch; and its nest, usually placed where a branch meets the stem of a birch- or fir-tree, but sometimes in small juniper bushes, is bulkier, less compact, and largely composed of birch-bark.",
+     "differences": [
+      {
+       "text_layer": "Chafifinch",
+       "scan": "Chaffinch"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     16
+    ],
+    [
+     354,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "Several pairs generally breed in company.",
+     "text": "Several pairs generally breed in company.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     16
+    ],
+    [
+     354,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "The eggs, 6-7 in number, laid late in May or early in June, are, as a rule, rather greener than those of the Chaffinch and have more defined markings, but many of each species are quite indistinguishable: measurements •8 by \"6 in.",
+     "text": "The eggs, 6–7 in number, laid late in May or early in June, are, as a rule, rather greener than those of the Chaffinch and have more defined markings, but many of each species are quite indistinguishable: measurements ·8 by ·6 in.",
+     "differences": [
+      {
+       "text_layer": "The eggs, 6-7 in number",
+       "scan": "The eggs, 6–7 in number"
+      },
+      {
+       "text_layer": "•8 by \"6 in.",
+       "scan": "·8 by ·6 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     20
+    ],
+    [
+     354,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "Its food consists of insects, small seeds — especially those of the knotgrass, beechmast, and the kernels of nuts.",
+     "text": "Its food consists of insects, small seeds—especially those of the knotgrass, beechmast, and the kernels of nuts.",
+     "differences": [
+      {
+       "text_layer": "seeds — especially",
+       "scan": "seeds—especially"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     22
+    ],
+    [
+     354,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "The call-note is a harsh cMb; the male during the breeding-season utters a long, wearisome and oft-repeated cree, much louder than that of the Greenfinch.",
+     "text": "The call-note is a harsh chib; the male during the breeding-season utters a long, wearisome and oft-repeated cree, much louder than that of the Greenfinch.",
+     "differences": [
+      {
+       "text_layer": "cMb",
+       "scan": "chib"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     25
+    ],
+    [
+     354,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "The adult male in breeding-plumage has the head, cheeks, nape and back glossy blue-black",
+     "text": "The adult male in breeding-plumage has the head, cheeks, nape and back glossy blue-black",
+     "differences": []
+    },
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "throat and breast reddish-fawn-colour",
+     "text": "throat and breast reddish-fawn-colour",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     34
+    ],
+    [
+     354,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "Length S'l in.; wing 3 \"6 in.",
+     "text": "Length 6·1 in.; wing 3·6 in.",
+     "differences": [
+      {
+       "text_layer": "S'l",
+       "scan": "6·1"
+      },
+      {
+       "text_layer": "3 \"6",
+       "scan": "3·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     34
+    ],
+    [
+     354,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "In autumn and winter the black feathers of the head and back have ample margins of reddish-brown (as represented in the woodcut), which are shed in spring; a warm orange-brown pervades the wing- and tail-coverts, breast and flanks; and the bill is yellow, with a black tip.",
+     "text": "In autumn and winter the black feathers of the head and back have ample margins of reddish-brown (as represented in the woodcut), which are shed in spring; a warm orange-brown pervades the wing- and tail-coverts, breast and flanks; and the bill is yellow, with a black tip.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     34
+    ],
+    [
+     354,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "Length S'l in.",
+     "text": "Length 6·1 in.",
+     "differences": [
+      {
+       "text_layer": "S'l",
+       "scan": "6·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "6·1",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 354,
+   "page": "186",
+   "lines": [
+    [
+     354,
+     34
+    ],
+    [
+     354,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 354,
+     "page": "186",
+     "text_layer": "wing 3 \"6 in.",
+     "text": "wing 3·6 in.",
+     "differences": [
+      {
+       "text_layer": "3 \"6",
+       "scan": "3·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n353/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "3·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "9.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat1",
+     "nest1",
+     "habitat3",
+     "nest2",
+     "habits3",
+     "nest3",
+     "food1",
+     "nest4",
+     "nest5",
+     "size1",
+     "habitat4",
+     "len",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habits1",
+   "leaf": 353,
+   "parts": [
+    [
+     "This species is",
+     "the Lothians."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 353,
+   "parts": [
+    [
+     "To Ireland this",
+     "intervals large"
+    ],
+    {
+     "leaf": 354,
+     "p": [
+      "flocks have been",
+      "also in co."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 354,
+   "parts": [
+    "To the Faeroes the Brambhng is only an exceptional visitor."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 354,
+   "parts": [
+    [
+     "Immense flocks sometimes",
+     "yet unconfirmed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat1",
+  "nest1",
+  "habitat3",
+  "nest2",
+  "habits3",
+  "nest3",
+  "food1",
+  "nest4",
+  "nest5",
+  "size1",
+  "habitat4",
+  "len",
+  "wing"
+ ]
+}

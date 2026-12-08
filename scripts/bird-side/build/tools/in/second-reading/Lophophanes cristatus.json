@@ -1,0 +1,89 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words give it. Second line in capitals and small capitals (PARUS without accent, acute on the A of CRISTATUS); Linnæus in upper and lower case with the ligature. A small speck stands under the S of CRESTED.",
+   "words": "THE CRESTED TITMOUSE. Parus cristátus, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It seems probable that the Crested Titmouse has been for ages a resident species in the old forests of Scotland, which now survive principally in the valley of the Spey."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "All the words are in the picture and agree letter for letter, figure for figure and mark for mark: For details, a careful paper by Mr. / J. H. Gurney (Zool. 1890, p. 210) may be consulted. / It is not remarkable that the Crested Titmouse should occasion- / ally visit England, for it is resident in Normandy ; while it breeds. The print begins a new paragraph (indented line) at It is not remarkable, where the words run on; occasionally is divided at a line end with a hyphen (one word); the print has a thin space before the semicolon (width of space, not counted). The cut-out also shows mouth on March 26th 1874. before the first word given, not compared.",
+   "words": "For details, a careful paper by Mr. J. H. Gurney (Zool. 1890, p. 210) may be consulted. It is not remarkable that the Crested Titmouse should occasionally visit England, for it is resident in Normandy; while it breeds"
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "sparingly in several districts of Holland, principally in oak-trees, for abroad it is by no means restricted to conifers."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "'pine-' stands at a line end with 'forests' on the next line, so the print cannot show whether the hyphen belongs to the word; the words keep the hyphen.",
+   "words": "It inhabits the pine-forests of Scandinavia and Russia up to about 64° N. lat.; and eastward it can be traced as far as the valleys of the Don and the Volga."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Germany and in the higher districts of France it is tolerably abundant wherever firs are plentiful; while in the Jura, Alps, Carpathians, and other ranges down to the Balkans it is generally distributed, though it does not go far into Italy."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A very small faint dot stands just after the comma of 'Spain,' (looks like a speck).",
+   "words": "In some parts of the Lower Pyrenees I found it common; and in the south of France, as well as in Spain, it may often be observed among trees close by the sea."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'cork-' stands at a line end with 'woods' on the next line, so the print cannot show whether the hyphen belongs to the word; the words keep the hyphen.",
+   "words": "In the latter country it breeds in the cork-woods in the vicinity of Gibraltar, as well as on higher ground; it is also frequent in Portugal."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In Scotland, the nest of the Crested Titmouse is often placed in the rotten stump of a fir, a hole being bored in the tree, from two to eight feet above the ground; it may be in old stumps of large trees within six inches of the soil, sometimes in gate-posts, iron supports of fences, and fissures in living firs."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The hyphen of 'Long-tailed' is very faint and short (looks almost like 'Long tailed' with a small mark between); it cannot be read for certain. 'occupy' is in italics.",
+   "words": "In Germany, the deserted nests of Magpies, Crows, and squirrels are also utilized; and the bird has been seen by an excellent observer to occupy nests built in bushes, apparently those of the Wren and the Long-tailed Titmouse."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Apostrophe of deer's is the curly form in the print. Raised points stand before 62 and before 48 (·62, ·48). The dash in 5–8 is a short dash, longer than a hyphen.",
+   "words": "The materials are moss, deer’s hair, wool and fur, felted together; the eggs (usually laid in Scotland at the end of April or early in May), are from 5–8 in number, and are white, boldly spotted or zoned with light red: measurements ·62 by ·48 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Two broods are sometimes produced in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "larvæ is printed with the ligature.",
+   "words": "The food of this bird consists of insects and their larvæ, small seeds, and berries."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "The bird is very lively in its habits, flitting rapidly from one pine to another, and it may often be seen during winter in company with Tree-Creepers, Golden-crested Wrens and Tits."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The t of 'the' before 'feathers' is worn (looks like ':he'). The hyphen of 'hair-brown' is faint (a small dot-like mark).",
+   "words": "In the adult male the feathers of the head are dull black, broadly edged with greyish-white, and prolonged into a conspicuous crest; on either side a black streak runs from the eye to the back of the head; these join, and descend behind the cheeks (which are mottled with black and white) till they meet the black throat and upper breast; back and wings olive-brown; quills and tail hair-brown; abdomen dull white, turning to buff on the flanks; bill black; feet and legs lead-colour."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The h of Length is worn (looks like 'Lengtlı'). Raised points in 4·5 and 2·5.",
+   "words": "Length 4·5 in.; wing to the tip of the 4th and longest primary, 2·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The h of Length is worn (looks like 'Lengtlı'). Raised point in 4·5.",
+   "words": "Length 4·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·5.",
+   "words": "wing to the tip of the 4th and longest primary, 2·5 in."
+  }
+ }
+}

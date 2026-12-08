@@ -1,0 +1,1128 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calidris pugnax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the breeding season the male grows a big collar of decorative feathers round his neck, and bright tufts on his head. The collar gave the bird its English name.",
+   "key_sha256": "3e31b7f0be45d9e428cf91b9cb8a92cd4918832f877f6e423a9601bb35472b29",
+   "note": "Grounds: the male's breeding plumage 'includes brightly coloured […]'; the line leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the ruff is grown by the beginning of May and lasts through June.",
+   "key_sha256": "8e49825cc508196834f941776bb84693af3dde955b395bd5fd2390a258493309",
+   "note": "Saunders 1899: 'by the beginning of May a shield-like erectile ruff is developed, which lasts through June.' The source kind and year match.",
+   "rests_on": [
+    "spring1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males display at a lek, a traditional arena on open, grassy ground. Those that hold a territory jump, flutter their wings, crouch with the ruff raised, or lunge at rivals.",
+   "key_sha256": "df517df53b1762dd6a12e4b8d17eb40ee98299582324fa5648a97d2af53ea498",
+   "note": "Grounds: 'display ... at a lek […]'; the territorial males perform 'wing fluttering, jumping […]'. Leaving out 'standing upright' is no fault.",
+   "rests_on": [
+    "wp:Mating/p1/s1",
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in spring they “hill”: they gather on knolls and spar bill to bill for the females, with little damage to themselves.",
+   "key_sha256": "4ff05e699e973b38f24d8b985b0783592b06553d6b52c4778448c3d2281207c7",
+   "note": "Saunders 1899: 'in spring they \"hill\"; that is, they assemble upon knolls ... they spar, bill to bill ... with little damage to themselves—for the females.'",
+   "rests_on": [
+    "hill1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ruff and tufts differ from bird to bird: black, chestnut or white; plain, barred or irregular. An 1899 book says each bird gets the same colour back every year.",
+   "key_sha256": "3d8574fab008dbcc42ed5e38f9436743dbf3412242a333324d602eac140edf02",
+   "note": "Grounds: 'These ornaments vary […].' The ornaments named are the head tufts and neck ruff. Saunders 1899: 'each bird annually regaining the same colour.'",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "spring1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "voice",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Territorial males are usually silent, even while displaying, though a soft call, “gue-gue-gue”, may be given now and then. An 1899 book gives the note as a low “tu-whit, tu-whit”.",
+   "key_sha256": "ae556e5a87b7e7354d4297b2fe036b096f6cb8a11c24e96e407d846460a603fd",
+   "note": "Grounds: 'They are typically […]'; the hedges are kept. Saunders 1899: 'The note is a low tu-whit, tu-whit.'",
+   "rests_on": [
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s length: 29–32 cm",
+   "key_sha256": "3391b7164f34e7b29b700f6fd7ec666ecf720ee7841c027d6b5e77e9c7cd58ee",
+   "note": "Grounds: 'Males are 29 […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s weight: 130–254 g",
+   "key_sha256": "a6c9f69c487bf97e70013e35dd747321b0fcc0b11e313a511bac4ed750c73a61",
+   "note": "Grounds: males 'weigh from 130 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female, length: 22–26 cm",
+   "key_sha256": "48563b10f9fb11bb31b8080105ea745e15ab131e952fbd259c56f51b9d2cc54e",
+   "note": "Grounds: 'Females ... are 22–26 cm ... long'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female, weight: 70–170 g",
+   "key_sha256": "8c8ccfffe61ef52af905bd48311587922b7e563c6fcedfc0cf0c4d339b524270",
+   "note": "Grounds: females 'weighs from 70 […]'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When he is not breeding, the male has lost his ruff and tufts. He and the female are then both grey-brown above and mainly white below, but differ in size.",
+   "key_sha256": "22c246630eee82dc546fb7bf2db29c1276bd191e68e554eafb658866867db7f6",
+   "note": "Grounds say the male's 'head […]... are lost' outside breeding, that 'the female and […]', and that in winter 'the sexes are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives a length of 12·5 inches, and 10 inches for the female.",
+   "key_sha256": "0e34e2213e7eeb9f077cbd55a4ddc84188cf0e8925cb58eed062e50c1cc7c4f0",
+   "note": "Saunders 1899 gives 'Length 12·5 in.' and 'Length of the female 10 in.'. The line keeps the same split as the book.",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in big freshwater marshes of the lowlands and on damp grassland. It prefers deltas and hummocky marshes where the water is shallow, and avoids bare tundra.",
+   "key_sha256": "b585d6cbf9d610529d5419f7cc82e1eae3e03c9731c5124e03539ee116c2b22f",
+   "note": "The line follows 'extensive lowland freshwater […]', 'avoids barren tundra' and 'preferring hummocky marshes […]'. Leaving out the areas hit by severe weather is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it uses more kinds of shallow wetland, such as irrigated fields, the edges of lakes and flooded land. The seashore, tidal mudflats and dry grassland are used less often.",
+   "key_sha256": "c156cdfd9439832e850fc0996b8619a3d5a2998ccfa03f00f94a29d82d55e26a",
+   "note": "The line follows 'a wider range […]' and 'less frequently used'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds it eats almost nothing but insects, adults and larvae alike, of the land and of the water: beetles and flies, for example.",
+   "key_sha256": "9fbbd146834b366f6ea8da83892c3409c6a6c754f88780e834864e9345e117b7",
+   "note": "The line follows 'almost exclusively of […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter and while it migrates it eats insects, and with them frogs, small fish, worms, spiders, molluscs and crustaceans, and seeds such as those of water plants, rice and other cereals.",
+   "key_sha256": "6c4717c6c93c0de4c5bc88258002109b0540a2cb24a440d61607ee0674816230",
+   "note": "Every item in the line is in the sentence's list for 'on migration and […]'. Leaving out sedges and grasses is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually walks steadily and pecks at food it finds by sight, but will also wade in deep and dip its head under water.",
+   "key_sha256": "dfe347266f0a0c1ab04699b55634dba5b15898162e1e8ee1e93b5cce4af8feef",
+   "note": "'normally' is kept as 'usually'. The line follows 'steady walk and […]' and 'wade deeply and […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4 eggs",
+   "key_sha256": "9acf73dc72a2f17d8b072d03a9c4c4b46e7d8d787b956207cb2871950e6547eb",
+   "note": "'The typical clutch […]' carries 'usually 4 eggs'.",
+   "rests_on": [
+    "wp:Nesting_and_survival/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 20–23 days",
+   "key_sha256": "445816e28977d0304007745a8043f8c29570609a730189fedd12cbae95890e7e",
+   "note": "'the time to […]' matches the figure and its name.",
+   "rests_on": [
+    "wp:Nesting_and_survival/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest there is a shallow scrape on the ground, lined with grass and hidden in tall grass or among marsh plants. An 1899 book places the nests in tussocks of grass and the like, on the drier part of swamps.",
+   "key_sha256": "d2ed2d1285c8adb7e5dd25de45b1a4e6e2d8bcddb314fe4156f3f80e24ca6d16",
+   "note": "The line follows 'shallow ground scrape […]'. Saunders 1899 says 'nests... in tussocks of grass &c., on the drier part of swamps'.",
+   "rests_on": [
+    "wp:Nesting_and_survival/p1/s1",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are green or olive with dark blotches. An 1899 book calls them greyish-green, blotched and spotted with reddish-brown, and 1·8 by 1·2 inches in size.",
+   "key_sha256": "fc32168acccd0d9dea04e360e8e688b9722dc571add683b5e471e8b18dcdb618",
+   "note": "Wikipedia gives \"green or olive […]\". The 1899 Saunders manual gives \"greyish-green, blotched and spotted with reddish-brown: measurements 1·8 by 1·2 in.\" The source kind and year match.",
+   "rests_on": [
+    "wp:Nesting_and_survival/p1/s3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs alone and raises the chicks by herself. The male does not help with the nest or with the chicks.",
+   "key_sha256": "20267336a094434bf2b143768d2699692ed7f534008b437215f4f0075e8c50d3",
+   "note": "The grounds say \"incubating the eggs […]... on her own\", \"Incubation is by […]\".",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Nesting_and_survival/p2/s2",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males with a territory: about 84%",
+   "key_sha256": "25019cdaea43edb138025b74cac350b4e7637bfd19cc9201ba3e588199ac22bc",
+   "note": "The ground reads \"The territorial males […]\". The hedge and the figure are kept.",
+   "rests_on": [
+    "wp:Mating/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "sat",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Satellite males: about 16%",
+   "key_sha256": "66f2aae64cf797623cd76f20f3568f29ce0cb6d10e3795ec9008361fc46a267e",
+   "note": "The ground reads \"Satellite males, about […]\". The hedge and the figure are kept.",
+   "rests_on": [
+    "wp:Mating/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "mimic",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small males without breeding finery: about 1%",
+   "key_sha256": "a792a0f35844d1aa589fdf9372205ad232aed1ef9265eabcb8f2129d4b499467",
+   "note": "The ground reads \"About 1% of […]\". The name and the hedge match.",
+   "rests_on": [
+    "wp:Mating/p6/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Territorial males have strongly coloured ruffs, black or chestnut. Each holds a patch about 1 m across on the lek and is very aggressive to the other residents.",
+   "key_sha256": "614f67241f0f24c074cc5986c0cb2f57ff317be013d54a7c224411a8cbd1e99c",
+   "note": "The grounds give \"strongly coloured black […]\" and \"a high degree […]\".",
+   "rests_on": [
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A satellite male has a white or mottled ruff and holds no territory. He comes onto a lek and tries to mate with females visiting the residents’ territories.",
+   "key_sha256": "be04f24878d4fb4cad0d7f132bd6ae5e2558dd8579ccf33b03e94b72451a9aaa",
+   "note": "The ground gives \"have white or […]\".",
+   "rests_on": [
+    "wp:Mating/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The residents put up with them: a territory with both kinds of male on it draws more females.",
+   "key_sha256": "c71b89e14edffcecad4302b2b4a9d44cd6b26a82ea6716a57cc9792b4718b9aa",
+   "note": "The ground gives \"Resident males tolerate […]\".",
+   "rests_on": [
+    "wp:Mating/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The third kind, the “faeder”, is very rare and looks like a female all its life. Its first description dates from 2006.",
+   "key_sha256": "547a8d26e679793c58e84c0c9ffdb552ca42a50c9ec537241a04497dac729c96",
+   "note": "The grounds give \"a very rare […]'\" and \"first described in 2006\".",
+   "rests_on": [
+    "wp:Mating/p1/s3",
+    "wp:Mating/p6/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Africa are filled whole for the book’s wide words, and France whole though the book says only its north. Siberia is drawn as Russia in Asia, Holland as the Netherlands, Burma as Myanmar.",
+   "key_sha256": "d5eb3f30c1ab269a14459aa7aa441c8e8486f5b8a67080836ce58892ec0890c3",
+   "note": "The legend fills Europe for \"found over the rest of Europe\", Africa for \"extending down both sides of Africa\" and France for \"the north of France\". It maps Siberia to Russia (in Asia), Holland to the Netherlands and Burma to Myanmar, and the line states all of this openly.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range runs from Great Britain and Scandinavia across Europe and Asia, almost as far as the Pacific.",
+   "key_sha256": "607a9d9d44e706afb88491776ce76a4a17b7ef655f422a5fca2d4843b20e1898",
+   "note": "The ground says it 'breeds in Europe […]'; the line only reorders this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the northern winter it moves to the tropics, mostly to Africa. A minority winter on Europe’s Atlantic and Mediterranean coasts, or farther east, as far as New Guinea and, here and there, southern Australia.",
+   "key_sha256": "105f82c75aefcd40243055ab8549b576d35d7dbede0dd01e32cfce38bf2243f9",
+   "note": "The ground says 'spends the northern […]' and 'A minority winter […]'. Leaving out Burma and south China is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males usually fly less far and winter farther north than females. Nearly all the ruffs that winter in Britain are males, while most of those in Kenya are females.",
+   "key_sha256": "e161ce94c566e32bed1104a908aacd1132d7c81b5537be41b9b1b5f9857389a1",
+   "note": "The ground says 'Males typically make […]' and 'virtually all wintering […]'. 'Usually' and 'nearly all' keep the hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Least Concern too, last assessed worldwide in 2016. In 2021 the IUCN rated Europe’s ruffs as Near Threatened.",
+   "key_sha256": "da2356f219ea99ffed15f814c7fdecae2b1a20e4bfb2a9b0ebb5ab9041411026",
+   "note": "The grounds say 'last assessed in […]... least concern' and 'In 2021, the […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ruffs in the world, at least: 2,000,000 birds",
+   "key_sha256": "f816acc954edfedc068c932ae44259d925472fd8a78d798a8e934ee8f00fc55d",
+   "note": "The ground says 'a population of […]'. The figure, the unit and the 'at least' hedge all match; 'estimated' grammatically goes with the range.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of Europe its range is shrinking: land is drained, more fertiliser is used, mown or grazed breeding places are lost, and too many birds are hunted.",
+   "key_sha256": "ff1b04e89ec81e1259fc5f1dcb4f59ee854d1911fa32880d06cd73cc86970085",
+   "note": "The ground says 'the range in […]'. The line matches this.",
+   "rests_on": [
+    "wp:lead/p3/s4",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book already blames drainage for its lost haunts in England, and collectors for trying to wipe out the birds that came in spring to nest.",
+   "key_sha256": "036428763fd54101e9cf622e714770bee8ef5ba66e1e95b7b647dc6331f91825",
+   "note": "Saunders 1899 says 'drainage has greatly restricted their haunts, while collectors have done their best to extirpate the birds which arrive in spring and attempt to nest'. 'Lost haunts' is a fair plain rendering of 'greatly restricted', and the book and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some ruffs that breed in Siberia make a round trip of as much as 30,000 km every year, to winter grounds in West Africa and back.",
+   "key_sha256": "1c8e863f248d1661d6eaafc23f0f179264cd6fee9f3f08d941beb03bb91964b4",
+   "note": "The ground says 'Some Siberian breeders […]'. 'Some' and 'as much as' keep the hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England, ruffs were once trapped in great numbers for food. At the banquet for Archbishop Neville’s enthronement in 1465, 2,400 of them were served.",
+   "key_sha256": "211231a0c2f09c04b0458162587598ea0be3211176f969323916379dcd066bde",
+   "note": "The ground says 'formerly trapped for […]'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says captive birds used to be fattened on boiled wheat or bread-and-milk. It gives 6 ounces as the ordinary weight, and 10 ounces for a fatted bird.",
+   "key_sha256": "1bd4a578f09373d26c891f189114ccff0cf7c734f94d6e59f42e2e923a99f37e",
+   "note": "Saunders 1899, p. 600, says 'in confinement the birds used to be fattened on boiled wheat or bread-and-milk' and 'ordinary weight 6 ozs., but of a fatted bird 10 ozs.'. The book and year are right.",
+   "rests_on": [
+    "food1",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “ruff” was first written down in 1634. It comes from the ruff, an oversized collar in fashion from the middle of the 1500s to the middle of the 1600s, which the male’s neck feathers look like.",
+   "key_sha256": "f334ab703b6af4ac93a98354af6513303d76cf45769e4215f79fc58c0db8ef28",
+   "note": "The grounds say \"first recorded in […]\". They also say the male's neck feathers \"resemble the […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Taxonomy_and_nomenclature/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is called a reeve; an 1899 book uses the name too. Where it comes from is unknown.",
+   "key_sha256": "419a0b3210db8e4bc88fd69d949e5fdbc26749c68d09f617361660735ee04454",
+   "note": "The grounds say reeve \"is still used […]\" and \"is of unknown origin\". The 1899 book says \"Reeve—the latter being the name applied to the female\". Leaving out the guessed shire-reeve origin is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy_and_nomenclature/p3/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its scientific name, pugnax comes from the Latin for “combative” and points to the bird’s aggressive ways at its mating arenas. An 1899 book prints the name as Machétes púgnax.",
+   "key_sha256": "2e9423a53f8f2993f5069b13feca418f142b579f321a4f95c83c3148d258a60b",
+   "note": "The grounds give \"pugnax from the […]'\", said of the bird's \"aggressive behaviour ... at its mating arenas\". The 1899 book prints \"Machétes púgnax (Linnæus)\".",
+   "rests_on": [
+    "wp:Taxonomy_and_nomenclature/p2/s5",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "fa06215b86491422a6f4c0e52bd835214a6b9b5c101e765440de2d6dd36069ec",
+   "note": "Both \"insects\" and \"seeds\" stand in the 1899 book's sentence \"The food usually consists of insects ... seeds of aquatic plants\". The beetle picture is judged a stand-in for \"insects\", which is what \"stands for\" says.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “far north in Scandinavia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "eac3f06a9d9ae930a7ed7c061c2111485d4f780577cb6d394f85521fd3829351",
+   "note": "The book's words are \"It breeds far north in Scandinavia\". \"Far north in Scandinavia\" names a part of a region, not a single area of a fixed set, so it is rightly not drawn.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to Waigats Island”, and the map does not draw it: a limit (“up to”): the book says how far north in Russia it breeds, and no area of the map’s set has that name.",
+   "key_sha256": "89b6c9a2640749e4257144ff5c4383566d87432912344d3ffb72539537fa5476",
+   "note": "The book says \"in Russia up to Waigats Island\". This is a limit of the breeding range in Russia, and the island is no map area.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Cape Colony”, and the map does not draw it: a limit (“to”): the book says how far down Africa the winter range runs, and no area of the map’s set has that name.",
+   "key_sha256": "98ebc4bca377485883806e075cf20ef2508b32fa2b8a5703eeaf503f5ee110aa",
+   "note": "The book says the winter range extends \"down both sides of Africa to Cape Colony\". This is a limit of how far down Africa it runs, and Cape Colony is not an area name.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Turkestan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "927608240eefb63026c38431d68bd2991c0f751fed9c5a06005ec291aa45cca1",
+   "note": "The book says \"during the cold season it visits Turkestan\". Turkestan is a historical region and no single area of a modern set. The set itself is not among the grounds, so this rests on the line's own claim.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally Borneo, China and Japan”, and the map does not draw it: the book says the bird visits these only occasionally.",
+   "key_sha256": "5aaaeeddb1e2d38e90319a55769f10e4eef389b2cb3efc7a59a22b55394ec821",
+   "note": "The book says \"and occasionally Borneo, China and Japan\". The hedge \"occasionally\" is kept as the reason these are not drawn.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. Sweden, Finland and Norway are added as breeding lands, and Iceland is left plain, for sentences of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn.",
+   "key_sha256": "0dc12e0948e1875f41bef655c35a59270a8880843e8ac7dcd6af91a01ebd7b75",
+   "note": "The map's fills follow the 1899 book. Sweden, Finland and Norway as breeding lands rest on Wikipedia's \"largest numbers breed in ... Sweden ..., Finland ... and Norway\". Iceland is unfilled (\"Not here\") because Wikipedia says the bird only \"wandered to Iceland\". Great Britain has no fill of its own beyond \"Lives: Europe\", and New Guinea and Australia are absent from the map's list.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3",
+    "nest2",
+    "range4",
+    "nest3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “On migration it is found over the rest of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "800095b5b73e01f9e871b75bf89dc73d85b70cc47222dde096929e1dad209183",
+   "note": "'On migration it is found over the rest of Europe' names Europe and says the bird is found there. 'The rest' sets apart only the breeding lands, where the book also has the bird, so 'Lives' holds for the whole area.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds far north in Scandinavia, and in Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1f3d742edea5bf008263ed7a3c53accd8649d669117cff7d59544f72de75c63a",
+   "note": "'It breeds ... in Russia up to Waigats Island' says it breeds in Russia. Waigats lies at the European limit; 'up to' is a limit only of how far it goes, and Russia itself is named as a breeding land.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Siberia the Ruff nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "030405086998fb191f0f7a9a7f6b7b979f2070b32dfa5a8c2144c1669578bc56",
+   "note": "'In Siberia the Ruff nests up to lat. 75° N.' uses Siberia, an older name for Asian Russia, and says the bird nests there. The book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8cabbd5079b1b5d2a06336d2402f4e0bef125403e6a961472254f4464a025508",
+   "note": "'it nests in Poland' names the area and says the bird nests there.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bb3cea2ca55dbae3ee763031feeb6af36ee175cee20223f323e1c2a124ba8e89",
+   "note": "'it nests in ... Germany' names the area and says the bird nests there.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2ad62ef36f79d74546b5d5de024e4a916032dc8e027209f13ad050c238b0fa24",
+   "note": "'it nests in ... Holland', the older, shorter name for the Netherlands; the book says the bird nests there.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "85a6bdda62a4965deeeaff8ed4d86121122e694802da4e8502d9ccac18e610d1",
+   "note": "'it nests in ... Belgium' names the area and says the bird nests there.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests in Poland, Germany, Holland, Belgium, and the north of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "92550d3a51f3630914597b61f531c95e743e04af9076c15b098e783cf291726d",
+   "note": "'it nests in ... the north of France' covers only part of France, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “its winter-range commencing on the southern side of the Mediterranean, touching the Canaries and Madeira, and extending down both sides of Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f86ab3f3ba7c518dc18c04382afb7091079895bc81cf8458ea25c7c742954942",
+   "note": "'its winter-range ... extending down both sides of Africa to Cape Colony' names Africa as part of the winter range. It also names the Canaries and Madeira; the book means only the coasts, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “during the cold season it visits Turkestan, India, Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f17345a83be9bdb88f00a488e5b408669aa446c7b907ddf16faec5eb2e6dcd24",
+   "note": "'during the cold season it visits Turkestan, India, Burma' names India as a place the bird spends the winter.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “during the cold season it visits Turkestan, India, Burma”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e9fbfb14517d506af3ec0f2d07f576d84b03f4685958a6ef1bb019218789eae",
+   "note": "\"during the cold season it visits ... Burma\": Burma is an older name for Myanmar, and visiting in the cold season fits \"Winters\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sweden”, “Finland” and “Norway” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Sweden (61,000 pairs), Finland (39,000 pairs) and Norway”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "86d3ea51b87b0205d3e21898a6470351602a857865554ec9ebec830f1affb2c8",
+   "note": "\"The largest numbers […])\" says the bird breeds in all three lands, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Iceland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Iceland”.",
+   "key_sha256": "13c3e696035c6c89b0cd7587fde16b7f0255017d49f93fa5f38e0b1bc2ecf019",
+   "note": "\"has wandered to Iceland\" names Iceland only for stray birds. It does not say the bird is missing there, so it does not carry a \"Not here\" listing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "90043b95f24ce34f1504834c567dab0206056a000a2f48a1a30d1195dba72837",
+   "note": "The sentence states only \"least concern\" on […], which is the same as Wikidata's status, and it gives no year.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c9c3039fca86f60f8099686e90373f2c23e90a47fb469d0d83c35057bf438717",
+   "note": "The sentence speaks only of a listing under AEWA, which is not a Red List status.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cd141627141a633b82b84099cef786ff75c7e30c3b13d26367b8baf34b9c4f04",
+   "note": "AEWA \"category 2c\" is an agreement's category, not a Red List status, and the sentence gives no Red List status or year.",
+   "rests_on": [
+    "wp:Conservation_status/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ruff",
+   "key_sha256": "17aaf67f8b41d623f13d3c7581aaf058778de7ca9eebaef7853c9ff542a4a203",
+   "note": "The lines under the title speak of the male's ruff (the collar that \"inspired this […]\"), its colours and the display at the lek. \"The ruff\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "spring1",
+    "wp:Mating/p1/s1",
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s3",
+    "hill1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "spring1",
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male, length",
+   "key_sha256": "e35e52666ac6fb0e2d4061d8fb350db522f4e463b23305c44a4981bf731c3b2d",
+   "note": "\"Males are 29 […]\": the figure is the male's length.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male, weight",
+   "key_sha256": "d05e87dee78414db9ca69594657a32da2907366cc9d3ba92bc091e5d32d3218d",
+   "note": "\"[Males] weigh from 130 […]\": the figure is the male's weight.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a819588b778d8d9bbe0a5885ad1e4c0f857e0f86f8d57b182cbbe32814b0f4e7",
+   "note": "What stands under the title is lengths, weights and plumage (\"grey-brown upperparts […]\"), so \"Size and look\" claims no more than those grounds.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p2/s1",
+    "wp:lead/p2/s3",
+    "wp:Description/p3/s4",
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\", and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three kinds of male",
+   "key_sha256": "aae531f4950783523c7bee5cb75e30ee6de2c21fb44ebdd996268b9e6cd40af8",
+   "note": "\"There are three […]\" and \"A third type […]\" carry the title \"Three kinds of male\", and the three parts under it are territorial, satellite and faeder males.",
+   "rests_on": [
+    "wp:Mating/p2/s1",
+    "wp:Mating/p4/s1",
+    "wp:Mating/p6/s2",
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s2",
+    "wp:Mating/p4/s1",
+    "wp:Mating/p4/s2",
+    "wp:Mating/p1/s3",
+    "wp:Mating/p6/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Africa are filled whole for the book’s wide words, and France whole though the book says only its north. Siberia is drawn as Russia in Asia, Holland as the Netherlands, Burma as Myanmar.",
+   "key_sha256": "9d883f78fc74f853a2c0073fbef5e96be419225a051fe0953442c11f180b7522",
+   "note": "The legend fills Europe for \"found over the rest of Europe\" and Africa for \"extending down both sides of Africa\", and France whole for \"the north of France\". It maps \"In Siberia\" to Russia (in Asia), Holland to Netherlands and Burma to Myanmar, as the line says.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the winter grounds ruffs crowd into huge, dense groups. A single flock in Senegal was a million strong.",
+   "key_sha256": "2a77fd36912822b77fc455288c2bcb4256cca32177c435469a55ab9f361d0cbc",
+   "note": "The grounds say \"Huge dense groups […]\". \"A million strong\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. Sweden, Finland and Norway are added as breeding lands for a sentence of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn.",
+   "key_sha256": "6ddf3493f31a6e239120b7428d1e99a54e1eff195b24204848e7f3ab2161bf05",
+   "note": "The fills come from Saunders 1899 except Sweden, Finland and Norway, which are added from Wikipedia's \"Sweden (61,000 pairs […]\". The map lists no Great Britain and draws no New Guinea or Australia, so the note matches it.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3",
+    "nest2",
+    "range4",
+    "nest3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Europe and Africa are filled whole for the book’s wide words, and France whole though the book says only its north. Siberia is drawn as Russia in Asia, Holland as the Netherlands, Burma as Myanmar.",
+   "key_sha256": "ef2526d8c517e1e4300c711e07cd5c5429bdb9fb0c81f756f70a28bddd95c285",
+   "note": "The map's own words list Lives: Europe and Winters: Africa as whole areas, for 'found over the rest of Europe' and 'down both sides of Africa'. They list Breeds: France for 'the north of France'. Siberia, Holland and Burma are drawn as Russia (in Asia), Netherlands and Myanmar, as the line says.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899. Sweden, Finland and Norway (its main part alone) are added as breeding lands for a sentence of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn. France and the Netherlands are filled as whole countries, so their lands overseas are coloured as breeding lands too, though the book names only the north of France and Holland.",
+   "key_sha256": "d4600bf36eadfb1bb595fb6939a33506ccea8aac8e1303533fad9193d8d96f40",
+   "note": "The 1899 book, the Sweden/Finland/Norway addition, the unfilled Great Britain and the not-drawn New Guinea and Australia all match the grounds. But nothing in the grounds shows that the 'France' and 'Netherlands' areas include their lands overseas, so 'their lands overseas are coloured as breeding lands too' is not carried, though the contrast with 'Norway (main part)' hints at it.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3",
+    "nest2",
+    "range4",
+    "nest3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Sweden”, “Finland” and “Norway (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Sweden (61,000 pairs), Finland (39,000 pairs) and Norway”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "06376904290ef56e675c28cc56648182becc1ebcdb7f143918a94db5cd089495",
+   "note": "'The largest numbers […])' states breeding in all three lands without hedge. Filling only Norway's main part claims no more than this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pugnax",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. Sweden, Finland and Norway (its main part alone) are added as breeding lands for a sentence of Wikipedia’s. Great Britain, named in the first line below, has no fill of its own; New Guinea and Australia, named in the second, are not drawn. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only the north of France and Holland.",
+   "key_sha256": "367746bf20fe29194e1967b58c64149915137bbf8fe1cbb9f4421ee2335cc546",
+   "note": "The grounds carry each part of the note. The map's fills rest on Saunders' 1899 book. Sweden, Finland and Norway (main part) are added from the Wikipedia sentence 'The largest numbers […]..., Sweden..., Finland... and Norway'. Great Britain, New Guinea and Australia stand in the lines but not in the map's list, and the book's words are 'Holland' and 'the north of France' while the map fills Netherlands and France whole.",
+   "rests_on": [
+    "range4",
+    "nest2",
+    "nest3",
+    "nest2",
+    "range4",
+    "nest3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1119 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its name, this gull’s head is not black. In summer a grown bird’s head is chocolate brown, though from a distance it does look black.",
+   "key_sha256": "6c9620afb60c65024a33e5d41f0c4603ab069b92d82ab53822849a9dac2cbe09",
+   "note": "Grounds: 'chocolate-brown head […])' in 'The summer adult'. The line matches this.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it might more fitly be called the Brown-headed Gull, for the hood is certainly not black.",
+   "key_sha256": "0fbcd877bbd17b92fa45ae6fd43c7e29a27ec467628eb837197b345b0e5da42d",
+   "note": "Saunders 1899 says 'might be more appropriately called the Brown-headed Gull, for the hood is certainly not black'. The kind of source and the year are right.",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the hood is gone. All that is left is a pair of dark spots, above and to the back of the eye.",
+   "key_sha256": "f2d81c86a570e23b81ddff8603c327fd9c92d47bb3e4b88649be6f3bf15705c2",
+   "note": "Grounds: 'The hood is […].' The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Summer plumage is worn from March to July. An 1899 book says the brown hood goes at the autumn moult and is sometimes back as early as December.",
+   "key_sha256": "712dabd4119748ecb60c0b8352544b70ead429231713ba100ac4668e68c7e73c",
+   "note": "'Summer plumage occurs […]' is the main span; leaving out the rare extensions is an omission, not a fault. Saunders 1899 says 'At the autumn moult the brown hood disappears, but is sometimes reassumed as early as December', and the line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "moult"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A one-year-old, in its first summer, grows only part of a brown hood. How much differs greatly from bird to bird: some heads show hardly any brown, others a hood as complete as a grown bird’s.",
+   "key_sha256": "539eb96d7e18a7375ecd02aea07751e8f563d3f9476121f710006af154ebfe9a",
+   "note": "Grounds: 'partial brown hood […]'. The line keeps this, hedges included.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length: 34–39 cm",
+   "key_sha256": "0198c52e196dd179c423c2a9eb599b7f2434817519b8e4f4ef2d66f90eab9b3d",
+   "note": "Grounds: 'This gull is […] ... long'. The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan: 100–110 cm",
+   "key_sha256": "7d71f0db0c6dd867101380802a141ac2933d204ee342dbf4d1ce3337f0685785",
+   "note": "Grounds: 'a 100–110 cm ... wingspan'. It is the wingspan, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males: 186–400 g",
+   "key_sha256": "6e8e0d9c269716b0fb4e12d667e919a4044df014bae3d3fb3c38f9f882131f65",
+   "note": "Grounds: 'males (186–400 g)'. The figure is given for males only, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females: 166–350 g",
+   "key_sha256": "0b5914716381f92811421469171a47c5a82438cef25d4a412c8a821245593865",
+   "note": "Grounds: 'females (166–350 g)'. The figure is given for females only, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Hood aside, a grown bird in summer is white on the neck, underparts and tail, and pale grey on the back and wings. Its primary wing feathers are tipped with black; bill and legs are red. Male and female have the same plumage; an 1899 book adds a pink tinge to the white under-parts of the male in spring.",
+   "key_sha256": "b5d39ee52ef86b5041c2d1734b4a8741bf9b64b35217bcad1913afd5e0326f1c",
+   "note": "The plumage details and 'no difference in […]' are carried. But 'adds a pink tinge to the white under-parts of the male', set beside 'same plumage', reads as a sex difference. Saunders only describes 'The adult male in spring ... under-parts, the latter with a pink tinge' and does not say the female lacks it.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s9",
+    "male"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book of British birds says it is generally spread, all through the year, along the flat parts of “our shores”. In spring it resorts to marshy places near the sea-coast and, even more, to inland meres.",
+   "key_sha256": "a58297139ae3b5c0886ede7dbde568363d59d633b9d0003504703a77b1738e06",
+   "note": "The book says \"generally distributed throughout the year on the flat portions of our shores, resorting in spring to marshy situations near the sea-coast and even more to inland meres\". An 1899 Manual of British Birds matches \"An 1899 book of British birds\".",
+   "rests_on": [
+    "name"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that of late years the gulls had visited the London waters in numbers, for the food supplied in winter.",
+   "key_sha256": "ad974117624ecbc6fd208e0a6831cf959eadf4d592ff55ddf0bf347441193979",
+   "note": "The book says \"Of late years they have visited the London waters in numbers, for the food supplied in winter\", and the line keeps every part of this.",
+   "rests_on": [
+    "london"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is no bird of the open sea: out at sea, far from a coast, it is rarely seen.",
+   "key_sha256": "d5fdc39a30eb6c7e46d518c1a89912dc7feb3d533aad358b431c2b87efa21a76",
+   "note": "The ground says \"not a pelagic […]\". The line keeps the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bold feeder that takes what it can find. In towns it eats scraps, carrion, worms, seeds, fish and insects; on ploughed fields it eats invertebrates with equal ease.",
+   "key_sha256": "1ab690f2a7df959e465429f784d14067a1ad6110dedf3f3403d34650027d5110",
+   "note": "The grounds say \"bold and opportunistic feeder\" and \"insects, fish, seeds […]\". \"Takes what it can find\" is a plain rendering of \"opportunistic\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls this gull a great benefactor to the farmer: it devours large numbers of grubs and worms, and catches cockchafers and moths on the wing. In winter, the book adds, it eats bread freely; it is almost omnivorous.",
+   "key_sha256": "7b5e2a4623c9026795f09f109629df3626b7207f362a36022de6833c736d2239",
+   "note": "The book says \"great benefactor, devouring large numbers of grubs and worms, and capturing cockchafers and moths on the wing; while it eats bread freely in winter, and is, in fact, almost omnivorous\". The line keeps the hedge \"almost\".",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3 eggs",
+   "key_sha256": "afe96a49d8bf45404f46b8ec2c6cf10aed1eaa32ef50f00bfe618ce68b82a287",
+   "note": "The sentence says \"usually lay three […]\". The figure keeps both the number 3 and the hedge \"usually\".",
+   "rests_on": [
+    "wp:Conspecific_brood_parasitism/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on the ground, in colonies: on islands in lakes, in marshes or in large reed beds. A colony may hold a few pairs, even a single pair, or as many as several thousand; exceptionally over 10,000.",
+   "key_sha256": "c062a845b669b17c82eef9918bdc80bdd71fd0845394129e0959c7cb9d0c2587",
+   "note": "The ground says \"breeds in colonies […]\". The line matches this, hedges included.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is built of sedge, flags and the like, and placed on a clump of rushes, a grass-tussock, a mass of bog-bean or the bare ground.",
+   "key_sha256": "7a5f3c8bde5f8c5aa19a2372212e4be8fa035c2ba453e9c4a00a753447c2cda3",
+   "note": "The book says \"nests, built of sedge, flags &c., are placed on clumps of rushes, grass-tussocks, masses of bog-bean, or on the bare ground\". The line turns these plurals into singulars without adding anything.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in ordinary seasons laying begins soon after mid-April. The eggs vary in ground-colour from olive-brown to pale green, or even blue and pinkish-buff, and are blotched with black and dark brown.",
+   "key_sha256": "b7f65571491471915c78c69a488399a242f87a499a9a527dea9b5126cf059e6a",
+   "note": "The book says \"In ordinary seasons laying begins soon after mid-April\" and \"vary from olive-brown to pale green, or even blue and pinkish-buff in ground-colour, blotched with black and dark brown\". The line leaves out the clutch size, which is allowed.",
+   "rests_on": [
+    "laying",
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a noisy bird, most of all in its colonies. Its familiar call is written “kree-ar”.",
+   "key_sha256": "e07c6f24409c34ff9928fdb68ceaf99a3a69223eea64f9ad24f4b86e6df0cb51",
+   "note": "The ground says \"noisy species, especially […]\". \"Most of all in its colonies\" is a fair rendering of \"especially\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is highly sociable, like most gulls: the birds feed in company and roost in company in the evening.",
+   "key_sha256": "19643af5c262830ac576b7a8f03a41edfd2c302d4937f44be9223b0aa45cdacd",
+   "note": "The source says \"Like most gulls […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It commonly alights on trees and bushes. An 1899 book says observant naturalists had known this for the last half-century or longer.",
+   "key_sha256": "ef20467cb83fc0a034f7d22cd737cf5418a9e885492f5968efd49ba1fbe04afd",
+   "note": "The line matches \"commonly alights on trees and bushes has been known to observant naturalists for the last half-century or longer\". The 1899 book is named correctly.",
+   "rests_on": [
+    "trees"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Parents feed their young by bringing food back up onto the ground, not by giving it to the chicks one by one. Chicks that are siblings begin to beg in time with one another.",
+   "key_sha256": "86896f39298affdd09edd174b2d1158694b6e41b16f25a76091366a60c4127e3",
+   "note": "The source says \"regurgitating onto the […]\" and that sibling chicks begin \"synchronising their […]\". The line leaves out the reason given, which is allowed.",
+   "rests_on": [
+    "wp:Begging_coordination_between_siblings/p1/s1",
+    "wp:Begging_coordination_between_siblings/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book speaks of the south of Norway and Sweden, of Northern India and of the temperate portions of Siberia. Siberia is drawn as Russia in Asia, Asia Minor as Turkey. Not drawn: the Nile, the Red Sea, and the ends that the book gives the winter range and the range in Siberia (see “About this map”).",
+   "key_sha256": "467988759344fa7387199e3a9f18969e3e3c4a3452364cd5bbd453d584e42bce",
+   "note": "The map fills Norway, Sweden, India and Russia (in Asia) whole, although the book speaks only of \"the south of Norway and Sweden\", \"Northern India\" and \"the temperate portions of Siberia\". The things listed as not drawn match the map's own list: the Nile to Nubia, the Red Sea, Palestine to the Persian Gulf, the Bay of Bengal and Kamchatka.",
+   "rests_on": [
+    "nests",
+    "europe",
+    "winter",
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds across northern Asia and much of Europe. Ireland and Iceland are the western end of that range; eastern China and Japan are the eastern end.",
+   "key_sha256": "99590e6b380ee0575e07b9111a6c954f0d7fb7c16670928a76b1cf22b8ae1a72",
+   "note": "The source says \"over much of […]\", so \"much of\" may cover northern Asia too. The line says \"across northern Asia\" without it, which can be read as all of northern Asia. The western and eastern ends match \"from Iceland and […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of regions that freeze hard in winter migrate away to the south and west. They get to southern Asia and northern Africa, and small numbers as far south as the Equator. Many others stay in the milder parts of north-western Europe.",
+   "key_sha256": "b06bd50aefb25e4a8a008eb0a19794c12abd524661f5da33757d29fe115d113c",
+   "note": "The line matches \"migrate south and […])\" and \"many also remain […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The range is slowly growing westwards: the bird first settled in Iceland in 1911, reached Greenland in 1969, and in 1977 Newfoundland, a part of Canada. Small numbers spend the winter in the north-east of North America, often among flocks of the look-alike Bonaparte’s gull; Virginia is as far south as they go.",
+   "key_sha256": "70cac48ced367f7d7f3632934aaf1548e81000bf6a5cd5b5619829a598490786",
+   "note": "The line matches \"slowly expanding westwards […]\". It also matches \"Small numbers occur […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world holds 2 to 3 million pairs of this abundant gull, and Europe has the most. The largest concentrations are Great Britain’s, of up to 300,000 pairs, and Poland’s, of 250,000.",
+   "key_sha256": "a1007a272d1b531620de056719a825fd05e15f398ee98af22003b3bf2f901fc0",
+   "note": "The line matches \"global population of […]\", and keeps the hedge \"up to\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: drainage, cultivation, commerce and other causes had destroyed many “gulleries”, yet the birds had simply moved to other places and were probably as numerous as ever.",
+   "key_sha256": "b0e0af0e5cee174fff08cadf5c8b78eb8210e21fde4cc956e17e83bc1f39a9fd",
+   "note": "The line matches \"Drainage, cultivation, commerce ... and other causes, have led to the destruction of many 'gulleries,' though the birds have simply betaken themselves to other situations, and are probably as numerous as ever\". It keeps \"probably\" and names the 1899 book correctly.",
+   "rests_on": [
+    "gulleries"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was among the birds hit hardest by the bird flu outbreak of 2023. By early May more than 4,000 had been killed in Great Britain.",
+   "key_sha256": "c39803164938c1a9da31846dfd811b972e6f2851c78c2a607cc5dcce9d1323e3",
+   "note": "The line matches \"among the birds […]\".",
+   "rests_on": [
+    "wp:Disease/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the chicks hatch, the parents remove the eggshells from the nest. Father and mother both do it, and it normally takes a few seconds.",
+   "key_sha256": "c5f4f590b48f814d52278fe4f7f576f07810b557d0b07ce1e2a986307ac4cef2",
+   "note": "The grounds say \"removing eggshells from […]\" and \"done by both […]\". The line keeps the hedge \"normally\" and only leaves out \"three times a year\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s2",
+    "wp:Eggshell_removal/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It works as camouflage, so that predators do not see the nest: the farther off the shells lie, the lower the risk from predators.",
+   "key_sha256": "99a9ac17af32edba9d8236b4341546a2cd0cba50c35a919d154bf03140493a2b",
+   "note": "The grounds say \"acts as a […]\" and \"The further away […].\"",
+   "rests_on": [
+    "wp:Eggshell_removal/p1/s2",
+    "wp:Eggshell_removal/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tokyo, in Japan, counts it as the city’s official bird, and the Yurikamome, an automated transit line at Tokyo Bay, takes its name from the gull.",
+   "key_sha256": "b8ae07bbcd05347e7ca768d3d05c49a5f5ca7f98e911060d39dadf88e2957689",
+   "note": "The grounds say \"official bird of […]\". Writing \"at Tokyo Bay\" for \"in Tokyo Bay\" is a plain rewording.",
+   "rests_on": [
+    "wp:In_popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs have been food for people: an 1899 book says they were systematically collected for eating in many places, until some time in May.",
+   "key_sha256": "5f9425bfb286d62e691340648e3a25bfa7edfbfa38806be83520571b40a1f50a",
+   "note": "Saunders 1899 (p. 666) says \"the eggs being systematically collected for eating in many places until some time in May\". The line names the source and year correctly.",
+   "rests_on": [
+    "laying"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom the government regulates the collecting heavily. Only people with a licence, a small number of them, may take eggs: at six sites, and only from 1 April to 15 May of each year, and no more than one egg from a nest.",
+   "key_sha256": "3ac25d1272c7f699618cd1f482d292f488de20a93aee46d7cbf96be1b17f48e3",
+   "note": "The grounds say \"heavily regulated by […]\" and \"only be taken […]\".",
+   "rests_on": [
+    "wp:Uses/p1/s2",
+    "wp:Uses/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, ridibundus, the species word of its scientific name, means “laughing”. An 1899 book says that from its hoarse cackle it is often called the Laughing Gull, and also the “Peewit” or “Peewit-Gull”.",
+   "key_sha256": "b914bbbde1ccbd812a84b8642ad4243b793ae248d8f2f329087910b25ceeffb2",
+   "note": "The grounds say \"ridibundus is Latin […]'\". Saunders 1899 says \"From its hoarse cackle it is often called the Laughing Gull; also the 'Peewit' or 'Peewit-Gull'\", and the line keeps \"often\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "laugh"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1766. He put it in Larus, the genus that held his other gulls, and named it Larus ridibundus. An 1899 book has it under that name.",
+   "key_sha256": "21cb7d5432f92baea34f1c8ee11659ab48958572e7194a95d5434ee6b726857a",
+   "note": "The grounds say \"formally described in […] ... Carl Linnaeus\" and \"placed it with […]\". Saunders 1899 heads it \"Larus ridibúndus, Linnæus\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now its genus is Chroicocephalus, which it shares with nine other species. The name is put together from Ancient Greek words that mean “to colour” and “head”.",
+   "key_sha256": "9394ca6c542a673804dabdb0c33965772a512bac66eb0f0ff64937b2d2b1537b",
+   "note": "The grounds say \"now placed with […]\" and that the name is \"from the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length in the book of 1899 is slightly more than the longest that Wikipedia gives.",
+   "key_sha256": "de7477e9c8bdfe3e5bd5c5addcc6f0556c0de430d8bdeb3d0df1c73247284173",
+   "note": "The book gives \"Length 16 in.\", which is 40.6 cm. Wikipedia's longest is 39 cm in \"34–39 cm\", so the book's figure is slightly more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average males are the heavier, but the two overlap a good deal.",
+   "key_sha256": "c466977f0bc978191592781b0968e3b93ec9f57d29aabfd806f9ca2b4f264046",
+   "note": "The grounds say \"males (186–400 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A beetle stands for “insects”, a maggot for “grubs”. “Insects” and “seeds” are Wikipedia’s words; “grubs” is the word of a book of 1899.",
+   "key_sha256": "a20a49e630ebf7840fc3ed094a5772811c0e9688497abea40649e32beb6e044b",
+   "note": "“Insects” and “seeds” are in the Wikipedia sentence, and “grubs” is in Saunders 1899, so those claims hold. But the picture under “grubs” is “unread”: only its file name (lorc/maggot) supports “a maggot”.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "food"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf”, and the map does not draw it: a river with the point the bird goes up to, a sea, and the two ends of a stretch that the book gives with “from … to”.",
+   "key_sha256": "731c368d647da4bbad20b4a0624d38807a22a17cf37389435f697253555b0c62",
+   "note": "The book's words are “ascends the Nile to Nubia, visits the Red Sea, and ranges from Palestine to the Persian Gulf”. That is a river with its upper point, a sea, and the two ends of a “from … to” stretch, as the line says.",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the coast as far as the Bay of Bengal”, and the map does not draw it: a limit (“as far as”), and the limit is a bay of the sea.",
+   "key_sha256": "11c26cdeedaffb7fb1c9d3ee21a98f8580b55a652803fd2151d55f8abaea3ae9",
+   "note": "The book's words are “along the coast as far as the Bay of Bengal”. That is a limit, and the Bay of Bengal is a bay of the sea.",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as Kamchatka”, and the map does not draw it: a limit (“as far as”): the far end of the bird’s summer range in Siberia.",
+   "key_sha256": "5b22b2c4613a23df9ffabb2f6e2cea9ba8cc8b09a291843ffd3ce39800b97d85",
+   "note": "The book says the bird “inhabits the temperate portions of Siberia as far as Kamchatka in summer”. So Kamchatka is the limit of the summer range in Siberia.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 alone. “Breeds” stands only where that book says “nests”; by the first line below the bird breeds from Ireland and Iceland to China and Japan. Iceland is filled with the book’s Europe, though the third line has the bird settling there only in 1911. Greenland, Newfoundland, northern Africa and the north-east of North America, named in the lines below, are not drawn.",
+   "key_sha256": "b0c11ec8c024e7ab2670469636d756c5ee060f8f474a3a700b1f4eb5a7ef29eb",
+   "note": "The Breeds areas match the book's nest wording: Norway, Sweden and Russia (in Europe) from “nests … sparingly … extends to Archangel”, and Turkey from “nests in Asia Minor”. The first Wikipedia line gives “from Iceland and […]”, the third gives “Iceland first colonised […]”, and Greenland, Newfoundland, northern Africa and northeast North America are not on the map.",
+   "rests_on": [
+    "nests",
+    "europe",
+    "europe",
+    "winter",
+    "siberia",
+    "siberia",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland they are even more plentiful”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d138473166e0a29e061976ef10d0fec16213f8ba24e6856d8e13af860de1bb27",
+   "note": "The book says “In Scotland they are even more plentiful”, with colonies “from the Borders to the Shetlands”, so the bird is found in Scotland. The St. Kilda straggler is only a part of the area.",
+   "rests_on": [
+    "scotland"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland this species is very abundant and widely distributed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0fddbfd7743586d8497cf08a40d9428fe7f804d42622dafe3c4872dc858c5b30",
+   "note": "The book says “In Ireland this species is very abundant and widely distributed”, which carries Lives for Ireland.",
+   "rests_on": [
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “abundant and widely distributed over the rest of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eab8db9ac3351adcf8b1af4f86dcb3a9cef5405850d177cfa82827412ca959c6",
+   "note": "The book says “Southward it is abundant and widely distributed over the rest of Europe”. That covers southern Europe after Scandinavia and Russia, but the area as given also holds Iceland, which neither these words nor the rest of the book's text here covers.",
+   "rests_on": [
+    "europe"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the temperate portions of Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "55c4e4da3b45f66f328c47c779844113db3f6d8c7e132db53dd208a1fedaec79",
+   "note": "The book says the bird “inhabits the temperate portions of Siberia … in summer”. Siberia is an older name for Russia in Asia, and the book means only its temperate part, which the rule allows.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel”. The legend’s word rests on: “The Black-headed Gull nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bf5ce35fd1b4cb8766fb0b2f6efb73cd5348ebdc673c5763dee474ec3bc99b43",
+   "note": "The book says “The Black-headed Gull nests … sparingly in the south of Norway”, which carries Breeds. It means only southern Norway, which the rule allows.",
+   "rests_on": [
+    "nests"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel”. The legend’s word rests on: “The Black-headed Gull nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e9ac31cc949d788f57e6b947f6aff2ac73ace1f01c797de23e829152f88acbd0",
+   "note": "The book says the gull \"nests ... sparingly in the south of Norway and Sweden\". That is breeding in Sweden; the book means only the south, which the rule allows.",
+   "rests_on": [
+    "nests"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel”. The legend’s word rests on: “The Black-headed Gull nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3218a3ef27018f17f6ce4005c38d971d595d7f3ed90e876f6d2b886799749c76",
+   "note": "The book says the gull nests and \"in Russia it extends to Archangel\". Russia is named as a nesting land and Archangel only marks how far north it goes. The book may mean only part of European Russia, which the rule allows.",
+   "rests_on": [
+    "nests"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it also nests in Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7f02805924182ed971ac935c4456eb637fe648331b0f505552e1450390ee325",
+   "note": "The book says \"it also nests in Asia Minor\". Asia Minor is an older name for Anatolia, which is part of Turkey, so this is breeding in only part of the area, which the rule allows.",
+   "rests_on": [
+    "europe"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Northern India”. The legend’s word rests on: “In winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e10459a084cfc1ea912183aa4f183ed12bc775469ade71b5427f2152f0613b71",
+   "note": "The book says \"In winter it ... ranges from Palestine to the Persian Gulf, Northern India\". Northern India is named as a place it winters, not just as a limit; the book means only the north, which the rule allows.",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting Japan, China, and the Philippines during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "62158e898eb71b298d9ad31f85d17277e18c75d9440e520a02b30873b1120154",
+   "note": "The book says \"visiting Japan, China, and the Philippines during the cold season\". Japan is named as a place it spends the winter.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting Japan, China, and the Philippines during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f05e2259f8221c4adb789d86c07ff47456d12c359fe8e939eb448c40ed051871",
+   "note": "The book says \"visiting Japan, China, and the Philippines during the cold season\". China is named as a place it spends the winter.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “visiting Japan, China, and the Philippines during the cold season”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c46143d1d846b8915a6c75c22363fce970fe71ccda733b9dfded6ee031fed481",
+   "note": "The book says \"visiting Japan, China, and the Philippines during the cold season\". The Philippines are named as a place it spends the winter.",
+   "rests_on": [
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black head that is brown",
+   "key_sha256": "12b89d3913230628f1075276184fab02f5cd1e362c0f009568913557d4be3702",
+   "note": "The grounds say the adult has \"a […])\", and the 1899 book says \"the hood is certainly not black\". The title claims nothing more than this.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s1",
+    "name",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "moult",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in Wikipedia",
+   "key_sha256": "03ca9678a1550c007df424be2955b64f84836178b1e16ae416e54cee58f09564",
+   "note": "Wikipedia says \"This gull is […] ... long\", and the row shows 34–39 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in a book of 1899",
+   "key_sha256": "264780c3c21c8f0306b54d7fe53fc3cb266e5b07a556fd33bb94c0a9ea44af45",
+   "note": "The 1899 book says \"Length 16 in.\", and 16 in is 40.6 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan, in Wikipedia",
+   "key_sha256": "80cfcf47896df3798ab1c0a2ef0c02f90260073df1f106a5258d3168615a8554",
+   "note": "The Wikipedia sentence gives \"a 100–110 cm … wingspan\", which is the figure the row names.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "99025eeb69729881c37bf89f8a1e206bbee4b0ca751afdf860819572c7ea4d39",
+   "note": "What stands under the title is length, wingspan and weights (\"34–39 cm … long\", \"100–110 cm … wingspan\", \"males (186–400 g) … females (166–350 g)\"), Saunders's \"Length 16 in.\" and the plumage sentences, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s9",
+    "male"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a book of 1899:",
+   "key_sha256": "ae120e82ad8ac8f1866c5e8e810f5d26a13c31154c2994b1374c4a8d9263dc73",
+   "note": "The quotation \"normally 3 in number, though 4 are sometimes found\" is from Saunders, An Illustrated Manual of British Birds, 1899, a book of 1899.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time on the eggs, in a book of 1899",
+   "key_sha256": "d4513898713c7b502bd19cd49b90a6a83f2988924f7c698a5871e44521c56b30",
+   "note": "\"Incubation lasts fully three weeks\" is from the 1899 book, and incubation is time on the eggs.",
+   "rests_on": [
+    "incub"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b857a6ec77eba336fd3a7e1a93e0d41d670b275c027a41f6622a492c25feaaae",
+   "note": "Under the title stand the call (\"noisy species … 'kree-ar' call\"), gregariousness in winter, alighting on trees, and the feeding and begging of young, all behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Description/p3/s2",
+    "trees",
+    "wp:Begging_coordination_between_siblings/p1/s1",
+    "wp:Begging_coordination_between_siblings/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and numbers",
+   "key_sha256": "21824d32182e3fb9dcadf0751c355830bf8ecea8fa13d04bd7b2a832a111b3e8",
+   "note": "Under the title stand the IUCN status \"least concern\", the population \"2–3 million pairs\", the loss of \"gulleries\" from the 1899 book, and the 2023 avian influenza deaths, all conservation or numbers.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution/p1/s2",
+    "gulleries",
+    "wp:Disease/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Hood aside, a grown bird in summer is white on the neck, underparts and tail, and pale grey on the back and wings. Its primary wing feathers are tipped with black; bill and legs are red. An 1899 book, describing the grown male in spring, gives the white under-parts a pink tinge. By Wikipedia, male and female have the same plumage.",
+   "key_sha256": "83280c02a24e2eac860ef077da9cf9cca9369a80b3839611b0cd0bf6c58e1225",
+   "note": "Matches \"white neck, underparts […]\". The book's \"adult male in spring … white tail and under-parts, the latter with a pink tinge\" and \"no difference in […]\" are also rendered faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "male",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book speaks of the south of Norway and Sweden, of Northern India and of the temperate portions of Siberia. Siberia is drawn as Russia in Asia, Asia Minor as Turkey. The Færoes, where the book knows one nesting place, are not filled; “About this map” lists more that the book names and the map leaves out, the “rest of Europe” among it.",
+   "key_sha256": "b47967d4100b20017f599739452e1fa76d9faf3222d030bfef018c9a0ed0aa73",
+   "note": "The book names \"south of Norway and Sweden\", \"Northern India\" and \"temperate portions of Siberia\", and those areas are filled whole. Siberia is drawn as Russia (in Asia) and Asia Minor as Turkey; the Færoes are not in the fills, and \"rest of Europe\" stands under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "nests",
+    "europe",
+    "winter",
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds over much of northern Asia and much of Europe. Ireland and Iceland are the western end of that range; eastern China and Japan are the eastern end.",
+   "key_sha256": "8cb8fd461e098baf6bb3d8149686b0bec66adaf362d5a9b0ad3d79e8bb02a98c",
+   "note": "\"breed across the […]\" carries both ends of the range as stated.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “seeds” are Wikipedia’s words; “grubs” is the word of a book of 1899.",
+   "key_sha256": "28f677dbe705dcd38814e09796222c7c9cee15d1a17286639862ea36afaea304",
+   "note": "\"insects\" and \"seeds\" stand in Wikipedia's sentence and \"grubs\" in the 1899 book. The picture under \"insects\" is a beetle (a scarab), judged a stand-in, which is what \"stands for\" says.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "food"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “abundant and widely distributed over the rest of Europe, down to the Mediterranean, where it breeds as far south as the island of Sardinia”, and the map does not draw it: “the rest of Europe” is a part of the continent, told by a direction (“southward”), and no area of the map’s set has that name; the Mediterranean is a sea, and Sardinia a limit (“as far south as”).",
+   "key_sha256": "ec84d787836440b70e74eb5c051b7bded6f5b999c6e9307a1a4a00345fef3303",
+   "note": "The book says \"Southward it is abundant … over the rest of Europe, down to the Mediterranean … as far south as the island of Sardinia\". That is a direction, a sea and a limit, as the note says.",
+   "rests_on": [
+    "europe"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England, Wales and Iceland, which sentences of Wikipedia’s add. The book’s “rest of Europe” is not drawn, so the map shows less of Europe than the first line below, by which the bird breeds over much of it. Greenland, Newfoundland, northern Africa and the north-east of North America, named in the lines below, are not drawn either.",
+   "key_sha256": "719a35b7e6d2e6f74dee86d28a182b192e639c901935711890604490dd3accac",
+   "note": "The map's fills are book-based except England, Wales and Iceland, which rest on Wikipedia's \"Great Britain\" and \"Iceland\". \"Rest of Europe\", Greenland, Newfoundland, northern Africa and northeast North America are absent from the map's fills.",
+   "rests_on": [
+    "scotland",
+    "ireland",
+    "nests",
+    "europe",
+    "winter",
+    "siberia",
+    "siberia",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s1",
+    "europe",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scotland they are even more plentiful”. The legend’s word rests on: “the destruction of many ‘gulleries,’”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b5f65bb0dc2398239991805fa7864f2cd2b415994ef17402f7adf9e2637764dd",
+   "note": "\"In Scotland they are even more plentiful, some of the largest being near Wigton … smaller ones are found\" speaks of the colonies, the \"gulleries\" of the book, so \"Breeds\" is carried. The book names many Scottish places, not only a part of the land.",
+   "rests_on": [
+    "scotland"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “England” and “Wales” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Great Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6bb41e1a81b34650afb85b39120fac8eca64e8d7837c74779b4cbeed0cfab344",
+   "note": "\"Areas within the […]\" places Great Britain inside the breeding range without a hedge. England and Wales are parts of Great Britain, although the sentence is mainly about winter influx.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Iceland”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "554eb5bf95b8d000ff9c29910cb500ae9decdb0d58d05ede77c43a57e73bcb27",
+   "note": "\"Black-headed gulls breed … from Iceland and […] …\" names Iceland as the breeding range's end, which carries \"Breeds\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4fd57cc42275a929243676becf653c871f56a74f42f7b8212cf5505672c10ec1",
+   "note": "Under the title stand length, wingspan, the weights of males and females, the book's \"Length 16 in.\" (40.6 cm) and plumage lines. These are all size and appearance, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "male",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "82604c94e9374b3f20d8bb15d0446162d4247616d17260b2be1f7728eb90a6e0",
+   "note": "The title fits what stands under it. The \"kree-ar\" call and noisiness in colonies are voice. Alighting on trees and bushes, feeding young by regurgitating […], and synchronised begging are behaviour. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "trees",
+    "wp:Begging_coordination_between_siblings/p1/s1",
+    "wp:Begging_coordination_between_siblings/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “seeds” are Wikipedia’s words; “grubs” is the word of a book of 1899.",
+   "key_sha256": "a6a3d66a3b77bb1925cf493bd189e53da87d5058308478fd9f81a25557ab2ba2",
+   "note": "Wikipedia's sentence has \"insects\" and \"seeds\", and Saunders's 1899 Manual has \"devouring large numbers of grubs\". The picture under \"insects\" is a beetle, as a stand-in, so \"a beetle stands for\" holds.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "food"
+   ]
+  }
+ ]
+}

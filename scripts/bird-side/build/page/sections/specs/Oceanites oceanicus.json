@@ -1,0 +1,763 @@
+{
+ "bird": "Oceanites oceanicus",
+ "slug": "wilsons-storm-petrel",
+ "name": "Wilson's Storm Petrel",
+ "sources": {
+  "wikipedia": "Wilson%27s_storm_petrel",
+  "wikidata": "Q607024"
+ },
+ "why": [
+  "Both sources begin with how many there are: the article counts the bird among the most abundant of the world, the 1903 book among the commonest of its kind; and the article says how seldom it is met from land. So the lead is the millions out at sea. The packet names no figure of the book, so the page has no picture and opens with its lead and a ruler of the bird against its spread wings.",
+  "Habitat was thin and stands with Range under “Where it lives”. The map can fill only lands: Australia and New Zealand from the book, Antarctica as a breeding land from the article; the oceans stay in words. Where the sources give numbers they are drawn: the weights of Wikipedia and Wikidata on one ruler, and the bird beside the fish it may take."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Millions of them, and hard to see from land",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small seabird is among the most numerous kinds of bird in the whole world.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "pop1",
+      "say": "An estimate of 2022 put the world’s number at 8 to 20 million birds, and steady.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sea1",
+      "say": "Yet from land it is hard to spot. Outside the breeding season it keeps strictly to the open sea, and its breeding places are remote.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "book1",
+      "say": "A 1903 book calls it one of the commonest and best known of the stormy petrels, widely dispersed over the waters of the globe.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "16–18.5",
+         "unit": "cm",
+         "as": "16–18.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "len"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "38–42",
+         "unit": "cm",
+         "as": "38–42 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "ext-book",
+           "number": "ext"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight, on average",
+        "stat": {
+         "id": "weight",
+         "fig": "40",
+         "unit": "g",
+         "as": "40 g",
+         "on": [
+          "wp:Behaviour_and_ecology/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A grown bird, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-adult",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "The first row is Wikipedia’s average. The one below is Wikidata’s, marked there as an adult weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Essentially it is dark brown in every plumage, but for its white rump and flanks.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In flight its feet reach just past its square-ended tail.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book: bill and feet are black, but the webs have a large yellow spot.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is mostly animals of the plankton that have no backbone, which it takes close to the surface. It rarely plunges under the water for prey.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s own length"
+       },
+       {
+        "label": "Length of fish it may sometimes take",
+        "other": true,
+        "stat": {
+         "id": "fish",
+         "fig": "3–8",
+         "unit": "cm",
+         "as": "3–8 cm",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it may take fish too, of a family called Myctophidae.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Chicks are fed krill, amphipods and fish.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "a single white egg",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "egg single, white",
+         "to": "egg single, white"
+        }
+       }
+      },
+      {
+       "kicker": "Days a chick stays at the nest",
+       "stat": {
+        "id": "days",
+        "fig": "60",
+        "unit": "days",
+        "as": "about 60 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a crevice in rock or a small burrow in soft earth, close by the sea, and the birds nest in colonies.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The single egg is white.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The one chick is fed by its two parents, and both of them tend the nest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "snow",
+      "say": "Snow may sometimes cover a nest in the Antarctic, which destroys the nest or the chicks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Like most small petrels it keeps low over the sea when it flies. As is its habit, it patters on the water while picking food of the plankton from the ocean’s surface.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its fluttering, hovering flight is unique; often the wings are held high for it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Even when the weather is calm it can use the slight breeze that waves make: in effect it soars, with its feet to steady it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is a very sociable bird, and it will also trail after fishing boats and ships.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "As they feed, one often hears a soft peeping from the birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Like most petrels it can hardly walk: a short shuffle to its burrow is the limit.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AUS",
+       "NZL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Australia",
+       "to": "New Zealand"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "widely dispersed over the waters of the globe",
+       "to": "widely dispersed over the waters of the globe"
+      },
+      "why": "the waters of the whole world, not a land: the book names no land here, and no area of the map’s set is a sea"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "on the Atlantic N. to Labrador and Great Britain",
+       "to": "on the Atlantic N. to Labrador and Great Britain"
+      },
+      "why": "a limit (“N. to”): the book says how far north the bird goes on an ocean, and the two lands are the ends of that stretch"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "Antarctic and Indian Oceans",
+       "to": "Antarctic and Indian Oceans"
+      },
+      "why": "two oceans; no area of the map’s set is a sea"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "breeds in southern seas",
+       "to": "breeds in southern seas"
+      },
+      "why": "seas, told by a direction; the book names no land where it breeds"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "common in summer on our Atlantic coast",
+       "to": "common in summer on our Atlantic coast"
+      },
+      "why": "a coast told by its ocean; the book names no land there, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia and New Zealand are filled whole for the book’s two names, though this is a bird of the sea. The oceans, the seas and the coast that the book also names, and its northern limits on the Atlantic, are not drawn: “About this map” lists them.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ATA",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Antarctic coastlines"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia and New Zealand are filled from a book of 1903, Antarctica for a sentence of Wikipedia’s. The map draws no sea, and neither North America nor Great Britain, off which the lines below have the bird, is filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the southern summer, on the coasts of the Antarctic and on islands near them, the South Shetland Islands for one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the remainder of the year it is at sea. When winter comes to the southern half of the world, it moves into the oceans of the north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In the Pacific it is far less common than in the North Atlantic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the northern summer it is common off the east of North America. Boat trips far out to sea have shown how plentiful it is in season in suitable European waters too, most notably near Great Britain and the Isles of Scilly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is found widely, all through a large range.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The world population, estimated at 8 to 20 million birds in 2022, stood at 12 to 30 million in an estimate of 2010. A book of 1998 estimated over 50 million pairs.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Of all the warm-blooded animals breeding in the Antarctic region, this is the smallest.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Grown birds can tell their mates by smell, and can find their own burrows in the dark.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "At its breeding places it is strictly a bird of the night, to avoid the larger gulls and skuas that prey on it. On clear moonlit nights it will even stay away from land.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name honours Alexander Wilson, an ornithologist who was Scottish-American.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Oceanites, the name of its genus, recalls the Oceanids of myth: Tethys had three thousand such daughters. The second word, oceanicus, comes from oceanus, Latin for “ocean”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s7",
+       "wp:lead/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book heads its account “Wilson’s Stormy Petrel”, and gives oceanicus as Latin for “oceanic”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In early writings it was “Mother Carey’s chicken”, a name often given to several kinds of petrel.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "“Stormy petrel” came from the idea that the sight of these birds foretold stormy weather.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "F. M. Littler, with others, called this storm-petrel “yellow-webbed”.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Behaviour_and_ecology/p3/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book, too, has the nest in burrows or crevices.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the nest says the same and more; cut when the page passed 1,000 words on its face"
+  },
+  {
+   "say": "Only severe storms might push it in to headlands.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the lead already says how hard the bird is to see from land; cut when the page passed 1,000 words on its face"
+  },
+  {
+   "say": "Wikidata has a wingspan of 0.396 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside Wikipedia’s span of 38 to 42 cm, which stands on the ruler; a third figure, in another unit, would only crowd it"
+  },
+  {
+   "say": "Wikidata has a litter size of 1.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it agrees with the article and with the book, whose words both stand under “Eggs in a clutch”"
+  },
+  {
+   "say": "Beside the European storm petrel: a little bigger, and without that bird’s very distinct whitish lining under the wing.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "a mark for telling two petrels apart at sea; left out for length"
+  },
+  {
+   "say": "A blurred pale band runs along the coverts of its upper wing; a 1903 book has pale gray on the wing-coverts.",
+   "on": [
+    "wp:Description/p1/s5",
+    "adult"
+   ],
+   "why": "needs “coverts” explained; not for a child of ten"
+  },
+  {
+   "say": "A 1903 book calls the grown bird dark sooty-brown, black on wings and tail, with white above the tail.",
+   "on": [
+    "adult"
+   ],
+   "why": "the article’s line on the colours says as much in plainer words"
+  },
+  {
+   "say": "Yellow webbing between its toes; the article also speaks of black spots, and of birds below breeding age.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence can be read two ways (see the doubts); the book’s yellow spot on the webs is shown instead"
+  },
+  {
+   "say": "Its gliding flight is more direct than that of other small petrels.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "left out for length; Behaviour keeps the pattering on the water"
+  },
+  {
+   "say": "Chicks call and beg to be fed, with more vigour when they are hungry.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "true of most chicks; left out for length"
+  },
+  {
+   "say": "Procellaria was the genus of its first description; Oceanites is where it has been placed since.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "There are two subspecies, or three; the breeding range of one runs between Cape Horn and the Kerguelen Islands, another breeds on the Antarctic’s coast, the South Shetlands among its islands.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; the first line under the map gives the breeding places"
+  },
+  {
+   "say": "Birds of Tierra del Fuego were described under a name of their own, which some authors use again: they can be told by a belly mottled with white.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a question of naming among specialists; not for a child of ten"
+  },
+  {
+   "say": "Wilson’s petrel is another name for it; its family is that of the austral storm petrels.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It lives all round the pole, and its seas are mainly the southern ones.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lines under the map say where it breeds and where it goes"
+  },
+  {
+   "say": "A 1903 book measures the wing at about 6 inches, the tail at 3, the bill at half an inch, and calls the iris brown.",
+   "on": [
+    "size1",
+    "size2"
+   ],
+   "why": "measures of a specimen in hand; the length and the spread of the wings stand behind the “i” of the ruler"
+  },
+  {
+   "say": "Wikidata has a mass of 9.4 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the second reading found that the figure fits the weight of an egg and not of a chick, and Wikidata does not say which; the pages that landed before show no such figure"
+  },
+  {
+   "say": "In New Zealand one population, named maorianus, may have died out.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the second reader knows that bird as found alive again in 2003 and now counted a species of its own; not checked against a source, for that would be a request"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The numbers of birds: the article gives three estimates (8 to 20 million birds in 2022, called stable; 12 to 30 million in 2010; over 50 million pairs in a book of 1998). They are told in lines, the newest in the lead and the two older under Conservation: the build has no unit for millions of birds, so they cannot stand as figures or on a ruler (a request is written). The page does not say that the numbers fell: the article calls the newest estimate stable and does not compare the three.",
+  "One sentence of the article on the pairs of Antarctica (Behaviour and ecology, third paragraph, first sentence) has lost its figures: it reads as a span from 10 to 10. It is not used.",
+  "The weight: Wikipedia gives 40 g on average; Wikidata has 34 gram marked as an adult weight, from a paper on body sizes. The two stand on one ruler, each row named for its source; they do not agree, and the page does not choose. Wikidata’s 9.4 gram, marked as a birth weight, is not shown: it fits an egg’s weight, and Wikidata does not say which (second pass, 7 Dec 2026).",
+  "The length and the wings: Wikipedia has 16 to 18.5 cm and 38 to 42 cm. The 1903 book’s 7 inches (17.8 cm) and about 16 inches (40.6 cm) lie inside both and stand behind the “i” of each row. Wikidata’s wingspan of 0.396 metre lies inside the span too and is not shown; the card prints 38 cm.",
+  "The clutch: the article, the 1903 book and Wikidata (litter size 1) agree on one egg. Wikipedia’s figure and the book’s words are shown.",
+  "Wikidata’s 43 days on the egg cites the Handbook of the Birds of the World (a work this site links and never copies) and is not shown; the article gives no such figure.",
+  "The webs of the feet: the article’s sentence can be read two ways (yellow in all birds, with black spots in those below breeding age; or the yellow and the spots both in those birds alone). The page gives the 1903 book’s plain words instead, a large yellow spot on the webs, and the old name “yellow-webbed” under Its names.",
+  "The smell: in the article’s sentence the scent cues can be read as meant of the mates alone, or of the burrows found in the dark as well. The fun fact says only what both readings carry: the mates by smell, the burrows in the dark.",
+  "The map, the book: Coues (1903) names oceans, seas and a coast, and two lands outright, Australia and New Zealand, in a list of where the bird is dispersed. Those two are filled whole as “Lives” by the rule of names, though a seabird is met in the waters round them and not inland. The waters of the globe are not taken as a fill of the whole world: that would paint every land for a bird of the sea. Labrador and Great Britain stand after “N. to” and are ends of a range, not drawn.",
+  "The map, Wikipedia’s place: Antarctica is filled as “Breeds” for the article’s sentence on where it breeds (the coasts of the Antarctic; clause “part”). Not added: the South Shetland Islands and the Kerguelen Islands (no area of the set has those names; the Kerguelen Islands are named as the end of a stretch), Cape Horn (the same), North America (the sentence has the bird off the east of the continent, at sea; the continent filled whole would mislead) and Great Britain with the Isles of Scilly (waters where boat trips found it, not land). The line under the map says so.",
+  "New Zealand: the book’s map fills it, and the article says that one population from there may be extinct. Both stand: the fill as the book’s, the sentence as a line of Conservation.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s one sentence on the status says the same and names no year (status_read).",
+  "Food pictures: none. The main food, animals of the plankton, has no picture in the build, and neither has a fish; the foods are said in lines (a request for a fish picture is written).",
+  "“Pelagic” is said as “the open sea”, and “planktonic invertebrates” as animals of the plankton that have no backbone: plainer words for a child, with nothing added.",
+  "The book’s “our Atlantic coast” (a key to North American birds) is listed among the places not drawn and not told in a line: the article’s line on the east of North America says as much for today.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The second readings: one line was doubted, the older estimates under Conservation (con1b). Its first form gave the figure of 2010 with no unit beside the pairs of 1998, and could be read as pairs; its second called that figure birds, a word the sentence of 2010 does not have. The third form says of the 2010 figure only that it is of the world population, as the article does, and was read true.",
+  "Length: 57 statements and 993 words on the face. Two statements were cut when the page passed 1,000 words (the book’s line on the nest, and the line on storms and headlands); they stand first among the candidates."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Ardea purpurea",
+ "files": {
+  "sections/wikipedia/Purple_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Purple_heron",
+   "fetched": "2026-12-06T17:01:34Z",
+   "bytes": 231920,
+   "sha256": "0b618451e75d7663b907439009cbd14469776719e0a81fa2ac9ea74cabc55420",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q160488.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q160488.json",
+   "fetched": "2026-12-05T05:26:37Z",
+   "bytes": 240176,
+   "sha256": "5ebad1cda2c0878fac07e9c9f0edd0afdc8353c95a9d092ff42a0ef2a74adc2c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q160488.html": {
+   "url": "https://www.wikidata.org/wiki/Q160488",
+   "fetched": "2026-12-06T17:02:00Z",
+   "bytes": 847839,
+   "sha256": "36c00e2db610f11e26d88a61fbb2f0f899d4c9c986383f7e9a7e355ce5a19e41",
+   "licence": "CC0 1.0"
+  }
+ }
+}

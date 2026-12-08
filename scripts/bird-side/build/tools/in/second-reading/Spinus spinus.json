@@ -1,0 +1,83 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE SISKIN. Second line: Latin name in a capital C and small capitals, CARDUÉLIS SPÍNUS, with an acute accent on the E and on the I, then '(Linnæus).' with the æ ligature.",
+   "words": "THE SISKIN. Carduélis spínus (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The print divides 'breeding-' / 'quarters' at a line end, so the picture cannot show whether the hyphen belongs to the word; the words keep the hyphen (breeding-quarters). The m of 'time' in the first line is slightly worn but reads as m.",
+   "words": "The Siskin, or Aberdevine as it has been called since the time of Albin, is principally known in England and Wales during winter and on its migrations to and from its more northern breeding-quarters; but there is evidence that it has bred, exceptionally, in Surrey, Sussex, and perhaps some other southern counties."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The m of 'From' at the end of the first line is slightly worn but reads as m; the hyphen of 'fir-wood' has a small speck under it.",
+   "words": "From Perthshire northward, it nests freely in some of the old fir-wood districts, and suitable localities up to Caithness; in East Sutherland it is said to be resident, and it breeds in Ross-shire; but on the western side generally it is only a somewhat rare winter-visitor, and has not yet been traced to the Outer Hebrides nor the Orkneys, although it occurs on both passages in the Shetlands."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth; and southward, the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria, and"
+  },
+  "nest3-2": {
+   "same": true,
+   "note": "'Mediter-' / 'ranean' is divided at a line end; read as one word.",
+   "words": "the Caucasus; while it is found on migration down to the Mediterranean, and in winter sometimes visits Morocco, Algeria and Tunisia."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'cage' ends a line with no hyphen to be seen, and 'bird' begins the next; the words have 'cage bird'.",
+   "words": "Eastward it has been met with in Asia Minor, Northern Persia, and across Siberia to Northern China and Japan, being a favourite cage bird in the last country."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The Siskin generally produces two broods in the year, and St. John found well-fledged young near Nairn as early as April 26th."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Firs of some kind or birches are the trees usually selected, and the nest, while occasionally placed at the top against the main-stem, is generally high up and at the end of a long lateral branch; yet sometimes it is built in gorse and other bushes. Fir twigs, fine roots and green moss are the materials employed to form a tolerably neat structure, which is lined with horsehair and a few feathers."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Raised points in ·65 and ·47.",
+   "words": "The eggs, usually 5 in number, are slightly smaller than those of the Goldfinch, rather bluer in ground-colour, and speckled with dull lilac and reddish-brown: measurements ·65 by ·47 in."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Siskins not unfrequently breed in captivity, but there is a difficulty in rearing the young, as in the earlier stages they appear to require Aphides, such as infest the leaves and green shoots of the alder."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Later in the year, beechmast, and seeds of rag-weed and other plants are eaten."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The apostrophe in 'bird’s' is curly in print and in the words.",
+   "words": "The call-note is loud and clear, resembling the word zeisig, whence the bird’s German name; the song is pretty and varied."
+  },
+  "look-1": {
+   "same": true,
+   "words": "The adult male has the crown, chin, and lores black"
+  },
+  "look-2": {
+   "same": true,
+   "words": "above and behind each eye to the nape runs a broad streak of yellow"
+  },
+  "size-1": {
+   "same": true,
+   "note": "Raised points in 4·6 and 2·8; no 'in.' after 4·6 in print or in the words.",
+   "words": "Length 4·6; wing 2·8 in."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Raised points in 4·6 and 2·8.",
+   "words": "Length 4·6; wing 2·8 in."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "Raised point in 2·8.",
+   "words": "wing 2·8 in."
+  }
+ }
+}

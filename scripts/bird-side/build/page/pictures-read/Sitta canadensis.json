@@ -1,0 +1,25 @@
+{
+ "bird": "Sitta canadensis",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf334",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird’s head and neck, seen from the side and facing left, with a straight, sharply pointed bill. The top of the head is black; under it a white stripe runs above the eye, a broad black band runs from the bill through the eye towards the back of the head, and the throat is pale.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of the head and neck of a small bird in profile, facing left, with a straight, sharply pointed bill, a black crown, a white stripe over the eye, a broad black band from the base of the bill through the eye and on backwards, and a pale, finely stippled throat; everything the line says can be seen and it adds nothing that is not there. It leaves out that the two halves of the bill are parted (the bill is open) and point somewhat upward, that small bristly feathers stand at the base of the bill, and that the black band widens and runs on down the side of the neck, where the figure is cut off with no body. It also does not say that the caption on the book page names the bird as Canada Nuthatch, natural size.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf334",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 278, in the upper part of the page. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption gives no name.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 278, and the figure (Fig. 138, the left-facing head with black crown and white stripe) stands in the upper left of the page, so 'in the upper part of the page' is right. The caption under it reads 'Fig. 138. - Canada Nuthatch, nat. size. (Ad. nat. del. E. C.)', which gives the initials E. C. and no name, as the line says. On the figure itself I found no signature, initials or monogram in the four quarters; the only other mark is a very faint grey smudge of a few strokes to the lower right of the neck, which I could not read as letters. The author's name, the year 1903 and the volume number cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

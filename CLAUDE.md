@@ -209,7 +209,7 @@ and the two specs in `src/app/ruling-finder/` render that page's template and dr
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
 that a bird's file and the part's style sheet are fetched once and asked for again after a failure,
-that the markup of every part the site ships is let in whole,
+that the markup of three parts the site ships is let in whole (the browser tests open every one),
 that a part with anything out of the lists is refused whole and runs nothing while it is read,
 that the lands of the map come between their two marks and only when the map is near,
 that the site's own words follow the language and a page's own texts do not,
@@ -591,8 +591,16 @@ as it was given out nothing changes,
 a changed word names its bird and its statement and no other bird,
 a bird less is named as taken out,
 and a file on neither list,
-a pinned source and a page the record lacks are each refused.
-The three scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+a new kind of file in a folder of its own,
+a pinned source of each kind and a page the record lacks are each refused.
+It runs `scripts/bird-side/test_site_maps.py`,
+which holds the answer `scripts/bird-side/site-maps.py` gives the build's measure of a map's pixels to its one costly question,
+which paths hold a point,
+to the build's own answer:
+on rings made up for the test,
+on the base's own rings,
+and on the edges the build's function finds with either.
+The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -600,7 +608,10 @@ the part's break points to what the site's sheet takes more than the build's pag
 the part's style sheets to setting no `visibility`,
 the signs' fonts to the build's files,
 the fixed words to being rows of every language file,
-and the service worker's lists to naming no file of the part.
+the service worker's lists to naming no file of the part,
+and the part's browser tests to having no hook for all the tests of their file,
+with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
+It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
 `test/bird-side-sources.test.mjs` runs `scripts/bird-side/with-sources.py`,
 the checks that need the pinned sources,
@@ -948,7 +959,8 @@ where that picture lies,
 printed from one device pixel and from two,
 the first time and again,
 and is whole on one sheet with its credit under it,
-on every page that goes to paper whole and has a plate;
+on fourteen of the pages that go to paper whole and have a plate,
+spread evenly over their list;
 that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
@@ -962,9 +974,21 @@ and that the service worker's lists and the first page name no larger picture.
 The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 on every bird that has the part,
+in a test a bird,
 every statement and every other marked text against the record,
 the parts in their order,
-and every small "i" and its box named after its statement;
+every small "i" and its box named after its statement,
+every "i" opening its own box,
+whole inside the window,
+and "Close" closing it,
+every picture arrived,
+nothing reaching sideways,
+no text left to a font of the device,
+and the page left as any card's page is,
+by Escape,
+the bar's cross or a click beside the sheet;
+that the looks at the pictures,
+the boxes and the way out each name a planted fault;
 for three birds that differ,
 the part on the site against the page that was passed,
 element for element,
@@ -976,7 +1000,10 @@ the part in a guessed bird's card over the daily puzzle,
 where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
-that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels;
+that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
+in a test for every five birds;
+that the measure of a map's pixels sees a land a shade off its colour,
+and the look at a map's lines an area that is given a stroke;
 another language of the site;
 a device that asks for a dark page;
 a file with a script,
@@ -1283,6 +1310,11 @@ a bird or a handful of birds now,
 and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
 where that was measured to be the same look as a load.
 By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+That was with the part about the bird on twenty birds.
+With 110 the list is a quarter longer,
+and one machine's times laid on both lists make the slowest shard a quarter longer too:
+about 9 minutes of tests,
+with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1292,7 +1324,7 @@ and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 or 9 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 to 10 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
@@ -3254,7 +3286,8 @@ A bonus card keeps its dialog.
     between `beforeprint` and `afterprint` the screen is not asked,
     because the answer is then the paper's and the other file would have to be fetched while the sheet is made.
     So a page printed from one device pixel has the card's picture where it lies on the screen, as before there were larger pictures, and one printed from a dense screen has the larger picture.
-    `e2e/plate-large.spec.ts` prints every page that goes to paper whole and has a plate,
+    `e2e/plate-large.spec.ts` prints fourteen of the pages that go to paper whole and have a plate,
+    spread evenly over their list (ten whose plate has a larger picture, four whose plate has none; while fourteen pages had the bird side and a plate it printed them all),
     three times each from one device pixel and from two,
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
@@ -3270,7 +3303,7 @@ A bonus card keeps its dialog.
     printed on Letter sheets without margins,
     six had the plate across the end of a sheet and five more the credit on the next sheet or over two sheets.
     With the two rules three plates stand where they stood, eleven begin the next sheet, and one page takes a sheet more.
-    The same test holds it for each of those pages:
+    The same test holds it for each page it prints:
     the plate's picture once in every print,
     its frame (worked out from where the picture lies, by `plate-frame.ts`) inside its sheet,
     the credit's link to the scan's page under it on the same sheet,
@@ -3512,14 +3545,15 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Twenty birds' pages end with "The bird":
+Some birds' pages end with "The bird" (110 of the 707 on 7 December 2026; `src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Three of the twenty have nine sections, because their sources say nothing for one.
+Some have nine sections, because their sources say nothing for one (18 of the 110).
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
+The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
 - **A part is a page that was made, read and passed elsewhere, and the repository changes no word of it.**
   A page is made by the build in `scripts/bird-side/build/` (Python, standard library) where its pinned sources are:
@@ -3541,6 +3575,20 @@ The first layout of this part, for three birds and from old books alone, is gone
   and the three `bird-side-signs` fonts with their two licence texts in `src/assets/fonts/`.
   `scripts/bird-side/taken-in.json` has the SHA-256 of each, and `npm run test:data` holds each to it.
   The same command on a newer hand-over leaves the repository as that hand-over gives it, takes out what it no longer gives, and says what changed bird by bird; a second run changes nothing.
+  **A file of a hand-over that the tool neither takes nor knows to leave stops it before it writes anything** (`TAKE` and `LEFT` in the tool).
+  A `*` in a name of those two lists stands for one name and never reaches into a folder below,
+  so a kind of file that a later batch brings in a folder of its own is asked about and never passed in silence;
+  only a folder that is left whole is named with `**`.
+  A third list,
+  `NEVER`,
+  stands over `TAKE`:
+  a file that a name of `TAKE` fits is refused all the same when it is a book's text layer or scan record,
+  a picture of a book's page,
+  anything in a folder of pinned sources or a layer of the map's source.
+  Do not loosen it;
+  `test_take_in.py` plants a file of each of those kinds among the files that are taken,
+  and a page's picture and a folder of sources where neither list speaks,
+  and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
 - **Every statement has its record, and that is the rule of the part.**
@@ -3557,7 +3605,13 @@ The first layout of this part, for three birds and from old books alone, is gone
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
-  In the workflow, inside `npm run test:data`: `check.py`, with the build's own tests of the map's rule, of every page's map and of the base's borders, `test_check.py` and `test_take_in.py`.
+  In the workflow,
+  inside `npm run test:data`:
+  `check.py`,
+  with the build's own tests of the map's rule,
+  of every page's map and of the base's borders,
+  `test_check.py`,
+  `test_take_in.py` and `test_site_maps.py`.
   They are plain Python with no package and make no request, so the workflow's runner needs `python3` and nothing else for them.
   `check.py` names every test of the build's that skips itself, with the reason: the three that draw a page in a browser are not run there, and the browser tests run their measure.
   In the workflow's browser tests: the part as a browser draws it, and the build's measure of every map's pixels (`scripts/bird-side/site-maps.py`).
@@ -3586,8 +3640,13 @@ The first layout of this part, for three birds and from old books alone, is gone
   nothing in the workflow does that for them.
 - **Which birds have one is in the bundle; what a bird's says is fetched.**
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
+  That list is the one thing of the part that every visitor downloads,
+  and it grows with the pages:
+  at 110 birds it is 4.8 kB,
+  and the first load is 3.3 kB more than it was at twenty birds (1.6 kB gzipped),
+  some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (57 to 118 kB, 9 to 18 kB gzipped) is fetched when its page opens,
+  A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
   as a `<link>`.
@@ -3635,6 +3694,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   The component hands the translation only what a bird's file names under `labels`, and follows the language when its file arrives late or is changed.
   None is translated today.
   Three lines of the list are words of the frame a page was made in and are drawn nowhere on the site; the test names them.
+  The list is the build's, for every page it can make, so a line can be a row before a page draws it (a unit no figure has yet); the test says how many such lines there are and pins none.
   A page's own texts,
   its titles among them,
   are English in every language of the site,
@@ -3652,6 +3712,9 @@ The first layout of this part, for three birds and from old books alone, is gone
   and does not cancel it.
   And a press beside an open box that lands on the page's ground closes the box and not the page (`boxOpen()` in `BirdCardDetailComponent`).
   A browser that does not know the popover (Firefox before 125) gets the part without the boxes and their "i"; every source is still named in the list at the end.
+  **On a phone the box behind a wingspan can be narrower than a word in it**: the address that Wikidata names as its source, which has no place to break.
+  On two pages the box then scrolls sideways by 2 and 3px (the Red Crossbill's and the Bearded Reedling's, at 390px).
+  That is the pages' own style, so it is not mended on the site: `e2e/bird-side.spec.ts` pins the two boxes by name (`KNOWN_TO_SCROLL`), fails on a third, and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
 - **A page with the part has three `navigation` landmarks.**
   A passed page ends, before its sources, with its own row of links to eBird, All About Birds and Wikipedia, under the name the species links under the card have.
@@ -3688,16 +3751,34 @@ The first layout of this part, for three birds and from old books alone, is gone
   to the build's own measure (`scripts/bird-side/site-maps.py`):
   along every edge two areas share and away from the edges,
   no pixel may have another colour than it must have.
-  It tries the measure with a land a shade off its colour, never with a drawn line.
+  What is compared on a map is worked out by the build's tool,
+  and nearly all of that work was one question,
+  which paths hold a point:
+  `site-maps.py` answers it sooner and the same,
+  and `test_site_maps.py` holds its answer to the build's.
+  The measure's floors,
+  so many pixels compared for each picture,
+  hold for the five maps of a test together:
+  a batch can bring small maps to stand together in a test,
+  which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
+  It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
+  For all 110 birds of 7 December 2026,
+  by the sizes of the files gzipped as Pages serves them:
+  opened and not scrolled,
+  15 to 26 kB;
+  read to the end,
+  260 to 399 kB,
+  with a book's picture of up to 132 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part costs what it did: the bundle is 26 kB smaller than with the first layout (4 kB gzipped).
+  A page without the part asks for no file of it, and for the same number of files as before there were 110: what it pays is the list in the bundle (above).
+  The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
   and the service worker has them in no list:
@@ -3725,8 +3806,8 @@ The first layout of this part, for three birds and from old books alone, is gone
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
   for every bird at the widths of each layout in English,
-  and in every other language for one bird on a screen 320px wide,
-  where the test then goes on to the other birds and holds each credit to the room that page held before its credit came.
+  and in every other language for one bird of every twenty on a screen 320px wide,
+  where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,

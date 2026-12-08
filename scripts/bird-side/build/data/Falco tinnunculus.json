@@ -1,0 +1,697 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco tinnunculus",
+ "common": "Eurasian Kestrel",
+ "card": {
+  "id": 384,
+  "common": "Eurasian Kestrel",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 68,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "While looking for mice and similar prey, kestrels hover by flying into the wind or by using ridge lift.",
+  "power": "Roll any 3 [die]. If you roll at least 1 [rodent], cache 1 [rodent] on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 581,
+   "page": "355",
+   "lines": [
+    [
+     581,
+     2
+    ],
+    [
+     581,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 581,
+     "page": "355",
+     "text_layer": "THE KESTREL. Falco tinnunculus, Linnaeus.",
+     "text": "THE KESTREL. Falco tinnúnculus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Falco tinnunculus, Linnaeus",
+       "scan": "Falco tinnúnculus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Kestrel”, Falco tinnunculus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n580/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 581,
+   "page": "355",
+   "lines": [
+    [
+     581,
+     4
+    ],
+    [
+     581,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 581,
+     "page": "355",
+     "text_layer": "The Kestrel— also familiarly known as the Wind-hover, from its habit of hanging almost motionless in air against the wind— is the most abundant of the British birds of prey; and would be still more numerous than it is, but for its persecution by persons who ought to be aware that it feeds principally upon rodents, and is, therefore, one of the best friends of the agriculturist.",
+     "text": "The Kestrel—also familiarly known as the Wind-hover, from its habit of hanging almost motionless in air against the wind—is the most abundant of the British birds of prey; and would be still more numerous than it is, but for its persecution by persons who ought to be aware that it feeds principally upon rodents, and is, therefore, one of the best friends of the agriculturist.",
+     "differences": [
+      {
+       "text_layer": "Kestrel— also",
+       "scan": "Kestrel—also"
+      },
+      {
+       "text_layer": "wind— is",
+       "scan": "wind—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n580/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n580/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 581,
+   "page": "355",
+   "lines": [
+    [
+     581,
+     9
+    ],
+    [
+     581,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 581,
+     "page": "355",
+     "text_layer": "It is generally distributed throughout the United Kingdom; but in Scotland, where its harmlessness and utility are now recognized by the more intelligent gamekeepers, it migrates, as a rule, from the northern districts in winter; at which season its numbers in England are further increased by visitors from the Continent, chiefly on passage.",
+     "text": "It is generally distributed throughout the United Kingdom; but in Scotland, where its harmlessness and utility are now recognized by the more intelligent gamekeepers, it migrates, as a rule, from the northern districts in winter; at which season its numbers in England are further increased by visitors from the Continent, chiefly on passage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n580/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n580/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     6
+    ],
+    [
+     582,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "Throughout the rest of Europe, however, it is common, migrating more or less from the northern districts in winter, but residing during the entire year in the south.",
+     "text": "Throughout the rest of Europe, however, it is common, migrating more or less from the northern districts in winter, but residing during the entire year in the south.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     8
+    ],
+    [
+     582,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "Nowhere is it more abundant than in Spain, and swarms may be seen, especially towards sunset, circling round the lofty church-towers of C6rdova and Seville; while above the great plains watered by the Guadalquivir many hundreds are often visible at the same moment, alternately hovering and dropping down on their prey, which there consists principally of beetles.",
+     "text": "Nowhere is it more abundant than in Spain, and swarms may be seen, especially towards sunset, circling round the lofty church-towers of Córdova and Seville; while above the great plains watered by the Guadalquivir many hundreds are often visible at the same moment, alternately hovering and dropping down on their prey, which there consists principally of beetles.",
+     "differences": [
+      {
+       "text_layer": "C6rdova",
+       "scan": "Córdova"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     14
+    ],
+    [
+     582,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "The Azores, ]\\Iadeira, Canaries, and Northern Africa to Abyssinia, are inhabited by a slightly smaller and darker race; while southward, the Kestrel ranges beyond the Equator.",
+     "text": "The Azores, Madeira, Canaries, and Northern Africa to Abyssinia, are inhabited by a slightly smaller and darker race; while southward, the Kestrel ranges beyond the Equator.",
+     "differences": [
+      {
+       "text_layer": "]\\Iadeira",
+       "scan": "Madeira"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     17
+    ],
+    [
+     582,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "In Asia it reaches from the Mediterranean to the confines of Eastern Siberia, and down to the Himalayas and Burma in summer; while in winter it pervades the whole Indian Empire.",
+     "text": "In Asia it reaches from the Mediterranean to the confines of Eastern Siberia, and down to the Himalayas and Burma in summer; while in winter it pervades the whole Indian Empire.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     23
+    ],
+    [
+     582,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "The Kestrel either makes use of the former nest of a Crow, Magpie, Wood-Pigeon &c., or else deposits its eggs in cavities in cliffs, chalk-pits, quarries, buildings and hollow trees, and exceptionally on the ground.",
+     "text": "The Kestrel either makes use of the former nest of a Crow, Magpie, Wood-Pigeon &c., or else deposits its eggs in cavities in cliffs, chalk-pits, quarries, buildings and hollow trees, and exceptionally on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     29
+    ],
+    [
+     582,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "In northern countries the Kestrel preys chiefly on mice, birds being seldom taken; to the southward it feeds largely on beetles, grasshoppers and other insects.",
+     "text": "In northern countries the Kestrel preys chiefly on mice, birds being seldom taken; to the southward it feeds largely on beetles, grasshoppers and other insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     31
+    ],
+    [
+     582,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "Its graceful flight, as well as its shrill cry kee, kee, kee, are familiar.",
+     "text": "Its graceful flight, as well as its shrill cry kee, kee, kee, are familiar.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     33
+    ],
+    [
+     582,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "The adult male has the head, neck, lower back and tail bluishgrey, the latter broadly banded subterminally with black and tipped with white: back pale chestnut, with small black spots; under parts buff, streaked and spotted with black; cere, legs and feet yellow.",
+     "text": "The adult male has the head, neck, lower back and tail bluish-grey, the latter broadly banded subterminally with black and tipped with white; back pale chestnut, with small black spots; under parts buff, streaked and spotted with black; cere, legs and feet yellow.",
+     "differences": [
+      {
+       "text_layer": "bluishgrey",
+       "scan": "bluish-grey"
+      },
+      {
+       "text_layer": "with white: back",
+       "scan": "with white; back"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     37
+    ],
+    [
+     582,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "Length 14 in.; wing 9-5 in.",
+     "text": "Length 14 in.; wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     37
+    ],
+    [
+     582,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "Length 14 in.",
+     "text": "Length 14 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "label": "Length",
+   "value": "14",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 582,
+   "page": "356",
+   "lines": [
+    [
+     582,
+     37
+    ],
+    [
+     582,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 582,
+     "page": "356",
+     "text_layer": "wing 9-5 in.",
+     "text": "wing 9·5 in.",
+     "differences": [
+      {
+       "text_layer": "9-5",
+       "scan": "9·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n581/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "9·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "range1",
+     "range2",
+     "food2",
+     "range3",
+     "range4",
+     "nest2",
+     "food3",
+     "voice1",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 582,
+   "parts": [
+    [
+     "Its eggs have",
+     "is accidental."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "range1",
+  "range2",
+  "food2",
+  "range3",
+  "range4",
+  "nest2",
+  "food3",
+  "voice1",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "bird": "Sturnus vulgaris",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout Europe our Starling is, with few exceptions, generally distributed",
+   "fact": "map1"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "generally distributed throughout the United Kingdom",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "winters",
+   "words": "it reaches the Canaries",
+   "fact": "map3",
+   "why": "“it is a visitor—often in vast numbers—during the cold season”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "northern Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "India",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISR",
+   "kind": "lives",
+   "words": "Israel, Syria, Iran, and Iraq",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SYR",
+   "kind": "lives",
+   "words": "Israel, Syria, Iran, and Iraq",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Israel, Syria, Iran, and Iraq",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "lives",
+   "words": "Israel, Syria, Iran, and Iraq",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "In Norway the species occurs as high as Tromsö, but eastward we find its northern extension gradually diminishing, until in the Urals and across Siberia it does not exceed 57° N. lat.",
+   "why": "limits: the book says how far north the bird goes in Norway, in the Urals and across Siberia; the Urals are a range of mountains as well",
+   "fact": "nd1"
+  },
+  {
+   "words": "breeds as far south as the central provinces of Italy",
+   "why": "a limit (“as far south as”) of where the bird breeds",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Mediterranean basin",
+   "why": "the basin of a sea, and no area of the map’s set has that name; the book has the bird there as a visitor in the cold season",
+   "fact": "nd3"
+  }
+ ]
+}

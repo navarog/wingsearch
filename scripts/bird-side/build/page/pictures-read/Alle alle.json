@@ -1,0 +1,35 @@
+{
+ "bird": "Alle alle",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf560",
+   "kind": "alt",
+   "text": "An outline drawing of a bird’s head, seen from the side and facing left, in thin dark lines on pale paper. The bill is short and thick, with a small oval mark near its base, and the eye is a plain ring.",
+   "agrees": true,
+   "remark": "The figure is a bare outline of a bird's head in left-facing profile, in thin dark lines on cream paper with no shading: a short, stout, blunt bill with a convex upper edge, a small oval near its base, and the eye drawn as an empty circle. Everything the line says can be seen, and it says nothing that is not there. It leaves out that the small oval sits inside a second, larger curved line, that the line of the mouth runs back past the base of the bill to a dark point, and that the head is left open: only the line of the crown and the line of the throat are drawn, with no neck or body. It also does not tell that the book's printed caption under the figure, outside the cut, reads 'Fig. 740. — Sea-dove, nat. size.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-2-leaf560",
+   "kind": "alt",
+   "text": "An outline drawing of a bird’s head, seen from the side and facing left, in thin dark lines on pale paper. It has a short, thick bill with a small oval mark near its base, and its eye is a plain ring.",
+   "agrees": true,
+   "remark": "The figure is a bare outline of a bird's head in profile, facing left, drawn in thin dark lines on cream paper; the bill is short and stout with a convex upper edge, a small half-oval mark sits at the base of the upper mandible, and the eye is an empty circle. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the small mark lies inside a second, larger curved line (so two nested curves at the bill base), that a gape line runs back from the bill tip to a pointed corner below the eye, that the crown and throat lines simply trail off with no shading, plumage or body, and that the page's printed caption beneath the figure (not in the cut) reads 'Fig. 740. - Sea-dove, nat. size.'",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "702"
+  },
+  {
+   "figure": "coues1903-2-leaf560",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 1080, in the lower part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 1080, as the line says, and the figure sits below the middle of the page, set into the left side of the text of the 'A. al'le' entry, so 'in the lower part of the page' is right (more exactly lower left). I searched all four quarters: there is no lettering of any kind on the figure, no name, initials or monogram, so 'no maker's name was read' holds. The author Coues, the year 1903 and 'vol. 2' cannot be seen on these pictures (the running head reads only 'SYSTEMATIC SYNOPSIS. - PYGOPODES - ALCAE.'), so those were not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "702"
+  }
+ ]
+}

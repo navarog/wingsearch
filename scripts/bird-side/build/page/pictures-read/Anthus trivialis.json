@@ -1,0 +1,25 @@
+{
+ "bird": "Anthus trivialis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf281",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a slender bird seen from the side, perched on a pale branch above a spray of broad leaves. It has a thin pointed bill, dark streaks on its breast and a long tail; behind it are trees, a small bird in flight and, low on the left, a building.",
+   "agrees": true,
+   "remark": "The figure is a black-on-cream vignette engraving of a slender bird in side view, standing upright on thin legs on a pale, lichen-patched branch with a spray of broad saw-edged leaves below it; trees stand behind, a small bird flies at the right with wings raised and tail spread, and a building sits low on the left. The thin pointed bill, the long dark tail and the dark marks on the breast are all there; the breast marks are short drop-shaped streaks that thin into fine lines along the flank. Left out and worth telling a visitor: the bird faces right, a dark stripe runs from the bill down the side of the pale unmarked throat, the folded wing shows pale scalloped feather edges in two rows, and the building has a square battlemented tower beside gabled roofs.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf281",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 131, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints the running head MOTACILLIDÆ and the page number 131, and the figure stands in the upper part of the page, above the heading THE TREE-PIPIT, so the number and the place are right. I searched all four quarters and found no name, initials, monogram or title on the figure; the only doubtful marks are loose curled strokes in the fading foliage at the lower right edge, which form no letters I could read. Saunders and 1899 cannot be seen on these pictures (the page shows no author and no year of the book), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

@@ -1,0 +1,897 @@
+{
+ "bird": "Callipepla squamata",
+ "slug": "scaled-quail",
+ "name": "Scaled Quail",
+ "sources": {
+  "wikipedia": "Scaled_quail",
+  "wikidata": "Q786840"
+ },
+ "why": [
+  "The lead is what the bird is named for and told by: Wikipedia’s article puts the scaly look of its feathers behind the name and tells it by a white crest like cotton, and the 1903 book describes both on the grown male. The page has no picture, so the book’s two descriptions stand as lines of the lead.",
+  "The book’s account is short (a description, two measures of the male, one sentence of range, the desert, the season, the nest and the eggs); every passage is used. The article is long and mostly about plants and cover: the page takes from it what a visitor asks first, and draws its numbers: the length and the wings against the book’s male, the weight against the weight at birth, how far from water the birds were found, and how many keep together in winter."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Scales and a cotton top",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This quail gets its name from its feathers: on the breast and the back they look like scales.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is easy to tell by its white crest, which looks like a tuft of cotton, and by the scaly marks.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book describes the grown male’s crest: soft, blended feathers, brown and ending in pure white.",
+      "on": [
+       "crest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The same book explains the scales on the grown male: the feathers all round his neck, and most of those on his under parts, are sharply edged with black. That gives what the book calls a peculiar shell-like appearance.",
+      "on": [
+       "look"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25.4–30.5",
+        "unit": "cm",
+        "as": "typically measures 25.4–30.5 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Wings spread, typically",
+       "stat": {
+        "id": "span",
+        "fig": "38",
+        "unit": "cm",
+        "as": "38 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, typically",
+       "stat": {
+        "id": "weight",
+        "fig": "177–191",
+        "unit": "g",
+        "as": "177–191 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "A male’s length, 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "A male’s spread of wings, 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "The 1903 book’s two measures are of grown males. Its length lies inside the span Wikipedia gives, and Wikipedia’s 38 cm for the wings lies inside the book’s span."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "At birth, by Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The weight at birth is Wikidata’s; the other is Wikipedia’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a bluish-grey bird. A 1903 book calls the grown male’s general colour bluish-plumbeous, shading into olive-brown on the back and wings, with a large patch of pale buff on the belly.",
+      "on": [
+       "wp:lead/p1/s2",
+       "look"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The book says the female is little different: her head-markings are the same, and she is rather smaller.",
+      "on": [
+       "female"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is dry and open: canyons, gullies, rocky slopes, foothills, plains and valleys, where bare ground is mixed with low plants and scattered brush.",
+      "on": [
+       "wp:Preferred_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book calls it mainly a bird of the desert, found in the most arid, cactus-ridden regions, often far from water.",
+      "on": [
+       "desert"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "New Mexico: this far from water was not unusual",
+        "stat": {
+         "id": "far",
+         "fig": "16–24",
+         "unit": "km",
+         "as": "16 to 24 kilometres",
+         "on": [
+          "wp:Preferred_habitat/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Winter: usually no farther from water than",
+        "other": true,
+        "stat": {
+         "id": "near",
+         "fig": "2.01",
+         "unit": "km",
+         "as": "2.01 km",
+         "on": [
+          "wp:Preferred_habitat/p3/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Whether open water is a must for it is not settled; there is some debate about that among writers.",
+      "on": [
+       "wp:Preferred_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_habits/p1/s5",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_habits/p1/s6",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_habits/p1/s6",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and cherries stand for “fruits”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats what it can get. Seeds are eaten the whole year round.",
+      "on": [
+       "wp:Food_habits/p1/s1",
+       "wp:Food_habits/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Large seeds matter in its diet: mesquite seeds and snakeweed seeds, for example. It eats more grass seed than other kinds of quail do.",
+      "on": [
+       "wp:Food_habits/p1/s3",
+       "wp:Food_habits/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats leaves, fruits and insects. In summer it eats many green plants and insects, and these give it moisture as well.",
+      "on": [
+       "wp:Food_habits/p1/s6",
+       "wp:Food_habits/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "9–16",
+        "unit": "eggs",
+        "as": "9 to 16 eggs",
+        "on": [
+         "wp:Timing_of_major_life_events/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "8–10–12–16 in number",
+         "to": "8–10–12–16 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–23",
+        "unit": "days",
+        "as": "21 to 23 days",
+        "on": [
+         "wp:Timing_of_major_life_events/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are speckled. A 1903 book has them creamy white or pale buff, finely freckled with a darker buff or with pale brownish spots.",
+      "on": [
+       "wp:lead/p2/s1",
+       "eggslook"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Most clutches hold 12 to 14 eggs. An egg is 3.09–3.26 cm long and 2.43–2.51 cm wide.",
+      "on": [
+       "wp:Timing_of_major_life_events/p2/s1",
+       "wp:Timing_of_major_life_events/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it typically has a hollow lined with grass. A 1903 book says the nest is placed on the ground.",
+      "on": [
+       "wp:lead/p2/s1",
+       "nest"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The same book has the breeding season run from March to September. By Wikipedia’s article, eggs are laid in Texas and Mexico between March and June; in New Mexico, between April and September.",
+      "on": [
+       "season",
+       "wp:Timing_of_major_life_events/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "The female sits on the eggs. The young leave the nest soon after they hatch; at least one parent, and usually both, goes with them and shows them the way to find food.",
+      "on": [
+       "wp:Timing_of_major_life_events/p2/s3",
+       "wp:Timing_of_major_life_events/p3/s1",
+       "wp:Timing_of_major_life_events/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "They are as big as adults at 11 to 15 weeks.",
+      "on": [
+       "wp:Timing_of_major_life_events/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When something disturbs it, it would rather run than fly.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A winter covey, on average",
+        "stat": {
+         "id": "covey",
+         "fig": "30",
+         "unit": "birds",
+         "as": "around 30 birds",
+         "on": [
+          "wp:Timing_of_major_life_events/p5/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The biggest coveys reported",
+        "other": true,
+        "stat": {
+         "id": "covey-max",
+         "fig": "150",
+         "unit": "birds",
+         "as": "up to 150 birds",
+         "on": [
+          "wp:Timing_of_major_life_events/p5/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is a fairly settled bird. The groups it forms in winter are called coveys, and a covey’s winter home range varied from 9.7 to 34.0 ha.",
+      "on": [
+       "wp:Timing_of_major_life_events/p4/s1",
+       "wp:Timing_of_major_life_events/p5/s1",
+       "wp:Timing_of_major_life_events/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "After feeding early in the morning a covey rests under cover. The cover overhead gives shade at midday; at the base it is open, which makes it easy to get away from predators.",
+      "on": [
+       "wp:Cover_requirements/p2/s1",
+       "wp:Cover_requirements/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-TX",
+       "US-NM",
+       "US-AZ"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Western Texas, New Mexico, Arizona",
+       "to": "Western Texas, New Mexico, Arizona"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "and southward",
+       "to": "and southward"
+      },
+      "why": "a direction: the book names no land south of the three states"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Texas is filled whole, though the book says only its west. The book’s “and southward” is a direction and is not drawn for it: the book names no land south of the three states.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-CO",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_taxonomy/p1/s1",
+      "from": "Colorado"
+     }
+    },
+    {
+     "area": "US-KS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_taxonomy/p1/s1",
+      "from": "Kansas"
+     }
+    },
+    {
+     "area": "US-OK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_taxonomy/p1/s1",
+      "from": "Oklahoma"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_taxonomy/p1/s1",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Texas, New Mexico and Arizona are filled from a book of 1903; Colorado, Kansas, Oklahoma and Mexico for a sentence of Wikipedia’s. Each is filled whole, though the first line below names only parts of the states, and in Mexico the range ends at the states the smaller line names. The places where people released the bird are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In the north its range begins in south-central Arizona, the north of New Mexico, the east-centre of Colorado and the south-west of Kansas. From there it runs south, across the west of Oklahoma and the west and centre of Texas, into Mexico.",
+      "on": [
+       "wp:Distribution_and_taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Mexico it reaches Hidalgo, Queretaro, Guanajuato, the north-east of Jalisco and the west of Tamaulipas.",
+      "on": [
+       "wp:Distribution_and_taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book gives its range as western Texas, New Mexico, Arizona and southward. It calls the bird generally dispersed, but far less numerous than the top-knot quails, and more southern.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have released it elsewhere: on Puerto Rico, in the Dominican Republic, Haiti, Jamaica and Cuba, and in four places of the United States (Hawaii, Nebraska, eastern Nevada and central Washington). It is thought to have taken hold only in the last two.",
+      "on": [
+       "wp:Distribution_and_taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The bird is widespread, and common all over its range.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "As a gamebird, this quail is popular.",
+      "on": [
+       "wp:Predators/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Most kills of this quail are the work of birds of prey, such as the northern harrier, the red-tailed hawk, the American kestrel, the prairie falcon and the great horned owl.",
+      "on": [
+       "wp:Predators/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In west Texas one watcher saw a male bring up the first brood of chicks, and the female meanwhile begin a second clutch.",
+      "on": [
+       "wp:Timing_of_major_life_events/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Two broods in one season are common, says Wikipedia’s article. It also cites one writer who thinks the quail of Oklahoma probably raise a single brood, and others who list the bird as single-brooded.",
+      "on": [
+       "wp:Timing_of_major_life_events/p2/s4",
+       "wp:Timing_of_major_life_events/p2/s6",
+       "wp:Timing_of_major_life_events/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In north-western Texas the birds took small seeds straight from the plant, where stripping them was easy. Fallen ones they left alone, presumably for being too small, or too difficult to find.",
+      "on": [
+       "wp:Food_habits/p3/s1",
+       "wp:Food_habits/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A nest may have old machinery for its shelter, or other junk that people made.",
+      "on": [
+       "wp:Cover_requirements/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People also commonly call it the blue quail, or the cottontop.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book calls it the Scaled Partridge or Blue Quail.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is Callipepla squamata. The 1903 book explains the Latin word squamata as “squamous, scale-like”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year. A line of Conservation (con1) takes from it only that the bird is widespread and common."
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives an adult’s weight too: 184 gram.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside the article’s span of 177–191 g, which stands on the face, and would add a row without news; the weight at birth is the figure only Wikidata has"
+  },
+  {
+   "say": "Wikidata’s “litter size” is 13.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s 9 to 16 and inside the book’s string of numbers; the clutch already shows two sources"
+  },
+  {
+   "say": "Good ground for it has low grasses with other small plants and shrubs; plants cover a tenth to a half of the ground, trees and shrubs stay under 2.0 m, and it keeps away from the thick growth along streams.",
+   "on": [
+    "wp:Preferred_habitat/p1/s2",
+    "wp:Preferred_habitat/p1/s3",
+    "wp:Preferred_habitat/p1/s4",
+    "wp:Preferred_habitat/p1/s5"
+   ],
+   "why": "the page stood at 60 statements; Habitat keeps the kind of land, the book’s desert and the distance from water"
+  },
+  {
+   "say": "In one dry spring (April to June) birds came to stock tanks to drink once in two or three days.",
+   "on": [
+    "wp:Preferred_habitat/p3/s2"
+   ],
+   "why": "one study’s dry months; the page stood at 60 statements, and the line on the open question of water says the general thing"
+  },
+  {
+   "say": "In Arizona birds have been reported 11 or 13 km away from any water; in Big Bend, Texas, winter coveys were seen 4.8 km and 11.3 km away.",
+   "on": [
+    "wp:Preferred_habitat/p2/s2",
+    "wp:Preferred_habitat/p2/s4"
+   ],
+   "why": "the ruler of the distance from water keeps the farthest and the nearest figure; four rows would say the same twice"
+  },
+  {
+   "say": "In the south-east of New Mexico the seeds of mesquite and of broom snakeweed were three quarters of the winter diet, and grasshoppers a staple of summer.",
+   "on": [
+    "wp:Food_habits/p5/s1",
+    "wp:Food_habits/p5/s3",
+    "wp:Food_habits/p5/s4"
+   ],
+   "why": "one study in one corner of one state; Food keeps to what the article says of the bird in general"
+  },
+  {
+   "say": "Jimsonweed and the berries of juniper were never eaten.",
+   "on": [
+    "wp:Food_habits/p2/s3"
+   ],
+   "why": "the sentence does not say where; its paragraph is about Oklahoma, and a line could not say so from the sentence alone"
+  },
+  {
+   "say": "Cholla was the roof, or a part of it, of 85% of the resting places studied.",
+   "on": [
+    "wp:Cover_requirements/p2/s5"
+   ],
+   "why": "a figure of one study in north-western Texas; the line on the midday rest says what the cover is for"
+  },
+  {
+   "say": "Night roosts were seen in yucca and tree cholla, in plants lower than 0.49 m.",
+   "on": [
+    "wp:Cover_requirements/p3/s1",
+    "wp:Cover_requirements/p3/s2"
+   ],
+   "why": "the page stood at 60 statements; Behaviour keeps the running, the coveys and the midday rest"
+  },
+  {
+   "say": "From September to November a covey keeps a steady territory, and one covey’s home range barely overlaps another’s, if at all.",
+   "on": [
+    "wp:Timing_of_major_life_events/p4/s3",
+    "wp:Timing_of_major_life_events/p4/s4"
+   ],
+   "why": "the page stood at 60 statements; the line on the settled bird and its winter home range says the main thing"
+  },
+  {
+   "say": "In Arizona most of one population apparently left its breeding ground for nearby foothills by the middle of November, and numbers rose again in March.",
+   "on": [
+    "wp:Timing_of_major_life_events/p4/s5",
+    "wp:Timing_of_major_life_events/p4/s7"
+   ],
+   "why": "one population, told with “apparently”; it sits oddly beside “fairly settled” and would need a line to explain"
+  },
+  {
+   "say": "In Oklahoma two thirds of the nests found lay in four kinds of place: dead Russian-thistle, machinery and junk, mixed small plants, soapweed yucca.",
+   "on": [
+    "wp:Cover_requirements/p4/s4"
+   ],
+   "why": "the fun fact on the old machinery tells the surprising part; the list needs four plant names explained"
+  },
+  {
+   "say": "Nests are made under tufts of grass, with a bush, a cactus or a yucca for shelter.",
+   "on": [
+    "wp:Cover_requirements/p4/s3"
+   ],
+   "why": "Nesting has its four tiles; the fun fact rests on the end of the same sentence"
+  },
+  {
+   "say": "In Arizona nesting probably starts only in early July; in Oklahoma eggs are usually laid from late April.",
+   "on": [
+    "wp:Timing_of_major_life_events/p1/s2",
+    "wp:Timing_of_major_life_events/p1/s3"
+   ],
+   "why": "the small line on the season already gives the book’s months and two regions of the article"
+  },
+  {
+   "say": "In March or April the winter coveys spread into places with less cover, at a time when fewer birds of prey are about.",
+   "on": [
+    "wp:Cover_requirements/p4/s1",
+    "wp:Cover_requirements/p4/s2"
+   ],
+   "why": "weighed as a fun fact; the three shown are things a child would sooner repeat"
+  },
+  {
+   "say": "Coyotes, snakes, foxes, bobcats and eagles are named among its predators, or its possible predators, in New Mexico and Colorado.",
+   "on": [
+    "wp:Predators/p1/s3",
+    "wp:Predators/p1/s4"
+   ],
+   "why": "lists of names, most of them of “potential” predators; the line on the birds of prey says who makes most kills"
+  },
+  {
+   "say": "One writer has its range largely match that of three plants: mesquite, condalia and cholla.",
+   "on": [
+    "wp:Plant_communities/p1/s1"
+   ],
+   "why": "three plant names a child does not know; the page stood at 60 statements"
+  },
+  {
+   "say": "Its line split off early from the rest of its genus, in the Pliocene.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs “genus” and “Pliocene” explained; not for a child of ten"
+  },
+  {
+   "say": "The 1903 book: sometimes it keeps company with Gambel’s Quail.",
+   "on": [
+    "desert"
+   ],
+   "why": "the article says nothing of the other quail, and the line on the desert was long enough"
+  },
+  {
+   "say": "The 1903 book gives the eggs’ size as averaging 1.30 × 1.00.",
+   "on": [
+    "eggslook"
+   ],
+   "why": "the book states no unit there; the article’s size in centimetres stands in a line instead"
+  },
+  {
+   "say": "The 1903 book: the grown male’s colour shades to rufous on the under parts behind the wings, with little or no orange-brown, and the head has no definite stripes.",
+   "on": [
+    "look",
+    "crest"
+   ],
+   "why": "details of a key for telling skins apart; the look has the main colours and the lead the scales and the crest"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s typical length is 25.4–30.5 cm; the 1903 book’s grown male is 10.00–11.00 inches, 25.4–27.9 cm, inside that span. The article’s figure stands on the face, the book’s on the ruler beside it, named as a male’s.",
+  "The wings: the article gives 38 cm, under the same “typically” that stands before the length; the name over the figure carries the hedge. The book’s “extent” of the male, 14.50–15.50 inches (36.8–39.4 cm), is shown as his spread of wings, as on the other pages that rest on this book. The game card prints 36 cm, a little under the book’s span; the card’s figure is not a source and is not shown.",
+  "The book’s measures are of the adult male only (they stand after “Adult ♂:”); of the female it says only that her size is rather less. The rows of the ruler and the note under it say so.",
+  "The weight: the article’s 177–191 g stands on the face, again under “typically” (in the name over the figure). Wikidata’s adult weight, 184 gram, lies inside it and is among the candidates. Wikidata’s 10.3 gram is marked “birth weight” and is shown on a ruler under the name “At birth, by Wikidata”; for a bird that is the weight at hatching. The item does not say whether it is a mean.",
+  "The clutch: the article has 9 to 16 eggs (in its opening and again in the body, where it adds that most clutches have 12–14). The book prints “8–10–12–16 in number”: a string of four numbers whose meaning it does not explain (perhaps from 8 to 16, most often 10 or 12). The page shows the book’s own words under the article’s figure and does not interpret them. Wikidata’s “litter size: 13” lies inside both and is not shown.",
+  "The eggs’ size: the article gives centimetres (told in a line). The book’s “averaging 1.30 × 1.00” has no unit; by the book’s habit it is inches (about 3.3 by 2.5 cm, a little over the article’s spans). Not shown, because the unit is not stated.",
+  "The season: the book has March to September. The article gives egg laying by region: in Texas and Mexico from March until June, in New Mexico from April until September (both told in the small line), and elsewhere says that in Arizona nesting probably starts only in early July and that in Oklahoma the first eggs usually come late in April (among the candidates). The sources do not contradict each other; the book’s span is the widest.",
+  "Broods: the article says in one sentence that two broods in a season are common, and in the next two cites writers for whom the bird is single-brooded (one of them “probably”, for Oklahoma). It does not settle the matter, and the page tells both under the fun fact of the male with the first brood.",
+  "Water: the book calls it a bird of the desert, often far from water; the article says that a need for open water is not established and is debated. The ruler shows two of the article’s distances: 16 to 24 km in New Mexico (“not unusual”) and, for winter, usually within 2.01 km. They are from different writers, places and seasons; the names of the rows say which.",
+  "“Covey”: the article uses the word without explaining it. The page says that the groups formed in winter are called coveys, which rests on the sentence that counts the birds of a winter covey.",
+  "The map, the book: “Western Texas, New Mexico, Arizona” fills the three states whole, as “Lives”; Texas whole though the book says its west (the rule of names). “And southward” is a direction, names no land and is not drawn for the book.",
+  "The map, the article: Colorado, Kansas and Oklahoma are filled as “Lives” for the sentence that gives the range (clause “part”: it names the east-centre, the south-west and the west of them). The first two are also the northern ends of the range in that sentence; they join the other fills, so the clause “end” would fill them as well. Mexico is filled whole (clause “named”: the sentence has the range run into Mexico), though the range ends at the five states the sentence names, in the middle of the country; Baja California, the south and Yucatan are filled with it. The five states are not filled as areas of their own: four of them would stand apart from the other fills, and Mexico holds all five.",
+  "The map, not filled: the lands where the bird was introduced (five islands of the Caribbean, Hawaii, Nebraska, Nevada, Washington). The article counts it as established in two of them alone, eastern Nevada and central Washington; those are cut-off populations, which the rule does not fill. A line of Range tells them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status and no year (status_read); a line of Conservation takes from that sentence only that the bird is widespread and common.",
+  "“Gamebird”: the article’s one sentence says only that it is a popular one; the page does not say more about hunting.",
+  "The birds of prey: the sentence on who makes most kills stands in a paragraph that begins with Arizona; the sentence itself names no place, and the line names none.",
+  "“Bluish-plumbeous” is the book’s word (plumbeous: the colour of lead). The page keeps the word and sets the article’s “bluish gray” before it.",
+  "The signs for male and female in the book’s passages (after “Adult” and before “little different”) stand in a font the page carries; no passage had to be left out for a sign.",
+  "Not used from Wikidata: the range map image (no source; a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements, the most a page should have; the cuts made for it are among the candidates."
+ ]
+}

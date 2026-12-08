@@ -1,0 +1,26 @@
+{
+ "bird": "Ardea alba",
+ "files": {
+  "sections/wikipedia/Great_egret.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_egret",
+   "fetched": "2026-12-06T16:57:14Z",
+   "bytes": 289682,
+   "sha256": "7b3f1475398bf25504892dc3972d764930c932d99eedcca06c44c38022132f92",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q130730.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q130730.json",
+   "fetched": "2026-12-06T16:57:50Z",
+   "bytes": 255195,
+   "sha256": "f6971321e172d68167d8cb0485f95a069befe8434f7e50fff5098c1b6293e7a7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q130730.html": {
+   "url": "https://www.wikidata.org/wiki/Q130730",
+   "fetched": "2026-12-06T16:57:29Z",
+   "bytes": 909927,
+   "sha256": "cdcbefa882534f3b18773a5c7ed862a55a4d30eadc6d40326ebaf4c31140ac1d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "bird": "Upupa epops",
+ "fills": [
+  {
+   "area": "su-PAZ",
+   "kind": "lives",
+   "words": "It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia",
+   "fact": "map2"
+  },
+  {
+   "area": "EGY",
+   "kind": "lives",
+   "words": "It is found in the Azores and Madeira, while common (and partially resident) in the Canaries, Northern Africa, Egypt and Nubia",
+   "fact": "map2"
+  },
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Asia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Southward it is generally distributed throughout Europe",
+   "why": "not filled for these words: they begin with a direction (“Southward”) and do not say from where",
+   "fact": "nd4"
+  },
+  {
+   "words": "Devon, Dorset, Wilts, Hants, Surrey, Sussex, Kent",
+   "why": "counties where some have nested from time to time; no area of the map’s set has the name of one",
+   "fact": "nd1"
+  },
+  {
+   "words": "its most southern winter-quarters being, as far as is known, between Abyssinia and Senegambia",
+   "why": "limits: the book says between which two lands its most southern winter quarters lie, as far as was known",
+   "fact": "nd2"
+  },
+  {
+   "words": "temperate Asia up to Mongolia, and has occurred in Japan",
+   "why": "a part of a continent told by its climate, with a limit (“up to”); and of Japan the book says only that the bird has occurred there",
+   "fact": "nd3"
+  }
+ ]
+}

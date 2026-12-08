@@ -1,0 +1,846 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phylloscopus trochilus",
+ "common": "Willow Warbler",
+ "card": {
+  "id": 572,
+  "common": "Willow Warbler",
+  "set": "promoUK",
+  "points": 1.0,
+  "wingspan_cm": 19,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These birds molt twice per year, an unusual trait among warblers.",
+  "power": "Choose 1 other player. For each action cube on their [forest], tuck 1 [card] from the deck behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 195,
+   "page": "69",
+   "lines": [
+    [
+     195,
+     2
+    ],
+    [
+     195,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "69",
+     "text_layer": "THE WILLOW-WREN. Phylloscopus trochilus (Linnaeus).",
+     "text": "THE WILLOW-WREN. Phylloscopus tróchilus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Phylloscopus trochilus (Linnaeus)",
+       "scan": "Phylloscopus tróchilus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Willow-Wren”, Phylloscopus trochilus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 195,
+   "page": "69",
+   "lines": [
+    [
+     195,
+     4
+    ],
+    [
+     195,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "69",
+     "text_layer": "The Willow-Wren makes its appearance in the southern portions of this country about the first week in April, and from that time until the middle of September it is by far the most abundant of the three species of small greenish-yellow Warblers which annually visit us.",
+     "text": "The Willow-Wren makes its appearance in the southern portions of this country about the first week in April, and from that time until the middle of September it is by far the most abundant of the three species of small greenish-yellow Warblers which annually visit us.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 195,
+   "page": "69",
+   "lines": [
+    [
+     195,
+     8
+    ],
+    [
+     195,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "69",
+     "text_layer": "In England it is generally distributed, although somewhat local in Cornwall; and it is common in suitable parts of Wales.",
+     "text": "In England it is generally distributed, although somewhat local in Cornwall; and it is common in suitable parts of Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 195,
+   "page": "69",
+   "lines": [
+    [
+     195,
+     10
+    ],
+    [
+     195,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "69",
+     "text_layer": "To the mainland of Scotland it is a regular and abundant summervisitor, and in the northern districts its numbers have considerably increased of late years; but to the Outer Hebrides, Orkneys and Shetlands (as well as the Faeroes) it appears to be only a wanderer, chiefly in autumn.",
+     "text": "To the mainland of Scotland it is a regular and abundant summer-visitor, and in the northern districts its numbers have considerably increased of late years; but to the Outer Hebrides, Orkneys and Shetlands (as well as the Færoes) it appears to be only a wanderer, chiefly in autumn.",
+     "differences": [
+      {
+       "text_layer": "summervisitor",
+       "scan": "summer-visitor"
+      },
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 195,
+   "page": "69",
+   "lines": [
+    [
+     195,
+     17
+    ],
+    [
+     195,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "69",
+     "text_layer": "The Willow-Wren ranges nearly as far as the northern extremity of the Continent in summer, while southward it breeds throughout the greater part of Europe down to the Straits of Gibraltar, and eastward to the Caucasus; in Siberia to as far as the valley of the Yenesei.",
+     "text": "The Willow-Wren ranges nearly as far as the northern extremity of the Continent in summer, while southward it breeds throughout the greater part of Europe down to the Straits of Gibraltar, and eastward to the Caucasus; in Siberia to as far as the valley of the Yenesei.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 195,
+   "page": "69",
+   "lines": [
+    [
+     195,
+     21
+    ],
+    [
+     196,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "69",
+     "text_layer": "Its winter-quarters may be said to begin in the south of France, and extend throughout the basin of the Mediterranean; but the majority",
+     "text": "Its winter-quarters may be said to begin in the south of France, and extend throughout the basin of the Mediterranean; but the majority",
+     "differences": []
+    },
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "of birds pass on to the oases of Africa, and some even to Cape Colony.",
+     "text": "of birds pass on to the oases of Africa, and some even to Cape Colony.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n194/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     4
+    ],
+    [
+     196,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "The domed nest, loosely constructed of dry grass, and always lined with feathers, is generally placed among long herbage on the ground, but sometimes at the foot of a bush; exceptionally up to four feet from the ground, or even in a hole in a wall.",
+     "text": "The domed nest, loosely constructed of dry grass, and always lined with feathers, is generally placed among long herbage on the ground, but sometimes at the foot of a bush; exceptionally up to four feet from the ground, or even in a hole in a wall.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     7
+    ],
+    [
+     196,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "The shape of the nest has procured for this species and its congeners the name of \"Oven-birds\"; while in many places the Willow- Wren is also known as the \" Hay-bird,\" from the dry materials employed, or perhaps from the fact that the nest is often found in the corner of a hay-field.",
+     "text": "The shape of the nest has procured for this species and its congeners the name of “Oven-birds”; while in many places the Willow-Wren is also known as the “Hay-bird,” from the dry materials employed, or perhaps from the fact that the nest is often found in the corner of a hay-field.",
+     "differences": [
+      {
+       "text_layer": "\"Oven-birds\"",
+       "scan": "“Oven-birds”"
+      },
+      {
+       "text_layer": "Willow- Wren",
+       "scan": "Willow-Wren"
+      },
+      {
+       "text_layer": "\" Hay-bird,\"",
+       "scan": "“Hay-bird,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     12
+    ],
+    [
+     196,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "The 6-8 eggs are white, blotched and speckled with much lighter red than is the case with the eggs of the Chiffchaff, but exceptionally they are pure white: average measurements '62 by 46 in.",
+     "text": "The 6–8 eggs are white, blotched and speckled with much lighter red than is the case with the eggs of the Chiffchaff, but exceptionally they are pure white: average measurements ·62 by ·46 in.",
+     "differences": [
+      {
+       "text_layer": "'62 by 46",
+       "scan": "·62 by ·46"
+      },
+      {
+       "text_layer": "6-8",
+       "scan": "6–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     14
+    ],
+    [
+     196,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "In England the first brood is hatched about the middle of May, a second being often produced in June.",
+     "text": "In England the first brood is hatched about the middle of May, a second being often produced in June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     16
+    ],
+    [
+     196,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "The merry song of the Willow- Wren, consisting of a few often-repeated notes, may be heard during the season in nearly every coppice; and sometimes calls attention in our London parks to a begrimed songster which would otherwise be almost unrecognizable.",
+     "text": "The merry song of the Willow-Wren, consisting of a few often-repeated notes, may be heard during the season in nearly every coppice; and sometimes calls attention in our London parks to a begrimed songster which would otherwise be almost unrecognizable.",
+     "differences": [
+      {
+       "text_layer": "Willow- Wren",
+       "scan": "Willow-Wren"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     23
+    ],
+    [
+     196,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "Inasmuch as its food consists chiefly of flies, aphides^ and other insects, this species is useful to the gardener, although it pecks and damages currants and other fruit to an unimportant extent.",
+     "text": "Inasmuch as its food consists chiefly of flies, aphides, and other insects, this species is useful to the gardener, although it pecks and damages currants and other fruit to an unimportant extent.",
+     "differences": [
+      {
+       "text_layer": "aphides^",
+       "scan": "aphides,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     27
+    ],
+    [
+     196,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "The adult male in spring has the upper parts olive-green, yellower on the rump; a yellowish streak over the eye and ear-coverts; wings and tail olive-brown, margined with greenish-yellow; under parts yellowish-white, more sulphur-coloured on the flanks; under wing-coverts brimstone-yellow; bill, legs and feet brown.",
+     "text": "The adult male in spring has the upper parts olive-green, yellower on the rump; a yellowish streak over the eye and ear-coverts; wings and tail olive-brown, margined with greenish-yellow; under parts yellowish-white, more sulphur-coloured on the flanks; under wing-coverts brimstone-yellow; bill, legs and feet brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     31
+    ],
+    [
+     196,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "Length 4*9 in.; wing 27 in.; tarsus 7 in.",
+     "text": "Length 4·9 in.; wing 2·7 in.; tarsus ·7 in.",
+     "differences": [
+      {
+       "text_layer": "4*9",
+       "scan": "4·9"
+      },
+      {
+       "text_layer": "27",
+       "scan": "2·7"
+      },
+      {
+       "text_layer": "tarsus 7",
+       "scan": "tarsus ·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     31
+    ],
+    [
+     196,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "Length 4*9 in.",
+     "text": "Length 4·9 in.",
+     "differences": [
+      {
+       "text_layer": "4*9",
+       "scan": "4·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 196,
+   "page": "70",
+   "lines": [
+    [
+     196,
+     32
+    ],
+    [
+     196,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 196,
+     "page": "70",
+     "text_layer": "wing 27 in.",
+     "text": "wing 2·7 in.",
+     "differences": [
+      {
+       "text_layer": "27",
+       "scan": "2·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n195/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "range2",
+     "range4",
+     "range5",
+     "size1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "voice2",
+     "food1",
+     "size2",
+     "size3",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 195,
+   "parts": [
+    [
+     "Occurrences of this",
+     "been recorded."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 196,
+   "parts": [
+    [
+     "It is not improbable",
+     "Northern Africa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 196,
+   "parts": [
+    [
+     "When the bird",
+     "are displayed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 196,
+   "parts": [
+    "tarsus 7 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "range2",
+  "range4",
+  "range5",
+  "size1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "voice2",
+  "food1",
+  "size2",
+  "size3",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "bird": "Fulica americana",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "Entire temperate North America",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico, Central America, and West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Mexico, Central America, and West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "lives",
+   "words": "Mexico, Central America, and West Indies",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "all-year",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "all-year",
+   "words": "Caribbean",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "even to Alaska",
+   "why": "a limit (“even to”): the book says how far the range reaches, so these words fill nothing. Alaska lies inside North America, which is filled whole for other words of the book",
+   "fact": "nd1"
+  },
+  {
+   "words": "sometimes Greenland",
+   "why": "the book has the bird there only sometimes, so these words fill nothing. Greenland lies inside North America, which is filled whole for other words of the book",
+   "fact": "nd2"
+  },
+  {
+   "words": "resident in the South",
+   "why": "the book does not say which lands it means by the South: the southern states of the United States, or the south of the whole range. No area is filled for it",
+   "fact": "nd3"
+  }
+ ]
+}

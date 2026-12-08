@@ -420,6 +420,7 @@
     {
      "area": "AU-QLD",
      "kind": "lives",
+     "rule": "end",
      "word": {
       "id": "mapw1",
       "wpw": "wp:Distribution_and_habitat/p1/s1",
@@ -429,6 +430,7 @@
     {
      "area": "AU-VIC",
      "kind": "lives",
+     "rule": "end",
      "word": {
       "id": "mapw2",
       "wpw": "wp:Distribution_and_habitat/p1/s1",
@@ -633,8 +635,8 @@
   {
    "id": "nf-span",
    "what": "wingspan",
-   "none": "a wingspan. Wikipedia gives one figure for it, smaller than half the bird’s length in the same sentence.",
-   "looked": "Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, smaller than half the bird’s length in the same sentence, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
+   "none": "a wingspan. Wikipedia gives one figure for it, about half the bird’s length, which stands beside it.",
+   "looked": "Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, about half the bird’s length, which stands beside it, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
    "stands": true
   }
  ],

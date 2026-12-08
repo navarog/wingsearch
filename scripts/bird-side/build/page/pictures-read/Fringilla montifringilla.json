@@ -1,0 +1,25 @@
+{
+ "bird": "Fringilla montifringilla",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf353",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a thin twig, seen from behind with its head turned to the left. It has a short pointed bill, scale-like marks on its head and back, and dark wings with pale bars; a few leaves hang from the twig below it.",
+   "agrees": true,
+   "remark": "The figure is a black-ink wood engraving of a small finch seen from behind, clinging to a thin twig, with its head in profile to the left; the bill is short and pointed, the head and back carry scale-like dark markings, the dark wings show pale bars, and three leaves hang from the twig at the lower left. Nothing in the line is absent from the picture. It leaves out the pale ring round the eye, the pale shoulder patch, the white rump between the wings, the dark forked tail pointing to the lower right, the tuft of grass and moss at the lower right, and the faint foliage and sky lines of the background.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf353",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 185, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head FRINGILLINAE (with the AE ligature) and the printed page number 185, and the figure stands in the upper part of the page, above the heading THE BRAMBLING and the text. I searched all four quarters and read no name, initials or monogram; the only marks that might be mistaken for lettering are small curled tendrils of the moss at the bottom of the lower-right quarter, which do not form letters. That the book is by Saunders and of 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

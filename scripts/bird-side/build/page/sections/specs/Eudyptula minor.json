@@ -1,0 +1,1008 @@
+{
+ "bird": "Eudyptula minor",
+ "slug": "little-penguin",
+ "name": "Little Penguin",
+ "sources": {
+  "wikipedia": "Little_penguin",
+  "wikidata": "Q203628"
+ },
+ "why": [
+  "The lead is the bird’s size: the article opens by calling it the smallest penguin there is, and a child can hold that against a ruler. The book gives no picture of the bird, so the page opens with that ruler: how tall the bird grows, its beak, and the length an 1873 book measured.",
+  "Where the sources give numbers they are drawn: the shares of fish and squid in one study, the usual dive against the deepest, an average life against the longest, one colony before and after its sheepdogs. Habitat has no part of its own: the bird’s place is the sea and the shore, which the lead and Range tell. Most of the article speaks of the penguins of Australia, which it also treats as a species of their own; the page says of them what the sentences say and tells the split under Its names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The smallest penguin",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the world’s penguins, this species is the smallest.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How tall Eudyptula penguins grow",
+        "stat": {
+         "id": "tall",
+         "fig": "30–33",
+         "unit": "cm",
+         "as": "typically grow to between 30 and 33 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "How long its beak is",
+        "other": true,
+        "stat": {
+         "id": "beak",
+         "fig": "3–4",
+         "unit": "cm",
+         "as": "3–4 cm",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "Total length in an 1873 book",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "The 1873 book gives a “total length”; Wikipedia’s figure is how tall the birds grow."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It spends the day diving for food and goes back to a burrow on the shore when dusk falls.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In Victoria, on Phillip Island, the penguins’ “parade” over Summerland Beach each night has drawn tourists since the 1920s.",
+      "on": [
+       "wp:Victoria/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy Eudyptula penguins are, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "1.5",
+        "unit": "kg",
+        "as": "on average weigh 1.5 kg",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A grown male",
+       "stat": {
+        "id": "w-m",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "A grown female",
+       "stat": {
+        "id": "w-f",
+        "wd": "P2067:3"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The upper parts and the head are blue. The feathers over the ears are slate-grey and fade to white underneath, from chin to belly.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The beak is dark grey-black. The feet are pink on top, with black soles and black webbing.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1873 book gives its measures in inches: total length 19, extent of flippers 14, length of flipper 5, and the bill 1·75 along the ridge.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts small fish, cephalopods and crustaceans. To find them it travels and dives a great deal, even down to the sea floor.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fish in the diet",
+        "stat": {
+         "id": "fish",
+         "fig": "76",
+         "unit": "%",
+         "as": "76% fish",
+         "on": [
+          "wp:Feeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Squid in the diet",
+        "other": true,
+        "stat": {
+         "id": "squid",
+         "fig": "24",
+         "unit": "%",
+         "as": "24% squid",
+         "on": [
+          "wp:Feeding/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "What one researcher’s analysis of a penguin diet found."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "That researcher, Tom Montague, studied the feeding of one population in Victoria for two years. Nineteen kinds of fish were recorded, pilchard and anchovy most of all, and the fish were usually under 10 cm long.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "An 1873 book has an account of penguins that were cut open: crustaceans, small fish and sea plants were found in their stomachs.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food4q",
+      "quote": "food1",
+      "from": "among beautiful beds of coral",
+      "to": "it paddles about"
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Timing/p3/s1",
+        "from": "one or two (on rare occasions, three)"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "usually two in number",
+         "to": "usually two in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "36",
+        "unit": "days",
+        "as": "up to 36 days",
+        "on": [
+         "wp:Timing/p3/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a burrow in sand close to the sea. The birds dig it with their feet, or take one that other animals dug earlier.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A nest may also be in a cave, in a crack in the rock or under a log, or in things people made: nest boxes, pipes, wood stacks and buildings.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are white or lightly mottled with brown, and one to four days pass between one egg and the next.",
+      "on": [
+       "wp:Timing/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1873 book has the eggs laid in a shallow “artificial burrow”, or in a natural crevice among the rocks, and calls them very rounded.",
+      "on": [
+       "nest5",
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "nest2q",
+      "quote": "size3",
+      "from": "measuring 2·2 inches in length",
+      "to": "in breadth"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Half its dives are no deeper than",
+        "stat": {
+         "id": "dive-half",
+         "fig": "2",
+         "unit": "m",
+         "as": "no deeper than 2 m",
+         "on": [
+          "wp:Feeding/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "The deepest dive on record",
+        "other": true,
+        "stat": {
+         "id": "dive-max",
+         "fig": "66.7",
+         "unit": "m",
+         "as": "66.7 metres",
+         "on": [
+          "wp:Feeding/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "An average dive lasts 21 seconds; the longest on record, 90 seconds."
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It may hunt at night too, but it never visits its burrow by day: it is the only penguin that is on land strictly at night.",
+      "on": [
+       "wp:Foraging_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1873 book says it makes a loud croaking noise.",
+      "on": [
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "voice1q",
+      "quote": "nest4",
+      "from": "where large companies are breeding together",
+      "to": "constant angry altercation"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The species’ average life",
+        "stat": {
+         "id": "life",
+         "fig": "6.5",
+         "unit": "years",
+         "as": "6.5 years",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "In captivity one may, very rarely, reach",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "25",
+         "unit": "years",
+         "as": "up to 25 years",
+         "on": [
+          "wp:Description/p3/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "the south coast of Australia generally",
+       "to": "the south coast of Australia generally"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "all round our coasts",
+       "to": "all round our coasts"
+      },
+      "why": "these words hold no name of a land, so the rule of names fills nothing for them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "the Island of Kapiti, in Cook’s Strait",
+       "to": "the Island of Kapiti, in Cook’s Strait"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "the seas surrounding Tasmania",
+       "to": "the seas surrounding Tasmania"
+      },
+      "why": "the book places the bird in the seas round that land, and a sea is not a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "in Bass’s Strait",
+       "to": "in Bass’s Strait"
+      },
+      "why": "a strait is a stretch of water, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The whole mainland of Australia is filled, though the book speaks of its south coast. Tasmania and New Zealand are filled for sentences of Wikipedia’s: the book speaks of the seas round Tasmania, and its “our coasts” name no land.",
+    "on": [
+     "range1",
+     "range2",
+     "wp:Tasmania/p1/s1",
+     "wp:Feeding/p3/s5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-AUA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Tasmania/p1/s1",
+      "from": "Tasmania"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Feeding/p3/s5",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Australian mainland is filled from a book of 1873, Tasmania and New Zealand for sentences of Wikipedia’s. The whole mainland is filled, though a line below has the bird only across the south of Australia. Chile and Namibia, where a line below tells of sightings, are not filled.",
+    "of": [
+     "map2",
+     "mapw2",
+     "mapw1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "An 1873 book on New Zealand’s birds says it occurs all round the coasts there, and that large numbers go to the island of Kapiti to breed.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The same book calls it abundant in the seas round Tasmania, in Bass’s Strait and on Australia’s south coast generally.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The Australian little penguin has its home across the south of Australia; that includes Tasmania, Victoria, New South Wales, the Jervis Bay Territory, South Australia and Western Australia.",
+      "on": [
+       "wp:Australia/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Chile has reported sightings of these penguins, and the first sighting on record of a live one on Ichaboe Island, Namibia, was in April 2005.",
+      "on": [
+       "wp:Outside_of_Australasia/p1/s1",
+       "wp:Outside_of_Australasia/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Under the Wildlife Act 1953, a law of New Zealand, Eudyptula penguins are classed as “at risk – declining”.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Predatory mammals brought in by people are its greatest danger on land: foxes, cats, dogs, rats, stoats and ferrets among them.",
+      "on": [
+       "wp:Introduced_predators/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Off Warrnambool in Victoria lies Middle Island. Foxes could cross to its penguins by a sand bridge at low tide, and preyed on them heavily. Maremma sheepdogs were then used to guard the colony, which helped it recover.",
+      "on": [
+       "wp:Foxes/p1/s3",
+       "wp:Foxes/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The colony in 2001",
+        "stat": {
+         "id": "pop01",
+         "fig": "600",
+         "unit": "birds",
+         "as": "approximately 600 penguins",
+         "on": [
+          "wp:Foxes/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "By 2017, with sheepdogs on guard",
+        "other": true,
+        "stat": {
+         "id": "pop17",
+         "fig": "100",
+         "unit": "birds",
+         "as": "100 birds",
+         "on": [
+          "wp:Foxes/p1/s5"
+         ]
+        }
+       }
+      ],
+      "note": "In 2005 fewer than 10 penguins were left."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "At the rehabilitation centre on Phillip Island, a penguin that comes in oiled is first put into a knitted sweater, which keeps it from trying to preen the oil off by itself.",
+      "on": [
+       "wp:Oil_spill_response/p1/s1",
+       "wp:Oil_spill_response/p1/s2",
+       "wp:Oil_spill_response/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The BBC reported in December 2015 that the two dogs then on patrol on Middle Island were called Eudy and Tula, after Eudyptula, the scientific word for this penguin.",
+      "on": [
+       "wp:Management_of_introduced_predators/p2/s5",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is the only kind of penguin able to produce more than one clutch in a single breeding season, though few populations do.",
+      "on": [
+       "wp:Timing/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its slate-blue plumage has earned it the names fairy penguin, blue penguin and little blue penguin. Its Māori name is kororā.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book heads its account “Blue Penguin”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Reinhold Forster, a German naturalist, was the first to describe it, in 1781.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In 2016 a study named the Australian little penguin a species of its own, Eudyptula novaehollandiae; a study of 2019 backed the split. Eudyptula minor then belongs to New Zealand alone, and the other species lives in Australia and in Otago.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5",
+       "wp:Taxonomy/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1873 book wrote of one species, found all round New Zealand’s coasts and abundant too round Tasmania and on the south coast of Australia.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A fresh egg typically weighs about 55 g.",
+   "on": [
+    "wp:Timing/p3/s2"
+   ],
+   "why": "would want a ruler beside Wikidata’s 52 gram for a hatchling, and Nesting is full"
+  },
+  {
+   "say": "Chicks are kept warm by a parent for 18 to 38 days, and fledge at seven to eight weeks.",
+   "on": [
+    "wp:Timing/p3/s4"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch and the days on the eggs"
+  },
+  {
+   "say": "Father and mother both sit on the eggs and both rear the chicks.",
+   "on": [
+    "wp:Timing/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Australian little penguins preen to stay waterproof: a little oil from a gland over the tail is rubbed onto each feather.",
+   "on": [
+    "wp:Foraging_behaviour/p3/s4",
+    "wp:Foraging_behaviour/p3/s5"
+   ],
+   "why": "said of the Australian bird by name; the sweater among the fun facts already tells of preening"
+  },
+  {
+   "say": "They tend to land a few together, which gives some defence against predators.",
+   "on": [
+    "wp:Timing/p4/s2"
+   ],
+   "why": "the page passed 60 statements; the line on the night keeps the burrow and the dark"
+  },
+  {
+   "say": "Less often it eats jellyfish, seahorses, eels and the larvae of crabs; jellyfish were once taken for an accident and turned out to be sought.",
+   "on": [
+    "wp:Feeding/p1/s6",
+    "wp:Feeding/p4/s4"
+   ],
+   "why": "the page ran long; Food keeps the main prey and the one study"
+  },
+  {
+   "say": "In New Zealand its important prey includes arrow squid, slender sprat, red cod, ahuru and a gudgeon.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "a list of names a child does not know; the article has it twice"
+  },
+  {
+   "say": "Krill is an important crustacean in its diet; it swarms at the surface by day.",
+   "on": [
+    "wp:Feeding/p4/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Tasmania has the most of Australia’s birds: estimates run between 110,000 and 190,000 pairs that breed, and under 5% of them are on the main island.",
+   "on": [
+    "wp:Tasmania/p1/s1"
+   ],
+   "why": "a count for one state, of the Australian bird by name; no source in hand counts the whole species"
+  },
+  {
+   "say": "By an estimate, about 32,000 adults breed on Phillip Island.",
+   "on": [
+    "wp:Victoria/p1/s2"
+   ],
+   "why": "a count of one colony; the page shows Middle Island’s, which has a before and an after"
+  },
+  {
+   "say": "Two big oil spills hurt its populations: one off the north of Tasmania in 1995, one in 2011 off New Zealand.",
+   "on": [
+    "wp:Oil_spills/p1/s3"
+   ],
+   "why": "Conservation has its four tiles; the sweater among the fun facts tells of oil"
+  },
+  {
+   "say": "Linus Torvalds, who began Linux, was once pecked by one on a holiday in Australia; reportedly that is how a penguin came to be Linux’s mascot.",
+   "on": [
+    "wp:Mascots_and_logos/p1/s1",
+    "wp:Mascots_and_logos/p1/s2"
+   ],
+   "why": "about a person more than the bird, and hedged; a child of ten may not know Linux"
+  },
+  {
+   "say": "In 1987 Phillip Island’s penguins drew more visitors from abroad than Uluru did.",
+   "on": [
+    "wp:Tourism/p1/s3"
+   ],
+   "why": "about tourism; the lead already has the parade"
+  },
+  {
+   "say": "Oddball was the first sheepdog to show the idea works, and a film of 2015 bears the dog’s name.",
+   "on": [
+    "wp:Management_of_introduced_predators/p2/s4"
+   ],
+   "why": "the fun fact of Eudy and Tula is the better dog story; three fun facts are the most"
+  },
+  {
+   "say": "In Chile it goes by three Spanish names.",
+   "on": [
+    "wp:Outside_of_Australasia/p1/s1"
+   ],
+   "why": "the sentence does not say what the names mean, and the page cannot translate them"
+  },
+  {
+   "say": "Melanosomes pack its feathers; they give the blue and help against water.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "a hard word that no source in hand explains"
+  },
+  {
+   "say": "A female is grown up at two years, a male at three.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "said of the Australian bird by name; the page ran long"
+  },
+  {
+   "say": "While it has chicks, a parent’s trip for food lasts a day on average and stays within 30 km of the nest.",
+   "on": [
+    "wp:Foraging_behaviour/p2/s3"
+   ],
+   "why": "the page ran long; Behaviour has its four tiles"
+  },
+  {
+   "say": "Ringed birds show how far one may travel: one ringed in the east of Victoria turned up dead in South Australia.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "single birds; Where it lives is full"
+  },
+  {
+   "say": "On New Zealand’s mainland its numbers have fallen by 60 to 70% since the 1960s.",
+   "on": [
+    "wp:Conservation/p1/s6"
+   ],
+   "why": "the sentence stands among others on one subspecies and it is not clear of which birds it speaks"
+  },
+  {
+   "say": "Along 3.3 km of a highway in New Zealand a fence was put up in 2019 to keep penguins off the road; since then no road death is on record there.",
+   "on": [
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "the page ran long; Conservation tells the sheepdogs of Middle Island"
+  },
+  {
+   "say": "Tasmanian devils, brought in 2012 to Maria Island, wiped out a colony of 3,000 pairs.",
+   "on": [
+    "wp:Native_predators/p2/s1"
+   ],
+   "why": "grim, and Conservation is full"
+  },
+  {
+   "say": "In ideal conditions a pair can raise two clutches, or even three, in one long season.",
+   "on": [
+    "wp:Timing/p2/s3"
+   ],
+   "why": "the fun fact says that it can lay more than once; a fact has one line here"
+  },
+  {
+   "say": "Most colonies are on islands off the coast, away from feral predators and from people.",
+   "on": [
+    "wp:Australia/p1/s2"
+   ],
+   "why": "the page passed 60 statements"
+  },
+  {
+   "say": "Colonies in New Zealand are often small and scattered, some with fewer than 10 pairs.",
+   "on": [
+    "wp:New_Zealand/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A young bird has a shorter bill and paler upper parts; like every penguin’s, the wings are flippers.",
+   "on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s1"
+   ],
+   "why": "plain facts; Size and look has its four tiles"
+  },
+  {
+   "say": "Its eyes are pale silvery grey, bluish grey or hazel.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "In 2026 Victoria set out to vaccinate two colonies against bird flu; one penguin on Phillip Island had died of it in August.",
+   "on": [
+    "wp:Mass_mortalities/p4/s1",
+    "wp:Mass_mortalities/p4/s2"
+   ],
+   "why": "news of this year, which may read differently soon"
+  },
+  {
+   "say": "An 1873 book: the eggs are greenish white at first, but always much soiled or stained by the bird.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s line gives the colour; the book’s shape and inches are shown"
+  },
+  {
+   "say": "An 1873 book: it goes probably to other islands like Kapiti to breed as well.",
+   "on": [
+    "range1"
+   ],
+   "why": "a guess of the book’s; the line keeps to Kapiti"
+  },
+  {
+   "say": "An 1873 book: its swimming powers are so great that it stems the waves of the most turbulent seas.",
+   "on": [
+    "food1"
+   ],
+   "why": "the quotation under Food keeps the coral and the sea-weed from the same passage"
+  },
+  {
+   "say": "An 1873 book: where many breed together they seem to quarrel without end.",
+   "on": [
+    "nest4"
+   ],
+   "why": "shown in the book’s own words under the voice"
+  },
+  {
+   "say": "An 1873 book: the bill is 2 inches along the edge of the lower mandible, the tarsus 1, the middle toe with its claw 2·5.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page passed 60 statements; the line keeps the length, the flippers and the ridge of the bill"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Which bird: the card’s Little Penguin is Eudyptula minor. The article’s opening has that bird in Australia as well as New Zealand. Its later sections follow a study of 2016: they give Australia and Otago to a second species, E. novaehollandiae, leave E. minor to the rest of New Zealand, and speak mostly of “Australian little penguins”. The page is written of the little penguin in the wide sense, as the opening, the game card (continent: Oceania) and the 1873 book have it. Where a sentence is about the Australian bird by name, the line says so (rng2, nam3); the lines on Phillip Island and Middle Island (lead2b, con2, pop01, pop17, ff1, ff2) are about colonies in Victoria, and name their place.",
+  "The map, New Zealand: the book’s “all round our coasts” means New Zealand, since it is a book on that country’s birds, but the words hold no name. By the rule of names they fill nothing and stand among the places not drawn. New Zealand is filled for a sentence under Feeding that has the species spread widely over New Zealand and Australia (clause “named”). A first choice, the sentence that calls E. minor endemic to New Zealand, set the two species against each other in the eyes of a second reader and was given up.",
+  "The map, Otago: the article says E. minor is missing from Otago and that the Australian species lives there. Otago stays filled with the rest of New Zealand: a “not here” is cut out of a fill of the book’s, and the generator refuses one on a land that only a sentence fills. The line nam3 says that Otago has the other species.",
+  "The map, Australia: the book names the south coast of Australia and, apart from it, Tasmania. By the rule the main part of Australia (su-AUS) is filled whole, the tropical north with it, and Tasmania (su-AUA) by itself. The article’s sentence names five states and a territory; they cannot be drawn as fills of their own inside a fill of the book’s of the same kind. The line under the legend and the line under the map both say that the whole mainland is filled for a coast.",
+  "The map, Tasmania: the book’s words are “the seas surrounding Tasmania”. A first build filled the land for them; a second reader doubted that a sea carries a fill of the land, so the words stand among the places not drawn, and Tasmania is filled for the article’s sentence that gives it the largest population of Australia (clause “named”; said there of the Australian little penguin). Bass’s Strait and Kapiti are not drawn: a water, and an island the map’s set does not have.",
+  "The title of Range: a first build called the part “Where it lives”. A second reader doubted the title over a line on the Australian little penguin and a line of sightings in Chile and Namibia. The part now has its usual title, which claims nothing.",
+  "Size: the article says how tall the birds grow (30–33 cm) and what they weigh on average (1.5 kg) of Eudyptula as a genus, not of this species by name; a second reader doubted the two figures under plain names, so the names over them now say Eudyptula penguins. The 1873 book gives a “total length” of 19 inches, 48.3 cm. Height and length are two measures and not one figure in two sources. Both stand on the lead’s ruler, each under its own name, and the note says which is which.",
+  "The beak: 3–4 cm in the article; the book’s bill is 1·75 inches along the ridge, about 4.4 cm, a little above. The book’s stands in its own words and inches.",
+  "Weight: the article’s average is 1.5 kg; Wikidata has 1.244 kg for an adult male and 1.085 kg for an adult female, both from one paper on body sizes. The article’s average lies above both. All three are shown, each named for its source. They stand on no ruler, because the shortest ruler the generator draws ends at 10 kg (a request is written). Wikidata’s third mass, 52 gram, is marked “birth weight” and is not shown.",
+  "The clutch: one or two, rarely three, in the article; “usually two” in the book; Wikidata’s “litter size” is 2, from the same paper as the masses. The article’s words stand as the figure and the book’s under it; Wikidata’s is not shown.",
+  "Dive times: the article has a mean of 21 seconds from data loggers and, in another sentence, an estimate of 23–24 seconds from the 1980s. The page gives the 21 and not the older estimate. Seconds are no unit the generator knows, so the two times stand in the note under the ruler of depths (a request is written). The game card’s own line speaks of dives to 50 metres; the article’s record is 66.7 m.",
+  "Food has no picture. The main foods are fish and squid, and the build holds no picture of either; a shrimp alone under “crustaceans” would have put a lesser food first.",
+  "The book’s account of the food is in the first person. The data file says the words are John Gould’s, as Buller transcribes him, and Gould wrote of Australia’s birds. The reader of a line is not shown that note, so the line says only that the book has an account, and names no one.",
+  "“Cephalopods” is not explained in the first line of Food: its sentence does not say what they are. Squid stand in the ruler beside it.",
+  "The 76% and 24% are said by their sentence of a penguin diet in one researcher’s analysis. That it was two years’ study of one population in Victoria stands in the sentence before, which the line under the ruler cites.",
+  "Life span: 6.5 years is the species’ average in a sentence whose second half says how long the birds may live; the row is named an average life on that ground.",
+  "Granite Island: the article’s counts do not agree with one another (around 2,000 for 2001 in one section, 1,548 in another; 22 for 2015 in one, a run of counts from 2013 to 2025 in another). None is shown. Middle Island’s two figures stand in their place; its count of 2005 is in the note, because the article gives that number without a unit word.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s box says the same, and no sentence of the article states a Red List status. New Zealand’s own listing under its Wildlife Act stands beside the status as the article’s. New South Wales (one colony at Manly; a listing of 1997 and a later one) and South Australia (a proposal of 2011, no listing in 2014) are states: they are named in status_read and not shown. Four of the sentences there were found by eye, not by the generator’s words.",
+  "The article repeats itself in places (the stoat or ferret attack near Dunedin; the important prey of New Zealand) and writes Phillip Island with one l here and there. The page cites the first place and writes Phillip.",
+  "Night and day: one sentence has the bird never at its burrow by day and calls it the only penguin on land strictly at night; the opening has it come back at dusk; a sentence on fire speaks of birds that come out mostly in daylight. The page follows the first two.",
+  "The fun fact of Eudy and Tula rests on a report of the BBC as the article quotes it; the line says “reported”. That the name is this penguin’s rests on the opening, which gives “fairy penguin” as one of its names.",
+  "Length: 60 statements and about 1,170 words on the face, above the guide’s aim. The map with its legend and its lines takes some 230 of them, and five rulers bring their numbers. What was cut stands among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Taxonomy/p1/s6",
+   "why": "it tells how two bodies class the white-flippered penguin, a form of this bird, in 2012; no status is stated"
+  },
+  {
+   "on": "wp:Taxonomy/p3/s1",
+   "why": "it tells which names the IUCN’s assessment uses for the two groups; no status and no year of a status"
+  },
+  {
+   "on": "wp:New_South_Wales/p1/s1",
+   "why": "one population, at Manly, is called endangered: a state’s listing of one colony, not the Red List (found by eye, not by the generator)"
+  },
+  {
+   "on": "wp:New_South_Wales/p1/s2",
+   "why": "a law of New South Wales protects the Manly population: a state’s list, not the Red List"
+  },
+  {
+   "on": "wp:South_Australia/p1/s4",
+   "why": "a report of 2011 argued for a listing under a law of South Australia: a state’s list, and only proposed"
+  },
+  {
+   "on": "wp:South_Australia/p1/s5",
+   "why": "in 2014 the bird stood on no list of concern in South Australia: a state’s matter, and no Red List status"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "some colonies remain in danger; the words are no listing"
+  },
+  {
+   "on": "wp:Conservation/p1/s5",
+   "why": "New Zealand’s own view: not endangered there, one subspecies apart; a country’s view, not the Red List"
+  },
+  {
+   "on": "wp:Conservation/p5/s1",
+   "why": "a listing of 1997 under a law of New South Wales: a state’s list, not the Red List"
+  },
+  {
+   "on": "wp:Conservation/p5/s4",
+   "why": "the later listing under the same law of New South Wales: a state’s list (found by eye, not by the generator)"
+  },
+  {
+   "on": "wp:Native_predators/p3/s2",
+   "why": "about the white-bellied sea eagle in South Australia, another bird (found by eye)"
+  },
+  {
+   "on": "wp:Oil_spills/p3/s4",
+   "why": "the word is a verb here: oil spills put penguins in danger; no listing (found by eye)"
+  }
+ ]
+}

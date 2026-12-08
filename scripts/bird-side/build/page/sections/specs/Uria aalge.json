@@ -1,0 +1,897 @@
+{
+ "bird": "Uria aalge",
+ "slug": "common-murre",
+ "name": "Common Murre",
+ "sources": {
+  "wikipedia": "Common_murre",
+  "wikidata": "Q21062"
+ },
+ "why": [
+  "The lead is the packed breeding ledge: the 1903 book’s liveliest passage is of murres sitting on single eggs as close as they can stand, and Wikipedia’s article gives the count of pairs on a square metre. A child can picture that at once.",
+  "Where the sources give numbers they are drawn: length and wings against the 1903 book’s measures, the usual dive against the deepest, the days on the egg against the days on the ledge. The book’s passages carry the look, the eggs and the old names; the article carries the diving, the chick’s leap and the die-off in the Pacific. Habitat stands with Range under “Where it lives”; the map is filled from two sentences of the article, for the book names an ocean’s coasts and no land of the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crowded ledges",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A 1903 book says murres gather in myriads to breed on rocky islands. There they sit on their single eggs as close together as they can find room to stand, on the shelves of the cliffs.",
+      "on": [
+       "colony"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The book tells of close ranks on ledge after ledge, and of clouds of birds whirling through the air.",
+      "on": [
+       "colony"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "On one square metre, in peak season",
+       "stat": {
+        "id": "dens",
+        "wpw": "wp:Colonies/p1/s1",
+        "from": "up to twenty pairs"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Nesting pairs may be so close that their bodies touch the neighbours’. A colony of murres is known as a “loomery”.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Colonies/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A murre passes most of its time out at sea. Only breeding brings it to land: to islands, or to rocky shores with cliffs.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "38–46",
+        "unit": "cm",
+        "as": "38–46 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "61–73",
+        "unit": "cm",
+        "as": "61–73 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weights reported",
+       "stat": {
+        "id": "weight",
+        "fig": "775–1,250",
+        "unit": "g",
+        "as": "775–1,250 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "“Extent” in the 1903 book",
+        "other": true,
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "The 1903 book’s length lies inside the span that Wikipedia’s article gives; its “extent” is larger than the article’s widest wingspan. “Extent” is the book’s word; this page reads it as the spread of the wings."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In summer, a 1903 book says, a grown bird’s head and neck are a rich dark maroon brown all round, and its upper parts a dark slaty brown. From the throat down it is pure white, with dusky or slaty marks on the sides and flanks.",
+      "on": [
+       "look",
+       "under"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "For the summer adult the same book gives a black bill, a yellow mouth, brown eyes and blackish feet.",
+      "on": [
+       "soft"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In winter, the 1903 book says, the white of the under parts reaches the bill; on the sides of the head it comes to what the book calls the “level of commissure”, and on the sides of the neck it goes farther round. Usually a spur of dark colour stays in the furrow behind the eye.",
+      "on": [
+       "winter"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Fledglings, it says, are dusky brownish, with a white breast and belly, and whitish about the head and neck.",
+      "on": [
+       "fledge"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and diving",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats small fish that swim in schools, 200 mm long or less. Among them are capelin, sand lances, sandeels, sprats, polar cod, Atlantic herring and Atlantic cod.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It eats some squid, molluscs and marine worms as well, and some crustaceans, such as amphipods.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A typical dive",
+        "stat": {
+         "id": "dive",
+         "fig": "30–60",
+         "unit": "m",
+         "as": "typically dive to depths of 30–60 m",
+         "on": [
+          "wp:lead/p2/s2"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "Deepest dives recorded",
+        "other": true,
+        "stat": {
+         "id": "deep",
+         "fig": "180",
+         "unit": "m",
+         "as": "up to 180 m",
+         "on": [
+          "wp:lead/p2/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "It chases its prey under water, and it swims there with its wings, as if it were flying.",
+      "on": [
+       "wp:Diving/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "dive1b",
+      "say": "A dive usually lasts less than a minute, yet the bird can stay down a couple of minutes.",
+      "on": [
+       "wp:Diving/p1/s2",
+       "wp:Diving/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "their single egg",
+        "on": [
+         "wp:lead/p3/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "colony",
+         "from": "their single eggs",
+         "to": "their single eggs"
+        }
+       }
+      },
+      {
+       "kicker": "The egg, as a share of the female’s weight",
+       "stat": {
+        "id": "eggshare",
+        "fig": "11",
+        "unit": "%",
+        "as": "around 11%",
+        "on": [
+         "wp:Eggs_and_incubation/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the egg",
+        "stat": {
+         "id": "incub",
+         "fig": "28–34",
+         "unit": "days",
+         "as": "28 to 34 days",
+         "on": [
+          "wp:Eggs_and_incubation/p3/s5"
+         ]
+        }
+       },
+       {
+        "label": "Days a chick stays",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "16–30",
+         "unit": "days",
+         "as": "16 to 30 days",
+         "on": [
+          "wp:Growth_of_the_chick/p5/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest. The one egg lies on a bare ledge of rock on a cliff face, and the parent warms it between its feet.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Both parents take turns on the egg; a shift lasts from 1 to 38 hours.",
+      "on": [
+       "wp:Eggs_and_incubation/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book calls the eggs notorious for how their colouring varies. The ground colour, it says, ranges from creamy to pure white, then through earthy, greyish, bluish or greenish white to sea-green and every darker shade of green.",
+      "on": [
+       "eggs",
+       "ground"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The green eggs vary endlessly in the pattern of their markings, the book says, but are normally more streaked, in sharp angular zigzag lines that are hopelessly tangled and remind one of “Chinese literature”.",
+      "on": [
+       "green"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A chick quits its ledge about 20 days after it hatches and makes for the sea. Still unable to fly, it glides some way with fluttering wings, and its father goes with it.",
+      "on": [
+       "wp:lead/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "At sea the father feeds the chick and cares for it until it can fly. That comes roughly two weeks after it fledges.",
+      "on": [
+       "wp:Growth_of_the_chick/p5/s4",
+       "wp:Growth_of_the_chick/p5/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The drop a chick glides down",
+       "stat": {
+        "id": "cliff",
+        "fig": "457",
+        "unit": "m",
+        "as": "as high as 457 m",
+        "on": [
+         "wp:Growth_of_the_chick/p5/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "The chick’s swim south",
+       "stat": {
+        "id": "swim",
+        "fig": "1,000",
+        "unit": "km",
+        "as": "about 1,000 km",
+        "on": [
+         "wp:Growth_of_the_chick/p5/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "In straight flight it is fast, with quick wing beats, but it is not very nimble, and getting into the air is hard for it.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Flight/p1/s1",
+       "wp:Flight/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The grown birds’ main call is a growl, written “murrrr”; at large colonies it is often deafening. Chicks beg for food with a high whistle, “willee”, that carries a long way.",
+      "on": [
+       "wp:Description/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The United Kingdom and Alaska are each filled whole, as lands where a sentence of Wikipedia’s places murres: one speaks of the UK’s populations, the other of Alaska’s common murres. The 1903 book’s words fill nothing.",
+    "on": [
+     "wp:Distribution_and_habitat/p3/s2",
+     "wp:Mass_mortality_in_global_warming/p1/s1",
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "GBR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "UK"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Mass_mortality_in_global_warming/p1/s1",
+      "from": "Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled only for two sentences of Wikipedia’s, each land whole, and shows far less than the range in the first line below: that line names two oceans, and an ocean is no land of the map. Both lands are marked “Lives” and no more, though the fourth line has UK birds generally staying near their breeding colonies all year. The lands that northern birds travel south to, in the third line, are not drawn: the sentence speaks of open water near them. Nothing is drawn for the 1903 book’s words.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs right round the pole: it occurs in boreal and low-Arctic waters of the North Pacific and the North Atlantic.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book gives it the European and American coasts and islands of the North Atlantic, to or beyond latitude 80° N. On the American side, it says, the bird breeds from the Gulf of St. Lawrence northward, and in winter is found south to New England.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Some birds stay in one place all year. Northern birds travel south, to open water near Japan, Korea and southern California, near New England, and near the western Mediterranean.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "UK birds generally stay near their breeding colonies the whole year, but they have also been found to migrate long distances, north as far as the Barents Sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The population is large. It may number 18 million birds, or 7.3 million pairs that breed.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It had been stable. Then, in 2015–2016, murres died in masses in the northeast Pacific; the die-off is linked to the marine heatwave of 2014–2016.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Found dead or dying",
+       "stat": {
+        "id": "dead",
+        "fig": "62,000",
+        "unit": "birds",
+        "as": "About 62,000 dead or dying murres",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Drop at 13 colonies",
+       "stat": {
+        "id": "drop",
+        "fig": "52–78",
+        "unit": "%",
+        "as": "52 to 78%",
+        "on": [
+         "wp:Mass_mortality_in_global_warming/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In 2024 the journal Science carried a study which reported that an extreme heatwave in the sea had killed roughly half of Alaska’s common murres. 4 million birds were lost, and no sign of recovery has been seen so far.",
+      "on": [
+       "wp:Mass_mortality_in_global_warming/p1/s1",
+       "wp:Mass_mortality_in_global_warming/p1/s2",
+       "wp:Mass_mortality_in_global_warming/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Every egg has a pattern that no other egg has. Colour and pattern differ from egg to egg, which helps the parents to know their own.",
+      "on": [
+       "wp:Eggs_and_incubation/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A grown bird that has lost its egg or its chick will sometimes still carry fish to the nesting place and try to feed a chick that is not there.",
+      "on": [
+       "wp:Growth_of_the_chick/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "From the Farallon Islands, eggers of San Francisco carried off nearly half a million eggs every year in the middle of the 1800s, as food for the growing city.",
+      "on": [
+       "wp:As_a_food_source/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A 1903 book says the eggs are so numerous as to have commercial value.",
+      "on": [
+       "eggs"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "By the World Bird List of the IOC, the official common name is Common Murre. Common Guillemot is the name used in Ireland and the UK, and often in other parts of Europe where English is spoken as a second language.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Erik Pontoppidan, a Danish bishop, formally described the bird in 1763 and named it Colymbus aalge. In old Danish, “aalge” was a word for an auk.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book has the bird as U. troile: the Common or Foolish Guillemot, or Common Murre. It adds more names: Tinker or Tinkershire, Kiddaw or Skiddaw, Marrock, Willock, Scuttock, Scout, Strany, Lavy and Frowl.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Some murres of the North Atlantic have a white ring round the eye, with a white line running back from it: the “bridled guillemots”. They are no subspecies of their own, and the farther north murres breed, the more common such birds become.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1903 book calls the mark a white “eye-glass”: a rim round the eye, with a handle behind it. Some birds of either sex have it, not most, and such birds were the so-called Ringed or Bridled Guillemot, U. ringvia.",
+      "on": [
+       "bridled"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Sand lances and capelin are its favourites; what it mainly catches at a given time hangs on which prey is plentiful.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the page stood at 60 statements; the line on its fish names both kinds"
+  },
+  {
+   "say": "In search of food it can go 100 km and more from where it breeds, and far less when food is near.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the page stood at 60 statements; Food keeps the fish and the dives"
+  },
+  {
+   "say": "The article gives 20–32 g as a day’s food, as an average.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "a small figure for a bird that weighs about a kilogram; the writer was not sure of it and left it out (told in the doubts)"
+  },
+  {
+   "say": "Southern birds weigh 945 g and northern ones 1,044 g, by the article.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the span of weights reported stands as a figure; a ruler of two more would have passed 60 statements"
+  },
+  {
+   "say": "The 1903 book says its measures are averages of adults, and gives 15.00–18.00 as the whole span of length.",
+   "on": [
+    "avg"
+   ],
+   "why": "the passage is cut at both ends and states no unit; told in the doubts, where it is set beside the article’s span"
+  },
+  {
+   "say": "The 1903 book calls the egg large for the bird and gives it two numbers, 3.25 by 2.00 on average.",
+   "on": [
+    "eggsize"
+   ],
+   "why": "the book states no unit for the two numbers; the article’s share of the female’s weight stands as the figure"
+  },
+  {
+   "say": "By the article an egg may be brown, blue, green or white, with black or lilac spots or speckles.",
+   "on": [
+    "wp:Eggs_and_incubation/p3/s2"
+   ],
+   "why": "the 1903 book’s line on the colours says more and stands"
+  },
+  {
+   "say": "The egg has a pointed end; a popular story has the shape make a disturbed egg spin, and the article finds no evidence for it.",
+   "on": [
+    "wp:Eggs_and_incubation/p1/s1",
+    "wp:Eggs_and_incubation/p1/s2"
+   ],
+   "why": "a story the article itself calls unproven; three fun facts stand"
+  },
+  {
+   "say": "Mates preen each other and so do neighbours, which helps against parasites.",
+   "on": [
+    "wp:Colonies/p2/s3",
+    "wp:Colonies/p2/s4"
+   ],
+   "why": "the page stood at 60 statements; Behaviour keeps the chick’s leap, the flight and the voice"
+  },
+  {
+   "say": "A murre lives about 20 years on average; its first breeding comes at an age of four to nine.",
+   "on": [
+    "wp:Colonies/p1/s5",
+    "wp:Colonies/p1/s6"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "After breeding both sexes moult and cannot fly for 1–2 months; another sentence says 45–60 days.",
+   "on": [
+    "wp:lead/p4/s1",
+    "wp:Flight/p1/s4"
+   ],
+   "why": "the page stood at 60 statements; the two figures say nearly the same"
+  },
+  {
+   "say": "It flies at 80 km/h.",
+   "on": [
+    "wp:Flight/p1/s1"
+   ],
+   "why": "the page stood at 60 statements; the line on its flight says that it is fast"
+  },
+  {
+   "say": "People often liken the sound of its wings to a helicopter.",
+   "on": [
+    "wp:Flight/p1/s5"
+   ],
+   "why": "weighed as a fun fact; the three shown are things the bird does or that were done to it"
+  },
+  {
+   "say": "A parent brings its chick a single fish at each visit, held lengthways, and the chick swallows it head first.",
+   "on": [
+    "wp:Growth_of_the_chick/p2/s2",
+    "wp:Growth_of_the_chick/p2/s3",
+    "wp:Growth_of_the_chick/p2/s5"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "Once her chick has gone, the mother stays on at the nesting place: 16 days on average, 36 at the most.",
+   "on": [
+    "wp:Growth_of_the_chick/p5/s7"
+   ],
+   "why": "the page stood at 60 statements; the father’s care at sea is told"
+  },
+  {
+   "say": "Big oil spills double the deaths of breeding adults in winter and seem to touch young birds little.",
+   "on": [
+    "wp:Pollution/p1/s1"
+   ],
+   "why": "Conservation has four tiles, and the heatwave is the larger loss"
+  },
+  {
+   "say": "Birdwatchers asked the UK government for a law of 1869 that protects sea birds, against shooting and the taking of eggs while they breed.",
+   "on": [
+    "wp:Recreational_disturbance/p2/s2",
+    "wp:Recreational_disturbance/p2/s3"
+   ],
+   "why": "about a law of one country in the 1800s; Conservation has four tiles"
+  },
+  {
+   "say": "In Newfoundland and Labrador this bird and the thick-billed murre go by the names turr or tuir, and people eat them.",
+   "on": [
+    "wp:As_a_food_source/p1/s1"
+   ],
+   "why": "Its names has four tiles; the 1903 book’s old names stand"
+  },
+  {
+   "say": "Uria is from a Greek word for a waterbird that Athenaeus mentions.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page stood at 60 statements; the line on the first description keeps the species name"
+  },
+  {
+   "say": "The 1903 book says several of its local British names are shared with other murres and with the Razor-billed Auk.",
+   "on": [
+    "shared"
+   ],
+   "why": "the page stood at 60 statements; the names themselves are shown"
+  },
+  {
+   "say": "The 1903 book calls “troile” a proper name of uncertain reference and quotes Newton: possibly a compliment to Troil, the Icelander.",
+   "on": [
+    "H:s"
+   ],
+   "why": "a guess about a name the bird no longer bears; Its names has four tiles"
+  },
+  {
+   "say": "The book’s captions under its Figs. 742 and 743 name the Common Guillemot, or Murre, nearly natural size and natural size.",
+   "on": [
+    "cap742",
+    "cap743"
+   ],
+   "why": "the captions of two figures in the book, which this page does not show; they add no fact about the bird"
+  },
+  {
+   "say": "By the article the face turns white once the bird has moulted after breeding; a dark spur stays at the back of the eye, and the flanks often show dark streaks.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the 1903 book’s line on the winter bird says the same of the spur and stands"
+  },
+  {
+   "say": "By the article the breeding bird of the first-named subspecies is black above and white below; the birds of southern Britain are dark brown.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ],
+   "why": "the 1903 book’s line on the summer colours stands, named as the book’s; told in the doubts"
+  },
+  {
+   "say": "Most of the dead birds that were looked at were badly wasted; the deaths are put down mainly to starving, after the fish they feed on grew scarce and poor.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page stood at 60 statements; Conservation keeps the counts and the 2024 study"
+  },
+  {
+   "say": "On one island of Alaska no chick fledged from 2016 to 2018.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "one colony; the drop at 13 colonies is shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The name: the 1903 book has the bird as U. troile, and Its names says so. Its passage on the crowded ledges speaks of “Murres” inside the account of this species; the page says “murres”, as the book does.",
+  "The length: Wikipedia gives 38–46 cm; the 1903 book’s average, 17.00 inches, is 43.2 cm and lies inside. The book’s whole span, 15.00–18.00 (a passage cut at both ends, with no unit in it), is not shown; in inches it would be the very span the article gives in inches.",
+  "The wingspan: Wikipedia gives 61–73 cm; the 1903 book’s “extent”, 30.00 inches, is 76.2 cm and lies above. Both are on the ruler, and the note under it says so. Wikidata’s 0.707 metre lies inside the article’s span and is not shown; the card prints 67.",
+  "The weight: the article has a reported span of 775–1,250 g, shown, and 945 g for southern against 1,044 g for northern birds, kept among the candidates. Wikidata’s only mass is 108 gram, marked as a birth weight; it is not shown.",
+  "The colours: the 1903 book has head and neck a dark maroon brown and the upper parts slaty brown; the article calls one subspecies black above and another dark brown. The book has a black bill, the article dark grey legs and bill. The page shows the book’s colours and names them as the book’s.",
+  "Days on the egg: the article’s opening says about 30, its section on the eggs 28 to 34; the span is shown. Days on the ledge: the opening says some 20, another sentence 20–21, a third 16 to 30 with an average of 20–22; the ruler shows 16 to 30 and the line on the chick says about 20.",
+  "The clutch: the article says a single egg; the 1903 book’s “their single eggs” is said of many birds, one egg each, and stands under the figure as the book’s words.",
+  "The pairs on a square metre: the article writes the number as a word, so it stands as Wikipedia’s own words and not as a figure with a bar.",
+  "The egg’s size: the 1903 book gives “3.25 × 2.00” with no unit in the passage (inches, by its other measures). Not shown.",
+  "The article’s 20–32 g of food a day looks small for a bird of about a kilogram; the writer could not check it and left it out.",
+  "“Fledged” and “fledging” in the article mean the chick’s leaving of the ledge, before it can fly; the line on the father’s care keeps the article’s word.",
+  "The 1903 book’s “Chinese literature” is kept in its own words, inside quotation marks.",
+  "The map: the 1903 book names the coasts and islands of an ocean, a line of latitude, a gulf and New England as an end; none is an area of the map’s set, so nothing is filled for the book. Two lands are filled from the article, both as “Lives” and by the clause “named”: the United Kingdom (a sentence on the UK’s populations) and Alaska (the sentence on the 2024 study, which speaks of that land’s murres; the word for a half that stands before the name is said of the birds, not of the land).",
+  "The map, first tried and taken back after round 601: the United Kingdom as “All year” (a second reader held that the sentence hedges the staying, and adds long journeys) and Alaska as “Breeds” for another sentence, on colonies at one inlet (the reader held that it does not plainly state breeding there). Both are now “Lives”, which says less than the lines under the map; the line under the map says so.",
+  "The map, lands weighed and not filled: Newfoundland and Labrador (its sentence tells what the birds are called there and that they are eaten, which is something else than where the bird lives); California (named as one end of a stretch of coast where dead birds were counted, and for waters that northern birds travel to: an end that would stand apart from Alaska); Alaska’s inlet (the sentence on its colonies was read as naming the place in passing); Japan and Korea (waters near them, the far end of a journey; Korea is two areas of the set); New England and the Mediterranean (no area of the set); Iceland (named as the place of the first description, a sentence about the name).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a Red List status; the die-off in the Pacific is told in lines of Conservation.",
+  "One sentence of the article’s part on distribution is a remark in the first person about how fragile the colonies are; nothing rests on it.",
+  "Food pictures: none. The main food is fish, and the build holds no picture of a fish; the shrimp was not set under the lesser foods alone.",
+  "The two captions among the book’s passages belong to figures in the book (Figs. 742 and 743) that this page does not show; they are not used.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,78 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: ACANTHISITTA CHLORIS. with a full stop, then (RIFLEMAN.) in brackets with the full stop inside.",
+   "words": "ACANTHISITTA CHLORIS. (RIFLEMAN.)"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures read twice; every decimal point is a raised point: 5·25, 1·5, ·25, ·4, ·55, ·75, ·6, ·55. The figures are small but clear.",
+   "words": "Total length 3 inches; extent of wings 5·25; wing, from flexure, 1·5; tail ·25; bill, along the ridge ·4, along the edge of lower mandible ·55; tarsus ·75; middle toe and claw ·6; hind toe and claw ·55."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The line opens with 'Male.' in italics, capital M, full stop after it; clearly printed.",
+   "words": "Male."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "First word printed THE in capital and small capitals (type style at the opening of the text); New-Zealand with a hyphen; semicolon after birds.",
+   "words": "The Rifleman is the smallest of our New-Zealand birds; and although comparatively common, very little is at present known of its natural history."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It is very generally distributed over the middle and southern portions of the North Island, in all suitable localities, and throughout the whole extent of the South Island."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "It is to be met with generally on the sides and summits of the wooded ranges, seldom or never in the low gullies."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "cheep is in italics in the print (type style).",
+   "words": "In its habits it is lively and active, being incessantly on the move, uttering a low feeble cheep (like the cry of a young bird), accompanied by a constant quivering of the wings."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "passages is divided pas-sages at the line end.",
+   "words": "Its powers of flight are very feeble, and it simply uses its wings for short passages from one tree to another."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "sometimes is divided some-times at the line end.",
+   "words": "The stomachs of all that I have opened contained numerous remains of minute insects, sometimes mixed with finely comminuted vegetable matter."
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It is of so excitable a nature that it may be decoyed into the open hand by rapidly twirling a leaf, so as to simulate the fluttering of a bird, accompanied by an imitation of its simple note."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print, opening before very and closing after the comma that follows convolvulus, as in the words.",
+   "words": "Mr. Potts found a nest of this species, “very cleverly built, in a roll of bark that hung suspended in a thicket of climbing convolvulus,” and, at another time, in a small hole in the trunk of a black birch."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "From these facts we may, I think, reasonably infer that this species produces two broods in the season."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "The eggs vary in number from three to five; they are very fragile, almost spherical, and perfectly white."
+  },
+  "climb1-1": {
+   "same": true,
+   "words": "It is generally to be seen running up the boles of the larger trees, often ascending spirally, prying into every chink and crevice, and moving about with such celerity that it is rather difficult for the collector to obtain a shot."
+  },
+  "tail1-1": {
+   "same": true,
+   "words": "Its tail is extremely short, and is hardly visible when the bird is in motion."
+  },
+  "number1-2": {
+   "same": true,
+   "note": "Print reads 'Total length 3 inches ;' with capital T and the plain figure 3; the semicolon follows the last word given and is not compared.",
+   "words": "Total length 3 inches"
+  }
+ }
+}

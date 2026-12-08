@@ -1,0 +1,95 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals 'THE LITTLE OWL.'; second line has the Latin name in a capital and small capitals (ATHÉNE NÓCTUA) with acute accents on the E of Athéne and the O of nóctua, then '(Scopoli).' in ordinary type. Small capitals taken as type style.",
+   "words": "THE LITTLE OWL. Athéne nóctua (Scopoli)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Print has a space before the semicolon after 'Market' (spacing only).",
+   "words": "Cages-full, brought from Holland, may often be seen in Leadenhall Market; and, without disputing the claim of this species to a place in the British list, it must be said that in the countries it inhabits, it is not much addicted to migration."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Degree sign after 56 is clear; hyphen in 'breeding-limit' stands mid-line.",
+   "words": "It is of exceptional occurrence in Sweden, while in Russia the Baltic Province of Courland marks its northern breeding-limit; but south of lat. 56° it is a generally distributed resident in Europe; especially in the countries washed by the"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "Mediterranean."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points in 1·4 and 1·15 are clear. The dash in '3–5' is a short dash about as wide as a figure, read as an en dash.",
+   "words": "In April or May the Little Owl deposits its 3–5 white eggs in holes in ruins, farm out-houses and other buildings, hollow trees, disused rabbit-burrows, or rocks: measurements 1·4 by 1·15 in."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'Meade-Waldo' stands mid-line with its hyphen.",
+   "words": "Mr. Meade-Waldo informs me that incubation lasts twenty-eight days; that the bird feeds largely on insects, and frequents lawns in the evening to collect earth-worms; while in winter it catches birds at roost, and devours a large number of Thrushes; eating also mice and other small mammals."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'cu' and 'cu-cu' are in italics.",
+   "words": "Early in the spring the male is very noisy, and repeats its note of cu or sometimes cu-cu, with exasperating monotony, and I have heard it do so again in autumn."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its habit of alternately ducking down and drawing itself up to its full height is extremely grotesque."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 9·5 and 6·5 are clear.",
+   "words": "Length: male 9 in., wing 6 in.; female 9·5 in., wing 6·5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 6·5 is clear.",
+   "words": "wing 6·5 in."
+  },
+  "intro1-1": {
+   "same": true,
+   "note": "Both long dashes present; 'confine-/ment' is divided at the line end.",
+   "words": "In 1758 Edwards figured a Little Owl caught alive in a chimney near the Tower of London, and since that date many examples have been obtained in England; but such numbers are known to have been imported from the Continent and intentionally liberated—to say nothing of those which have escaped from confinement—that it is impossible to say whether any of our visitors have been really wild."
+  },
+  "intro2-1": {
+   "same": true,
+   "note": "Two letters are imperfect sorts: the second t of 'Waterton' is taller than usual and slightly f-like, and the o of 'Lilford' looks open on the right, c-like. 'Meade-/Waldo' is divided at the line end at its hyphen (the name stands mid-line with a hyphen in the cut-out food1-1); 'Northampton-/shire' is divided at the line end.",
+   "words": "In May 1843 Waterton turned out five Little Owls near Wakefield, which he had brought from Italy the previous year; subsequently Mr. St. Quentin in Yorkshire, and Mr. Meade-Waldo in Hampshire, introduced many others which have bred at large, though in gradually diminishing numbers; while in 1888 the late Lord Lilford established quite a colony in Northamptonshire."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "As yet it has not been recorded from Scotland or Ireland."
+  },
+  "habits0-1": {
+   "same": true,
+   "note": "'Con-/tinental' is divided at the line end.",
+   "words": "This Owl is comparatively diurnal, and is therefore liable to be mobbed by small birds; for which reason it is often used as a lure by Continental bird-catchers."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'oper-/culum' is divided at the line end.",
+   "words": "The adult has the upper plumage brown, with triangular white stripes on the head, white spots on the nape and wings, and four bands of dull white on the tail; under parts dull white streaked with brown; facial disk greyish-white and ill-defined; no operculum; irides yellow; toes covered with hairy bristles."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "'Athene' and 'Carine' in italics, without accent; 'Athéné' has two acute accents in the print. 'dis-/regarded', 'inadmis-/sible' and 'associa-/tion' are divided at line ends.",
+   "words": "According to the least elastic interpretation of the often disregarded laws of nomenclature, the generic name Athene is inadmissible, inasmuch as it has been previously employed in Entomology, and Carine should therefore be adopted; but many will agree with me that the point should be conceded, if only to preserve an association with Pallas Athéné, to whom this bird was sacred."
+  },
+  "number3-1": {
+   "same": true,
+   "words": "Length: male 9 in."
+  },
+  "number4-1": {
+   "same": true,
+   "note": "Raised point in 9·5 is clear.",
+   "words": "female 9·5 in."
+  }
+ }
+}

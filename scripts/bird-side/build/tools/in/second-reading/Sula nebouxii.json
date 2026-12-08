@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "neboux'i",
+     "picture_has": "neboux′i",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is in the words and at the right place (after the x), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters and punctuation agree. The names are printed in capitals and small capitals, taken as type style; the apostrophes in NEBOUX’S and GOSS’ are curly as in the words; the dash in (To — Neboux.) is long as in the words.",
+   "words": "S. (S.) neboux'i. (To — Neboux.) Blue-footed Booby. Neboux’s Booby. Goss’ Booby.",
+   "then": "kept: the mark after “neboux” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Bill dull olivaceous blue; sac and face slaty-blue; iris yellow; feet bright blue."
+  },
+  "plumage-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "plumage-2": {
+   "same": true,
+   "words": "Plumage white, plain below, but head and neck streaked with brown or dark gray, and back and scapulars dusky with only whitish tips."
+  },
+  "downy-1": {
+   "same": true,
+   "words": "Downy young pure white."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length 34.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 62.00–66.00"
+  },
+  "like-1": {
+   "same": true,
+   "words": "A large Booby resembling cyanops in some respects and piscator in others, but easily distinguished by the blue feet, etc."
+  },
+  "range-1": {
+   "same": true,
+   "note": "California is divided Cali-fornia at the line end.",
+   "words": "Gulf of California and S. to the Galapagos and Chili."
+  },
+  "breeds-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "San Pedro Martir Island in the Gulf",
+     "picture_has": "San Pedro Martir Is- | in the Gulf (the second line begins with in; the land that ends Island is cut off at the left edge)",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The picture is cut at its left edge: the first line begins with the last letter of California and the second with in, so the second half of the divided word Is-land is not in the picture. Everything that is in the picture agrees with the words, letter for letter (Is- at the end of the first line, lat. 28°, Tres Marias Islands without accents).",
+   "words": "It breeds in profusion on San Pedro Martir Island in the Gulf near lat. 28°, and on Tres Marias Islands.",
+   "then": "the cut-out given to the second reading missed four letters at its left edge (the “land” of “Is-land”, divided at the line's end); all that it shows was read the same; the first reading stands (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "eggone-1": {
+   "same": true,
+   "note": "This picture too is cut at its left edge (the line begins with in the Gulf), but the words given are all in it.",
+   "words": "Egg single"
+  },
+  "egg-1": {
+   "same": true,
+   "words": "Egg single, 2.40 × 1.60, long ovate, color as usual, but generally stained with guano; laid on bare rock, April, May."
+  }
+ }
+}

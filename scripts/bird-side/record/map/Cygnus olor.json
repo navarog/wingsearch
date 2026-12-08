@@ -1,0 +1,108 @@
+{
+ "bird": "Cygnus olor",
+ "fills": [
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "it is found in many parts of Germany",
+   "fact": "map2"
+  },
+  {
+   "area": "DNK",
+   "kind": "breeds",
+   "words": "still breeds in a perfectly wild state at no greater distance from us than Denmark and the south of Sweden",
+   "fact": "map3"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "still breeds in a perfectly wild state at no greater distance from us than Denmark and the south of Sweden",
+   "fact": "map3"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Thoroughly wild birds nest in considerable numbers in Central and Southern Russia, and on the Lower Danube; sparingly on some of the lakes in Greece",
+   "fact": "map4"
+  },
+  {
+   "area": "GRC",
+   "kind": "breeds",
+   "words": "Thoroughly wild birds nest in considerable numbers in Central and Southern Russia, and on the Lower Danube; sparingly on some of the lakes in Greece",
+   "fact": "map4"
+  },
+  {
+   "area": "con-europe",
+   "kind": "winters",
+   "words": "In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt",
+   "fact": "map5"
+  },
+  {
+   "area": "DZA",
+   "kind": "winters",
+   "words": "In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt",
+   "fact": "map5"
+  },
+  {
+   "area": "EGY",
+   "kind": "winters",
+   "words": "In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt",
+   "fact": "map5"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "United Kingdom",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "Ireland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "breeds",
+   "words": "Mongolia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-CHI",
+   "kind": "breeds",
+   "words": "China",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "throughout the British Islands in a semi-domesticated condition, and of late years it has even been introduced in some of the Outer Hebrides",
+   "why": "“the British Islands” is a name over two lands of the map’s set, the United Kingdom and Ireland, and names neither by itself; the Outer Hebrides are islands whose name no area of the set has",
+   "fact": "nd1"
+  },
+  {
+   "words": "especially in East Prussia",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the Lower Danube",
+   "why": "a river, not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the vicinity of the Black and Caspian Seas, and in Turkestan",
+   "why": "two seas, which are no lands, and a name that no area of the map’s set has",
+   "fact": "nd4"
+  },
+  {
+   "words": "traced through Asia to Mongolia, and to North-west India",
+   "why": "a direction and its two ends (“through … to”): the book does not say in which lands of Asia the bird is found",
+   "fact": "nd5"
+  }
+ ]
+}

@@ -1,0 +1,1041 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spinus spinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small finch, and an acrobat at its food: it often hangs upside down, as a tit does.",
+   "key_sha256": "709e248d40d6cc1177e44636c81bd5d28fb9d325e53994e1d5030faaee198a58",
+   "note": "The source says \"small finch is […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 11–12.5 cm",
+   "key_sha256": "76d0b7c87d5349ba632ea06e78abef0cdc895c299854be49e772fa67ae5a4535",
+   "note": "The source gives \"11–12.5 centimetres ... in length\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 20–23 cm",
+   "key_sha256": "df50c571f9a8d9e39a9e4186fa625d258b5057b1254330df08d87019188f0f64",
+   "note": "The source gives \"a wingspan that […]\". The line speaks of the spread wings, which is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is slender, yet strong: it can reach the seeds between the scales of alder fruit and spruce cones.",
+   "key_sha256": "aab7410f012b30db6c1c9312730e0e16663f2527c19f4c1083958d09aa3e8d86",
+   "note": "The source says \"Although slender, it […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 12–18 g",
+   "key_sha256": "4388e3c2c7ea62a396ce3dcd2e13d72ebd4f15f81ba6e1222b505a8237e3f253",
+   "note": "The source says \"weighs between 12 […]\". The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s face and breast are mostly yellow, under a neat cap of black.",
+   "key_sha256": "6e60a2724816ea582accbbf07c3806ba47e83c3ae516526086940eac79097135",
+   "note": "The source says \"The male has […]\". The line's \"mostly\" renders \"predominantly\".",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has no cap, and nor have the young: their heads are greyish green.",
+   "key_sha256": "9b287cdd5136e0dff4e0b07ba91b311a0f85d5ab9d347d9475120c3e2ebdd667",
+   "note": "The source says \"The female and […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, the bird is greyish green; below, white with grey streaks. On its black wings is a striking bar of yellow, and its black tail has yellow sides.",
+   "key_sha256": "6c335c8e77974f9546e3757c4f6c8ee8118a9995238301540f86a5694bbc9873",
+   "note": "The sources say \"upperparts are greyish green ... underparts are grey […]\" and \"wings are black […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forest, conifer woods and mixed woods alike, and has a special liking for humid places.",
+   "key_sha256": "f5ba31d3f12ea55bd03175cd14f6996389ea15cd078b7a441ea8cff90f46453b",
+   "note": "The sources say \"found in forested […]\" and \"a particular predilection […]\". The line leaves out the altitude, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Distribution_and_habitat/p6/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it favours conifer woods, spruce above all. In winter it prefers stubble, crops and places where the trees carry seeds.",
+   "key_sha256": "b9170b2982384841ade3e1a91586aafff7376941529d316da68ef08ca6f7d466",
+   "note": "The sources say \"Coniferous woodlands, especially […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s2",
+    "wp:Distribution_and_habitat/p6/s5"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet rests mostly on tree seeds. Among conifers it takes spruce and larch above all; among broadleaved trees, alder first of all, and birch.",
+   "key_sha256": "1a68fd3536fb19e52991db054a5f1f15c406e9ae4952a9573e087d69f4ff8247",
+   "note": "The source says 'based primarily on […]'. 'Mostly' and 'above all' keep those hedges, and leaving out Lawson's cypress is an omission, not a fault.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes mainly for seeds that are 2–3 mm in length.",
+   "key_sha256": "a5d62134ab4f9b8e0116a1a76d61bbe28efce48e72a75b03d0243ad886a4c688",
+   "note": "The source says 'focusing on species […]'. 'Goes mainly for' is a fair plain rendering of 'focusing on'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With young to feed it eats more insects, beetles for the most part. Insects hold proteins, and these help chicks grow.",
+   "key_sha256": "80a1b7fcc5f56e444e8ce1ea6312df68b145d937c1b66aeb7825b6bdf0516b7e",
+   "note": "The source says 'When feeding their […]'. The line keeps 'mainly' as 'for the most part' and keeps the reason.",
+   "rests_on": [
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are hard to rear in captivity: early on they appear to need aphids, such as live on the leaves and green shoots of the alder.",
+   "key_sha256": "6a4f3fc213cf0410a49a83f25bc356d30200bd2088a7201df57eb961a0b8ba06",
+   "note": "Saunders 1899 says 'there is a difficulty in rearing the young, as in the earlier stages they appear to require Aphides, such as infest the leaves and green shoots of the alder', speaking of breeding in captivity. The hedge 'appear' is kept, and the source kind and year match.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "ee269d148a3f1dab70b35101b9edbcdca03ed1f4fe054af223cf41e4bcdff656",
+   "note": "The source says 'lays between 2 […]'. The figure and the name 'Eggs in a clutch' match.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–14 days",
+   "key_sha256": "a35afa0ac538d8443f06d90003980afd4b4034f491a37705f47f37d8e2872852",
+   "note": "The source says 'Incubation takes between […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small bowl of moss, lichen, small twigs and dried grasses, lined with down. It generally sits at the tip of a fairly high conifer branch, where it is hard to see.",
+   "key_sha256": "39662c7dc6cceeca426fbf8ae54ed0d73ca105f48104355600e2fcd9c9f7d545",
+   "note": "The sources say 'small and bowl-shaped', 'small twigs, dried […]', and 'generally located at […] … difficult to see'. The line keeps 'generally', and 'fairly high' matches 'relatively high'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s6",
+    "wp:Reproduction/p1/s8",
+    "wp:Reproduction/p1/s9"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives its materials as fir twigs, fine roots and green moss, with horsehair and a few feathers for a lining.",
+   "key_sha256": "a49b0834a1fc323c572d14a3e33859afd5f8617739cb97c703465567bbd2dab6",
+   "note": "Saunders 1899 says 'Fir twigs, fine roots and green moss are the materials employed … lined with horsehair and a few feathers'. The line matches these words, and the source kind and year match.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs have small brown spots on white, light blue or light grey. Only the female sits on them.",
+   "key_sha256": "266d10f3f5add2bc90ed88605bba2ecc1ebabd57e406fd68ef2ca1c48fe76676",
+   "note": "The sources say 'white or light […]'. 'Only the female' is what 'entirely by the female' carries.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3",
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very active, restless bird and a very social one. Above all in autumn and winter it goes about in small, close-knit flocks.",
+   "key_sha256": "dfc212adad44cb0bf6e8cf8dbbd79ac62846a692d28ffcdb72124a34e18394d7",
+   "note": "The sources say 'very active and […]' and 'very social, forming […]'. 'Above all' keeps 'especially', and 'close-knit' renders 'cohesive'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is fairly trusting of people, and can be watched from a short way off. It will come to bird feeding stations in gardens.",
+   "key_sha256": "173db22a45081c165390894060f0cf12efefd8ae42610a260ffff110a8a60b0f",
+   "note": "Matches \"fairly trusting of […]\" and \"will visit garden […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both its calls are powerful; one of them descends, the other climbs. They can be written “tilu” and “tluih”.",
+   "key_sha256": "29c802d5d7489c1ca027248510714f56442bf2dd54f26a106f9abdc437a97c69",
+   "note": "\"two calls, both […] … \"tilu\" and \"tluih\"\"; leaving out \"conflicting\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a smooth, quick twitter and trill that lasts long. Siskins sing all year round, often in groups.",
+   "key_sha256": "d4f3140d5ac436f041f410d93e048ae18facff83ed71ea4577aea5cad66da3ec",
+   "note": "\"smooth, rapid twitter […]\" and \"sing throughout the […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Song_and_calls/p2/s1",
+    "wp:Song_and_calls/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Northern Europe is filled whole, Iceland with it, though the book has the bird breeding there only as far as conifers grow. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "7159ee7ae7733f7912c513e4e98ee862be6a1b480b1b6df910966b488e862dfe",
+   "note": "The legend fills \"Northern Europe\", and the book says \"the breeding-limit of the Siskin coincides with that of conifer-growth\". No ground says the filled area takes in Iceland, so \"Iceland with it\" may claim more than the grounds show. The \"About this map\" list of what is not drawn matches the grounds.",
+   "rests_on": [
+    "nest3",
+    "voice1",
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in two separate zones: the centre and north of Europe, and Asia’s east coast. Siskins spend the winter around the Black Sea and in the basin of the Mediterranean.",
+   "key_sha256": "b6d0b0b6d5775f2720ec873bce607aec8a593d1e25a3db57dc59a482a050e8c3",
+   "note": "\"breeding area is […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its migration is unusual: every few years, siskins fly south for the winter in large numbers. Why is not known; the climate may play a part and, most of all, the food there is.",
+   "key_sha256": "773474aca137540c58f66cbfe568490f9b964151ec8f196d02248618bc99ba3e",
+   "note": "\"unusual migration pattern […]\"; \"reasons … are not known […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate puts the siskins of the whole world at 20 to 36 million, and those of Europe at 2.7 to 15 million pairs.",
+   "key_sha256": "153299190d02119e744927387b0c53eaaf5ed462b05ec9aa6bb4b7697e349044",
+   "note": "\"global population … estimated to be […]\"; the units and the hedge are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "life",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A siskin in captivity lives 11 to 14 years. A wild one is estimated to live far less long: 2 or 3 years.",
+   "key_sha256": "dd5bb2f24ded0fac2b30be8317d7a96e2d4a76dc6b31836a32e4c0208fb1ca5d",
+   "note": "In the context of captivity, \"They live for […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A legend from Germany tells of a magic stone that siskins guard in the nest: it makes the birds invisible.",
+   "key_sha256": "eb3e5732775826e2f725c4d9ac3f200ef2e90131ff0523c4027a0476c1ccc721",
+   "note": "\"a German legend […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saint Petersburg has a siskin statue. Since 1994 it has stood beside the First Engineer Bridge. Several times it was stolen, and replaced.",
+   "key_sha256": "d1015f9e8c15b080d225bbb6d3589e593b4f491ee7915c3e13dd6a3297bd3cbe",
+   "note": "\"a statue of […]\"; the first ground places it in Saint Petersburg.",
+   "rests_on": [
+    "wp:Cultural_depictions/p2/s1",
+    "wp:Cultural_depictions/p2/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a siskin flock, birds of low rank bring up food they have swallowed for the dominant birds of their own sex. Few species have been described doing this.",
+   "key_sha256": "a97507ae6dd79e5b4c1326a0296a837e186ce033249f565c291723612ed78eb6",
+   "note": "Grounds: subordinates \"(of the […]\", and it is \"one […]\" this. The line keeps both points.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “siskin” was adapted from German dialect words, sisschen and zeischen. Such names, the Czech čížek among them, all began as imitations of the bird’s calls.",
+   "key_sha256": "a994d6282c9679c6463abaeb364f4f0c26d7e3f54f20277f79750ed01babce6d",
+   "note": "Grounds: \"derived from an […]\", with cognates \"such as Czech […]\", and \"these names are […]\". The line says no more.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book hears the call-note, loud and clear, as the word “zeisig”, and says the bird’s German name comes from it.",
+   "key_sha256": "5dc5447b677deb463717a6122395420dcaf2065aea7deb7bb8a3726ac046334d",
+   "note": "Saunders 1899: \"The call-note is loud and clear, resembling the word zeisig, whence the bird's German name\". Year and kind of source match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Siskin”, with the scientific name Carduelis spinus, and gives a second name, Aberdevine.",
+   "key_sha256": "02a47c43b7728e32202fcdb0f6ec562b1e016c591f27821a5388164c854dec84",
+   "note": "Saunders 1899 heads the account \"THE SISKIN. Carduélis spínus\" and writes \"The Siskin, or Aberdevine as it has been called since the time of Albin\". Aberdevine is a second name.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "7d5ac4247fd37ac725e12cc5e38beef6f2d1dd817b5caebcdc301b2ef8ae00a6",
+   "note": "The picture is \"a scarab beetle\", judged a \"stand-in\" for \"insects\". The grounds say the young are fed \"more insects, mainly beetles\", so a beetle standing for insects is fair.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “there is evidence that it has bred, exceptionally, in Surrey, Sussex, and perhaps some other southern counties”, and the map does not draw it: the book says it has bred there only as an exception, and “perhaps” in other counties.",
+   "key_sha256": "62b87c8031f1fb0e393059e5289af4997f677d9202d1b8c8729ed59a8738b7bb",
+   "note": "The book says \"there is evidence that it has bred, exceptionally, in Surrey, Sussex, and perhaps some other southern counties\". The note gives that reason truly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Perthshire northward, it nests freely in some of the old fir-wood districts, and suitable localities up to Caithness; in East Sutherland it is said to be resident, and it breeds in Ross-shire; but on the western side generally it is only a somewhat rare winter-visitor, and has not yet been traced to the Outer Hebrides nor the Orkneys, although it occurs on both passages in the Shetlands.”, and the map does not draw it: counties and groups of islands, named without the land they lie in; no area of the map’s set has any of these names, and of the Outer Hebrides and the Orkneys the book says the bird had not been traced there.",
+   "key_sha256": "9f0a4f1b34b579f977ecbfd7a4f15c20afb3565c297080f8be25ff404c353c42",
+   "note": "Perthshire, Caithness, East Sutherland and Ross-shire are counties; the Outer Hebrides, Orkneys and Shetlands are island groups, and no larger land is named. The book says it \"has not yet been traced to the Outer Hebrides nor the Orkneys\". The map's full set is not among the grounds, so the claim that none of these names is in it cannot be checked fully.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Caucasus; while it is found on migration down to the Mediterranean”, and the map does not draw it: a range of mountains, and a limit that is a sea (“down to”).",
+   "key_sha256": "9a87c083ab330e7b2c674cf6797efadfcb676ef5acec431974e8f679dc256a0c",
+   "note": "\"the Caucasus\" is a range of mountains, and \"found on migration down to the Mediterranean\" is a limit given by a sea. The note says just that.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “across Siberia to Northern China and Japan”, and the map does not draw it: a stretch told by its ends (“across … to …”): the book says how far east the bird has been met with.",
+   "key_sha256": "8fe3ae00ced4780a8030151520e4fb08d6fa01ee83c3d909a2cd3b077019a416",
+   "note": "\"Eastward it has been met with in Asia Minor, Northern Persia, and across Siberia to Northern China and Japan\" is a stretch told by its ends, saying how far east the bird has been met with.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. Round the Mediterranean and the Black Sea, where the first line below has it in winter, only Morocco, Algeria and Tunisia are drawn as winter lands.",
+   "key_sha256": "2979229a9e8e9dab1741a8453d32c94babe1d75c04528da5ef0f56bdd7e37d5f",
+   "note": "On the map, Winters holds England, Wales, Morocco, Algeria, Tunisia, Xizang and Taiwan, so Morocco, Algeria and Tunisia are the only winter lands round the Mediterranean and Black Sea. Wikipedia's line has the bird \"overwinter in the […]\", and the places marked from Wikipedia (Russia, Inner Mongolia, Jiangsu, Tibet, Taiwan) match the note.",
+   "rests_on": [
+    "nest3",
+    "nest3",
+    "voice1",
+    "nest3",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Northern Europe” (a subregion of the map’s set; it holds: Åland, Denmark, Estonia, Finland, Faroe Islands, United Kingdom, Guernsey, Isle of Man, Ireland, Iceland, Jersey, Lithuania, Latvia, Norway, Sweden) is filled whole and listed under “Breeds”, for these words of the book: “In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f9dd6159fb4cc8d8875f0b9b8a0d9a141c4638585a34a834f32b2d9ab70b1565",
+   "note": "\"the breeding-limit of the Siskin coincides with that of conifer-growth\" gives a limit, not a list of lands where the bird nests. The area also holds lands the words do not cover or set apart, such as Iceland, the Faroe Islands, Ireland and the United Kingdom; elsewhere the same book says the bird is known in England and Wales mainly in winter and only bred there exceptionally.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "445356a21426e6cb429443aeb8a3d256bec3c41b99bb0d0f9341a787a7dfd56d",
+   "note": "\"the bird nests in some of the fir-woods of Germany\" names Germany as a nesting place. \"Some of the fir-woods\" means only part of it, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e7480c19f1b550de47af197fa8792da11d54f4b21241fc0d428718c80d97c421",
+   "note": "\"nests in some of the fir-woods of ... South Holland\": South Holland is a part of the Netherlands main part, which the rule allows. The book means only that part and only some fir-woods.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ff04f9c0de56dd946776154d60ec0b78ec23a55b29bd6ab2a0e6f3edb249a517",
+   "note": "\"nests in some of the fir-woods of ... France\" names France as a nesting place. The book means only some fir-woods, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31097411c79164ef84f5b86e97938a4bd210470d367a6e49dfbe350085306679",
+   "note": "\"nests in some of the fir-woods of ... Switzerland\" names Switzerland as a nesting place. The book means only some fir-woods, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ec7f3e365f4b27f2177775f0a8a48770ce2ae45828d75a8dec26c60c85638df",
+   "note": "\"nests in some of the fir-woods of ... Northern Italy as far as the vicinity of Florence\" names Northern Italy as a nesting place. That is only part of Italy, which the rule allows; the \"as far as\" phrase bounds the part rather than being the only ground.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the bird nests in some of the fir-woods of Germany, South Holland, France, Switzerland, Northern Italy as far as the vicinity of Florence, Austria”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a41204240b83e85180707a4fb425507d60514a4a5c456ac6ec47f9cbd14661c1",
+   "note": "\"nests in some of the fir-woods of ... Austria\" names Austria as a nesting place. The book means only some fir-woods, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “principally known in England and Wales during winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "db615e6a7a41be92e485189ab2d2a67eedf78a7537e6b81f3f8b827d27b543d7",
+   "note": "\"principally known in England and Wales during winter\" says the bird is in England in winter. The book adds that it bred there only exceptionally, which does not count against the Winters fill.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “principally known in England and Wales during winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f115f0ce304d395737e7a0fde2ce7ba7840ac07c238b2330508fccfcd68ce3ba",
+   "note": "\"principally known in England and Wales during winter\" says the bird is in Wales in winter.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter sometimes visits Morocco, Algeria and Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c1054ed3eb3af01f142ea63144c4eedce209d44eb26aa55c9a7e4ddebecd5ab1",
+   "note": "\"in winter sometimes visits Morocco\" is hedged by \"sometimes\" and speaks of occasional visits. That is close to a straggler and may not carry \"Winters\" (spends the winter there).",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter sometimes visits Morocco, Algeria and Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c9fcd2d8d010bb3e937eede203860e040c315115e62d3b85c6c673539712f984",
+   "note": "The book says \"in winter sometimes visits ... Algeria\". \"Sometimes visits\" points to an irregular visitor, close to the straggler case the rule leaves unfilled, so it is unclear that the bird spends the winter there.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter sometimes visits Morocco, Algeria and Tunisia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "235087060192d910bbe8dea5d67dc50c086e0886f04a9c09d552ec6a8a1bcab8",
+   "note": "The book says \"in winter sometimes visits ... Tunisia\". The hedge \"sometimes visits\" makes it unclear that the book says the bird winters there rather than turning up irregularly.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it has been met with in Asia Minor, Northern Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8724c7b9adb44b329736dc73854d80e8c8da26585c86552c5742af5e9beb2e70",
+   "note": "\"It has been met with in Asia Minor\": Asia Minor is an older name for the Asian part of Turkey, and \"met with\" says the bird is found there. The book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it has been met with in Asia Minor, Northern Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32463f1a55cffea14fc4ef7c8eb5289a79df2c9936e1709d6faf0bacdf30d983",
+   "note": "\"Met with in ... Northern Persia\": Persia is the older name of Iran, and the bird is found there. The book means only the north, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "97e3f06f189b82a233758bea1b7e980b800a551a9bfe3b427bdfbd4339392026",
+   "note": "\"They are also […]\" names Russia as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Inner Mongol” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Inner Mongolia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "782c1d3f48b37c26c7d6a30893c3cd61c45fcd671df2bc1b39168127e42ad55f",
+   "note": "\"They breed in […]\" names a part of Inner Mongolia as a breeding place, and the clause cited lets a part fill the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Jiangsu” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Jiangsu”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2fb1722b549a60eb47a91eda50b1938d1b6b92f563e27d37334e9ceeb62fa3ad",
+   "note": "\"They breed ... in Jiangsu province\" names Jiangsu as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-18",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Xizang” and “Taiwan” are filled and listed under “Winters”, for these words of Wikipedia’s: “Tibet, Taiwan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f7f39159d98456b764c7ba774cfce11f750c6e32a92c0d16c7f55145edcb476",
+   "note": "\"Spend winter in […]\" names both lands as wintering places; Tibet is the same land as Xizang.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "733aad83282f4ca2115376e5d9bc5cdf6230241df84b72adbb45c066bd7ed5c1",
+   "note": "The sentence states only \"least concern\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing, in an 1899 book",
+   "key_sha256": "a4af51b6484791637e9dca115c2fab0884f4d81fb6fcafd3b56655fe0775abca",
+   "note": "The ground is \"wing 2·8 in.\" from Saunders, 1899, and 2.8 in is 7.1 cm, so the row name \"Its wing, in an 1899 book\" fits what stands under it.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An acrobat when it feeds",
+   "key_sha256": "57fdca9a7e597fa4f11c7abf8eadb232cf359d6f7db55bc900e00b0db6f17ad1",
+   "note": "The grounds say \"This small finch […]\", and the bill passage also concerns feeding. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p3/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wing",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "840cdf96fc7e8ffe47104fc501a4ce19df1eebd4426b652070b5a78ea99388b9",
+   "note": "The grounds give the weight (\"between 12 and […]\") and the plumage of male, female and young. That fits a title of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s5",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "3ef72e4116949398246373d3f0d247c530d28603324f6773edaa42a440da4f23",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 176. So \"An 1899 book\" names the right kind of source and the right year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "744065d4ad62311cb4416e0d1407eb0329c4c21eceae10a3fb5de8d6e8d754d4",
+   "note": "The 12 days figure comes from Wikidata's item Q27075864 (\"egg incubation period: 12 day\"), as the label says.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the label and what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "11715ea0c229ed2d7a68776f6346f183d042a6dcfccc77296293ff39c08055bc",
+   "note": "The grounds cover behaviour (\"very active and restless\", \"very social\", \"fairly trusting of humans\") and voice (two calls, song). The title fits both.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:lead/p3/s5",
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p2/s1",
+    "wp:Song_and_calls/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "edb81ca42e3661079c9a9b07d7d7983f3174191482f0c9489596c1ffc743bd65",
+   "note": "The grounds give the Red List status Least Concern and population estimates for conservation. For life span they give \"live for between […] captivity against \"2 or 3 years\" in the wild.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Relationship_with_humans/p1/s2",
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Northern Europe, an 1899 book says, it breeds as far as conifers grow and no farther.",
+   "key_sha256": "52e07219f6b9cfef0e8ba4d6a90ac59ca8c7d20d7de61ebb09fc3df5d1a4b1b8",
+   "note": "The 1899 Saunders book says \"In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth\". \"As far as conifers grow and no farther\" restates that limit, and the year and kind of source are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Italy, Turkey and Iran are filled whole for the book’s Northern Italy, Asia Minor and Northern Persia. No land is filled for its words on Northern Europe, where the bird breeds as far as conifers grow, nor for Morocco, Algeria and Tunisia, which it sometimes visits in winter.",
+   "key_sha256": "6faef260e219ba911dc7115936385b177aa7cfda5582eb13ae0aa7909c6d9bf3",
+   "note": "The map fills Italy (Breeds) and Turkey and Iran (Lives) for \"Northern Italy\", \"Asia Minor, Northern Persia\". The Northern Europe breeding-limit and \"in winter sometimes visits Morocco, Algeria and Tunisia\" are listed as named in the book but not drawn.",
+   "rests_on": [
+    "nest3",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “In Northern Europe the breeding-limit of the Siskin coincides with that of conifer-growth”, and the map does not draw it: a limit, told by the growth of conifers: the book says how far north the bird breeds, not in which lands.",
+   "key_sha256": "9e07633cd051071b4c1bd131d04e947eb4cc88eb5b6d0b799ea9ba69e1dd476d",
+   "note": "The book gives \"the breeding-limit of the Siskin coincides with that of conifer-growth\": a limit, not named lands. The map lists it as not drawn.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in winter sometimes visits Morocco, Algeria and Tunisia”, and the map does not draw it: the book has the bird there only sometimes, as a visitor in winter; a place it only strays to is not filled.",
+   "key_sha256": "5f832c68b8edbadb93ad818b4e72ca50b0dcdd3bee2f5dac7921d0dabc8b808d",
+   "note": "The book says \"in winter sometimes visits Morocco, Algeria and Tunisia\", and the map lists this as not drawn. \"Only sometimes, as a visitor in winter\" keeps the hedge.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. The winter lands of the first line below, round the Mediterranean and the Black Sea, are not drawn as such.",
+   "key_sha256": "cc7f466b9e4dedd89bef8142506b7000c2eeed246fed971b281a31b8551f8e01",
+   "note": "The map's fills come from the 1899 book except Russia, northern Scandinavia, Inner Mongolia, Jiangsu, Tibet and Taiwan, which are marked as Wikipedia's. Wikipedia's \"overwinter in the […]\" is not drawn: the Winters fills are only England, Wales, Xizang and Taiwan.",
+   "rests_on": [
+    "nest3",
+    "voice1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Lives”, for these words of Wikipedia’s: “northern Scandinavia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a7e1e880bc4d5c28e96abdc7ee4fa9ed54f86cd9d0d3b0fccd02cf0c7fb75aef",
+   "note": "Wikipedia says \"They are also […]\", which supports Lives. Under the stated rule, a part (northern Scandinavia) fills Norway and Sweden whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spinus spinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for the places marked “Wikipedia”. The winter lands of the first line below, round the Mediterranean and the Black Sea, are not drawn as such. Russia is filled whole, though the first line below has the bird nest in two separate zones.",
+   "key_sha256": "df682466d5e712c76881914bc081d0eea96c3c82424f86d9e6e14e63f3d2d3c7",
+   "note": "The book is Saunders 1899. The map's Winters are only England, Wales, Xizang and Taiwan, so the Wikipedia winter lands ('overwinter in the […]') are indeed not drawn as winter. Russia is filled whole under Lives, while the line below says 'Its breeding area […]'. The note claims nothing beyond these grounds.",
+   "rests_on": [
+    "nest3",
+    "voice1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2"
+   ]
+  }
+ ]
+}

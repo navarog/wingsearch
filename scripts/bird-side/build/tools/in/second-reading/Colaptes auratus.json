@@ -1,0 +1,84 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The English names are printed in capitals and small capitals (type style); the second parts of the hyphened names (WINGED, SHAFTED, UP, HOLE, HOLDER, HAMMER) are in small capitals throughout. WOOD-/PECKER is divided at a line end. The stress mark after 'aura' is a slanting stroke in print, a straight apostrophe in the words.",
+   "words": "C. aura'tus. (Lat. auratus, golden, gilded. Figs. 412, 413.) Golden-winged Woodpecker. Yellow-shafted Woodpecker. Pigeon Woodpecker. Flicker. Yucker. Yarup. Wake-up. Clape. High-hole. High-holder. Yellow-hammer."
+  },
+  "wings-1": {
+   "same": true,
+   "note": "'un-derneath' is divided at a line end in print.",
+   "words": "Primaries blackish, with golden shafts, and glossed with golden underneath, at their bases paler and more tawny yellow."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The point in '18.00' is weakly printed (faint, with a wide gap) but can be made out.",
+   "words": "Length 12.00–13.00; extent 18.00–21.00, usually about"
+  },
+  "size2-2": {
+   "same": true,
+   "words": "20.00; wing 5.75–6.25; tail 4.50; bill 1.25–1.50; whole"
+  },
+  "size2-3": {
+   "same": true,
+   "words": "foot 2.33."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 12.00–13.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "The point in '18.00' is weakly printed (faint, with a wide gap) but can be made out.",
+   "words": "extent 18.00–21.00"
+  },
+  "range-1": {
+   "same": true,
+   "note": "The apostrophe in 'Hudson’s' is curly in print, as in the words.",
+   "words": "Eastern N. Am.; N. to Labrador, Hudson’s Bay, etc., and farther"
+  },
+  "range-2": {
+   "same": true,
+   "note": "The words end with 'acci', the first part of a word divided at the line end; print has 'acci-'.",
+   "words": "N. W. to the Arctic circle; casual in California; acci"
+  },
+  "range-3": {
+   "same": true,
+   "note": "Begins with 'dental', the second part of the word divided at the line end before.",
+   "words": "dental in Greenland and Europe; in the West regularly to the Great Plains, but in the easternmost foothills of the Rocky Mts. meeting and mixing with C. mexicanus (see next article)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The species keeps pretty pure to the Upper Missouri, where adulterated with mexicanus; pure to the Pacific in Alaska."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'for-aging' is divided at a line end in print.",
+   "words": "One of the most abundant and best-known species of the family, in any woodland, sometimes foraging for food in open country far from trees; a great ant-eater and berry-picker."
+  },
+  "lively-1": {
+   "same": true,
+   "words": "A lively bird, of sunny temperament, like its feathers, faithful and devoted, assiduous and successful in domestic affairs, and a good housekeeper."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The double quotation marks are curly in print, as in the words (print sets a space inside them). 'de-cayed' is divided at a line end.",
+   "words": "The bill of the Flicker is not so strong a “hammer and tongs” as that of most Woodpeckers, and the bird excavates sound wood for a nest less extensively than those of other genera; it generally takes advantage of natural holes in decayed trees, stumps, posts, etc., and sometimes selects very odd nooks — it is known to have burrowed even a haystack, and has nested within buildings."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 5–9, usually 6 or 7; under exceptional circumstances 18 to 23 have been taken from one hole; a case is recorded of 19 young birds in good order in one nest; and another in which systematic robbery induced one bird to lay 71 eggs in 73 days!"
+  },
+  "cap413-1": {
+   "same": true,
+   "note": "'FIG.' is printed in capital and small capitals, taken as type style.",
+   "words": "Fig. 413. — Golden-winged Woodpecker,"
+  },
+  "cap413-2": {
+   "same": true,
+   "note": "Not certain in one place: the fraction is a very small stacked fraction, 1 over a figure that looks like 3; at this size the lower figure cannot be read for certain (a 2 is not excluded). The rest agrees.",
+   "words": "⅓ nat. size. (From Brehm.)"
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Linnæus is small in the picture but reads with the æ ligature, as in the words.",
+   "words": "49. GEOPELIA STRIATA (Linnæus). BARRED GROUND DOVE."
+  },
+  "g-1": {
+   "same": true,
+   "words": "Genus GEOPELIA Swainson, 1837."
+  },
+  "p-1": {
+   "same": true,
+   "words": "PREFACE."
+  },
+  "small-1": {
+   "same": true,
+   "note": "Philip-pine is divided at a line end in the print (one word).",
+   "words": "This genus contains the smallest Philippine doves."
+  },
+  "tailg-1": {
+   "same": true,
+   "note": "A speck stands above the y of greatly; the word reads greatly.",
+   "words": "Tip of first primary very slender; tail long and greatly graduated, and its feathers very slender."
+  },
+  "name-1": {
+   "same": true,
+   "note": "The picture is small. It reads Ba-to ba-tó ca-tic′-bi, Manila. with an acute on the second to, a stress mark after tic and no accent on the first to, as in the words.",
+   "words": "Ba-to ba-tó ca-tic′-bi, Manila."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Siam, Southern Tenasserim, Malay Peninsula, Greater and Lesser Sunda Islands, Celebes, Amboina."
+  },
+  "head-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "head-2": {
+   "same": true,
+   "words": "Anterior half of head, sides of face, chin, and upper throat pearl-gray; a little lighter on chin and forehead; hind crown and nape uniform dull reddish brown;"
+  },
+  "bars-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "bars-2": {
+   "same": true,
+   "words": "neck and sides of neck decorated with sharply cut black and white bars (on hind neck washed with brown)"
+  },
+  "breast-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "breast-2": {
+   "same": true,
+   "note": "The print has vinaceous- at a line end and pink; on the next line, so it cannot show whether the hyphen belongs to the word or only divides it at the line end.",
+   "words": "middle of breast vinaceous-pink;"
+  },
+  "eye-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "eye-2": {
+   "same": true,
+   "note": "A speck stands under the second l of bill; the word reads bill.",
+   "words": "Iris pale blue; bill and bare skin about eyes blue; legs and feet dull red; nails light horn."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length, 216 to 229."
+  },
+  "wing-1": {
+   "same": true,
+   "words": "Five males yield the following measurements: Wing, 94 to 100 (98)"
+  },
+  "female-1": {
+   "same": true,
+   "words": "Adult female."
+  },
+  "female-2": {
+   "same": true,
+   "words": "Like the male; said to be less reddish on the occiput but this difference is not very obvious except where fully adult birds are compared."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "The nest of this species is a frail mass of twigs with scarcely any hollow; it is placed on the branch of a bush, in a small tree, or according to Whitehead, among hanging creepers."
+  },
+  "found-1": {
+   "same": true,
+   "words": "Near Mariveles, Bataan, a nest with fresh eggs was found February 27, 1902."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "The two oval eggs are pure white."
+  },
+  "common-1": {
+   "same": true,
+   "words": "The barred dove, while one of the commonest species in Luzon, occurs but rarely in other islands of the Archipelago."
+  },
+  "rice-1": {
+   "same": true,
+   "note": "A small dot stands on the baseline after brought, before into. It looks like a stray speck and not a point, but this cannot be told for certain.",
+   "words": "It is often found feeding in rice-fields after the grain has been harvested and is brought into the Manila markets from neighboring towns."
+  },
+  "unit-1": {
+   "same": true,
+   "note": "A small speck is attached to the tail of the y of carefully; the word reads carefully.",
+   "words": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances."
+  }
+ }
+}

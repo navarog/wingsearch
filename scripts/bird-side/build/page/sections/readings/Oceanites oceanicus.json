@@ -1,0 +1,957 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small seabird is among the most numerous kinds of bird in the whole world.",
+   "key_sha256": "60b68b44eb397516adf21e623794b07391e6026d88187b9b7d86c2120140b1cb",
+   "note": "The grounds say 'a small seabird' and 'one of the […]'. 'Among the most numerous kinds' says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate of 2022 put the world’s number at 8 to 20 million birds, and steady.",
+   "key_sha256": "572fcafa1940c69b6818a54007bf27eb2e12775d3cf4519b47bc04481a04e0f8",
+   "note": "The grounds say 'estimated in 2022 […]'. The line keeps the estimate, the year, the span and 'stable'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "sea1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet from land it is hard to spot. Outside the breeding season it keeps strictly to the open sea, and its breeding places are remote.",
+   "key_sha256": "46beb1ea2c7615caba4a83b09fd9eddb556223e32d79992096b462fb48c3b4b0",
+   "note": "The grounds say 'strictly pelagic outside […] give 'remote breeding sites' as the reason it is 'a difficult bird […]'. The line keeps both reasons and the word 'strictly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it one of the commonest and best known of the stormy petrels, widely dispersed over the waters of the globe.",
+   "key_sha256": "f7241fb640f6b989e66014daef5ef126ee378edeeb35dbe42e39ebfcf28bbf07",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903: 'One of the commonest and best known Stormy Petrels, widely dispersed over the waters of the globe'. The kind of source and the year match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 16–18.5 cm",
+   "key_sha256": "fe09a0650c9f3043b22ad956051f436024a8e9c5db5c828a8fac03c22824dbf9",
+   "note": "The grounds say '16–18.5 cm … in length'. The number, unit and span match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 38–42 cm",
+   "key_sha256": "f47cac593dde2823f214e5ba7171c916f88a6e7f30c12d50021e87fa9b8fd802",
+   "note": "The grounds say 'a 38–42 cm … wingspan'. The figure is the wingspan, not the wing, so 'wings, spread' is right.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, on average: 40 g",
+   "key_sha256": "7779dd4d131ae85aad1f20006eaf2bcb240b8de1c92c8f19dc7b9144d3ff4443",
+   "note": "The grounds say 'At 40 g […]'. The line keeps the hedge 'on average'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Essentially it is dark brown in every plumage, but for its white rump and flanks.",
+   "key_sha256": "fa6d6662d910f23ca7e7db55b9755b0592ab1ada7e336eb72c7286fdb581927c",
+   "note": "The grounds say 'essentially dark brown […]'. The line keeps the hedge 'essentially'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its feet reach just past its square-ended tail.",
+   "key_sha256": "728842ac62b2967d4e645bcf15cfe822a1107f942479ea04fb7449cbf14bf9c0",
+   "note": "The grounds say 'The feet extend […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: bill and feet are black, but the webs have a large yellow spot.",
+   "key_sha256": "c8cf3bdd202f493cd00d6e3a36bfa6737899bd0f1e77c9962c48205a82b684ce",
+   "note": "The grounds cite Coues 1903, on the adult: 'Bill and feet black, but webs with a large yellow spot'. The line matches, and the source and year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is mostly animals of the plankton that have no backbone, which it takes close to the surface. It rarely plunges under the water for prey.",
+   "key_sha256": "a62182429c20d2eec7c76e9391e4dd83595068e7edc807d4015381b28b234d86",
+   "note": "\"feed predominantly on […]\". \"Mostly\" keeps the hedge of \"predominantly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "fish",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of fish it may sometimes take: 3 […]",
+   "key_sha256": "04602e7427d7b78871987ba3a291a0290f34ca49b68dc27f4c9bf4643edba65c",
+   "note": "\"may however sometimes […]\". The number, the unit, the span and the hedge all match the sentence.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it may take fish too, of a family called Myctophidae.",
+   "key_sha256": "7e3e5ae95f85c72972b8bf95b4fa86611fcf9bb179ff5026c3813911f4df8ba2",
+   "note": "\"may however sometimes take ... fish in the […]\". \"Now and then it may\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks are fed krill, amphipods and fish.",
+   "key_sha256": "552a9011013d1bcd1a2100e1da6895af26b3c97b94fa32c1a44314947c13e8f3",
+   "note": "\"are fed on […]\". Only the order of the foods differs.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "6b4317058623fc1c54581e6bd9903be17ea539fc8efc057b5455554e206d4281",
+   "note": "\"lays a single […]\" carries a clutch of 1 egg.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "days",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a chick stays at the nest: about 60 days",
+   "key_sha256": "5f00479de0384d718393326afd98fbe836b955c1f898dea23ebb0e68bae89f64",
+   "note": "\"Chicks remain at […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a crevice in rock or a small burrow in soft earth, close by the sea, and the birds nest in colonies.",
+   "key_sha256": "487bdcf64f936070763a39c527d4842d2bd39f64f680810cd149e59452602f22",
+   "note": "\"nests in colonies […]\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, too, has the nest in burrows or crevices.",
+   "key_sha256": "b350109974a5b908d2ac0f100582833f42df90c7de4e0db9eb584130121310ba",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, and it says \"Nest in burrows or crevices\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The single egg is white.",
+   "key_sha256": "b67e9f9f4d470a7476adffaef9294fb5f7eff073e34527bb57e1288c5eb2a36a",
+   "note": "\"lays a single […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one chick is fed by its two parents, and both of them tend the nest.",
+   "key_sha256": "289f5ec68ac2875bd0538e51480fe615bc282ea8579e1de0aca6b4415850da4c",
+   "note": "\"Both parents tend […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "snow",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snow may sometimes cover a nest in the Antarctic, which destroys the nest or the chicks.",
+   "key_sha256": "5cb3652aaf0c46ac31afba6b13deb7ce9c4570a239b5c6af14dedc1a1d3fe6b5",
+   "note": "The line keeps both the place and the hedge of \"In the Antarctic […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most small petrels it keeps low over the sea when it flies. As is its habit, it patters on the water while picking food of the plankton from the ocean’s surface.",
+   "key_sha256": "c4fab4347ae74ccefb1c668c38cd95d69a995a8607ae13df2242f5f12237fee2",
+   "note": "\"like most others […]\" carries both sentences; the 'others' are other small petrels. Leaving out the direct gliding flight is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its fluttering, hovering flight is unique; often the wings are held high for it.",
+   "key_sha256": "5a8aa14df98ed3c2dd56f47a0cc99decf15c152689be877c94ccef5ffbba9b7a",
+   "note": "The line matches \"Their unique fluttering […]\" and keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even when the weather is calm it can use the slight breeze that waves make: in effect it soars, with its feet to steady it.",
+   "key_sha256": "1d83de81d783474ff9c3c6c1aeef4d981f4cc9da47d2b90ecb63b0a9a12da979",
+   "note": "The line matches \"Even in calm […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very sociable bird, and it will also trail after fishing boats and ships.",
+   "key_sha256": "9a070e87720eda45d6d7e3e31723686bc9881f6899a2f99c039611b9f91b7ca8",
+   "note": "'Very sociable' renders \"highly gregarious\", and the source says it \"will also follow […]\". Leaving out the comparison with the European storm petrel is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As they feed, one often hears a soft peeping from the birds.",
+   "key_sha256": "79ebc5320b618a6b57707be55eb2fd76e5131d8e0f4aa725bbb87ccf386ad2d5",
+   "note": "The line matches \"A soft peeping […]\" and keeps 'often'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most petrels it can hardly walk: a short shuffle to its burrow is the limit.",
+   "key_sha256": "8c1a71e305b5232948a788522f3eef6c5d2c12d0590dd7e4d306cb343ded2876",
+   "note": "The line matches \"Like most petrels […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia and New Zealand are filled whole for the book’s two names, though this is a bird of the sea. The oceans, the seas and the coast that the book also names, and its northern limits on the Atlantic, are not drawn: “About this map” lists them.",
+   "key_sha256": "d35e25ef8f6f3f73561f94553cad90b493683da95b7247bb179a02a0052e5e8d",
+   "note": "The legend fills Australia and New Zealand for the book's words \"Australia; New Zealand\". The book's \"widely dispersed over the waters of the globe\" carries 'a bird of the sea'. The oceans, \"southern seas\", the \"Atlantic coast\" and the Atlantic limit \"N. to Labrador and Great Britain\" stand under \"Named in the book, not drawn\". The page's notes are not shown, so I take that list as the one 'About this map' gives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the southern summer, on the coasts of the Antarctic and on islands near them, the South Shetland Islands for one.",
+   "key_sha256": "58b40c69543bc6afc9743d6952b9b4657513ad12fc899021dc5d2b4e3e78cd0a",
+   "note": "The line matches \"breeds on the […]\"; 'for one' keeps 'such as'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the remainder of the year it is at sea. When winter comes to the southern half of the world, it moves into the oceans of the north.",
+   "key_sha256": "0ae131c10eb9e6cdea6bf4ab26ff5a23931e3fed7e9ae067a4b5a3d6113f373a",
+   "note": "The line matches \"spends the rest […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Pacific it is far less common than in the North Atlantic.",
+   "key_sha256": "e9e279587827233104ad90bfe3062627795bf7737b26896c4568d9e6f3b3c91a",
+   "note": "\"much more common […]\" is restated faithfully as \"far less common\" in the Pacific.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the northern summer it is common off the east of North America. Boat trips far out to sea have shown how plentiful it is in season in suitable European waters too, most notably near Great Britain and the Isles of Scilly.",
+   "key_sha256": "6542962b72b58443b7516307b4eb87c3f4e56d15104889b86a77e89986bfe51a",
+   "note": "The line keeps \"common off eastern […] \"seasonal abundance ... revealed through pelagic […]\" without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only severe storms might push it in to headlands.",
+   "key_sha256": "3fbb8dbb12e6f47088dbfbd90259cab31966160fbc9fdc7c0e0990d86cf870c9",
+   "note": "\"Only in severe […]\" is kept, along with its hedge \"might\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is found widely, all through a large range.",
+   "key_sha256": "e00b9b03e9894d79dc983ef196e779ca8bb3d86ece102310c2ae7e10cea3919b",
+   "note": "\"Widespread throughout its […]\" is restated. Leaving out the Red List status is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An estimate of 2010 was 12 to 30 million; a 1998 book estimated over 50 million pairs.",
+   "key_sha256": "2e121c4db21a1b3964c4b109fb8f744e097369a3dcad82af16cdaa63f21ebad4",
+   "note": "The 2010 figure \"12–30 million\" was of birds, but the line drops the unit and sets it beside \"50 million pairs\", so it can be read as pairs. The line also omits the newer 2022 estimate of \"8–20 million birds\", which could leave 2010 looking like the latest figure.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand one population, named maorianus, may have died out.",
+   "key_sha256": "80d59618db17474bd1f7164f27092b6d83b1ad7615ebcbda30e074c8a881f085",
+   "note": "\"one population maorianus […]\" is kept, hedge included.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the warm-blooded animals breeding in the Antarctic region, this is the smallest.",
+   "key_sha256": "a560c2757ff3b5091522d1f5cfd9c019316dd5c598861f5e09857b6b9a24c6bf",
+   "note": "\"the smallest warm […]\" is restated. Omitting the \"40 g on average\" is allowed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds can tell their mates by smell, and can find their own burrows in the dark.",
+   "key_sha256": "88952e536eaa225698c3e5f8f519b2b1147f71cfbb3db1ff46da4ab4fce172f1",
+   "note": "\"Adults have the […]\" is matched. The line's split of the cues is one fair reading and claims no more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At its breeding places it is strictly a bird of the night, to avoid the larger gulls and skuas that prey on it. On clear moonlit nights it will even stay away from land.",
+   "key_sha256": "e79e978f2e1e87901ce4f3e6709f476a4edf231eee939244f41f021dde0779fb",
+   "note": "\"strictly nocturnal at […]\" are restated faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name honours Alexander Wilson, an ornithologist who was Scottish-American.",
+   "key_sha256": "fbab593878efa78b0a455fb298841cd6e229779e99ee46168fb6d6a9e33f1c97",
+   "note": "\"The name commemorates […].\"",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oceanites, the name of its genus, recalls the Oceanids of myth: Tethys had three thousand such daughters. The second word, oceanicus, comes from oceanus, Latin for “ocean”.",
+   "key_sha256": "d2947e16be5bed14480e028b13966adaf6b2bc02c1e58d5b14465887cd37f686",
+   "note": "Matches \"The genus name […]\" and \"The species name […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “Wilson’s Stormy Petrel”, and gives oceanicus as Latin for “oceanic”.",
+   "key_sha256": "71de1ff49dd8965380bd63dfcca4ef39226c59c6c6722cfb322bbad784081678",
+   "note": "Coues 1903 gives \"(Lat. oceanicus, oceanic.) Wilson’s Stormy Petrel\" at the start of its entry, so the year, kind of source, heading and gloss all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In early writings it was “Mother Carey’s chicken”, a name often given to several kinds of petrel.",
+   "key_sha256": "926da9a87aba78fad94bbe734d0ff119435cda5112b37e897a49e23992820361",
+   "note": "\"used in early […]\": the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Stormy petrel” came from the idea that the sight of these birds foretold stormy weather.",
+   "key_sha256": "e8e9f8d481081ab5e400204cc7139726468aa5e58de48d8e8161b44402ed4dcc",
+   "note": "\"the generic name […]\"; \"came from\" is a plain rewording of \"referred to\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "F. M. Littler, with others, called this storm-petrel “yellow-webbed”.",
+   "key_sha256": "95e8bdaf54e877cb7750b36b676ef5012f7f2e435cfb6a51bcc2962f36aa4af0",
+   "note": "\"F. M. Littler […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s average. The two below are Wikidata’s: one is marked there as an adult weight, the other as a birth weight.",
+   "key_sha256": "abaa9e5c9bf48a584e1361e4e41caec174d83f1b1a2f115737c0f6ddfc780fec",
+   "note": "The 40 g figure is Wikipedia's \"on average\". Wikidata marks the 34 g figure as \"adult weight\" and the 9.4 g figure as \"birth weight\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “widely dispersed over the waters of the globe”, and the map does not draw it: the waters of the whole world, not a land: the book names no land here, and no area of the map’s set is a sea.",
+   "key_sha256": "801bfe602df3177b0d0e2605cc320a32ba28d6277964bce83d4640c69cff543f",
+   "note": "\"widely dispersed over the waters of the globe\" names waters, not a land or any area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Atlantic N. to Labrador and Great Britain”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird goes on an ocean, and the two lands are the ends of that stretch.",
+   "key_sha256": "5d52235f1c3f09aa71faf4109f960857a8ff9755bfd5d700692afc01035e8b20",
+   "note": "\"on the Atlantic N. to Labrador and Great Britain\" is a northern limit on an ocean, not a statement that the bird lives in those lands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Antarctic and Indian Oceans”, and the map does not draw it: two oceans; no area of the map’s set is a sea.",
+   "key_sha256": "a3b66c1ab60434a5d4a08c0c1bc1588870866898007734e48fb7d2f358ebd9a9",
+   "note": "\"Antarctic and Indian Oceans\" are two oceans, not lands of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds in southern seas”, and the map does not draw it: seas, told by a direction; the book names no land where it breeds.",
+   "key_sha256": "32b5ac5b8f3e1702852de09f230242c6cce920058ffba82d67a683918acd0fe5",
+   "note": "\"breeds in southern seas\" gives only a direction and seas, and names no land where the bird breeds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “common in summer on our Atlantic coast”, and the map does not draw it: a coast told by its ocean; the book names no land there, and no area of the map’s set has that name.",
+   "key_sha256": "af7f15f083c306757554e7c003057872e8669223ea602c5e24fd79206ed25f0c",
+   "note": "The book has \"common in summer on our Atlantic coast\", which names only an ocean's coast and no land that is an area of the map's set, so leaving it undrawn is correct.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia and New Zealand are filled from a book of 1903, Antarctica for a sentence of Wikipedia’s. The map draws no sea, and neither North America nor Great Britain, off which the lines below have the bird, is filled.",
+   "key_sha256": "d97e2d2d88b5bc2b541bcaa6564d85d759da1fc5ffa0e40ec8acdab2101437d2",
+   "note": "Australia and New Zealand rest on the 1903 Coues book; Antarctica rests on the Wikipedia words \"breeds on the […]\". The lines do have the bird \"common off eastern […]\" and near \"Great Britain\", and the map description fills neither.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Australia; New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e95ac4e5b1f33cd6557abb12335eb6063967045c8c17ce784360fbd6728a2bfd",
+   "note": "The book's list of where the bird is found holds \"Australia\" by name, so it is filled under Lives. The book likely means the waters off Australia, which is only part of the area and no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Australia; New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "09f934d1f12a7cb5d33ce5ed06b94d2bee000a3e8a1a7b5ea7ca7cf5d84338f0",
+   "note": "The book's list of where the bird is found holds \"New Zealand\" by name, so it is filled under Lives. It likely means the surrounding waters, which is a part of the area and allowed by the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Antarctica” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Antarctic coastlines”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "1c777c0e5bad21c77d2a204adee403802c3cef616ff90bdaa15343e15f1726fa",
+   "note": "\"This species breeds […]\" names a part of Antarctica as a breeding place, so Breeds fits under the part-fills-whole clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "71a6db7f4acab5d539f39e5ea46b54e208d781eb767474de8f5d2f0cf70cf1ae",
+   "note": "The sentence says only \"evaluated as least […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Millions of them, and hard to see from land",
+   "key_sha256": "eec49f001e2b9e8f36e1b345eb01f7ba5fd40754be1860096f3edaf8a8977b78",
+   "note": "The grounds carry both halves: \"estimated in 2022 […]\" and \"a difficult bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird, by Wikidata",
+   "key_sha256": "20476707c371c52d30d143828c26e33812666ba41ffb9dfcf10ff242573dcdd3",
+   "note": "Wikidata marks the 34 g as \"adult weight\", which \"a grown bird\" renders plainly.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "4250a447cbe34833bea121a088683f23f77be0fd0534156877897d0cfd3579ca",
+   "note": "Wikidata marks the 9.4 g as \"birth weight\", which \"at birth\" renders faithfully.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "da0f14b90c2db5cde1e47643732ecef3cde71b07ab2e74f9c9c3178eaa219eac",
+   "note": "Everything under the title is weights or appearance (\"dark brown in […]\", \"square ended tail\", \"Bill and feet black\"), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s own length",
+   "key_sha256": "8862e764f29e7a9551ac5857981ee49f8d17098f9000a47b0e07fe349bb97da5",
+   "note": "The sentence says \"16–18.5 cm […]\", which is the bird's body length and not its wingspan, so \"own length\" is accurate.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "0f180c3781556af245eb73c0dfae8e4a455e8624ec8a29c079826c7540f5b24f",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, which is a book of 1903. It reads \"egg single, white\", matching what the page shows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0cf37760faad8c94416ee8a45c0508dbcf7202fa2b34161a5ae3a714032f92c1",
+   "note": "Everything under the title concerns the bird's range: where it breeds, its time at sea, its northward moves and where it is common. The plain heading \"Where it lives\" claims nothing beyond those grounds.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Before the 2022 estimate of 8 to 20 million birds, an estimate of 2010 gave 12 to 30 million birds, and a book of 1998 estimated over 50 million pairs.",
+   "key_sha256": "c8a34867da87185f7ed58dc7cc0b923fa5d4d4b1b925faad6cbc67ef883203f2",
+   "note": "The grounds say of 2010 only that 'it had been […]', with no unit, while the line says '12 to 30 million birds'. The 2022 figure ('8–20 million birds') and the 1998 book's 'more than 50 […]' match the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The world population, estimated at 8 to 20 million birds in 2022, stood at 12 to 30 million in an estimate of 2010. A book of 1998 estimated over 50 million pairs.",
+   "key_sha256": "f30a8de36747d33443d9b4a35b027da8d82c30961770490eb197ef9ef060690a",
+   "note": "The grounds say '2022 as stable […]' and 'A 1998 book […]'. The line keeps every figure, year and the 'estimated' hedge; leaving out 'stable' is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e85ad8b2fe81b31c00f275098e02df0e637006756d0454c25d32a865913db142",
+   "note": "The title \"Where it lives\" only names what stands under it. That is the range as Wikipedia and Coues (1903) give it: \"widely dispersed over the waters of the globe\", \"breeds on the […]\". It claims nothing those grounds do not say.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s average. The one below is Wikidata’s, marked there as an adult weight.",
+   "key_sha256": "a851ca09d3b7ea12a87073284ce325b0a519a883f13613b6acbad3d13dc5912a",
+   "note": "Wikipedia says \"At 40 g […]\", and Wikidata gives \"mass: 34 gram\" with the role \"adult weight\". The note describes both rows as the grounds give them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Oceanites oceanicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c07dc8ce5656fa49001c83f861c594e3ee9ae7b1d86eb2b466f49bb431588142",
+   "note": "The rows under the title are weights (40 g, 34 g), plumage colour (dark brown, white rump and flanks), feet beyond the square tail in flight, and the colour of bill and feet. All of these are size and look, so the title claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  }
+ ]
+}

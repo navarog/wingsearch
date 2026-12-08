@@ -1,0 +1,859 @@
+{
+ "bird": "Coracias garrulus",
+ "slug": "european-roller",
+ "name": "European Roller",
+ "sources": {
+  "wikipedia": "European_roller",
+  "wikidata": "Q179367"
+ },
+ "why": [
+  "The lead is the tumbling display flight: the article and the 1895 book both say the bird’s English name comes from it, and a child can picture it. The packet names no figure of the book, so the page has no picture; the lead carries a ruler of the bird against its spread wings.",
+  "Where the article gives numbers they are shown: the heights it reaches and the days to hatching and to fledging on rulers, the counts of birds as two figures (a ruler that runs to a million was refused). The 1895 book stands beside the article where the two differ (where the nest is, how many eggs) and for what only it has (the months of laying, a name from Kashmir). The map is the book’s, with Morocco and Tunisia added for a sentence of the article; the line under it says where the book’s Europe and Africa are wider than the range the article gives."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for its tumbling flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird gets its English name from its display flight, which is full of twists and turns.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "29–32",
+         "unit": "cm",
+         "as": "29–32 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "52–58",
+         "unit": "cm",
+         "as": "52–58 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "An 1895 book tells of its habit of tumbling about in the air, and says the name Roller comes from that.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Of all the birds in the roller family, this is the only one that breeds in Europe.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A stocky bird, as big as a Eurasian jay. Most of it is blue; the back is orange-brown.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look-book",
+      "say": "An 1895 book describes the head, neck and underparts as pale blue with a greenish tinge, and the bill as black.",
+      "on": [
+       "look",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It flies strongly and straight. Then the bright blue shows up against the blue-black tips of its flight feathers.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is open country that is warm and dry and has trees here and there. It prefers lowlands, and it keeps away from plains without trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Highest in Europe",
+        "stat": {
+         "id": "alt-eu",
+         "fig": "1,000",
+         "unit": "m",
+         "as": "up to 1,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Highest in Morocco",
+        "other": true,
+        "stat": {
+         "id": "alt-ma",
+         "fig": "2,000",
+         "unit": "m",
+         "as": "2,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For breeding it likes best woods of pine and oak that have open spaces.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”, a rat for “rodents”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "A roller often perches in plain view on a wire, a post or a tree, like a giant shrike, watching for large insects, frogs, rodents and small reptiles.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Grown rollers eat beetles above all. Their nestlings mostly get bush crickets, grasshoppers and insects of that kind.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "2 to 6 white smooth glossy eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1895 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size3",
+         "from": "4 or 5 or rarely 6",
+         "to": "4 or 5 or rarely 6"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days until the eggs hatch",
+        "stat": {
+         "id": "hatch",
+         "fig": "17–19",
+         "unit": "days",
+         "as": "17 to 19 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Days until the young fledge",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "26–27",
+         "unit": "days",
+         "as": "26 to 27 days",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is usually a natural hollow in a tree, or a hole a woodpecker dug, typically 5 to 10 metres up. It has no lining.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest-book",
+      "say": "An 1895 book has it nesting often in cliffs, sandy banks or mud walls, sometimes in holes in trees, occasionally in ruins.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, smooth and glossy.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs-book",
+      "say": "An 1895 book says they are laid from May to July.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its call sounds harsh, rather like a crow. When alarmed it lets out a string of raucous calls.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Both parents sit on the eggs, but mainly the female. Both look after the young, though usually the male hands the food over to the female.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "sub-central-asia",
+       "IRN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)",
+       "to": "passing the summer and breeding in Europe and Central Asia (Persia, Turkestan)"
+      }
+     },
+     {
+      "area": "con-africa",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "wintering in Africa",
+       "to": "wintering in Africa"
+      }
+     },
+     {
+      "area": "IN-JK",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "breeds commonly in Kashmir",
+       "to": "breeds commonly in Kashmir"
+      }
+     },
+     {
+      "area": "IN-PB",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "found during migration in Sind and throughout the Punjab",
+       "to": "found during migration in Sind and throughout the Punjab"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "Turkestan",
+       "to": "Turkestan"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the Peshawur Valley",
+       "to": "in Sind"
+      },
+      "why": "no area of the map’s set is named Peshawur or Sind; the set does have a Punjab, which is filled for the words that follow"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "as far east as Dhulia",
+       "to": "as far east as Dhulia"
+      },
+      "why": "a limit (“as far east as”): the book says how far east specimens have been collected; no area of the map’s set has the name Dhulia"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál",
+       "to": "Khandesh, Ahmedabad, the Satpura hills, Ajmere, Mussooree, and Garhwál"
+      },
+      "why": "a list of places and hills; no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s Europe, Africa and Central Asia are each filled whole, and Iran for the book’s Persia. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest1",
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MAR",
+      "TUN"
+     ],
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Morocco to Tunisia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1895, but for Morocco and Tunisia (Wikipedia’s). All Europe and all Africa are filled for the book’s two words, though the lines below name only parts of them. Sweden, Germany and Estonia keep the book’s fill; the small line below says it no longer nests there. Iraq, Siberia and Xinjiang, named in the first line below, are not drawn. Of “Morocco to Tunisia” only the two ends are filled as breeding lands; the land between them is not.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the south and east-centre of Europe and in North Africa between Morocco and Tunisia. Further east it breeds in Iraq, in north-western and southern Iran, in Kashmir and southern Kazakhstan, and as far as south-western Siberia and Xinjiang.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It has gone as a nesting bird from Sweden and Germany, and Estonia has no breeding birds left.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Conservation_status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates a long way. It winters in two separate parts of Africa, both south of the Sahara: one runs from Ethiopia west to Congo and down to South Africa, the other from Senegal across to Cameroon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In 2005 it was put down as near threatened; in 2015 that was changed to least concern.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Europe’s breeding birds, an estimate",
+       "stat": {
+        "id": "pop-eu",
+        "fig": "159,000–330,000",
+        "unit": "birds",
+        "as": "estimated at 159,000 to 330,000 birds",
+        "on": [
+         "wp:Conservation_status/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "The world total, Asia’s breeders added",
+       "stat": {
+        "id": "pop-all",
+        "fig": "277,000–660,000",
+        "unit": "birds",
+        "as": "277,000 to 660,000 individuals",
+        "on": [
+         "wp:Conservation_status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "From 1990 to 2000 Europe lost 25% of its rollers.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is hunted on migration round the Mediterranean; in Oman many, possibly thousands, are killed to be eaten. Farming has cost it trees and hedges where it could nest or perch to hunt, and pesticides have left it fewer insects.",
+      "on": [
+       "wp:Conservation_status/p2/s1",
+       "wp:Conservation_status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Where food is plentiful, nest boxes can help for a while; elsewhere it matters more to restore its feeding grounds.",
+      "on": [
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "To put off a predator, a roller chick throws up a stinking orange liquid all over itself.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "When the parents come back to the nest, the smell warns them too.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the east, rollers that breed farthest north, in Latvia, tend to winter further south than those that breed farthest south, in Cyprus: a leap-frog migration.",
+      "on": [
+       "wp:Migration/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A helicopter of the Israel Police is called “Kahal”, which is this bird’s name in Hebrew.",
+      "on": [
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a naturalist from Sweden, gave it its scientific name, Coracias garrulus, in 1758.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Garrulus is Latin for “chattering”, after the bird’s calls. Coracias goes back to korakias, a Greek word for some bird of the crow family, maybe the red-billed chough.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1895 book heads its account “Coracias garrula. The European Roller”, and gives Nila Kras as a name from Kashmir.",
+      "on": [
+       "H:s",
+       "names"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Male and female look much alike; a young bird is a duller copy of a grown one.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "cut for length; the part keeps the colours and the look in flight"
+  },
+  {
+   "say": "In winter, in Africa, it mostly lives on bushy plains and in dry savanna with trees.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "cut for length; Habitat keeps the breeding country and the ruler of heights"
+  },
+  {
+   "say": "An 1895 book says simply that it lives on insects, and calls its voice harsh.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article says both and more; the same passage of the book stands in the lead for the tumbling flight"
+  },
+  {
+   "say": "An 1895 book found it away from trees more often than the Indian bird it compares it with.",
+   "on": [
+    "food1"
+   ],
+   "why": "a comparison with another bird, which the page does not describe"
+  },
+  {
+   "say": "Besides woods of oak and pine it also uses orchards, farms and other places with a mix of plants.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "cut for length; the line on its breeding country keeps the woods it likes best"
+  },
+  {
+   "say": "One egg is laid every two days, now and then every three.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "cut for length; the line on the eggs keeps their look"
+  },
+  {
+   "say": "A pair raises just one brood a year; if the first clutch is lost, it lays another.",
+   "on": [
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Generally a roller breeds for the first time when it is two years old.",
+   "on": [
+    "wp:Breeding/p1/s12"
+   ],
+   "why": "cut for length; Nesting has its four tiles"
+  },
+  {
+   "say": "The oldest known from ringing was shot in Poland at the age of nine years and two months.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "a record by itself is no fun fact, and no part had room for it"
+  },
+  {
+   "say": "An egg measures 35 mm by 28 mm.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "cut for length; the book’s measure of the egg names no unit and could not stand beside it"
+  },
+  {
+   "say": "Pairs sometimes use a hole in rocks or in a building, and may now and then dig one in a sandy bank.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the 1895 book’s line under the nest names cliffs, banks and walls; one line on other nest places is enough"
+  },
+  {
+   "say": "Some populations pass through western India on their way to Africa, between August and November.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Migration/p1/s4"
+   ],
+   "why": "cut for length; the map’s legend shows the book’s words on migration through the Punjab"
+  },
+  {
+   "say": "Light trackers have shown where they go: rollers from south-western Europe fly to Namibia, Angola and Botswana; those from eastern Europe winter further east, in Zimbabwe, Zambia and Botswana.",
+   "on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ],
+   "why": "cut for length; Range keeps one line on breeding and one on wintering"
+  },
+  {
+   "say": "The country round Lake Chad seems to matter to rollers of many populations as a place to feed up in autumn; in spring those of Latvia and the north-east fly north by way of Arabia.",
+   "on": [
+    "wp:Migration/p1/s5"
+   ],
+   "why": "cut for length; the leap-frog among the fun facts is the migration fact a child would repeat"
+  },
+  {
+   "say": "The north of the breeding range did worst: numbers collapsed in northern Russia and the Baltic states.",
+   "on": [
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "cut for length; what the sentence says of Estonia stands in a small line of Range"
+  },
+  {
+   "say": "A roller is on record as having hit a plane above the Arabian Sea.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ],
+   "why": "weighed as a fun fact; the three shown are things a child would sooner repeat"
+  },
+  {
+   "say": "A museum of natural history had songs about animals made for teaching, and one of them is about this bird.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about people more than the bird; the helicopter is the shorter of the two facts from Israel"
+  },
+  {
+   "say": "In English it also goes by common roller, blue roller and Eurasian roller, or just roller.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "cut for length; Its names keeps the meaning of the scientific name and the book’s names"
+  },
+  {
+   "say": "Its nearest relative is the Abyssinian roller, which looks and behaves much like it.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Description/p2/s3"
+   ],
+   "why": "needs another bird that a child does not know"
+  },
+  {
+   "say": "The eastern race is slightly paler than the western one.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "a detail of one subspecies; the page does not tell the two races apart"
+  },
+  {
+   "say": "Sweden is the type locality of the species.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "needs “type locality” explained; not for a child of ten"
+  },
+  {
+   "say": "An 1895 book gives measures: length about 12, tail 5, wing 7·8.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit, so the page cannot say what the numbers are measured in"
+  },
+  {
+   "say": "An 1895 book: iris dark brown, feet yellowish brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "the line on the look takes the bill from this passage; the rest is detail"
+  },
+  {
+   "say": "It is a host of a parasitic worm of the gut.",
+   "on": [
+    "wp:Diseases/p1/s1"
+   ],
+   "why": "one bare name of a parasite; nothing a child would want"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “European roller”, the revision of 18 November 2026: no sentence, list, table, caption or box gives a weight. Wikidata, item Q179367, as it stood on 29 November 2026: no mass. Blanford, 1895, pp. 106–107: lengths only, no weight."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero; it opens with its lead and a ruler of the bird’s length against its spread wings.",
+  "The lead: the display flight is taken as what the bird is known for, since both sources derive the English name from it. The article’s sentence does not itself say that the name is “roller”; the lead’s first line therefore says “its English name”, and the book’s line gives the name. That it is Europe’s one roller, which the article opens with, is the lead’s last line.",
+  "The wingspan: Wikipedia gives 52–58 cm; the game card prints 70 cm. The page shows Wikipedia’s; a page shows nothing of the card but the nest.",
+  "The book’s measures (length about 12, tail 5, wing 7·8, and an egg of 1·52 by 1·1) name no unit in the passages as held, and the data holds them as quotations, not as figures: none is shown. Wikipedia’s egg of 35 mm by 28 mm was left out for length.",
+  "The clutch: Wikipedia has 2 to 6, the 1895 book 4 or 5, rarely 6. Both are shown, the book’s under the article’s. Wikidata’s “litter size” is 4.2: a number with a fraction, by its look a mean, which a page may not show.",
+  "Days on the eggs: Wikipedia’s 17 to 19 days stands. Wikidata’s 18 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "Where it nests: the article has it usually in a tree hole, sometimes in rocks or buildings, now and then in a hole dug in a bank of sand; the 1895 book, written of British India, has it often in cliffs, banks or mud walls and only sometimes in trees. The two disagree about what is usual; both are shown, the book’s as the book’s.",
+  "Where it winters: the article’s opening says southern Africa; its part on distribution gives two regions below the Sahara, one of them from Senegal to Cameroon, which is not southern Africa. The page follows the fuller sentence. The 1895 book says only Africa.",
+  "The map, the book’s fills: “breeding in Europe and Central Asia (Persia, Turkestan)” fills the continent Europe, the subregion Central Asia (Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan) and Iran (the book’s Persia) as “Breeds”; “wintering in Africa” fills the continent as “Winters”; “breeds commonly in Kashmir” fills the state Jammu and Kashmir, the smaller of the set’s two areas of that name; “found during migration in Sind and throughout the Punjab” fills today’s Indian state Punjab as “Lives”. The Punjab of an 1895 book on British India was a far wider province, most of it now in Pakistan, for which the set has no area; the name fills the area that has it. The book has the bird in the Punjab on passage only, and the legend shows its words.",
+  "The map, not drawn: Turkestan (no area has that name; the filled Central Asia lies where much of it lay), the Peshawur Valley and Sind (no areas of those names), and the places as far east as which specimens had been collected (a limit, made of towns, districts and hills). The reason given for Sind and the valley was doubted in round 601: with the Punjab filled, the reader thought the set might hold Sind too. It does not; the reason now says that the set has a Punjab and no Sind. The book’s line breaks after “Dhulia in”, so two passages hold the limit; the first is shown without its last word.",
+  "The map, from sentences: Morocco and Tunisia are filled as “Breeds” by the clause “end”: the sentence gives them as the two ends of the breeding stretch in North Africa, and both lie inside the book’s Africa. Algeria, between them, is not named and keeps the winter colour. Sweden and Germany (the bird gone from them as a nester) and Estonia (none left breeding) were at first left plain as “not here” inside the book’s Europe; the second reader of round 601 doubted both places, since a bird that no longer nests in a land is not a bird that is missing from it. Both were taken out. The three lands keep the book’s fill, a small line of Range says what the article says of them, and the line under the map points to it.",
+  "The map, not added (to keep to what matters): Iraq and Xinjiang, the ends of the eastern race’s range; Russia in Asia for the south-west of Siberia, a corner of a vast area; Kazakhstan and Iran, inside the book’s fills already; the winter lands from Senegal to South Africa, inside the book’s Africa under the same word; Latvia, Cyprus, Poland, France, Spain and Portugal, inside the filled Europe; Oman, where migrants are killed; India, a land of passage.",
+  "The map is wider than the article’s range in two ways, and the line under it says so: all of Europe is filled, where the article names its south and east-centre and tells of a long fall in numbers in its north and west; all of Africa has the winter colour, where the article has the winter below the Sahara and breeding in the north-west.",
+  "The status: Wikidata has Least Concern from the Red List’s edition 2021.3. One sentence of the article gives a history with two years (near threatened in 2005, least concern in 2015); it stands beside the status as the article’s. No other sentence speaks of a status, so status_read is empty.",
+  "The counts of birds could not stand on a ruler: an axis that runs to a million needs more room than the style sheet’s classes give, and the generator refused it. They stand as two figures side by side; a request is written.",
+  "One sentence on the bird’s numbers calls it the Eurasian roller; the page takes that for the same bird, since the article lists the name among its English names.",
+  "The sentence on perching and prey begins with “Rollers”, which could be meant of the family; the page reads it of this bird, in whose article it stands under the heading on food.",
+  "The book’s species name is Coracias garrula, today’s is Coracias garrulus; the last line of Its names shows the book’s heading as printed.",
+  "Food pictures: “beetles” under the scarab beetle and “rodents” under the rat were read before (both stand-ins, named under the pictures); “frogs” under the frog is a new pair, for the reader of pictures. Large insects and small reptiles are said in a line.",
+  "Nothing in the article, the item or the book gives a weight; the sources say so once.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: the first build had 67 statements and 1,271 words on the face. Cut for length: the lines on the sexes and the young, the winter habitat, the book on insects and on the voice, the single brood, passage through India, the tracked routes, the collapse in the north, the other English names, the days between eggs, the farms and orchards, and a fill for Iraq; they stand among the candidates. The page now has 56 statements and 994 words."
+ ]
+}

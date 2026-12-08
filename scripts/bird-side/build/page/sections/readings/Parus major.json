@@ -1,0 +1,1015 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Parus major",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great Tits have a good deal of intelligence. They can work a problem out by insight instead of by trial and error.",
+   "key_sha256": "63698759210b64fcd6190c3de183289e6084bd03a2f5cb4dbc34726bac44d87c",
+   "note": "'a considerable amount […]' carry both sentences.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England they learned to get the cream from milk bottles left on doorsteps, by breaking the foil caps. First noticed in 1921, this spread fast in the next twenty years.",
+   "key_sha256": "62f15354d590790aa2103b3aeb1db4e4f47b6e9e6af2dc65e0f305f954a4500b",
+   "note": "'learned to break […] … to obtain the cream' and 'first noted in […]' match the line.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tools, too: Great Tits have been recorded with a needle from a conifer held in the bill, getting larvae out of a tree hole.",
+   "key_sha256": "ddbae34417b467ad5ffd528a1236f0eb62665d4ad57e94870db2f34fdc12ff0b",
+   "note": "'recorded using tools […]' carries the line.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5–14 cm",
+   "key_sha256": "36d164f7716ac6a251e6efe1f0fdd28ccd60944e837a2167f5bce235016513ed",
+   "note": "'12.5 to 14 cm … in length' gives the same span, unit and measure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head and neck are black, and the white cheeks stand out. Above it is olive, below yellow, with a broad black stripe down the middle.",
+   "key_sha256": "004f7bc252072c9b2f41f67c9ccdd5b4bf26d69c675aad240c4e36ea2727dfd0",
+   "note": "'black head and […]' and 'a broad black […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female looks much like the male, only duller, with a narrower black stripe. Females of higher quality apparently choose males whose stripe is wider.",
+   "key_sha256": "1c14c2bed6f6c3697423c083b5096f70df50f0b208e50cfee2b74b90a15b27a6",
+   "note": "'similar to that […]' and the belly line 'also narrower' carry the first sentence. 'higher quality females […]' keeps the hedge 'apparently'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gardens, forest edges, mixed forests and open deciduous woods are where one finds it most often. Inside dense forest, conifer forest too, it prefers the clearings.",
+   "key_sha256": "eb745df1a51cd23b9ecc3830f6a5c7e6d8e4a5dccabb508fd47b3b2de6fd12aa",
+   "note": "'most commonly found […]' and 'In dense forests […]' match the line.",
+   "rests_on": [
+    "wp:Distribution,_movements_and_habitat/p2/s2",
+    "wp:Distribution,_movements_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the changes people make to its surroundings it has adapted well. In town parks and gardens it is a common bird and a familiar one.",
+   "key_sha256": "8a78d5f513b9f7bd98f15e837d5edc95fb9e95d7cd4c39b22e6be9b72b6d725d",
+   "note": "'adapted well to […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "sheff",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sheffield’s breeding Great Tits, a rough estimate: 17,000 birds",
+   "key_sha256": "4dd06d9d07abbf000d65c0562acb8cb1499304f137c7b59d4a9b7543d486b62b",
+   "note": "'the breeding population […]'. The line's 'rough estimate' keeps the hedge of 'estimated at some'.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it eats mostly insects, and spiders too, picked off the leaves. For its young it prefers caterpillars, which are rich in protein.",
+   "key_sha256": "cf30e6d71c752a30997e2ebbb8615eea28eb9e59a5064309cb6c6f571d86ba31",
+   "note": "'primarily insectivorous in […] … by foliage gleaning' and 'prefer to feed […]' carry the line.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When insects get scarcer, in autumn and winter, it adds seeds and berries: beech and hazel seeds, for example.",
+   "key_sha256": "58240c0798686abfe5a0dc672c3cc7268804bd2e0fe585e7c0ec611be000bda0",
+   "note": "Grounds: 'In autumn and […]' and 'like for instance […]'. 'For example' keeps the line from claiming these are the only seeds.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s6",
+    "wp:Diet_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a bird table, where there is one, it readily takes seeds, peanuts and scraps from people’s meals.",
+   "key_sha256": "e189b4184eb3d39ba6e5ddf0a6519406ecbddc165068f06c2fca16373d0098c4",
+   "note": "Grounds: 'Where it is […].' The line keeps the 'where there is one' condition.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "pct",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Share of its weight it may eat as sunflower seeds in a particularly severe winter: 44%",
+   "key_sha256": "fad7c312d8416d9a8b3f65687d51a8b0b82d96655aff919b2993f0250d5ca9cd",
+   "note": "Grounds: 'In particularly severe […].' The figure, the 'may' and the severe-winter condition are all kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 12 eggs",
+   "key_sha256": "966e5746e15ce0740f7bc3e60385609f4c41b2fd7b25283c001bf3424c871b99",
+   "note": "Grounds: 'The female lays […]'. 'About 12' keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 12–15 days",
+   "key_sha256": "06e25fe8c4ae7a54f9af82ab5e5c90c375a3dba6cf0abfc2e1c641f65bbc9ba1",
+   "note": "Grounds: 'The incubation period […].'",
+   "rests_on": [
+    "wp:Breeding/p3/s11"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "nestl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest: 16–22 days",
+   "key_sha256": "3ea0a2d0e35386c84033d0e26103522189e07e8776ad883a9955c3f1fcccfa17",
+   "note": "Grounds: 'The nestling period […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest in a hole, usually inside a tree, now and then in a wall or a rock face. Nest boxes are readily taken.",
+   "key_sha256": "cb1be111280fcfecb62b0b32c72c85c6d3e1191c02f85b39c2f2751891f5925a",
+   "note": "Grounds: 'usually inside a […]' and 'The nest inside […]'. 'Usually' and 'now and then' keep the hedges.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, spotted with red. The female alone sits on them, and the male feeds her meanwhile.",
+   "key_sha256": "46c5eec10fb78658b0ebc6490283b9a80ed8501326d48f831fd0b84328614ac0",
+   "note": "Grounds: 'The eggs are […]' and 'The female undertakes […].'",
+   "rests_on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch of five to twelve is the more common, but clutches are often very large: up to 18 eggs. In most years a pair raises two broods.",
+   "key_sha256": "35fb23ff64096e409b431e89096e352d063ee2125dd557bd79c2380214169944",
+   "note": "Grounds: 'often very large […]' and 'In most years […].' The hedges 'often' and 'in most years' are kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "calls",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Calls and songs: up to 40 types",
+   "key_sha256": "7348f0c7d4b1a9c56aba70d4096fa1a1a88c9e52df6f581260c6dd946a85fcae",
+   "note": "Grounds: 'has up to […]'. The 'up to' is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its most familiar sounds is a “teacher, teacher”; people often compare it to the squeak of a wheelbarrow’s wheel. With it the bird claims a territory.",
+   "key_sha256": "7db0465023eaad9ccfb0e33f27942a64677fe2ee82bb082005f9fb46956015c9",
+   "note": "Matches \"One of the […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s5"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book likens its usual note in spring to the sound of a saw being sharpened with a file, which may be heard a long way off.",
+   "key_sha256": "ec1dfe7b8f72382b4c00532b3f7ca8453815ed758ad3e823eb8d651b5d872ed1",
+   "note": "Saunders 1899: \"Its usual note in spring resembles the sound produced by sharpening a saw with a file, and may be heard at a considerable distance\". The year, the kind of source and the \"may\" all agree.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In former times English people took the “saw-sharpening” call for a sign that rain was coming.",
+   "key_sha256": "d7a7fd5a26dc734ec9923058ca8bbe2b0496ec9194d24e580bd11530f012ccb8",
+   "note": "Matches \"In former times […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: it may often be seen roving from tree to tree in gardens, sometimes hanging by its strong claws with its back downwards as it searches for insects.",
+   "key_sha256": "d6996e76924ab8adde8f0c585437b50923b088f19dc40e988d08a485519a5aef",
+   "note": "Saunders 1899: \"may often be seen roving from tree to tree in our gardens... sometimes hanging by its strong claws with its back downwards, while searching for insects\". It leaves things out but adds nothing, and the hedges are kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, Palestine as the area of that name today. Scotland and the islands of the Mediterranean are not drawn by themselves.",
+   "key_sha256": "bd271dde1b962f968ed22e55cc9b8e51ac17770850ab6dbb9ecabf8507879bf4",
+   "note": "The map fills Europe and leaves Iceland as \"Not here\". It fills Northern Africa, and the line itself admits that the book says \"a great part of North Africa\". It fills Turkey, State of Palestine and Iran. Scotland and the Mediterranean islands are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Great Tit is widespread and common across Europe, the Middle East and Central Asia, and eastward as far as the Amur River. Its North African lands are Morocco, Algeria and Tunisia.",
+   "key_sha256": "c24a941d6bb4a311f1279458ef40c92ee433f76eaf860345bb43ba45669ba2bb",
+   "note": "Matches \"widespread and common […]\" and \"In North Africa […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is missing from Iceland and from the north of Scandinavia.",
+   "key_sha256": "0c547e9ec21ea82a78ca920dc5e5497216a3eeb8a56e1b2465193facf5a8dfcf",
+   "note": "Matches \"across all of […]\".",
+   "rests_on": [
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule the Great Tit does not migrate. A pair usually stays in or near its territory the whole year, even in the north of the range.",
+   "key_sha256": "75085c9536dee63444ba14639253051239cd1d7b61dcfb02aae98a65aae3b2c3",
+   "note": "Matches \"generally not migratory\" and \"Pairs will usually […]\". The hedges \"generally\" and \"usually\" are kept.",
+   "rests_on": [
+    "wp:Distribution,_movements_and_habitat/p3/s1",
+    "wp:Distribution,_movements_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2016 the world is estimated to hold between 300 million and 1,100 million Great Tits.",
+   "key_sha256": "6a5d47622b500c6dfdda6aa57fea8670b42160e69f8b90ef900c56fa48d57c37",
+   "note": "Matches \"As of 2016 […]\". The figures, the year and the hedge \"estimated\" all agree.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s7"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Numbers have fallen in some places with poorer habitat, but with so large a range and so many birds it is not considered threatened.",
+   "key_sha256": "e7a299841d9e0c323b1e793d8986eeac24a1467c192c4a2e894e2cc25a1dc829",
+   "note": "Matches \"some localised declines […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s8"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sparrowhawks may hunt the adults. Woodpeckers, squirrels and weasels may raid the nests, and fleas may infest them.",
+   "key_sha256": "08c34c16f35528947326f9fe5579bb8244b09dbaee9bbe867ca61ee7d868ccea",
+   "note": "Matches \"nests may be […]\". Every \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has spread into Scotland and Scandinavia in the north, and into Egypt and Israel in the south.",
+   "key_sha256": "f3dc481f336122c2ae7850d1f3ed577c476f8ab48fc56be99a24a975038eebea",
+   "note": "Matches \"expanded its range […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A report of 2009 tells of Great Tits that killed roosting pipistrelle bats and ate their brains. It is the first record of any songbird preying on bats.",
+   "key_sha256": "9bc9af6d3828ea2e27a062872828014dbc212add1939de618efa2e434fbcfb64",
+   "note": "\"In 2009, great […]\" and \"the first time […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s4",
+    "wp:Diet_and_feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only in winter, though, while the bats hibernate and little other food is to be had.",
+   "key_sha256": "5a6d86da2f1ff1295f98dacfdc727c7255cc6e165bad5bba3ab74c6cc1cd81fe",
+   "note": "Matches \"only do this […]\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Great Tit can have a hazelnut open in about twenty minutes: it holds the nut with one foot or both and strikes it with its bill.",
+   "key_sha256": "ec21fa02ba8adfec0edf29679a86d04483d61e4d56cf9f4891fdabca17efe985",
+   "note": "\"held with one […]\" and \"can get into […]\" support the line, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1",
+    "wp:Diet_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of curious places for a nest: inside a pump that was in constant use, in a letter-box, and inside a flower-pot turned upside down.",
+   "key_sha256": "a9bf3e3fee3289b4d0944aa476e8ac90f7679fe71e3ce80d7b743488faf46940",
+   "note": "Saunders 1899 lists \"the inside of a pump in constant use, a letter-box ... or the interior of an inverted flower-pot\" among \"curious situations\". The line names the right source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus first described it under its present scientific name, in 1758. The name joins two Latin words: maior, “larger”, and parus, “tit”.",
+   "key_sha256": "c60b1c2608bf0d133ad8ff08e4cce98a8cb3622c80e0962fb0c9739639dca935",
+   "note": "\"first described under […]\" and \"derived from the […]'\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Great Titmouse”, and says the bird is often called the Ox-eye.",
+   "key_sha256": "567ed75f1e173fa931112f021187c331fb7b266d4e3b977c08b88a568e886abc",
+   "note": "The 1899 book's heading is \"THE GREAT TITMOUSE\", and its text says \"This species, often called the Ox-eye\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 2005 numerous other forms were counted as Great Tits too. DNA studies showed them to be distinct, and they are now two species of their own: the Japanese tit of East Asia and the cinereous tit of southern Asia.",
+   "key_sha256": "b6d3df7d0541d980a61d3505032cd1fb2593d52665318d8a197331472966b9f3",
+   "note": "\"Until 2005 this […]\" supports the first sentence. \"DNA studies have […] ... of East Asia\" supports the rest.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1899 book’s word. “Caterpillars” and “seeds” are Wikipedia’s words.",
+   "key_sha256": "060ef6ff28f00683673fd62b9811fff8e575172c5fbb17d9dded5d6d16420ff4",
+   "note": "\"insects\" is the 1899 book's word (\"searching for insects, its principal food\"), and the picture for it is a beetle, a stand-in. \"caterpillars\" and \"seeds\" come from the Wikipedia sentences.",
+   "rests_on": [
+    "food1",
+    "wp:Diet_and_feeding/p1/s3",
+    "wp:Diet_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands”, and the map does not draw it: the book sets apart Skye, Sutherland, the Orkneys and the Shetlands, where the bird is only a rare visitor, and the area Scotland, filled whole, would hold them.",
+   "key_sha256": "1ec907b6a4a2078bcf91faeb5b346609fef03e281385680aea91459780704434",
+   "note": "The book says the bird is \"only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands\". These lie in Scotland, so filling Scotland whole would cover places the book sets apart.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Mediterranean”, and the map does not draw it: a limit (“down to”), and a sea, not a land.",
+   "key_sha256": "6c9e9a53c19824eb6f634b75f1b5d47858fcc55bb927cce4b91ef49eb8183d44",
+   "note": "\"resident in the temperate and southern, down to the Mediterranean\" is a limit, and it names a sea, not a land.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In most of the islands of that sea it is also found, though seldom in Malta”, and the map does not draw it: the book names none of these islands but Malta, and there it has the bird only seldom.",
+   "key_sha256": "3729881938fe96dd154b5f1b7bdd0f1132b70d4ce5cde6cb102de6d056ab5410",
+   "note": "\"In most of the islands of that sea it is also found, though seldom in Malta\" names no island but Malta, and has the bird there only \"seldom\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. More of Northern Africa is filled than the first line below names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+   "key_sha256": "3037f1181eedc2667d50653491786852cf30f34314d418ff3befc4f26e1f27f1",
+   "note": "Wikipedia's sentences give \"parts of Central Asia\", \"northern Asia from […]\", Siberia, Mongolia and China, and leave out Iceland, which the map lists under \"Not here\". The filled Northern Africa also holds Egypt, Libya, Sudan and Western Sahara beyond Morocco, Algeria and Tunisia; Europe filled whole keeps northern Scandinavia; only Turkey, Palestine and Iran of the Middle East are filled.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range2",
+    "wp:Distribution,_movements_and_habitat/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s4",
+    "wp:Distribution,_movements_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3",
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “common over the whole of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9f465f8fb4090b2b4900873842f14772c7c9f1618056d6626244ee20e41b861e",
+   "note": "\"common over the whole of Europe\" says the bird is found throughout Europe, which carries \"Lives\" for the whole area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "04b81ce2a7e6ceacf1692db3aee9690cb83290b34d863d2d2cee844c95aec778",
+   "note": "\"it occurs in the Canaries\" is a shorter name for the Canary Islands and says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "173dd4681217d0237f41296bc0403c7ce2a1c1efc3500ad8168b0970ae94b37f",
+   "note": "\"resident throughout a great part of North Africa\" names the area and says the bird is found there. The book means only a part of it, which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "13fcf9e3f694b7bf32addf4cac8c6571559241db1713947a9f375fb2736e7d4f",
+   "note": "\"abounds in Asia Minor\": Asia Minor is an older name for Anatolia, most of Turkey. The book's words cover only part of the area (not European Thrace), which is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “State of Palestine” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "afa31a2e27eddf9b3f9ef76fe039818c6f7051b23aaa30aba7ece2d47d60239a",
+   "note": "\"abounds in ... Palestine\": the book's Palestine of 1899 is a wider region that takes in the State of Palestine, so the area holds nothing the book's words do not cover.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "39b3c98694395928cbeccf811379446fb59e81dfc31659feff91665e0ea0e902",
+   "note": "\"abounds in ... Persia\": Persia is the older name of Iran, and the book says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06ccf010b16b8591005184f05dc1024a7eecd19f3ea25241bcf3dabeeb3f4afa",
+   "note": "The book says the bird \"is resident and generally distributed in suitable localities throughout England\". Resident means it is there all year, which fits \"All year\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "378100dfa891a51eeab84035e573c44bb2f32cc2414732ba53e4e1caea5a96bc",
+   "note": "The book says \"resident and generally distributed in suitable localities throughout England and Wales\". That names Wales, and resident fits \"All year\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d241c0bf6084b4f880d763c0f65122a20e7042de337ab734a077c6b9c36e6e56",
+   "note": "The book says the bird is \"resident … throughout … Ireland\". In 1899 that meant the whole island, which covers the country Ireland. The book means more than this area, and the area holds nothing the words leave out.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e66482500c246ce983bf75e5e6104baee1e065a87c1c58bf458170c7cc2046b2",
+   "note": "The book's word is \"Ireland\", the whole island, and it says \"resident … throughout\". That does take in the north. But the words do not name Northern Ireland itself, by its name or by a name that means the same land, so it is unclear the rule's naming test is met.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2d37aea4be936c6e9cf0d784833f749459833ecf94d613351910ce764730ba9e",
+   "note": "The sentence says the bird \"occurs across … parts of Central […]\". It is found in part of the area, and the line's own clause says a named part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution,_movements_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Russia (in Asia)”, “Mongolia” and “People's Republic of China” are filled and listed under “Lives”, for these words of Wikipedia’s: “Siberia, Mongolia and China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "61bb1baca4a9234c1db271f73753c9b569fabc127dce95d96fa1a98f10a3a06f",
+   "note": "The sentence says \"in the eastern […]\". That places these lands in the bird's range with no hedge. Siberia stands for Russia in Asia.",
+   "rests_on": [
+    "wp:Distribution,_movements_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Iceland”.",
+   "key_sha256": "6ef8734857bdae31af37a247e57f7caa192fdc3c37e7fc9df9eebfd37fba4fd1",
+   "note": "The sentence says the bird is found \"across all […]\". That marks it as missing from Iceland.",
+   "rests_on": [
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c556571fbe17f7f731bc0782bf9a2ab79553d732ba03a768676dd4b8262ac461",
+   "note": "The sentence says the bird \"is classed as […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s8"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The problem solver",
+   "key_sha256": "1bbc35c39e6ebd453bdc83341e4477a87925d3aaf56da7f916c948f08c20d6b1",
+   "note": "The title rests on the ability \"to […]\", backed by the milk-bottle caps and the tool use. It claims nothing beyond that.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p3/s1",
+    "wp:Diet_and_feeding/p3/s2",
+    "wp:Diet_and_feeding/p3/s3",
+    "wp:Diet_and_feeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "f11de4de4e0b05b4ba38daf2756a29809da8806e1812d51bd63eaee22063bc78",
+   "note": "Wikidata gives \"wingspan: 0.23 metre\". \"Wings spread\" is a plain name for the wingspan and claims no more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "b032ddc77d2912dd3233d688d0010d894e9462e2725c44bbf70f8add29e2f336",
+   "note": "The 0.23 m under \"Wings spread\" is Wikidata's statement \"wingspan: 0.23 metre\", so calling it Wikidata's figure claims nothing more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "58670ee25fa3763e7ede50b80cb7662aa662f207cb5394018d73e5fe524e9e70",
+   "note": "18.5 g is Wikidata's \"mass: 18.5 gram\", so \"How heavy\" names it correctly.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure for an adult.",
+   "key_sha256": "ac31514fa7c9a54dd226fa071aa430e6362cddb993501df23d9cb80360573a42",
+   "note": "Wikidata marks the mass \"object of statement has role: adult weight\", so \"Wikidata's figure for an adult\" is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "271d09f22512e4e973f85a99987dd0b30e50b69da7dee44f2b896f1c9f89990f",
+   "note": "Under the title stand the length, wingspan, mass, plumage colours and how the female differs, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:lead/p2/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s8",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "49d15861dcf0db038e191a247146e09f0a12aac84d9e310de37209acbfc9c582",
+   "note": "The words are from Howard Saunders, \"An Illustrated Manual of British Birds\", 1899, p. 104, which is a book of 1899.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ac5f2ba95c667ea2f4681b25c68a3438e13227425e13dc6cef5839b0871127fb",
+   "note": "Under the title stand the calls and songs (the \"teacher, teacher\" call, the saw-sharpening note, the rain belief) and the foraging behaviour (roving from tree to tree, hanging back downwards), which fit \"Behaviour and voice\".",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s5",
+    "voice2",
+    "wp:Voice/p1/s6",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, Palestine and Ireland each as the area of that name today. Scotland and the islands of the Mediterranean are not drawn by themselves.",
+   "key_sha256": "aabe2ea03c00efa0215f29a68c3d98ebeba0c4c810041d6cbdbb49b91152eace",
+   "note": "The map lists Lives: Europe with Not here: Iceland, and Northern Africa whole against the book's \"a great part of North Africa\". Asia Minor, Persia and Palestine are drawn as Turkey, Iran and State of Palestine, and Ireland as Ireland. Scotland and the Mediterranean islands appear under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. More of Northern Africa is filled than the first line below names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+   "key_sha256": "74d2c416a94e5c6e3fa814f2e8053f2987499ad3ef717ce99f5b526d19eefe88",
+   "note": "The fills come from Saunders 1899, with Wikipedia's \"Central Asia\" and \"Siberia, Mongolia and China\" added and Iceland under Not here. Northern Africa is filled whole beyond \"Morocco, Algeria and Tunisia\", and Europe is filled whole despite \"except for Iceland […]\". Of the Middle East only Turkey, Palestine and Iran are drawn.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range2",
+    "wp:Distribution,_movements_and_habitat/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s4",
+    "wp:Distribution,_movements_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3",
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Palestine is not drawn; Scotland and the islands of the Mediterranean are not drawn by themselves.",
+   "key_sha256": "e559993f33428e62102d4e247703c5fc81377f0bc3867eedc04cb156b7324264",
+   "note": "The legend and map list match the line. Europe is filled with Iceland under 'Not here', and Northern Africa is filled for 'a great part of North Africa'. Asia Minor is drawn as Turkey, Persia as Iran, and 'Ireland' as Ireland and Northern Ireland. Palestine, 'the greater part of Scotland' and 'most of the islands of that sea' stand under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set.",
+   "key_sha256": "bcf9c8fc3cc8880a344a6ac7a6e4bd54ae464f7795bd64c802f595de7d2873a8",
+   "note": "The book names 'Palestine', and the map list puts it under 'not drawn'. The reason given is hedged ('may be a wider land') and states no fact against the grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. China is filled whole, though the first line below takes the range east only as far as the Amur River. More of Northern Africa is filled than that line names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+   "key_sha256": "e9008937b4eb92c69106ac4d0657207ac32a6a9a4dd09898cf4930e30a729c5f",
+   "note": "The legend gives Central Asia, Russia (in Asia), Mongolia and China from Wikipedia, and Iceland as 'Not here'. China is filled whole, while the line reads 'as far east […]'. Northern Africa is filled whole against 'Morocco, Algeria and Tunisia', and Europe stays filled despite 'except for... northern Scandinavia'. Only Turkey and Iran are drawn of the Middle East.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range2",
+    "wp:Distribution,_movements_and_habitat/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s4",
+    "wp:Distribution,_movements_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3",
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e66482500c246ce983bf75e5e6104baee1e065a87c1c58bf458170c7cc2046b2",
+   "note": "'resident ... throughout ... Ireland': in 1899 the name Ireland covers the whole island, so it holds Northern Ireland, and 'resident' carries 'All year'. That the book may mean only part of the area is no fault under the rule.",
+   "rests_on": [
+    "voice1"
+   ]
+  }
+ ]
+}

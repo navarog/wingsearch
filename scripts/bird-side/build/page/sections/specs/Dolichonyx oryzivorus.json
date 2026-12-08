@@ -204,7 +204,7 @@
     {
      "tiles": [
       {
-       "icon": "lorc/wheat",
+       "icon": "delapouite/grain",
        "word": {
         "id": "eat1",
         "wpw": "wp:Distribution_and_movements/p2/s1",
@@ -220,7 +220,7 @@
        }
       }
      ],
-     "tiles_note": "Three stalks of a cereal stand for “grains”, a beetle for “insects”."
+     "tiles_note": "A beetle stands for “insects”."
     },
     {
      "line": {

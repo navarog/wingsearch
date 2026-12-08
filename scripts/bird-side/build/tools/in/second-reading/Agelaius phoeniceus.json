@@ -1,0 +1,137 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "A. phœni'ceus. (Gr. φοινίκεος, phoinikeos, Lat. phœniceus, red, of a color introduced in Greece by the Phœnicians. Fig. 316.) Blackbird. Marsh Blackbird. Swamp Blackbird. Red-winged Blackbird. Red-and-buff-shouldered Marsh Blackbird. Maize-thief. Hussar."
+  },
+  "f-1": {
+   "same": true,
+   "words": "A. p. sonorien'sis. (Lat. of Sonora.) Sonoran Red-wing."
+  },
+  "flocks-1": {
+   "same": true,
+   "words": "From its general dispersion in low or wet thickets or fields, swamps, and marshes, the Blackbird collects in August and September in immense flocks, thronging extensive tracts of wild oats and other aquatic plants in marshes and along water courses, also visiting and doing much damage to grain-fields."
+  },
+  "food-1": {
+   "same": true,
+   "words": "At other seasons the “maize-thief” is innocuous, if not positively beneficial, as it destroys its share of injurious insects and seeds of troublesome weeds."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest usually in reeds or bushes near the ground, or in a tussock of grass, or on the ground; occasionally in small trees, vines, and shrubbery"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 2–6, usually 3 or 4"
+  },
+  "voice-1": {
+   "same": true,
+   "note": "All visible print agrees. The cut-out is cropped at its left edge: the first line shows 'creak-' at the line end, and the start of the next line (the letters 'ing' of 'creaking') lies outside the picture, so those three letters could not be seen.",
+   "words": "The usual note is a guttural chuck; in the breeding season the “creaking chorus” makes an indescribable medley."
+  },
+  "extm-1": {
+   "same": true,
+   "words": "Extremes: ♂, length 8.25–9.85; extent 13.60–15.30; wing 4.35–5.00; tail 3.12–3.90; bill 0.75–1.00; average: Length 9.00; extent 14.50"
+  },
+  "extf-1": {
+   "same": true,
+   "words": "♀, length 7.35–8.55; extent 11.85–13.55; wing 3.65–4.25; tail 2.65–3.20; bill 0.70–0.80; average: Length 7.65; extent 12.35"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Temperate N. Am., N. to lat. 62°, but chiefly E. of the Rocky Mts.; breeding anywhere in its range, wintering from about lat. 35° S. to Central America; accidental in Europe."
+  },
+  "frange-1": {
+   "same": true,
+   "words": "Southwestern U. S., from the valley of the Lower Rio Grande to that of the Lower Colorado in southern California; south into Mexico."
+  },
+  "cap316-1": {
+   "same": true,
+   "words": "Fig. 316."
+  },
+  "cap316-2": {
+   "same": true,
+   "words": "— Marsh Blackbird, ♂, reduced. (Sheppard del."
+  },
+  "cap316-3": {
+   "same": true,
+   "words": "Nichols sc.)"
+  },
+  "b-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "bryant'i (straight apostrophe ' between t and i)",
+     "picture_has": "bryant′i (a thin slanting stroke set high between t and i, leaning from upper right to lower left: a stress-accent mark shaped like a prime ′; it is neither a curly apostrophe ’ nor an upright straight ')",
+     "class": "other"
+    }
+   ],
+   "note": "Enlarged 4x and 12x. All letters, capitals, full stops, brackets and the hyphen agree: bold 'A. p. bryant′i.' then '(To H. Bryant.)' then 'BAHAMAN RED-WING.' in small capitals (given in upper and lower case; not counted). The only point is the mark in bryant'i: the print has a prime-like accent stroke, not a curly apostrophe, so class 'quotes' does not apply as defined; if a straight ' is the accepted way to give this accent mark, there is no other difference. The line goes on after the given words ('Somewhat smaller than A. p.'). No printed page number is shown in the cut-out.",
+   "words": "A. p. bryant'i. (To H. Bryant.) Bahaman Red-wing.",
+   "then": "kept: the mark after “bryant” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+  },
+  "brange-1": {
+   "same": true,
+   "note": "Enlarged 4x to 16x. 'Bahamas' ends the first line and 'and southern Florida to Louisiana, S. to Yucatan and Nicaragua.' begins the second; unbroken run. No accent on Yucatan; last letter of Yucatan checked at 16x: it is n (arched top, flat feet), not u. More print before ('... culmen 0.80.') and after ('RIDGW. Man. 1887, p. 370;'). No printed page number is shown in the cut-out.",
+   "words": "Bahamas and southern Florida to Louisiana, S. to Yucatan and Nicaragua."
+  },
+  "g-1": {
+   "same": true,
+   "note": "Print has the slanted stress stroke after AGELÆ (AGELÆ′US.), set as ' in the words; allowed by the rule for stress marks in Latin headings.",
+   "words": "AGELÆ'US."
+  },
+  "g-2": {
+   "same": true,
+   "words": "agelaios, gregarious"
+  },
+  "g-3": {
+   "same": true,
+   "note": "Small capitals in print; BLACK-/BIRDS divided at the line end and joined in the words.",
+   "words": "Red-wing Marsh Blackbirds. Maize-birds. Maizers."
+  },
+  "g_male-1": {
+   "same": true,
+   "words": "Our three species are very closely related: ♂ uniform lustrous black, with bend of wing red"
+  },
+  "g_female-1": {
+   "same": true,
+   "words": "♀ everywhere streaked; above blackish-brown with pale streaks, inclining on head to form median and superciliary stripes; below, whitish, with many sharp dusky streaks; sides of head, throat, and bend of wing, tinged with reddish or fulvous"
+  },
+  "male-1": {
+   "same": true,
+   "words": "♂: Lesser wing-coverts scarlet, like arterial blood, broadly bordered by brownish-yellow, or brownish-white"
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Extremes: ♂, length 8.25–9.85; extent 13.60–15.30; wing 4.35–5.00; tail 3.12–3.90; bill 0.75–1.00; average: Length 9.00"
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "The point in 3.20 is a little faint but readable.",
+   "words": "♀, length 7.35–8.55; extent 11.85–13.55; wing 3.65–4.25; tail 2.65–3.20; bill 0.70–0.80; average: Length 7.65"
+  },
+  "southern-1": {
+   "same": true,
+   "words": "Southern-bred birds are much smaller as well as glossier"
+  },
+  "hordes-1": {
+   "same": true,
+   "words": "Thousands are destroyed by boys and pot-hunters, but the hosts scarcely diminish, and every known artifice fails to protect the crops from the invasion of the dusky hordes."
+  },
+  "lining-1": {
+   "same": true,
+   "note": "The stretch follows 'shrubbery ;' and is followed by a comma in the print. The 'c' of 'coarse' is slightly broken in the print but reads as c.",
+   "words": "a bulky structure of coarse fibrous materials"
+  },
+  "eggmarks-1": {
+   "same": true,
+   "words": "color pale bluish, bluish-green, or smoky-gray, fantastically dotted, blotched, clouded, and scrawled over with dark or even blackish-brown, and paler or purplish shell-marks"
+  },
+  "lining-2": {
+   "same": true,
+   "note": "The stretch runs over two printed lines ('... sometimes hair,' / 'occasionally snake skins ;'); it is followed by a semicolon in the print.",
+   "words": "lined with finer grasses, sometimes hair, occasionally snake skins"
+  }
+ }
+}
