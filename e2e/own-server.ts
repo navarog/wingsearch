@@ -2,8 +2,8 @@ import { APIResponse, Route, TestInfo, test } from '@playwright/test'
 
 // A handler that answers a page's request from the tests' own server (pages-server.mjs) asks that server
 // itself, with `route.fetch`. That request can fail without the site having done anything: on 7 Dec 2026 the
-// server closed a kept connection in the moment a request was written on it, and the deploy of that day failed
-// on `route.fetch: socket hang up (ECONNRESET)` and, after it, on whatever the test was waiting for.
+// server closed a kept connection in the moment a request was written on it, and a test of the run that deploys
+// `master` failed on `route.fetch: socket hang up (ECONNRESET)` and, after it, on whatever it was waiting for.
 //
 // Every such handler asks through `fromOwnServer`. When the server does not answer, the page is told that its
 // request failed, as a browser is told by a server that hangs up, the file and the error's words are written

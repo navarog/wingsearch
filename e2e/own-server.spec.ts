@@ -74,7 +74,9 @@ const sentenceFor = (site: string, ...files: string[]) =>
 
 test('a test in which the server ends the connection of a handler\'s request fails once, with the sentence', async ({}, testInfo) => {
   test.skip(testInfo.project.name !== 'desktop', 'the run this test starts has one size of its own')
-  // The run takes a few seconds. Its tests have ten seconds each, for a fault that leaves one of them waiting.
+  // The limit is the run's own (RUN_ENDS_WITHIN) and ten seconds. The run took 3.5 s on 8 Dec 2026, on a busy
+  // machine. Only with a fault that leaves each of its three failing tests waiting for its ten seconds does it
+  // take 35 s, and the limit is this long so that this test can then say which of them waited.
   test.setTimeout(RUN_ENDS_WITHIN + 10_000)
   const server = planted()
   await new Promise<void>(listening => server.listen(0, '127.0.0.1', listening))
