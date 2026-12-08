@@ -2283,10 +2283,7 @@ the slowest of nineteen can come to a little over 8 minutes,
 and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
 Every number of that reckoning is of the list with the part about the bird on twenty birds.
-With 110 the tests of `bird-side.spec.ts` are 276 on a screen where they were 50,
-none of them long,
-the list is a quarter longer and takes a quarter more time in all,
-and a shard of nineteen holds 116 to 120 tests where it held 92 to 96.
+With 110 the tests of `bird-side.spec.ts` are five and a half times as many, none of them long, and the list is a quarter longer and takes a quarter more time in all.
 No run of the workflow has timed that list.
 One machine's times of 8 Dec 2026,
 laid on both lists and played the same way,
