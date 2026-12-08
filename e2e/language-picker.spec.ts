@@ -57,6 +57,8 @@ async function open(page: Page, address = './') {
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
   await languageButton(page).click()
   await expect(languagePanel(page)).toBeVisible()
+  // The rows are drawn a moment after the panel is shown: a key that came before them would find none.
+  await expect(page.locator('app-language-picker .row').first()).toBeVisible()
 }
 
 test.beforeEach(async ({ context, baseURL }) => {
@@ -264,6 +266,9 @@ test('the arrow keys go through the rows, and Escape closes the panel and gives 
   await expect(languagePanel(page)).toBeVisible()
   await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
   await page.keyboard.type('deutsch')
+  // The rows follow the typing a moment later, and the test's keys come faster than a hand's: an
+  // arrow key that came before the rows had followed went to a row that was then taken away.
+  await expect(page.locator('app-language-picker .row')).toHaveCount(1)
   await page.keyboard.press('ArrowDown')
   await page.keyboard.press('Enter')
   await expect(languagePanel(page)).toHaveCount(0)
