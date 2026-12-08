@@ -467,6 +467,7 @@ every plate is a file of Wikimedia Commons or a leaf of a book at the Internet A
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
 and only the picture of a leaf may have a query in its address),
 what a credit shows is in the words its record quotes,
+a credit that the hand review worded is the credit its record shows,
 a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
@@ -476,6 +477,7 @@ a plate from a book that prints neither name of its card has a line that says wh
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
 and is held back where its file was uploaded again,
+the folder's README names every such file that came into the pack later with an edit,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
 a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
@@ -552,6 +554,8 @@ what the list of credits says about the edited plates is true of them,
 and the folder's README names the plates that were edited,
 while the front README says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
+It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
+the edited plates from Wikimedia Commons from which a background was taken away.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
@@ -3217,7 +3221,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (391 of the 491; see "The larger picture" under "The historical plates"):
+    where the plate has one (354 of the 509; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -5489,17 +5493,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-491 public-domain plates from old bird books (455 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.7 MB,
+509 public-domain plates from old bird books (473 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+14.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 491 of the 747 bird and hummingbird cards (65.7%).
-391 of the 491 plates have a larger picture for a card's page as well,
+a plate for 509 of the 747 bird and hummingbird cards (68.1%).
+354 of the 509 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-33.6 MB,
+29.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
-409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 24 plates have a record and are held back ("A plate can be held back" below).
+Another 22 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
 a bird that has a plate is painted with it in the list and on its card,
 and the bird's page shows the plate whole with its credit under it;
@@ -5544,10 +5548,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (168 kB, 15 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (176 kB, 16 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 491 show no work,
+  artist · work · year (44 of the 509 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -5579,7 +5583,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 267 of the 491),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 276 of the 509),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -5634,7 +5638,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     and the credit does not leave out that its painter died less than 100 years ago).
     One plate of the pack has the first: the Orange-Breasted Bunting's (card 656), from the *Magasin de Zoologie*, whose record at the Internet Archive has no field that speaks of rights.
     The site owner allows such a plate where its ground rests on a year that was read on the plate itself, and this one prints its year, 1841.
-    No plate of the pack has the third today: the one record with such a painter is held back, and the made-up plate of the tests shows both sentences.
+    No plate of the pack has the third today: the two records with such a painter are held back, and the made-up plate of the tests shows both sentences.
     **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words.
     The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
     **A fourth sentence stands in the same place and is about the bird's name, not about the ground**: "The book names this bird Phalacrocorax dilophus, a name that was first given to another bird."
@@ -5731,7 +5735,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 20 were found later by the bird's name,
+  The other 36 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -5770,6 +5774,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the current one entered with "higher resolution, color, brightness",
   so that plate is held back from the start,
   as the plates of the first import with such words are.
+  So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
   and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
   `scripts/plates/decisions.json` is the hand review of those plates (57 left out for good,
@@ -5780,6 +5785,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
+  One corrected credit is of a file that was found by the bird's name:
+  the Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it,
+  so the credit names that one.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive;
@@ -5897,11 +5905,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
-  At least twenty-two plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
-  twelve of the plates from books that were cut plainly,
+  At least twenty-one plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
+  eleven of the plates from books that were cut plainly,
   seven of the ten whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
+  The Red-Breasted Merganser's was a twenty-second until it was edited: its flank and collar, which the cut had taken with the white, came back when its painted scene was taken away.
   The Pacific Sea-Eagle's was a twenty-third until it was edited:
   the cut had taken the feathers drawn on its white shoulder,
   thigh and forehead with the white,
@@ -6009,13 +6018,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  391 of the 491 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
-  100 keep the card's picture:
-  10 whose scans have hardly more of the bird than the card's picture,
+  354 of the 509 plates have a larger picture: 354 from the scan's own pixels and none enlarged by an upscaler.
+  155 keep the card's picture:
+  9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and the 84 that were edited after the cut.
+  and the 140 that were edited after the cut.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 33.6 MB, 86 kB a plate and 220 kB at the most.
+  Together they are 29.6 MB, 84 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -6176,13 +6185,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
-  were fetched on 4 December 2026 (three files on 5 December: the Red Avadavat's rendition, and the file page and the rendition of the American Bittern's wider scan),
+  were fetched on 4 December 2026 (five files on 5 December:
+  the Red Avadavat's rendition,
+  the file page and the rendition of the American Bittern's wider scan,
+  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
-  those of the 20 files found later were cut on 5 December from the files of the table,
-  and the American Bittern's,
+  those of the first 20 files found later were cut on 5 December from the files of the table,
+  the American Bittern's,
   from its wider scan,
-  on 6 December),
+  on 6 December,
+  and those of the files found after these 20,
+  16 in all,
+  on 7 December),
   the leaves and records of the books at the Internet Archive from 4 to 6 December,
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
@@ -6204,8 +6219,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  24 are held back:
-  9 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
+  22 are held back:
+  10 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
   1 whose page states a licence that asks for credit while its record does not hold the credit yet (the Many-Colored Fruit-Dove's,
@@ -6213,11 +6228,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   under CC BY 2.0:
   it was found by the bird's name,
   and its record was written while the pack could credit no licence),
-  1 whose page says that the plate shows another bird than the card's (the Emu's,
+  2 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
-  and that "the specimen was later shown to come from King Island instead"),
-  7 whose cut loses a pale bird with the paper,
+  and that "the specimen was later shown to come from King Island instead") and (the Willow Tit's,
+  card 445,
+  which was found by the bird's name:
+  its page says that the plate shows a Coal Tit above and the Willow Tit below,
+  the plate prints one title over both figures and no word at either,
+  and the scan's right edge cuts the lower figure's tail and wing),
+  3 whose cut loses a pale bird with the paper,
   2 whose bird cannot be taken out of its painted scene whole,
   and 1 whose cut with the painted scene left out is not in the pack yet (the California Scrub-Jay's, card 583).
   The last three are plates from books that had a record before the painted scenes were gone through:
@@ -6231,14 +6251,55 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's first; next point):
+  Seventy-four plates of that kind have had their scene taken away since (the American White Pelican's,
+  the Anhinga's and the American Bittern's first,
+  and fifty-seven more that the table of the folder's README names,
+  the House Sparrow's,
+  the Common Kingfisher's,
+  the Common Snipe's,
+  the Black Swan's,
+  the Snowy Owl's and the American Oystercatcher's among them,
+  and fourteen that were found later by the bird's name,
+  the Harpy Eagle's,
+  the White-Headed Duck's and the Yellow-Eyed Penguin's,
+  the Jabiru's,
+  the Red-Crowned Crane's,
+  the Southern Rough-Winged Swallow's and the Sungrebe's,
+  the Boat-Billed Heron's,
+  the Least Seedsnipe's,
+  the Magenta Petrel's,
+  the Mute Swan's,
+  the Philippine Eagle's and the Sandwich Tern's,
+  and the Amazon Kingfisher's;
+  five of the seventy-four had no painted scene,
+  the Red-Crowned Crane's,
+  which stood on bare paper,
+  the Least Seedsnipe's,
+  whose mound is the cutter's own cut,
+  the Common Merganser's,
+  the Griffon Vulture's and the Purple Martin's,
+  and are counted for their credits' words:
+  the same operation brought back the white of the bird that the cut had taken for paper,
+  and beside the Purple Martin it took away the end of a word of the plate's lettering;
+  next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
-  and whether they were among the 22 was not written down.
-  More plates of that kind have had their scene taken away after those three, the Common Kingfisher's among them, which the folder's README names as one of the 22.
-  More plates of that kind have had their scene taken away after those three, the Common Snipe's and the Black Swan's among them: the table of the folder's README names every plate that was edited.
-  More plates of that kind have had their scene taken away after those three,
-  the Snowy Owl's and the American Oystercatcher's among them:
-  the table of the folder's README names every plate that was edited.
+  and that table names every plate that was edited.
+  So have five plates from books,
+  the Red-Breasted Merganser's,
+  the Common Goldeneye's,
+  the Tundra Swan's,
+  the Great Egret's and the Swainson's Hawk's,
+  and a painted landscape and a block of painted water were taken away from two more,
+  the Greater Roadrunner's and the Great Cormorant's.
+  Whether a plate was among the 22 was written down for seven files of Wikimedia Commons alone,
+  the seven that the folder's README names as counted then:
+  the Common Cuckoo's,
+  the Malleefowl's,
+  the House Sparrow's,
+  the Common Kingfisher's,
+  the Snowy Owl's,
+  the Wrybill's and the American Oystercatcher's,
+  which were.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,
