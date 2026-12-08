@@ -1,0 +1,884 @@
+{
+ "bird": "Gyps indicus",
+ "slug": "indian-vulture",
+ "name": "Indian Vulture",
+ "sources": {
+  "wikipedia": "Indian_vulture",
+  "wikidata": "Q248086"
+ },
+ "why": [
+  "The lead is the crash that began in the 1990s and the cattle drug behind it: the article gives the fall a section of its own, its opening comes back to it, and the status rests on it. The book has no picture of the bird, so the page opens with the lead and a ruler of the two shares the article states.",
+  "Numbers are drawn where the article has them: the spread wings beside Wikidata’s figure, the age of first breeding beside the life span. Food has lines and no pictures, since the build holds no picture of a carcass or of cattle. The map is the 1895 book’s India, with three lands that one sentence of the article adds."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The vulture crash",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "From the 1990s on, this vulture’s numbers fell fast. The main cause was traced to diclofenac, a drug that cattle were commonly given: it is thought to have poisoned vultures that fed on dead cattle.",
+      "on": [
+       "wp:Population_decline_and_recovery/p1/s1",
+       "wp:Population_decline_and_recovery/p1/s2",
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Vultures lost in 10–15 years",
+        "stat": {
+         "id": "fall",
+         "fig": "97",
+         "unit": "%",
+         "as": "97% population decrease",
+         "on": [
+          "wp:Population_decline_and_recovery/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Share of carcasses with the drug that can cause a crash",
+        "other": true,
+        "stat": {
+         "id": "enough",
+         "fig": "0.8",
+         "unit": "%",
+         "as": "about 0.8%",
+         "on": [
+          "wp:Population_decline_and_recovery/p3/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The second figure comes from data modelling, and is a share of livestock carcasses."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It does a crucial job in nature: the rotting meat it removes would otherwise spread disease.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Without the vultures, a great many dead animals lay rotting. Feral dogs grew in number too: in India by at least 5 million.",
+      "on": [
+       "wp:Population_decline_and_recovery/p3/s4",
+       "wp:Population_decline_and_recovery/p3/s5",
+       "wp:Population_decline_and_recovery/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "89–103",
+        "unit": "cm",
+        "as": "89–103 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size2",
+          "from": "Length about 38",
+          "to": "Length about 38"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "5.5–6.3",
+        "unit": "kg",
+        "as": "5.5–6.3 kg",
+        "on": [
+         "wp:Description/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "2.22–2.58",
+         "unit": "m",
+         "as": "2.22–2.58 m",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Wikidata’s figure for the wingspan",
+        "other": true,
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is pale brown, its flight feathers darker. It has white thighs, broad wings and short tail feathers.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The small, bare head is dark brown, the long neck featherless, the long bill yellowish.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found in semi-desert and dry foothills, on open fields and farmland near villages, and in towns near rubbish dumps and slaughterhouses.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "More and more, these vultures are found close to people. There they are prone to more deaths: on roads, from the current of high power lines, or by colliding with trains, windmills and other high structures.",
+      "on": [
+       "wp:Lifespan_and_mortality/p1/s3",
+       "wp:Lifespan_and_mortality/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a scavenger: mostly it feeds on the carcasses of animals that have died.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In general that means dead cattle, and whatever large predators leave behind.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for carcasses over wide areas, sometimes ranging over hundreds of miles, and spots them mainly by eyesight.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "At a carcass birds often fight for the best place. Not as big as some other species, this vulture must sometimes back down before larger birds.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s3",
+       "wp:Diet_and_feeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "size3",
+        "from": "a single egg",
+        "to": "a single egg"
+       },
+       "whose": "An 1895 book’s words.",
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      },
+      {
+       "kicker": "Days to hatching",
+       "stat": {
+        "id": "incub",
+        "fig": "50",
+        "unit": "days",
+        "as": "about 50 days",
+        "on": [
+         "wp:Reproduction/p2/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Nests at heights over 900 m",
+       "stat": {
+        "id": "high",
+        "fig": "90",
+        "unit": "%",
+        "as": "nearly 90%",
+        "on": [
+         "wp:Reproduction/p2/s7"
+        ],
+        "q": "nearly"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a platform made of twigs or sticks, lined with leaves. Added green leaves show that it is taken and help keep parasites off.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It nests mainly on cliffs; also on high buildings, sometimes on towers and old monuments, and more rarely in trees.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "An 1895 book: it breeds from December to February, in colonies on sheer cliffs. Wikipedia’s article: nests are built from September, and breeding is between November and March.",
+      "on": [
+       "size3",
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A female lays just one egg in a year. It may be pure white, or rusty spots may mottle it. The two parents sit on it by turns.",
+      "on": [
+       "wp:Reproduction/p2/s3",
+       "wp:Reproduction/p2/s4",
+       "wp:Reproduction/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1895 book calls the egg greenish white: generally unspotted, sometimes with spots or blotches of reddish brown.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and life span",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It flies powerfully, and thermal currents carry it as it soars.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1c",
+      "say": "When it glides it reaches 35 km/h.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "It can fly without a stop for",
+       "stat": {
+        "id": "aloft",
+        "fig": "6–7",
+        "unit": "hours",
+        "as": "six to seven hours",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is usually seen in small flocks, and vultures of other species are sometimes among them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It does not migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Age when it starts to breed",
+        "stat": {
+         "id": "age",
+         "fig": "5",
+         "unit": "years",
+         "as": "about five years",
+         "on": [
+          "wp:Reproduction/p2/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "How long it lives",
+        "other": true,
+        "stat": {
+         "id": "life",
+         "fig": "40–45",
+         "unit": "years",
+         "as": "40 to 45 years",
+         "on": [
+          "wp:Lifespan_and_mortality/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Throughout the greater part of the Peninsula of India",
+       "to": "Throughout the greater part of the Peninsula of India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "south of the Indo-Gangetic plain",
+       "to": "south of the Indo-Gangetic plain"
+      },
+      "why": "a limit told by a direction (“south of”), and no area of the map’s set is that plain"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "not in Sind nor in Ceylon",
+       "to": "not in Sind nor in Ceylon"
+      },
+      "why": "the book says the bird is missing from both"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole; the book says the greater part of its peninsula. Sind and Ceylon, which the book rules out, get no fill for its words; Sind is coloured all the same, inside Pakistan, which is filled whole for a sentence of Wikipedia’s.",
+    "on": [
+     "habitat1",
+     "wp:Distribution_and_habitat/p1/s3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "southwest Pakistan"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Nepal"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India is filled from a book of 1895; Pakistan, Bangladesh and Nepal for a sentence of Wikipedia’s, which says the south-west of Pakistan. South-East Asia, where the bird is extinct by the second line below, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Today it lives mostly in India’s centre and peninsula, to the south of the plains of the Ganges. It is found in Nepal, in Bangladesh and in the south-west of Pakistan as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Once its range ran from the south-east of Pakistan to the south of India, and eastward to Indochina and the north of the Malay Peninsula. In South-East Asia it is now extinct.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "it has been on the Red List as Critically Endangered since 2002, because its numbers fell so fast.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Population_decline_and_recovery/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown birds living wild, an estimate",
+       "stat": {
+        "id": "left",
+        "fig": "5,000–15,000",
+        "unit": "birds",
+        "as": "5,000-15,000 mature individuals",
+        "on": [
+         "wp:lead/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "India, Nepal and Pakistan all banned diclofenac in 2006.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Later surveys found the numbers slowly recovering in India, Nepal and Pakistan, after the drug was strictly banned.",
+      "on": [
+       "wp:Population_decline_and_recovery/p5/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Programmes to breed Indian vultures in captivity were started, to help the numbers recover. In 2016 a centre at Pinjore set captive-bred vultures free, in Asia’s first programme to put vultures back into the wild.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its head has very few feathers, which helps keep it clean when it is pushed into a rotting carcass to feed.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the cold it tucks its neck in close to its body to keep warm; in the heat it stretches the neck out.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the valley of the Moyar river a small population was discovered in 2010. The bird had not been sighted in that region since the 1970s.",
+      "on": [
+       "wp:Conservation/p4/s1",
+       "wp:Conservation/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the long-billed vulture. An 1895 book heads its account “The Indian Long-billed Vulture”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Gyps comes from gups, Ancient Greek for a vulture; indicus is Neo-Latin and means Indian.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1895 book gives three more names for it: Gidh, Gidad and Maha-dho.",
+      "on": [
+       "names"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1895 book describes the grown bird’s head: short hair-like feathers of brownish white, thinly sprinkled all round it and on the nape.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s two lines on the look say more to a child, and Size and look is full"
+  },
+  {
+   "say": "An 1895 book: bill and cere pale greenish, the bare skin of head and face a dusky, ashy lead colour.",
+   "on": [
+    "soft"
+   ],
+   "why": "the article’s line gives the colours of head and bill in plainer words"
+  },
+  {
+   "say": "The Eurasian griffon is the bigger bird; a less bulky body tells this vulture from it.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "a comparison with a bird the page does not show"
+  },
+  {
+   "say": "In parts of its range other vultures of its genus live beside it, the slender-billed and the white-rumped above all.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "the page ran long; Habitat keeps two lines"
+  },
+  {
+   "say": "Where many raptors or other scavengers gather it is often drawn in, since carrion is then usually close.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ],
+   "why": "the page ran long; Food keeps three tiles"
+  },
+  {
+   "say": "A river, a lake or a pond is often close to a nest; the water helps to keep the nest humid.",
+   "on": [
+    "wp:Reproduction/p2/s6"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "Pairs that breed are often monogamous.",
+   "on": [
+    "wp:Reproduction/p2/s3"
+   ],
+   "why": "a hard word, and the line on the egg rests on the same sentence"
+  },
+  {
+   "say": "From 2000 to 2007 the yearly fall averaged above sixteen in a hundred.",
+   "on": [
+    "wp:Population_decline_and_recovery/p2/s2"
+   ],
+   "why": "the article writes the number as a word above twelve, which no figure of the page can hold; the lead’s ruler shows the whole fall"
+  },
+  {
+   "say": "Meloxicam, a drug of the same kind that does vultures no harm, was put forward in the banned drug’s place; tolfenamic acid was found safe too, in 2021.",
+   "on": [
+    "wp:Population_decline_and_recovery/p4/s2",
+    "wp:Population_decline_and_recovery/p4/s6"
+   ],
+   "why": "names of drugs that a child need not carry; Conservation is full"
+  },
+  {
+   "say": "After the ban the drug could still be had for animals, and two other harmful compounds were in use.",
+   "on": [
+    "wp:Population_decline_and_recovery/p5/s3",
+    "wp:Population_decline_and_recovery/p5/s4"
+   ],
+   "why": "the page ran long; the line on the later surveys says how it stands"
+  },
+  {
+   "say": "A law of 2008 in India made selling the drug a thing one can go to prison for; in 2015 the vials were cut to 3 ml.",
+   "on": [
+    "wp:Population_decline_and_recovery/p5/s5",
+    "wp:Population_decline_and_recovery/p4/s5"
+   ],
+   "why": "law and dosage: detail beyond the ban itself"
+  },
+  {
+   "say": "India’s ministry has an action plan for vultures, for 2020 to 2025; one aim is a ban on other toxic drugs for animals.",
+   "on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "a plan, not yet a result; Conservation is full"
+  },
+  {
+   "say": "More dogs meant over 38 million more bites, and rabies killed above 47,000 more people.",
+   "on": [
+    "wp:Population_decline_and_recovery/p3/s6"
+   ],
+   "why": "too grim for a child’s page; the lead keeps the dogs and leaves the deaths"
+  },
+  {
+   "say": "Human death rates were estimated to have gone up by over 4% between 2000 and 2005.",
+   "on": [
+    "wp:Population_decline_and_recovery/p3/s7"
+   ],
+   "why": "the same, and the sentence does not say of which people"
+  },
+  {
+   "say": "Further breeding centres stand in three Indian states: Assam, Madhya Pradesh and West Bengal.",
+   "on": [
+    "wp:Conservation/p2/s4"
+   ],
+   "why": "places of centres, not of the wild bird; not drawn on the map either"
+  },
+  {
+   "say": "Small numbers have bred in Tamil Nadu and in Karnataka.",
+   "on": [
+    "wp:Conservation/p2/s3"
+   ],
+   "why": "the sentence stands among the releases of captive-bred birds and does not say whether wild or released birds are meant"
+  },
+  {
+   "say": "The 2010 find in the Moyar valley counted 20 nests and 40 adults.",
+   "on": [
+    "wp:Conservation/p4/s1"
+   ],
+   "why": "the sentence speaks of four species together; whether the count is this bird’s alone is not said"
+  },
+  {
+   "say": "The article calls it a keystone species.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s1",
+    "wp:Cultural_and_economic_significance/p1/s2"
+   ],
+   "why": "a term the page cannot explain from its sources; the lead says what the bird does"
+  },
+  {
+   "say": "People often fear these vultures and think little of them, because they eat carrion.",
+   "on": [
+    "wp:Cultural_and_economic_significance/p1/s1"
+   ],
+   "why": "about people more than about the bird"
+  },
+  {
+   "say": "Jatayu of the Ramayana is shaped as an eagle or as a vulture; Parsis in India lay out their dead in high towers for vultures.",
+   "on": [
+    "wp:Cultural_and_economic_significance/p2/s1",
+    "wp:Cultural_and_economic_significance/p3/s1"
+   ],
+   "why": "said of vultures in general, not of this species; the second is no matter for a child’s page"
+  },
+  {
+   "say": "Both its common name and the second half of its scientific name come from the land it is native to.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the line on the two Greek words says where “indicus” comes from"
+  },
+  {
+   "say": "Captive breeding is expected to take long: the vultures live long, breed slowly and are notoriously hard to breed in captivity.",
+   "on": [
+    "wp:Conservation/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the release of 2016"
+  },
+  {
+   "say": "Its bald head lets it keep its body temperature as its surroundings change.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the fun fact on the neck shows how; the page ran long"
+  },
+  {
+   "say": "Until 2001 the slender-billed vulture counted as a subspecies of this bird; evidence from DNA then made it a species of its own.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "mostly about another bird; the page ran long"
+  },
+  {
+   "say": "India’s ban on the drug for animals was announced in March 2006; Nepal banned making and importing it in June, Pakistan in September.",
+   "on": [
+    "wp:Population_decline_and_recovery/p4/s1",
+    "wp:Population_decline_and_recovery/p4/s3"
+   ],
+   "why": "the months of one year; the page keeps the year, from the article’s opening"
+  },
+  {
+   "say": "Three other vulture species were found with it in the Moyar valley in 2010.",
+   "on": [
+    "wp:Conservation/p4/s1"
+   ],
+   "why": "the fun fact keeps to this bird"
+  },
+  {
+   "say": "An 1895 book: through the greater part of the Peninsula of India, south of the Indo-Gangetic plain; not in Sind nor in Ceylon.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the map’s legend and the line under it carry the book’s words; a third line of Range would say them again"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Days on the egg: Wikidata’s 50 days names the Handbook of the Birds of the World as its source, a work this site links and never copies, so it is not shown whatever the packet’s mark. The article’s own “about 50 days” is shown.",
+  "The clutch: the article says a female lays one egg in a year, which is a count by the year and not by the clutch. So the 1895 book’s words stand under “Eggs in a clutch”, Wikidata’s “litter size” of 1 (from a paper on clutch sizes) stands beside them, and the article’s statement is told in the line on the egg.",
+  "The egg’s colour: the article has a pure white egg, or one mottled with rusty spots; the 1895 book has greenish white, generally unspotted. Both are shown, each named.",
+  "The breeding months: the 1895 book has December to February, the article November to March with nest building from September. Both are shown in one small line, each named.",
+  "Sind: the 1895 book says the bird is not in Sind. The article has the old range begin in the south-east of Pakistan and the bird found today in the south-west of Pakistan. The packet does not say where Sind lies; if it lies inside today’s Pakistan, the map’s fill of Pakistan covers land the book excludes. The line under the legend says that the book rules Sind out, the line under the map that Pakistan is filled for the article’s sentence; each statement is named as its source’s and nothing is corrected.",
+  "The article itself gives two corners of Pakistan: south-east for the former range, south-west for today. The page repeats each where it stands.",
+  "The map, India: the book’s words fill India whole by the rule of names, also the Indo-Gangetic plain and the north, where neither source places the bird. The whole land (IND) is taken, not its main part, because the book names no far part of India by itself.",
+  "The map, Wikipedia’s places: Pakistan (clause “part”), Bangladesh and Nepal (clause “named”) are added from one sentence. Not added: the regions Central and South of India for the sentence on where it mainly breeds (the set’s regions may reach into the plain, and “mainly” may be meant of the land); Karnataka and Tamil Nadu (see the candidates); Malaysia and the lands of Indochina (the former range, where the bird is now extinct); the three states with breeding centres.",
+  "The count of birds: the opening has 5,000-15,000 mature individuals, the section on the decline 5000 to 15000 birds, both as estimates. The figure rests on the first and is named for grown birds.",
+  "The wingspan: Wikipedia 2.22–2.58 m, Wikidata 2.286 m (its source is a magazine article), the card 227 cm. The first two share a ruler; the card’s is not shown.",
+  "The weight: Wikidata has 5.515 kg, marked as adult weight, from a handbook of the birds of India and Pakistan. It lies inside the article’s 5.5–6.3 kg and is left off to keep the page short.",
+  "The length: the 1895 book’s “about 38” has no unit in its passage; it stands behind the “i” of the length in the book’s own words.",
+  "Distances: the article says hundreds of miles and gives no metric figure; the page keeps its words.",
+  "The article has slips of the pen (“is small flocks”, “by least 5 million”); the page reads them as “in small flocks” and “by at least 5 million”.",
+  "Not shown from the book: its three local names carry the marks “H.” and “Mahr.”, which the passage does not spell out; the page gives the names without them.",
+  "The gliding speed: the article gives 35 km/h as the speed the bird reaches in a glide. As a figure the generator shows “reaches” as “up to”, and a second reader doubted that the sentence states a maximum; the speed is now said in a small line with the article’s verb.",
+  "Length: 56 statements and about 1,000 words on the face, above the guide’s aim of 800. The map with its legend and two lines, the status tile and three rulers take much of it; the cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

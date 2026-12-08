@@ -1,0 +1,909 @@
+{
+ "bird": "Apus apus",
+ "slug": "common-swift",
+ "name": "Common Swift",
+ "sources": {
+  "wikipedia": "Common_swift",
+  "wikidata": "Q25377"
+ },
+ "why": [
+  "The lead is the life in the air: Wikipedia says that no bird spends more of its life flying, and gives the months without a landing and the top speed, which stand as two figures beside the 1899 book’s picture of the bird on the wing.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the 1899 book’s whole bird against one of its wings. Habitat has no part of its own (the article has one sentence on it). People and their buildings run through this bird’s story, so they stand with the status under one title. The map has the 1899 book’s Russia; Europe and three more places are filled for Wikipedia’s sentences."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf455",
+  "alt": "An old black-and-white engraving of a dark bird in flight, seen from the side, with very long, narrow, curved wings, a small bill and a pale throat. Far below it are houses with a church spire and trees beside water, and small birds dot the sky.",
+  "credit": "From Saunders, 1899, p. 261, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A life in flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No bird spends more of its life flying than the swift. Away from its nest it lives in the air: there it feeds and drinks, and often mates and sleeps.",
+      "on": [
+       "wp:Behaviour/p4/s3",
+       "wp:Behaviour/p4/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A swift that is not breeding may fly without a stop for",
+       "stat": {
+        "id": "months",
+        "fig": "10",
+        "unit": "months",
+        "as": "up to ten months",
+        "on": [
+         "wp:lead/p3/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Fastest level flight",
+       "stat": {
+        "id": "speed",
+        "fig": "111.6",
+        "unit": "km/h",
+        "as": "111.6 km/h",
+        "on": [
+         "wp:Behaviour/p4/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It never lands on the ground by choice. Down there it could easily come to harm in an accident, or be caught by a hunting animal.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Many people believe a swift cannot take off from flat ground. It can.",
+      "on": [
+       "wp:Behaviour/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–17",
+        "unit": "cm",
+        "as": "16–17 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "38–40",
+        "unit": "cm",
+        "as": "38–40 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "The whole bird, in an 1899 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "One wing, same book",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number1"
+        }
+       }
+      ],
+      "note": "By the 1899 book’s two measures, one wing is a little longer than the whole bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is blackish-brown all over, apart from a little patch on the chin that is white or pale grey. From far away the patch cannot be seen.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its tail is short and forked. Its wings are very long and swept back, in the shape of a boomerang or a crescent.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It looks a bit like a barn swallow or a house martin, only somewhat bigger, yet it does not descend from them. The swifts’ closest relatives are the hummingbirds of the New World and the treeswifts of Southeast Asia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p4/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The word is Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects, which it catches as it flies.",
+      "on": [
+       "wp:Behaviour/p4/s1",
+       "food1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Swifts feeding over lakes and such places, in reports",
+       "stat": {
+        "id": "flock",
+        "fig": "2,000",
+        "unit": "birds",
+        "as": "as many as 2,000 swifts",
+        "on": [
+         "wp:Behaviour/p5/s2"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "They may gather from this far around",
+       "stat": {
+        "id": "radius",
+        "fig": "100",
+        "unit": "km",
+        "as": "as much as a 100 km",
+        "on": [
+         "wp:Behaviour/p5/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "2 in number",
+         "to": "2 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest4",
+         "from": "eighteen days",
+         "to": "eighteen days"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built of things that float in the air, caught as the bird flies and stuck together with its saliva.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It usually nests in buildings: most typically under the eaves and inside gables, but also under tiles and in gaps below window sills. Cliffs, crevices, tree holes and even nest boxes serve as well.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "It usually flies straight into its nest hole. Leaving, it starts with a free fall.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book describes the eggs: oval, rough to the touch and dead-white, laid late in May or early in June.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It calls with a loud scream. There are two pitches, and the female’s is the higher.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls the note wild and screeching, and says the swift seems to delight in a storm.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Swifts in one “screaming party”",
+       "stat": {
+        "id": "party",
+        "fig": "10–20",
+        "unit": "birds",
+        "as": "10–20 swifts",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "party1",
+      "say": "On summer evenings swifts often gather in “screaming parties”: they fly round the place where they nest and call, and swifts on their nests answer them.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair may stay together for years. Often the two come back to the same nesting place year after year and repair what has worn out during their 40 weeks away on migration.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range7",
+       "from": "Throughout Europe our Swift is abundant in summer",
+       "to": "Throughout Europe our Swift is abundant in summer"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range4",
+       "from": "up to 70° N. lat.",
+       "to": "up to 70° N. lat."
+      },
+      "why": "a limit (“up to”): how far north in Scandinavia the book has the bird"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "as far as Archangel",
+       "to": "as far as Archangel"
+      },
+      "why": "a limit (“as far as”): how far in Russia the book has the bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "In Asia it breeds to the north of the Western Himalayas",
+       "to": "has occurred in the Andaman Islands"
+      },
+      "why": "a part of a continent, told by a direction from a range of mountains, and the map draws whole areas; the Punjab is named for birds on migration, which the page takes for birds on their way; of the Andaman Islands the book says that the bird “has occurred” there, which the page takes for a straggler"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range7",
+       "from": "on migration it visits Madagascar",
+       "to": "is said to breed in Natal"
+      },
+      "why": "Madagascar and the far south of Africa are named for birds on migration, which the page takes for birds on their way, and the far south of Africa is a part of a continent, told by a direction; of Natal the book only passes on what is said (“is said to breed”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole for the book’s “Throughout Europe”. The Faroe Islands lie inside it, though to them, the book says, the bird is an occasional visitor; so do Scandinavia, where the book has it up to 70° N., and Russia, where it has it as far as Archangel. The book tells of Asia in a sentence of its own, which is not drawn.",
+    "on": [
+     "range7",
+     "range4",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MAR",
+      "DZA"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Morocco",
+      "to": "Algeria"
+     }
+    },
+    {
+     "area": [
+      "ISR",
+      "LBN",
+      "SYR",
+      "TUR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Israel",
+      "to": "Turkey"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe is filled from a book of 1899, as “Lives”; the places marked “Wikipedia” are filled for sentences of the article. The Faroe Islands are filled with Europe, though the book calls the bird only an occasional visitor there. East of Europe the summer home is not drawn: the lines below have the bird breed as far as Siberia and China. The African lands where the swifts end their journey, which the lines below tell of, are not drawn either.",
+    "of": [
+     "map5",
+     "nd5",
+     "mapw1",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its summer home, where it breeds, stretches from Ireland and Portugal in the west as far as Siberia and China in the east.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "To the south it breeds as far as Morocco and Algeria in northern Africa, and it is found in Israel, Lebanon, Syria and Turkey. It breeds in all of Europe, north to Finland and Norway, and over most of Russia’s sub-Arctic lands.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The common swift is a migrant. It flies to Africa by a number of routes and ends the journey in the equatorial and sub-equatorial parts of that continent, though not at the Cape.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A tracking study showed that swifts which breed in Sweden spend the winter in Africa, in the region of the Congo.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A swift stays in Africa for between three months and three and a half, and its breeding takes about as long. For the rest of the year it is on its way, flying out or home.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Often it is the light that tells them when to go: the leaving starts on the first day with under 17 hours of it.",
+      "on": [
+       "wp:Migration/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Long ago its nesting places may have been cliffs and tree holes. Almost all the ancient forest of the lands where it nests has been cleared, and the swift has turned to places made by people.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In medieval Italy people helped swifts to settle in buildings and towers: they left holes in the wall and made special structures under the eaves.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Young swifts were taken to be eaten, but rules said that at least one young bird must stay in the nest.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Over its whole life a swift can fly millions of kilometres.",
+      "on": [
+       "wp:Behaviour/p4/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young swift in the nest can live through a few days with no food. It lets its body grow cooler and work more slowly, and lies torpid.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says the swift sometimes robs other birds of their homes: martins, house sparrows and even starlings.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The same book says that “backward young” are abandoned by their parents when the time comes to migrate.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Latin, apus means a swift, and the bird’s scientific name comes from that. The word was made from Ancient Greek for “without” and “foot”.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Behind it lies an old belief: swifts were taken for a footless kind of swallow.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It does have legs, but very short ones, used mostly for clinging to upright surfaces. Hence its German name, Mauersegler: “wall-glider”.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book heads its account “The Swift” and says the bird was often called “Screecher” and “Deviling”.",
+      "on": [
+       "H:s",
+       "voice2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book: what the bird cannot digest is thrown out as pellets.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; Food keeps the picture, one line and two figures"
+  },
+  {
+   "say": "An 1899 book: a few bits of straw and grass, with some feathers, make its usual nest.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the article’s line says how the nest is put together"
+  },
+  {
+   "say": "Swifts with nests in the west of Scotland are believed to cross the sea to Northern Ireland’s Lough Neagh for its flies.",
+   "on": [
+    "wp:Behaviour/p5/s2"
+   ],
+   "why": "a “thought to” about one place; the two figures of that sentence are shown"
+  },
+  {
+   "say": "Where insects abound, over wetlands for one, the flocks that feed can be very large.",
+   "on": [
+    "wp:Behaviour/p5/s1"
+   ],
+   "why": "the figure of 2,000 says as much"
+  },
+  {
+   "say": "Higher up the screaming parties are bigger, above all towards the end of breeding.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the party has a figure and a line"
+  },
+  {
+   "say": "Radar at colonies: the swifts often climb at dusk and come down at dawn in flocks, and fly singly on the other two legs; the flocks may serve to pass on what each bird knows.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "long and hard for a child of ten, and its reason is a “suggesting”"
+  },
+  {
+   "say": "In ancient forest it may nest in old woodpecker holes: about 600 are reported to do so in Poland’s Białowieża Forest, and a small colony uses such holes and nest boxes on a reserve at Abernethy in Scotland.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "the page ran long; the line on the cleared forests tells the larger story"
+  },
+  {
+   "say": "Clothes moths and two kinds of beetle may eat an old nest down to its toughest parts, typically the shafts of feathers.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "about the insects more than about the bird"
+  },
+  {
+   "say": "First to leave are young birds, year-old birds and adults whose breeding failed; breeding males go next and breeding females last, after putting on fat again at the nest.",
+   "on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ],
+   "why": "the page ran long; Range keeps the year’s shares and the light that starts the journey"
+  },
+  {
+   "say": "Finland’s birds and others of the far north set off later, in the last two weeks of August, and are hardly seen as they hurry across Central Europe.",
+   "on": [
+    "wp:Migration/p1/s7",
+    "wp:Migration/p1/s8"
+   ],
+   "why": "a detail of the timetable"
+  },
+  {
+   "say": "The routes: western and central Europe’s birds cross Iberia and north-western Africa and mostly keep to Africa’s Atlantic coast; the birds of Russia and south-eastern Europe go by the eastern Mediterranean, Turkey, Lebanon’s mountains, Israel and Egypt.",
+   "on": [
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4",
+    "wp:Migration/p2/s6",
+    "wp:Migration/p2/s7",
+    "wp:Migration/p2/s8"
+   ],
+   "why": "a list of places a child cannot follow without a route map, and the map draws no routes"
+  },
+  {
+   "say": "When the weather is bad the migrants keep to rivers, where food is easier to find.",
+   "on": [
+    "wp:Migration/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A few, usually year-old birds not yet able to breed, stay behind in Africa.",
+   "on": [
+    "wp:Migration/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On both journeys the birds make use of the winds round low pressure fronts.",
+   "on": [
+    "wp:Migration/p3/s3"
+   ],
+   "why": "weather fronts are hard for a child of ten"
+  },
+  {
+   "say": "Central Europe sees them come back between mid April and early May; they then prefer low ground near water to high places.",
+   "on": [
+    "wp:Migration/p4/s1"
+   ],
+   "why": "the only sentence on habitat; too thin for a part, and said of one region"
+  },
+  {
+   "say": "Strays are rare in North America and have been recorded in Bermuda, Greenland, the Caribbean and four lands of South America.",
+   "on": [
+    "wp:Distribution/p1/s6",
+    "wp:Distribution/p1/s7",
+    "wp:Distribution/p1/s8"
+   ],
+   "why": "stray birds, not where the bird lives; the map does not draw them"
+  },
+  {
+   "say": "It does not breed anywhere on the Indian Subcontinent.",
+   "on": [
+    "wp:Distribution/p1/s5"
+   ],
+   "why": "a land the map does not fill anyway; Range has three tiles under the map"
+  },
+  {
+   "say": "Linnaeus described it in 1758 as Hirundo apus; Scopoli set up the genus Apus in 1777.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps what the name means"
+  },
+  {
+   "say": "A subspecies of the last ice age in Central Europe has been named palapus.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a fossil form; needs “subspecies” explained"
+  },
+  {
+   "say": "The footless “martlet” of coats of arms may have been modelled on the swift, though it is generally taken for the house martin.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "a “may” about heraldry; hard for a child of ten"
+  },
+  {
+   "say": "Its nests commonly hold a chewing louse and a louse fly.",
+   "on": [
+    "wp:Parasites/p1/s1"
+   ],
+   "why": "two Latin names and nothing a child would repeat"
+  },
+  {
+   "say": "Barn swallows and house martins hunt flying insects in a like way, and now and then mixed groups form.",
+   "on": [
+    "wp:Differences_between_swifts_and_swallows/p1/s1"
+   ],
+   "why": "the line on its look-alikes stands under Size and look"
+  },
+  {
+   "say": "It nests in more kinds of site than any other swift of the genus Apus.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; the sites themselves are listed"
+  },
+  {
+   "say": "An 1899 book lists the sites: holes under the eaves of cottages, church towers, crevices in sea-cliffs, quarries, chalk-pits and hollow trees; the bird returns to them year after year.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s two sentences give the same sites and the same return"
+  },
+  {
+   "say": "An 1899 book: the eggs measure 1 inch by ·65; where more than two lie in a nest, two females may have laid them.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the measure is no number of the proved data and could stand only as a quotation in inches; the page ran long"
+  },
+  {
+   "say": "An 1899 book: as a rule only one brood is raised in a season.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the page ran long; the same passage gives the days on the eggs and the fate of late young"
+  },
+  {
+   "say": "An 1899 book: it often reaches the south of Europe early in March, and Lapland not until June.",
+   "on": [
+    "range7"
+   ],
+   "why": "the article’s own dates for the return are of Central Europe and differ; neither is shown"
+  },
+  {
+   "say": "An 1899 book: a regular visitor to Ireland, plentiful in Mayo and Sligo.",
+   "on": [
+    "range3"
+   ],
+   "why": "counties inside the filled Europe; nothing for the map and little for a child"
+  },
+  {
+   "say": "Some never land for 10 months.",
+   "on": [
+    "wp:Behaviour/p4/s2"
+   ],
+   "why": "the figure in the lead says it, from the opening’s sentence with its hedges"
+  },
+  {
+   "say": "Its likeness to swallows comes from convergent evolution.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "needs a term explained; the line says only that it does not descend from them"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Common swift”, the revision of 18 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q25377, as it stood on 1 December 2026: its only mass is 3.5 gram, marked “birth weight”. Saunders, 1899, pp. 261–262: the passages of the bird’s account give no weight."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 16–17 cm, the 1899 book 6·75 inches to the tip of the tail, which is 17.1 cm and lies just above Wikipedia’s span. Wikipedia’s stands as the figure; the book’s stands on the ruler, beside the book’s own wing.",
+  "The wing: the book’s “wing 6·8 in.” (17.3 cm) is one wing as a skin is measured, not the spread of both; the row is named “One wing” and the note under the ruler says that by the book’s two measures it is a little longer than the whole bird. The book does not say how the wing was measured.",
+  "The wingspan: Wikipedia’s 38–40 cm stands alone. Wikidata’s 0.4 metre (its source is a paper on the flight speeds of birds) agrees with the upper end and is not shown; the game card prints 46 cm, which is not shown either.",
+  "The clutch: the article gives none. Wikidata’s “litter size” is 3 (its source is a paper on clutch sizes); the 1899 book says 2 and thinks that more in one nest may be two females’. The newer source stands on the face, the book’s words right under it. The card’s egg limit is not shown.",
+  "Days on the eggs: the article gives none. Wikidata has 20 days (its source: the British Trust for Ornithology), the 1899 book eighteen. Both are shown.",
+  "Wikidata’s only mass is 3.5 gram, marked “birth weight”; it is not shown, and the sources say once that no weight was found.",
+  "Wikidata says “endemic to” of a national park and of a mountain pass in India, each with a web address as its reference. That is against the article and the book, which have the bird over three continents; neither statement is shown.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The ten months: the opening says it of birds that are not breeding, with “may” and “up to”; the part on behaviour says of some individuals that they do not land for 10 months. The figure rests on the opening’s sentence and keeps both hedges, one in its name.",
+  "The speed and the lifetime distance stand in one sentence of the pinned text, which runs two together without a full stop. The distance is given there in miles, with kilometres in brackets; the page says kilometres.",
+  "The year: one sentence gives between three months and three and a half for Africa, and about as long for breeding, another a 40-week absence from the nest site. The two do not add up exactly; each is told as its sentence has it.",
+  "“Swifts”: the article mostly writes “swifts” for this species. Two sentences of the opening may be meant of the whole family: the nearest relatives (the page says “the swifts’”) and the short legs (told of this bird, as the article does in the common swift’s own opening).",
+  "The 1899 book says the bird is said to breed in Natal and visits the far south of Africa on migration; the article ends its journey in Africa’s equatorial and sub-equatorial parts and leaves the Cape out. The page tells the article’s account and lists the book’s places under “About this map”.",
+  "The map, the book: “Throughout Europe … abundant in summer” would fill the continent as “Lives” by the rule of names. The set’s Europe holds the Faroes, and the book calls the bird an occasional visitor there; a second reader doubted the fill for that, and the set has no Europe without them. So the book’s Europe is listed as not drawn. A first map filled the continent as “Breeds” for the article’s sentence that names the whole of it, over a book’s fill of the whole of Russia; that map is not the page’s any more (see the last note). “In Russia as far as Archangel” fills the area “Russia (in Europe)” for the book: the book names Russia beside Scandinavia, with a limit that lies in Europe, and tells of Asia in its next sentence; the limit itself is not drawn. The British Islands and Scandinavia, which the book names, were not filled on the writer’s map, where they lay inside the article’s Europe; they are filled now (see the last note).",
+  "The map, its lines: a first line under the legend and a first reason for the book’s Europe said which lands the set’s Europe holds; a second reader could not check that from the grounds. Both now say only what the book says of the Faroes. A first line under the map counted the lines below it; it now names no number.",
+  "The map, not drawn for the book: Asia north of the Western Himalayas (a part of a continent told by a direction; filling Asia whole would put the bird in India, where the article says it does not breed); the Punjab, Madagascar and the far south of Africa (visited “on migration”: taken for birds on their way, though for the last two the book may mean the winter quarters); the Andaman Islands (“has occurred”); Natal (“is said to breed”).",
+  "The map, places from sentences: Morocco and Algeria (breeds; named in brackets as the lands of northern Africa where it breeds: clause “named”); Israel, Lebanon, Syria and Turkey (“Lives” for “a presence in”: clause “named”). That is six lands; each is named outright. A first map also filled the two Congos as “Winters” for the sentence on the birds that breed in Sweden; a second reader doubted that “the Congo region” means those two lands, and the fill was dropped.",
+  "The map, not added: Africa as a whole for the sentence’s equatorial and sub-equatorial parts of it (a part of a continent named by the continent, which the rule of names would fill too far; a request is written); the Congo region (no one area of the set); Europe as a whole (see the last note); Portugal, Ireland, Norway, Finland and Sweden (ends and limits of the range, or named for the birds of one study); Siberia (no area of the set has that name) and China (an end of the range that joins no fill); Egypt and the lands of the routes (birds on their way); the lands of the strays in the Americas. So the map shows no winter land at all, and the line under it says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, a threat or a count of birds; Conservation therefore has the status, the lost forests and the medieval nest holes, under a title that names people.",
+  "The picture: the cut on p. 261 shows one bird flying over a village by the water. Its description says what can be seen and does not name the bird.",
+  "Length: 59 statements; the words on the face are above the guide’s aim, because the map’s legend lists three places and seven areas, with two lines under it. The cuts made for length are among the candidates.",
+  "The map, Europe: the page’s map does not draw Europe, though the article has the bird breed in the whole of it; the line under the map says so. The writer’s map filled Russia whole for the book and Europe for the article’s sentence, and its readings were true. The checker cannot hold that map: its test of the places that rest on Wikipedia asks each path of Europe for a colour of its own, and the paths of Russia in Europe have none where the book fills the whole land. The builder then wrote Russia as its two areas, in Europe and in Asia; a second reader doubted that the book’s “Russia” means the part in Asia. With the book’s fill of Russia in Europe alone, the generator refuses the sentence’s Europe (“would paint over the whole of a fill of the book’s; the book’s fill stands”). So the book’s fill stands and the sentence’s Europe is not drawn; China, an end of the range that then joins no fill, is not drawn either. The builder made these changes after the first proof run.",
+  "The map, the second pass (7 Dec 2026): the second reader found that the book names the British Islands (“an abundant migrant”), Ireland (“a regular visitor”) and Scandinavia (“up to 70° N. lat.”) and that none was filled or listed. By the guide a name that holds several areas fills each of them: the United Kingdom and Ireland are filled for the British Islands, as on the Snow Bunting’s page, and Norway and Sweden for Scandinavia; the limit of 70° N. is listed as not drawn. Denmark and Finland are not counted to the book’s Scandinavia. The builder made these changes; each new place and the two lines of the map were read again. Norway is drawn as its main part: the whole land of the map’s set holds Svalbard, which is no part of Scandinavia.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Throughout Europe … abundant in summer” now fills Europe (ruled), with the Faroe Islands named under the map. The fills for the British Islands, Scandinavia and Russia in Europe are taken out as fills of their own: those lands lie inside Europe."
+ ],
+ "status_read": []
+}

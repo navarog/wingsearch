@@ -1,0 +1,992 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Prosthemadera novaeseelandiae",
+ "common": "Tūī",
+ "card": {
+  "id": 350,
+  "common": "Tūī",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 42,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "nectar": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Māori were known to train these highly territorial birds to imitate human speech.",
+  "power": "Copy a brown power on one bird in the [forest] of the player to your left.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 119,
+   "page": "87",
+   "lines": [
+    [
+     119,
+     1
+    ],
+    [
+     119,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "87",
+     "text_layer": "PROSTHEMADERA NOVA ZEALANDIA, (TUI OR PARSON BIRD.)",
+     "text": "PROSTHEMADERA NOVÆ ZEALANDIÆ. (TUI OR PARSON BIRD.)",
+     "differences": [
+      {
+       "text_layer": "NOVA ZEALANDIA,",
+       "scan": "NOVÆ ZEALANDIÆ."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Prosthemadera novæ zealandiæ, “Tui or Parson Bird”: the card's bird",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n118/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 120,
+   "page": "88",
+   "lines": [
+    [
+     120,
+     25
+    ],
+    [
+     120,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "88",
+     "text_layer": "Tuis bird is one of our most common species, and on that account generally receives less attention in its own country than its singular beauty merits.",
+     "text": "This bird is one of our most common species, and on that account generally receives less attention in its own country than its singular beauty merits.",
+     "differences": [
+      {
+       "text_layer": "Tuis bird",
+       "scan": "This bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 120,
+   "page": "88",
+   "lines": [
+    [
+     120,
+     30
+    ],
+    [
+     120,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "88",
+     "text_layer": "The early colonists named it the “ Parson-bird,” in allusion to the peculiar tufts of white feathers that adorn its throat, and their fancied resemblance to the clerical bands.",
+     "text": "The early colonists named it the “Parson-bird,” in allusion to the peculiar tufts of white feathers that adorn its throat, and their fancied resemblance to the clerical bands.",
+     "differences": [
+      {
+       "text_layer": "“ Parson-bird,”",
+       "scan": "“Parson-bird,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 121,
+   "page": "89",
+   "lines": [
+    [
+     121,
+     25
+    ],
+    [
+     121,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 121,
+     "page": "89",
+     "text_layer": "Besides their chime of five notes (always preceded by a key-note of preparation), they indulge in a peculiar outburst which has been facetiously described as “a cough, a laugh, and a sneeze, and a variety of other notes, fully entitling it to be ranked as a songster.",
+     "text": "Besides their chime of five notes (always preceded by a key-note of preparation), they indulge in a peculiar outburst which has been facetiously described as “a cough, a laugh, and a sneeze,” and a variety of other notes, fully entitling it to be ranked as a songster.",
+     "differences": [
+      {
+       "text_layer": "sneeze, and a variety",
+       "scan": "sneeze,” and a variety"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 121,
+   "page": "89",
+   "lines": [
+    [
+     121,
+     27
+    ],
+    [
+     121,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 121,
+     "page": "89",
+     "text_layer": "Its flight is rapid, graceful, and slightly undulating, the rustling of the wings as they are alternately opened and closed being distinctly audible.",
+     "text": "Its flight is rapid, graceful, and slightly undulating, the rustling of the wings as they are alternately opened and closed being distinctly audible.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 121,
+   "page": "89",
+   "lines": [
+    [
+     121,
+     38
+    ],
+    [
+     121,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 121,
+     "page": "89",
+     "text_layer": "The food of the Tui consists of ripe berries of various kinds, flies and other insects, and the honey of certain wild flowers.",
+     "text": "The food of the Tui consists of ripe berries of various kinds, flies and other insects, and the honey of certain wild flowers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 121,
+   "page": "89",
+   "lines": [
+    [
+     121,
+     39
+    ],
+    [
+     121,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 121,
+     "page": "89",
+     "text_layer": "To enable it to collect the latter, the tongue is furnished at its termination with a brush of exquisite fineness, a characteristic common to all the true honey-eaters.",
+     "text": "To enable it to collect the latter, the tongue is furnished at its termination with a brush of exquisite fineness, a characteristic common to all the true honey-eaters.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 122,
+   "page": "90",
+   "lines": [
+    [
+     122,
+     18
+    ],
+    [
+     122,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 122,
+     "page": "90",
+     "text_layer": "The nest of this species is usually placed in the fork of a bushy shrub, only a few feet from the ground; but I have also found it at a considerable elevation, hidden among the leafy top of a forest tree.",
+     "text": "The nest of this species is usually placed in the fork of a bushy shrub, only a few feet from the ground; but I have also found it at a considerable elevation, hidden among the leafy top of a forest tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n121/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n121/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 122,
+   "page": "90",
+   "lines": [
+    [
+     122,
+     20
+    ],
+    [
+     122,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 122,
+     "page": "90",
+     "text_layer": "It is a rather large structure, composed chiefly of sprays or dry twigs, intermixed with coarse green moss, the cavity being lined with fibrous grasses, very carefully bent and adjusted.",
+     "text": "It is a rather large structure, composed chiefly of sprays or dry twigs, intermixed with coarse green moss, the cavity being lined with fibrous grasses, very carefully bent and adjusted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n121/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n121/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "native",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 119,
+   "page": "87",
+   "lines": [
+    [
+     119,
+     15
+    ],
+    [
+     119,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 119,
+     "page": "87",
+     "text_layer": "Tui and Koko; the young bird distinguished as Pi-tui or Pikari.",
+     "text": "Tui and Koko; the young bird distinguished as Pi-tui or Pikari.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n118/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n118/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 120,
+   "page": "88",
+   "lines": [
+    [
+     120,
+     3
+    ],
+    [
+     120,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "88",
+     "text_layer": "Total length 12°75 inches",
+     "text": "Total length 12·75 inches",
+     "differences": [
+      {
+       "text_layer": "12°75",
+       "scan": "12·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "12·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "32.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 120,
+   "page": "88",
+   "lines": [
+    [
+     120,
+     3
+    ],
+    [
+     120,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "88",
+     "text_layer": "Total length 12°75 inches; extent of wings 18:5",
+     "text": "Total length 12·75 inches; extent of wings 18·5",
+     "differences": [
+      {
+       "text_layer": "12°75",
+       "scan": "12·75"
+      },
+      {
+       "text_layer": "18:5",
+       "scan": "18·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up"
+   ],
+   "label": "Extent of wings, male",
+   "value": "18·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "47.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cage",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 120,
+   "page": "88",
+   "lines": [
+    [
+     120,
+     39
+    ],
+    [
+     120,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 120,
+     "page": "88",
+     "text_layer": "Owing to its excellent powers of mimicry, and the facility of rearing it in confinement, it is a favourite cage-bird, both with the natives and the colonists.",
+     "text": "Owing to its excellent powers of mimicry, and the facility of rearing it in confinement, it is a favourite cage-bird, both with the natives and the colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n119/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "talk",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 121,
+   "page": "89",
+   "lines": [
+    [
+     121,
+     7
+    ],
+    [
+     121,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 121,
+     "page": "89",
+     "text_layer": "It will learn to articulate sentences of several words with clearness, and to imitate the barking of a dog to perfection.",
+     "text": "It will learn to articulate sentences of several words with clearness, and to imitate the barking of a dog to perfection.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n120/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 122,
+   "page": "90",
+   "lines": [
+    [
+     122,
+     23
+    ],
+    [
+     122,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 122,
+     "page": "90",
+     "text_layer": "The eggs are generally from three to four in number and present some variety both in form and colour",
+     "text": "The eggs are generally from three to four in number and present some variety both in form and colour",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n121/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n121/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice2",
+     "name5",
+     "voice7",
+     "habits1",
+     "food2",
+     "food3",
+     "size3",
+     "habitat2",
+     "native",
+     "len",
+     "ext",
+     "cage",
+     "talk",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 119,
+   "parts": [
+    "New-Zealand Creeper, Brown, Illustr."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 119,
+   "parts": [
+    "Nat. i. p. 464 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 119,
+   "parts": [
+    "Traité d’Orn. ii. p. 314 (1800, ex Levaill.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 119,
+   "parts": [
+    "Prosthemadera concinnata, Gray, List Gen. of B. 1840, p. 3."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 119,
+   "parts": [
+    "Meliphaga nove zealandie, Ellman, Zool. 1861, p. 7466."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 120,
+   "parts": [
+    [
+     "Irides dark brown;",
+     "claw 1:25."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 120,
+   "parts": [
+    [
+     "In the adult",
+     "upper parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 120,
+   "parts": [
+    [
+     "Uniform brown-coloured varieties",
+     "white feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 120,
+   "parts": [
+    [
+     "To those who",
+     "their senses!”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 121,
+   "parts": [
+    [
+     "Cleanliness, a well-regulated",
+     "proper safeguards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 121,
+   "parts": [
+    [
+     "One, which I",
+     "excellent time."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 121,
+   "parts": [
+    [
+     "In a state of",
+     "in captivity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 121,
+   "parts": [
+    [
+     "It is incessantly",
+     "Joyous notes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 121,
+   "parts": [
+    [
+     "The early morning",
+     "wild ecstacy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 121,
+   "parts": [
+    [
+     "Layard mentions (‘",
+     "to view.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 121,
+   "parts": [
+    "In the months of October N",
+    {
+     "leaf": 122,
+     "p": [
+      "and November, when",
+      "korari honey."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 122,
+   "parts": [
+    [
+     "At these times",
+     "of food."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 122,
+   "parts": [
+    [
+     "At certain seasons",
+     "operator’s knife."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 122,
+   "parts": [
+    [
+     "But J am unable",
+     "to escape!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 122,
+   "parts": [
+    [
+     "It is easily",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 122,
+   "parts": [
+    [
+     "Sometimes the interior",
+     "reddish brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 122,
+   "parts": [
+    [
+     "Those contained in",
+     "thick end."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 122,
+   "parts": [
+    [
+     "A third nest",
+     "with brick-red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 122,
+   "parts": [
+    [
+     "There is likewise",
+     "a skittle-head."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 122,
+   "parts": [
+    [
+     "The former measure",
+     "the egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 122,
+   "parts": [
+    [
+     "Dr. Hector informs",
+     "of red.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice2",
+  "name5",
+  "voice7",
+  "habits1",
+  "food2",
+  "food3",
+  "size3",
+  "habitat2",
+  "native",
+  "len",
+  "ext",
+  "cage",
+  "talk",
+  "eggs"
+ ]
+}

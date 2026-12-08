@@ -1062,6 +1062,144 @@
     "wp:Distribution/p1/s4",
     "wp:Distribution/p1/s5"
    ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales is filled whole, as “Lives”, though the book calls the bird comparatively scarce along its west coast and names no season there. Ireland is named in the book and not drawn.",
+   "key_sha256": "c008652d9a01ee7c8c8fa62a910f6c2b4bb9fcc2e5f8794d59a19db6a8ddd554",
+   "note": "The book names \"the eastern side of England and Scotland\" and \"Northern India\", and the legend fills England, Scotland and India whole. It puts Siberia on Russia (in Asia) and \"Northern Russia\" on Russia (in Europe). Wales is under Lives for \"comparatively scarce along the west coast of England and Wales\", which names no season, and Ireland (\"an irregular visitor\") is listed as named and not drawn, so the line describes the map correctly.",
+   "rests_on": [
+    "redheads",
+    "siberia",
+    "breeds",
+    "lakes",
+    "south",
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Germany and the Low Countries, which a sentence of Wikipedia’s adds as winter lands. Scandinavia, Korea, the seas and the lands of stray birds that the lines below name are not drawn. India is filled whole, though a line below says that only a small number get as far as its north.",
+   "key_sha256": "667924bdcad4a2cdf19b2285285034a0a74990c682dbe56913aefe4096580c0e",
+   "note": "Only Germany and the Netherlands, Belgium and Luxembourg rest on Wikipedia's words (\"northern Germany, the […]\"); every other fill is from Saunders 1899. No Scandinavian land, no Korea, no sea and none of the stray-bird lands (Alaska, Canada, Egypt, Algeria) is filled. India is filled whole, while Wikipedia says \"a small number […]\".",
+   "rests_on": [
+    "redheads",
+    "breeds",
+    "siberia",
+    "siberia",
+    "lakes",
+    "south",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “comparatively scarce along the west coast of England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99936dcd6b5a97a34624da65694755cbb560523331092d2861f540783be6b58d",
+   "note": "The book names Wales and says the bird is \"comparatively scarce\" along its west coast, which means present in small numbers, not missing or a straggler, so Lives fits. The book means only the west coast, which the rule allows, and it names no season there.",
+   "rests_on": [
+    "south"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the areas “Netherlands (main part)”, “Belgium” and “Luxembourg” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Low Countries”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "50a23603319c84764449175e6867f18cded8ff33c0e4f5b5e43e9c2766c40d07",
+   "note": "The sentence says the bird \"winters ... in Europe in ... the Low Countries\" with no hedge. The Low Countries are the Netherlands, Belgium and Luxembourg, so Winters fits all three.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map6w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "the book names no season in these words; it has the bird in winter on the eastern side of England and Scotland and in the cold season in Ireland, and it names no other season for the British Islands",
+   "key_sha256": "1e857fb40e447970b2c76b33bbfebcd4ad20af75dfce463531b416cb12ddf15b",
+   "note": "The words \"comparatively scarce along the west coast of England and Wales\" name no season. The book gives \"in winter along the eastern side of England and Scotland\" and \"in the cold season\" for Ireland, and no other season appears in these grounds.",
+   "rests_on": [
+    "south",
+    "redheads",
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "England and Scotland are filled whole, though the book speaks of their eastern side, and India is filled whole for “Northern India”. Siberia is drawn as the part of Russia that lies in Asia, Northern Russia as the part in Europe. Wales is filled whole, as “Winters”, though the book calls the bird comparatively scarce along its west coast and names no season in those words: winter is the season it gives for the eastern side of England and Scotland. Ireland is named in the book and not drawn.",
+   "key_sha256": "f4db3069b0c02c29faba98b9018d2c5e8ecc540d8b8ddbe3cbae18672c80be61",
+   "note": "Each point matches the map legend and the book's words. England and Scotland are filled for \"eastern side\", India for \"Northern India\", Russia in Asia for Siberia and Russia in Europe for \"Northern Russia\". Wales is filled as Winters for words that name no season, and Ireland stands among \"Named in the book, not drawn\".",
+   "rests_on": [
+    "redheads",
+    "siberia",
+    "breeds",
+    "lakes",
+    "south",
+    "ireland"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Germany and the Low Countries, which a sentence of Wikipedia’s adds as winter lands. Scandinavia, Korea, the seas and the lands of stray birds that the lines below name are not drawn. India is filled whole, though a line below says that only a small number get as far as its north.",
+   "key_sha256": "2e0e36a78d6f4b367b820457fb454a3a7155fbbb4a1c0fb55575fcc26384c498",
+   "note": "The legend marks Germany and \"the Low Countries\" as Wikipedia's words and the rest as the 1899 book's. Korea, Norway, Sweden, the seas and the vagrant lands (Canada, Alaska, Egypt, Algeria) are not among the fills. Wikipedia says \"a small number […]\" while India is filled whole.",
+   "rests_on": [
+    "redheads",
+    "breeds",
+    "siberia",
+    "siberia",
+    "lakes",
+    "south",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergellus albellus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "961",
+   "verdict": "false",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “comparatively scarce along the west coast of England and Wales”. The legend’s word rests on: the book names no season in these words; it has the bird in winter on the eastern side of England and Scotland and in the cold season in Ireland, and it names no other season for the British Islands. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2975a0163802225da246c777c42e017502efaf69b29dc50f96bda2c840b37872",
+   "note": "\"comparatively scarce along the west coast of England and Wales\" says the bird occurs there but names no season. The book gives winter only for \"the eastern side of England and Scotland\", so it does not say the bird spends the winter in Wales, which the legend's \"Winters\" claims.",
+   "rests_on": [
+    "south"
+   ]
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "bird": "Jynx torquilla",
+ "readings": [
+  {
+   "figure": "blanford1895-leaf92",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird’s head, seen from the side and facing right. The bill is straight and sharply pointed; the top of the head is dark, and the cheek and throat are marked with fine wavy bars.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraved bird's head and upper neck in profile, facing right, with a short straight bill tapering to a point, a crown that is mostly black, and curved wavy cross-bars over the cheek, throat and fore neck; each thing the line says can be seen. It says nothing that is not in the picture. It leaves out the round eye ringed by a row of small dots, the broad dark band running from behind the eye back and down the side of the neck, the small pale flecks on the dark crown, and that the figure ends at the neck in a ragged feathered edge with no body and no background.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  },
+  {
+   "figure": "blanford1895-leaf92",
+   "kind": "credit",
+   "text": "From Blanford, 1895, p. 79, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints the running head IYNX. and the page number 79, as the line gives it. The figure stands in the upper half of the page, under the first six lines of text and above its printed caption 'Fig. 21.—Head of I. torquilla', its lower edge reaching about the middle of the page, so 'in the upper part of the page' holds. I searched the four enlarged quarters and found no name, initials, monogram or title on the figure; the only small mark is the highlight inside the eye, which is not lettering. The author Blanford and the year 1895 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "611"
+  }
+ ]
+}

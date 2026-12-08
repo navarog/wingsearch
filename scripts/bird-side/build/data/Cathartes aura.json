@@ -1,0 +1,796 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cathartes aura",
+ "common": "Turkey Vulture",
+ "card": {
+  "id": 237,
+  "common": "Turkey Vulture",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 170,
+  "egg_limit": 1.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Turkey vultures can projectile vomit to defend themselves.",
+  "power": "When another player's [predator] succeeds, gain 1 [die] from the birdfeeder.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     14
+    ],
+    [
+     183,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "C. au'ra. (Vox barb., name of the bird. Figs. 478, 479.) Common Turkey Vulture. Turkey Buzzard.",
+     "text": "C. au'ra. (Vox barb., name of the bird. Figs. 478, 479.) Common Turkey Vulture. Turkey Buzzard.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. aura, “Common Turkey Vulture”, “Turkey Buzzard”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-2",
+   "leaf": 182,
+   "page": "702",
+   "lines": [
+    [
+     182,
+     50
+    ],
+    [
+     182,
+     50
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "CATHAR'TES.",
+     "text": "CATHAR'TES.",
+     "differences": []
+    },
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "kathartes, a purifier.",
+     "text": "kathartes, a purifier.",
+     "differences": []
+    },
+    {
+     "leaf": 182,
+     "page": "702",
+     "text_layer": "Turkey Buzzards.",
+     "text": "Turkey Buzzards.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Cathartes, “Turkey Buzzards”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n181/mode/1up",
+   "of": "of the genus Cathartes (the book’s “Turkey Buzzards”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     15
+    ],
+    [
+     183,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Adult $ 9=",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9=",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Head red, from livid crimson to pale carmine, with whitish specks usually; bill dead white; feet tiesh-colored; iris brown.",
+     "text": "Head red, from livid crimson to pale carmine, with whitish specks usually; bill dead white; feet flesh-colored; iris brown.",
+     "differences": [
+      {
+       "text_layer": "tiesh-colored",
+       "scan": "flesh-colored"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     15
+    ],
+    [
+     183,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Adult $ 9=",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9=",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Length 2;^ 2i feet; extent about 6 feet; wing 2 feet or less; tail a foot or less",
+     "text": "Length 2¼–2½ feet; extent about 6 feet; wing 2 feet or less; tail a foot or less",
+     "differences": [
+      {
+       "text_layer": "2;^ 2i feet",
+       "scan": "2¼–2½ feet"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extent",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     15
+    ],
+    [
+     183,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Adult $ 9=",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9=",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "extent about 6 feet",
+     "text": "extent about 6 feet",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "6",
+   "unit": "feet",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 30.48,
+    "decimals": 1,
+    "value": "182.9",
+    "how": "1 foot = 30.48 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     15
+    ],
+    [
+     183,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Adult $ 9=",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9=",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Weiglit 4-5 pounds.",
+     "text": "Weight 4–5 pounds.",
+     "differences": [
+      {
+       "text_layer": "Weiglit",
+       "scan": "Weight"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestlings",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     40
+    ],
+    [
+     183,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Nestlings covered with wliiti.sli down",
+     "text": "Nestlings covered with whitish down",
+     "differences": [
+      {
+       "text_layer": "wliiti.sli",
+       "scan": "whitish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     43
+    ],
+    [
+     183,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "V. S. and British provinces, S. througli Central and S. Am.; N. in Saskatchewan to about 55^; resi.ienl N. to about 40° on the Atlantic side, and a few degrees farther on I'acitic coast, beyond which migratory, being starved out in winter; casual in New England; breeds in most of ranjre.",
+     "text": "U. S. and British provinces, S. through Central and S. Am.; N. in Saskatchewan to about 55°; resident N. to about 40° on the Atlantic side, and a few degrees farther on Pacific coast, beyond which migratory, being starved out in winter; casual in New England; breeds in most of range.",
+     "differences": [
+      {
+       "text_layer": "V. S.",
+       "scan": "U. S."
+      },
+      {
+       "text_layer": "througli",
+       "scan": "through"
+      },
+      {
+       "text_layer": "55^",
+       "scan": "55°"
+      },
+      {
+       "text_layer": "resi.ienl",
+       "scan": "resident"
+      },
+      {
+       "text_layer": "I'acitic",
+       "scan": "Pacific"
+      },
+      {
+       "text_layer": "ranjre",
+       "scan": "range"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     47
+    ],
+    [
+     183,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Nests ordinarily on or near ground, in ludlow stumps or logs, generally in communities; but sometimes in hollows of dea.l tree-tops at a great height, or again on rocky ledges",
+     "text": "Nests ordinarily on or near ground, in hollow stumps or logs, generally in communities; but sometimes in hollows of dead tree-tops at a great height, or again on rocky ledges",
+     "differences": [
+      {
+       "text_layer": "ludlow",
+       "scan": "hollow"
+      },
+      {
+       "text_layer": "dea.l",
+       "scan": "dead"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 400 %, the last letter of “Heron” has the shape of a u in the print (an n set upside down, or worn); the passage now ends before that clause, at “on rocky ledges”; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "as a Hawk or Heron, is used",
+        "picture_has": "as a Hawk or Herou, is used",
+        "class": "letter"
+       }
+      ],
+      "note": "The last letter of Heron is printed open at the top and closed at the foot, like a u (Herou), unlike the other n's of the same line. It may be a turned or worn n; it cannot be read for certain as n. Everything else agrees.",
+      "words": "Nests ordinarily on or near ground, in hollow stumps or logs, generally in communities; but sometimes in hollows of dead tree-tops at a great height, or again on rocky ledges; in some instances the old nest of another bird, as a Hawk or Heron, is used.",
+      "then": "corrected: enlarged to 400 %, the last letter of “Heron” has the shape of a u in the print (an n set upside down, or worn); the passage now ends before that clause, at “on rocky ledges”; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "All the words given stand in the picture, on its second and third lines, and agree letter for letter and mark for mark. The print sets a space before each semicolon (communities ; and ledges ;), which is width of spaces only. The hyphen of tree-tops stands inside a line, so it belongs to the word. The print goes on after ledges with a semicolon and more words, which are not compared.",
+       "words": "Nests ordinarily on or near ground, in hollow stumps or logs, generally in communities; but sometimes in hollows of dead tree-tops at a great height, or again on rocky ledges"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     49
+    ],
+    [
+     184,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "Kggs comnionly 2.",
+     "text": "Eggs commonly 2,",
+     "differences": [
+      {
+       "text_layer": "Kggs comnionly 2.",
+       "scan": "Eggs commonly 2,"
+      }
+     ]
+    },
+    {
+     "leaf": 184,
+     "page": "704",
+     "text_layer": "sometimes 1, rarely 3, from 2.75 X 1-85 to 3.15 X 1-95, white or creamy, variously spotted and blotched with diU'ereut bruwus, aod with laveuder or purplish-drab shell-markiugs, only exceptionally immaculate; they are laid from the middle of February on our southern border, to June in the highest latitudes frequented by the bird.",
+     "text": "sometimes 1, rarely 3, from 2.75 × 1.85 to 3.15 × 1.95, white or creamy, variously spotted and blotched with different browns, and with lavender or purplish-drab shell-markings, only exceptionally immaculate; they are laid from the middle of February on our southern border, to June in the highest latitudes frequented by the bird.",
+     "differences": [
+      {
+       "text_layer": "2.75 X 1-85",
+       "scan": "2.75 × 1.85"
+      },
+      {
+       "text_layer": "3.15 X 1-95",
+       "scan": "3.15 × 1.95"
+      },
+      {
+       "text_layer": "diU'ereut bruwus, aod",
+       "scan": "different browns, and"
+      },
+      {
+       "text_layer": "laveuder",
+       "scan": "lavender"
+      },
+      {
+       "text_layer": "shell-markiugs",
+       "scan": "shell-markings"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 184,
+   "page": "704",
+   "lines": [
+    [
+     184,
+     34
+    ],
+    [
+     184,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "704",
+     "text_layer": "The young are fed with filtli, by regm-gitation, like s(iuabs and various altricial water-birds.",
+     "text": "The young are fed with filth, by regurgitation, like squabs and various altricial water-birds.",
+     "differences": [
+      {
+       "text_layer": "filtli",
+       "scan": "filth"
+      },
+      {
+       "text_layer": "regm-gitation",
+       "scan": "regurgitation"
+      },
+      {
+       "text_layer": "s(iuabs",
+       "scan": "squabs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "possum",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 184,
+   "page": "704",
+   "lines": [
+    [
+     184,
+     37
+    ],
+    [
+     184,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "704",
+     "text_layer": "This Vulture has a curious habit of \"playing possum,\" by simulating death when wounded and captured; the feint is admirably executed and often long protracted.",
+     "text": "This Vulture has a curious habit of “playing possum,” by simulating death when wounded and captured; the feint is admirably executed and often long protracted.",
+     "differences": [
+      {
+       "text_layer": "\"playing possum,\"",
+       "scan": "“playing possum,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sailing",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 183,
+   "page": "703",
+   "lines": [
+    [
+     183,
+     10
+    ],
+    [
+     183,
+     10
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "703",
+     "text_layer": "They are noted for their extraordinary powers of sailing flight.",
+     "text": "They are noted for their extraordinary powers of sailing flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n182/mode/1up"
+   ],
+   "of": "of the genus Cathartes (the book’s “Turkey Buzzards”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size",
+     "extent",
+     "weight",
+     "nestlings",
+     "range",
+     "nest",
+     "eggs",
+     "young",
+     "possum",
+     "sailing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "number2",
+   "leaf": 183,
+   "parts": [
+    "wing 2 feet"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number3",
+   "leaf": 183,
+   "parts": [
+    "tarsus 2.25 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "size",
+  "extent",
+  "weight",
+  "nestlings",
+  "range",
+  "nest",
+  "eggs",
+  "young",
+  "possum",
+  "sailing"
+ ]
+}

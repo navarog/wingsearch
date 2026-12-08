@@ -1,0 +1,25 @@
+{
+ "bird": "Curruca undata",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf179",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a spiny twig, seen from the side with its head to the left. It has a short thin bill and a long narrow tail held out behind it, and fine grasses are sketched in the background.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving on yellowed paper of a small bird in side view, head to the left, standing on a gnarled woody stem from which spiny sprays spread to both sides; the bill is short, thin and pointed, the tail long and narrow and held out behind to the right, and fine grasses are sketched lightly around and behind it. Everything the description says can be seen and it adds nothing that is not there. It leaves out the raised, slightly ruffled feathers on the crown, the pale ring round the dark eye, the finely speckled face and throat, the darker upper parts against the paler under parts, and the twisted knotted stem and low bushy growth at the foot of the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf179",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 55, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head SYLVIINAE (printed with the ligature) and the printed page number 55, and the figure stands in the upper part of the page, directly under the running head and above the heading THE DARTFORD WARBLER, so page number and place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only doubtful spot is in the lower left quarter, where short level and upright strokes in the grass at the edge of the vignette meet in shapes a little like F, P or T, but they run on with the same hatching along that edge and cannot be read as a name or initials. The author Saunders and the year 1899 cannot be seen on any of these pictures (the page shows only the running head, the number, the bird's English name and Sylvia undata (Boddaert)), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

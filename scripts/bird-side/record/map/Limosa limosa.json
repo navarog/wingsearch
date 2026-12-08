@@ -20,7 +20,7 @@
    "fact": "map2"
   },
   {
-   "area": "DNK",
+   "area": "su-DNK",
    "kind": "breeds",
    "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
    "fact": "map2"
@@ -36,6 +36,22 @@
    "kind": "breeds",
    "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
    "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia",
+   "fact": "map4",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia",
+   "fact": "map4",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map4w"
   },
   {
    "area": "su-ESC",
@@ -105,7 +121,7 @@
   },
   {
    "words": "as far north as lat. 64°–65° in Scandinavia and Russia",
-   "why": "a limit (“as far north as”): the book says how far north it breeds in these lands; and no area of the map’s set is called Scandinavia",
+   "why": "a limit (“as far north as”): the book says how far north it breeds in these lands. For its Scandinavia the main part of Norway and Sweden are filled all the same, each whole; Russia is filled for a sentence of Wikipedia’s",
    "fact": "nd3"
   },
   {

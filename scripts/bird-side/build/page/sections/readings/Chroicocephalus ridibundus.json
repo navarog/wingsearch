@@ -1114,6 +1114,62 @@
     "wp:Behaviour/p1/s2",
     "food"
    ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Each land is filled whole, Norway as its main part, though the book speaks of the south of Norway and Sweden, of Northern India and of the temperate portions of Siberia. Siberia is drawn as Russia in Asia, Asia Minor as Turkey. The Færoes, where the book knows one nesting place, are not filled; “About this map” lists more that the book names and the map leaves out, the “rest of Europe” among it.",
+   "key_sha256": "799a8aba2d8b8c0fabc650ab4214beaeeae698050627ba7c9760ad22c2e6d7f4",
+   "note": "The map list and legend match the line. Norway (main part), Russia (in Asia) for “temperate portions of Siberia”, Turkey for “Asia Minor” and India for “Northern India” are filled, the Færoes are not, and “rest of Europe” stands under “Named in the book, not drawn”. The grounds do not show that this list is titled “About this map”, but they do show the list.",
+   "rests_on": [
+    "nests",
+    "europe",
+    "winter",
+    "siberia"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for England, Wales and Iceland, which sentences of Wikipedia’s add. The book’s “rest of Europe” is not drawn, so the map shows less of Europe than the first line below, by which the bird breeds over much of it. Greenland, Newfoundland, northern Africa and the north-east of North America, named in the lines below, are not drawn either.",
+   "key_sha256": "76e8e6e1af7a0fd103c9979ae40d595ed3cbf1145b916c845734e5441d81aa51",
+   "note": "England, Wales and Iceland rest on Wikipedia’s “Great Britain” (named as within the breeding range) and “from Iceland and Ireland”; all other fills rest on the 1899 book. “rest of Europe”, Greenland, Newfoundland, northern Africa and northeast North America stand in the lines but not among the map’s filled areas.",
+   "rests_on": [
+    "scotland",
+    "ireland",
+    "nests",
+    "europe",
+    "winter",
+    "siberia",
+    "siberia",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s1",
+    "europe",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chroicocephalus ridibundus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “sparingly in the south of Norway and Sweden, but in Russia it extends to Archangel”. The legend’s word rests on: “The Black-headed Gull nests”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dd6c1494504cf30e08ae6a675c6bd608b782306e8e6b0a1f383e8b45f8b7b760",
+   "note": "“The Black-headed Gull nests … sparingly in the south of Norway” names Norway as a nesting place, which carries “Breeds”. The book means only the south, which the rule allows, and “sparingly” is a hedge of number, not a mark of a straggler.",
+   "rests_on": [
+    "nests"
+   ]
   }
  ]
 }

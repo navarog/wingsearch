@@ -1,0 +1,826 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Certhia americana",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small songbird looks for food on the trunks and branches of trees. Its usual way is to start at the foot of a trunk, zig-zag upward, and then fly down to the foot of another tree.",
+   "key_sha256": "470b9b21b413fcba5e60b555c445d07e8941313f3e8252e1d5835c81cac0d065",
+   "note": "The grounds say \"forage on tree […]\". \"Usual way\" keeps the hedge \"typically\", and \"small songbird\" stands in the first sentence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Slowly it creeps, its body flattened to the bark, probing for insects with its beak.",
+   "key_sha256": "eb3f9d6cdf125c1d16b2d16231d1b3b6fc728256dc6e0ce30566cbc5ddde74f0",
+   "note": "The line matches \"They creep slowly […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, on the form it calls americana, says it is generally seen winding spirally up the trunks and larger branches of trees.",
+   "key_sha256": "3e7d1de87d1f2a27ee505d4a5845f9480ac4a3348faddeebd6b16a8937d2538a",
+   "note": "Coues 1903, p. 280, says of americana: \"generally seen winding spirally up the trunks and larger branches of trees\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "habitat1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, stiff tail props it up as it creeps upward.",
+   "key_sha256": "749ea129a8f8d48d3dae764102ce84ad26f770fb46ff315f663cab09e281587d",
+   "note": "The line matches \"a long stiff […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the typical creepers, this bird’s group, that they use the tail as woodpeckers do and never hang head downward like nuthatches.",
+   "key_sha256": "ae76e2c07834f8dbc053d793af4cbf83f915997771ee243dbc5d25faf8a2dc85",
+   "note": "Coues 1903, p. 279, says of the subfamily Certhiinæ, \"Typical Creepers\": \"they use the tail as Woodpeckers do, and never hang head downward like Nuthatches\". The line rightly says this of the group, not of the bird alone.",
+   "rests_on": [
+    "bark",
+    "H:sub"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are brown above with light spots, like a bit of tree bark, and white underneath.",
+   "key_sha256": "fe6b73a1c0d27b6ed5bf23d38d374cfc16f5d4d6c0cad46d8a2452073c25e4eb",
+   "note": "The line matches \"Adults are brown […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is long and thin and curves slightly downward. A male’s bill is slightly larger than a female’s.",
+   "key_sha256": "4efb4b933364b884635ad32c75dea21f5dd1062260118f5ae58650ead77dfaf5",
+   "note": "The grounds say \"long thin bill […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "cmp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is larger than a golden-crowned kinglet and smaller than a white-breasted nuthatch.",
+   "key_sha256": "388f5503f1fdcbc6757462b743dbfbd85cdb58e21591f5b22fba52aae5280e27",
+   "note": "The line matches \"smaller than white […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book measures the form it calls americana: a length, given for the male, and an extent. It names no unit beside them.",
+   "key_sha256": "954567e574bc8cb5a214e673641e388821a47c9f33b388821ae1082bc9adbbb1",
+   "note": "Coues 1903, p. 280, gives \"Length of ♂ 5.25–5.75; extent 7.50–8.00\" for americana. The length is given for the male, and no unit is printed.",
+   "rests_on": [
+    "size2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers mature, damp forests of conifers, or forests where conifers are mixed with leaf-shedding trees.",
+   "key_sha256": "36afe4b880e8f585c5b2dcc5e6543c775438eb3776e7ce2f40039d272cb055cb",
+   "note": "The line matches \"prefer mature, moist […]\"; \"damp\" and \"leaf-shedding\" are plainer words for \"moist\" and \"deciduous\".",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally nests in hardwood trees but prefers conifers for finding food. The rainforest on the outer coast it generally avoids.",
+   "key_sha256": "bc91c909092310bb1b92608444290e476da0bc506de334b74cfbff1d18a283ee",
+   "note": "The line matches \"generally nest in […]\" and \"generally avoid the […]\", and keeps both instances of \"generally\".",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p3/s3",
+    "wp:Distribution,_habitat_and_range/p3/s4"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding birds generally need trees with thick trunks: the deeper furrows of their bark hold large numbers of invertebrates that live in bark, such as spiders.",
+   "key_sha256": "afd9372562e720043c66d1a09312c9733e6bb4d7a9bc813b63cea5c3fb0c15f0",
+   "note": "\"Thick trunks\" is a plain rendering of \"trees of a […]\". The bark furrows holding \"large amounts of […]\" and the hedge \"generally\" are kept.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p4/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They also need snags to be renewed all the time. Where they breed in New Brunswick, they prefer balsam fir.",
+   "key_sha256": "890280a6c6d0614d39a353ebf62dbf2d9bc22d2664ec4de0e9dfd2bd2ccacbeb",
+   "note": "This matches \"require continual renewal […]\".",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p4/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Brunswick it has been shown to react badly even to moderate forestry. Conservation work there has aimed to keep unmanaged patches of mature forest, dense with trees and snags.",
+   "key_sha256": "67cd23a33a5e990f85375b79cc2f0ee5de1f555be96744c08d2053c6c056c1ed",
+   "note": "This matches \"respond negatively to […]\" and \"maintaining unmanaged patches […]\". \"There\" refers to the province, New Brunswick.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s1",
+    "wp:Conservation_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small arthropods from the bark are its main food. In winter it will sometimes eat seeds too.",
+   "key_sha256": "f4566a5d2f8da1768ed1570cc34e265a01fd96eccd22eca39811f840abfd529a",
+   "note": "This matches \"mainly eat small […]\", and both \"mainly\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rarely feeds on the ground.",
+   "key_sha256": "5a1a01d18e452c3b1d06a00420a44fb991ad8c5cab20eaeddd1b4a3a5c1763c2",
+   "note": "This matches \"They will rarely […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "foodb1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the typical creepers, this bird’s group, make a living by picking bugs out of cracks in bark.",
+   "key_sha256": "9c35d1f886fe335ba7ea5d494103a4f12cd90387a4ad172359a887e89d98b703",
+   "note": "The source is Coues, Key to North American Birds, 1903, which is a book of that year. The line rightly ascribes \"make a living by picking bugs out of cracks in bark\" to the subfamily of \"Typical Creepers\" (Certhiinæ), not to this bird alone.",
+   "rests_on": [
+    "bark",
+    "H:sub"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–7 eggs",
+   "key_sha256": "8e838bb968b51fa71566086145a8ba9e3bbe22561cd5b915600ac1b615298371",
+   "note": "\"It will lay […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: about 2 weeks",
+   "key_sha256": "4262d2f67a84700669924a0619e6dc5ca725088ad42b4fe670407d64711ec7cc",
+   "note": "\"Incubation lasts approximately […]\" matches, and \"about\" keeps the hedge \"approximately\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes the nest, a partial cup. She sets it under a bit of bark that has come partly loose from the tree, or else in a tree’s cavity.",
+   "key_sha256": "de8f6ded6284a8ef03926059437ac878a0308694151bd0067e90ce11eee8bd9e",
+   "note": "This matches \"The female will […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, on the form it calls americana: the eggs are white, speckled with reddish-brown, most of all about the large end.",
+   "key_sha256": "e04f1d4b11b2bd205647b56777bc969a9744e22eab79fb9f504c26794eb81572",
+   "note": "The 1903 Coues book says of americana: \"white speckled with reddish-brown, especially about the large end\". The line keeps this, with \"most of all\" for \"especially\".",
+   "rests_on": [
+    "nest1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding typically starts in April. Both parents help to feed the chicks; they take turns at feeding the nestlings and at carrying sacs of droppings out of the nest.",
+   "key_sha256": "0168f866f9e484474ff2a71288b94e14b1204328c1d53f971c66787e11bc80e6",
+   "note": "The grounds say \"typically begins in April\", \"Both of the […]\" and \"take turns feeding […]\". The line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are single notes: very high, short, piercing and often insistent. They are written “see” or “swee”.",
+   "key_sha256": "990db1cd77d1d6dfd136682bc084f39ca900358ffbb429a6a9f739055e7d294a",
+   "note": "The grounds say \"single very high […]\". The line keeps the \"often\" on \"insistent\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "song2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The notes of the song are like the notes of the calls.",
+   "key_sha256": "ebd62bce73c79eb7060adc6eafa3c37dba99584dd1a83314660998fcb8942146",
+   "note": "The grounds say \"with notes similar […]\". The line says only that the notes are like the calls and does not drop the \"often\" of the cadence, because it does not state the cadence.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "songb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the typical creepers, this bird’s group, are not noted for musical ability.",
+   "key_sha256": "beaa019d28d8d3e6db654638cb01162714878553986d552985be72cd07a4cf06",
+   "note": "The 1903 Coues book says the subfamily Certhiinæ, its \"Typical Creepers\", are \"not noted for musical ability\". The line says this of the group, not of the bird alone.",
+   "rests_on": [
+    "lay",
+    "H:sub"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "detect1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Surveys detect this bird at a low rate compared with other species. Three things add to that: it avoids edges, its plumage hides it, and its voice is high-pitched.",
+   "key_sha256": "fa5b9bc248a70ddcbeeb3451436910630bf30d0f6704bf95602bb8c16e789615",
+   "note": "The grounds say \"avoidance of edges […]\". The line keeps \"add to\" for \"contribute\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and Alaska are each filled whole, though the sentence means mature forests in them. The United States’ main part is filled whole as “Lives”: by the sentence the bird breeds in the country’s north-east and west, and is in its south without breeding.",
+   "key_sha256": "c87f2f112b486f63ae8b38d63c476e2a51c48e2c88c5ceffc2bca49a435375fc",
+   "note": "The sentence says the bird breeds in mature forests \"in Canada, Alaska […] is \"non-breeding in […]\". Breeds for Canada and Alaska and Lives for the whole United States fit this, and the line says so plainly.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America some brown creepers migrate and others stay all year round. Through much of the range they are permanent residents; many birds of the north migrate into the United States’ southern half.",
+   "key_sha256": "0bdd68906acd831ec11c7693ada03f4f07480791ac6706ce71f5057a466883f0",
+   "note": "The grounds say \"both migratory and […]\" and \"many northern birds […]\". The line keeps \"much\" and \"many\".",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s1",
+    "wp:Distribution,_habitat_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2008 breeding brown creepers were detected for the first time in the Northwest Territories, in the Liard Valley. This may come from the range spreading northward.",
+   "key_sha256": "a8d4afc62841d7346903fee52395022306d95ad76782a404d862c21973d1e1ca",
+   "note": "The grounds say \"first breeding brown […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s6"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts the form it calls americana in the woodland of eastern North America: breeding chiefly from the northerly or mountainous parts of the United States northward, and wintering chiefly farther south.",
+   "key_sha256": "3e40f4f2b045710ad585ff93610e00947c59140d8f97ddcace18c4caff2c1f31",
+   "note": "The 1903 Coues book says of americana: \"Eastern N. Am., in woodland ... breeds chiefly from northerly or mountainous parts of the U. S. northward, and winters chiefly further S.\". The line keeps both uses of \"chiefly\".",
+   "rests_on": [
+    "habitat1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stray birds, called vagrants, have reached Bermuda. Others have reached mountains of Central America: in Honduras, in Guatemala and in El Salvador’s northern mountain chain.",
+   "key_sha256": "6026ddeec7c3c1ae64814a144bfe80246e7d7edf519baf4bf1f9991b06c25c34",
+   "note": "The grounds say \"occurred as vagrants […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "grow",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yearly growth in numbers since 1966, north-east and north-west of its range: 1.5%",
+   "key_sha256": "40fe19bbdd58172678c8b8820fb6d2bb82b07a481af29609718de43e2ca385d3",
+   "note": "The grounds say \"Since 1966 … a yearly 1.5 […]\"; the figure, start year and regions match.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s5"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of North America its numbers have fallen. In Washington it seems to do well: that state’s survey of breeding birds shows a small rise since 1966, though the rise is not statistically significant.",
+   "key_sha256": "c6df249e87dfe346f121a19c069c7635e66493435920b4635f58dd653937099d",
+   "note": "The grounds say \"declined in much […] … since 1966\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called the form it names americana abundant.",
+   "key_sha256": "15207a2871bbd1aa8b4b1e2bc565661f2ecba3594422b105662d87d34068894f",
+   "note": "Coues 1903, p. 280, of \"C. familiaris americana\", says \"abundant\"; the book, year and form match.",
+   "rests_on": [
+    "habitat1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Wyoming it has been found to prefer large, intact, mature stands of spruce, fir or lodgepole pine. Logging, climate change, or Ponderosa pine taking the place of those trees could therefore harm it.",
+   "key_sha256": "52aa06fd239289132f4887ab7e75c8b4e28fd92b9a5b6980e2a1c8c5b2815fed",
+   "note": "The grounds say \"preferring habitat within […]\" and \"potentially vulnerable to […] … by Ponderosa pine\"; the line's \"could\" keeps the hedge.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Records from Chalatenango Department in El Salvador show brown creepers breeding in January and February: the dry season.",
+   "key_sha256": "1309fc9716391b5ebe9b6f2e2989ddd68b91d436b58392de310834d7d1868508",
+   "note": "The grounds say \"recorded breeding in […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p5/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For birds that eat insects this is unusual; in that region only the golden-fronted woodpecker shares the habit.",
+   "key_sha256": "d63b623adb09b6c9fe4a7b628e8be63381c10032bf5421d07c54961960ea33cb",
+   "note": "The grounds say \"a behaviour unusual […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p5/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Creepers of the San Bernardino Mountains sing as many as 9 to 13 syllables in a song. Elsewhere in California a song has 4 to 9, in the same two seconds.",
+   "key_sha256": "d4c569ea486dda0c8c1e54155a4f22a04e85145f6dd14c7505d05b6b609e41a6",
+   "note": "The grounds say \"four to nine […]\"; the figures and the hedge match.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A brown creeper might conceivably stray to western Europe. Probably nobody would even suspect it there, except on a western island without trees: Europe’s two treecreepers are among that continent’s hardest species to tell apart.",
+   "key_sha256": "86cbfc91a05df47bd5c4c4952c9688c0ef1ffd5d552c073d922c1b84833a8403",
+   "note": "The grounds say \"a conceivable vagrant […]\" and \"would probably not […] that the two European […]\"; the hedges are kept, and leaving out the difficulty of verifying a record is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p2/s1",
+    "wp:Distribution,_habitat_and_range/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Treecreepers are its family, the Certhiidae, and it is the only one of them in North America. It is also called the American treecreeper.",
+   "key_sha256": "111c56c5009b70ecfd18c3814d253671310af58f6a2112ee82e8c41a6c6cc1e6",
+   "note": "The grounds say \"also known as […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it was at times counted as a subspecies of the common treecreeper. The short-toed treecreeper seems to be its closest relative, however; in its features it stands between the two.",
+   "key_sha256": "3429211bfe58157ef3ba3fa6865804c725f850614eb0b92c8a71b91ee45f575f",
+   "note": "The grounds say \"has sometimes in […]\" and \"intermediate in its characteristics\". The line keeps \"sometimes\" and \"seems\".",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account C. familiaris americana, then “Brown Creeper”: it treats the bird as a form, americana. It explains familiaris from Latin: familia, family; domestic, home-like.",
+   "key_sha256": "15557fb3e3e99bca1d2636f18b33bc5b0ff01482d7a650ae28503f7d072ea646",
+   "note": "Coues 1903 heads the account \"C. familia'ris americana … Brown Creeper\" and glosses \"Lat. familiaris, from familia, family; domestic, home-like\". The ground marks it \"of the form americana\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen subspecies of the brown creeper are recognised.",
+   "key_sha256": "247c1fed76bd5022cd73c033b5919b649ac72fc9540d807cb4c8d4f16a2f70a6",
+   "note": "The grounds say \"Thirteen subspecies are recognised\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Washington the Cascade mountains divide it into two subspecies, as they do many of that state’s birds.",
+   "key_sha256": "43f005f74a928ae5a561e345fa0e77682167c2d43401cb4261147fe20af3198b",
+   "note": "The grounds say \"As with many […].\"",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Brown creeper”, the revision of 10 September 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q490294, as it stood on 13 November 2026: no mass. Coues, 1903, vol. 1, pp. 279–280: none.",
+   "key_sha256": "b7626caaa8fd697a2c62916fdd4e9235c5d608b385234ec393c4f3a968315bd6",
+   "note": "The weight stands only in the list under Description (\"Weight: 0.2–0.3 oz (5.7–8.5 g)\"), and no sentence gives it. Wikidata has no P2067, and no Coues passage gives a weight."
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: its wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Brown creeper”, the revision of 10 September 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q490294, as it stood on 13 November 2026: no wingspan. Coues, 1903, vol. 1, p. 280: an “extent” without a unit, shown under Size and look in the book’s own words.",
+   "key_sha256": "4afbcc5c341e03f9062a30c4e15bee9e74730fbd94370480d3bb9072be5e2a85",
+   "note": "The wingspan stands only in the list under Description (\"Wingspan: 6.7–7.9 in (17–20 cm)\"), and no sentence gives it. Wikidata has no P2050, and Coues gives \"extent 7.50–8.00\" without a unit."
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "15a1c465043c027e58d88c68e8a77f62c591e09744e92cb13d0a39a9aa7e4efa",
+   "note": "The beetle picture is judged a stand-in for \"insects\". Both \"insects\" and \"seeds\" stand in Wikipedia's sentences.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, each land whole. It does not show where the bird stays all year, nor where the northern birds of the first line below migrate to. Bermuda and Central America, reached by stray birds (the last line below), are left unfilled.",
+   "key_sha256": "72510e8fbed176bf61634d765a962993aefa1c8189b3e86076948c692b6e5022",
+   "note": "The map fills Canada and Alaska under Breeds and the United States under Lives from the breeding-habitat sentence. It does not mark the permanent residence or the southern-half migration as such. Bermuda and Central America, named only as places vagrants reached, are not filled.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s2",
+    "wp:Distribution,_habitat_and_range/p1/s2",
+    "wp:Distribution,_habitat_and_range/p1/s2",
+    "wp:Distribution,_habitat_and_range/p1/s1",
+    "wp:Distribution,_habitat_and_range/p1/s3",
+    "wp:Distribution,_habitat_and_range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "88fbec29b6753c7e93312883ba715cf73a765abe02a6283a5fb4668697e2fa2e",
+   "note": "The sentence says \"Their breeding habitat is … in Canada\", with no hedge on Canada.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2e5dff703a9fb7284ec70e6012fc1aa98bf6948fdaa5c3dfb72965812c99a645",
+   "note": "The sentence says \"Their breeding habitat is … in Canada, Alaska\", with no hedge on Alaska.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "be6a97b4cf95b33bebac0f79faa704265870678b4568eda8e179060c04ebccd1",
+   "note": "The sentence says the bird breeds in the 'northeastern and […] is 'non-breeding in […]'. These are parts of the land, so under the rule they fill it whole, and 'Lives' claims no more than that.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ded7d8550636fe70f4ce1396786eb258d2bb40cea0572505a8244716755e5841",
+   "note": "'not considered a […]' is a state's listing, not a Red List status. It gives no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up the trunk",
+   "key_sha256": "13296967ac48d8467f0df15231ba1d49a5c465060dbc58e06485d165af18f9d6",
+   "note": "The grounds say the bird is 'typically zig-zagging […] 'creeps upwards'. Coues says it is 'generally seen winding spirally up the trunks', so 'Up the trunk' claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "habitat1",
+    "H:s",
+    "wp:Description/p1/s2",
+    "bark",
+    "H:sub"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c722bd95e43c577d65f8c3d04e894b69e630a3eddfa16f6af2ad5815f112107e",
+   "note": "What stands under the title is plumage ('brown on the […]'), the bill, a size comparison with the nuthatch and kinglet, and Coues's 'Length of ♂ 5.25–5.75; extent 7.50–8.00'. All of it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size2",
+    "H:s",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "6c339982ece8a2d23f4120c7f30403eef71722aaf19b05c14b24bc06e7de9ad0",
+   "note": "The quotation 'Eggs 5–9' is from Elliott Coues, Key to North American Birds, vol. 1, 1903, which is a book of 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', which matches the label and what follows it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song’s rhythm is often like",
+   "key_sha256": "8377e771994235097b3dd9825c040305ccacfd9ceb5c02ab5ff3ac4f20f773de",
+   "note": "The source says 'The song often […]'. 'Rhythm' is a plainer word for 'cadence', and the hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "181b7e0fc3d152fba92823e9125c99830adc93f3eac18f3b67f7f37707073e7e",
+   "note": "Under the title stand the calls, the song, and the low survey detection rate, which comes from 'avoidance of edges' and 'high-pitched vocalizations'. These are voice and behaviour.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s2",
+    "lay",
+    "H:sub",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs laid",
+   "key_sha256": "0a76163c4045fc1aa5de6654f17eba652dc258342134b9996d2d50d1d3c6f9cc",
+   "note": "The label \"Eggs laid\" over \"3–7 eggs\" matches \"It will lay […] claims no more than that clutch figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia americana",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The map is filled from one sentence of Wikipedia’s, each land whole. It does not show where the bird stays all year, nor where the northern birds of the first line below migrate to. Bermuda and Central America, reached by stray birds (the last line below), are left unfilled. Of El Salvador the article says both: stray birds in its northern mountain chain, and breeding on record in one of its departments (the first fun fact).",
+   "key_sha256": "d72aee606e1c5b6a4a30d2d8b72fd89f88c5eafcf64d3936aaa54f8e1228c6ad",
+   "note": "The map fills Canada and Alaska as Breeds and the main United States as Lives, from the one sentence 'Their breeding habitat […].' It marks no all-year area and no separate wintering area. The vagrant sentence ('vagrants to Bermuda […]') and the Chalatenango breeding sentence carry the El Salvador remark and the unfilled Bermuda and Central America.",
+   "rests_on": [
+    "wp:Distribution,_habitat_and_range/p1/s2",
+    "wp:Distribution,_habitat_and_range/p1/s2",
+    "wp:Distribution,_habitat_and_range/p1/s2",
+    "wp:Distribution,_habitat_and_range/p1/s1",
+    "wp:Distribution,_habitat_and_range/p1/s3",
+    "wp:Distribution,_habitat_and_range/p1/s4",
+    "wp:Distribution,_habitat_and_range/p5/s1"
+   ]
+  }
+ ]
+}

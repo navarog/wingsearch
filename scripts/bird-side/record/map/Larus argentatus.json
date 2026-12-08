@@ -1,0 +1,78 @@
+{
+ "bird": "Larus argentatus",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "colonies may be found on islets in lochs in some parts of Scotland",
+   "fact": "map1",
+   "why": "the book speaks of colonies there, in the lines where it tells where the bird breeds and nests",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "GBR",
+   "kind": "breeds",
+   "words": "on the coasts of the British Islands, breeding wherever precipitous rocks or isolated ‘stacks’ afford a suitable refuge",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "on the coasts of the British Islands, breeding wherever precipitous rocks or isolated ‘stacks’ afford a suitable refuge",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "It is abundant on the coasts of Scandinavia",
+   "fact": "map3"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "It is abundant on the coasts of Scandinavia",
+   "fact": "map3"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "Iceland, the United Kingdom, Ireland and France",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "Iceland, the United Kingdom, Ireland and France",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "and the Baltic",
+   "why": "the Baltic is a sea, and the book names no land on it",
+   "fact": "nd6"
+  },
+  {
+   "words": "some of the low Frisian Islands, especially on Sylt",
+   "why": "a group of islands and one island of the group; the book names no land they belong to, and no area of the map’s set has either name",
+   "fact": "nd5"
+  },
+  {
+   "words": "down the western sea-board of Europe, stretching out to the Azores",
+   "why": "a coast of a continent, told by a direction, and a limit (“stretching out to”): the book says how far the range reaches",
+   "fact": "nd2"
+  },
+  {
+   "words": "In America it has been found on the coasts and inland waters, from the Parry Islands (lat. 75° N.) down to about 40° (breeding), and in winter to 20° N.",
+   "why": "“America” is no one area of the map’s set; the Parry Islands and the degrees of latitude are limits (“from … down to”, “to”)",
+   "fact": "nd3"
+  },
+  {
+   "words": "as in some parts of North America",
+   "why": "a part of a continent, and the book does not say which part; it is named by the way, in a sentence on where the nest stands",
+   "fact": "nd4"
+  }
+ ]
+}

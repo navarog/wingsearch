@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Stress marks are printed as short straight ticks, given in the words as straight apostrophes. The English names are in capitals and small capitals (the c of 'Black-crowned' is a small capital, the B of 'Qua-Bird' a large one), compared as type style. The points after 'Gardenian Heron', 'Qua-Bird' and 'Squawk' stand a little above the line in the print; read as full stops.",
+   "words": "N. nycticor'ax næ'vius. (Lat. nycticorax: see under the genus; and nævius, having a nævus or birth-mark, i. e. spotted.) American Night Heron. Black-crowned Night Heron. Gardenian Heron. Qua-Bird. Squawk. Quawk."
+  },
+  "look-1": {
+   "same": true,
+   "note": "A faint slanting scratch, paler than the ink, stands after 'claws'; taken as a flaw of the paper, not a mark of the print.",
+   "words": "Adult ♂ ♀, breeding dress: Crown, scapulars, and interscapulars glossy greenish-black; other upper parts, wings, and tail pale bluish-gray with a lilac or lavender tinge, most decided on neck. Forehead, sides of head, and throat-line white, shading into lilaceous of neck; under parts whitish, tinged with lilac. Long occipital plumes white. Eyes red; lores greenish; bill black; legs yellow; claws brown."
+  },
+  "size1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Length 23.00–26.00",
+     "picture_has": "Length 23:00–26.00 (the point after 23 looks doubled, like a small colon, or a full stop with a speck over it)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "NOT CERTAIN, not a definite difference. All else agrees, and every other decimal point is a clear full stop on the line. Only the point in '23.00' cannot be read for certain: it shows as two small dots one over the other, or one dot with a speck above.",
+   "words": "Length 23.00–26.00; extent about 44.00; wing 12.00–13.00; tail 5.00; bill, tarsus, middle toe with claw, each 3.00 or a little more; tibiæ bare about 1.00.",
+   "then": "kept: enlarged to 250 %, the point after “23” is a full stop with a small speck of the scan above it; a decimal point, as in every other figure of the line"
+  },
+  "len-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Length 23.00–26.00",
+     "picture_has": "Length 23:00–26.00 (the point after 23 looks doubled, like a small colon, or a full stop with a speck over it)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "NOT CERTAIN, not a definite difference. Same line as size1-1: the point in '23.00' shows as two small dots one over the other, or one dot with a speck above; the point in '26.00' is a clear full stop.",
+   "words": "Length 23.00–26.00",
+   "then": "kept: enlarged to 250 %, the point after “23” is a full stop with a small speck of the scan above it; a decimal point, as in every other figure of the line"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 44.00"
+  },
+  "young-1": {
+   "same": true,
+   "note": "'Grayish-' stands at a line end with 'brown' on the next line, so the print cannot show whether the hyphen belongs to the word; the words give 'Grayish-brown', like 'greenish-black' and 'chocolate-brown' within the lines.",
+   "words": "Young very different: Grayish-brown above, the feathers with paler edges, rusty here and there, conspicuously spotted with white; lower parts paler or dull whitish, streaky with darker; greenish-black of head replaced by chocolate-brown; quills chocolate-brown, white-tipped; no occipital plumes."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "U. S. and"
+  },
+  "range1-2": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "migratory; resident",
+     "picture_has": "migratory ; or migratory : resident (the lower part of the mark shows no clear tail)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "NOT CERTAIN, not a definite difference. All else agrees ('common ;' is a clear semicolon, 'South :' a clear colon). The mark after 'migratory' looks most like a semicolon whose tail is faint, but it could be a colon. A stray speck also stands before 'the South'.",
+   "words": "British Provinces, common; migratory; resident in the South: most of West Indies and South America.",
+   "then": "kept: enlarged to 250 %, the mark after “migratory” has a dot and a short tail under it; it is a semicolon"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Breeds in heronries, sometimes of vast extent, resorted to year after year."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The o of 'of' in 'marshes of West' is lightly printed and a little open, but reads as o. The cross between 2.00 and 1.50 is a multiplication sign.",
+   "words": "Nest large and frail; in trees, sometimes in bushes, or on ground, especially in marshes of West; eggs 3–6, often 4, very pale sea-green, averaging 2.00 × 1.50."
+  },
+  "name-1": {
+   "same": true,
+   "note": "'subspecies' is divided at a line end ('sub-' / 'species'). The quotation marks about 'nævius' are curly in the print, as in the words.",
+   "words": "Our Night Heron is only a subspecies of European N. nycticorax, whence the trinomial name; “nævius” is only applicable to young in spotted stage."
+  }
+ }
+}

@@ -447,7 +447,7 @@
      },
      {
       "area": [
-       "ITA",
+       "su-ITX",
        "su-RUE"
       ],
       "kind": "breeds",
@@ -500,7 +500,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Europe, Italy and Russia in Europe are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. The book’s Asia is not drawn as “Breeds”: Asia is filled as “Lives” for Wikipedia’s word. “About this map” says why, and lists the other places the book names that are not drawn.",
+    "say": "Europe, the main part of Italy and Russia in Europe are each filled whole, though the book says less: the greater part of Europe, parts of Italy, the south of Russia. The book’s Asia is not drawn as “Breeds”: Asia is filled as “Lives” for Wikipedia’s word. “About this map” says why, and lists the other places the book names that are not drawn.",
     "on": [
      "habitat1",
      "range2"
@@ -928,7 +928,7 @@
   "Africa: the 1899 book knows the bird in Africa, down to the Cape, only as a winter visitor or a wanderer; the article calls it native in most of Africa and has it present south of the Sahara. The page follows the article in its lines and fills Africa on the map for the article’s words (clause “part”: the words are “most of”, and the whole continent is filled, the Sahara too). The line under the map says so.",
   "The map, Europe: the book’s words for the greater part of Europe fill the continent, which in the map’s set holds Iceland. A first draft left Iceland plain (“not here”) for the article’s sentence that calls the bird a vagrant there, as the European Robin’s page does; this page’s second reader doubted that a vagrant is a bird that is missing, so the place was dropped. Iceland stays filled, and the line under the map says that the bird is only a vagrant there. The far north of Europe, where neither source has the bird, stays filled too: whole areas are filled.",
   "The map, Asia: the book says the bird breeds throughout Asia, from about 60° N. down to Ceylon. A first draft filled the map’s Asia as “Breeds” for those words; the second reader refused it, because the map’s one area for Asia holds Cyprus and islands of the Indian Ocean, and the same sentence of the book has the bird only as a winter visitor or a wanderer in the Mediterranean basin and on those islands. Asia is now filled as “Lives” for the article’s opening sentence (clause “named”), and the book’s words stand among the places not drawn, with the reason.",
-  "The map, Italy and Russia: one stretch of the book’s words names both as lands where many breed in colonies. Russia is drawn as Russia in Europe, filled whole, though the book says Southern Russia and meant the Russia of 1899; the same is done on every page of this half that has a book’s south or north of Russia.",
+  "The map, Italy and Russia: one stretch of the book’s words names both as lands where many breed in colonies. Russia is drawn as Russia in Europe, filled whole, though the book says Southern Russia and meant the Russia of 1899; the same is done on every page of this half that has a book’s south or north of Russia. Second pass of 7 Dec 2026 (the three rulings of that day): Italy is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe). Sardinia and Sicily, which the set has apart, are no longer listed under “Breeds”; they show the “Lives” of Europe, which is filled whole.",
   "The map, not added from the article: its lists of lands at the southern edge of one subspecies’ range (ends of a range), the lands of the eastern subspecies (inside the filled Asia), Madagascar and Mauritania (each named for one subspecies; Africa is filled as a whole), and the lands of vagrants.",
   "Length: 60 statements and about 1,190 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 230 of them, the three rulers and the fixed lines of the status about 150 more. The cuts made for length are among the candidates.",
   "The line under the map: a first wording named the lines below it by their number; the second reader, who is given only the lines the note speaks of, could not count them, so the note now says “a line below” and “another line”."

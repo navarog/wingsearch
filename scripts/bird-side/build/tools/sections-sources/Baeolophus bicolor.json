@@ -1,0 +1,26 @@
+{
+ "bird": "Baeolophus bicolor",
+ "files": {
+  "sections/wikipedia/Tufted_titmouse.html": {
+   "url": "https://en.wikipedia.org/wiki/Tufted_titmouse",
+   "fetched": "2026-12-06T16:51:57Z",
+   "bytes": 212418,
+   "sha256": "a81079074ef66948dd53385f0120c45981bb96a248fe0d23419367aa796e097f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q738534.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q738534.json",
+   "fetched": "2026-12-05T02:47:50Z",
+   "bytes": 125607,
+   "sha256": "03a4ff13ba37ba16154cdedd505294314df041aba6f37e6a5aa35484e3b4578a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q738534.html": {
+   "url": "https://www.wikidata.org/wiki/Q738534",
+   "fetched": "2026-12-06T16:52:02Z",
+   "bytes": 467700,
+   "sha256": "8c9ebd36c9d588a224ac8eb2aa6680847aef95389b01cf6e7a9d277e7d7d3366",
+   "licence": "CC0 1.0"
+  }
+ }
+}

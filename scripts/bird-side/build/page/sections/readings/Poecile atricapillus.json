@@ -1,0 +1,938 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is named after its own most familiar call.",
+   "key_sha256": "fc93fe901243270a299a3722adf508d5294e7c5546a18c3f1dfc0f8148699307",
+   "note": "The grounds say 'The most familiar […].'",
+   "rests_on": [
+    "wp:Vocalization/p4/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it well-known by its familiar habits and peculiar notes.",
+   "key_sha256": "266917be28ecf97c76b1ea3905bf8edec4b4c6ac682b1f54feb85965e9bcbad4",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903, says 'well-known by its familiar habits and peculiar notes', so the kind of source and the year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "dees",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many dees the call has is a signal. A study showed that their number tells how great the danger from predators nearby is.",
+   "key_sha256": "7bd5f4f45e7136ef4389e6b7d868c1db9b196352ae9bf54648fdceca9565bb82",
+   "note": "The grounds say 'the number of […].' The line only rewords this.",
+   "rests_on": [
+    "wp:Vocalization/p5/s4"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "dees2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alarm calls set off by small, dangerous birds of prey tended to carry extra dees: typically four rather than two.",
+   "key_sha256": "6db518f7a5da7a81851e32991d4d7142c5da50fcfd9d6d0a9be47e65b44f06f4",
+   "note": "The grounds say alarm calls 'triggered […]'. Both hedges are kept, and leaving out the 5,000 calls is no fault.",
+   "rests_on": [
+    "wp:Vocalization/p5/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "owl",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pygmy owl is a prime danger to chickadees. One call that warned of such an owl held 23 dees.",
+   "key_sha256": "74f85120aecec57c78771f786d457f69b12a9e212980971531558dbe57c4a7d9",
+   "note": "The grounds say 'a warning call […]', and the line says the same.",
+   "rests_on": [
+    "wp:Vocalization/p5/s6"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 10–14 g",
+   "key_sha256": "bca5bc3a901aef409b5bd8efabc599312eb2928621e0575bfac6b0beedd4e23d",
+   "note": "The grounds say 'Both sexes weigh […]'. The number, unit and span match, and the figure is given for both sexes.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its cap and its bib are black and its cheeks white. The belly is white, the sides are buff, and the back, wings and tail are grey.",
+   "key_sha256": "3fce7ce0b91683d097de1e4bb7a85db1f4365fcb42d697d9ac6d54c6cb39135e",
+   "note": "The grounds give a 'black cap', a 'black bib', 'white cheeks', a 'white belly […]', all as the line has them.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In general male and female are alike, but the male’s bib is larger.",
+   "key_sha256": "42cf67a5670a50ae97580f146cd201400676cec9d31c371f005960b65f475421",
+   "note": "The grounds say 'Males and females […]', and the line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives where trees grow: in forests, of conifers and of leaf-shedding trees alike, in willow thickets, and in city parks and suburbs.",
+   "key_sha256": "c316b35ab25e735d51ed7bd60b584f9425c7f32c6b7104a82ca72de2229b2332",
+   "note": "The grounds say 'wooded areas, including […]'. 'Where trees grow' is a plain rendering of 'wooded areas'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "elev1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most common, typically, at heights below: 750 m",
+   "key_sha256": "55028c2f2a1d35dedaa29bcd010b68e16961e1545f313cd88d2aa5ee91b7d38d",
+   "note": "The grounds say 'typically most common […]'. The hedge 'typically' and the figure are kept, and leaving out the 3,200 m upper record is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "elev2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Known at heights: up to 3,200 m",
+   "key_sha256": "d2a5a9854149e226cc7d0e83fba8c01abde8a41818d49f0f9751456b0079843f",
+   "note": "\"have been known […]\" matches the figure, the unit and the \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer a large part of its food is insects, caterpillars above all. In winter seeds and berries count for more, but the eggs and pupae of insects are eaten too, when it can get them.",
+   "key_sha256": "dbfc61200f444af340e26783070980940db06d881a67c9b66910b0675d007017",
+   "note": "\"Insects (especially caterpillars […]\" and \"Seeds and berries […]\" are kept, with their hedges.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1",
+    "wp:Diet_and_foraging/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a feeder it readily takes sunflower seeds. Commonly it flies with a seed to a tree and hammers it open on a branch.",
+   "key_sha256": "74ca28019e3d0a97d21f116d7b1cdee2c1b52e517c108e79c7a6df9623ad25d5",
+   "note": "\"Sunflower seeds are […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s5",
+    "wp:Diet_and_foraging/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "cache1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It commonly stores food away, which is called caching: mostly seeds, sometimes insects as well. Each item is put by itself, in places such as a knothole, bark, dead leaves or a cluster of conifer needles.",
+   "key_sha256": "a0bff097a48ea2b09ff99ec7cfa1bd66adb846d4342a8c7e7f53f4d97ab84be8",
+   "note": "\"commonly cache food […]\" and \"stored singly in […]\" are kept, with \"such as\" preserved.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Diet_and_foraging/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "mem",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it can remember where a store is: up to 28 days",
+   "key_sha256": "24c4cb95e29257356609e99fde4339d7d289138a24a5fb0ea08e53c42a780267",
+   "note": "\"Memory for the […]\" matches the figure and the \"up to\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 6–8 eggs",
+   "key_sha256": "e86fb5e08d4fd0d33c5b820691ca3f2c7df315d30428459de0c68971ad091859",
+   "note": "\"there are usually […]\" matches the span and keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–14 days",
+   "key_sha256": "c2dde545c222858638b4f1043652da1c9a856bddaa4367137946c0f050b9ee79",
+   "note": "\"Incubation lasts 11 […]\" matches; \"sat on\" is a plain word for incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: 12 […]",
+   "key_sha256": "921592bfb665abf6e1c88e9811ea423add541427c2d592f7ed2e5e133f8bd416",
+   "note": "\"Young leave the […]\" means the same as staying in the nest 12 […].",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a hole in a tree, 1 to 7 metres above the ground. The pair either digs out the hole together, or takes a natural hollow, or uses an old woodpecker nest once more.",
+   "key_sha256": "397943c0a20b293a99ef0e6616156b4f6d9a21f70d8da880ae5826d577c4721a",
+   "note": "\"nests in tree […] above ground\" and \"excavates the hole […]\" match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: white, with fine dots of reddish brown that crowd together at the big end.",
+   "key_sha256": "842500e24cc0e0424bf3d262a932e5f3f62a8fac6297f58840472d083c9938ca",
+   "note": "\"Eggs are white […]\" matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "nest3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs, and the male feeds her while she does. Both parents feed the nestlings.",
+   "key_sha256": "e2492efefecf7b25420ddfec9661c809478649ece7db3e2970af521313b42f27",
+   "note": "The grounds say \"by the female […]\" and \"Nestlings are fed […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s10",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Searching for food, it hops along the branches of trees. Sometimes it hovers or hangs upside down, and it may make a short flight to catch an insect in the air.",
+   "key_sha256": "b32f20ad27da64f0b390981f1ea8120fa2cd8b662baaad72f3aceb6fa44e2984",
+   "note": "The line keeps \"sometimes hanging upside […]\" and \"may make short […]\" with their hedges.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chickadees often gather in flocks in winter. Birds of many other kinds often feed in these flocks too: titmice, nuthatches and warblers, for example.",
+   "key_sha256": "e338b379ae34adec2a920765fefe0ed418c05f17b7de9c05bacb598d586895ab",
+   "note": "\"chickadees often flock together\" in winter, and other species \"can often be […]\"; the hedge \"often\" is kept and the examples are the source's.",
+   "rests_on": [
+    "wp:Movement_and_roosting/p1/s1",
+    "wp:Movement_and_roosting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock has a strict order of rank. As a rule the older, more experienced birds stand above the younger ones, and males stand above females.",
+   "key_sha256": "dfc64e46711a32014bb34451d8583161e75ba3313f92ff9e12550d9fb8b6857a",
+   "note": "\"strict dominance hierarchies\" and \"In general, older […]\"; \"As a rule\" keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Dominance_hierarchy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "flight1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a typical flight: under 15 m",
+   "key_sha256": "85723abb975c0f160c8b7f7a0f52b1b3ddc15f69f673b726e0635a2ee2d92a46",
+   "note": "\"Flights are typically […]\": the figure, the unit and \"typical\" match.",
+   "rests_on": [
+    "wp:Movement_and_roosting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "flight2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its speed in such a flight: about 20 km/h",
+   "key_sha256": "b020c746c338b69e874b4e461bd165fc3393488e303a6d60d8dc0e726e9789b3",
+   "note": "\"with a speed […]\": \"about\" matches \"around\", and the speed is said of these flights.",
+   "rests_on": [
+    "wp:Movement_and_roosting/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Alaska, Yukon and the main part of the United States are each filled whole, though the sentences say western Alaska, southern Yukon and the northern United States.",
+   "key_sha256": "226cddabe476c0b217dade452fe814c4c5209cfc326e32cc224f9298236fbf61",
+   "note": "The legend maps \"western Alaska, through […]\" to Alaska and Yukon whole, and \"northern United States\" to United States (main part), as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. Its range runs from western Alaska through the south of Yukon and all the provinces of Canada, with British Columbia at the western end and Newfoundland at the eastern.",
+   "key_sha256": "1fed10f5dc48d94feeeb8b707a19c7fc84063b6b636b80d15fd52109023bb053",
+   "note": "\"non-migratory\" and \"from western Alaska […] ... Newfoundland in the east\"; leaving out the Maritimes is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States, in the south-west, the range reaches northern California; it crosses northern Nevada and also New Mexico, and goes on through the Midwest to New Jersey. Higher up in the Appalachian Mountains it can be found as well.",
+   "key_sha256": "440c73302bd833694548e9ac327c039a9efd5818d51cf1c62597d5daf836cfb0",
+   "note": "\"extending to northern […]\" and \"Appalachian Mountains at […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In British Columbia it is missing from Vancouver Island, Haida Gwaii and some other places; the chestnut-backed chickadee lives there instead.",
+   "key_sha256": "f6b90e371355c62eb422f46d3f7a0ba71e6b52858f3d994d53d673ff18536c85",
+   "note": "\"absent on Vancouver […]\"; \"some other places\" covers what the line leaves out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in eastern North America, from the Middle States northward, and calls it very abundant.",
+   "key_sha256": "f0d42e95e62deefcbdb0327b52830be9360d45c637e557fac1c97c1e3bac6ef4",
+   "note": "The grounds read \"Eastern N. Am., from the Middle States northward, very abundant\" and cite Coues, Key to North American Birds, 1903. The source is a book and the year matches.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are thought to be going up. Yearly counts of birds, the Christmas Bird Count among them, point to a rise.",
+   "key_sha256": "0ad77ab62d2b5d99cc41a9ef169e49cfa7d8eae43738707287f5f9ac266b05d4",
+   "note": "The grounds say \"thought to be […]\". The line keeps both the hedge and the example.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2025, an estimate puts all the mature birds of the species together at 43 million.",
+   "key_sha256": "15453a91d26b4ed3e270178b8880b264c179712df842731d5ca3b2c62767b941",
+   "note": "The grounds say \"estimated to be […]\". The line keeps the estimate hedge, the figure and the year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long most live: about 2.5 years",
+   "key_sha256": "c308eac77a88db953df2d6e97b0583e63f2c6f26e864524d35e29ee50b4dcf41",
+   "note": "The grounds say \"most live roughly […]\". \"About\" keeps the hedge of \"roughly\", and the figure is given for most birds, as in the source.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest life on record: 12 years",
+   "key_sha256": "4e1eacf22c3c177f0b9668f2d38202b02320eeb0f6a359c54dd34dae3bc2d0c6",
+   "note": "The grounds say \"Maximum recorded lifespan […]\", which matches \"longest life on record: 12 years\".",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some die because of people: they fly into windows, or swallow pesticide. Pets such as cats are a danger to them as well.",
+   "key_sha256": "2a6e68185048f8c74900e43dab48fe185972265d25eb0252a257ce0421258e70",
+   "note": "The grounds say \"human-related mortality […]\" and \"pets such as […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A part of its brain, the hippocampus, changes size through the year: it is largest in October and smallest in February.",
+   "key_sha256": "29235a10b2cb424a68fc77b12eb977e75a10b01cf6cdbaa7253b5b575a9d550d",
+   "note": "The grounds say \"varies throughout the […]\", which the line matches.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p3/s4"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed to grow so that the bird can remember where its stores of food are, and to shrink as the stores get used up.",
+   "key_sha256": "60a257a16e2ef12b8d4709ab1389509be8e80f1ed21a6c8f08a0cb123373321e",
+   "note": "The grounds say \"it is believed […]\". The line keeps \"believed\" and only leaves out the words on the unknown exact reason.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p3/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On cold winter nights it can let its body cool by up to 12 °C below the 42 °C or so that is normal for it. That saves energy.",
+   "key_sha256": "db7a483ee415fd15692931e3daa9e1c9660652decaecdec7da2c8f185f3f6854",
+   "note": "The grounds say \"by as much […]\". \"Up to\" and \"or so\" keep both hedges.",
+   "rests_on": [
+    "wp:Metabolism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not many birds can do such a thing.",
+   "key_sha256": "16c57ff7119a3a49c157a2ef38f1c87898875367399d7890dee137caae8ccd37",
+   "note": "The grounds say \"Such a capacity […]\", which \"Not many birds can do such a thing\" restates.",
+   "rests_on": [
+    "wp:Metabolism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When something unusual disturbs the entrance of her nest, a female sitting on eggs may let out an explosive hiss, like a snake’s.",
+   "key_sha256": "132eac2df52fc2b6d564a684fed9171779e5f89e4b7b3af49d04ce7006bedf56",
+   "note": "The ground says \"If an unusual […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is probably a way of putting off animals that rob nests.",
+   "key_sha256": "d9cacb890a62175a2815b4a90a1143c900aa93f9e70d1905b193126cfe656781",
+   "note": "The ground's \"a probable adaptation […]\" is rendered with \"probably\", so the hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Atricapillus, the second word of its scientific name, means “black-haired”. It is put together from two Latin words: ater for black, and capillus for the hair on the head.",
+   "key_sha256": "6ec1c6df353a2252ca2404c3422166fc8385428523caa6573d19c3780061ff58",
+   "note": "The ground says \"atricapillus is Latin […])\", and it is the specific epithet, the second word of the name.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Black-capped Titmouse and the Common Chickadee.",
+   "key_sha256": "7761f7569f5632b67ea243964e5aa9c92890bd7b282731da785cc826ad22cbb0",
+   "note": "Coues, Key to North American Birds, 1903, p. 270 lists \"Black-capped Titmouse. Common Chickadee.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Maine and Massachusetts have it as their state bird, and the Canadian province of New Brunswick has it as its provincial bird.",
+   "key_sha256": "77da8d6e7c94e21029b0b83ec799af4ec7a939b56a2ae0afc0a2a6f58179d109",
+   "note": "The ground says \"state bird of […].\"",
+   "rests_on": [
+    "wp:lead/p4/s2",
+    "wp:State_and_provincial_bird/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills rest on sentences of Wikipedia’s. The main part of the United States is filled whole; the second line below says how far the range reaches there. A 1903 book’s range, in the third line, is not drawn.",
+   "key_sha256": "673dcff31540fc6ca42fa7f71d623cba627a7c0b162e6faa512c93cbd7c1dc14",
+   "note": "The map's Lives list includes \"United States (main part)\" and no area from the book. The second line gives the US reach (northern California to New Jersey) and the third gives the 1903 book's range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alaska” and “Yukon” are filled and listed under “Lives”, for these words of Wikipedia’s: “western Alaska, through southern Yukon”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "81e697e422c371d1d2a55aa1b541a57c77cdc8e53e99e1ca77ed336a1148eaee",
+   "note": "\"They range from […]\" names parts of both lands as range, and under the stated rule a part fills the land whole. Only western Alaska and southern Yukon are meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “British Columbia”, “Alberta”, “Saskatchewan”, “Manitoba”, “Ontario”, “Québec”, “New Brunswick”, “Nova Scotia”, “Prince Edward Island” and “Newfoundland and Labrador” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Canadian provinces”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "00db9e0b1f25bdbf4378db30af284eca92baf0fa68c65cf2d17aaa3a96821c41",
+   "note": "\"throughout the Canadian […]\" covers all ten provinces without a hedge, Newfoundland and Labrador included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c29fa67f5fee4e51ec979c4fa9cbcd59466c96301d97f9cb04d710287735653d",
+   "note": "\"ranging from the […]\" names a part of the land as range, and by the rule a part fills the whole. Only the northern US is meant.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0c9b5cff64835b9d6fc7b064b4c3bfd162f6fcb761f465d54b8fbe865ca94537",
+   "note": "The sentence states only \"considered a species […] ... IUCN\", gives no year and no other Red List status.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "98838b4ddffc87ae1e610106ef4c8b7c575e6123ec759909cf99466f23a0e295",
+   "note": "The sentence gives only 'least concern' from the IUCN and no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song and its call, as Wikipedia writes them",
+   "key_sha256": "cb5942a9b95f24a7b2b5c109bea25da34a082c880ad2430b82669020575bb589",
+   "note": "The block shows 'its fee-bee […]', which are Wikipedia's own words for its song and its call.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Named for its call",
+   "key_sha256": "ef127efc60b324b153d1f3f4e692ccabae5de9a63adac8738233c72a0d58ec40",
+   "note": "'The most familiar […]' carries 'Named for its call'. The rest of the part concerns its calls and notes.",
+   "rests_on": [
+    "wp:Vocalization/p4/s1",
+    "wp:lead/p1/s5",
+    "voice1",
+    "wp:lead/p1/s5",
+    "wp:Vocalization/p5/s4",
+    "wp:Vocalization/p5/s5",
+    "wp:Vocalization/p5/s6"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "8d793365b0e4e907cff619d261d9c61571987c94b6b74104b275b0c3dbd9ec6a",
+   "note": "Coues gives 'Length 5.25' (inches), which is about 13.3 cm, so 'How long' matches what stands under it.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s figure.",
+   "key_sha256": "ddbd7cb3035feeeb537602dfbc339ee0ef79c6dec68fc6120609391dcf6c0781",
+   "note": "The figure comes from Coues, Key to North American Birds, 1903, p. 270, a book of 1903.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "3fa4f00cf34762e86cd98da52c0ba5507ba2581b8ae16a540daf21b18572cde4",
+   "note": "Coues's 'extent 8.00' is the spread of the wings, about 20.3 cm, so 'Wings spread' fits.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s figure.",
+   "key_sha256": "a0adc39da86aafa9001fcb127f9ae87f46cff7763f094d891b54cfd6f979eff1",
+   "note": "The figure 'extent 8.00' comes from Coues's 1903 Key, p. 270.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "f2092d36d5cf2c017824e2ca4424cef68deb26e34756786292085ef6ee0658c3",
+   "note": "'Its length' stands over Coues's 'Length 5.25', shown as 13.3 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c5046060ff8e90d5e6cbb29038ea6263420466be51eb37d2a63dcc74ecf3e254",
+   "note": "'Its wings, spread' stands over Coues's 'extent 8.00', shown as 20.3 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2ab406ec63fb0940b8008215483266c2b81e430f84b847c1a5595f55087bff35",
+   "note": "The part holds length, extent, weight ('Both sexes weigh […]') and plumage (black cap, bib, white cheeks, buff sides, larger male bib), which is size and look.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wp:Description/p1/s10",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\" and the page shows \"cavity\" under the words \"On the game card, the nest is:\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "c4c90e3a37ff3d368509492c159a5ed713cd26477d5a6bfe3fa6421be0c3353b",
+   "note": "The part holds the IUCN status \"least concern\", the rising numbers, the 43 million estimate, the lifespan figures (\"most live roughly […]\") and human-related causes of death, all of which fall under conservation or life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p4/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3",
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s3",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "d8e07825eef3e02dcf913ff4eea5694c077ecd6f990159f7a64f9aca17984412",
+   "note": "The line only reports the owner's ruling for the book's \"Eastern N. Am.\" and does not claim the book says Canada or the United States whole. The ruling covers more than \"Eastern N. Am., from the Middle States northward\", but it is stated as a ruling, not as a reading of the book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole, which is more land than the book means: it has the bird from the Middle States northward.",
+   "key_sha256": "7404c337434918ab05f5bb21b123c1b526df8a8f042247ba917bc39d99a568ac",
+   "note": "The book says \"Eastern N. Am., from the Middle States northward\", so filling all of Canada and the main part of the United States is more than it means. The line says exactly that.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The book names “from the Middle States northward”, and the map does not draw it: a stretch told by a direction (“from … northward”), and no area of the map’s set is named “the Middle States”.",
+   "key_sha256": "97282a22c327d56d8a1568ca7650b527072cb6813b7b139f2ec0e1bb94160946",
+   "note": "\"from the Middle States northward\" is a direction from a limit, and the map lists it as \"Named in the book, not drawn\". No area named Middle States appears among the filled areas.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled from a book of 1903, each whole; the second line below says how far the range reaches in the United States. Alaska, Yukon and ten provinces are filled for a sentence of Wikipedia’s, Alaska and Yukon each whole though the sentence says western Alaska and southern Yukon.",
+   "key_sha256": "d01c778cad1ba5553ecbae83f66b704044874024b16ce7925f117ed52ee534cc",
+   "note": "The map lists Canada and United States (main part) for the 1903 book, and Alaska, Yukon and ten provinces for the sentence \"from western Alaska […]\". The page's second line is the one on the United States range.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "326765c0958f536b4b4f11bc37e4b0627d9b9bcf39fc2ef09e5afed2505b4ce1",
+   "note": "Judged by the ruling (7 Dec 2026), which fills Canada whole for \"Eastern N. Am.\"; the book says the bird is \"very abundant\" there, which carries Lives. The book means only eastern Canada, which is no fault under the rule.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Poecile atricapillus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern N. Am.”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aa282ba086d6d9270a6cef30116e12d8c7cde7f8474241da7f1d5b8eff0409b2",
+   "note": "Judged by the ruling, which fills the main part of the United States whole for \"Eastern N. Am.\"; \"very abundant\" carries Lives. The book means only the east from the Middle States northward, a part of the area, which the ruling allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  }
+ ]
+}

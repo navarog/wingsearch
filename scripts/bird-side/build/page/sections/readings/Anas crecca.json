@@ -1,0 +1,1326 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anas crecca",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue-green colour called teal has its name from this duck.",
+   "key_sha256": "f30bb401a32e249744fca8b0ead8922e858238e666a26ab459eceab64730b4bb",
+   "note": "The ground says 'The bird gives […].' The line restates this.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a male in breeding plumage a wide patch of shimmering dark green curves back from just in front of the eye. The rest of his head, and his upper neck, are chestnut.",
+   "key_sha256": "7348e4a56082e29cdc0624fc88f282dc66602703ddeddbd8bce3217d545f50ac",
+   "note": "The ground says 'head and upper […]', of drakes in breeding plumage. 'Curves back' is a plain rendering of 'arcs to the […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the dabbling ducks alive today it counts as one of the smallest. An 1899 book calls it the smallest native duck of the British Islands.",
+   "key_sha256": "d40936c561c76ef4386e11a29cfd47c2031547cfd62eea9118abaf2625d92684",
+   "note": "The ground says 'one of the […]', which keeps the 'one of'. The 1899 Saunders manual says 'the smallest of our indigenous Ducks … throughout the British Islands', which matches the source's kind and year.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34–43 cm",
+   "key_sha256": "88528d7ebba6650e2925c3080da62e53265873189c79d5847cee9ce4e0ac1c15",
+   "note": "The ground says '34–43 cm […]', so the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 53–59 cm",
+   "key_sha256": "c76ed0322db787a5b578b9fff6d751a58ae0733fd941179b9aa501bc177847be",
+   "note": "The ground says 'yielding a wingspan […]', so this is the wingspan and not the wing length (17.5–20.4 cm).",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "wm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 360 g",
+   "key_sha256": "26d6ec2d30ae74b676d0ae77fa339dfe26f8ecdca925b738a3c3292f36f3b1d7",
+   "note": "The ground says 'an average weight […])'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "wf",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 340 g",
+   "key_sha256": "6ee7839443053e81bef2cb99d61c590303767e74d19042e26edfd0e25feccc2b",
+   "note": "The ground says '340 g (12 […])', as an average.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "wduck",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duckling, at hatching: 15 g",
+   "key_sha256": "2dbbe58b0eea5f1be9934442b52c87b118a61f58596ec7004893bb0d49698db4",
+   "note": "The ground says 'weighing just 15 […]'. 'At hatching' makes clear the 'they' are the young.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seen from far off, a male in his breeding feathers looks grey. His head is dark, his rear end yellowish, and a white stripe runs along his flanks.",
+   "key_sha256": "22fcd9d96e1fa69c7b429038b0bb9b70103f56f0d134ccdf4a629f04073aa13b",
+   "note": "The ground says 'From a distance […].' The line restates this faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is yellowish-brown, a little darker on her wings and back. At rest she looks much like a tiny female mallard.",
+   "key_sha256": "3cd5f3957cddb1b8926b6c83a23c04f3a5f2a76b65a0fe74b231244661e50b20",
+   "note": "The ground says 'The duck itself […]' and 'look much like […] … duck when at rest'. Here 'duck' means the female, so 'female mallard' is right.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "While it breeds, most of its food is small water animals without a backbone, such as worms, molluscs, crustaceans, and insects with their larvae.",
+   "key_sha256": "fa80b2556147d5253b540145cc58e7c3fc84536320b6d8bd9eb8450603843966",
+   "note": "The grounds say \"mainly aquatic invertebrates […]\", which carries \"most of its food\". The word \"small\" is added; the grounds do not say the animals are small.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds make up most of what it eats in winter: seeds of grasses and of water plants, sedges and grains among them.",
+   "key_sha256": "be4ff2e91d331bb95e5e9ed39715b5514f590f8c360f0cf9cc83616495899b4a",
+   "note": "\"largely granivorous diet […]\" carries the line, with \"largely\" rendered as \"most\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually feeds by dabbling, by tipping up or by grazing. It may put its head under water, and now and then it even dives for its food.",
+   "key_sha256": "a02d312d7376a7cdf6b1cf8d508f74702c71c75a6ae8174580a52bd3452d5641",
+   "note": "\"usually feeds by […]\": every hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 8–11 eggs",
+   "key_sha256": "6506f4bd89d9c54fdc05b828026f4a08d39402ae73f13712c21adc24ef750a97",
+   "note": "\"usually numbers 8–11\" matches the figure, the span and the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–23 days",
+   "key_sha256": "da5cd74533b07c99138795b5ff09d6208c239425e8645850e60cca6cc50290c8",
+   "note": "\"incubated for 21 […]\" matches.",
+   "rests_on": [
+    "wp:Behaviour/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "tend",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the mother tends her young: about 25–30 days",
+   "key_sha256": "7322d20d29f2800059c4da33af828483afbec19a3d90b372d141eae0c708f00d",
+   "note": "\"attended by the […]\" matches, with \"about\" kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s7"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, under cover and close to water: a deep hollow among thick plants, lined with down feathers and dry leaves.",
+   "key_sha256": "7959cb83bb0624c68ce5ca86022a77ca6e650d817648fe934bc09e6d5c0072c9",
+   "note": "\"nests on the […]\" and \"a deep hollow […]\" carry every part.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1",
+    "wp:Behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it in tufts of heather or under low bushes, at the edges of bogs and pools.",
+   "key_sha256": "77ea993d82d271392434825287c156eec800608e0612cd77c52d0d7a4a79c604",
+   "note": "The 1899 book (Saunders) says \"placed in tufts of heather or herbage, or under low bushes on the borders of morasses and pools\". \"Bogs\" is a plain word for morasses, and dropping \"herbage\" is only an omission.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "egg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch may hold as few as 5 eggs or as many as 16. An 1899 book calls them buffish- or creamy-white with a faint tinge of green, usually laid early in May.",
+   "key_sha256": "b2322ca3c7249d7ba77ab51d826c505fe9152e91d5622eb83d03949e6b89c16d",
+   "note": "\"may consist of […]\" carries the first sentence. The 1899 book says \"usually laid early in May, are buffish- or creamy-white with a faint tinge of green\", which matches with the hedge kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s6",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season teal are highly sociable and gather in large flocks.",
+   "key_sha256": "2d5504469c5bcf3f7e8f9f2bbd22fd7fa1d6901ff6d807b51ef851d28214a8fd",
+   "note": "\"highly gregarious outside […]\" carries the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying flock is fast and twisting, like a flock of waders. On the ground the teal is rather nimble for a duck.",
+   "key_sha256": "2d7cf25015e15f7fb7797df9c2a9e2947cc118cc981f13d21df3bb3ca828b17c",
+   "note": "The grounds say \"the fast, twisting […]\" and \"rather nimble on […]\". Leaving out the short legs is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "pairs",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female pair up while still in their winter quarters, and the two turn up together where they will breed, from about March on.",
+   "key_sha256": "f88cd2c46cd4a871dfa22234070c0f122370f9f2085163319445a359dac50a1f",
+   "note": "The grounds say \"The pairs form […]\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "England, Europe and Asia are each filled whole, though the book names only the south of England, the north of Europe, and Asia from 70° N. to Siam. For “the British Islands” the United Kingdom is filled; Ireland is drawn by the book’s own words about it.",
+   "key_sha256": "f2217a8f64cf048c00a0ea60fe9c9da91d180edb31b95d244eb9634aad23b9c9",
+   "note": "The legend fills England (Breeds) for \"throughout the south of England\", Europe for \"the north of Europe\", Asia for \"distributed over Asia, from 70° N. ... to Siam\", the United Kingdom (Winters) for \"the British Islands\", and Ireland (Breeds) for \"It breeds in every county of Ireland\". The line describes this rightly.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The teal breeds across the temperate lands of Europe and Siberia. Most spend the winter well to the south of where they breed.",
+   "key_sha256": "93a1463bef61f602a3851e8ac611067585c4dc8f300714c4dd9b9c8cf0213147",
+   "note": "The grounds say \"breeds in temperate […]\". \"Most\" keeps the hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Asia, Japan and Taiwan, and the lands around the Mediterranean, with the whole Iberian Peninsula, hold very many teal in winter.",
+   "key_sha256": "3d484ce2d4410b1cd0bbe171a5c32db6e6bda96869488f175e05c7a7ed45d2ad",
+   "note": "The grounds say \"high densities around […]\". Leaving out Mauretania is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At breeding time it is commonly found on freshwater wetlands that are sheltered and have some tall plants: taiga bogs, say, or little lakes and ponds with wide reedbeds.",
+   "key_sha256": "3217cb862efde3548ad2ff4b7df7ead2b9e01afd54b606bf361f8083c242b7af",
+   "note": "The line closely follows \"a common inhabitant […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter often finds it on brackish water, and even on sheltered lagoons and inlets at the seashore.",
+   "key_sha256": "2353b677b3cb724bb5593cda9ec6e38bc76fea4df17b6247c3beb6875eb894f1",
+   "note": "The grounds say \"often seen in […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its American counterpart is much the commoner bird; even so, this teal is still very plentiful.",
+   "key_sha256": "63133f4ce2df9260badbb2f031f24a7f771bc949dfadd165454482f29e08160d",
+   "note": "The grounds say \"much less common […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Teal are counted mostly in winter. Each year such counts record, around the Mediterranean and the Black Sea, some 750,000 birds, and in Japan more than 110,000.",
+   "key_sha256": "7ee74cb1ee3270882464fff9dcb015c01cf3cab3e4a1b4790a2b8ea94e83fbb4",
+   "note": "The grounds say \"mainly assessed by […]\". The figures and hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For now it appears to hold its own. In the 1990s its numbers went down slowly, by maybe 1–2% a year, presumably mainly because wetlands were drained and polluted.",
+   "key_sha256": "2592ba18c4894eda86f709346a8dcc27d048c68dbec0fbd37cf23147ec1214f2",
+   "note": "The grounds say \"appears to be […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer a teal moults: it sheds all its flight feathers at the same time, and cannot fly for as long as 4 weeks.",
+   "key_sha256": "1c6e61b7698b433cfe0c3a5397ebd7c186c53960998ee85962dd13b7b6b4d364",
+   "note": "\"The moult is […]\" and \"moulted simultaneously and […]\" carry the line. \"For as long as 4 weeks\" keeps the hedge \"up to\".",
+   "rests_on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p6/s3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says a mother teal has even been known to follow her ducklings into captivity.",
+   "key_sha256": "42a6169a4ab38d9076a19507581b010d177897ecd8db2848d31738027d658b78",
+   "note": "Saunders 1899: \"a female has even been known to follow her ducklings into captivity\". The source kind and year match.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the females have begun to lay, the males go away and gather in flocks on certain lakes to moult. They will usually meet their own young only in the winter quarters.",
+   "key_sha256": "64094b08962a1ec98b4690c8458639fad27d00584e8115bd9159f57e2560f1a4",
+   "note": "\"After the females […].\" The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it is called just “the teal”, since over much of its range it is the only small dabbling duck of this sort. Other names for it are Eurasian teal and Eurasian green-winged teal.",
+   "key_sha256": "48c2da495fb630ec142ae9517bb8282c3c2b6db1aeec564e61076095151591cc",
+   "note": "\"often called simply […]\" carries the first sentence. The other names are \"Eurasian teal\" and \"Eurasian green-winged teal\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus gave the bird its scientific name in 1758. Anas is Latin for “duck”; crecca comes from kricka, its name in Swedish, a word that copies the sound of the male’s call.",
+   "key_sha256": "704c0d3a8ce247577def61a012c0fb1fc1aac1e4cccf5cf4591aa9cdf88a508d",
+   "note": "The grounds say \"first scientifically named […]\" and \"Latin Anas, 'duck […]\". They also say the name is \"onomatopoetic... referring to the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The green-winged teal of North America was once counted as a subspecies of this bird, and sometimes still is. An 1899 book, headed “The Teal”, already gives the American bird a name and an account of its own.",
+   "key_sha256": "f3de327ff93b4cf850e0f0b5286988aa019e146e24fb9e5d337cbdfd38c83612",
+   "note": "\"formerly (and sometimes […]\" carries the first sentence. Saunders 1899, headed \"THE TEAL\", says \"its representative is N. carolinense, the subject of the next article\", which is a name and account of its own.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "H:s",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1899 book’s.",
+   "key_sha256": "01cfd202d5a0ccd80d9e2da1fe605eef32f91d85456d7f607521430b31590bba",
+   "note": "The 1899 book lists \"seeds... grain... insects\". The picture under \"insects\" is a beetle, judged a stand-in for the word.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Except in the Outer Hebrides, where it is rare even in winter”, and the map does not draw it: the book says the bird is rare there, and no area of the map’s set has that name.",
+   "key_sha256": "68dd9d5fd7d917569e70144d55a1c6dbd8c521153e628a08a621605831b7be14",
+   "note": "The book says \"in the Outer Hebrides, where it is rare even in winter\", so the reason given is the book's. The map's set of names is not among the grounds, so the claim that no area has that name could not be checked.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a few pairs nest locally as far south as the Mediterranean, and even in the Azores”, and the map does not draw it: a limit (“as far south as”) that is a sea, and islands where the book has only a few pairs, far from the rest.",
+   "key_sha256": "cc498b66ed05c699364ea8dc615e149bc236c949ab7812e93fb37b43f49030b5",
+   "note": "The book says \"a few pairs nest locally as far south as the Mediterranean, and even in the Azores\". This is a limit set by a sea, plus islands with only a few pairs, as the note says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “it is found all over the Continent wherever fresh-water does not freeze for any length of time”, and the map does not draw it: “the Continent” is the mainland of Europe, and no area of the map’s set is that alone; it lies inside the Europe that is filled.",
+   "key_sha256": "7157571c18ce71783e294f6330d0705d72fc75821e8b6c449337a8cb5d2eb892",
+   "note": "The book says \"found all over the Continent wherever fresh-water does not freeze\". Reading this as mainland Europe is fair, but the grounds do not show that the map fills Europe, so \"it lies inside the Europe that is filled\" cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “goes as far south as the highlands of Abyssinia”, and the map does not draw it: a limit (“as far south as”): the book says how far south it goes.",
+   "key_sha256": "539702238ddebb8511e0e995b3da0323aeea7ad2d8c8ea5cb00b51574eed0a91",
+   "note": "The book has \"goes as far south as the highlands of Abyssinia\", which is a limit, so the line's reason for leaving it undrawn holds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “from 70° N. in summer to Siam in winter; in all probability it breeds on the islands of the Aleutian chain, and it has been obtained in Alaska in June”, and the map does not draw it: two limits (“from … to”), then a guess of the book’s (“in all probability”) and one bird taken in June; none is a land where the book says the bird lives.",
+   "key_sha256": "cbf0d7d31a525245ee473d4915a5da8ccaca011018013e318a8f638bc8d6e6e7",
+   "note": "\"From 70° N. ... to Siam\" is a limit, and \"in all probability\" is the book's own hedge. But \"it has been obtained in Alaska in June\" does not say how many birds were taken, so the line's \"one bird\" adds a number the book does not give.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “our Teal is an occasional wanderer to the eastern seaboard, from Labrador down to North Carolina; and has been obtained in Greenland”, and the map does not draw it: the book has it there only as an occasional wanderer, and as a bird once taken.",
+   "key_sha256": "229ec9a791a2305bb8c3d98fb387ed9622296501edafc04eefca5974c6915f4c",
+   "note": "\"Occasional wanderer\" is the book's word. But \"has been obtained in Greenland\" does not say it happened only once, so \"a bird once taken\" says more than the book does.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Japan and Taiwan, which a sentence of Wikipedia’s adds. Most of Europe and of Asia is filled as “Lives” only: where in them the teal breeds and where it winters, as the lines below tell, the map does not show.",
+   "key_sha256": "9e335c3debe3f80f29bf4142a72b38085113c158ed6ef7156d1df82016eb550c",
+   "note": "The map's Winters entries for Japan and Taiwan come from the Wikipedia sentence \"on Japan and Taiwan\"; all other fills come from Saunders 1899. Europe and Asia are filled only as \"Lives\", while the breeding and wintering lines (\"breeds across the […]\") are given as text.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “During summer the Teal is common in Iceland and the north of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "69584e7d3d2aec28b187ccf9f22d66b69044996fb134c94dde73ff7789c26847",
+   "note": "The book says \"During summer the Teal is common in Iceland\", which names Iceland and says the bird is found there.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “During summer the Teal is common in Iceland and the north of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f99de5c2a3d3a4db7d028f5b23c8ed800931bf235cfb77020a6c97f7c74cdf2",
+   "note": "The book says the teal \"is common in ... the north of Europe\", which names Europe and says the bird is found there. It means only the north of Europe, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “It is distributed over Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b4f317e27a986062c67cb8a997c1b44b7c1046cdc39082bd75e9a4923b76c2a6",
+   "note": "The book's words \"It is distributed over Asia\" name Asia and say the bird is found there.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it nests, sparsely, throughout the south of England, and even occasionally along the valley of the Thames”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "263e4bdb5669710615ee853af585277895c04594e6f03d6ceeba0ddfd2065c13",
+   "note": "The book says \"it nests, sparsely, throughout the south of England\", so it breeds in England. It means only the south, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is a widely distributed breeding-species in Scotland, including the Orkneys and Shetlands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "90ff5ac84b66b330c0f56703f28ef1473a983ceebfdff9b1bbf04a1ba65b16c3",
+   "note": "The book says \"a widely distributed breeding-species in Scotland\", so it breeds there. The Outer Hebrides are set apart as rare, which is only part of the area and allowed by the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in every county of Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8d77b55355e3aafd062bfdf20cfe305316261acc4c89e010e139fab835a2d965",
+   "note": "The book says \"It breeds in every county of Ireland\", which says it breeds there and covers the whole island, including the map's Ireland.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4f5168a879c876713a78d97e36b709a3a97f3bd229f7574ebd13ab043eebc2dc",
+   "note": "The book says the bird is \"really abundant throughout the British Islands\" \"chiefly between September and the following spring\", which carries Winters. But \"British Islands\" also takes in Ireland, so it is not a name meaning the same land as the United Kingdom.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it visits Madeira, the Canaries and North Africa; is numerous in Egypt”. The legend’s word rests on: “In cold weather it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8537f61be6e542b8364672186d8197988d3f428c2cf51308cc8d1fc676e80b2",
+   "note": "\"In cold weather it is found … it visits Madeira\" names Madeira and gives a cold-season stay, which carries Winters.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it visits Madeira, the Canaries and North Africa; is numerous in Egypt”. The legend’s word rests on: “In cold weather it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7a3d0da34c158182992aca27d7aacf040a9ba903b2016c33be010eb8192a028e",
+   "note": "\"In cold weather it is found … it visits … the Canaries\": \"the Canaries\" is the shorter name of the Canary Islands, with a cold-season stay.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Winters”, for these words of the book: “it visits Madeira, the Canaries and North Africa; is numerous in Egypt”. The legend’s word rests on: “In cold weather it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c408776106f3ec7ee21984d6058641bd52e0289547093c86dd1fb6a299c92cc2",
+   "note": "\"it visits … North Africa\" in cold weather fits the name. But the area as given holds Sudan and Western Sahara, and it is unclear that the book's \"North Africa\" covers them; the book names Abyssinia separately.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “it visits Madeira, the Canaries and North Africa; is numerous in Egypt”. The legend’s word rests on: “In cold weather it is found”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7606849a240ee906463c6c5fead8ee192d93a29c1e5b42e1e123a576e1a6aedc",
+   "note": "\"In cold weather it is found … is numerous in Egypt\" names Egypt and gives a cold-season presence.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Japan” and “Taiwan” are filled and listed under “Winters”, for these words of Wikipedia’s: “Japan and Taiwan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b4fe895bf5f60df2e7ba16f12b7bd88a23cd371fdfeeb186c00b1fc700c52c72",
+   "note": "\"In winter, there […] … on Japan and Taiwan\" names both lands as wintering places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c936def9015fab6b30efdf86da7b25c1ac9acfe7f047fbd103bed356280a95e9",
+   "note": "The sentence states only \"Least Concern\", \"unchanged\", with no other status and no year newer than Wikidata's 2021.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The duck that named a colour",
+   "key_sha256": "4be0e5a613214680c4052c06262bdcb209cdc2db3caadade87489d3d07489600",
+   "note": "\"The bird gives […]\" carries the title \"The duck that named a colour\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "07734edd5ed265ed499cfd05519fd203991cc1d4d75f84ea97df1163c0e05d31",
+   "note": "The row name stands over \"34–43 cm […]\", which is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "1e4ceb9a5743573a4c0e48ccfa36a46449b7b837193b4cbaa53cc15c46c08278",
+   "note": "The row name stands over \"a wingspan of […]\", which is the spread wings, not the wing length of 17.5–20.4 cm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e13f814d8278fd7eed9ac0c6b7861ad96cc7e47b9a50fa1a6f2bd964d4ac90e",
+   "note": "Under the title stand the body length (34–43 cm), wingspan (53–59 cm), weights (360 g, 340 g, 15 g at hatching) and the plumage of drake and duck. All of these are size or look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p4/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "bc06076f9f7d5bc30e1723e9e6ed0717012fc3912059db4f0aecd29b2e5e26c3",
+   "note": "The quoted words come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 432. The line names a book and the year 1899, as the grounds show.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label stands over \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s voice, in Wikipedia’s words",
+   "key_sha256": "a878e4831ae59f7e9b3ebb13e2b5f139149fbe19b31c71f03fccb115ceb039fc",
+   "note": "The block is Wikipedia's sentence \"The male whistles […].'\", which is the male's voice in Wikipedia's words.",
+   "rests_on": [
+    "wp:Description/p7/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "f86f295a96f4a4c209a592318b3fb8e7ca1039431676a157c0bd8273da0b2b0e",
+   "note": "Under the title stand flocking outside the breeding season, flight and nimbleness on the ground, the male's whistles, and pairing in winter quarters. All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Description/p7/s2",
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "294c7e95cb111f3550863a1137dd97537c3e04b0f29b734e2a8482094333068c",
+   "note": "Under the title stand the 1899 book's range statements, the map and its legend, Wikipedia's breeding and wintering range, and the habitat sentences (taiga bogs, reedbeds, brackish water). All of these concern where the bird lives, and the title claims nothing beyond them.",
+   "rests_on": [
+    "nest3",
+    "range4",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "nest2",
+    "nest3",
+    "range3",
+    "range3",
+    "range4",
+    "range5",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "While it breeds, most of its food is water animals without a backbone, such as worms, molluscs, crustaceans, and insects with their larvae.",
+   "key_sha256": "6823850d5c2c0fba265f4dc0706a3ce93685cf94a666ad22b1573187990162a2",
+   "note": "\"eats mainly aquatic […]\" is fairly put as \"most of its food\", so the hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "England, Europe and Asia are each filled whole, though the book names only the south of England, the north of Europe, and Asia from 70° N. to Siam. “The British Islands” and “North Africa” are not filled under those names; England, Scotland, Ireland and Egypt are, for the book’s own words on each.",
+   "key_sha256": "6c0d9e8c01c8f2662bb543f1dae9d30400e347bf8fa371e351fe4a2d7a2725f3",
+   "note": "The legend fills England, Europe and Asia under the book's words, which name \"the south of England\", \"the north of Europe\" and Asia \"from 70° N. in summer to Siam in winter\". England, Scotland, Ireland and Egypt are drawn for their own sentences; \"British Islands\" and \"North Africa\" are listed as not drawn.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands”, and the map does not draw it: “the British Islands” take in two lands of the map’s set, Ireland and the United Kingdom, and are the name of neither.",
+   "key_sha256": "8e8a0a46f4f6b7978a8c5a5dfcd46edb09737dc2c2ade3dda30dfd1ce0d66ddb",
+   "note": "\"abundant throughout the British Islands\" is a name that spans Ireland and the United Kingdom and is the name of neither, so it is rightly not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “it is found all over the Continent wherever fresh-water does not freeze for any length of time”, and the map does not draw it: “the Continent” is the mainland of Europe; no area of the map’s set has that name.",
+   "key_sha256": "4306a268faafec0cad1a120df372aa5ba1d13e4f59569d09b663ef0eddfa5d4d",
+   "note": "In a British book, \"all over the Continent\" means mainland Europe, and no area of the set bears that name. The gloss is a reading, but a plain one.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “North Africa”, and the map does not draw it: a part of a continent, told by a direction; Egypt, which the book names next, is drawn.",
+   "key_sha256": "42c7641fb4cd65b4ceeb62dc1ab10ed86af0b731bbd5150ad69dcd762f3ac012",
+   "note": "\"visits Madeira, the Canaries and North Africa; is numerous in Egypt\": North Africa is a part of a continent named by direction, and Egypt is drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “from 70° N. in summer to Siam in winter; in all probability it breeds on the islands of the Aleutian chain, and it has been obtained in Alaska in June”, and the map does not draw it: two limits (“from … to”), then a guess of the book’s (“in all probability”) and a record that it was obtained in June; none is a land where the book says the bird lives.",
+   "key_sha256": "490375a363112467c4df4e56873d66ebce23170f0f243def539dbd215bbac57e",
+   "note": "\"from 70° N. in summer to Siam in winter\" is a span of limits, \"in all probability it breeds\" is a hedge, and \"obtained in Alaska in June\" is a single record, so none carries a fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “our Teal is an occasional wanderer to the eastern seaboard, from Labrador down to North Carolina; and has been obtained in Greenland”, and the map does not draw it: the book has it there only as an occasional wanderer, or as a bird that has been obtained.",
+   "key_sha256": "45783cc902a47f9714bd84b78e644183f3e423370344f476db17aaa3a348ae9d",
+   "note": "The book calls it \"an occasional wanderer to the eastern seaboard\" and says it \"has been obtained in Greenland\", which marks stray records only.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the United Kingdom, Japan and Taiwan, which sentences of Wikipedia’s add as winter lands. Most of Europe and of Asia is filled as “Lives” only: where in them the teal breeds and where it winters, as the lines below tell, the map does not show.",
+   "key_sha256": "3c157afe040ed4b445eee9e27d98fc2be081a35df9e28ed965c87c270aedfa88",
+   "note": "The legend shows the 1899 book's fills, with the United Kingdom and \"Japan and Taiwan\" taken from Wikipedia sentences as winter lands. Europe and Asia are under \"Lives\" only.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Winters”, for these words of Wikipedia’s: “United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "80a4afab9938ca15b3176b20fd1d7db28a9d518577ad2448d195d2b90efb0a5c",
+   "note": "\"in the United […]\" says the bird winters in the United Kingdom, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f7b91ce8e2e0ce60e83306e77fe2bfacdfe429e501542a3c5856103ad9b09b78",
+   "note": "The title \"Where it lives\" stands over lines on range, breeding, wintering and habitat, all drawn from the book and from Wikipedia, and claims nothing beyond them.",
+   "rests_on": [
+    "nest3",
+    "range4",
+    "nest1",
+    "nest2",
+    "range2",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "nest1",
+    "nest2",
+    "nest3",
+    "range3",
+    "range3",
+    "range3",
+    "range4",
+    "range5",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "true",
+   "line": "England, Europe and Asia are each filled whole, though the book names only the south of England, the north of Europe, and Asia from 70° N. to Siam. “The British Islands” fill the United Kingdom and the Isle of Man as “Winters”; Ireland is one of them too, but like England and Scotland it is “Breeds” for the book’s own words on it, which fill Northern Ireland as well. “North Africa” is not filled under that name; Egypt is, for the book’s own words on it.",
+   "key_sha256": "b370c2371b5e1c39ceb634d0b12212b141c05e8d202aaabc20ea213db8a118c2",
+   "note": "The line matches the map as given. Lives covers Iceland, Europe and Asia; Breeds covers England, Scotland, Ireland and Northern Ireland; Winters covers the UK, Isle of Man, Madeira, Canaries, Egypt, Japan and Taiwan; North Africa is listed as not drawn. It rightly says the book names only 'the south of England', 'the north of Europe' and Asia 'from 70° N. … to Siam'.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "901",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Japan and Taiwan, which a sentence of Wikipedia’s adds as winter lands. Most of Europe and of Asia is filled as “Lives” only: where in them the teal breeds and where it winters, as the lines below tell, the map does not show.",
+   "key_sha256": "fe3c5b31303812fc9432a21ea8a680c2b50ab59f3bec27e81b6852d46e09f749",
+   "note": "All fills rest on the 1899 Saunders book except Japan and Taiwan, which come from Wikipedia's 'In winter, there […] … on Japan and Taiwan'. Europe and Asia are filled only as Lives, and the lines below ('breeds in temperate […]') tell what the map does not.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "901",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It breeds in every county of Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f93f7fec39a6e5f7874c27911350f509f110298eda5aba0d9197a5ac192feb04",
+   "note": "'It breeds in every county of Ireland': in 1899 Ireland meant the whole island, so its counties include those now in Northern Ireland. The book says it nests there, which matches Breeds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4f5168a879c876713a78d97e36b709a3a97f3bd229f7574ebd13ab043eebc2dc",
+   "note": "'Really abundant throughout the British Islands' between September and spring does mean wintering there. But 'the British Islands' is a group of islands, not a name of the United Kingdom, so it is unclear the book's words name this area as the rule asks.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8a9c087c02885ed7dfbcaff29e8f5f15548135755128576f9ab2893ccc326591",
+   "note": "The Isle of Man is one of 'the British Islands', and the bird is said to be abundant throughout them in winter. But the book never names the Isle of Man, and a group name is not an older or shorter name of the same land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "901",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "69109c36e019a14c4735596e1f18704ebb9e5011d180f0f0fa4104e1e7001f14",
+   "note": "'Where it lives' stands over the book's and Wikipedia's words on where the teal breeds, winters and is found, and over its habitats ('sheltered freshwater wetlands', 'brackish waters'). It claims nothing beyond them.",
+   "rests_on": [
+    "nest3",
+    "range4",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest1",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "nest2",
+    "nest3",
+    "range3",
+    "range3",
+    "range3",
+    "range4",
+    "range5",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "England, Europe and Asia are each filled whole, though the book names only the south of England, the north of Europe, and Asia from 70° N. to Siam. The book’s Ireland is the whole island, and fills two areas: Ireland and Northern Ireland. “The British Islands” and “North Africa” are not filled under those names; England, Scotland, Ireland and Egypt are, for the book’s own words on each.",
+   "key_sha256": "15ea34cb848090b172cbef55fc19e641a784a48efe121723b99eed0901000e85",
+   "note": "The map lists Europe, Asia (Lives) and England (Breeds) as whole areas, while the book says only \"the south of England\", \"the north of Europe\" and Asia \"from 70° N. ... to Siam\". \"Every county of Ireland\" fills Ireland and Northern Ireland, and \"British Islands\" and \"North Africa\" stand among the names not drawn while England, Scotland, Ireland and Egypt are filled for their own words.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The book names “chiefly between September and the following spring that this, the smallest of our indigenous Ducks, is really abundant throughout the British Islands”, and the map does not draw it: the lands of this group are drawn for other words: England, Scotland and Ireland as “Breeds”, for the book’s own words on each, and the United Kingdom as “Winters”, for a sentence of Wikipedia’s.",
+   "key_sha256": "af6d8de8c68c339d6b82044d1c09f7318a181d44909ab863fa3e27c0237418b2",
+   "note": "The book's \"British Islands\" words stand among the names not drawn. England, Scotland, Ireland and Northern Ireland are Breeds for the book's words, and the United Kingdom is Winters for Wikipedia's \"far greater numbers […]\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "902",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the United Kingdom, Japan and Taiwan, which sentences of Wikipedia’s add as winter lands. Most of Europe and of Asia is filled as “Lives” only: where in them the teal breeds and where it winters, as the lines below tell, the map does not show.",
+   "key_sha256": "30cf72c2f89f101fd8727affc34cdd3885fceaf13b2f76c8fa3fb2483eba3919",
+   "note": "The map's Winters fills from Wikipedia are exactly the United Kingdom, Japan and Taiwan, and everything else comes from the 1899 book. Europe and Asia are filled only as \"Lives\", and the lines below (\"breeds in temperate Eurosiberia\", \"mostly winters well south\") tell where it breeds and winters.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas crecca",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "902",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "1136f0921378d86be4ceab9d8c04fc7cfd47b9f6907c2b2fbe7a6712a7936591",
+   "note": "The title stands over range text, the map and habitat lines (\"sheltered freshwater wetlands\", \"brackish waters\"), all of which tell where the bird lives. It claims nothing more than these grounds say.",
+   "rests_on": [
+    "nest3",
+    "range4",
+    "nest1",
+    "nest2",
+    "range2",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "nest1",
+    "nest2",
+    "nest3",
+    "range3",
+    "range3",
+    "range3",
+    "range4",
+    "range5",
+    "nest1",
+    "nest2",
+    "range2",
+    "nest3",
+    "range3",
+    "range4",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  }
+ ]
+}

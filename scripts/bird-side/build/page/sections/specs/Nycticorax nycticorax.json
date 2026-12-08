@@ -1,0 +1,811 @@
+{
+ "bird": "Nycticorax nycticorax",
+ "slug": "black-crowned-night-heron",
+ "name": "Black-Crowned Night-Heron",
+ "sources": {
+  "wikipedia": "Black-crowned_night_heron",
+  "wikidata": "Q126216"
+ },
+ "why": [
+  "The lead is the night: the article has the bird hunting mostly in the dark hours and at the two ends of the day, and resting by day; its English name is night heron, and its scientific name joins the Greek words for night and for raven. The title says only that, since two titles about the hunt came back from the second reader. The stocky build that sets it apart from other herons stands there too. The book’s leaves hold no figure of the bird, so the page opens with its lead alone.",
+  "Where the sources give numbers they are shown: a 1903 book’s length, Wikidata’s spread wings with the book’s under them, and Wikidata’s weights of male and female on one ruler. The book writes of the American form alone, and every line from it says so. The map is that book’s Americas, with Europe, Asia, Africa, Canada, Mexico and Central America added from two sentences of Wikipedia’s. Habitat was one sentence and stands under Nesting; the bird’s standing in Britain, then and now, stands under Conservation."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Night is in its name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This heron hunts mostly at night, or early in the morning or in the evening. It stands still at the edge of the water, waiting to ambush its prey.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "By day it rests among dense trees or bushes.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its scientific name, nycticorax, is made of two Ancient Greek words: one means “night”, the other “raven”.",
+      "on": [
+       "wp:Taxonomy_and_name/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Writers such as Aristotle used the word for some “bird of ill omen”, which was perhaps an owl. In 1555 Conrad Gessner used it for this heron, and authors after him did too.",
+      "on": [
+       "wp:Taxonomy_and_name/p1/s5",
+       "wp:Taxonomy_and_name/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It is not built like a typical heron. It is fairly stocky, and its bill, legs and neck are shorter than those of egrets and “day” herons.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long (American form)",
+       "stat": {
+        "id": "len-book",
+        "number": "len"
+       },
+       "whose": "A 1903 book’s measure."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span-wd",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "A 1903 book has, for the American form:",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, a grown male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "How heavy, a grown female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is black on its crown and on its back, and white or grey elsewhere. It has red eyes, and its yellow legs are short.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female look alike, though males are slightly larger.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird is a dull grey-brown on its head, wings and back, with many pale spots shaped like teardrops. Underneath it is paler, with brown streaks.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Behaviour/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents” and a beetle for “insects”. All four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods include small birds and small mammals, snakes and lizards, frogs and other amphibians, insects of land and of water, and small fish.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also eats eggs, carrion (animals found dead), plant material, and rubbish at landfills.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–8",
+        "unit": "eggs",
+        "as": "Three to eight eggs",
+        "on": [
+         "wp:Distribution/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book has, for the American form:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "3–6, often 4",
+         "to": "3–6, often 4"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "These herons nest in colonies. A nest is a platform of sticks. It sits in a clump of trees, or else on the ground, in a protected place such as an island or a reedbed.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says of the American form: the nest is large and frail, in trees, sometimes in bushes, or on the ground, especially in the marshes of the West.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book calls the eggs of the American form very pale sea-green.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "It says the American form breeds in heronries, sometimes of vast extent, and returns to them year after year.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in wetlands, of fresh water and of salt water alike, through much of the world.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "At rest it is normally somewhat hunched. When it hunts, it stretches out its neck, and then it looks more like the other wading birds.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "At the back of its head an adult has long, thin white plumes: mostly two to four of them, but as few as one or as many as eight. It raises them in displays of greeting and of courtship.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Where they nest in colonies, these are very noisy birds. Their calls are commonly written “quok” or “woc”.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "USA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "U. S.",
+       "to": "U. S."
+      }
+     },
+     {
+      "area": "sub-caribbean",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "most of West Indies",
+       "to": "most of West Indies"
+      }
+     },
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      },
+      "why": "a name for several provinces together, not the name of one land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "resident in the South",
+       "to": "resident in the South"
+      },
+      "why": "the book tells a part of the land by a direction here, and gives no state or land by name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States, the Caribbean (the book’s “West Indies”) and South America are filled whole, though the 1903 book says “most of” the last two. Europe, Asia and Africa are filled whole, though Wikipedia’s first sentence speaks only of parts of them. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range1",
+     "wp:Distribution/p1/s2",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "con-europe",
+      "con-asia",
+      "con-africa"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Europe",
+      "to": "Africa"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p2/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "sub-central-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p2/s2",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, the Caribbean and South America are filled from a 1903 book on the American form; the other lands for two sentences of Wikipedia’s. Great Britain lies inside the filled Europe, though a line under Conservation calls the bird a vagrant there. Of the winter lands in the lines below, only Mexico and Central America are marked for the winter.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng2b",
+     "con1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "One subspecies has Europe, Asia and Africa for its breeding lands. Another breeds in the Americas, North and South, from Canada southward to northern Argentina and Chile. A third breeds in the far south of South America, and a fourth on the Falkland Islands.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the north of its range the heron is a migrant; everywhere else it stays the whole year, cold Patagonia included.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Birds from Europe spend the winter in Africa, though a few stay in southern Spain. Birds from North America winter in the West Indies, Central America, Mexico and the south of the United States.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Apart from feral breeding colonies, the bird is a vagrant in Great Britain in modern times: a stray visitor.",
+      "on": [
+       "wp:Status_in_Great_Britain/p1/s6",
+       "wp:Status_in_Great_Britain/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 2017 two adults were seen in Somerset with two young that had just fledged. That is the first proven record of wild ones breeding in Great Britain.",
+      "on": [
+       "wp:Status_in_Great_Britain/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It may have bred in Britain before modern times, when the land was far wetter.",
+      "on": [
+       "wp:Status_in_Great_Britain/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A 1903 book called the American form common in the United States and the “British Provinces”.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "This is one of seven kinds of heron that have been seen fishing with bait. It tosses something that floats, edible or not, onto the water within its striking range, to lure or distract fish.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Among birds, using a tool like that is rare.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "As the nesting season starts, during courtship, adults change colour for a short while: the bare skin round their eyes goes blue and their legs go bright salmon-pink.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "This heron has been named the official city bird of Oakland: the birds are always around, at Lake Merritt and all through the city centre.",
+      "on": [
+       "wp:Distribution/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "For over a hundred years a colony of them has regularly spent its summers at Washington’s National Zoo.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the black-capped night heron. In Eurasia people commonly say just “night heron”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Falkland Islands’ name for it is “quark”. That name imitates a sound, as its names in many other languages do: the Dutch kwak, the Quechua waqwa and the English qua-bird.",
+      "on": [
+       "wp:Taxonomy_and_name/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Price lists of London’s poulterers have this bird as the “Brewe”, a name that goes back to Bihoreau, a medieval French word. People used to think the Brewe was the Eurasian whimbrel or the glossy ibis.",
+      "on": [
+       "wp:Status_in_Great_Britain/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book calls its American Night Heron nævius and counts it as only a subspecies of the European bird. The name nævius means spotted, and fits only the young in their spotted stage, the book says.",
+      "on": [
+       "H:s",
+       "name"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Wikipedia’s article calls the subspecies of North and South America hoactli, which is also the bird’s name in Nahuatl.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Taxonomy_and_name/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Australasia a close relative, the Nankeen night heron, takes its place. Where the two meet, they have bred with each other.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the page ran long; Range keeps two lines under the map, and the map shows no fill there"
+  },
+  {
+   "say": "A 1903 book says of the American form: migratory; resident in the South. Then it names most of the West Indies and South America.",
+   "on": [
+    "range1"
+   ],
+   "why": "the map’s legend shows these words of the book, and “About this map” the ones not drawn; Conservation keeps the word “common”"
+  },
+  {
+   "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758. He called it Ardea nycticorax and put it in the genus Ardea, together with egrets, cranes and herons.",
+   "on": [
+    "wp:Taxonomy_and_name/p1/s1",
+    "wp:Taxonomy_and_name/p1/s2"
+   ],
+   "why": "the page ran long; the lead tells what the name means, which is more to a child than who gave it"
+  },
+  {
+   "say": "A 1903 book lists Qua-Bird, Squawk and Quawk among the names of the American form, beside American Night Heron and Gardenian Heron.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page ran long; the line on names that imitate a sound has qua-bird from the article"
+  },
+  {
+   "say": "Oakland’s herons have stood up to city life and to efforts to move them away; that is given as one reason for the city’s choice.",
+   "on": [
+    "wp:Distribution/p3/s3"
+   ],
+   "why": "the fun fact was long; it keeps the choice and where the birds are seen"
+  },
+  {
+   "say": "A 1903 book says the young of the American form are very different: greyish-brown above, plainly spotted with white, and with no plumes behind the head.",
+   "on": [
+    "young"
+   ],
+   "why": "the article’s line on the young bird says as much, and of the whole species"
+  },
+  {
+   "say": "A 1903 book gives the grown American form a glossy greenish-black crown and back, pale bluish-grey wings and tail with a lilac tinge, red eyes, a black bill and yellow legs.",
+   "on": [
+    "look"
+   ],
+   "why": "the article’s colours stand on the face; the book’s differ only in shade and are of one form"
+  },
+  {
+   "say": "The eyes of a young bird are orange, and its legs a duller yellowish green.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "the page ran long; the line on the young bird keeps to its feathers"
+  },
+  {
+   "say": "In their second and third years young birds come to look more and more like adults, but still without the white plumes.",
+   "on": [
+    "wp:Description/p3/s3"
+   ],
+   "why": "the page ran long; the line on the plumes rests on this sentence for the word “adult”"
+  },
+  {
+   "say": "Leeches, earthworms, mussels, squid and crustaceans such as crayfish are among its main foods too.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; the food line says “include” and keeps to animals a child knows"
+  },
+  {
+   "say": "Today the bird stands in the genus Nycticorax; Thomas Forster, an English naturalist, described that genus in 1817 for this species.",
+   "on": [
+    "wp:Taxonomy_and_name/p1/s3"
+   ],
+   "why": "Its names is full, and a genus needs explaining to a child of ten"
+  },
+  {
+   "say": "Outside the breeding season the subspecies of the Americas keeps more to groups than the one of Europe, Asia and Africa.",
+   "on": [
+    "wp:Behaviour/p1/s5",
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "needs two subspecies told apart; not for a child of ten"
+  },
+  {
+   "say": "The subspecies differ little; the darkest lives in the far south of South America, and the Falkland birds lie between.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "a detail of subspecies; the look has two lines already"
+  },
+  {
+   "say": "Fossils taken for this species were reported from the Bahamas: they lay in deposits of Late Pleistocene age, on Great Abaco Island.",
+   "on": [
+    "wp:Taxonomy_and_name/p4/s1"
+   ],
+   "why": "a record more than a fact a child would repeat"
+  },
+  {
+   "say": "Around San Francisco Bay the birds live all year, and their largest rookery is at Oakland.",
+   "on": [
+    "wp:Distribution/p3/s2"
+   ],
+   "why": "the fun fact on Oakland says where they are; the page ran long"
+  },
+  {
+   "say": "Birds of central and east Asia go to southern Asia for the winter.",
+   "on": [
+    "wp:Distribution/p2/s2"
+   ],
+   "why": "the page ran long; the small line on winter keeps to Europe and North America"
+  },
+  {
+   "say": "Bones of the bird have been found twice in Great Britain: the older find at the Roman London Wall, the later in late medieval navy yards at Greenwich. The birds were certainly brought in to be eaten, so the bones do not prove that it belonged to Britain’s own birds.",
+   "on": [
+    "wp:Status_in_Great_Britain/p1/s1",
+    "wp:Status_in_Great_Britain/p1/s2",
+    "wp:Status_in_Great_Britain/p1/s5"
+   ],
+   "why": "the page ran long; Conservation keeps the two lines on Britain today and the one on its past"
+  },
+  {
+   "say": "Feral colonies bred at Great Witchingham, a place in Norfolk, which had eight pairs in 2003, and at the zoo of Edinburgh, from 1950 until early in the 21st century.",
+   "on": [
+    "wp:Status_in_Great_Britain/p1/s6"
+   ],
+   "why": "a detail of one country, and “feral” needs explaining"
+  },
+  {
+   "say": "A study made in the Czech Republic over the years 1962–2013 suggested that these herons carry eight species of parasitic worm in central Europe.",
+   "on": [
+    "wp:Parasites/p1/s1"
+   ],
+   "why": "a study of one region; not for a child of ten"
+  },
+  {
+   "say": "A 1903 book gives the eggs of the American form an average of 2.00 by 1.50, in inches.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure that is no number of the proved data; it could stand only in the book’s own words and units, and the page ran long"
+  },
+  {
+   "say": "A 1903 book gives more measures of the American form: the wing, the tail, the bill, the leg.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of parts in inches; the length and the spread wings are shown"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weights in Wikipedia’s article. It gives them only in a table of measurements, which this page does not cite; the weights on this page are Wikidata’s.",
+   "looked": "Wikipedia, “Black-crowned night heron”, the revision of 18 November 2026: a table under the caption “Measurements”, in the section Description, has a row for the weight, for two subspecies; no sentence gives a weight, and this page cites sentences alone, so those figures are not shown. Wikidata, item Q126216, as it stood on 14 November 2026: two masses, 682 gram for a male and 590 gram for a female, each marked “adult weight”; the page shows both. Coues, 1903, vol. 2, p. 882: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "the wingspans in Wikipedia’s article. It gives them only in a table of measurements, which this page does not cite; the page shows Wikidata’s figure and a 1903 book’s.",
+   "looked": "Wikipedia, “Black-crowned night heron”, the revision of 18 November 2026: the table under the caption “Measurements”, in the section Description, has a row for the wingspan, for two subspecies; no sentence gives one, and this page cites sentences alone, so those figures are not shown. Wikidata, item Q126216, as it stood on 14 November 2026: one wingspan, 1.06 metre; the page shows it. Coues, 1903, vol. 2, p. 882: “extent about 44.00”, in inches, of the American form; the page shows it in centimetres.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The book: Coues’s account of 1903 is headed for the American form of the bird, which it names nævius, not for the species over its whole range. Every line that rests on it says “the American form” (or names the book’s American Night Heron), and no fun fact rests on it.",
+  "A name: the book calls the American form nævius and says the name fits only the spotted young; the article calls the subspecies of North and South America hoactli. The page gives each as its source’s, side by side under Its names, and does not say that the two names mean the same birds.",
+  "The clutch: the article has three to eight eggs, the book 3–6, often 4, for the American form. Both are shown.",
+  "The spread of the wings: Wikidata has 1.06 metre (its source is a paper on flight speeds); the book has about 44 inches for the American form, shown as about 111.8 cm; the card prints 112. Wikidata’s stands on the face as the newer source, the book’s right under it. The article gives wingspans only in a table of measurements, by subspecies; a note in the sources says so.",
+  "The weight: Wikidata’s two masses (a male, a female; its source is a paper on body sizes) stand on one ruler. The article’s table of measurements has other figures, by subspecies, and no sentence has any; a note in the sources says so.",
+  "The length: no sentence of the article gives one (its table does, by subspecies). Only the book’s stands on the page, named as a 1903 book’s measure of the American form.",
+  "The book’s range: after “resident in the South” the book sets a colon and then names most of the West Indies and South America. Whether it means that the bird stays all year there is not clear; the map fills both as “Lives”, not as “All year”. The page’s only line from this passage is the word “common”, under Conservation.",
+  "The map, the Americas: the United States is filled whole for the book’s “U. S.”, which takes in Alaska and Hawaii. “British Provinces” and “the South” are not drawn. Canada is filled as a breeding land for the article’s sentence that names it as the northern end of the range (clause “end”; it joins the filled United States). Mexico and Central America are marked as winter lands for the sentence on where North American birds winter, although the sentence on the subspecies has the bird breeding through both Americas; the line under the map says what is marked. The set’s Central America holds Mexico.",
+  "The map, the Old World: Europe, Asia and Africa are each filled whole for the one sentence that says a subspecies breeds there; the article’s opening speaks only of parts of them. Great Britain lies inside the filled Europe though the bird is a vagrant there: no book fills Europe, so a land cannot be taken out as “not here”. The line under the map says so. Africa is also a winter land of European birds; it is drawn as “Breeds” alone.",
+  "The Falkland Islands lie inside the filled South America and are not marked by themselves; the first range line names them.",
+  "Not added to the map: the southern United States and the West Indies as winter lands (the first is no area by that name, the second is the book’s fill), southern Spain, southern Asia, Patagonia, Washington and Oakland (single colonies), Australasia (the bird is replaced there, and no book fills it).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status; its box does, and agrees.",
+  "The lead: the life by night is taken as what the bird is known for; the bait fishing, which may be the more surprising, is the first fun fact.",
+  "“Vagrant” is explained on the page as a stray visitor; the article gives the word alone.",
+  "The names from the article’s sentence on calls: only those in Latin letters are used (quark, kwak, waqwa, qua-bird); the sentence gives more, some in other scripts.",
+  "The food pictures: the frog under “frogs” and the snake under “snakes” are new pairs, not yet held by a reader of pictures. Small fish, the first food the article names, have no picture in the build and are said in a line.",
+  "Wikidata: the range map image is not used (a file of someone else’s, and its only source is the Wikimedia project it came from). None of the item’s statements in the packet has an address of a Cornell Lab site as its only reference, so nothing was held back for that.",
+  "Not made a note: a threat to the bird, or whether its numbers rise or fall. The article says nothing of the species’ numbers, but it does speak of efforts to move the birds in Oakland and of parasites, so “not found” would be too round.",
+  "Length: 60 statements and about 1,180 words on the face, above the guide’s aim; the map with its legend and the two lines under it take some 280 of them. The cuts made for length are among the candidates: Australasia, the book’s range in words, Linnaeus, the book’s list of names.",
+  "The lead’s title: “The night raven” came back “doubt” from a second reader (it can be read as an English name of the bird, which no source gives), and so did “Mostly a night hunter” (the article’s “mainly” covers night, early morning and evening together). The title now speaks of the name alone, which the grounds carry."
+ ],
+ "status_read": []
+}

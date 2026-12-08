@@ -1,0 +1,419 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Thryomanes bewickii",
+ "common": "Bewick's Wren",
+ "card": {
+  "id": 28,
+  "common": "Bewick's Wren",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 18,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These wrens have largely disappeared in the eastern part of their range due to nest predation.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     18
+    ],
+    [
+     351,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "T. be'wicki. (To Thomas Bewick.) Bewick's Wren.",
+     "text": "T. be'wicki. (To Thomas Bewick.) Bewick’s Wren.",
+     "differences": [
+      {
+       "text_layer": "Bewick's",
+       "scan": "Bewick’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "T. bewicki, “Bewick’s Wren”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "be'wicki (straight upright apostrophe as stress mark)",
+        "picture_has": "be′wicki (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark stands at the same place as in the words; only its form differs (print: slanting stroke like a prime; words: straight apostrophe). The apostrophe in 'BEWICK’S' is curly in the print, as in the words. The full stop after 'bewicki' is lighter than the bold letters but is there. Everything else agrees. The English name is set in capitals and small capitals (large B, W), which agrees with the capitals of the words.",
+      "words": "T. be'wicki. (To Thomas Bewick.) Bewick’s Wren.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     23
+    ],
+    [
+     351,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "Eastern U. S., southerly, N. to the Middle States and Minnesota, W. to the edge of tlie Great Plains; resident iu most of its range.",
+     "text": "Eastern U. S., southerly, N. to the Middle States and Minnesota, W. to the edge of the Great Plains; resident in most of its range.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "iu most",
+       "scan": "in most"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     24
+    ],
+    [
+     351,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "Not very common in the Atlantic States, but so abundant as to replace the House Wren in some parts of the interior.",
+     "text": "Not very common in the Atlantic States, but so abundant as to replace the House Wren in some parts of the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 360 %, the letter is closed at the foot and open at the top, like a u; the n of this book's type prints so in many words (the text layer reads “iu”, “aud”, “ou” there), and it is read as n here as in every passage of this book; the sense leaves no other word",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "common in the Atlantic",
+        "picture_has": "commou in the Atlan-tic (the last letter of the first word looks like a u)",
+        "class": "letter"
+       }
+      ],
+      "note": "The last letter of 'common' looks like a 'u', as an 'n' set upside down or badly printed would; I cannot read it for certain and do not decide for 'n'. The sense is plainly 'common'. Everything else agrees; 'Atlan-tic' is divided at a line end.",
+      "words": "Not very common in the Atlantic States, but so abundant as to replace the House Wren in some parts of the interior.",
+      "then": "kept: enlarged to 360 %, the letter is closed at the foot and open at the top, like a u; the n of this book's type prints so in many words (the text layer reads “iu”, “aud”, “ou” there), and it is read as n here as in every passage of this book; the sense leaves no other word"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     25
+    ],
+    [
+     351,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "Nest in holes in trees, stumps, fences, etc.; eggs 5-9, 0.65 X 0.50, white, finely dotted and spotted, resembling those of Catherpes or Salpinctes.",
+     "text": "Nest in holes in trees, stumps, fences, etc.; eggs 5–9, 0.65 × 0.50, white, finely dotted and spotted, resembling those of Catherpes or Salpinctes.",
+     "differences": [
+      {
+       "text_layer": "0.65 X 0.50",
+       "scan": "0.65 × 0.50"
+      },
+      {
+       "text_layer": "5-9",
+       "scan": "5–9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     18
+    ],
+    [
+     351,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "Above, dark grayish-brown; below, ashy-white, with a brownish wash on flanks. Rump with concealed whitish spots. A long whitish superciUary stripe from nostrils to nape.",
+     "text": "Above, dark grayish-brown; below, ashy-white, with a brownish wash on flanks. Rump with concealed whitish spots. A long whitish superciliary stripe from nostrils to nape.",
+     "differences": [
+      {
+       "text_layer": "superciUary",
+       "scan": "superciliary"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     22
+    ],
+    [
+     351,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "Length about 5.50",
+     "text": "Length about 5.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 351,
+   "page": "295",
+   "lines": [
+    [
+     351,
+     22
+    ],
+    [
+     351,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 351,
+     "page": "295",
+     "text_layer": "extent 6.75",
+     "text": "extent 6.75",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n348/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "6.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "nest1",
+     "look",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 351,
+   "parts": [
+    [
+     "Length about 5.50;",
+     "tarsus 0.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range1",
+  "nest1",
+  "look",
+  "len",
+  "ext"
+ ]
+}

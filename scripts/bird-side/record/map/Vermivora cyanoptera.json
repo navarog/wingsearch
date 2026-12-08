@@ -1,0 +1,44 @@
+{
+ "bird": "Vermivora cyanoptera",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S.",
+   "fact": "map1",
+   "why": "“breeding in most of range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "wintering extralimital in Mexico and Central America",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "wintering extralimital in Mexico and Central America",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "breeds",
+   "words": "southern Ontario",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Massachusetts and Minnesota",
+   "why": "limits (“N. to”): the book says how far north it goes, not that it fills those lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. to Kansas, Indian Territory, and Texas",
+   "why": "limits (“W. to”): the book says how far west it goes, not that it fills those lands",
+   "fact": "nd2"
+  }
+ ]
+}

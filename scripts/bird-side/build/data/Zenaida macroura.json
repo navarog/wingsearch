@@ -1,0 +1,544 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Zenaida macroura",
+ "common": "Mourning Dove",
+ "card": {
+  "id": 172,
+  "common": "Mourning Dove",
+  "set": "core",
+  "points": 0.0,
+  "wingspan_cm": 46,
+  "egg_limit": 5.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "One pair of doves may raise 5 or 6 small broods in a year.",
+  "power": "Lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     22
+    ],
+    [
+     194,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Z. macrura.",
+     "text": "Z. macrura.",
+     "differences": []
+    },
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Carolina Dove. Mourning Dove. Turtle Dove. Wild Dove.",
+     "text": "Carolina Dove. Mourning Dove. Turtle Dove. Wild Dove.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Z. macrura, “Carolina Dove”, “Mourning Dove”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     38
+    ],
+    [
+     194,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Length about 12.50; extent about 18.00; wing 5.75; tail the same, the feathers graduated for ^ its length; cuhnen 0.60; tarsus 0.80; middle toe and claw 1 .00.",
+     "text": "Length about 12.50; extent about 18.00; wing 5.75; tail the same, the feathers graduated for ½ its length; culmen 0.60; tarsus 0.80; middle toe and claw 1.00.",
+     "differences": [
+      {
+       "text_layer": "for ^ its",
+       "scan": "for ½ its"
+      },
+      {
+       "text_layer": "cuhnen",
+       "scan": "culmen"
+      },
+      {
+       "text_layer": "1 .00",
+       "scan": "1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     38
+    ],
+    [
+     194,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Length about 12.50",
+     "text": "Length about 12.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     39
+    ],
+    [
+     194,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "extent about 18.00",
+     "text": "extent about 18.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "18.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "45.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     45
+    ],
+    [
+     194,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Temperate N. Am., N. to southern British provinces, most widely diffused of its tribe, abundant in most localities, in st)me swarming — \" millions\" in Arizona, for example. S. to the West Indies and Panama.",
+     "text": "Temperate N. Am., N. to southern British provinces, most widely diffused of its tribe, abundant in most localities, in some swarming — “millions” in Arizona, for example. S. to the West Indies and Panama.",
+     "differences": [
+      {
+       "text_layer": "st)me",
+       "scan": "some"
+      },
+      {
+       "text_layer": "\" millions\"",
+       "scan": "“millions”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     47
+    ],
+    [
+     194,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Irregularly migratory, imperfectly gregarious; great numbers may be together, but scarcely in compact Hocks; breeds throughout its North American range.",
+     "text": "Irregularly migratory, imperfectly gregarious; great numbers may be together, but scarcely in compact flocks; breeds throughout its North American range.",
+     "differences": [
+      {
+       "text_layer": "Hocks",
+       "scan": "flocks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 194,
+   "page": "714",
+   "lines": [
+    [
+     194,
+     49
+    ],
+    [
+     195,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 194,
+     "page": "714",
+     "text_layer": "Terrestrial rather than arboreal, almost always feeding on the ground; where very numerous, they become familiar, like Blackbirds in the",
+     "text": "Terrestrial rather than arboreal, almost always feeding on the ground; where very numerous, they become familiar, like Blackbirds in the",
+     "differences": []
+    },
+    {
+     "leaf": 195,
+     "page": "715",
+     "text_layer": "West.",
+     "text": "West.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n193/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 195,
+   "page": "715",
+   "lines": [
+    [
+     195,
+     1
+    ],
+    [
+     195,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "715",
+     "text_layer": "Nest in trees (usually low tlown), cactus or bushes, or on ihe ground or a cliff.",
+     "text": "Nest in trees (usually low down), cactus or bushes, or on the ground or a cliff.",
+     "differences": [
+      {
+       "text_layer": "tlown",
+       "scan": "down"
+      },
+      {
+       "text_layer": "ihe ground",
+       "scan": "the ground"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 195,
+   "page": "715",
+   "lines": [
+    [
+     195,
+     1
+    ],
+    [
+     195,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "715",
+     "text_layer": "Eggs 2, or only 1, white, equal-ended, averaging 1.12 X 0.82; 2 or even 3 broods in the South.",
+     "text": "Eggs 2, or only 1, white, equal-ended, averaging 1.12 × 0.82; 2 or even 3 broods in the South.",
+     "differences": [
+      {
+       "text_layer": "1.12 X 0.82",
+       "scan": "1.12 × 0.82"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 195,
+   "page": "715",
+   "lines": [
+    [
+     195,
+     3
+    ],
+    [
+     195,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 195,
+     "page": "715",
+     "text_layer": "During the mating season, where these birds are numerous, their cooing resounds on every hand.",
+     "text": "During the mating season, where these birds are numerous, their cooing resounds on every hand.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n194/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "len",
+     "ext",
+     "range1",
+     "habits1",
+     "food1",
+     "nest1",
+     "nest2",
+     "voice"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 194,
+   "parts": [
+    [
+     "Bill black; angle",
+     "dull yellowish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "len",
+  "ext",
+  "range1",
+  "habits1",
+  "food1",
+  "nest1",
+  "nest2",
+  "voice"
+ ]
+}

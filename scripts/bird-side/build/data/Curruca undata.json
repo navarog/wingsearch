@@ -1,0 +1,793 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Curruca undata",
+ "common": "Dartford Warbler",
+ "card": {
+  "id": 548,
+  "common": "Dartford Warbler",
+  "set": "promoUK",
+  "points": 5.0,
+  "wingspan_cm": 15,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "These birds tend to nest in dense bushes within 60 centimeters of the ground.",
+  "power": "All players lay 1 [egg] on each of their birds with a [bowl] nest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 179,
+   "page": "55",
+   "lines": [
+    [
+     179,
+     2
+    ],
+    [
+     179,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "55",
+     "text_layer": "THE DARTFORD WARBLER. Sylvia undata (Boddaert).",
+     "text": "THE DARTFORD WARBLER. Sylvia undáta (Boddaert).",
+     "differences": [
+      {
+       "text_layer": "Sylvia undata (Boddaert)",
+       "scan": "Sylvia undáta (Boddaert)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Dartford Warbler”, Sylvia undata (Boddaert)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 179,
+   "page": "55",
+   "lines": [
+    [
+     179,
+     4
+    ],
+    [
+     179,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "55",
+     "text_layer": "This Warbler derives its trivial name from the fact that it was first obtained near Dartford in 1773, by Latham; but subsequent research has shown that, although local, it is more generally distributed in England than was for a long time supposed.",
+     "text": "This Warbler derives its trivial name from the fact that it was first obtained near Dartford in 1773, by Latham; but subsequent research has shown that, although local, it is more generally distributed in England than was for a long time supposed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 179,
+   "page": "55",
+   "lines": [
+    [
+     179,
+     7
+    ],
+    [
+     179,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "55",
+     "text_layer": "Allowing for a little wandering, it may be described as a resident species in the south, chiefly frequenting furze covered commons; and, apparently, extending its range both westward and northward of late years.",
+     "text": "Allowing for a little wandering, it may be described as a resident species in the south, chiefly frequenting furze-covered commons; and, apparently, extending its range both westward and northward of late years.",
+     "differences": [
+      {
+       "text_layer": "furze covered",
+       "scan": "furze-covered"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 179,
+   "page": "55",
+   "lines": [
+    [
+     179,
+     10
+    ],
+    [
+     179,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "55",
+     "text_layer": "It is known to breed in nearly all the southern counties from Cornwall to Kent inclusive, especially in Hampshire (and the Isle of Wight), Surrey and Sussex; sparingly in the valley of the Thames, and perhaps in some of the ]\\Iidland counties; while it has been observed in Cambridgeshire and undoubtedly nests in Suffolk and Norfolk.",
+     "text": "It is known to breed in nearly all the southern counties from Cornwall to Kent inclusive, especially in Hampshire (and the Isle of Wight), Surrey and Sussex; sparingly in the valley of the Thames, and perhaps in some of the Midland counties; while it has been observed in Cambridgeshire and undoubtedly nests in Suffolk and Norfolk.",
+     "differences": [
+      {
+       "text_layer": "]\\Iidland",
+       "scan": "Midland"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 179,
+   "page": "55",
+   "lines": [
+    [
+     179,
+     16
+    ],
+    [
+     179,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "55",
+     "text_layer": "It is a skulking little bird, especially in dull rainy weather; and a patch of gorse holding two or three pairs may be easily passed over, even by a careful observer, as untenanted.",
+     "text": "It is a skulking little bird, especially in dull rainy weather; and a patch of gorse holding two or three pairs may be easily passed over, even by a careful observer, as untenanted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 179,
+   "page": "55",
+   "lines": [
+    [
+     179,
+     24
+    ],
+    [
+     180,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "55",
+     "text_layer": "It is found throughout France in suitable localities, especially from the foot of the Western Pyrenees eastward;",
+     "text": "It is found throughout France in suitable localities, especially from the foot of the Western Pyrenees eastward;",
+     "differences": []
+    },
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "in many parts of Portugal and Spain it is common, and I have watched it singing among the orange-gardens of Murcia, while it nests in the sierras of the south at elevations of from 1,000 to 3,000 feet.",
+     "text": "in many parts of Portugal and Spain it is common, and I have watched it singing among the orange-gardens of Murcia, while it nests in the sierras of the south at elevations of from 1,000 to 3,000 feet.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n178/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     4
+    ],
+    [
+     180,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "In Morocco and Algeria it is also resident, and it has been recorded from Lower Egypt and Palestine; but in Europe its eastern range is hardly known to extend beyond Italy and Sicily, the bird seldom reaching Malta.",
+     "text": "In Morocco and Algeria it is also resident, and it has been recorded from Lower Egypt and Palestine; but in Europe its eastern range is hardly known to extend beyond Italy and Sicily, the bird seldom reaching Malta.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     10
+    ],
+    [
+     180,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "The nest in this country is placed among the branches of the thickest furze; but on the Continent, especially in the south, broom and heather are selected.",
+     "text": "The nest in this country is placed among the branches of the thickest furze; but on the Continent, especially in the south, broom and heather are selected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     12
+    ],
+    [
+     180,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "The materials are principally goose-grass and the softer shoots of furze, with a little wool and moss; the second nest of the season being generally more flimsy than the first, though on the whole the structure is tolerably compact.",
+     "text": "The materials are principally goose-grass and the softer shoots of furze, with a little wool and moss; the second nest of the season being generally more flimsy than the first, though on the whole the structure is tolerably compact.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     16
+    ],
+    [
+     180,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "The 4-5 eggs are greenish-white, with olive or reddish-brown markings — bolder than on those of the Whitethroat: measurements \"68 by \"5 in.",
+     "text": "The 4–5 eggs are greenish-white, with olive or reddish-brown markings—bolder than on those of the Whitethroat: measurements ·68 by ·5 in.",
+     "differences": [
+      {
+       "text_layer": "markings — bolder",
+       "scan": "markings—bolder"
+      },
+      {
+       "text_layer": "\"68 by \"5 in",
+       "scan": "·68 by ·5 in"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     18
+    ],
+    [
+     180,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "The first nest is built about the middle of April; the second in June or July.",
+     "text": "The first nest is built about the middle of April; the second in June or July.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     19
+    ],
+    [
+     180,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "The food of both old and young consists principally of moths and other insects; but in autumn wild fruits are added.",
+     "text": "The food of both old and young consists principally of moths and other insects; but in autumn wild fruits are added.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     21
+    ],
+    [
+     180,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "In its habits the Dartford Warbler is a restless bird, flitting from the top of one furze bush to another, with a quick and very undulating flight, and alighting in an abrupt manner as if the action were the result of an after-thought; the long meagre tail being spread for an instant, as if to aid the bird in an effort to retain its balance.",
+     "text": "In its habits the Dartford Warbler is a restless bird, flitting from the top of one furze bush to another, with a quick and very undulating flight, and alighting in an abrupt manner as if the action were the result of an after-thought; the long meagre tail being spread for an instant, as if to aid the bird in an effort to retain its balance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     27
+    ],
+    [
+     180,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "The usual note is a pit-it-chou, whence the French name Pitchou; but a scolding cha-cha is emitted when the bird is irritated.",
+     "text": "The usual note is a pit-it-chou, whence the French name Pitchou; but a scolding cha-cha is emitted when the bird is irritated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     29
+    ],
+    [
+     180,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "In severe winters its numbers are liable to be greatly reduced.",
+     "text": "In severe winters its numbers are liable to be greatly reduced.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 180,
+   "page": "56",
+   "lines": [
+    [
+     180,
+     37
+    ],
+    [
+     180,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "56",
+     "text_layer": "Length 5-1 in.",
+     "text": "Length 5·1 in.",
+     "differences": [
+      {
+       "text_layer": "5-1",
+       "scan": "5·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n179/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·1",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "13.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "nest1",
+     "habits1",
+     "size1",
+     "range2",
+     "nest2",
+     "nest3",
+     "nest4",
+     "nest5",
+     "food1",
+     "voice3",
+     "voice4",
+     "range3",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice2",
+   "leaf": 179,
+   "parts": [
+    [
+     "It is possible",
+     "or Heligoland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 180,
+   "parts": [
+    [
+     "Adult male: upper",
+     "eyelids orange-yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 180,
+   "parts": [
+    [
+     "Length 5-1 in.;",
+     "quill, 2-2 in."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "nest1",
+  "habits1",
+  "size1",
+  "range2",
+  "nest2",
+  "nest3",
+  "nest4",
+  "nest5",
+  "food1",
+  "voice3",
+  "voice4",
+  "range3",
+  "number1"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Apus apus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf455",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a dark bird in flight, seen from the side, with very long, narrow, curved wings, a small bill and a pale throat. Far below it are houses with a church spire and trees beside water, and small birds dot the sky.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of one large dark bird in flight, its body and head in profile with the head to the right, a small bill, a white chin and throat, and two very long, narrow sickle-shaped wings, one raised to the upper left and one swept down to the lower right. Far below are gabled cottages, a church spire, trees and a paling fence at the edge of water, and about ten tiny birds are scattered over the sky, so everything the line says can be seen. It leaves out that the head points right, that the tail is forked, that one small foot shows under the body, and the smoking chimney, the small boat with a figure on the water and the sea horizon at the right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf455",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 261, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head CYPSELIDAE and the printed number 261, and the figure stands in the upper half of the page, above the heading THE SWIFT, so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only doubtful marks are shading strokes on the pale gable wall of a cottage and faint strokes at the water's edge on the lower right, and neither can be read as letters. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Acrocephalus australis",
+ "files": {
+  "sections/wikipedia/Australian_reed_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Australian_reed_warbler",
+   "fetched": "2026-12-06T16:52:54Z",
+   "bytes": 195231,
+   "sha256": "5d85b9ebb43b9b5966c92845be2a7dac4394af032105adfab4bacd2eb246ed34",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1258056.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1258056.json",
+   "fetched": "2026-12-05T02:59:53Z",
+   "bytes": 121012,
+   "sha256": "e78daadd596033f482f0011a1439d9db90ffcbde05067403a4131187889f7787",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1258056.html": {
+   "url": "https://www.wikidata.org/wiki/Q1258056",
+   "fetched": "2026-12-06T16:53:10Z",
+   "bytes": 439573,
+   "sha256": "b44e33c38041b53bd044b491313a8f1dcd5f6589a7828d11dff87efb7de4fa40",
+   "licence": "CC0 1.0"
+  }
+ }
+}

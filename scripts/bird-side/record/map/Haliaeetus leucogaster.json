@@ -1,0 +1,96 @@
+{
+ "bird": "Haliaeetus leucogaster",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the bays and inlets of the southern coast of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "In Tasmania it is especially abundant in D’Entrecasteaux Channel, and along the banks of the Derwent and the Tamar",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "the peninsula of India generally; indeed Mr. Jerdon states that it inhabits the sea-shores of the latter country",
+   "fact": "map3"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh, and Sri Lanka",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Bangladesh, and Sri Lanka",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Burma, Thailand, Malaysia, Indonesia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Burma, Thailand, Malaysia, Indonesia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Burma, Thailand, Malaysia, Indonesia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Burma, Thailand, Malaysia, Indonesia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "the Philippines",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea and the Bismarck Archipelago",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Moreton Bay on the east to Swan River on the west",
+   "why": "the two ends of a stretch of coast (“from … to …”), a bay and a river; no area of the map’s set has either name",
+   "fact": "nd1"
+  },
+  {
+   "words": "all the small islands in Bass’s Straits",
+   "why": "islands named only by the strait they lie in; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the north coast; and I have no doubt that its range extends over the islands of the eastern archipelago",
+   "why": "a coast told only by its direction, and islands of which the book gives only a guess; no area of the map’s set has either name, and nothing is filled for these words",
+   "fact": "nd3"
+  }
+ ]
+}

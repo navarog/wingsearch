@@ -384,7 +384,7 @@
      },
      {
       "area": [
-       "DNK",
+       "su-DNK",
        "SWE"
       ],
       "kind": "breeds",
@@ -397,7 +397,7 @@
      },
      {
       "area": [
-       "RUS",
+       "su-RUE",
        "GRC"
       ],
       "kind": "breeds",
@@ -473,7 +473,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Each land is filled whole, even where the book names a part of it. The book’s “British Islands” name no single land of the map and are not drawn from its words: the United Kingdom and Ireland are filled for sentences of Wikipedia’s. “About this map” lists what else the book names.",
+    "say": "Each land is filled whole, Denmark as its main part, even where the book names a part of it; “Central and Southern Russia” is drawn as Russia in Europe. The book’s “British Islands” name no single land of the map and are not drawn from its words: the United Kingdom and Ireland are filled for sentences of Wikipedia’s. “About this map” lists what else the book names.",
     "on": [
      "habits1",
      "range1",
@@ -524,7 +524,7 @@
     }
    ],
    "map_note": {
-    "text": "The map is the 1899 book’s; sentences of Wikipedia’s add the United Kingdom, Ireland, Mongolia and China. Europe beyond the lands named one by one is shown only as a winter land. North America, southern Africa and Australasia, named below, are not drawn.",
+    "text": "The map is the 1899 book’s; sentences of Wikipedia’s add the United Kingdom, Ireland, Mongolia and China. Europe beyond the lands named one by one is shown only as a winter land. Russia is filled only as its part in Europe, for the book’s “Central and Southern Russia”; the first line below takes the bird eastward through parts of Asia to Primorsky Krai, and of Asia the map draws only Mongolia and China. North America, southern Africa and Australasia, named below, are not drawn.",
     "of": [
      "map2",
      "map3",
@@ -1093,8 +1093,8 @@
   "The lead keeps the wing sound to what it is and how far it carries. That its reach shows its worth for keeping flying birds in contact, as the article has it, is among the candidates: a first wording (“seems to serve”) was softer than the article’s and was cut before any reading.",
   "The word “cob” stands on the ruler’s third row because the sentence of that figure says cob and not male; the note under the ruler and Its names say what a cob is.",
   "The map, the British Islands: the first wording filled the United Kingdom and Ireland under “Lives” for the book’s “British Islands”. A second reader doubted both: the name covers two lands of the map’s set and is the name of neither. The book’s words now stand among the places not drawn, and the two lands are filled under “Lives” for sentences of Wikipedia’s that name the United Kingdom (its count of birds there) and Ireland (birds there that do not migrate). The Isle of Man and the Channel Islands, small areas of the set, are not filled.",
-  "The map, Denmark and Sweden: the book says the bird breeds wild no farther off than Denmark and the south of Sweden. The page reads that as two lands where it breeds, not as a limit.",
-  "The map, Russia: the book’s central and southern Russia fill the whole country, Siberia included, by the rule of names. The article’s eastern end of the range, Primorsky Krai, lies in that fill.",
+  "The map, Denmark and Sweden: the book says the bird breeds wild no farther off than Denmark and the south of Sweden. The page reads that as two lands where it breeds, not as a limit. Second pass of 7 Dec 2026 (the three rulings of that day): Denmark is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Bornholm, which the set has apart, is no longer filled.",
+  "The map, Russia: the book’s “Central and Southern Russia” fills Russia in Europe. Until 7 Dec 2026 it filled the whole country, Siberia included, by the rule of names; the owner ruled that day that a book’s southern Russia is drawn as Russia in Europe. The article’s eastern end of the range, Primorsky Krai, is therefore no longer inside a fill, and the line under the map says that of Asia only Mongolia and China are drawn. The sentence on the East Asian migrants names eastern Russia with Mongolia and China; a later writer may add Russia in Asia for it (clause “part”), which this mend did not do.",
   "The map, Europe: the book’s winter waters over the greater part of Europe fill the continent as “Winters”; the lands the book names one by one keep their own word. So France, Spain or Poland show as winter lands only, though the article has the bird at home and nesting in much of Europe. The line under the map says so.",
   "The map, Algeria and Egypt: listed under “Winters” because the book’s sentence begins “In winter” and goes on to the regular visits to those lakes; the article calls the bird a rare winter visitor to Africa’s far north.",
   "The map, not drawn: the British Islands and the Outer Hebrides, East Prussia, the Lower Danube, the Black and Caspian Seas, Turkestan, and the book’s line through Asia to Mongolia and north-west India. Cyprus is not listed there: the book names it only in the story of where the tame bird came from, not as a place of the bird.",

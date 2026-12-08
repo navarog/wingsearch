@@ -1,0 +1,742 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Egretta garzetta",
+ "common": "Little Egret",
+ "card": {
+  "id": 406,
+  "common": "Little Egret",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 95,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "This egret spread its range in the 20th century, including establishing a population in Barbados.",
+  "power": "Draw 1 [card] from the deck and add it to your hand. All other players draw 1 [card] from the deck and keep it if it can live in [wetland].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 605,
+   "page": "373",
+   "lines": [
+    [
+     605,
+     3
+    ],
+    [
+     605,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 605,
+     "page": "373",
+     "text_layer": "THE LITTLE EGRET. Ardea garzetta, Linn?eus.",
+     "text": "THE LITTLE EGRET. Ardea garzétta, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Ardea garzetta, Linn?eus",
+       "scan": "Ardea garzétta, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Little Egret”, Ardea garzetta, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n604/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 605,
+   "page": "373",
+   "lines": [
+    [
+     605,
+     5
+    ],
+    [
+     605,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 605,
+     "page": "373",
+     "text_layer": "The Little Egret has a more southern habitat than the preceding species, and, as might be expected, its visits to the British Islands are very uncommon.",
+     "text": "The Little Egret has a more southern habitat than the preceding species, and, as might be expected, its visits to the British Islands are very uncommon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n604/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n604/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     1
+    ],
+    [
+     606,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "It is tolerably abundant in suitable localities in the Spanish Peninsula, Italy, Sicily, Sardinia, Cyprus, and generally throughout the Mediterranean region.",
+     "text": "It is tolerably abundant in suitable localities in the Spanish Peninsula, Italy, Sicily, Sardinia, Cyprus, and generally throughout the Mediterranean region.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     3
+    ],
+    [
+     606,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "The northern limit of its breeding-range appears to be in the wooded swamps of Slavonia, where Mr. W. E. Clarke found it nesting towards the end of May 1883 on the Obedska 'bara,' a marsh on the river Save, not far from Semlin. In the same year Messrs. Seebohm and Young found it breeding in colonies on the Lower Danube; and it is common during the summer in Turkey and Southern Russia.",
+     "text": "The northern limit of its breeding-range appears to be in the wooded swamps of Slavonia, where Mr. W. E. Clarke found it nesting towards the end of May 1883 on the Obedska ‘bara,’ a marsh on the river Save, not far from Semlin. In the same year Messrs. Seebohm and Young found it breeding in colonies on the Lower Danube; and it is common during the summer in Turkey and Southern Russia.",
+     "differences": [
+      {
+       "text_layer": "'bara,'",
+       "scan": "‘bara,’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     9
+    ],
+    [
+     606,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "Across Asia it is distributed as far east as China and Japan; in India and Ceylon it is resident; it visits the Philippines and Malayasia; and a near ally ranges from Java to Australia.",
+     "text": "Across Asia it is distributed as far east as China and Japan; in India and Ceylon it is resident; it visits the Philippines and Malayasia; and a near ally ranges from Java to Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     12
+    ],
+    [
+     606,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "To the west, it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands; while in Africa it is found as far as Cape Colony.",
+     "text": "To the west, it occurs in the Azores and Canaries, and breeds in the Cape Verde Islands; while in Africa it is found as far as Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     18
+    ],
+    [
+     606,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "The nests of the Little Egret are usually placed in bushes and trees, in company with those of other swamp-loving species; the material consisting of sticks and a few reeds, on which are deposited the 3-6 eggs, of a pale bluish-green, somewhat pointed at both ends: averaging 175 by i\"25 in.",
+     "text": "The nests of the Little Egret are usually placed in bushes and trees, in company with those of other swamp-loving species; the material consisting of sticks and a few reeds, on which are deposited the 3–6 eggs, of a pale bluish-green, somewhat pointed at both ends: averaging 1·75 by 1·25 in.",
+     "differences": [
+      {
+       "text_layer": "175 by i\"25",
+       "scan": "1·75 by 1·25"
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     29
+    ],
+    [
+     606,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "The note of alarm or defiance resembles the syllables ak, ark, and ork.",
+     "text": "The note of alarm or defiance resembles the syllables ak, ark, and ork.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     30
+    ],
+    [
+     606,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "The food consists of small fishes, aquatic insects, frogs and worms.",
+     "text": "The food consists of small fishes, aquatic insects, frogs and worms.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     32
+    ],
+    [
+     606,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "The adult in spring and summer has the beak black j lores lavender; irides varying from yellow to pale lavender; the entire plumage pure white; on the nape two long narrow feathers; some lanceolate plumes at the bottom of the neck in front; dorsal plumes greatly lengthened and filamentous; legs mostly black, with yellowish spots on the toes; claws black.",
+     "text": "The adult in spring and summer has the beak black; lores lavender; irides varying from yellow to pale lavender; the entire plumage pure white; on the nape two long narrow feathers; some lanceolate plumes at the bottom of the neck in front; dorsal plumes greatly lengthened and filamentous; legs mostly black, with yellowish spots on the toes; claws black.",
+     "differences": [
+      {
+       "text_layer": "black j lores",
+       "scan": "black; lores"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     39
+    ],
+    [
+     606,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "Length to end of tail 2 1 in. (bill 4 in.); wing 11 '25 in.",
+     "text": "Length to end of tail 21 in. (bill 4 in.); wing 11·25 in.",
+     "differences": [
+      {
+       "text_layer": "2 1 in.",
+       "scan": "21 in."
+      },
+      {
+       "text_layer": "11 '25",
+       "scan": "11·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     39
+    ],
+    [
+     606,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "Length to end of tail 2 1 in.",
+     "text": "Length to end of tail 21 in.",
+     "differences": [
+      {
+       "text_layer": "2 1 in.",
+       "scan": "21 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "label": "Length, to the end of the tail",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     40
+    ],
+    [
+     606,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "bill 4 in.",
+     "text": "bill 4 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "label": "Bill",
+   "value": "4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 606,
+   "page": "374",
+   "lines": [
+    [
+     606,
+     40
+    ],
+    [
+     606,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 606,
+     "page": "374",
+     "text_layer": "wing 11 '25 in.",
+     "text": "wing 11·25 in.",
+     "differences": [
+      {
+       "text_layer": "11 '25",
+       "scan": "11·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n605/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "11·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "28.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "range2",
+     "nest2",
+     "range3",
+     "range4",
+     "nest3",
+     "voice1",
+     "food1",
+     "look1",
+     "size2",
+     "len",
+     "number1",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 605,
+   "parts": [
+    [
+     "This species has",
+     "portions of the"
+    ],
+    {
+     "leaf": 606,
+     "p": "latter.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 606,
+   "parts": [
+    [
+     "The northern limit",
+     "from Semlin."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 606,
+   "parts": [
+    [
+     "Dr. H. Gadow",
+     "Verde Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 606,
+   "parts": [
+    [
+     "For some time",
+     "nearly black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "range2",
+  "nest2",
+  "range3",
+  "range4",
+  "nest3",
+  "voice1",
+  "food1",
+  "look1",
+  "size2",
+  "len",
+  "number1",
+  "wing"
+ ]
+}

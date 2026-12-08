@@ -1,0 +1,93 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: THE SNOWY OWL. in capitals; the Latin name in small capitals with an acute on the Y of Nyctea and on the first A of scandiaca; Linnæus with the æ ligature, in brackets, full stop after.",
+   "words": "THE SNOWY OWL. Nýctea scándiaca (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "This conspicuous bird was first noticed in Britain by the late Dr. Edmondston, who recognized it in 1811 on Unst, the most northern of the Shetland Islands, to which, as well as to the Orkneys, it is now known to be an almost annual visitor in the cold season, especially after northerly gales; while its occurrence in the Outer and the Inner Hebrides, as well as on the mainland of Scotland, is by no means unusual."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature in print; the line ends with a semicolon.",
+   "words": "To the Færoes and Iceland the Snowy Owl is only a straggler;"
+  },
+  "range4-2": {
+   "same": true,
+   "words": "but it is resident on Jan Mayen, and is only absent for a few months in winter from Spitsbergen, Franz Josef Land, Novaya Zemlya, Vaigatch, and the Kola Peninsula."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Where small mammals are wanting it feeds on birds, and on the fells of Scandinavia it follows the lemmings on their migrations; while of late years it has been found breeding in many places where it had previously been unnoticed."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Russia it inhabits the tundras, nesting down to the Governments of St. Petersburg, Livonia, and even Orenburg; while in winter it occurs as far as the Caspian and Azov Seas."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "Mardán has an acute on the second a in print; regularly is divided at a line end (regu-larly).",
+   "words": "In Asia, it is found across Siberia to Kamchatka and Bering Island; while in winter it regularly visits Turkestan, and an example has even been obtained at Mardán, not far from Peshawur."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "After 33 the print has a single slanted stroke (a minute mark) directly followed by a comma; read as the prime the words give.",
+   "words": "On the American continent it breeds on the barren-grounds and the verge of the wooded districts, from Alaska to Labrador; on Grinnell-Land Col. Feilden found it nesting as far north as 82° 33′, though it abandoned those high latitudes at the end of August to reappear on March 29th; and it inhabits Greenland."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "half way is two words in print, as given.",
+   "words": "In winter it has occurred in Texas, as well as the Bermudas; while a flock, perched on the spars of a vessel, has voyaged from Labrador half way to Ireland."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The Snowy Owl deposits its eggs on the bare ground or in a mere hollow scraped in the reindeer-moss, generally on some slight eminence."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The mark after together stands at the very end of the line and is small; it looks like a comma (a point with a short tail), not certain beyond doubt. Both decimal points (2·3, 1·75) are raised points in print.",
+   "words": "The white eggs, 10 of which have been found together, are often laid in pairs and at intervals, and are rather more elongated than usual: measurements 2·3 by 1·75 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Prof. Collett says that the female and young are fed by the male, which exhibits great boldness and even ferocity when the nesting-place is approached."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "In 'carrion is also' the i of is is worn or damaged: it looks like an i with a small hook at the foot, almost like a j. Read as is.",
+   "words": "The food consists of lemmings and other rodents, Arctic hares, Ptarmigan, Willow- and other Grouse, Little Auks &c.; wounded birds being often picked up before the sportsman can reach them; carrion is also eaten, and the bird is an expert catcher of fish."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "krau-au is in italics with a hyphen, full stop after.",
+   "words": "The cry is a loud and repeated krau-au."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points in 15·5 and 17·5 are raised points. There is a very small pale speck at the foot of the line just after the figures 25 (before in.); it is smaller and fainter than the full stops on the same line and looks like a blemish of the paper, not a printed point, but this cannot be told for certain.",
+   "words": "Length: male 22 in., wing 15·5 in.; female 25 in., wing 17·5 in."
+  },
+  "lenm-1": {
+   "same": true,
+   "words": "Length: male 22 in."
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "Decimal point in 15·5 is a raised point. A very small pale speck stands at the foot of the line just after the figures 25 (before in.); it looks like a blemish, not a printed point, but this cannot be told for certain.",
+   "words": "Length: male 22 in., wing 15·5 in.; female 25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Decimal point in 15·5 is a raised point.",
+   "words": "male 22 in., wing 15·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Decimal point in 17·5 is a raised point. A very small pale speck stands at the foot of the line just after the figures 25 (before in.); it looks like a blemish, not a printed point, but this cannot be told for certain.",
+   "words": "female 25 in., wing 17·5 in."
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Set in capitals with brackets and full stop, as in the words.",
+   "words": "(THE SILVER-EYE.)"
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 5 inches"
+  },
+  "range4-1": {
+   "same": true,
+   "words": "It appeared on the north side of Cook’s Strait, for the first time within the memory of the oldest native inhabitants, in the winter of 1856."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Curly double quotation marks round 'tau-hou' in the print, as in the words; 'brushwood' is one word without a hyphen here.",
+   "words": "A week later he brought intelligence that large flocks had appeared, and that the “tau-hou” (stranger) swarmed in the brushwood near the coast; reporting further that they seemed weary after their journey, and that the natives had caught many of them alive."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "'Schi-/zoneura' is divided at a line end.",
+   "words": "They proclaimed themselves a blessing by preying on and arresting the progress of that noxious aphis known as “American blight” (Schizoneura lanigera). They remained with us for three months, and then departed as suddenly as they had come."
+  },
+  "name4-1": {
+   "same": true,
+   "note": "The ligature in the italic name the words give as 'cærulescens' is very small in this scan: its first half looks rounded, and I cannot tell for certain whether it is æ or œ. All else agrees.",
+   "words": "Zosterops dorsalis is found to be identical with Z. lateralis, Latham; and Mr. Gould’s Z. cærulescens is merely a synonym of the same species."
+  },
+  "range21-1": {
+   "same": true,
+   "note": "'Silver-eye' is divided 'Silver-' / 'eye' at a line end; the heading (cut-out s-1) prints SILVER-EYE with a hyphen. Curly double quotation marks with the comma and the full stop inside, as in the words.",
+   "words": "By the settlers it has been variously designated as Ring-eye, Wax-eye, White-eye, or Silver-eye, in allusion to the beautiful circlet of satiny-white feathers which surrounds the eyes; and quite as commonly the “Blight-bird,” or “Winter-migrant.”"
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "As already stated, it is gregarious, flying and consorting in flocks, except in the breeding-season, when they are to be observed singly or in pairs."
+  },
+  "food6-1": {
+   "same": true,
+   "note": "'brush-wood' has a hyphen inside a line here in the print, as in the words.",
+   "words": "As soon as a flock of them alights on a tree, or clump of brush-wood, they immediately disperse in quest of food; and, on a cautious approach, may be seen prosecuting a very diligent search among the leaves and flowers, and in the crevices of the bark, for the small insects and aphides on which they principally subsist."
+  },
+  "food8-1": {
+   "same": true,
+   "words": "In some I have found the large pulpy scale-insect (Coccus, sp.), of a dull green colour, which is commonly found adhering to the leaves of the ramarama (Myrtus bullata); also small caterpillars, grasshoppers, and coleoptera, and occasionally the small fruity seeds of Rubus australis and other native plants."
+  },
+  "food9-1": {
+   "same": true,
+   "words": "In our orchards and gardens it regales itself freely on"
+  },
+  "food9-2": {
+   "same": true,
+   "words": "plums, cherries, figs, gooseberries, and other soft fruits; but it far more than compensates for this petty pilfering by the wholesale war it carries on against the various species of insects that affect our fruit-trees and vegetables."
+  },
+  "voice9-1": {
+   "same": true,
+   "note": "'espe-/cially' is divided at a line end.",
+   "words": "This bird emits a soft plaintive cry, repeated at short intervals; but on the wing, and especially when consorting in a flock, it utters a rapid twittering note."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "Mr. Potts informs me that, in Canterbury, this species begins nesting early in October. In one instance, within his own observation, the birds commenced incubation on October 16, the young were hatched on October 25, and left the nest on November 4."
+  },
+  "nest10-1": {
+   "same": true,
+   "note": "'side-fastenings' is divided 'side-' / 'fastenings' at a line end, so this picture alone cannot show whether the hyphen belongs to the word; 'struc-/ture' is divided at a line end.",
+   "words": "The nest is a slight cup-shaped structure, with a rather large cavity for the size of the bird, and is generally found suspended by side-fastenings to hanging vines, or to the slender twigs of Leptospermum, Olearia, and other shrubs, and sometimes to the common fern (Pteris aquilina). The eggs are generally three in number (sometimes four), ovoido-conical in form, and of a beautiful uniform pale blue colour."
+  }
+ }
+}

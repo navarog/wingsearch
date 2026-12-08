@@ -1,0 +1,26 @@
+{
+ "bird": "Bubo scandiacus",
+ "files": {
+  "sections/wikipedia/Snowy_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Snowy_owl",
+   "fetched": "2026-12-06T16:54:59Z",
+   "bytes": 1501175,
+   "sha256": "cb21ca09e4a52d11d8e4415f98a1bb64c5f74826089622e1206e01fd258f9ed4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q170177.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q170177.json",
+   "fetched": "2026-12-05T02:57:05Z",
+   "bytes": 193591,
+   "sha256": "6a3fda58e923badd28ec124ea69ee4579c5ebc2378e2bdb7f882c5c42619941c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q170177.html": {
+   "url": "https://www.wikidata.org/wiki/Q170177",
+   "fetched": "2026-12-06T16:55:14Z",
+   "bytes": 688198,
+   "sha256": "fe5cd3121e91bbb75f8eaabe174dc15fd971c76cc3f102e027a188d8fcb35c24",
+   "licence": "CC0 1.0"
+  }
+ }
+}

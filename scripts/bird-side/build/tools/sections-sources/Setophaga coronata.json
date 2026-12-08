@@ -1,0 +1,26 @@
+{
+ "bird": "Setophaga coronata",
+ "files": {
+  "sections/wikipedia/Yellow-rumped_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-rumped_warbler",
+   "fetched": "2026-12-06T16:54:38Z",
+   "bytes": 230621,
+   "sha256": "2efc5650e8d4785ceacd1e0f1dca17d3f232bf5543f5d788fb2fad732b8aeb72",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q18390024.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q18390024.json",
+   "fetched": "2026-12-05T02:49:28Z",
+   "bytes": 137735,
+   "sha256": "a20505b3788aa2a2c656462e292d92e6f631eb65656edc97b3a6913f5d4a6560",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q18390024.html": {
+   "url": "https://www.wikidata.org/wiki/Q18390024",
+   "fetched": "2026-12-06T16:54:53Z",
+   "bytes": 507143,
+   "sha256": "da5b00ee62a644eef32038f8bd881d4bd518c98d3f726cbee2be4c42b06008d3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

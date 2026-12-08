@@ -1,0 +1,74 @@
+{
+ "bird": "Bubo scandiacus",
+ "fills": [
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "In Russia it inhabits the tundras, nesting",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "it is found across Siberia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NSV",
+   "kind": "lives",
+   "words": "is only absent for a few months in winter from Spitsbergen",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NJM",
+   "kind": "all-year",
+   "words": "it is resident on Jan Mayen",
+   "fact": "map4"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Alaska, Northern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-region-northern-canada",
+   "kind": "breeds",
+   "words": "Alaska, Northern Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "winters",
+   "words": "southern Canada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRL",
+   "kind": "lives",
+   "words": "northern Greenland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "To the Færoes and Iceland the Snowy Owl is only a straggler",
+   "why": "the book calls it only a straggler there",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the fells of Scandinavia",
+   "why": "the book names the fells of a wide region here, and no single land in it",
+   "fact": "nd3"
+  },
+  {
+   "words": "to which, as well as to the Orkneys, it is now known to be an almost annual visitor in the cold season, especially after northerly gales; while its occurrence in the Outer and the Inner Hebrides, as well as on the mainland of Scotland, is by no means unusual",
+   "why": "the book speaks of visits in the cold season and of occurrences there, no more",
+   "fact": "nd6"
+  }
+ ]
+}

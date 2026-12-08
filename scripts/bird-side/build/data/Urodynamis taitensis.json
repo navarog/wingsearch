@@ -1,0 +1,1247 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Urodynamis taitensis",
+ "common": "Long-Tailed Cuckoo",
+ "card": {
+  "id": 527,
+  "common": "Long-Tailed Cuckoo",
+  "set": "promoNZ",
+  "points": 4.0,
+  "wingspan_cm": 50,
+  "egg_limit": 0.0,
+  "nest": "none",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These boisterous cuckoos parasitize the nests of yellowheads, whiteheads, and pipipi.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on another bird in this row.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 105,
+   "page": "73",
+   "lines": [
+    [
+     105,
+     1
+    ],
+    [
+     105,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "73",
+     "text_layer": "EUDYNAMIS TAITENSIS. (LONG-TAILED CUCKOO.)",
+     "text": "EUDYNAMIS TAITENSIS. (LONG-TAILED CUCKOO.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Eudynamis taitensis, “Long-tailed Cuckoo”: the card's bird under an older name of its genus",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n104/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "native",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 105,
+   "page": "73",
+   "lines": [
+    [
+     105,
+     13
+    ],
+    [
+     105,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 105,
+     "page": "73",
+     "text_layer": "Native names,",
+     "text": "Native names.",
+     "differences": [
+      {
+       "text_layer": "Native names,",
+       "scan": "Native names."
+      }
+     ]
+    },
+    {
+     "leaf": 105,
+     "page": "73",
+     "text_layer": "Koekoea, Kawekawea, and Koheperoa.",
+     "text": "Koekoea, Kawekawea, and Koheperoa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n104/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n104/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     6
+    ],
+    [
+     106,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "Total length 16:5 inches; extent of wings 21; wing, from flexure, 7°5; tail 9°75; bill along the ridge 1, along the edge of lower mandible 1:4; tarsus 1:5; longer fore toe and claw 1:4, longer hind toe and claw 1:25.",
+     "text": "Total length 16·5 inches; extent of wings 21; wing, from flexure, 7·5; tail 9·75; bill along the ridge 1, along the edge of lower mandible 1·4; tarsus 1·5; longer fore toe and claw 1·4, longer hind toe and claw 1·25.",
+     "differences": [
+      {
+       "text_layer": "16:5",
+       "scan": "16·5"
+      },
+      {
+       "text_layer": "7°5",
+       "scan": "7·5"
+      },
+      {
+       "text_layer": "9°75",
+       "scan": "9·75"
+      },
+      {
+       "text_layer": "mandible 1:4",
+       "scan": "mandible 1·4"
+      },
+      {
+       "text_layer": "1:5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "claw 1:4",
+       "scan": "claw 1·4"
+      },
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     6
+    ],
+    [
+     106,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "Total length 16:5 inches",
+     "text": "Total length 16·5 inches",
+     "differences": [
+      {
+       "text_layer": "16:5",
+       "scan": "16·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "label": "Total length, adult male",
+   "value": "16·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "41.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     6
+    ],
+    [
+     106,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "Total length 16:5 inches; extent of wings 21",
+     "text": "Total length 16·5 inches; extent of wings 21",
+     "differences": [
+      {
+       "text_layer": "16:5",
+       "scan": "16·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "label": "Extent of wings, adult male",
+   "value": "21",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     25
+    ],
+    [
+     106,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "The Long-tailed Cuckoo, which is a native of the warm islands of the South Pacific, visits our country in the summer and breeds with us; but the task of rearing its young is entrusted to the Grey Warbler (Gerygone flaviventris), figured in our Plate—a species that performs the same friendly office for the Shining Cuckoo (Chrysococcyx lucidus), another summer visitant.",
+     "text": "The Long-tailed Cuckoo, which is a native of the warm islands of the South Pacific, visits our country in the summer and breeds with us; but the task of rearing its young is entrusted to the Grey Warbler (Gerygone flaviventris), figured in our Plate—a species that performs the same friendly office for the Shining Cuckoo (Chrysococcyx lucidus), another summer visitant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     30
+    ],
+    [
+     106,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "Drs. Finsch and Hartlaub, in their valuable work on the Birds of Central Polynesia, record the occurrence of this species in Samoa, as well as in the Friendly, the Society, the Marquesas, and the Fiji groups of islands; but although it migrates to New Zealand, there is no mention of its occurrence in any part of Australia or Tasmania.",
+     "text": "Drs. Finsch and Hartlaub, in their valuable work on the Birds of Central Polynesia, record the occurrence of this species in Samoa, as well as in the Friendly, the Society, the Marquesas, and the Fiji groups of islands; but although it migrates to New Zealand, there is no mention of its occurrence in any part of Australia or Tasmania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "arrive",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     34
+    ],
+    [
+     106,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "It begins to arrive about the second week in October, but is not numerous till the following month, when the pairing commences.",
+     "text": "It begins to arrive about the second week in October, but is not numerous till the following month, when the pairing commences.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     36
+    ],
+    [
+     106,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "In the southern portion of the North Island, and throughout the wooded parts of the South Island, it is comparatively common.",
+     "text": "In the southern portion of the North Island, and throughout the wooded parts of the South Island, it is comparatively common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     38
+    ],
+    [
+     106,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "It is seminocturnal in its habits, and its long, shrill cry at night is generally the first intimation we get that it has arrived in the land.",
+     "text": "It is seminocturnal in its habits, and its long, shrill cry at night is generally the first intimation we get that it has arrived in the land.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plentiful",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 106,
+   "page": "74",
+   "lines": [
+    [
+     106,
+     39
+    ],
+    [
+     106,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 106,
+     "page": "74",
+     "text_layer": "It appears to be most plentiful in November and December, becoming scarcer in January and disappearing altogether by the end of February.",
+     "text": "It appears to be most plentiful in November and December, becoming scarcer in January and disappearing altogether by the end of February.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n105/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     9
+    ],
+    [
+     107,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "In the early dawn and during the cool hours of the morning, the Long-tailed Cuckoo resorts to the low underwood and brushes; but although its cry may be frequently heard, it isnot easy to find the bird, inasmuch as the sound, though produced within a few yards of the listener, has the effect on the ear of one coming from a remote distance. ‘This species, in fact, appears, like some others of the same family, to be endowed with a sort of natural ventriloquism, and its apparently far-off cry is often very deceptive.",
+     "text": "In the early dawn and during the cool hours of the morning, the Long-tailed Cuckoo resorts to the low underwood and brushes; but although its cry may be frequently heard, it is not easy to find the bird, inasmuch as the sound, though produced within a few yards of the listener, has the effect on the ear of one coming from a remote distance. This species, in fact, appears, like some others of the same family, to be endowed with a sort of natural ventriloquism, and its apparently far-off cry is often very deceptive.",
+     "differences": [
+      {
+       "text_layer": "isnot",
+       "scan": "is not"
+      },
+      {
+       "text_layer": "‘This species",
+       "scan": "This species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     15
+    ],
+    [
+     107,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "While searching for his food the Koheperoa moves about with much activity; but as soon as the sun is up he betakes himself to the top branches of a kahikatea or other lofty tree, where he remains closely concealed till sunset.",
+     "text": "While searching for his food the Koheperoa moves about with much activity; but as soon as the sun is up he betakes himself to the top branches of a kahikatea or other lofty tree, where he remains closely concealed till sunset.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "note",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     17
+    ],
+    [
+     107,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "He continues to utter, at intervals of ten or fifteen minutes, his prolonged shrill note (quite distinct from all other sounds of the forest, and very pleasant to hear) till about noon, when he remains perfectly silent for two hours or more.",
+     "text": "He continues to utter, at intervals of ten or fifteen minutes, his prolonged shrill note (quite distinct from all other sounds of the forest, and very pleasant to hear) till about noon, when he remains perfectly silent for two hours or more.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "night",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     21
+    ],
+    [
+     107,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "During the quiet summer nights, too, his note may be heard at intervals till break of day.",
+     "text": "During the quiet summer nights, too, his note may be heard at intervals till break of day.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     24
+    ],
+    [
+     107,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "Lizards and large insects form its principal diet; but it also plunders the nests of other birds, devouring alike the eggs and young.",
+     "text": "Lizards and large insects form its principal diet; but it also plunders the nests of other birds, devouring alike the eggs and young.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     25
+    ],
+    [
+     107,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "From the stomach of one which I shot in December 1856, I took the body of a young bird (apparently a Piopio), partly fledged and only slightly mutilated, showing the enormous capacity of the Cuckoo’s throat.",
+     "text": "From the stomach of one which I shot in December 1856, I took the body of a young bird (apparently a Piopio), partly fledged and only slightly mutilated, showing the enormous capacity of the Cuckoo’s throat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "insects",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     28
+    ],
+    [
+     107,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "The large nocturnal beetle (Prionoplus reticularis), the various species of Deinacride and Phasmide, the Kekereru or fetid bug, the large bush Cicada, and different kinds of spiders and caterpillars, all contribute to the support of this bird; for I have found their remains in abundance in the stomachs of specimens I have dissected.",
+     "text": "The large nocturnal beetle (Prionoplus reticularis), the various species of Deinacridæ and Phasmidæ, the Kekereru or fetid bug, the large bush Cicada, and different kinds of spiders and caterpillars, all contribute to the support of this bird; for I have found their remains in abundance in the stomachs of specimens I have dissected.",
+     "differences": [
+      {
+       "text_layer": "Deinacride",
+       "scan": "Deinacridæ"
+      },
+      {
+       "text_layer": "Phasmide",
+       "scan": "Phasmidæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     33
+    ],
+    [
+     107,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "As already stated, it is accustomed to rob the nests of other birds; and whether from this or some other cause, it is an object of constant persecution tothe Tuior Parson bird.",
+     "text": "As already stated, it is accustomed to rob the nests of other birds; and whether from this or some other cause, it is an object of constant persecution to the Tui or Parson bird.",
+     "differences": [
+      {
+       "text_layer": "tothe Tuior",
+       "scan": "to the Tui or"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "chase",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     34
+    ],
+    [
+     107,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "The instant one of these birds shows itself, the Tui commences its pursuit, chasing it from tree to tree, and fairly driving it out of the woods.",
+     "text": "The instant one of these birds shows itself, the Tui commences its pursuit, chasing it from tree to tree, and fairly driving it out of the woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     39
+    ],
+    [
+     107,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "Very little is at present known of the breeding-habits of this species.",
+     "text": "Very little is at present known of the breeding-habits of this species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice8",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 107,
+   "page": "75",
+   "lines": [
+    [
+     107,
+     40
+    ],
+    [
+     107,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 107,
+     "page": "75",
+     "text_layer": "My own belief is, that it performs itself the duty of incubation, and then abandons its young to the Grey Warbler",
+     "text": "My own belief is, that it performs itself the duty of incubation, and then abandons its young to the Grey Warbler",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n106/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "native",
+     "size1",
+     "len",
+     "ext",
+     "voice1",
+     "range1",
+     "arrive",
+     "habitat1",
+     "voice2",
+     "plentiful",
+     "voice4",
+     "food2",
+     "note",
+     "night",
+     "food4",
+     "food5",
+     "insects",
+     "nest1",
+     "chase",
+     "nest2",
+     "voice8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 105,
+   "parts": [
+    [
+     "Exp. p. 139,",
+     "Gray, B. Tr."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 105,
+   "parts": [
+    "N. Z. Inst. vol. iii. p. 90 (1870)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 106,
+   "parts": [
+    [
+     "It is, however,",
+     "rare bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 106,
+   "parts": [
+    [
+     "I have a note,",
+     "in April."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 107,
+   "parts": [
+    [
+     "As an instance",
+     "late birth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 107,
+   "parts": [
+    [
+     "He continues to",
+     "or more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 107,
+   "parts": [
+    [
+     "As soon, however,",
+     "food again."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 107,
+   "parts": [
+    [
+     "During the quiet",
+     "break of day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 107,
+   "parts": [
+    [
+     "This species is",
+     "this group."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food6",
+   "leaf": 107,
+   "parts": [
+    [
+     "The large nocturnal",
+     "have dissected."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 107,
+   "parts": [
+    [
+     "The instant one",
+     "the woods."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 107,
+   "parts": [
+    [
+     "I have actually",
+     "a stream."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 107,
+   "parts": [
+    "In the first place it is L2",
+    {
+     "leaf": 108,
+     "p": [
+      "difficult to conceive",
+      "young Cuckoo."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 108,
+   "parts": [
+    [
+     "Strange as such",
+     "imploring throat!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 108,
+   "parts": [
+    [
+     "My artist, Mr.",
+     "Prince’s Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 108,
+   "parts": [
+    "An egg, forwarded to me some years ago by the Rev."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 108,
+   "parts": [
+    [
+     "R. Taylor, of",
+     "in breadth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 108,
+   "parts": [
+    [
+     "I ought to state,",
+     "quite certain."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "native",
+  "size1",
+  "len",
+  "ext",
+  "voice1",
+  "range1",
+  "arrive",
+  "habitat1",
+  "voice2",
+  "plentiful",
+  "voice4",
+  "food2",
+  "note",
+  "night",
+  "food4",
+  "food5",
+  "insects",
+  "nest1",
+  "chase",
+  "nest2",
+  "voice8"
+ ]
+}

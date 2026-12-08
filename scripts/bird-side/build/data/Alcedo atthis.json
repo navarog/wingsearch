@@ -1,0 +1,957 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Alcedo atthis",
+ "common": "Common Kingfisher",
+ "card": {
+  "id": 84,
+  "common": "Common Kingfisher",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 26,
+  "egg_limit": 5.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Kingfishers have a third eyelid that protects their eyes while hunting underwater.",
+  "power": "Steal 1 [fish] from another player's supply and cache it on this bird. They gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 135,
+   "page": "122",
+   "lines": [
+    [
+     135,
+     24
+    ],
+    [
+     135,
+     24
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 135,
+     "page": "122",
+     "text_layer": "1035. Alcedo ispida. The Common Kingfisher.",
+     "text": "1035. Alcedo ispida. The Common Kingfisher.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Alcedo ispida, “The Common Kingfisher”: the card's bird under an older name, as found in British India",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n135/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     10
+    ],
+    [
+     136,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "Length about 7; tail 1*4; wing 2*75 to 3*1; tarsus *37; bill from gape 1*9.",
+     "text": "Length about 7; tail 1·4; wing 2·75 to 3·1; tarsus ·37; bill from gape 1·9.",
+     "differences": [
+      {
+       "text_layer": "1*4",
+       "scan": "1·4"
+      },
+      {
+       "text_layer": "2*75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "3*1",
+       "scan": "3·1"
+      },
+      {
+       "text_layer": "*37",
+       "scan": "·37"
+      },
+      {
+       "text_layer": "1*9",
+       "scan": "1·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap35",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     12
+    ],
+    [
+     136,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "Fig. 35.—Head of A. ispida",
+     "text": "Fig. 35.—Head of A. ispida",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     21
+    ],
+    [
+     136,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "Throughout Europe and Asia, extending to the Malay Archipelago.",
+     "text": "Throughout Europe and Asia, extending to the Malay Archipelago.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     22
+    ],
+    [
+     136,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "In the British Indian area, this bird is only wanting in the Himalayas, where it is rarely met with far above the base of the mountains, though it abounds in Kashmir.",
+     "text": "In the British Indian area, this bird is only wanting in the Himalayas, where it is rarely met with far above the base of the mountains, though it abounds in Kashmir.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     24
+    ],
+    [
+     136,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "It is of course most common in well-watered countries and comparatively rare in forest-tracts.",
+     "text": "It is of course most common in well-watered countries and comparatively rare in forest-tracts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     26
+    ],
+    [
+     136,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "The smaller race A . bengalensis occurs throughout South-eastern Asia; the larger, typical A. ispida only occurs within Indian limits in Sind and Baluchistan, but inter¬ mediate forms are common.",
+     "text": "The smaller race A. bengalensis occurs throughout South-eastern Asia; the larger, typical A. ispida only occurs within Indian limits in Sind and Baluchistan, but intermediate forms are common.",
+     "differences": [
+      {
+       "text_layer": "A . bengalensis",
+       "scan": "A. bengalensis"
+      },
+      {
+       "text_layer": "inter¬ mediate",
+       "scan": "intermediate"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     30
+    ],
+    [
+     136,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "The Common Kingfisher frequents streams of all sizes, marshes, tanks, irrigation-channels, road-side ditches, flooded paddy-fields, and even the sea-shore, anywhere, in fact, where small fish may be found, and perches on a tree or stump, and very often on a reed, or any post of vantage overlooking the water; from its perch it plunges after its prey.",
+     "text": "The Common Kingfisher frequents streams of all sizes, marshes, tanks, irrigation-channels, road-side ditches, flooded paddy-fields, and even the sea-shore, anywhere, in fact, where small fish may be found, and perches on a tree or stump, and very often on a reed, or any post of vantage overlooking the water; from its perch it plunges after its prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     35
+    ],
+    [
+     136,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "It lives mainly on fish, occasionally on tadpoles or water-insects, but it is rarely, if ever, seen away from water.",
+     "text": "It lives mainly on fish, occasionally on tadpoles or water-insects, but it is rarely, if ever, seen away from water.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     37
+    ],
+    [
+     136,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "Very often these little Kingfishers are in pairs and they are exceedingly pugnacious, each pair driving away all others of the same species.",
+     "text": "Very often these little Kingfishers are in pairs and they are exceedingly pugnacious, each pair driving away all others of the same species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     39
+    ],
+    [
+     136,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "It has a peculiar whistling cry or call, frequently uttered.",
+     "text": "It has a peculiar whistling cry or call, frequently uttered.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     40
+    ],
+    [
+     136,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "Its flight is very swift and straight, generally just above the surface of the water.",
+     "text": "Its flight is very swift and straight, generally just above the surface of the water.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 136,
+   "page": "123",
+   "lines": [
+    [
+     136,
+     41
+    ],
+    [
+     136,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "123",
+     "text_layer": "It breeds in India from January to June, earlier in the South of India than in the North,",
+     "text": "It breeds in India from January to June, earlier in the South of India than in the North,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4b",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 137,
+   "page": "124",
+   "lines": [
+    [
+     137,
+     2
+    ],
+    [
+     137,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "124",
+     "text_layer": "but in some parts it breeds at other seasons.",
+     "text": "but in some parts it breeds at other seasons.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n137/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 137,
+   "page": "124",
+   "lines": [
+    [
+     137,
+     2
+    ],
+    [
+     137,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "124",
+     "text_layer": "It digs in a bank immediately over water, usually a stream, a narrow hole, about 2 feet in depth and rarely more than 2 inches in diameter, terminating in a chamber about 5 inches in diameter and 3 or 4 high, in which 5 to 7 eggs are laid, very often on a few fish-bones.",
+     "text": "It digs in a bank immediately over water, usually a stream, a narrow hole, about 2 feet in depth and rarely more than 2 inches in diameter, terminating in a chamber about 5 inches in diameter and 3 or 4 high, in which 5 to 7 eggs are laid, very often on a few fish-bones.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n137/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 137,
+   "page": "124",
+   "lines": [
+    [
+     137,
+     7
+    ],
+    [
+     137,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "124",
+     "text_layer": "The eggs are white and glossy and measure -8 by *68.",
+     "text": "The eggs are white and glossy and measure ·8 by ·68.",
+     "differences": [
+      {
+       "text_layer": "-8 by *68",
+       "scan": "·8 by ·68"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n137/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size3",
+     "cap35",
+     "range2",
+     "habitat1",
+     "habitat2",
+     "range3",
+     "food1",
+     "food2",
+     "habits1",
+     "voice1",
+     "habits2",
+     "range4",
+     "range4b",
+     "size4",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 135,
+   "parts": [
+    "Nat. i, p. 179 (1766); Sharpe, Mm."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 135,
+   "parts": [
+    [
+     "Fast fiers. ii,",
+     "Murray , Vert."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 135,
+   "parts": [
+    "Nat. i,p 450 (1788); Blyth, Cat. p. 49; Horsf."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 135,
+   "parts": [
+    [
+     "Sr M, Cat. p.",
+     "p. 46; id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 135,
+   "parts": [
+    [
+     "Ywrnan Hoped., Aves,",
+     "Bom. p. 101."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 135,
+   "parts": [
+    [
+     "Grown and nape",
+     "wing-coverts greenish"
+    ],
+    {
+     "leaf": 136,
+     "p": [
+      "123 blue, each",
+      "and throat."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 136,
+   "parts": [
+    [
+     "Bill black; basal",
+     "coral-red {Sharpe)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 136,
+   "parts": [
+    [
+     "The former has",
+     "temperate regions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 137,
+   "parts": [
+    [
+     "F. iv, p. 383,",
+     "(nec Sivamson)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 137,
+   "parts": [
+    [
+     "F. vi, pp. 84,",
+     "Hume, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 137,
+   "parts": [
+    [
+     "F. ix, p. 247;",
+     "Davison, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 137,
+   "parts": [
+    [
+     "F. x, p. 351;",
+     "xvn, p. 160."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 137,
+   "parts": [
+    [
+     "Length about 6*2;",
+     "gape 1-8-2-2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 137,
+   "parts": [
+    [
+     "This Kingfisher is",
+     "m Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 137,
+   "parts": [
+    [
+     "It is more common",
+     "locally distributed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 138,
+   "parts": [
+    [
+     "Very similar to",
+     "woodland streams."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 138,
+   "parts": [
+    [
+     "The eggs, 4 to",
+     "-78 by *69."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size3",
+  "cap35",
+  "range2",
+  "habitat1",
+  "habitat2",
+  "range3",
+  "food1",
+  "food2",
+  "habits1",
+  "voice1",
+  "habits2",
+  "range4",
+  "range4b",
+  "size4",
+  "nest1"
+ ]
+}

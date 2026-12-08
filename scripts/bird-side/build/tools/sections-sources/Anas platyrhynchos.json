@@ -1,0 +1,26 @@
+{
+ "bird": "Anas platyrhynchos",
+ "files": {
+  "sections/wikipedia/Mallard.html": {
+   "url": "https://en.wikipedia.org/wiki/Mallard",
+   "fetched": "2026-12-06T17:01:55Z",
+   "bytes": 885540,
+   "sha256": "08459fc6bb64d906775e39cb78d4aa3b7e633e3476fab6882ae6309754772d6d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25348.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25348.json",
+   "fetched": "2026-12-05T02:43:27Z",
+   "bytes": 252233,
+   "sha256": "46729b4f9742208d0ea2308fb3fac5c4a786508381c3960df6f18c83158c1aaa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25348.html": {
+   "url": "https://www.wikidata.org/wiki/Q25348",
+   "fetched": "2026-12-06T17:02:16Z",
+   "bytes": 928336,
+   "sha256": "d3e92c3c3d145b0f3a4b22a11fb2e3b6890d0f42adc882084c8db7f8c87bd54c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

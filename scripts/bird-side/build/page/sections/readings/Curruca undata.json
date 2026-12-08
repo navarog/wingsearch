@@ -1,0 +1,998 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Curruca undata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom the Dartford warbler came close to dying out. After the winter of 1962/1963, a severe one, only ten pairs were left in the whole country.",
+   "key_sha256": "e89270b4755f90b450f19bfbb07c4a6b526353d467218e5de5ba1cbeec7ac472",
+   "note": "The grounds say the birds 'almost died out […].' 'After the winter … only ten pairs were left' fairly restates that drop.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "pairs63",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs left, 1962/1963: 10 pairs",
+   "key_sha256": "3de33cdf80ad2b726647f89dc512e0d2da242c3c76da0b4bdced4e2f49f2fec4",
+   "note": "The grounds give 'just ten pairs' for 1962/1963. The figure and unit match.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "pairs06",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in 2006: over 2,500 pairs",
+   "key_sha256": "f2316b16341dbed40482b87a093858c648940b0cb46c06c8f48573f7a8555a17",
+   "note": "The grounds say 'more than 2,500 […]', which 'over 2,500 pairs' renders exactly.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book knew the danger: severe winters, it says, are apt to cut the bird’s numbers down greatly.",
+   "key_sha256": "cf14b84850a5da48d067c16cf4b066ced8d78f6ad6a6fdc0547fdbab61522f74",
+   "note": "Saunders' 'An Illustrated Manual of British Birds, 1899' is a book of that year. 'In severe winters its numbers are liable to be greatly reduced' is kept, with 'apt to' standing for 'liable to'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet the species can recover well, given good habitat and kind temperatures and rainfall: it nests again and again, and a high share of its young survive.",
+   "key_sha256": "3f2451f0b07646903688c232d96f5cc02be4164df3d854d8677ece5e3d55383e",
+   "note": "This follows 'can recover well […].'",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13 cm",
+   "key_sha256": "28d535b567dc335d61d2db4729fc4bbabfde2cc5405ed3e370ed9f0d3bd2ccf5",
+   "note": "The grounds say 'a small, 13 […]', so the length matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is long and thin, the bill thin and pointed. That long tail tells it from other warblers.",
+   "key_sha256": "f85f7bccf48f510e8b0a613f99d4a2fe6c279d240906d14ac08946fb35fd9dab",
+   "note": "This follows 'a long thin […]' and 'distinguished by its […].'",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is grey-brown above and a dull reddish-brown on the underside, but for a dirty white patch in the middle of the belly. The throat has light speckles, and a red ring runs round the eye.",
+   "key_sha256": "ca4c1f63baaf0b08007827e4ba7254f8cb5ffa8d47b0ea4c1e23c9ef69d571d1",
+   "note": "This follows 'adult male has […]' and 'light speckles on […].'",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are usually paler on the underside and not so grey on top. Young birds look like females.",
+   "key_sha256": "f8978ab8b0af8831235cb524182d2dd4df4291748bff602037382db841b977b3",
+   "note": "The grounds say the 'adult female […]', and the hedge 'usually' is kept. They also say 'Juvenile birds are […].'",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in heather. It also lives in open fields where the scrub is in a poor state.",
+   "key_sha256": "5ccf1498c57e8e59e044a7b64fbfb625bde872783d59ad92c4a16aa79d5bfe01",
+   "note": "This follows 'inhabits open fields […]'. 'Scrub … in a poor state' is a plain rendering of 'degraded scrub brush'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it chiefly on “furze-covered commons”.",
+   "key_sha256": "fb9ab03357de6353fbc4b5da1385d27ae58f86dc8e2d78066881f53488ee63a4",
+   "note": "The book says \"chiefly frequenting furze-covered commons\" and is Saunders' Manual of 1899. The hedge \"chiefly\" is kept.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south of England its breeding places are heaths, at times near the coast. There it nests in common heather or common gorse.",
+   "key_sha256": "29aac96f15c39290fc4d1797803a66280dfa1f134c9af22f455c8ccc4714ba31",
+   "note": "The source says \"In southern England […] … or common heather\". The line keeps \"sometimes\" as \"at times\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it may come into towns and other built-up places, but there too it always feeds inside shrubs.",
+   "key_sha256": "8c78920c8c5254898197e714fbadf0eb98f08795157738d4672bba75f48bc7db",
+   "note": "The source says \"In winter it […]\". The line keeps \"may\" and \"always\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly an insect-eater. Spiders, beetles, butterflies and caterpillars are among what it eats.",
+   "key_sha256": "7f44c5d037d737ac08c06123f6a4488d9c9f893aef57ffbfea579393a1d445eb",
+   "note": "The source says \"mostly insectivorous, eating […]\". The line keeps \"mostly\", and \"among what it eats\" claims no more than the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says old and young alike feed chiefly on moths and other insects, with wild fruits added in autumn.",
+   "key_sha256": "4e1b30ec0e61e96aec4d9c082373bb554ae30297237a85c9dc9355c9a142b9b4",
+   "note": "The book says \"The food of both old and young consists principally of moths and other insects; but in autumn wild fruits are added\", and it is Saunders, 1899. \"Chiefly\" stands for \"principally\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "a967a84d03e5b58b963fb14416516557f0b9b2409d9feef37bf1555f239331d3",
+   "note": "The source says \"The clutch is […]\". \"Usually\" keeps the hedge, and the span matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "47077a52c113b7a00dafeaf063d49f8f7025e79f1776e4f14e885c73bd39fff3",
+   "note": "The source says \"The eggs are […]\". The figure and its name match; leaving out the sitter is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 10–14 days",
+   "key_sha256": "da29cd551b0ea6f9ffd02582469fcf9edc47504dd7b69cc4c52becca6c6a4add",
+   "note": "The source says \"The nestlings fledge […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a compact cup set in a dense bush, usually no more than 60 cm from the ground. The bushes it nests in have thorns.",
+   "key_sha256": "438f28e43758d43cb9dc6efb0be979f6d57e5f10639f77ffab5c837751a36b00",
+   "note": "The source says \"compact cup-shaped nest … in dense bushes […]\" and \"It nests in […]\". The line says no more.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: white or, now and then, pale green, with brown speckles that sometimes gather at the larger end. The shell is smooth and glossy.",
+   "key_sha256": "13f08cd11eafdd8b9f4dcaf855948f39666617788c126a42fe4fb381265438d9",
+   "note": "The source says \"smooth and glossy […]\". The hedges \"occasionally\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "broods1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For southern France and Spain, laying starts early in April; for southern England, in mid-April. Usually the birds raise two broods in a year, occasionally three.",
+   "key_sha256": "0930f778c5589e7e72aba789e9e9b06bb8e6265a6bcaa9e24efbed2b41ff871d",
+   "note": "Matches \"eggs are laid […]\" and \"Usually two and […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a skulking little bird, most of all in dull, rainy weather.",
+   "key_sha256": "8814f1cf16e43f0ea3eebb2fcbbe740dd3f75669ed338b463f5eecbc88031ba5",
+   "note": "Saunders 1899: \"a skulking little bird, especially in dull rainy weather\". \"Most of all\" renders \"especially\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are of quiet, muted colours. Against old wood, sunny greyish wood or dry, dead plants, in the places it prefers, the bird blends in.",
+   "key_sha256": "d83d07b96a5d7b076dec21196d940d99a4a46f623678524625c0eb0144e8ca1a",
+   "note": "Restates \"unobtrusive and muted […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is a rattling warble, and a distinctive one.",
+   "key_sha256": "b0462d839fca645adadef9b9735215096535792a40ebefeb81a98ab4503256f4",
+   "note": "\"The song ... is a distinctive […].\"",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its usual note as pit-it-chou, and a scolding cha-cha for when the bird is irritated.",
+   "key_sha256": "0fd3288873f940036baf86001068b5bbf9b4c7978c8c4ea02ba5ab99b5be8d35",
+   "note": "Saunders 1899, p. 56: \"The usual note is a pit-it-chou ... a scolding cha-cha is emitted when the bird is irritated.\"",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book, each land is filled whole though the book says less: the south of England, “suitable localities” in France, “many parts” of Portugal and Spain. Of France, Portugal and Spain the main part is drawn. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "b060635190735e4c24088bdb7482ede9106babed3f25e8db317cdc9cfba992ba",
+   "note": "The legend fills England for \"resident ... in the south\", France for \"suitable localities\" and Portugal and Spain for \"many parts\", the last three as \"main part\". The places named but not drawn are listed as the map's text shows. \"Filled whole\" is softened by the next sentence's \"main part\", which matches the legend.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "size1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Europe, in its warmer parts, and the north-west of Africa are its home. The lands where it breeds lie to the west of a line between southern England and Italy’s heel.",
+   "key_sha256": "62db7becc87df4da9ae5b2d1f9fcb9a6adcd0cb43a9a58b4f40cee12bca50fdd",
+   "note": "\"from the warmer […]\" and \"breeding range lies […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s largest populations are on the Iberian peninsula, and Spain has the largest numbers. Others live in south Wales, southern England, Italy and much of France.",
+   "key_sha256": "3665caf91b9cfd05e82841ffdb947a3219619e42e86906f88961b3ba78efbb28",
+   "note": "\"largest European populations ... in the Iberian […]\" and \"The largest numbers […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Africa has it only in small areas of its north. It winters in northern Algeria and northern Morocco.",
+   "key_sha256": "4340a7e8fc3dffa96c838c7936ec6114be1a244273ead970dbefc1788df0ecad",
+   "note": "\"In Africa it […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it stays the whole year where it breeds; there is some migration, but it is limited.",
+   "key_sha256": "6011ffd1a24a9884400814f58a026481ebb0b6e5fbf2a6d46655e938ffdc1835",
+   "note": "\"usually resident all […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimates for 2012 put the whole population between 1.1 and 2.5 million pairs of breeding birds. Spain alone was believed to hold 983,000 to 1,750,000 pairs.",
+   "key_sha256": "69023c56b86e9301d5d7164e99cedbd4c245073648a4a95e45b95656fd0f77a4",
+   "note": "Matches \"The total population […]\" and \"in Spain where […]\"; the hedges \"estimated\" and \"believed\" are kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spain’s population appears to be going down. The reasons probably include the loss of suitable habitat.",
+   "key_sha256": "99bebad55336bb4c62aee3807f8b432bdf6a71da4687960fde12d6c3949b2b14",
+   "note": "Keeps both hedges of \"For reasons that […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forecasts built on climate say: over 60% of today’s range in Europe may have stopped suiting the bird by 2080. Evidence says it is under way already: numbers have fallen severely in France and Spain.",
+   "key_sha256": "0b4990660e9a5e9a2378d4827902dd99926297f3190b5fe84732efadb9b9600c",
+   "note": "\"more than 60 […]\" by 2080 and \"severe declines in […]\" are rendered faithfully, with \"may\" kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s5",
+    "wp:Status_and_conservation/p4/s6"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sensitive to drought as well, which affects how well it breeds or brings heath fires. So it was in England in 1975 and 1976, when virtually all the young birds failed to live through their first year.",
+   "key_sha256": "677eddb5a600c0baacb81eecbcd00f800395be5fae7daef7996b6c5e44d36535",
+   "note": "Follows \"sensitive to drought […].\"",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes a male puts up several simple nests, known as cock nests, and the female chooses one of them. More usually both birds build the nest they breed in.",
+   "key_sha256": "c536b6455565c4616f9f5f0c3d6041cadf763bf27583fbaa7bfd892436a43680",
+   "note": "\"The male sometimes […]\": the hedges \"sometimes\" and \"more usual\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two or three pairs can live in one patch of gorse, and even a careful watcher may walk past it and think nobody is at home, says an 1899 book.",
+   "key_sha256": "8f6c619da0c8dc26eb4d9584bd60f6a85b133b8083b8564542db24176e3071f5",
+   "note": "Saunders 1899: \"a patch of gorse holding two or three pairs may be easily passed over, even by a careful observer, as untenanted\". The \"may\" is kept and the source is the 1899 book.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lands abruptly, as if landing were an afterthought, an 1899 book says. For an instant it spreads its long, thin tail, as if to keep its balance.",
+   "key_sha256": "cb500f327ef83b1b7d5815d089faa374492184c8b35073927aa89e7f78e41f87",
+   "note": "Saunders 1899: \"alighting in an abrupt manner as if the action were the result of an after-thought; the long meagre tail being spread for an instant, as if to aid the bird ... to retain its balance\".",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named for Dartford in Kent: near there, on Bexley Heath, the ornithologist John Latham obtained two specimens. An 1899 book gives the year as 1773.",
+   "key_sha256": "83faff73cfe2771eeea6de1cff815175a595b329d61449999b611b8577e2bca9",
+   "note": "Wikipedia gives \"two specimens ... obtained by ... John Latham from […]\". The year 1773 and the naming come from Saunders 1899: \"derives its trivial name from the fact that it was first obtained near Dartford in 1773, by Latham\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, undata, comes from Medieval Latin undatus, “with wavy markings”.",
+   "key_sha256": "b578d4060dfb924581e1130731013fb9d335573d28cec6fa7c3469397e8c5879",
+   "note": "\"The specific epithet […]'\"; the name Curruca undata shows undata is the second word.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes its usual note pit-it-chou, and says the French name Pitchou comes from it.",
+   "key_sha256": "0fd4ed15bb6cbf2181bf83b3d3d0c5c3728f2e2295b98deceda6cf62c1784651",
+   "note": "Saunders 1899: \"The usual note is a pit-it-chou, whence the French name Pitchou\".",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives one weight, and it is an egg’s: an average, in its part on breeding, which this page does not show. Read for it: Wikipedia, “Dartford warbler”, the revision of 9 November 2026: the section Breeding has one sentence with a weight, the average weight of an egg; no sentence, list, table, caption or box gives the weight of a bird. Wikidata, item Q110257524, as it stood on 21 August 2026: no mass. Saunders, 1899, pp. 55–56: the passages of the bird’s account give a length and no weight.",
+   "key_sha256": "44f7aefdc1f0f0d736fc67e8c9f3aceda718d16b6c308fc91a5f231377fa7989",
+   "note": "The only weight in the article is Breeding s9, \"a weight of […]\" of an average egg. No list, table, caption or box gives a bird's weight. Wikidata has no P2067, and the book passages give only \"Length 5·1 in.\""
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both rows count the United Kingdom. Since 1963 there has been a period of warming climate.",
+   "key_sha256": "7cf177ac4cfe29cd1ee512b194cfeeb3263c7a863e142f57acbe0ea736344096",
+   "note": "\"the national population [of the United Kingdom] dropped to just […]\" and \"the UK population […]'\" both count the UK. \"A period of […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”, cherries for “fruits”. “Caterpillars” and “beetles” are Wikipedia’s words; “fruits” is an 1899 book’s word, for the wild fruits of autumn.",
+   "key_sha256": "8a22e9b7f99ce6a01b0ca5bb2ff37c4b67f584cd32fefab69d4628372e4ee62a",
+   "note": "The beetle picture is described as \"an Egyptian scarab\" and held as a stand-in, as are the cherries. \"caterpillars ... beetles\" are Wikipedia's words, and \"in autumn wild fruits are added\" is the 1899 book's.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “nearly all the southern counties from Cornwall to Kent inclusive, especially in Hampshire (and the Isle of Wight), Surrey and Sussex; sparingly in the valley of the Thames, and perhaps in some of the Midland counties; while it has been observed in Cambridgeshire and undoubtedly nests in Suffolk and Norfolk”, and the map does not draw it: counties, an island and the valley of a river: the map’s set has no area of any of these names.",
+   "key_sha256": "b62d3bc3d3dc59e50f2389ec99b2ccad260c4f46efec5c485045b2a2267af857",
+   "note": "The words name counties (Cornwall, Kent, Hampshire, Surrey, Sussex, Cambridgeshire, Suffolk, Norfolk), \"the Isle of Wight\" and \"the valley of the Thames\". The map as given draws none of them. The set's full list is not in the grounds, but the drawn areas are only countries and their parts.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the foot of the Western Pyrenees eastward”, and the map does not draw it: a direction from the foot of a range of mountains; no area of the map’s set has that name.",
+   "key_sha256": "2397b41eb344eda197ff6777be2533586e44ff04f3682552b5c98660974fd553",
+   "note": "\"from the foot of the Western Pyrenees eastward\" is a direction from a range of mountains, and no drawn area bears that name.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the orange-gardens of Murcia, while it nests in the sierras of the south”, and the map does not draw it: the gardens of one place and ranges of mountains: no area of the map’s set has these names.",
+   "key_sha256": "7da940240b1c50bd8221c438d310c59f698aa1170aa2564f8efe2af928aca097",
+   "note": "\"the orange-gardens of Murcia\" are gardens of one place and \"the sierras of the south\" are ranges of mountains. Neither is among the drawn areas.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it has been recorded from Lower Egypt and Palestine; but in Europe its eastern range is hardly known to extend beyond Italy and Sicily, the bird seldom reaching Malta”, and the map does not draw it: Lower Egypt and Palestine are named only for records, which the page takes for stragglers; Italy and Sicily are named as a limit, how far east in Europe the range is known to go; Malta the bird seldom reaches.",
+   "key_sha256": "f6e8616e4d0e0fbc7eb713c00882280ea4bfc6e22b9d8a4bffc13ef36f604366",
+   "note": "\"it has been recorded from Lower Egypt and Palestine\" names records only. \"its eastern range is hardly known to extend beyond Italy and Sicily\" is a limit, and \"the bird seldom reaching Malta\" matches the note's reading.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Italy and Wales, which a sentence of Wikipedia’s adds; of Wales that sentence names only the south. Morocco and Algeria are drawn “All year” for the book’s word “resident”; the small line below has the bird wintering in the north of both.",
+   "key_sha256": "6254cafb52099bede883d4cc300b1bedb8fbb6f7af3a501c8bdd61e3bdb18db5",
+   "note": "The map gives Lives: France, Portugal, Spain, Italy, Wales and All year: England, Morocco, Algeria. Italy and Wales rest on \"in Italy and […]\" (only the south of Wales). \"In Morocco and Algeria it is also resident\" carries All year, and the page line rests on \"wintering in northern […]\".",
+   "rests_on": [
+    "voice1",
+    "size1",
+    "size1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Status_and_conservation/p3/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “more generally distributed in England”. The legend’s word rests on: “it may be described as a resident species in the south”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ceb69903e14d57aba7441f952edfd08540585e71d1f0cefd30c6f3213e8ce123",
+   "note": "\"more generally distributed in England\" names England. \"it may be described as a resident species in the south\" carries All year, though only for the south, which by context means the south of England. Under the rule, meaning only part of the area is no fault.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found throughout France in suitable localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ced574e55a177f602c5fef6ed54ea0ecead7d5654dae98e5f501d898043256a",
+   "note": "\"It is found throughout France in suitable localities\" names France and says the bird is found there, which carries Lives.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in many parts of Portugal and Spain it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc81a25332e18c48ce95389525c5c644e2979eb851ae699f68a7734be3af7264",
+   "note": "The book says \"in many parts of Portugal and Spain it is common\", so the bird is found in Portugal, which fits \"Lives\". The book means only parts of the land, which the rule allows.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in many parts of Portugal and Spain it is common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec9b124d3fb0a9b3e991ff1b2a1845d9c8134aa3ef006c932ed1f7b78792f2d9",
+   "note": "The book says \"in many parts of Portugal and Spain it is common\", so the bird is found in Spain, which fits \"Lives\". The book means only parts of the land, which the rule allows.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Morocco and Algeria it is also resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32225aef721c65c1217128f6e889ce4c00e1393a391a17cc6670f2ab09214786",
+   "note": "\"In Morocco and Algeria it is also resident\": resident means the bird stays the whole year, which fits \"All year\" for Morocco.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Morocco and Algeria it is also resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b8be096f17d646397b49938ab87bd777d37ec0e12c33c83491e13b525c36f15d",
+   "note": "\"In Morocco and Algeria it is also resident\": resident means the bird stays the whole year, which fits \"All year\" for Algeria.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy” is filled and listed under “Lives”, for these words of Wikipedia’s: “Italy”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e7ed64a1bb218e3ad285a9a717ca04fbf1eb6192c85915f2cd3be055cd9762de",
+   "note": "\"others in much […]\" names Italy as a place where populations live, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “Wales”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c733a8f381de6c7e812126a55e683e8781afdba69d8d44b8106601756801b59e",
+   "note": "\"southern England and […]\" names part of Wales as a place where the bird lives. By the page's clause, a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "35d9c798f2e543872748e1087a8afe503606b0d6dddaa634d0d83133fb839d6a",
+   "note": "\"classed by the […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "92861c3ccd0a864c547bf76a3c84c46129b82df88aec338e625d99f1ba94db1c",
+   "note": "\"classified as Near […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hard winter",
+   "key_sha256": "23a46844e46e3934325254df17996c3a7c14a69f7290c7cff15abf26ddbe70bd",
+   "note": "Everything under the title turns on \"the severe winter […]\" and the book's line on severe winters, so \"The hard winter\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p4/s1",
+    "range3",
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "d78f9076cf3330f0c628b34ee7aed70819eba6803e9e56f2c13c6bfe3b218707",
+   "note": "The figure stands on Wikidata's \"wingspan: 16 centimetre\", and \"Wings spread\" is a plain name for wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "5c24213eaec9c84ad4e10ad576cede41fe53e28f0d020db3cb2f7b764c726a33",
+   "note": "The 16 cm wingspan comes from Wikidata's item Q110257524, so 'Wikidata's figure' is correct.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "99526aceab6bcfe3d1d9d686b62dbe7b750b03eb8aa9c6443be04745a647980e",
+   "note": "'a small, 13 […]' gives the bird's length, which the 13 cm row shows.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d6a279aa7c492597eeaff366226a614a3d97d28d917448d2a92fcc6fe43e1a44",
+   "note": "Wikidata says 'wingspan: 16 centimetre', so the row name 'Its wings, spread' fits the figure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f094e45fab0add29d6da1e78fcdef0d1028214d1f24d7894513180cfdb9daaef",
+   "note": "Everything under the title is size (13 cm, 16 cm wingspan) or appearance (tail, bill, plumage of male, female and juvenile).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "8000705a4fb6dc284c443e44bab39474f3f4f93a277d01487fae1befd1b7b9e6",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, so it is an 1899 book.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Behaviour and voice",
+   "key_sha256": "c7abcfd24e1a92c9493aebe735935ad3100e5ef75d63a39389e8ac7ef596b013",
+   "note": "Skulking, song and calls fit 'Behaviour and voice'. The line about muted plumage blending with dry plants and old wood describes appearance or camouflage, not behaviour or voice.",
+   "rests_on": [
+    "habits1",
+    "wp:Description/p1/s2",
+    "wp:Feeding/p2/s1",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "951617a6dc5097a55f9c2f8bb48474006b76d68789c49a70e8e1d23f2d5eed70",
+   "note": "Everything under the title is about size or appearance: the 13 cm length, the 16 cm wingspan, the long thin tail and pointed bill, the muted plumage, and the colours of male, female and young. \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6830dc2eb78c4f1166ac81311abb578483f6d3a454a0bb8c3d1b80de2590d530",
+   "note": "Under the title stand the 1899 book's \"skulking little bird\", which is behaviour, and the rattling warble song and the pit-it-chou and cha-cha notes, which are voice. \"Behaviour and voice\" claims nothing more than that.",
+   "rests_on": [
+    "habits1",
+    "wp:Feeding/p2/s1",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "For the book, each land is filled whole though the book says less: the south of England, “suitable localities” in France, “many parts” of Portugal and Spain. Of France, Portugal and Spain the main part is drawn. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "8d35020bfa86bc805894dae7472830a3bab2b53586df11b6bb64507721e8c7ea",
+   "note": "The legend fills England whole (All year) for “more generally distributed in England” and “resident species in the south”. It also fills France, Portugal and Spain (main part) for “throughout France in suitable localities” and “in many parts of Portugal and Spain”, and the map text lists the undrawn places the book names, so the line matches its grounds.",
+   "rests_on": [
+    "voice1",
+    "range1",
+    "size1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for the main part of Italy and for Wales, which a sentence of Wikipedia’s adds; of Wales that sentence names only the south. Morocco and Algeria are drawn “All year” for the book’s word “resident”; the small line below has the bird wintering in the north of both.",
+   "key_sha256": "554d464841d68536bdbacc5b3c3b0d1b4d889aa885fb98f0b8a50acfa1218bb5",
+   "note": "The legend shows Italy and Wales as Wikipedia's words from “in Italy and […]”, which names only south Wales. Morocco and Algeria are All year for the book's “resident”, and the page's line says “It winters in northern Algeria and northern Morocco”, which rests on “wintering in northern […]”.",
+   "rests_on": [
+    "voice1",
+    "size1",
+    "size1",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Status_and_conservation/p3/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Curruca undata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Italy”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "50330ca02aecad06bb81f71312210aca842e643fede48e2583d31ca39f89b7c8",
+   "note": "The sentence says the bird has populations “in Italy”, with no hedge, which carries “Lives” for Italy (main part).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

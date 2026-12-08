@@ -1208,6 +1208,55 @@
     "wp:lead/p2/s2",
     "wp:lead/p2/s2"
    ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s “Northern India”, and Russia in Asia for “Southern and Eastern Siberia”. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "efa2bd05ff72a94aace337528f05849efaa45ad4430105c40bccff956ab748e4",
+   "note": "The book says \"A winter visitor to Northern India\" and the bird \"is found in ... Southern and Eastern Siberia\". The rule allows a whole area to be filled for a part. The map's \"Named in the book, not drawn\" list holds Khandesh, Seoni, Raipur, North-eastern Africa and parts of Central Asia.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "Filled from a book of 1895; Kazakhstan and Saudi Arabia are added for sentences of Wikipedia’s. Africa and the rest of the Middle East, winter lands in the second line below, are not drawn. Eastern Europe is filled, though by the first line the bird bred in Europe only in the past.",
+   "key_sha256": "adb1411639cef8ac087926247cd654e0262ad449a8cf22f4103b6081bb2af07b",
+   "note": "The legend shows Kazakhstan and Saudi Arabia filled for Wikipedia's words and the rest filled from Blanford 1895. The second page line names eastern and southern Africa and the Middle East, and the map fills only Saudi Arabia there. The first line says \"It once bred in Europe too\", from \"the steppe eagle […]\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range2",
+    "wp:Breeding_range/p1/s1",
+    "wp:Wintering_range/p1/s6",
+    "wp:Breeding_range/p1/s1",
+    "wp:Breeding_range/p1/s2",
+    "wp:Wintering_range/p1/s1",
+    "wp:Wintering_range/p1/s4",
+    "wp:Wintering_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila nipalensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Mongolia, Southern and Eastern Siberia, and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0f5fe312cb6dcc691d6ad0bc68fec434415f3d9ec7f0c00b8febaaaf843faecc",
+   "note": "The book says \"this Eagle is found in ... parts of Central Asia, including Mongolia, Southern and Eastern Siberia\", so \"Lives\" is right. Siberia lies within Russia (in Asia), and the book means only its southern and eastern parts, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
   }
  ]
 }

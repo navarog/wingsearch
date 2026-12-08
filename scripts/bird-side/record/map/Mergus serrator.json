@@ -66,6 +66,22 @@
    "fact": "map5"
   },
   {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "map6",
+   "why": "the book says “This species breeds in”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map6w"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Scandinavia",
+   "fact": "map6",
+   "why": "the book says “This species breeds in”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "why_fact": "map6w"
+  },
+  {
    "area": "sub-northern-america",
    "kind": "breeds",
    "words": "northern North America",
@@ -73,7 +89,7 @@
    "source": "wikipedia"
   },
   {
-   "area": "NOR",
+   "area": "su-NOR",
    "kind": "lives",
    "words": "Norway",
    "fact": "mapw2",
@@ -85,11 +101,6 @@
    "words": "abundant in the Hebrides and Orkneys, though less frequent in the Shetlands",
    "why": "three groups of islands; no area of the map’s set has these names",
    "fact": "nd1"
-  },
-  {
-   "words": "Scandinavia",
-   "why": "the book writes only “Scandinavia” here and names no country of it",
-   "fact": "nd2"
   },
   {
    "words": "on the islands of the Baltic, as well as along its southern shores",

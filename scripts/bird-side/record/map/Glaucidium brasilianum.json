@@ -1,0 +1,48 @@
+{
+ "bird": "Glaucidium brasilianum",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazil",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRY",
+   "kind": "lives",
+   "words": "Paraguay",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ARG",
+   "kind": "lives",
+   "words": "Argentina",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Certhia familiaris",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf261",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two small birds clinging to the rough, knobbly bark of a tree. The upper one, seen from behind, has a thin down-curved bill, dark wings with pale marks and long pointed tail feathers; the lower one shows a pale underside.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving on cream paper of two small birds on a dark, scaly, knobbly mass of bark, with a thin trunk rising faintly behind. The upper bird is seen from the back, with a thin down-curved bill, dark wings carrying pale patches and long stiff pointed tail feathers pressed down against the bark; the lower bird shows a white breast and belly and its claws grip the edge of the bark. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the upper bird's head is turned in profile to the right with a speckled crown and a pale stripe over the eye, that the lower bird faces left and has the same curved bill, and that faint leaves, a small bush and a line-shaded sky fill the background.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf261",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 117, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top of the page is 117, beside the running head CERTHIIDAE, and the figure stands in the upper part of the page, above the heading THE TREE-CREEPER and the text. I searched the four enlarged quarters and found no signature, initials or monogram: the loose strokes in the lower corners are leaf outlines, grass and bark shading, not letters, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on any of these pictures (the page carries only the family name, the page number and the species heading), so that part is not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

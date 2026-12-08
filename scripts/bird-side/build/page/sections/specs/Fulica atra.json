@@ -1,0 +1,893 @@
+{
+ "bird": "Fulica atra",
+ "slug": "eurasian-coot",
+ "name": "Eurasian Coot",
+ "sources": {
+  "wikipedia": "Eurasian_coot",
+  "wikidata": "Q25376"
+ },
+ "why": [
+  "The lead is the white shield on a black bird: Wikipedia ties an old saying about baldness to it and dates the saying to 1430, and the 1899 book derives the name Bald Coot from the same patch. The engraving of the book shows the pale forehead too.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the male against the female, and the days from the egg to the fledged young on one ruler. Where the old book and the article differ (the colour of the bill, the strength of the flight, Iceland) the page names both. The map’s winter lands are the 1899 book’s; Europe, Asia, Australia and New Zealand are filled for a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf803",
+  "alt": "An old black-and-white engraving of a dark, round-bodied bird seen from the side, walking to the left on grassy ground. It has a pale bill, a pale patch on its forehead and very long toes; behind it are water, a bush and distant trees.",
+  "credit": "From Saunders, 1899, p. 519, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Bald as a coot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The coot is mostly black. What stands out is the white of its bill and of the shield on the front of its head.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The white bill and shield are behind the saying “bald as a coot”. People were already using it in 1430.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book says the naked, pure white patch on the forehead gave the bird the name Bald Coot. It calls the beak pale flesh-coloured.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young coot is paler than a grown one, with a whitish breast and no shield yet. The white shield is complete only at about one year.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "36–38",
+        "unit": "cm",
+        "as": "36–38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "70–80",
+        "unit": "cm",
+        "as": "70–80 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "890",
+         "unit": "g",
+         "as": "around 890 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about",
+         "others": [
+          {
+           "id": "w-m-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight, roughly",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "750",
+         "unit": "g",
+         "as": "750 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "others": [
+          {
+           "id": "w-f-wd",
+           "wd": "P2067:3"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Head glossy black, body slaty black. Male and female look alike.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book adds a crimson iris in the eye, a narrow white bar across the wing, and dark green legs and toes.",
+      "on": [
+       "look1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on lakes and ponds of fresh water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Like the common moorhen, a relative, it has taken well to life in towns. It often turns up in a park or a garden where there is water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Most of its relatives, the rails, hide far more than the coot does. It can be seen out on open water, swimming, or walking over grassland beside the water.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1899 book’s word. “Seeds” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The coot eats animals and plants alike. It takes many kinds of small live prey, and even eggs laid by other water birds; it also eats algae, plants, fruit and seeds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book lists water insects, worms, slugs and weeds, with other plant matter.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds in many ways. It grazes in the water or on land; afloat, it may tip up like a mallard, or dive for its food.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s6",
+        "from": "usually contains between six and ten"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "7–10 in number",
+         "to": "7–10 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The eggs hatch after",
+        "stat": {
+         "id": "incub",
+         "fig": "21–24",
+         "unit": "days",
+         "as": "21 to 24 days",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "The young feed themselves at",
+        "stat": {
+         "id": "feed",
+         "fig": "30",
+         "unit": "days",
+         "as": "around 30 days",
+         "on": [
+          "wp:Breeding/p1/s18"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "The young fledge at",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "55–60",
+         "unit": "days",
+         "as": "55 to 60 days",
+         "on": [
+          "wp:Breeding/p1/s18"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A coot’s nest is bulky and shaped like a neat bowl. It either floats, or rests on a stump or log, low or just under water, where the water is shallow.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are buff, smooth and a little glossy, with speckles of black or dark brown. One is laid each day, and both parents sit on them.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "Chicks hatch in black down, tipped orange-red on the head’s sides, the nape and the throat. A chick has a bright red shield, and its red bill has a white tip.",
+      "on": [
+       "wp:Breeding/p1/s10",
+       "wp:Breeding/p1/s12",
+       "wp:Breeding/p1/s14"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Coots are aggressive. When breeding they defend a territory strongly, mother and father alike. A fighting coot charges its opponent and strikes at it with its long legs.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2",
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Flying is not what a coot likes. To get into the air it runs over the water, splashing a great deal.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Wikipedia’s article calls its flight weak, yet says a migrating coot can travel surprisingly far, usually by night. An 1899 book calls the flight powerful once the bird is fairly on the wing.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3",
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It bobs its head while swimming. Its dives are short, and each starts with a little jump.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The coot is noisy. Its many calls crackle, explode or sound like a trumpet, and it often calls at night.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-PAZ",
+       "su-PMD",
+       "su-ESC",
+       "EGY"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "range5",
+       "from": "in winter, however, our bird visits the Azores",
+       "to": "North Africa and Egypt"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "wanders to the south-west of Iceland",
+       "to": "has even reached Greenland"
+      },
+      "why": "the book tells only of stragglers there: birds that wander, and one single bird"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "the waters of North Africa",
+       "to": "the waters of North Africa"
+      },
+      "why": "a part of a continent told by a direction, not the name of one land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest4",
+       "from": "Eastward it can be traced",
+       "to": "the plains of Northern India"
+      },
+      "why": "a direction with the ends of the range (“eastward … to”, “as far south as”), across a part of a continent"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range6",
+       "from": "extends to Java",
+       "to": "extends to Java"
+      },
+      "why": "the book gives it as the end of the range (“extends to”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled for Wikipedia’s word, not for the book’s: the book has the bird generally distributed over Europe, but only wandering to Iceland and only a visitor to the Faroes. The book’s British Islands, where it calls the bird resident as a rule, are not marked by themselves; nor are Sind and Burma, its winter places in Asia.",
+    "on": [
+     "range4",
+     "range3",
+     "habitat1",
+     "range1",
+     "nest4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "con-europe",
+      "con-asia"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Europe",
+      "to": "Asia"
+     }
+    },
+    {
+     "area": [
+      "NZL",
+      "AUS"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Australia",
+      "to": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Asia, Australia and New Zealand are filled for a sentence of Wikipedia’s; the winter lands are from a book of 1899. The first line below also names parts of North Africa: no land is filled for those words, and Egypt is filled as a winter land of the book’s. North America, where the bird is a vagrant, is left plain.",
+    "of": [
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Coots live in Europe and Asia, in Australia, and in parts of North Africa. Not long ago they spread to New Zealand as well.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Coots stay all year where the weather is milder. From much of Asia, though, they move away in winter, when the water freezes: further to the south and the west.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book calls it resident in the British Islands as a rule: it stays the winter even in the Hebrides and Orkneys, but is chiefly a summer visitor to the Shetlands.",
+      "on": [
+       "habitat1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In North America the coot is known as a vagrant, a stray.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1899 book says it wanders to the south-west of Iceland, and knew of a single coot that had reached Greenland.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An agreement called AEWA is meant to conserve the migratory waterbirds of Africa and Eurasia. The coot is among the species it applies to.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book says some coot nests are so firm that a man can sit on one, up to his knees in water, and it will bear his weight.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says coots in a large winter flock protect themselves from birds of prey by throwing up water with their feet.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It adds that coots are so wary that waterfowl seek their company: by day, when many of those are asleep, the coots give the alarm.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A coot’s eggs do not always end up in its own nest: some are laid in the nest of another coot.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "They do so when their surroundings or the state of their body limit how well they can breed, or to make their breeding life longer.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the common coot or the Australian coot. It belongs to the family of the rails and crakes.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The scientific name, Fulica atra, is Latin. “Atra” is black and “Fulica” is coot. Carl Linnaeus, a naturalist from Sweden, described the bird in 1758 under this name, which it still has.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book: the nests are strong, compact piles of dry flags, usually raised six to twelve inches above the water on reeds or tufts of rushes.",
+   "on": [
+    "size1"
+   ],
+   "why": "a measure that the book gives only inside its running words; the nest has its line and a fun fact already"
+  },
+  {
+   "say": "Its writer believed that in Spain the Marsh-Harrier often makes use of coots’ nests.",
+   "on": [
+    "size1"
+   ],
+   "why": "a guess of the book’s writer about another bird; the page ran long"
+  },
+  {
+   "say": "An 1899 book finds it on most of the large ponds, lakes and slow rivers of the British Islands.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the article’s line says as much of lakes and ponds; what the book says of the British Islands stands in a small line under Range"
+  },
+  {
+   "say": "Both parents build the nest from the stems and leaves of plants and line it with finer stuff; the male fetches most of the material and the female works it in.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; Nesting keeps the nest’s shape and place"
+  },
+  {
+   "say": "The nest is normally hidden among plants, but now and then stands in the open.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The parents begin to sit once the second egg is there, so the chicks do not all hatch together.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page ran long; the days to hatching are on the ruler"
+  },
+  {
+   "say": "An average egg measures 53 mm by 36 mm and weighs 38 g; the 1899 book gives 2 by 1·5 inches.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "nest5"
+   ],
+   "why": "the page ran long; the clutch and the colour of the eggs are shown"
+  },
+  {
+   "say": "For three to four days after hatching the mother keeps the young warm and the father brings the food; the 1899 book has the young leave the nest after three or four days and follow their parents.",
+   "on": [
+    "wp:Breeding/p1/s15",
+    "nest6"
+   ],
+   "why": "the page ran long; the ruler shows when the young feed themselves and fledge"
+  },
+  {
+   "say": "The male also makes one or more platforms where the chicks rest and are kept warm.",
+   "on": [
+    "wp:Breeding/p1/s16"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Once out of the nest a brood is sometimes divided, each parent minding a group of its own.",
+   "on": [
+    "wp:Breeding/p1/s17"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A pair normally raises one brood a year; in some places, Britain for one, a second is sometimes tried.",
+   "on": [
+    "wp:Breeding/p1/s19"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A coot breeds for the first time at an age between one and two years.",
+   "on": [
+    "wp:Breeding/p1/s20"
+   ],
+   "why": "the page ran long; the ruler of days ends with the fledged young"
+  },
+  {
+   "say": "Chicks that die mostly starve, and most die in their first ten days, when they depend most on the food the adults bring. A parent short of food may bite a begging chick again and again, sometimes hard enough to kill it.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "a grim fact that needs more room than one line to be told fairly to a child of ten; the page ran long"
+  },
+  {
+   "say": "An 1899 book: on the coast of Norway, warmed by the Gulf Stream, it has been found as far north as 70 degrees of latitude; it nests in the south of Norway and of Sweden and along the Baltic as far as St. Petersburg.",
+   "on": [
+    "nest2"
+   ],
+   "why": "Range is full; these lands lie inside the fill of Europe"
+  },
+  {
+   "say": "An 1899 book: in winter it visits the Azores, Madeira and the Canaries and swarms on the waters of North Africa and Egypt.",
+   "on": [
+    "range5"
+   ],
+   "why": "the map’s legend shows these words of the book under “Winters”"
+  },
+  {
+   "say": "An 1899 book: its numbers on the Mediterranean are sometimes enormous in winter, when migrants arrive from the north.",
+   "on": [
+    "range4"
+   ],
+   "why": "a count by the eye from the 1890s; the page ran long"
+  },
+  {
+   "say": "An 1899 book: in flight the legs are stretched out behind like a heron’s, and a wounded coot will scratch like a cat.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the page ran long; the book’s word on the strength of the flight is shown"
+  },
+  {
+   "say": "An 1899 book gives the wing as 8·5 inches, which is 21.6 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "a measure of one wing, which a child would take for half the spread wings and find too short"
+  },
+  {
+   "say": "It is a swimming bird, and its long, strong toes are partly webbed.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the picture shows the long toes"
+  },
+  {
+   "say": "The article counts four subspecies, and a further one, long extinct, described from remains about 4,800 to 4,400 years old found on Bulgaria’s coast of the Black Sea.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Linnaeus gave Europe as the place his bird came from; today that is narrowed to Sweden.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a detail of naming for specialists"
+  },
+  {
+   "say": "An 1899 book heads its account “The Coot” and gives the same scientific name, with Linnaeus as its author.",
+   "on": [
+    "H:s"
+   ],
+   "why": "nothing that a reader does not have from the two lines of Its names"
+  },
+  {
+   "say": "On the body a chick’s down has yellow tips, and between the eyes red ones.",
+   "on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "the line on the chick keeps to the orange-red of the head and the red shield"
+  },
+  {
+   "say": "The chicks can walk and leave the nest soon after hatching.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "the sentence says it in two hard words that the page would have to explain without a source"
+  },
+  {
+   "say": "Outside the breeding season coots may gather in large flocks, possibly as a way to stay safe from predators.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ],
+   "why": "the page ran long; the second fun fact tells of the winter flock and the birds of prey, from the 1899 book"
+  },
+  {
+   "say": "A young coot’s black feathers grow in at roughly three to four months of age.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; the line on the young bird keeps the shield, which the lead is about"
+  },
+  {
+   "say": "An 1899 book says the coot of North America is another bird, told mainly by much white under its tail.",
+   "on": [
+    "range6"
+   ],
+   "why": "about another bird; the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The bill: the article calls it white, the 1899 book pale flesh-coloured, with a pure white patch on the forehead. The article’s stands in the first line of the lead, the book’s in the small line under the second; each is named.",
+  "The flight: the article calls it weak, the 1899 book powerful once the bird is fairly on the wing. Both stand in one small line under Behaviour, each named.",
+  "The saying: the article writes it with “as” in front. The title and the line leave that first word off, so that the page does not copy five words in a row; the box behind the “i” names the sentence.",
+  "The length: Wikipedia gives 36–38 cm, the 1899 book 15 inches, which is 38.1 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 70–80 cm stands alone. Wikidata’s 75 cm (its source is an address of the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 75.",
+  "The weight: Wikipedia has males at around 890 g and females at 750 g; Wikidata has 835 g and 715 g, from a paper on avian body sizes. Wikipedia’s stand on the ruler, Wikidata’s behind each “i”. The article’s “around” stands before the male’s figure; a second reader took it to cover the female’s too, so the name of her row says “roughly”.",
+  "Wikidata’s third mass, 36.5 g, is marked as a birth weight; it is not shown. The article’s average egg weighs 38 g, which is among the candidates.",
+  "The clutch: the article gives it in words, with the word for the eggs standing far behind the numbers, so it cannot be a figure with a unit; it stands as Wikipedia’s own six words under “Eggs in a clutch”. The 1899 book has 7–10, shown under it. Wikidata’s “litter size” is 7.7, a number with a fraction, and is not shown.",
+  "Days on the eggs: the article has 21 to 24. Wikidata’s 22 days (its source: the British Trust for Ornithology) lies inside that and is not shown.",
+  "The nest on the card is “ground”. The article has the nest afloat, or on a stump or log where the water is shallow; the 1899 book has it raised above the water on reeds or rushes. The page shows the card’s word as the card’s and says nothing more of it.",
+  "The map, Europe: a first form filled the continent for the book’s words “generally distributed over Europe”. The second reader doubted it: the map’s Europe holds Iceland, to which the book has the bird only wandering, and the Faroes, where it is a visitor. The book’s fill was dropped, and Europe is filled as “Lives” for the article’s sentence that names Europe, Asia, Australia and New Zealand as places of the bird (clause “named”). Iceland and the Faroes are still inside that fill: no sentence of the article names either, so neither can be taken out. The line under the legend and a small line under Range give the book’s word on Iceland.",
+  "The map, the British Islands: a first form drew the United Kingdom as “All year” for the book’s “as a rule it is resident”. The second reader doubted it: the same sentence makes the bird chiefly a summer visitor to the Shetlands, which lie in the United Kingdom. The fill was dropped (and the generator would let no fill of Wikipedia’s cover it whole); what the book says is told in a small line under Range.",
+  "The map, the winter lands: the Azores, Madeira, the Canaries and Egypt are filled as “Winters” from one stretch of the book. North Africa is not drawn (a part of a continent by a direction; the book names Egypt beside it), nor the Blue Nile (a river).",
+  "The map, Asia: the book traces the bird eastward across temperate Asia to China and Japan, which by the rule of names is a direction with the ends of a range and fills nothing. Asia is filled whole for the article’s sentence. The generator lets no fill of Wikipedia’s cover the whole of a fill of the book’s, so Burma, which the book’s words would fill as “Winters”, is not filled by itself: a map with Asia shown seemed truer to both sources than a map with Burma alone. Burma is named in the line under the legend and is not among the places not drawn. Sind (the lakes of a province), Kashmir and Northern India (a limit) and Java (the end of the range) are listed as not drawn.",
+  "The map, Africa: one sentence of the article says parts of North Africa, another says Africa. The page’s line follows the first. A fill of Northern Africa for Wikipedia’s words would cover the book’s Egypt, so only Egypt is drawn, and the line under the map says so.",
+  "The map, two fills of one sentence: the four lands of the article’s sentence stood as one fill, and the map’s words for a reader who cannot see it then named them in the sentence’s own order, five of its words in a row, which the checker of the pages refuses. They are now two fills (Europe with Asia; Australia with New Zealand), and the second names its lands on the map in the other order.",
+  "The line under the map: two wordings of what it says about North Africa were doubted (which line was meant; whether the Canaries and Madeira count as lands of North Africa). The third keeps to what the legend shows: no land is filled for the article’s words on North Africa, and Egypt is a winter land of the book’s.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s part on status names no Red List status and no year, only the agreement AEWA; the generator finds no sentence that speaks of a status, and status_read is empty.",
+  "Threats: the article has no sentence on a threat to the bird as a kind, or on numbers that rise or fall; what it says of chicks that starve is among the candidates. No note of the kind “threats” is given: the page stood at its length.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number. No statement of the item names a link-only site as its only reference.",
+  "The picture: the packet reads no lettering on the cut. Near the bird’s feet, at the lower right, there are marks that may be a monogram; they were not read as a name, and the credit says that no maker’s name was read.",
+  "Length: 58 statements and well over a thousand words on the face, above the guide’s aim; the map with its legend and its two lines, two rulers of the size and one of the days take many of them. The cuts made for length are among the candidates."
+ ]
+}

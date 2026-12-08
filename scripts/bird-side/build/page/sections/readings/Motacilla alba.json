@@ -1,0 +1,1017 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Motacilla alba",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird wags its long tail nearly all the time. No habit of its is easier to see, and it gave the bird its common name.",
+   "key_sha256": "6e414e0384022069dc1dcb9acc2cb064e960e1dc83a70520083200d2ab9548e8",
+   "note": "The grounds give \"most conspicuous habit\", \"near-constant tail wagging\", \"long, constantly wagging tail\" and \"has given the species ... its common name\". Leaving out the genus is no fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Common as this wagging is, why the bird does it is poorly understood.",
+   "key_sha256": "df2e94bc8f4c37d47c231332053be51c2ba22c5bc1dfddf3e02a5b8821e0c75b",
+   "note": "The line matches \"In spite of […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two ideas have been put forward: the wagging may drive prey out of hiding, or show other wagtails that the bird gives way.",
+   "key_sha256": "960bc8b28bbcd5b70ec38aea4667deb1fc80c7693031956ec545e3f8b26ae498",
+   "note": "The line keeps the hedge of \"It has been […]\": \"may\" governs both ideas.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2004 a study had another idea: the wagging tells animals that might hunt the bird that it is watching out.",
+   "key_sha256": "4b466084c79f8d3de30b5012858bdb248e1a13855f04e6f70c35d0663463b128",
+   "note": "\"A study in […]\". \"Had another idea\" keeps the sense of a suggestion, and \"might hunt\" renders \"potential\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16.5–19 cm",
+   "key_sha256": "20e3af2f506b3cfffb95b796cabcfea738bc90b5be2ae423add63047633b019e",
+   "note": "\"16.5 to 19 cm ... in length\" is the general figure for the species. The longer East Asian subspecies (up to 21 cm) is left out, which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average weight: 25 g",
+   "key_sha256": "c763ee1c1e7d50e705b3325194d5590382d1d69385bbf64f3eece177c796cfd8",
+   "note": "The line matches \"Its average weight […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s male in summer: black head with a broad white mask, ashy back, mostly white below. The tail is black; its two outer feathers on each side are mostly white.",
+   "key_sha256": "f12827234b4be6f65e2473df06389b789f3feb698a3706b293784f28faf44f2d",
+   "note": "Coues 1903 gives \"Head black, with a broad mask of white\", \"tail black, the two lateral feathers on each side mostly white\", \"back and sides ashy; lower parts mostly white\". The source is rightly named as a 1903 book.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, the book says, there is less black; on the fore breast it forms a crescent.",
+   "key_sha256": "80f123545fb6eb40e548a3cca13415e974111fcc79a559fa1aacc7994a5b1d47",
+   "note": "The line matches \"In winter the black more restricted, that on the fore breast forming a crescent.\"",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "kinds1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are 9 to 11 subspecies of it in all. Head, back and wing colours, or other features, set them apart.",
+   "key_sha256": "b9a58d635a7e7cb62a4bb47ba67d27570cb2b0a9ac4f9c0a671740f0a096ae87",
+   "note": "The grounds say \"between 9 and […]\" and that they \"differ in the […]\". The line drops that some subspecies' validity is questionable, but the 9–11 span keeps the uncertainty.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "kinds1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Great Britain and Ireland the commonest subspecies is the pied wagtail, whose back is black.",
+   "key_sha256": "579139a2493b3ecc4a615ede0ac31d7846ec882f9363bb7414081b058c5fc434",
+   "note": "\"in Ireland and […] ... predominates\": \"predominates\" carries \"commonest\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open country is its home, often close to water and to where people live.",
+   "key_sha256": "6971c7cc5236ffd2c38a257a71be3f500af0857bc4e96edf4836b26bbbdf9f09",
+   "note": "\"of open country […]\". The line keeps \"often\" over both water and habitation.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For feeding it likes bare ground best: there it can spot its prey and chase it.",
+   "key_sha256": "9908a6f7be7b51d8fe06625f2f75a8efd756357ef847dd0cd12c7656c4c702a9",
+   "note": "\"prefers bare areas […]\". The line is a faithful plain rewording.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns, car parks and other paved places have become feeding grounds for it.",
+   "key_sha256": "2986acfa148332a27ad8ba20b65d111718220b4a0bdd09673640607c86906713",
+   "note": "\"In urban areas […]\". The line matches this.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of places. Deserts are not among them.",
+   "key_sha256": "55f2858bcc9d83cfd06e383d5029859928f748bc7f921c1934f072c7f5305bbe",
+   "note": "\"occupies a wide […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is insects of land and water and other small animals without a backbone. The exact mix differs from place to place.",
+   "key_sha256": "d88bdac406408b49ad0a6c969d5ce90870ef81dba14ba57ecdcf317c67504f63",
+   "note": "\"varies by location\" and \"terrestrial and aquatic […]\". \"Most of its food\" fairly renders \"major part\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the menu: dragonflies, spiders, worms, small snails, crustaceans, and maggots out of dead animals. Flies matter most of all.",
+   "key_sha256": "10a89ba9954cb6fb334aaf5da9428711b5fb98b58a75e4b56fda7c6f4077d432",
+   "note": "The items listed all appear in the ground (beetles are left out, which is allowed). \"most importantly, flies\" carries \"Flies matter most of all\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it does not migrate, it goes on eating insects all winter. That is somewhat unusual: most other insect-eating birds of temperate lands migrate, or turn to more plant food.",
+   "key_sha256": "becdd59cff1dcbf4c6e82b021ee535655fc967ea3fb1c6a5122e761a67298ed9",
+   "note": "\"somewhat unusual in […]\" and \"most other insectivorous […]\". The hedges \"somewhat\" and \"most\" are kept.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–8 eggs",
+   "key_sha256": "4d785dabf2212479f4f8e2ac7d2568191c6d24269ecbb17590711440165f560c",
+   "note": "\"Three to eight […]\". The span 3–8 matches; leaving out the usual 4–6 is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days before hatching starts: 12 days",
+   "key_sha256": "3cba58d36c6af2585e9c34d67bf9fdb728e751f4ef9438a9292452bbc9c78750",
+   "note": "\"The eggs begin […]\". The name \"Days before hatching starts\" and the figure 12 match.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "hatch-late",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days before hatching starts Sometimes as late […]",
+   "key_sha256": "052b9a510aa6c56648ac4de95096771ecc9133231cd91017dd6ec73eb10ec29e",
+   "note": "\"(sometimes as late […])\". The hedge \"sometimes\" and the figure 16 days are kept in the name and the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chicks fledge: 12–15 days",
+   "key_sha256": "5971504aa7e5fce71800274d6a343b202a1651d3ce6a61fe9d97b58f90592678",
+   "note": "The grounds say \"fledge after between […]\", which matches 12–15 days.",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest is a rough cup built of leaves, grass, twigs and other plant stuff. Its lining is soft and has animal hair in it.",
+   "key_sha256": "3e8a2608db53250c9aaeb4e3d9e04c2af31e6f1754d0d3496de6d7f6a503cec3",
+   "note": "The grounds describe the rough cup of twigs, grass, leaves […] within \"For second broods […]\". The line states it of the nest in general, so it may say more than the grounds. The lining with soft materials […] is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits in a hole or a crack: traditionally in the bank of a ditch or river, but buildings, bridges and walls serve too.",
+   "key_sha256": "064ef4b061c5e6fb7c471b728704507ed25cc3a7e3e7747d42aa0846907ab604",
+   "note": "The grounds say \"set into a […]\", which the line follows.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: cream, often with a faint turquoise or bluish-green tint, and with heavy reddish-brown spots. Average size: 21 mm by 15 mm.",
+   "key_sha256": "be31558435b43daeb5853225107b6efa49632688dd19ef275ae4edc2251aeedd",
+   "note": "The grounds say \"cream-coloured, often […]\". The hedge \"often\" and the average are both kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts the nest on the ground and calls the eggs white, speckled all over with brown.",
+   "key_sha256": "a024bfeebd45f597f65bd736b35a652df09db900510dcf40a454e2d7b8f73d50",
+   "note": "The grounds are Coues, Key to North American Birds, 1903: \"Nest on the ground; eggs … white, fully speckled with brown.\" The kind of source and the year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both build: he starts the nest and she finishes it. Both also sit on the eggs; she generally does it for longer, and at night.",
+   "key_sha256": "a7fd646965e38aacd2d09b3b113a61711ce41716467a789da9168fa967ce1489",
+   "note": "The grounds say \"male responsible for initiating … female for finishing\" and \"Both parents incubate … female generally does […].\" The line keeps \"generally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female form a pair (they are monogamous) and defend a territory for breeding.",
+   "key_sha256": "4490b03b9138dc534c9c3832b38c0fd0dd033b4d0f697998816bd8839f43212b",
+   "note": "The grounds say \"White wagtails are […].\" The line adds nothing beyond that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls “chissick”, a sharp sound. Compared with a pied wagtail’s version, the call is a little softer.",
+   "key_sha256": "a61d71d982b405a5b266fa276008d8017b9a113b57cf58efa2d571e9075cf1d2",
+   "note": "The grounds say \"a sharp chissick […]\", and the line keeps \"slightly\" as \"a little\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "cuckoo1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common cuckoo is known to use the white wagtail as a host. A wagtail whose nest has been used this way typically deserts it.",
+   "key_sha256": "d9d4ee88212940f4b8e711a0906df5580ae03c787c8c65fff52d766bf936595b",
+   "note": "The grounds say \"known to be […]\", and the line keeps \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "cuckoo1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A theory of Moksnes and others why: the wagtail is not big enough to shove the cuckoo’s egg out, and its bill is too short to pierce it.",
+   "key_sha256": "a5566185f0ef85289cf77cb3340be071e77a6ed6541068c64ad4502305364ff3",
+   "note": "The grounds say \"Moksnes et al […].\" The line presents this as a theory, as the source does.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "roost1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, a number of cities see large flocks come together to roost. Dublin is a notable one.",
+   "key_sha256": "fe52b49019c237f7d933c7ab1a2df0cd121c962e074d8106bbe72ce810516477",
+   "note": "Matches \"In a number […].\"",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each continent the book names is filled whole, though the book says only that the bird is widely spread there. Greenland, “occasional” in the book, is not drawn.",
+   "key_sha256": "29aeacc0f528f7c02c1eca73f104b5bb3b6cfc3ed2857c7e5f6c03e752533b65",
+   "note": "The book says \"wide distribution in Europe, Africa, and Asia, occasional in Greenland\". The legend fills Europe, Africa and Asia and lists Greenland as named but not drawn, so the line describes the map correctly.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of Asia and Europe is its breeding ground, up to latitude 75°N, and so are parts of North Africa.",
+   "key_sha256": "1895dc6cf5b146149b7dfe22355fa0a014181b72237f939c0d1d99dce56cc835",
+   "note": "Grounds: \"breeds ... in most of […]\" and \"throughout Eurasia up […]\". The line ties 75°N to Eurasia only and drops just the Arctic exception, which is an omission, not an addition.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Morocco’s mountains and western Alaska have breeding white wagtails too; in Alaska they are scarce.",
+   "key_sha256": "5f2ad76a65cc73492aff189d24558932326a384d1939063f263475c2b312b3c5",
+   "note": "Matches \"breeds in the […]\" and \"a toehold in […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe’s western half and the Mediterranean are mild enough for it to stay all year. Over much of its other range it is a migrant.",
+   "key_sha256": "4ef417a5ecf9ca35570bf66efdde5ab27ee7eb7fbb26943bf84d08d4e1fdec99",
+   "note": "Matches \"residents in the […]\". \"Much\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Europe’s breeders spend the winter round the Mediterranean and in Africa’s tropical and subtropical parts. Birds of Asia move to India, Southeast Asia and the Middle East, and North America’s birds winter in tropical Asia too.",
+   "key_sha256": "4dd1ca262f2a3d48235faabc715d55e8f79c8712a1f41e5f8747c0eabe14e936",
+   "note": "Matches \"Northern European breeders […]\", Asiatic birds to \"the Middle […]\", and \"North American population […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number of white wagtails is put at 130 to 230 million. Their range is large: an estimated 10 million square kilometres and more.",
+   "key_sha256": "bcb6a528b61d4a352e90d8698ac72a083a230f5407c358bf78f92a21b6b30c26",
+   "note": "Matches \"between 130 and […]\" and \"a large range […]\". The estimate hedge is kept.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has done well beside people: things people build give it places to nest, and more open ground gives it places to look for food.",
+   "key_sha256": "d1a02bdc5275a27d49984d81c24efedf0aaae4eb385e27980b70499999a99d68",
+   "note": "Matches \"adapted well to […].\"",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The longest life known in the wild: about 12 years",
+   "key_sha256": "b3996a76b0c241bffe451a5e8ac2016795a292b5db6c154099f3c1dbce34e171",
+   "note": "Matches \"the maximum lifespan […]\". The hedge \"about\" and the unit are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest was discovered inside a walrus’s skull.",
+   "key_sha256": "07919f0b1320988b6bc2c4bcbe3e59587cfc96e575ba068bc773665d0c8740e0",
+   "note": "Matches \"One nest was […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will nest in the company of other animals: above all in beavers’ dams, where there are any, and also inside golden eagles’ nests.",
+   "key_sha256": "9191784ce397a414b1c723e589a71bec8adeee667c2eeb2ff484448081dd5dd5",
+   "note": "\"particularly, where available […]\" is carried by \"above all in beavers’ dams, where there are any, and also inside golden eagles’ nests\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Latvia has it as its national bird, and Latvian folk songs often mention it.",
+   "key_sha256": "916110a7fdb91720a5ca6e1682e60ce65dddf7ce080d5c90d1e959bd51dd964b",
+   "note": "\"the national bird […]\": the line keeps \"often\" and adds nothing.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 and named it Motacilla alba. It still carries that name.",
+   "key_sha256": "4cfc8a542824a88f295d78a39c3b34516dc3f43996ebf3b63075d431cdcebcf0",
+   "note": "\"originally described by […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Latin word alba means “white”; a 1903 book explains the name the same way.",
+   "key_sha256": "3017d04ff0cffaa1831f136b18b095a8339902e85e4b5c9322e8beb84134b008",
+   "note": "\"alba is Latin […]'\" and Coues 1903, \"(Lat. alba, white.)\": the source is a book and the year is right.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Motacilla, the genus name, is Latin and first meant “little mover”. Certain writers of the Middle Ages took it for “wag-tail”, and that gave rise to “cilla”: a new word for “tail”, and false Latin.",
+   "key_sha256": "b33aecd3315c6492016b1cba20c73c1b56b4c71b211a24d418aa56204b69fad0",
+   "note": "\"originally meant 'little […]'\" is matched point for point.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "By these two measures the tail is about half of the bird’s length.",
+   "key_sha256": "0d02c90a6dd5d039b2059f86fd717febc083e70c5fb17c732bb4e5d1fbefcce8",
+   "note": "\"Length about 7.00\" and \"tail 3.75\" in inches give 17.8 cm and 9.5 cm. That is about 53%, so \"about half\" holds.",
+   "rests_on": [
+    "len",
+    "tail"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "1dc8b2f5c15f15a768f5cc5e13a7012b38a7e2eb6750726540625bce75fbadb0",
+   "note": "\"flies\" and \"beetles\" are Wikipedia's words in \"These range from beetles ... flies\". The beetle picture looks like a scarab and is judged a \"stand-in\".",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasional in Greenland”, and the map does not draw it: the book calls the bird only occasional there: a straggler, not a bird of that land.",
+   "key_sha256": "d5b2f4c2d816a22344af95278a0ca2172dc4e306951107ab7d2593271c83c3ed",
+   "note": "The book says \"occasional in Greenland\". Calling that a straggler is a fair reading of \"occasional\", and the map rule does not fill a straggler's land.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Africa and Asia are filled whole from a book of 1903. Of Africa the lines below say less: breeding in parts of the north, wintering in the tropical and subtropical parts. Morocco, Alaska, India and South-Eastern Asia are marked for sentences of Wikipedia’s; the Middle East and the Mediterranean are not marked as winter lands.",
+   "key_sha256": "e053e342dd59187c3955a0ee2e7d1dc2b120769d265de1e1c8dc1eef4d3d73bc",
+   "note": "The map lists Lives: Europe, Africa, Asia (from the book); Breeds: Morocco, Alaska; Winters: India, South-Eastern Asia. This matches \"breeds ... parts of North Africa\" and \"winter ... in tropical and […] no Middle East or Mediterranean winter fill is listed.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “wide distribution in Europe, Africa, and Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a564a89f8c27b41a63e6c88a9fcf313e88b77e1135f5a2d9be882bf4ec8b47af",
+   "note": "\"wide distribution in Europe\" names the area Europe and says the bird is found there, so it carries \"Lives\" for the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “wide distribution in Europe, Africa, and Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4245804de8b8e847ce7afc5f4c37d9c9446df3aef203e265f26723416cc5041d",
+   "note": "The book says \"wide distribution in Europe, Africa, and Asia\", which names Africa as a place where the bird is found. Under the rule the whole continent is filled even though the book likely means only parts of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “wide distribution in Europe, Africa, and Asia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "53efabcdf6db9c2368911eb1440f1ce396e9b89a9521a3f70887db50f0b0ed44",
+   "note": "The book says \"wide distribution in Europe, Africa, and Asia\", which names Asia as a place where the bird is found. Under the rule the whole area is filled even though the book likely means only parts of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Morocco”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0181509a3b7dc84d8d617422b6eeafb1618a5cf1f071cc2be853975be562cde9",
+   "note": "\"It also breeds […]\" says the bird breeds in a part of Morocco. By the page's clause, that part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "34a7fa48af961c946a2b23c4e40c996b3e6cc3074bc20a94bc83f87cf8999958",
+   "note": "\"breeds in ... western Alaska\" says the bird breeds in a part of Alaska. By the page's clause, that part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “India” and “South-Eastern Asia” are filled and listed under “Winters”, for these words of Wikipedia’s: “India, and Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "013de229ef3c3b79e3dd5131690a70156b4551c4dd5927c64a1e13a599c9fc0c",
+   "note": "The sentence speaks of where birds winter, and \"Asiatic birds […]\" names India and Southeast Asia as wintering places, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a20c4e061fbb577086a524cd9aa00bcecf5eacd75d5109e66879aae48d505d0a",
+   "note": "\"listed as being […]\" gives the same Red List status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "77b8b5a27f4e9e909d2492c2d64813cecbab7c4db56d72fc1f12a119a68d8bc8",
+   "note": "The sentence only says the species \"is […]. It states no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b7dfb3f2c4b46b105f2bfd31caa057a8f9763af0a06c1c448b44b138dd46d610",
+   "note": "\"evaluated to be […]\" is the same status, with no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2e57f74f5281e4972c856f798b15f3f2efcde3387b24399c7fd77a67b6bbc042",
+   "note": "\"rated as of […]\" is the same status, with no year.",
+   "rests_on": [
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole bird, in a 1903 book",
+   "key_sha256": "115c87f21f85b345da37ac631b99db4c78c59d856370bdb41f88e32f287366b6",
+   "note": "The row stands over \"Length about 7.00\" from Coues's 1903 Key, which is the whole bird's length. The page's \"about 17.8 cm\" keeps the hedge and converts 7.00 inches correctly.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail alone, same book",
+   "key_sha256": "77e6ef4f45a65924f018c8c8a7df4df1c141701c9cc35b25f8e1f1b6eff01d28",
+   "note": "Coues's 'tail 3.75' inches is about 9.5 cm, and the figure is of the tail alone from the same 1903 Coues book.",
+   "rests_on": [
+    "tail"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wagging tail",
+   "key_sha256": "db0b69566caace7f377cba7f3db08bc9a1710b18d09c9359a9ff723a06c61e2d",
+   "note": "The part rests on 'The most conspicuous […]' and the lines on why the bird wags, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p1/s2",
+    "len",
+    "tail",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "42f67353a4b64617fdae9244a8a1cc19daef485354e4ea766c84fd8bed2d7e70",
+   "note": "Wikidata's 'wingspan: 0.26 metre' is what the name 'Wings spread' stands over.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "065c25e822bdf7ea55ca915a98699b6eae6114cac5fff21d593ceb9281bb2eac",
+   "note": "The figure is Wikidata's: 'Wikidata's item of the bird (Q25399) says: wingspan: 0.26 metre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ca2d87ae849b7ab827efdf04cef77ebef6a4911ce0428461b7ddb6a608477123",
+   "note": "The part gives length, wingspan, weight, plumage and subspecies, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s3",
+    "size1",
+    "range1",
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often 4 to 6.",
+   "key_sha256": "ead1e459cdacc16391aaaf1ec7980fa633586bd9f0ddf400e3b34a1df3de03f8",
+   "note": "The sentence says 'with the usual […]', which 'Most often 4 to 6' matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "bf28f97b18c0760f6cc9aa49572af9f33c9531eaf2f414a82b3b9d7129dd5e90",
+   "note": "'eggs 3–5' is cited from Coues, Key to North American Birds, 1903, so 'A 1903 book' is the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "18b800df7489ff8c402d5e79a8b35a3eacaca6543299d3025eeea506be99eb9d",
+   "note": "The part covers monogamy and territories, the 'chissick' call, the cuckoo hosting and winter roosting, which is behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p3/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "59a40b3dc93e370d1fc7e2d9cd9db91df23def10227ca1dbc705230d9163250d",
+   "note": "The part covers the IUCN status 'least concern', population, range, adaptation to people and 'maximum lifespan in […]'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s6",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For a second brood, a female of the subspecies personata builds the nest alone: a rough cup of leaves, grass, twigs and other plant stuff. The lining is soft and has animal hair in it.",
+   "key_sha256": "7b8dc1d327ef209dfd738c7f927f643e9f5eca1fdef01833d99d0cdec8ef7992",
+   "note": "The grounds say that \"for second broods […]\" and that \"it is lined […].\" The line leaves out only the reason (the male is still feeding the young), which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "which",
+   "kind": "say",
+   "round": "614",
+   "verdict": "true",
+   "line": "Each continent the book names is filled whole, though the book says only that the bird is widely spread there. Greenland, “occasional” in the book, is not drawn.",
+   "key_sha256": "9fb470c07536165183dca786c335a934411cebc391411af24add3cab576640d7",
+   "note": "The book says only \"wide distribution in Europe, Africa, and Asia, occasional in Greenland\", and the map's words fill Europe, Africa and Asia and list Greenland as \"Named in the book, not drawn\". The line says exactly this.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "614",
+   "verdict": "true",
+   "line": "Europe, Africa and Asia are filled whole from a book of 1903. Of Africa the lines below say less: breeding in parts of the north, wintering in the tropical and subtropical parts. Morocco, Alaska, India and South-Eastern Asia are marked for sentences of Wikipedia’s; the Middle East and the Mediterranean are not marked as winter lands.",
+   "key_sha256": "51d2d652e60047dd7609fddc734ca320ce9c3d23d2287f2f6cba6cf9040e1ce9",
+   "note": "The 1903 book fills the three continents. Wikipedia says \"parts of North Africa\" for breeding and \"tropical and subtropical Africa\" for winter. The map marks Morocco, Alaska, India (main part) and South-Eastern Asia, and its winter list has neither the Middle East nor the Mediterranean.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Motacilla alba",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "614",
+   "verdict": "true",
+   "line": "On the map the areas “India (main part)” and “South-Eastern Asia” are filled and listed under “Winters”, for these words of Wikipedia’s: “India, and Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "06b309b57fb47127ecb64590b18402ce0310d97f7081b51040543f36b088164a",
+   "note": "In \"Northern European breeders […]\", \"move to\" stands in the same winter clause, so India and Southeast Asia are named as winter places, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

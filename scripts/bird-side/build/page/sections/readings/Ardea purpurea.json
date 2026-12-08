@@ -1004,6 +1004,211 @@
     "wp:Distribution_and_habitat/p1/s4",
     "wp:Distribution_and_habitat/p2/s3"
    ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "The main part of France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the main part of the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. The Canaries are filled, though the book says “rarely”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "a45e0ea052c5f6405f00c2bb57af922be11eae09e7bafb2cb5361c6f907ae675",
+   "note": "The legend and map grounds match each claim. France (main part) is filled for 'the marshy districts of the Loire, and in some parts of the south and east of France'. Holland, the Spanish Peninsula and Abyssinia are drawn as the Netherlands, Spain/Portugal and Ethiopia, the Canaries are filled despite '(rarely)', and 'Named in the book, not drawn' lists the rest.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are drawn as their main parts, in Europe, though the book names only Holland and parts of France.",
+   "key_sha256": "2aa202b3369e36b9dc0ef0171758c9b674130cd7cea280efce5ef7cc62cc34e5",
+   "note": "The map grounds show Senegal and Madagascar filled for Wikipedia's 'breeds in Senegal … and in Madagascar' and every other fill from the 1899 book. Only the Netherlands, France, Spain and Portugal are filled in Europe and nothing in Asia, while the lines below reach to Lake Balkhash and the Philippines. The book names 'Holland' and 'some parts of … France'.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Its nesting-places nearest to our shores are in Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0eb84f9b154cb48c662ecb1f9b152cbb4ab6f42ff7f15bd017ce1ea95638f21d",
+   "note": "'Its nesting-places … are in Holland' names the land by an older or shorter name for the Netherlands and says the bird nests there, which carries Breeds. Holland may strictly mean only part of the country, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e8e96f456f675c7955086ea2c6e645b8f205db9415ad264e53acf7828a947dac",
+   "note": "'it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France' names France and says the bird breeds there. The book means only parts of France, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aa0f5ed7fdeb1fcbf62fd731c127f767868a6444aefa04d26ed1f6ac89704359",
+   "note": "The book says it is found in 'the Canaries (rarely)'. That hedge may mark the bird as only a rare visitor or straggler there, which the page's rule says is not filled, so the 'Lives' fill is not clearly carried.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "which",
+   "kind": "say",
+   "round": "952",
+   "verdict": "true",
+   "line": "The main part of France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the main part of the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. The Canaries are filled, though the book says “rarely”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d227ff343160144a488baba410ee2c9218c0e67332e96b361866710fb245f062",
+   "note": "The legend and map grounds show France, the Netherlands, Spain and Portugal filled as main parts, Abyssinia drawn as Ethiopia, and the Canaries filled despite \"the Canaries (rarely)\". \"Named in the book, not drawn\" lists Belgium, Central Germany to Southern Russia, and Cape Colony and Madagascar, so the line describes the map as its grounds give it.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "952",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are drawn as their main parts, in Europe, though the book names only Holland and parts of France.",
+   "key_sha256": "ffa61cbc2752573fbf6528b517502ee244f61b2d7182e54f63766b67d767025f",
+   "note": "The fills come from Saunders 1899, except Senegal and Madagascar, which rest on Wikipedia's \"breeds in Senegal ... and in Madagascar\". In Europe only the Netherlands, France, Spain and Portugal are filled and nothing in Asia, while the lines below name Lake Balkhash, the Philippines and the Amur; the book names only Holland and parts of France.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "952",
+   "verdict": "doubt",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in Madeira, the Canaries (rarely)”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "603dd75c76db87e2d1e7a47da9e8397e73e6088b5ea14c6a11ef405b4d3183ca",
+   "note": "The book says \"It is found in Madeira, the Canaries (rarely)\". \"Rarely\" may mean only an occasional or straggling bird, which the rule does not fill, so filling the whole area under \"Lives\" may drop the hedge.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "which",
+   "kind": "say",
+   "round": "953",
+   "verdict": "true",
+   "line": "The main part of France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the main part of the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "fc0b54d553c2e23573f9cd21424534280821a9160973c1fd8647395d323e64a4",
+   "note": "The legend gives France (main part) for “the marshy districts of the Loire, and in some parts of the south and east of France”, Netherlands (main part) for Holland, Spain and Portugal (main parts) for “the Spanish Peninsula”, and Ethiopia for Abyssinia. The map's words list “Named in the book, not drawn” items, which matches what the line says of “About this map”.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "953",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are drawn as their main parts, in Europe, though the book names only Holland and parts of France.",
+   "key_sha256": "6094b547a526a7ca6ddfec0fd2852ae3cc8a6e276ab3d2e3740df267e14c97c0",
+   "note": "The legend credits Senegal and Madagascar to Wikipedia's “breeds in Senegal … and in Madagascar” and every other fill to Saunders 1899. The filled European lands are only the Netherlands, France, Spain and Portugal, with none in Asia, while the lines below name Europe to Lake Balkhash and Asia to the Philippines and the Amur. The book names Holland and “some parts” of France.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map6w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+   "key_sha256": "7b5e767644f96a08ed1fb6135fe88a89bd2f2a26131c9943a8c65824fe28f749",
+   "note": "The book says \"It is found in Madeira, the Canaries (rarely)\", so it does call a land rare for the bird. The ruling itself is the map owner's and is stated as such.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "The main part of France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the main part of the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "6bc5a7222677c6eaf5b3b7c1f5b8a692d82adf9322f3b4b08b1b760e6d6dc017",
+   "note": "The legend fills France (main part) for \"the marshy districts of the Loire, and in some parts of the south and east of France\". It fills Netherlands for \"Holland\", Spain and Portugal for \"the Spanish Peninsula\" and Ethiopia for \"Abyssinia\". The not-drawn list holds Belgium, Central Germany to Southern Russia, and Cape Colony, as the line says.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in Madeira, the Canaries (rarely)”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d4e759c98cb6bb7e0c87ec9535a6a193f0e0090c5b6bb8f1d54fe5b1de532f91",
+   "note": "\"It is found in Madeira, the Canaries (rarely)\" names the Canary Islands by a shorter name and says the bird is found there. By the 7 Dec 2026 ruling that rare is not a straggler, filling it under Lives holds.",
+   "rests_on": [
+    "range2"
+   ]
   }
  ]
 }

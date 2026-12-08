@@ -1,0 +1,26 @@
+{
+ "bird": "Haliaeetus leucogaster",
+ "files": {
+  "sections/wikipedia/White-bellied_sea_eagle.html": {
+   "url": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle",
+   "fetched": "2026-12-06T15:55:17Z",
+   "bytes": 490794,
+   "sha256": "fb21f89d71cd7df94fa8a8d7c132e0d35820cb6bba18618036589553416a5bb0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q45974.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q45974.json",
+   "fetched": "2026-12-05T03:07:21Z",
+   "bytes": 168087,
+   "sha256": "6847c50c25b70a2dd48994a7ec5dcad8e535e2bc27b71c9d882044cc43aedf88",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q45974.html": {
+   "url": "https://www.wikidata.org/wiki/Q45974",
+   "fetched": "2026-12-06T15:55:27Z",
+   "bytes": 590311,
+   "sha256": "7d6e4758a4bc6c2bb25b0703d6924f9be7d8e47ee67e03d2349adf24ef7c795b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

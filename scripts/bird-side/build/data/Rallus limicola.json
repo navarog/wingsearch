@@ -1,0 +1,534 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rallus limicola",
+ "common": "Virginia Rail",
+ "card": {
+  "id": 595,
+  "common": "Virginia Rail",
+  "set": "promoUS",
+  "points": 5.0,
+  "wingspan_cm": 35,
+  "egg_limit": 5.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Virginia rails are secretive waterbirds that inhabit both freshwater and saltwater marshes.",
+  "power": "Discard any number of [card] from your hand, then draw that many [card]. Draw 1 additional [card].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     9
+    ],
+    [
+     336,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "R. virginia'nus. (Fig. 598.) VIRGINIA Rail. Little Red-breasted Rail. Small Mud-hen.",
+     "text": "R. virginia'nus. (Fig. 598.) Virginia Rail. Little Red-breasted Rail. Small Mud-hen.",
+     "differences": [
+      {
+       "text_layer": "VIRGINIA Rail",
+       "scan": "Virginia Rail"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "R. virginianus, “Virginia Rail”: the card's bird under Coues's name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “virginia” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "virginia'nus",
+        "picture_has": "virginia′nus",
+        "class": "quotes"
+       }
+      ],
+      "note": "Everything else agrees (names in capitals and small capitals as type style; RED-BREASTED and MUD-HEN have a small capital after the hyphen). The only difference is the form of the stress mark after 'virginia': print has a short slanting stroke like a prime (′), words have a straight apostrophe (').",
+      "words": "R. virginia'nus. (Fig. 598.) Virginia Rail. Little Red-breasted Rail. Small Mud-hen.",
+      "then": "kept: the mark after “virginia” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book in this build (the reader named the two forms of the one mark, and nothing else)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     10
+    ],
+    [
+     336,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Coloration exactly as in elegans, of which it is a perfect miniature.",
+     "text": "Coloration exactly as in elegans, of which it is a perfect miniature.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     10
+    ],
+    [
+     336,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Length 8.50- 10.50; extent about 14.00; wing 400, always under 4.50; tail 1.50; bill 1.35-1.65; tarsus 1.25-1.50; middle toe and claw 1.50-1.75.",
+     "text": "Length 8.50–10.50; extent about 14.00; wing 4.00, always under 4.50; tail 1.50; bill 1.35–1.65; tarsus 1.25–1.50; middle toe and claw 1.50–1.75.",
+     "differences": [
+      {
+       "text_layer": "8.50- 10.50",
+       "scan": "8.50–10.50"
+      },
+      {
+       "text_layer": "wing 400",
+       "scan": "wing 4.00"
+      },
+      {
+       "text_layer": "1.35-1.65",
+       "scan": "1.35–1.65"
+      },
+      {
+       "text_layer": "1.25-1.50",
+       "scan": "1.25–1.50"
+      },
+      {
+       "text_layer": "1.50-1.75.",
+       "scan": "1.50–1.75."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     10
+    ],
+    [
+     336,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Length 8.50- 10.50",
+     "text": "Length 8.50–10.50",
+     "differences": [
+      {
+       "text_layer": "8.50- 10.50",
+       "scan": "8.50–10.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8.50–10.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.6–26.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     11
+    ],
+    [
+     336,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "extent about 14.00",
+     "text": "extent about 14.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "14.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "35.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     12
+    ],
+    [
+     336,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Temperate N««rth America, chiefly eastern U. S., migratory, abundant, both in fresh and salt marshes.",
+     "text": "Temperate North America, chiefly eastern U. S., migratory, abundant, both in fresh and salt marshes.",
+     "differences": [
+      {
+       "text_layer": "N««rth",
+       "scan": "North"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     13
+    ],
+    [
+     336,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Breeds commonly in New England and corresponding latitudes; winters in Southern States chiefly and S. to Cuba and Guatemala.",
+     "text": "Breeds commonly in New England and corresponding latitudes; winters in Southern States chiefly and S. to Cuba and Guatemala.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     15
+    ],
+    [
+     336,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Although a regular migrant along the Atlantic coast, it never occurs in such immense numbers as the Carolina Rail.",
+     "text": "Although a regular migrant along the Atlantic coast, it never occurs in such immense numbers as the Carolina Rail.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     16
+    ],
+    [
+     336,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Eggs like those of elegans in color, but much smaller about 1.25 X 0.95.",
+     "text": "Eggs like those of elegans in color, but much smaller about 1.25 × 0.95.",
+     "differences": [
+      {
+       "text_layer": "1.25 X 0.95",
+       "scan": "1.25 × 0.95"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     18
+    ],
+    [
+     336,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "The bird is well known to gunners, who always distinguish it tVom the King Rail and the Clapper, but sometimes call it by the name of the former, with some qualifying term, and sometimes stoutly maintain that it is the male of the Carolina Rail.",
+     "text": "The bird is well known to gunners, who always distinguish it from the King Rail and the Clapper, but sometimes call it by the name of the former, with some qualifying term, and sometimes stoutly maintain that it is the male of the Carolina Rail.",
+     "differences": [
+      {
+       "text_layer": "tVom",
+       "scan": "from"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size1",
+     "len",
+     "ext",
+     "habitat1",
+     "range1",
+     "range2",
+     "nest1",
+     "voice1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "look",
+  "size1",
+  "len",
+  "ext",
+  "habitat1",
+  "range1",
+  "range2",
+  "nest1",
+  "voice1"
+ ]
+}

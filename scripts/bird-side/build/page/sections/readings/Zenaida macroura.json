@@ -1,0 +1,994 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Zenaida macroura",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “mourning” in its name is for its call, which sounds sad.",
+   "key_sha256": "0434c114de31c31ae5998250fa2ee535b9958849928235aee47bd616a637b1cb",
+   "note": "\"comes from its […]\": \"doleful\" is fairly put as \"sounds sad\".",
+   "rests_on": [
+    "wp:Taxonomy/p7/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males call like this to draw females. A listener may at first take the sound for an owl’s.",
+   "key_sha256": "fe0c87ddbb7614987e719d07a9607eb7bf3eb0bb2a136d4118bf4ff71466c73e",
+   "note": "\"uttered by males […]\": the line keeps the \"may\" and the \"at first\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that in the mating season, where these doves are many, their cooing sounds on every side.",
+   "key_sha256": "359c6839c5668c24268ca15874e9a9f53d2a95fca98aabb19a67ac86a85030c0",
+   "note": "The grounds show Coues, Key to North American Birds, 1903, so \"a 1903 book\" is right. \"Resounds on every hand\" is rendered as \"sounds on every side\", and the condition \"where these birds are numerous\" is kept.",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 31 cm",
+   "key_sha256": "63b800820e273f67330dfae474a477bdc67b8d960d04037898ae640e45903c43",
+   "note": "\"approximately 31 cm […]\": the hedge is kept as \"about\", and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 37–45 cm",
+   "key_sha256": "c917afe231b85f855e0f9bd3e459d7c03fd0d8f16b0be252f874d979b111ed35",
+   "note": "\"a wingspan of […]\": same span, same unit, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 112–170 g",
+   "key_sha256": "935ecf6e7db778ba7289ae3cb038a3760963ba76f9c66e6f2753cf1a232b5950",
+   "note": "\"weigh 112–170 g\": same span. Leaving out \"usually closer to […]\" is an allowed omission.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are generally a light grey-brown on top, paler and pinkish underneath. The wings carry black spots, and it has a long, tapered tail.",
+   "key_sha256": "d296b03538e06594ca45198c0edb44f94df81d991991d8cb0fea382460c48875",
+   "note": "\"generally light gray […]\" are all carried, with \"generally\" kept.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a grown male the sides of the neck show patches of bright purple-pink, and the crown is clearly bluish-grey. Females lack that crown; they are browner overall and slightly smaller.",
+   "key_sha256": "dcb8eca2e15b0ba7e02041da0218f0cb0d2eaa3fd3b779a7184652640581b694",
+   "note": "\"Adult male has […]\" and \"more brown coloring […]\" are all matched.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of open and half-open country, such as towns, farms, prairie, grassland and places with few trees. It stays away from thick forest and from swamps.",
+   "key_sha256": "141e65bce7a50ced670070548bfb31c0b1756238c46a158e3b4fba16377dcf87",
+   "note": "\"wide variety of […]\" and \"avoids swamps and […]\": \"places with few trees\" is a plain rendering of \"lightly wooded areas\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does well in land that people have shaped, in the countryside as in towns.",
+   "key_sha256": "b5641ef043bede112232cb3914984d0760b4da1a39812451aadea8d89f37863a",
+   "note": "\"thrives in human […]\" is carried plainly by the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "seedshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much of its food is seeds: over 99%",
+   "key_sha256": "1bc01630ece09b30d251d69e6b2d7392f3e72952bd54940e330999288263d84f",
+   "note": "\"more than 99 […]\" matches \"over 99%\", and it is said of the share of seeds in the food.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for food on the ground. It walks there; it does not hop.",
+   "key_sha256": "cb01afdbc2ea9cb3895b3127de3c4079a7906cd8230e1a2587b5b20e9d6ea76e",
+   "note": "\"usually forages on […]\": the line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not scratch or dig for seeds. It eats those it can plainly see, though it will push litter on the ground aside.",
+   "key_sha256": "5e22bbd401ce1ab2b8635879b53e509ffbed93b31f78405992e474cebe67c435",
+   "note": "\"do not dig […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it swallows grit, fine gravel or sand for example, which helps it to digest.",
+   "key_sha256": "06019281916cb363d2c40cdc209a95bb5279682cd11d04255e76f60f270f4718",
+   "note": "\"often swallow grit […]\": the line keeps the hedge and the examples.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the eggs are sat on: 2 weeks",
+   "key_sha256": "30efdd75eb4e62707bf5d6a93025c006400d17a50c4b20dccd67cde0733fb3bf",
+   "note": "\"Incubation takes two weeks\" matches the figure, the unit and the name.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods they may raise in one season, in warmer places: up to 6 broods",
+   "key_sha256": "a3234226526f287d37d3e1b902d11edbb8f81963f090564300ef2c4f7225f920",
+   "note": "\"In warmer areas […]\": the line keeps \"may\", \"up to\" and the warmer-places condition.",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is flimsy: twigs, grass blades or conifer needles. Trees hold most of the nests.",
+   "key_sha256": "477c58fb9440f1b1527f602379aeaa0319e0afebc1ef762e66320cf19845886b",
+   "note": "\"twigs, conifer needles […]\" and \"Most nests are […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest in trees, usually low down, in cactus or bushes, on the ground or on a cliff.",
+   "key_sha256": "e6900b4667f9ff73c302a14ee73e253ab11759197959b8f096126d31b4f19917",
+   "note": "Coues, Key to North American Birds, 1903, is a book of 1903. It says \"Nest in trees (usually low down), cactus or bushes, or on the ground […] cliff.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. Both parents sit on them: the male in the hours from morning to afternoon, the female at night and for what is left of the day.",
+   "key_sha256": "e6a9b9a6a5037caceff538a511c1e6c3dbe59ee14591fbf55feff188e918724e",
+   "note": "\"The eggs are white\" and \"Both sexes incubate […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are called squabs. For their first 3–4 days both parents feed them crop milk; after that, seeds are slowly added.",
+   "key_sha256": "691f99f42974ff00ef458f525aaad692abc04d7b1f5db8e2c3aa21cf38bc5b77",
+   "note": "The grounds say \"called squabs\", \"Both parents feed […]\" and \"gradually augmented by seeds\"; \"slowly added\" is a plainer word for \"gradually augmented\".",
+   "rests_on": [
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings whistle. In flight the sound is hard to hear; at take-off and landing it is much louder.",
+   "key_sha256": "88d6d4f2b585aa28f45c0ca25285586ad5125a5da98b4b6c6d53290d49c51291",
+   "note": "Matches 'a fluttery whistling […]' in flight and 'much louder and […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it can fly: up to 88 […]",
+   "key_sha256": "d62fd85accbe5d4ef050737b8f54ab9c44a8688284af9b75d17d22c6c1c4ad30",
+   "note": "The figure and its hedge come from 'capable of speeds […])'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male opens his courtship with a noisy flight. Then he glides in a graceful circle, wings stretched out and head down.",
+   "key_sha256": "2e74d0120c8b7e9d97cb745099a85d8755cbec71bbdd3172553da9ab8229b30b",
+   "note": "Restates 'noisy flight by […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule a dove keeps to one mate, and the bond is strong. Paired birds often preen one another’s feathers.",
+   "key_sha256": "26f7154d1d4f144f31303e8ec3554c1f94b10f6440cf312d5f071695e16c07ee",
+   "note": "'As a rule' keeps the hedge of 'generally monogamous', and 'often' is kept from 'will often preen […]'.",
+   "rests_on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and Mexico are filled whole, though Wikipedia’s sentence says southern Canada and most of Mexico; in northern Canada the bird is a stray. Of the 1903 book’s places only Arizona is drawn: “About this map” lists the others.",
+   "key_sha256": "659dd8c0da7ed9b1d61c73265f7d8c47a3a5231fa3a19e8078cc2e43eeaa4881",
+   "note": "The legend fills Canada for 'southern Canada' and Mexico for 'most of Mexico'. The grounds say the bird is 'a vagrant […]', and the map lists the book's other places under 'Named in the book, not drawn' while drawing only Arizona. The section name 'About this map' does not appear in the grounds.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in southern Canada, the continental United States and most of Mexico, on Bermuda out in the Atlantic, and throughout the Greater Antilles.",
+   "key_sha256": "ee2c4f839147019d9e012769fb82580093eed1ae77c1a36e1e95778fe95ee97d",
+   "note": "Same places as 'resident throughout the […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On much of Canada’s prairie it is seen in summer only; the south of Central America has it in winter only.",
+   "key_sha256": "0909c51a3d165278e3720704f0a4b885df24f9df00ebd1b8bff1ab23b7cad48c",
+   "note": "Keeps 'Much of the […]… winter only'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Doves of Canada travel farthest: they probably spend the winter in Mexico or still further south. In the south of the range, doves are there the whole year.",
+   "key_sha256": "00692a535d9c48ada976513649ef58186fac7f5538f7365d8d9c1d4e143a0624",
+   "note": "Keeps 'migrate the farthest […]' and 'At the southern […]… present year-round'.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the most widely spread of its tribe, and tells of “millions” in Arizona.",
+   "key_sha256": "4eeaa79f1b8a14ffc98b5d3b66dbbd5e2687fde341043023f6754a96eecad28a",
+   "note": "Coues 1903 says 'most widely diffused of its tribe' and '“millions” in Arizona'. The source kind and year are right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the most plentiful and most widely spread birds of North America.",
+   "key_sha256": "7324ff7ec6c3071a4ba9e9eb6fd84c1a7975eb02647f8159c7131106fec4f76e",
+   "note": "Restates 'one of the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1994 their number was estimated at about 475 million. For September 2024, newer reports give about 337 million doves for the US.",
+   "key_sha256": "0611bea383bc6b0dcc0bb8e4fba2071fea83e2da039e948d29aa691053e65f3f",
+   "note": "Matches \"estimated to be […]\" and \"More recent reports indicate … approximately 337 million […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a popular game bird: in the U.S. more than 20 million are shot a year, in some years up to 70 million. It can bear this because it breeds so fast.",
+   "key_sha256": "13e56a693357d55411bbad42dbc6502f809707740b885bc0ba658dfd1e31b545",
+   "note": "Matches \"more than 20 […].\" and \"ability to sustain […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reports warn, though, that in the west of the United States it is in decline.",
+   "key_sha256": "3e343d672e0a7084b66a603d52a1488484c1189345695990a0e0f9e4cab37e15",
+   "note": "Matches \"reporting cautions that […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "die-adult",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults that die in a year, up to: 58%",
+   "key_sha256": "a0c123c24cceb015829029e93eee4c99d0273bb6dfc5eff63f30c3e181000c34",
+   "note": "The source's \"mortality can reach […]\" is kept as \"up to\". The figure and the group are right.",
+   "rests_on": [
+    "wp:Breeding/p6/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "die-young",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young that die in a year, up to: 69%",
+   "key_sha256": "68bf58cc55f3cdcc8e4b90c0a8afac9d4dd7a7b4a93775ab9c75f68cc22b2100",
+   "note": "The source's \"mortality can reach … 69% for the young\" is kept as \"up to\". The figure and the group are right.",
+   "rests_on": [
+    "wp:Breeding/p6/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To sunbathe, or to bathe in the rain, a dove lies down on the ground or on a flat branch, leans over and stretches out one wing. It can keep the pose for as long as twenty minutes.",
+   "key_sha256": "9ca13c262cadc26c708c4b0d0adc64e4261a87984c0fc61579f00f6f7b9bc7b7",
+   "note": "Matches \"lying on the […]\". \"As long as\" keeps the \"up to\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Asleep, it keeps its head between its shoulders, near the body. It does not tuck the head under its shoulder feathers, as many other species do.",
+   "key_sha256": "3600ee5126efa2ab5d822e77ffab9f8e0e784d9c7a14cfdc0d0b711dd457e1b0",
+   "note": "Matches \"the head rests […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the female builds the nest, the male fetches the material and stands on her back to hand it to her.",
+   "key_sha256": "795e10c381bf82fd8b0324692b08def40f025db537de071fd2ffedcef46cd95c",
+   "note": "Matches \"The female dove […]\" and \"stand on the […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are rain dove and American mourning dove; in everyday talk people also say turtle dove.",
+   "key_sha256": "f1dbf3f28f7cb0de051f99c1972633c1a10f5acc91cbf062f02cf15a7587bb26",
+   "note": "Matches \"also known as […]\". Leaving out the former names is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with four English names: Carolina Dove, Mourning Dove, Turtle Dove and Wild Dove.",
+   "key_sha256": "254c77aa99364d19dedd14c6836da49fd2d4c0e171856556b2dfcee9643747ae",
+   "note": "The ground cites Coues, Key to North American Birds, 1903, p. 714. Its heading for Z. macrura lists \"Carolina Dove. Mourning Dove. Turtle Dove. Wild Dove.\", which are four names, though the ellipsis leaves it unseen what else stands before them.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Macroura, the second word of its scientific name, is from Ancient Greek: makros, “long”, and -ouros, “-tailed”.",
+   "key_sha256": "2d26cfec085c7ebab3beeb10a975d7b90f2cd717f909eb2f313f9bd556760b06",
+   "note": "The source says: \"The specific epithet […]'.\" The second ground gives the name as Zenaida macroura.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book spells the name macrura; Wikipedia writes macroura.",
+   "key_sha256": "796bc912fa2f52c8076062941cc8ee7e4e3fa9cc0f3425d64382b4e8ff9df4ce",
+   "note": "The 1903 Coues Key prints \"Z. macrura\". The Wikipedia ground writes \"Zenaida macroura\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Linnaeus mixed this dove up with the passenger pigeon. In 1955 a ruling settled it: the mourning dove is macroura, the passenger pigeon migratorius.",
+   "key_sha256": "e01118d00b0d7bf887bac450df6e8ee90347fa74756376093bb348ed438e1b6e",
+   "note": "The grounds say Linnaeus \"conflated the two species\" in 1758. In 1955 the ICZN \"used its plenary […].",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Temperate N. Am.”, and the map does not draw it: the book names only the temperate part of a continent, not the whole continent and no land inside it.",
+   "key_sha256": "ae3c60805cd16a5ce1cee1f5909402eb233ef300893b013a269a7b908a506651",
+   "note": "The book's words are \"Temperate N. Am.\": the temperate part of a continent, with no area of the map named. Leaving it undrawn fits that reason.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to southern British provinces”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird is found.",
+   "key_sha256": "6a8db17f73d4057a7868045aeeb5b5c7e2e20e069062adefa03e3673a5643067",
+   "note": "\"N. to southern British provinces\" is a northern limit, so the line rightly calls it a limit and does not draw it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to the West Indies and Panama”, and the map does not draw it: a limit (“S. to”): the book says how far south the bird is found.",
+   "key_sha256": "a6bbb11151917d578e3588c0b79ef541735251a8c2d2abffd9c04dfb7cac9476",
+   "note": "\"S. to the West Indies and Panama\" is a southern limit, so the line rightly calls it a limit and does not draw it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Arizona is filled from a book of 1903. The rest of the continental United States, Mexico, Canada and Bermuda are filled for one sentence of Wikipedia’s. The Greater Antilles, named in the first line below, are not drawn; nor is Central America, where the small line under it has the bird in winter.",
+   "key_sha256": "f65a6f8dce18860db122fbdb2c274830503806b4cf17953a5ec6eec04fc337b9",
+   "note": "Most of the note matches the map: Arizona is under Lives from the book; the other US areas, Mexico, Canada and Bermuda are under All year; the Greater Antilles are not drawn. But the small line says only \"the south of Central America has it in winter only\", while the note says the line has the bird in winter in Central America without that limit.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Arizona”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3cb5164e5792eb0e7ad43f8eea13fe2fd206be0c79997f5c1bd0051ad9d6beb7",
+   "note": "The book says \"abundant in most localities, in some swarming — 'millions' in Arizona\". That names Arizona as a place where the bird is found, which carries Lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Midwest (United States of America)”, “Northeast (United States of America)”, “South (United States of America)”, “California”, “Colorado”, “Idaho”, “Montana”, “Nevada”, “New Mexico”, “Oregon”, “Utah”, “Washington” and “Wyoming” are filled and listed under “All year”, for these words of Wikipedia’s: “Continental United States”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "95c4136c65dfd7a0f5273b8541c58422e54fe64bc0f9f1675ea281849390d931",
+   "note": "The sentence reads \"The species is […] Continental United States\", with no hedge on that land. Resident carries All year for the US areas listed (Arizona is filled separately).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “All year”, for these words of Wikipedia’s: “most of Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2affa489074716c84b0ba631130b8853c990fc8c202a5b562210b4ae81b6edd4",
+   "note": "The sentence says the species is […] ... most of Mexico\". By the ruling named, a part fills the whole land, so Mexico under All year stands; the sentence itself means only most of the country.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “All year”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "cefbf0455f779b656252d812b6ba77944783f307708eeefc5da0a77664038cff",
+   "note": "The sentence says the species is \"resident\" in \"southern Canada\", which supports \"All year\". The words name only part of Canada, which the rule's clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bermuda” is filled and listed under “All year”, for these words of Wikipedia’s: “Bermuda”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1f38c933a8ff665950127e6cab65f59f92ca416d5bb6e2555eedd6687ba444f7",
+   "note": "The sentence says the species is […]\" a list ending with \"the Atlantic archipelago […]\", without a hedge, which supports \"All year\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fceb8fc779509923d7ad350b6311b76a0751029bc20216326a3758d3c20d1d13",
+   "note": "The sentence says only \"considered to be […]\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "50a0db7b3b141216c0f77b675bcd94459b5bcba643635d55c471263c9c2928f1",
+   "note": "The sentence speaks of the dove appearing on Socorro Island in 1988 and states no Red List status at all.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call, as Wikipedia writes it",
+   "key_sha256": "6f862b61d1698ae299d5eb0975dcdfc156984de2e407a8835a1c9ae4010a9275",
+   "note": "The block quotes the article's own words \"a distinctive, plaintive […]\" for the call.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mournful coo",
+   "key_sha256": "c99a22f2010c82e8b90a523db05e53f19a48b456deddb2655862702604582b90",
+   "note": "The title is carried by \"doleful call\", \"plaintive cooOOoo...\" and \"their cooing resounds\". These say what the bird is known for and claim nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p7/s3",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s1",
+    "voice"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is nearer 128 g.",
+   "key_sha256": "7bb391547bb7de9790f106e900c0154631f6a9f430bb7f3468a960e836f3ae00",
+   "note": "The line matches \"usually closer to […]\" and keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8682eec282e48f750f02303a9669b244ee0b7fb10fcd381c65adda2196abd7b7",
+   "note": "The figure is the bird's length: \"approximately 31 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c53eddfb76586d6971debfcf399a4779b2ae18cdedb759e57af5fbbaf7570a7e",
+   "note": "The figure is the wingspan: \"a wingspan of […]\", so \"wings, spread\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0617dce970ef4f90c225510786af4683e31d313ae2cf32296c6b4cb4550359b0",
+   "note": "Under the title stand the length, wingspan, weight, plumage and the differences between the sexes. All of these are size and look, and each is taken from its sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "62dcf90fc34a90ab240469d3fe56ffa932d2b8a90662a74b2978460e95f4adda",
+   "note": "The title stands over 'almost always two eggs', and the ground says 'The clutch size […].' The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "6424922b75337b5e3b16d7a9e6a398fff9cf77054aaf3d16e26722903945c835",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, which is a book of 1903. It says 'Eggs 2, or only 1', as the page shows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "1b747cb4a2242956da3cd840c1f39a6a770f5d0e1d19c44efac3402184fd1b90",
+   "note": "The same 1903 Coues book says '2 or even 3 broods in the South', as the page shows.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label introduces just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and flight",
+   "key_sha256": "7f7903aebd3c3a19dd7f1a2417d09d1f3ceac578fa8efe9cd74d040bd3514b32",
+   "note": "Under this title stand the wing whistle in flight, the flight speed of up to 88 […], the courtship flight and the pair bonds with preening. All of these are behaviour or flight, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalization/p1/s5",
+    "wp:Vocalization/p1/s6",
+    "wp:lead/p1/s6",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and numbers",
+   "key_sha256": "9f29355290b92b8663cd0e0755f705e1db47c9e7c94761715cd8b9ddaf827ba5",
+   "note": "Under this title stand the IUCN 'least concern' status, the population estimates of 475 million and 337 million, the numbers shot, the decline in the west and the mortality rates. All of these are conservation or numbers.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p1/s3",
+    "wp:Conservation_status/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Conservation_status/p1/s4",
+    "wp:Breeding/p6/s4",
+    "wp:Breeding/p6/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Arizona is filled from a book of 1903. The rest of the continental United States, Mexico, Canada and Bermuda are filled for one sentence of Wikipedia’s. The Greater Antilles, named in the first line below, are not drawn; nor is the south of Central America, where the small line under it has the bird in winter only.",
+   "key_sha256": "99b641a88192ca0dfb4dc0b5f4b086c0e0bbfb6f48e88466bd75dc308b203c8a",
+   "note": "The map lists Arizona under Lives from Coues 1903 (\"'millions' in Arizona\"), and the rest of the states, Mexico, Canada and Bermuda under All year from the sentence \"resident throughout the […] ... Bermuda\". The Greater Antilles and Central America are not among the map's areas, and \"southern Central […]\" matches the note. The note does not claim the sentence covers all of Canada or Mexico; whether filling whole Canada and Mexico for \"southern Canada\" and \"most of Mexico\" is right belongs to the map items, not to this note.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "which",
+   "kind": "say",
+   "round": "911",
+   "verdict": "true",
+   "line": "For the 1903 book’s “Temperate N. Am.” Canada and the United States without Alaska and Hawaii are filled, each whole; Arizona is the book’s too. Canada and Mexico are filled whole for Wikipedia’s sentence as well, though it says southern Canada and most of Mexico; in northern Canada the bird is a stray. “About this map” lists the book’s other places.",
+   "key_sha256": "c46ae369e5affd8c37857192c005c15ed5b894d93136ad675c4f95eb6fd0f0d1",
+   "note": "The legend fills Canada and United States (main part) for “Temperate N. Am.”, Arizona for “Arizona”, and Canada and Mexico for “southern Canada” and “most of Mexico”. “The species is […]” carries the stray. The map lists “Named in the book, not drawn”, which stands for the book's other places.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "911",
+   "verdict": "doubt",
+   "line": "Canada, the United States without Alaska and Hawaii, and Arizona are the fills of a book of 1903. One sentence of Wikipedia’s marks the continental United States but for Arizona, with Mexico, Canada and Bermuda, as “All year”. The Greater Antilles, named in the first line below, are not drawn; nor is the south of Central America, where the small line under it has the bird in winter only.",
+   "key_sha256": "41b5be2b1e62429ca4cfb89c4640c18f96d468ec89d7f0293e8dd056fe494312",
+   "note": "The fills it reports match the legend: Arizona is missing from the “Continental United States” fills, and the Greater Antilles and southern Central America are not drawn. But “marks … Canada” and “Mexico” whole as All year can be read as the sentence saying so, when it says only “southern Canada” and “most of Mexico”.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "911",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "faa6efc32b63180e5107fafce2e26ec3f485b9170cdd5558bdefe61cc70a2125",
+   "note": "“Temperate N. Am.” names a region of the continent, not Canada by its name or an older or shorter name. The book gives Canada only as a limit (“N. to southern British provinces”), and its words do not cover northern Canada, which the whole fill holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zenaida macroura",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "911",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cc2285e13d773dcbddfe81b4796c4a7a48d1f74303fd3c97ba2ad1441c350d63",
+   "note": "“Temperate N. Am.” is not a name, older or shorter, of the United States; it is a broader region of the continent. Under the rule it cannot carry the fill of this area, even though the book names Arizona separately.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

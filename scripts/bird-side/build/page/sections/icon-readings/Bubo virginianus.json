@@ -1,0 +1,14 @@
+{
+ "bird": "Bubo virginianus",
+ "readings": [
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit sitting, seen from the side, facing right: two long ears laid back, round eye, small upright tail, big folded hind leg (could also be: a hare (same shape; rabbit is the likelier name))",
+   "verdict": "fits",
+   "note": "The picture is plainly a sitting rabbit seen from the side with long ears and a small tail.",
+   "round": "icons-702"
+  }
+ ]
+}

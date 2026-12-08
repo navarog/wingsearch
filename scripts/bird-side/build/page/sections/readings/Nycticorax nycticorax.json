@@ -1,0 +1,942 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This heron hunts mostly at night, or early in the morning or in the evening. It stands still at the edge of the water, waiting to ambush its prey.",
+   "key_sha256": "5b577089d366252d9d05c34375af8be92588532194325de576aaf6df843edef3",
+   "note": "The source says \"mainly at night […]\" and \"stand still at […]\". \"Mostly\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it rests among dense trees or bushes.",
+   "key_sha256": "6bbc08838fe527d6fbf05ec39645f14aeb43516e1fc37f2f267b85f07fd848aa",
+   "note": "The source says \"During the day […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, nycticorax, is made of two Ancient Greek words: one means “night”, the other “raven”.",
+   "key_sha256": "ec28f032f5d8dfa327a17a296c4bebe43dbf4562e260c9e987e04df274e4e90f",
+   "note": "The source says \"The epithet nycticorax […]'\". The name given is Nycticorax nycticorax, so calling nycticorax its scientific name holds.",
+   "rests_on": [
+    "wp:Taxonomy_and_name/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Writers such as Aristotle used the word for some “bird of ill omen”, which was perhaps an owl. In 1555 Conrad Gessner used it for this heron, and authors after him did too.",
+   "key_sha256": "5ee6a7dc32c2735f574139180bb68cca2c3bf5c694bc1edde938a6f3ed831a08",
+   "note": "The sources say \"used by authors […]\" and \"Conrad Gessner in […]\". The hedge \"perhaps\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_name/p1/s5",
+    "wp:Taxonomy_and_name/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not built like a typical heron. It is fairly stocky, and its bill, legs and neck are shorter than those of egrets and “day” herons.",
+   "key_sha256": "6e589e56505ff8e28c06f62de8a0c7b33073d9425821cffd6cd616d1f719e4ff",
+   "note": "The sources say \"do not fit […]\" and \"relatively stocky with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is black on its crown and on its back, and white or grey elsewhere. It has red eyes, and its yellow legs are short.",
+   "key_sha256": "a25b842bd959f5b73d062bfc8d54cd28c71ea068de4a1a25dcf2a0f43458471b",
+   "note": "The source says \"Adults have a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike, though males are slightly larger.",
+   "key_sha256": "b827673f0d384f5434a4f32c6f5dd55a0521910b5efc62d79acf64cb812664ce",
+   "note": "The source says \"The sexes are […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is a dull grey-brown on its head, wings and back, with many pale spots shaped like teardrops. Underneath it is paler, with brown streaks.",
+   "key_sha256": "ed8a7e809f0e4402e14cfdb1deab3b6d1e37294d9c34b8375803f1ad189dac20",
+   "note": "The sources say \"dull grey-brown […]\" and \"underparts are paler […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main foods include small birds and small mammals, snakes and lizards, frogs and other amphibians, insects of land and of water, and small fish.",
+   "key_sha256": "94623b102efeee18d34cb53cb52496bd0ea879cb1c277a9986abf103d98b3eaf",
+   "note": "Every item named appears in the \"They primarily eat ...\" list. \"Main foods include\" matches \"primarily\" and leaves the rest out.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats eggs, carrion (animals found dead), plant material, and rubbish at landfills.",
+   "key_sha256": "efe6941fa95c0f152b965f30a6aeb2cd6c411227bc2b5be9eed89455de47c832",
+   "note": "The same list names \"eggs, carrion, plant […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–8 eggs",
+   "key_sha256": "f130c979b7bb3a7d0a34790924d55abcd32c004c5f8df3dfb8b468378b7a89cf",
+   "note": "The grounds say \"Three to eight […]\", so 3–8 eggs is the same figure and span, with no hedge lost.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These herons nest in colonies. A nest is a platform of sticks. It sits in a clump of trees, or else on the ground, in a protected place such as an island or a reedbed.",
+   "key_sha256": "9b5789ed396b0adfb4142942ec310013195d271d2bb4ed6edb15a62d906abf73",
+   "note": "This matches \"nest in colonies […]\". \"A clump of trees\" is only plainer wording.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the American form: the nest is large and frail, in trees, sometimes in bushes, or on the ground, especially in the marshes of the West.",
+   "key_sha256": "351b235f42b4dadf29a505e6d0be889d7a0f468329e6cbd6f18c317a62e48941",
+   "note": "The grounds read \"Nest large and frail; in trees, sometimes in bushes, or on ground, especially in marshes of West\". They name Coues 1903 and the American form nævius, so the source and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs of the American form very pale sea-green.",
+   "key_sha256": "9571493f5a695ed4fefb18cd77d22aff3e25f5cdc1c2b544859a6a78d445d7be",
+   "note": "The grounds say \"eggs ... very pale sea-green\". The source is the 1903 Coues book, of the American form.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It says the American form breeds in heronries, sometimes of vast extent, and returns to them year after year.",
+   "key_sha256": "1db072cb3218f138c056a32beac8afb35644fe8858d76b69fd9b12286e740ce5",
+   "note": "The grounds read \"Breeds in heronries, sometimes of vast extent, resorted to year after year\", from the same 1903 book and the American form. \"Returns to them\" is a fair rendering of \"resorted to\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in wetlands, of fresh water and of salt water alike, through much of the world.",
+   "key_sha256": "186d68edd2e9161272fadae11b079a3a592a03bfccf39a776918ba449967a73a",
+   "note": "This matches \"The breeding habitat […]\", and the hedge \"much of\" is kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At rest it is normally somewhat hunched. When it hunts, it stretches out its neck, and then it looks more like the other wading birds.",
+   "key_sha256": "522faad66363933c976d717089eabda1fb2a265dd1fe53dc243a87f095519cf8",
+   "note": "This matches \"resting posture is […]\". Both \"normally\" and \"somewhat\" are kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the back of its head an adult has long, thin white plumes: mostly two to four of them, but as few as one or as many as eight. It raises them in displays of greeting and of courtship.",
+   "key_sha256": "83d5ee54626859ab9b31adf42958c80852eadb2c4c73a48eaa488c4c451a3557",
+   "note": "The grounds say \"One to eight […]\". Saying it of adults is carried by the line that young birds lack the plumes.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where they nest in colonies, these are very noisy birds. Their calls are commonly written “quok” or “woc”.",
+   "key_sha256": "864ead435485940b0d3f2a1fd55b2ddfe4edb3f03df04b465c47b3cc3b7b2105",
+   "note": "This matches \"very noisy birds […]\".",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States, the Caribbean (the book’s “West Indies”) and South America are filled whole, though the 1903 book says “most of” the last two. Europe, Asia and Africa are filled whole, though Wikipedia’s first sentence speaks only of parts of them. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "69dc63398b09b5a63adb61b4b5ab22d63d60df2257bbf84aa1814d88e2c69743",
+   "note": "The legend and map grounds show the US, Caribbean and South America filled under Lives, and the book reads \"most of West Indies and South America\", which can fairly be read as covering both. Europe, Asia and Africa are filled from \"breeds in Europe […]\", while the first sentence says \"parts of\"; \"Named in the book, not drawn: British Provinces; resident in the South\" matches the last claim.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies has Europe, Asia and Africa for its breeding lands. Another breeds in the Americas, North and South, from Canada southward to northern Argentina and Chile. A third breeds in the far south of South America, and a fourth on the Falkland Islands.",
+   "key_sha256": "917217cc3869d50f0a4b003e1610514c44d75555456984fa034f40ed5d6d2e65",
+   "note": "Matches the sentence: nycticorax 'breeds in […]', hoactli 'from Canada as […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of its range the heron is a migrant; everywhere else it stays the whole year, cold Patagonia included.",
+   "key_sha256": "abf853af1d7f7b972d37b730432a71ecd07baf07a8540cf54f38369130e07580",
+   "note": "'migratory in the […])' carries the line.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds from Europe spend the winter in Africa, though a few stay in southern Spain. Birds from North America winter in the West Indies, Central America, Mexico and the south of the United States.",
+   "key_sha256": "ee1d898dbb7561d51f5cdc89ab51273e1845f79594c9b38ed1aa2dcef000983a",
+   "note": "'European birds winter […]'. The Asian birds are left out, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apart from feral breeding colonies, the bird is a vagrant in Great Britain in modern times: a stray visitor.",
+   "key_sha256": "d21c284bbce307164677b599158db6b667cb0d4d1894f9c1e9c2f613d75ec303",
+   "note": "'In modern times […]...)'. The places named (Edinburgh, Norfolk) and the second ground's 'in Great Britain' set the land; 'a stray visitor' is a plain gloss of vagrant.",
+   "rests_on": [
+    "wp:Status_in_Great_Britain/p1/s6",
+    "wp:Status_in_Great_Britain/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2017 two adults were seen in Somerset with two young that had just fledged. That is the first proven record of wild ones breeding in Great Britain.",
+   "key_sha256": "3fdf8ce1a0b66df9046d450d31be0a4f7452ed3b6a4ec6c5227a46b91e69ba0c",
+   "note": "'A pair of […] ... in Great Britain.'",
+   "rests_on": [
+    "wp:Status_in_Great_Britain/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may have bred in Britain before modern times, when the land was far wetter.",
+   "key_sha256": "c260885ca78bf802677ac41e9549754b93149f7d0d2120feaea81ca2c6c6e99a",
+   "note": "'may have bred […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Status_in_Great_Britain/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called the American form common in the United States and the “British Provinces”.",
+   "key_sha256": "0748ab312091efad482c4bac12027b63adbb1aa5d2cd2ed3bb0fc0c1230881f5",
+   "note": "Coues, Key to North American Birds, 1903, of the American form nævius: 'U. S. and British Provinces, common'. A book of 1903, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is one of seven kinds of heron that have been seen fishing with bait. It tosses something that floats, edible or not, onto the water within its striking range, to lure or distract fish.",
+   "key_sha256": "cc8019d0ddd58c6074550fbb11c2962ebb77acb4c8d7bed2ee08aca51cd4cbc3",
+   "note": "'among the seven […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among birds, using a tool like that is rare.",
+   "key_sha256": "d6a11e49661e51d1b8015894158533e9293fb010cbf576d2eba74e1b892463ef",
+   "note": "'a rare example […]'.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the nesting season starts, during courtship, adults change colour for a short while: the bare skin round their eyes goes blue and their legs go bright salmon-pink.",
+   "key_sha256": "ba082d3cf64e7d0fe6ba799c76a60eb3971a4b2fe25d9e374f06a084f11855d9",
+   "note": "'For a short […].'",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This heron has been named the official city bird of Oakland: the birds are always around, at Lake Merritt and all through the city centre.",
+   "key_sha256": "01710f72455c162c195d8464accf71802a6086f558a2fe761c0ac158546aa36d",
+   "note": "\"Their ever presence […].\" The line leaves out the resilience reason, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For over a hundred years a colony of them has regularly spent its summers at Washington’s National Zoo.",
+   "key_sha256": "a8f298ed736ff399e4aa2b7d97c1e03f05218c07c61b417f997e8fbfd04a3124",
+   "note": "\"A colony of […].\"",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the black-capped night heron. In Eurasia people commonly say just “night heron”.",
+   "key_sha256": "ca93a35143b0f04e9a2161b1f531582ff8125ddd4fbae4cd45574276513940ee",
+   "note": "\"or black-capped […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Falkland Islands’ name for it is “quark”. That name imitates a sound, as its names in many other languages do: the Dutch kwak, the Quechua waqwa and the English qua-bird.",
+   "key_sha256": "17dbe698662f97c227e48b8a931020694dffd3ae08c9f4e8fb8efbaf870d8868",
+   "note": "\"called quark, which […] waqwa in Quechua.\"",
+   "rests_on": [
+    "wp:Taxonomy_and_name/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Price lists of London’s poulterers have this bird as the “Brewe”, a name that goes back to Bihoreau, a medieval French word. People used to think the Brewe was the Eurasian whimbrel or the glossy ibis.",
+   "key_sha256": "86ba7e3ced03927f2bab3c659833f9be9f557838502e79802794f2ac1d5e26eb",
+   "note": "\"appears in the […].\"",
+   "rests_on": [
+    "wp:Status_in_Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls its American Night Heron nævius and counts it as only a subspecies of the European bird. The name nævius means spotted, and fits only the young in their spotted stage, the book says.",
+   "key_sha256": "ebdaeae92e0996740361b05ee7005d3e52ea27bf0e48bec7a29b43dd7cf4e4b5",
+   "note": "Coues 1903, p. 882 has \"nævius, having a nævus or birth-mark, i. e. spotted\" and \"American Night Heron\". It also says \"Our Night Heron is only a subspecies of European N. nycticorax … 'nævius' is only applicable to young in spotted stage.\"",
+   "rests_on": [
+    "H:s",
+    "name"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the subspecies of North and South America hoactli, which is also the bird’s name in Nahuatl.",
+   "key_sha256": "e2598c48fc1630fd2dd21a64fdb39c384f67c6182a3116cec84676c3c2fc3586",
+   "note": "\"subspecies N. n […]\" and \"hoactli (\"wactli\") in […])\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Taxonomy_and_name/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weights in Wikipedia’s article. It gives them only in a table of measurements, which this page does not cite; the weights on this page are Wikidata’s. Read for it: Wikipedia, “Black-crowned night heron”, the revision of 18 November 2026: a table under the caption “Measurements”, in the section Description, has a row for the weight, for two subspecies; no sentence gives a weight, and this page cites sentences alone, so those figures are not shown. Wikidata, item Q126216, as it stood on 14 November 2026: two masses, 682 gram for a male and 590 gram for a female, each marked “adult weight”; the page shows both. Coues, 1903, vol. 2, p. 882: none.",
+   "key_sha256": "e971cfb47cf3c2a1420690f2276744d491ebaf832d7b1c6db839bfe2a856d569",
+   "note": "The Measurements table has a Weight row for N. n. nycticorax (male/female) and N. n. hoactli, and no sentence gives a weight. Wikidata gives 682 g (male) and 590 g (female) as adult weight, and Coues's passages give no weight."
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the wingspans in Wikipedia’s article. It gives them only in a table of measurements, which this page does not cite; the page shows Wikidata’s figure and a 1903 book’s. Read for it: Wikipedia, “Black-crowned night heron”, the revision of 18 November 2026: the table under the caption “Measurements”, in the section Description, has a row for the wingspan, for two subspecies; no sentence gives one, and this page cites sentences alone, so those figures are not shown. Wikidata, item Q126216, as it stood on 14 November 2026: one wingspan, 1.06 metre; the page shows it. Coues, 1903, vol. 2, p. 882: “extent about 44.00”, in inches, of the American form; the page shows it in centimetres.",
+   "key_sha256": "fdd816f96d275b89820468a4c38d319eff02e8304a10a964efc2062930d34c07",
+   "note": "The Measurements table has a Wingspan row for two subspecies, and no sentence gives one. Wikidata gives \"wingspan: 1.06 metre\" and Coues has \"extent about 44.00\" of the American form; the book's lines do not print the unit, but its figures read as inches."
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s.",
+   "key_sha256": "506b744835cbebfe04377b69b08c00872cdf6825263b9e4cdc14d0406c5e8937",
+   "note": "Both 682 g (male) and 590 g (female) are Wikidata's P2067 statements, each marked \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents” and a beetle for “insects”. All four words are Wikipedia’s.",
+   "key_sha256": "9f5a52c881e12c39fbdfd4693ccf5e547460372831e28b8496cf9145f5ca6330",
+   "note": "Frogs, snakes, rodents (\"small mammals (such […])\") and insects (\"aquatic insects, terrestrial insects\") all stand in the sentence. The readers saw a small rodent (rat or mouse) and a beetle, which fit \"rodents\" and \"insects\" as stand-ins.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: a name for several provinces together, not the name of one land.",
+   "key_sha256": "4b6e06978d997ff4d97227abb5c6b66fb93ffd96701143f41d0a4e1c08e13352",
+   "note": "The book's words \"U. S. and British Provinces, common\" name \"British Provinces\", a collective name for several provinces rather than one land of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident in the South”, and the map does not draw it: the book tells a part of the land by a direction here, and gives no state or land by name.",
+   "key_sha256": "e745e4b9c2dbcbcf87e98228fb3895931caff37115086f861869d9ff7f107cd7",
+   "note": "\"resident in the South\" gives a direction and no state or land by name. The lands that follow the colon (West Indies, South America) are drawn separately.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States, the Caribbean and South America are filled from a 1903 book on the American form; the other lands for two sentences of Wikipedia’s. Great Britain lies inside the filled Europe, though a line under Conservation calls the bird a vagrant there. Of the winter lands in the lines below, only Mexico and Central America are marked for the winter.",
+   "key_sha256": "09927a523ad18584d89be20824c5c61d41e9cc09cb9f914a142d09a02e5a745d",
+   "note": "The US, West Indies and South America come from Coues 1903 (\"of the American form nævius\"). Europe, Asia, Africa and Canada come from one sentence, and Mexico and Central America from the winter sentence. Of the winter lands named, Africa is filled under Breeds, the southern US and West Indies under Lives, and southern Spain and southern Asia are not filled. The vagrant line rests on \"is a vagrant\" with Great Britain named in the next sentence.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s2",
+    "wp:Status_in_Great_Britain/p1/s6",
+    "wp:Status_in_Great_Britain/p1/s7"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "df3ca2c15ba2cf9df8bbf5ba5c0522a698d48b97bef8a929ddc36a877f3e246a",
+   "note": "\"U. S. ... common; migratory\" says the bird is found in the United States, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “most of West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e6c555b2d1aa9037254516ac0e920c4144007e17904b153ab28146e1dda4bba",
+   "note": "\"most of West Indies\" names the West Indies, the same land as the Caribbean, as a place the bird is found. The book means most of it, not all, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "654685f6d1a24abdfb794c6335e694938121189128959fa75df5d58ba8dc8fee",
+   "note": "\"resident in the South: most of West Indies and South America\" names South America as a place the bird is found (resident), which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Europe”, “Asia” and “Africa” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Europe, Asia and Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "684d90c2700a3c8289fcf49c6259e9aa60cffbb416b776fb941ca56a556ffa14",
+   "note": "\"The nominate subspecies […]\" says the bird breeds in all three lands, without a hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "20e1c82864511d48103e49f7c854face73e95a1800ab8f8550e46165fa752fe9",
+   "note": "\"hoactli [breeds] in North and […]\" sets Canada as the inclusive start of the breeding range, as northern Argentina is its end. It is not named only in passing.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6d530505c34556956f24eeae2f147f8f4420b721898ba51af142187aa8bdbf0d",
+   "note": "\"North American birds […]\" says the bird winters in Mexico, without a hedge.",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eaed83553ef880b90f5bd36b54a6459915115f80a46697c2329e7756094657cc",
+   "note": "The sentence says \"North American birds […] ... Central America\", with no hedge, so the bird winters there as the 'Winters' fill shows.",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The night raven",
+   "key_sha256": "bcfbf329db2de80806fcbd69ea87f32e6537b5a308723acd4e376fff01211071",
+   "note": "The grounds say only that the epithet nycticorax combines \"night\" and \"raven\" and that the bird hunts \"mainly at night\". A title \"The night raven\" can be read as an English name for the bird, which the grounds do not give.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s4",
+    "wp:Taxonomy_and_name/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_name/p1/s5",
+    "wp:Taxonomy_and_name/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long (American form)",
+   "key_sha256": "6f593b2dde2c339459498fcfbf17761435514c2e109824494c1b73fb7e6d1460",
+   "note": "Coues 1903 gives \"Length 23.00–26.00 ... of the American form nævius\". The name \"How long (American form)\" fits that, and 58.4–66.0 cm matches if the unit is inches, which the grounds do not print.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s measure.",
+   "key_sha256": "ba3c9a910c4e82bcf38fb2757a28d4aa4d6b2359e8d96b9f401389c9e907b0bb",
+   "note": "The figure comes from Elliott Coues, Key to North American Birds, 1903, so \"A 1903 book's measure\" names the right kind of source and the right year.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "0b74ca46130c5c695a95f208aea0334c78d300ee9cded1ea55463b9356f304d7",
+   "note": "Wikidata says \"wingspan: 1.06 metre\", which \"Wings spread\" fairly names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "edb9f8ffc482326a13092091bb79ea96a52d79e1211f30b035a082e722f7735d",
+   "note": "The 1.06 m figure is from Wikidata's item Q126216 (\"wingspan: 1.06 metre\").",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has, for the American form:",
+   "key_sha256": "00492f7e6e2e04c10d606cb28799b14b332c05c5bda77f49b032969630be8f72",
+   "note": "Coues 1903 gives \"extent about 44.00 ... of the American form nævius\". The page keeps the \"about\", and the label names the year and the form rightly.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a grown male",
+   "key_sha256": "5b67de086b6a3dd0a6141a8c4e328827169e80bd7640da361e8c0784e0a5a029",
+   "note": "Wikidata says \"mass: 682 gram; sex or gender: male organism; ... adult weight\", which matches \"How heavy, a grown male\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a grown female",
+   "key_sha256": "2acea94ccc2c0743cd910575d91d60c4184fb2d15e6cb2fdf1bf990fcc325682",
+   "note": "Wikidata says \"mass: 590 gram; sex or gender: female organism; ... adult weight\", which matches \"How heavy, a grown female\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3f5c94a4eb49dfc8dabef90ccfac16501276aee298c254c9508f08dbdd409334",
+   "note": "Under the title stand figures for length, wingspan and weight, and lines on plumage, eyes and legs, so \"Size and look\" claims nothing more than they say.",
+   "rests_on": [
+    "len",
+    "wd:P2050",
+    "ext",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has, for the American form:",
+   "key_sha256": "21f6b448ef5b335574f2a71e6f8ea911b04f9e1810dd0425089155ac4436b105",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 2, 1903, 'of the American form nævius'. It gives 'eggs 3–6, often 4', so '1903 book' and 'American form' both hold.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ca259e64adc958a5f3005fc7ed3067020540c4c3fa135489b0ddc632ae93d6a1",
+   "note": "Under the title stand the resting and hunting posture, the plumes 'erected in […]', and the calls 'quok or woc' in the colonies. These are behaviour and voice, so the title claims no more than its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "0e2d2caf5c75b96c98200a94018bb4914fc01deef4e6ed8e5cf7ae55e67179f4",
+   "note": "Under the title stand the breeding ranges, the wintering areas, the note on migratory versus resident birds, and the map built from Coues's 'U. S. … most of West Indies and South America'. 'Where it lives' is a plain title for range material and claims nothing beyond it.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s2",
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Mostly a night hunter",
+   "key_sha256": "6a092a364cd5921cf9470e6f827ef5b46a5f0b213c9b6e4b32c722cf8c423169",
+   "note": "The source says it hunts \"mainly at night […]\": the \"mainly\" covers all three times together. \"Mostly a night hunter\" can be read as saying night alone is its main hunting time, which the grounds do not clearly carry.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s4",
+    "wp:Taxonomy_and_name/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_name/p1/s5",
+    "wp:Taxonomy_and_name/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Night is in its name",
+   "key_sha256": "e9ef60834df0b1c113b41cf3cb22ac72d9ecd26758f7fe5545c2201b7e77f467",
+   "note": "The common name \"black-crowned night heron\" and the epithet nycticorax (\"nux, nuktos meaning 'night'\") both carry \"night\". Under the title, the night hunting (\"mainly at night […]\") and resting by day are stated in the grounds, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s4",
+    "wp:Taxonomy_and_name/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_name/p1/s5",
+    "wp:Taxonomy_and_name/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Nycticorax nycticorax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A rat stands for “rodents” and a beetle for “insects”. All four words are Wikipedia’s.",
+   "key_sha256": "f2ec1719f63fbce6d80f3a2867aded7bd42f786b4b17d86fef1ae561d83a5403",
+   "note": "The sentence has \"frogs\", \"snakes\" and \"(such as rodents)\", and \"insects\" stands in \"aquatic insects, terrestrial insects\", so all four words are Wikipedia's. The pictures are delapouite/rat under \"rodents\" and delapouite/flying-beetle under \"insects\", both judged stand-ins, so the line rightly calls them a rat and a beetle standing for those words.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2"
+   ]
+  }
+ ]
+}

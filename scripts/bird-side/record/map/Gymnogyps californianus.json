@@ -1,0 +1,55 @@
+{
+ "bird": "Gymnogyps californianus",
+ "fills": [
+  {
+   "area": "US-OR",
+   "kind": "lives",
+   "words": "only locally distributed in Oregon",
+   "fact": "map1"
+  },
+  {
+   "area": "US-CA",
+   "kind": "breeds",
+   "words": "restricted in the breeding season to California W. of the Sierras Nevadas S. of lat. 37°",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "northern Arizona",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-UT",
+   "kind": "lives",
+   "words": "southern Utah",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "lives",
+   "words": "northern Baja California",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from British Columbia to Lower California, E. to Arizona, where I saw it at Fort Yuma (mouth of the Gila) in 1865, and probably to some little portion of Utah",
+   "why": "the limits of a range that the book calls former (“from … to …”, “E. to”), with a fort where the writer met the bird in 1865 and a guess (“probably”)",
+   "fact": "nd1"
+  },
+  {
+   "words": "known to have occurred in Arizona (Auk, July, 1899, p. 272). Casual in Alberta",
+   "why": "two records from a journal of birds met there, the second called “casual”, a straggler; the book does not say that it lives in either land",
+   "fact": "nd2"
+  },
+  {
+   "words": "including some parts of Lower California",
+   "why": "the book speaks only of “some parts” of that land and does not say which",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Jynx torquilla",
+ "common": "Eurasian Wryneck",
+ "card": {
+  "id": 511,
+  "common": "Eurasian Wryneck",
+  "set": "promoEurope",
+  "points": 1.0,
+  "wingspan_cm": 26,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This bird has been used in witchcraft; the term “jinx” comes from its scientific name.",
+  "power": "If you have more [wild] in your supply than each of your neighbors has in theirs, gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 91,
+   "page": "78",
+   "lines": [
+    [
+     91,
+     33
+    ],
+    [
+     91,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 91,
+     "page": "78",
+     "text_layer": "1003. lynx torquilla. The Common Wryneck .",
+     "text": "1003. Iynx torquilla. The Common Wryneck.",
+     "differences": [
+      {
+       "text_layer": "lynx torquilla",
+       "scan": "Iynx torquilla"
+      },
+      {
+       "text_layer": "Wryneck .",
+       "scan": "Wryneck."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Iynx torquilla, “The Common Wryneck”: the card's bird; Blanford spells the genus Iynx",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n91/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     13
+    ],
+    [
+     92,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "Length 7-5; tail 2*8; wing 3*4; tarsus *8; bill from gape -85.",
+     "text": "Length 7·5; tail 2·8; wing 3·4; tarsus ·8; bill from gape ·85.",
+     "differences": [
+      {
+       "text_layer": "7-5",
+       "scan": "7·5"
+      },
+      {
+       "text_layer": "2*8",
+       "scan": "2·8"
+      },
+      {
+       "text_layer": "3*4",
+       "scan": "3·4"
+      },
+      {
+       "text_layer": "*8;",
+       "scan": "·8;"
+      },
+      {
+       "text_layer": "-85",
+       "scan": "·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     14
+    ],
+    [
+     92,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "A winter vistor to the plains of India and Burma, extending south to Madras (Jerdori) and Belgaum (Butler), and in Burma to Pegu (Oates) and Karennee (Wardlaw Ramsay , Fed).",
+     "text": "A winter vistor to the plains of India and Burma, extending south to Madras (Jerdon) and Belgaum (Butler), and in Burma to Pegu (Oates) and Karennee (Wardlaw Ramsay, Fea).",
+     "differences": [
+      {
+       "text_layer": "(Jerdori)",
+       "scan": "(Jerdon)"
+      },
+      {
+       "text_layer": "Ramsay , Fed)",
+       "scan": "Ramsay, Fea)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     17
+    ],
+    [
+     92,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "Not recorded from the Malabar coast, Ceylon, nor Tenasserim.",
+     "text": "Not recorded from the Malabar coast, Ceylon, nor Tenasserim.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "summer",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     18
+    ],
+    [
+     92,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "Pound in summer in Kashmir and Gilgit.",
+     "text": "Found in summer in Kashmir and Gilgit.",
+     "differences": [
+      {
+       "text_layer": "Pound",
+       "scan": "Found"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     18
+    ],
+    [
+     92,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "Outside of India the Wryneck is found in summer throughout the greater part of Europe, Central and Northern Asia, and in winter in parts of Africa.",
+     "text": "Outside of India the Wryneck is found in summer throughout the greater part of Europe, Central and Northern Asia, and in winter in parts of Africa.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     22
+    ],
+    [
+     92,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "The Wryneck is generally seen on low trees or bushes or in high grass.",
+     "text": "The Wryneck is generally seen on low trees or bushes or in high grass.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     23
+    ],
+    [
+     92,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "It feeds on various insects, chiefly ants, which it sometimes captures on the ground.",
+     "text": "It feeds on various insects, chiefly ants, which it sometimes captures on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     24
+    ],
+    [
+     92,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "It has a peculiar plaintive call.",
+     "text": "It has a peculiar plaintive call.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     25
+    ],
+    [
+     92,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "It but rarely climbs trees like a Woodpecker, pressing its tail against the bark, though it has been seen to do so.",
+     "text": "It but rarely climbs trees like a Woodpecker, pressing its tail against the bark, though it has been seen to do so.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     27
+    ],
+    [
+     92,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "The name is derived from a habit it has of twisting its head round.",
+     "text": "The name is derived from a habit it has of twisting its head round.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     28
+    ],
+    [
+     92,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "It has not been known to breed in the plains of India, but Brooks and Stoliczka have found it nesting in Kashmir.",
+     "text": "It has not been known to breed in the plains of India, but Brooks and Stoliczka have found it nesting in Kashmir.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     29
+    ],
+    [
+     92,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "The eggs are laid in Europe about May in a hole not always made by the bird, often in a lime-tree.",
+     "text": "The eggs are laid in Europe about May in a hole not always made by the bird, often in a lime-tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lined",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     31
+    ],
+    [
+     92,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "The hole is not lined.",
+     "text": "The hole is not lined.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     31
+    ],
+    [
+     92,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "The eggs are white, 7 to 12 in number, and measure about *81 by *64.",
+     "text": "The eggs are white, 7 to 12 in number, and measure about ·81 by ·64.",
+     "differences": [
+      {
+       "text_layer": "*81",
+       "scan": "·81"
+      },
+      {
+       "text_layer": "*64",
+       "scan": "·64"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap21",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 92,
+   "page": "79",
+   "lines": [
+    [
+     92,
+     8
+    ],
+    [
+     92,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 92,
+     "page": "79",
+     "text_layer": "Fig. 21.—Head of J. torqinUa",
+     "text": "Fig. 21.—Head of I. torquilla",
+     "differences": [
+      {
+       "text_layer": "J. torqinUa",
+       "scan": "I. torquilla"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n92/mode/1up"
+   ],
+   "heading_note": "a caption; it stands under its figure on the page of the account, inside the description in the text layer",
+   "role": "caption",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "habitat1",
+     "range1",
+     "summer",
+     "range2",
+     "habitat2",
+     "food1",
+     "voice1",
+     "habitat3",
+     "habits1",
+     "nest1",
+     "nest2",
+     "lined",
+     "nest3",
+     "cap21"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 91,
+   "parts": [
+    "Nat. i, p. 172 (1766) Blyth, J. A. S. B. xvi, p. 467; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 91,
+   "parts": [
+    [
+     "Cat. p. 66; Horsf.",
+     "22: id. 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 91,
+   "parts": [
+    "F. iii, p. 469; v, p. 227; ix, p. 386; Ball, 8."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 91,
+   "parts": [
+    [
+     "F. vii, p. 206;",
+     "Bom. p, 120."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 91,
+   "parts": [
+    [
+     "Jynx torquilla, Blyth,",
+     "Hume, 8."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 91,
+   "parts": [
+    [
+     "Gen. (2) vii,",
+     "Sharpe, Tark."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 92,
+   "parts": [
+    [
+     "Bill brown, iris",
+     "brown (Oates)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 93,
+   "parts": [
+    [
+     "The second order",
+     "by G-arrod."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 93,
+   "parts": [
+    [
+     "On the other",
+     "plantar segithognathous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 93,
+   "parts": [
+    [
+     "The two Indian",
+     "primaries 9."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 93,
+   "parts": [
+    "Indicatoridae, Tail-feathers 10; primaries 10 ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 94,
+   "parts": [
+    "Tail-feathers 12 (except in one aberrant African genus)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 94,
+   "parts": [
+    [
+     "Wing long and",
+     "the second."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 94,
+   "parts": [
+    "A single genus is found in India."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "habitat1",
+  "range1",
+  "summer",
+  "range2",
+  "habitat2",
+  "food1",
+  "voice1",
+  "habitat3",
+  "habits1",
+  "nest1",
+  "nest2",
+  "lined",
+  "nest3",
+  "cap21"
+ ]
+}

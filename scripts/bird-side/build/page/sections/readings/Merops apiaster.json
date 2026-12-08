@@ -1187,6 +1187,156 @@
     "range1",
     "wp:Feeding/p1/s1"
    ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Russia in Europe and Italy are filled whole, though the book says only their south; for the Spanish Peninsula, the main parts of Spain and Portugal. The Canaries and Madeira, which the book says it visits, are not drawn, nor the Danube’s valley and the Mediterranean’s basin as places of their own. “About this map” lists other places the book names that are not drawn.",
+   "key_sha256": "bb33eff464f8610065f8a4fcd2df51639478d0ac2adf10cbd7a8dcbe571479b4",
+   "note": "The book says \"Southern Russia\" and \"Southern Italy\", which the line rightly notes are filled whole, and \"Spanish Peninsula\" is mapped to the main parts of Spain and Portugal. \"It visits the Canaries and Madeira\", the Danube valley and the Mediterranean basin are rightly reported as not drawn.",
+   "rests_on": [
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Western Asia, Northern Africa and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.",
+   "key_sha256": "016108498e1a2f33ed1b676a65655abe67ff5d4b396e0f4ae30901fde61c07f4",
+   "note": "The legend draws Western Asia, Northern Africa and Southern Africa from Wikipedia's \"breeding in ... northern and southern […]\" and the rest from the 1899 book. \"Central Europe\" and \"tropical Africa\" appear in the lines but have no fill of their own.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the Spanish Peninsula it swarms”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f5e6a561fb06bb33911e16dbe5db09fe3eff0c0a90cfa25b6615c8acdbd67494",
+   "note": "\"In the Spanish Peninsula it swarms from the beginning of April\" says the bird is there, so it carries \"Lives\". \"Spanish Peninsula\" is an older name for the Iberian Peninsula, which takes in mainland Portugal.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "951",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "31109dd8bade353e7f803648362467538d6b8353b9a4526707f721ae1564d9c1",
+   "note": "The section holds the bird's range, breeding, wintering and records of strays (\"spring overshoot\", \"British-killed\"), and the lines under it keep their own hedges. The title \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range7",
+    "range7",
+    "habitat1",
+    "nest1",
+    "nest1",
+    "range1",
+    "range7",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "range1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Russia in Europe and the main part of Italy are filled whole, though the book says only their south; for the Spanish Peninsula, the main parts of Spain and Portugal. The Canaries and Madeira, which the book says it visits, are not drawn, nor the Danube’s valley and the Mediterranean’s basin as places of their own. “About this map” lists other places the book names that are not drawn.",
+   "key_sha256": "71f90794360c1ab58a62b30370cd4ad5493e3fcd4a15899ea2a1ac6ad851194e",
+   "note": "The book says \"Southern Russia\" and \"Southern Italy\", and the line admits the whole areas are filled though the book means only their south. The legend maps \"Spanish Peninsula\" to Spain and Portugal (main parts), and the Canaries, Madeira, the Danube valley and the Mediterranean basin are not among the drawn areas, so the line matches its grounds.",
+   "rests_on": [
+    "range6",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Western Asia, Northern Africa and Southern Africa, which a sentence of Wikipedia’s adds. Central Europe and tropical Africa, named in the lines below, are not marked as such.",
+   "key_sha256": "a9216dedd99da60712399603c9962e6f5c3d9c902f5c4467439db8ac2f67bec2",
+   "note": "The book-based fills are from Saunders, 1899. Western Asia, Northern Africa and Southern Africa come from Wikipedia's \"breeding in ... northern and southern […]\". \"Central ... Europe\" and \"wintering in tropical Africa\" stand in the lines but are not among the map's marked areas.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Southern Russia, Turkey, Greece, along the valley of the Danube, and in Southern Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7b9103aa983632e2663498ad4bf18fa3606785262d5fb0b80315f8ac1af29596",
+   "note": "The book says \"in Southern Italy, the Bee-eater is abundant\", which names Italy and says the bird is found there, fitting \"Lives\". The book means only the south of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Merops apiaster",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "961",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a8d9ca0e2354ea7500ccd85def2df0efa9fcb3a644f28aac1dfc3aca1f60d4e5",
+   "note": "The title stands over the range lines and the map, all of which speak of where the bird is found, breeds or winters. The stray and vagrant records under it carry their own qualifiers, such as \"overshoot\", \"said to have bred\" and \"visits\", so the title claims nothing more.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "range7",
+    "range7",
+    "habitat1",
+    "nest1",
+    "nest1",
+    "range1",
+    "range7",
+    "range6",
+    "range7",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "range1",
+    "wp:Feeding/p1/s1"
+   ]
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'L. bi′color. (Lat. bis, twice; color, color. Fig. 128.) TUFTED TITMOUSE. PETO.' The vernacular names are in capitals and small capitals (type style). The stress mark after 'bi' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place.",
+   "words": "L. bi'color. (Lat. bis, twice; color, color. Fig. 128.) Tufted Titmouse. Peto."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; ranges joined by a short dash.",
+   "words": "Length 6.00–6.50; extent 9.75–10.75"
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastern U. S., rather southerly; scarcely N. to New England; resident, abundant in woodland and shrubbery."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest in holes; eggs 6 or 8,"
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Sides of head and entire under parts dull whitish, washed with chestnut-brown on sides. A black frontlet at base of crest."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'reiterat-ing' is divided at the line end; the quotation marks are curly double marks in print as in the words (a space follows the opening mark in print).",
+   "words": "It is a hardy, sprightly bird, fond of reiterating its loud ringing “peto, peto.”"
+  }
+ }
+}

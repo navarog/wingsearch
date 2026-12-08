@@ -1,0 +1,926 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Setophaga striata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In fall this warbler flies south over open water without a stop. Its goal is the Greater Antilles and South America’s north-eastern coasts. For a songbird that migrates, this is among the longest flights over water without a stop ever put on record.",
+   "key_sha256": "38882eb150b6c72dca30246f9c412c76f3cce3f670f944c9d11cd5c706d91126",
+   "note": "The grounds say 'In fall, they […]'. The line's 'among the longest' keeps the source's 'one of the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "dist",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flight, on average: 2,500 km",
+   "key_sha256": "d0c55347794fa7067d0dde2d4a0a74df3c68888ac421947aba2db862d0563a4a",
+   "note": "The grounds give 'averaging 2,500 km […])' for the flight. The number, the unit and the 'on average' match.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "route",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The route over water, on average: 3,000 km",
+   "key_sha256": "2a7238e00491381194b70efb49708c462ab594df3b533cb48e149adf79ff5654",
+   "note": "The grounds say 'This route averages […]'. The line's name and figure match.",
+   "rests_on": [
+    "wp:Migration/p2/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "tracked",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Proven with a geolocator, on average: 2,540 km",
+   "key_sha256": "34c945928c0dc7d94618371c5a43a14c0c4a0c5c3727b55a9acc6843cb436358",
+   "note": "The grounds say 'Using a tiny […]'. The line's figure and the 'on average' match, and the line leaves out the 2270 to 2770 km span.",
+   "rests_on": [
+    "wp:Migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "time1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The route calls for about 72 to 88 hours of flying, possibly without a stop. With a tiny geolocator, biologists proved non-stop flights of 62 hours on average, and of up to 3 days; that works out at about 41 km/h.",
+   "key_sha256": "6d53c90ff625422cf16b3fbe7b9bdf1b062d0b6267f0768b283883a998334e1b",
+   "note": "'Possibly without a stop' keeps the hedge of 'a potentially nonstop […]'. The other figures match 'an average of […]'.",
+   "rests_on": [
+    "wp:Migration/p2/s9",
+    "wp:Migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "ready1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To manage it, the bird nearly doubles its body weight at its staging areas beforehand. It also makes use of a shift in the usual wind direction, which steers it towards its goal.",
+   "key_sha256": "a3a248730ff67aa7a5a649f7bd56ff674ec840055339d3e1b50c08501ea17bcb",
+   "note": "The grounds say the bird 'nearly doubles its […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Migration/p2/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "ready1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the way south over the Atlantic, each hour of flying burns 0.08 g of its fat.",
+   "key_sha256": "b3dc02f9d95d6de10d166e193242ff3357e9067910dcc7bd7d2c56541551dc27",
+   "note": "The grounds say 'When they fly […]'. The line matches.",
+   "rests_on": [
+    "wp:Migration/p2/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5–15 cm",
+   "key_sha256": "aa6870ea7a447861989dafa8ab20d9eeb8d2e516a6863e4977793ad6eb8ea7f9",
+   "note": "The grounds say 'body length can […]'. The figure gives the same span.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 20–25 cm",
+   "key_sha256": "39f58fcf13d60aeacb3a1b2aee363ee2eb3e6e0e89226e7b0440b3590476b3f9",
+   "note": "The grounds say 'wingspan can range […]'. 'Wings spread' names the wingspan, and the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "mass",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 9.7–21 g",
+   "key_sha256": "9b5c7703d57f2e3448d25138e8f90f72513e764a398452837dd8c938e31bd5af",
+   "note": "The grounds say 'Body mass can […]'. The figure gives the same span.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average bird: 12–15 g",
+   "key_sha256": "ce45f3006ab186f76dc213f8579bc53fb04d793245501d5b8c8318dc7349af4f",
+   "note": "The grounds say 'with an average […]', so the number, unit and span match the line's name.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "leaving",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it can weigh on leaving the United States: over 20 g",
+   "key_sha256": "bae8d2b8e392ec5eabe8bc99251cb8979a52f8cf56fb4cfce9093d961e38e661",
+   "note": "The grounds say 'can weigh more […] the line keeps both the 'can' and the 'more than'.",
+   "rests_on": [
+    "wp:Migration/p2/s11"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in summer has a black crown, a white face and a brown back streaked with dark. His underparts are white, streaked with black, and he shows two white wing bars.",
+   "key_sha256": "15ae11e13797adebb89ef4b13b10c38b050218cbb2e1b42155aaab95e86dac89",
+   "note": "The grounds say 'summer male ... dark-streaked brown […]' and 'underparts are white […] ... two white wing bars', which is all the line says.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult female is essentially a washed-out copy of the summer male: she lacks his strong head pattern, and her crown and face are shades of grey.",
+   "key_sha256": "2392261e4c85ec315e0b72c4b06765f315bc1543975e3ab588660fe4b736e47a",
+   "note": "The grounds say 'essentially resemble washed […]', which the line follows closely.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species also stands out by its bright orangish-pink legs.",
+   "key_sha256": "70dd63257e367c0b8e8dc020f9edac66bb513d4f415542fb900ce35c2531efc9",
+   "note": "The grounds say 'Another outstanding physical […]', which the line restates.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in coniferous woods, above all where spruce trees grow.",
+   "key_sha256": "9b4a402988f1df826f0078a048e4f25abc9854253f8a5045df8fbae8c4422e0d",
+   "note": "The grounds say 'breeding habitats are […]'; 'above all' is a fair plain word for 'especially'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other warbler breeds as near to the tundra.",
+   "key_sha256": "d5464093a00870c8760274af4a090b96379630732ad978d87798c4ef6f6e392a",
+   "note": "The grounds say 'breed nearer to […]', and the line's superlative is the source's own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the southern part of where it breeds, the higher parts of mountains are where it can be found, in woodland or brushy places.",
+   "key_sha256": "f5e5a9a58587376003ee271e0a3038cf1c1e80e9a5417ae744798df0eeb37fec",
+   "note": "The grounds say 'In the southern […]', and the line keeps the 'can be found'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mainly insects. It seems to be far from choosy: it preys on a great many kinds of insects, grown ones and larvae, and on spiders.",
+   "key_sha256": "325f647da686615440e79bd8b8ddf8a1fe6dca39451b861bf80fce4a9484a224",
+   "note": "The grounds say 'primarily insectivorous' and 'appears to be […]'; the line keeps the hedges 'mainly' and 'seems'.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s2",
+    "wp:Foraging_and_diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects recorded as its prey include ants, aphids, gnats, lice, mosquitoes, termites, sawflies, locusts, cankerworms and webworms.",
+   "key_sha256": "42ec5eb8539906aa0b01d8c7653bb0ffbf92fd4dc9d112836ab1f2a044dd65ae",
+   "note": "The grounds say 'Documented insect prey ... lice, locusts, cankerworms […]'; the line gives the same ten insects in another order, with none added.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, and while it migrates, it will choose berries.",
+   "key_sha256": "a6079417163bcc9c1e74992ef4baf867e5846aebc54c2715d24a893471b73e1f",
+   "note": "The ground says it \"will opt for […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "edc9666e93459818994cafca65cdc2e4c0caca7c7bcfe658104c2907587349f5",
+   "note": "The ground gives \"3–5 eggs\", with \"rarely up to 9\" as an exception. The line keeps the usual span exactly and only leaves out the rare case.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 12 days",
+   "key_sha256": "c1cd990ee45b1e739a691584878aaed3a9dd037971d09bd9e23d75fb7b9c67a6",
+   "note": "The ground says \"incubated for around […] line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is shaped like a cup. It is commonly built fairly low down in a conifer.",
+   "key_sha256": "75d9873e8cb28b5605584ee8de1dcbd93e07723459966a7af692c5c3ef374099",
+   "note": "The grounds give \"cup-shaped nest\" and \"commonly nest in […]\". The line keeps the hedge \"commonly\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it nest low in spruce-trees and other evergreens, sometimes on the ground, and line the nest with feathers in high latitudes.",
+   "key_sha256": "e2bbf94d06c1105053bf45abda40b3f85fe636e6cf029219fef2bef7f3591976",
+   "note": "Coues, Key to North American Birds, 1903, has \"Nests low in spruce-trees and other evergreens and sometimes on the ground, in high latitudes lined with feathers\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs: white with a creamy or buff tinge, and dotted, spotted or blotched in very varied ways with shades of brown, grey and blackish.",
+   "key_sha256": "46cf9ba8eacda06ca81f1e8a682f708b0f566e0284c9ce709dfbf7faa0d97845",
+   "note": "The 1903 book says \"white with a creamy or buff tinge, very variably dotted, spotted, or blotched with different shades of brown, gray, and blackish\", and the line follows it closely.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At only 10 days old, and not yet able to fly well, the young are out of the nest. In all, the parents feed their young for around two weeks.",
+   "key_sha256": "11911cb01cb835e821645f6c3927cabc0445bfcde2f94e530d968699accebdb2",
+   "note": "The grounds say the young \"leave […]\" and that the parents feed them […]\". The hedge is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mated female usually starts a second nest right away, and leaves the care of the fledged young to her mate.",
+   "key_sha256": "e1cb742e3d2819daf6c3eff92cdc756ee61c7dbaa20f9f89f2b5137f0ab0038d",
+   "note": "The ground says \"Mated females usually […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a warbler it is fairly large, and yet fairly easy to miss: it forages in a rather inactive way and tends to perch in thick leaves near the canopy.",
+   "key_sha256": "2f6f94aa7093494df0547d25cd993612d0ba0d2b542699e7ed07d4a06eb07d03",
+   "note": "The ground has \"fairly large for […]\", \"fairly easy to miss\", \"relatively inactive foraging […]\". The line carries all of these with their hedges.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People hear it more often than they see it, even though few known songs are pitched as high as this one.",
+   "key_sha256": "d9ba399ff4e59284049d15a95ac2b6f373afd940a833767f85ccf9788370e933",
+   "note": "The ground says \"more often heard […]\". Saying that few known songs are pitched as high is a fair plain restatement.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is simple: high “tsi” notes, repeated. The calls are thin “sits”.",
+   "key_sha256": "009c59bcbfa3903e29bbfd789cb059dc7d1b9b905a551f838283ac7d69b57ee3",
+   "note": "\"Their songs are […]\" and \"Their calls are […]\" carry the line.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "mig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other New World warbler migrates as far. That is likely why it is among the later warblers of spring: it travels overland through North America at some time between early May and the middle of June.",
+   "key_sha256": "9f5430b79b9581352323292d67cdd068731dc54189c929d45312a75b29ab35c9",
+   "note": "\"longest migration of […]\" and \"This is likely […]\" carry it. The hedge \"likely\" is kept, and leaving out the overwater flights is an omission, not a fault.",
+   "rests_on": [
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "mig1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it migrates late in spring and brings up the rear-guard of the warbler hosts: once the black-polls come in force, the collecting season is about over.",
+   "key_sha256": "72d9d808b3ee36b0ccda7ecba0b8a77c65d1ab1eb093f9aecc02830a66d0f462",
+   "note": "Coues, Key to North American Birds, 1903: \"Migrates late in spring, bringing up the rear-guard of the Warbler hosts; when the Black-polls appear in force the collecting season is about over\". The source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled whole, as “Winters”. The book’s “N. Am.” is not drawn: the book takes the Western Province and most of the Middle Province out of it, and the map has no areas for those. Greenland, Alaska, Montana and Colorado are limits in the book, and New England, Michigan and New York are where it has the breeding begin; none of them is drawn for the book’s words.",
+   "key_sha256": "9026ec5fa227bfd132d794209534fd3162a64e16ddf3707c96278755e983dd38",
+   "note": "\"Winters extralimital, in S. America\" carries the Winters fill. \"excepting Western and most of Middle Province\", \"N. to… Greenland, Alaska; W. to Montana and Colorado\" and \"Breeds from northern New England and Michigan and mountainous parts of New York\" match the account. Alaska and New York are drawn only for Wikipedia's words, not the book's.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding forests lie in the north of North America. They start in Alaska, take in most of Canada, and reach the north-eastern United States: New England and New York’s Adirondack Mountains.",
+   "key_sha256": "f35ca83211e540ddcce0daa51bb40a24ff4be094c6d50c39a441987476f720cd",
+   "note": "\"breeds in forests […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In fall the birds gather in the north-eastern United States, as far south as Virginia, from the middle of August on. Part of their route then crosses the Atlantic Ocean and ends in the Antilles, Greater and Lesser, or in northern South America.",
+   "key_sha256": "c6ac41701a5dc2d553c5fc07f3142d41d5b671cb26166a40f2ecb32afdc744c7",
+   "note": "\"converge on the […]\" and \"Part of the […]\" carry it.",
+   "rests_on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives its range as North America except the Western Province and most of the Middle Province; north to the Arctic Ocean, Greenland and Alaska; west to Montana and Colorado. It has the bird winter in South America.",
+   "key_sha256": "d327eda4d5863d64ed8d1c1e0e127bfef6b058429914b2b2a41c64a403f65a08",
+   "note": "Coues 1903: \"N. Am., excepting Western and most of Middle Province; N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado\" and \"Winters extralimital, in S. America\".",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Double broods are common, and nests suffer little from predators and parasites. Together this makes the species highly productive each year.",
+   "key_sha256": "d5b8b3608b919f2f3e4e00a7a23d39b4a8360b51edc587392a4f0a5c6f535c97",
+   "note": "\"high incidence of […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not every bird gets through the journey. Some fail, and often those are birds whose body weight is lower.",
+   "key_sha256": "84ab7dd1f2ae80047b16361589d6aebb1a4210bdc17e705cbca60e845cf9f9f4",
+   "note": "\"Some birds, often […]\": the line keeps both \"some\" and \"often\".",
+   "rests_on": [
+    "wp:Migration/p2/s11",
+    "wp:Migration/p2/s12",
+    "wp:Migration/p2/s13"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This fairly small bird gets to weigh as much as a ballpoint pen.",
+   "key_sha256": "1c663bf931d72e9dba6f28acc57ba5679cf61a2fbcb9df41c14b2247a89da439",
+   "note": "\"a fairly small […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2013 a tiny geolocator, 0.5 g with its harness, rode on the back of each of 37 blackpolls of Nova Scotia and Vermont. In 2014 the scientists got five of the 37 back.",
+   "key_sha256": "e7d3ee1464ca33d21173a7726ed133edb5110054d40d899782a19e092fae14f4",
+   "note": "The grounds say \"In 2013, 37 […].\" The line matches both.",
+   "rests_on": [
+    "wp:Migration/p3/s1",
+    "wp:Migration/p3/s2"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Count the kilometres flown for each gram of body weight, and only one bird in the comparison might beat the blackpoll: the ruby-throated hummingbird.",
+   "key_sha256": "1e8c36c98d84f07cdf61becd14c70dd3a657f52003689a97718a9937ae3e6e42",
+   "note": "The grounds say \"only the ruby […]\". The line keeps the hedge \"might\" and the comparison per body mass.",
+   "rests_on": [
+    "wp:Migration/p3/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Reinhold Forster, a German naturalist, formally described the bird in 1772. The specimens he worked from were collected close to the Severn River, which is on Hudson Bay’s west coast in Ontario, Canada.",
+   "key_sha256": "155b6611e1470728e93b8f7a359c796c4346cf92c202a4f84d035e6babfeeb5e",
+   "note": "The line restates \"formally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forster named it Muscicapa striata. “Striata” is Latin for “striated”; a 1903 book gives it as “striped”.",
+   "key_sha256": "5def717f8b151067f78afb0685cefa512f841bc0cade662d1524948674a3f051",
+   "note": "The grounds give \"coined the binomial […]\" and \"Latin meaning 'striated'\". Coues's Key, vol. 1, 1903, gives \"Lat. striata, striped\", so the line names the right kind of book and year.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Setophaga, a name made of two Ancient Greek parts that mean “moth” and “-eating”.",
+   "key_sha256": "f0aa7fd9f5a130bcad601973d364758b90f76429c34b3e6ed64e517ab2860edf",
+   "note": "The grounds say \"now placed in […]\" and that it \"combines the Ancient […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During fall migration its plumage looks so much like the bay-breasted warbler’s that the two are sometimes called “baypoll warblers” together.",
+   "key_sha256": "bc381bc6d1f57826953c4a735e6eaf08e4048eec8a482fdb360e9c10536d36c3",
+   "note": "The grounds say the plumage is \"substantionally similar... to the bay […]'.\" The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nothreats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Blackpoll warbler”, the revision of 17 October 2026: no sentence names a threat to the species or says whether its numbers rise or fall; one speaks of population trends without saying which way they go, and the part on migration says only that some birds do not make it. Wikidata, item Q27075924, as it stood on 3 October 2026: the status alone. Coues, 1903, vol. 1, p. 326: nothing on either.",
+   "key_sha256": "7289b0c2d9c4e44619bbcb29b0adc31414d45334584de7147c5a8cb4e0e90427",
+   "note": "The line is right that Foraging s5 speaks of \"population trends\" without a direction, and that Migration s13 says some birds \"do not make it\". But Migration s2 names \"fatal obstacles\" and s4 names \"nocturnal accidents\" as sources of data, which can be read as naming hazards, so \"says only\" is not clearly carried."
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three averages are all Wikipedia’s, and they do not agree.",
+   "key_sha256": "14a6eb9878a3cb59d4e9dcd2a27ab2e62f74585b41d89abde9f1140817b34c48",
+   "note": "The three averages, \"averaging 2,500 km\", \"This route averages […]\" and \"an average of […]\", all stand in the Wikipedia article and differ from each other.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Migration/p2/s9",
+    "wp:Migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "By the time it reaches South America it has lost 4 grams or more.",
+   "key_sha256": "39b6800a1d966e80a28ea148bef74308880c4f560b59f89dbd7a90033273dd56",
+   "note": "The source says \"Blackpolls can weigh […].\" The \"can\" may govern \"lose\" as well, and the line states the loss flatly of the bird.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Migration/p2/s11"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "d7b0fbee032ee3a32a1882cc483ed3a9c485ebd13d6a4b0c317ea5f1aec6d334",
+   "note": "The words \"insects\", \"ants\" and \"berries\" all stand in the Foraging sentences. The picture under \"insects\" is a scarab beetle judged a \"stand-in\", which the note honestly says.",
+   "rests_on": [
+    "wp:Foraging_and_diet/p1/s3",
+    "wp:Foraging_and_diet/p1/s4",
+    "wp:Foraging_and_diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. Am., excepting Western and most of Middle Province”, and the map does not draw it: the book takes the Western Province and most of the Middle Province out of the continent, and no area of the map’s set stands for those: the continent filled whole would hold lands the book sets apart.",
+   "key_sha256": "5ad70d102fd9b1623f114d585953fe3d9f0f900a6d65adbda6bb1c828fb0425f",
+   "note": "The book's words are “N. Am., excepting Western and most of Middle Province”. Filling the whole continent would take in the provinces the book sets apart, so leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado”, and the map does not draw it: limits (“N. to”, “W. to”): the book says how far north and how far west it goes, not that it fills those lands.",
+   "key_sha256": "53c37245c84b3a706056850acfef3f5e3e8a1451417385aa3a90d9307440a9d2",
+   "note": "“N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado” gives limits of the range. It does not say the bird fills those lands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Breeds from northern New England and Michigan and mountainous parts of New York”, and the map does not draw it: a limit (“from”): the book says where the breeding range begins, not that it fills those lands; and no area of the map’s set is named New England.",
+   "key_sha256": "400d9a30754ead34fbd4159708e42d7935c8ed6ed5ed5f0dad80ea8c86a46420",
+   "note": "“Breeds from northern New England and Michigan and mountainous parts of New York” sets where the breeding range starts, which the page's rule treats as a limit. The grounds give no map area named New England.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The winter land, South America, is filled from a book of 1903; the rest of the book’s range, in the third line below, is not drawn for its words. Canada, Alaska and New York are filled as “Breeds” for a sentence of Wikipedia’s. Each land is filled whole, though the lines below name less: most of Canada, New York’s Adirondack Mountains, northern South America. New England, Virginia and the Antilles are not drawn.",
+   "key_sha256": "fd4dce74a2f4e74da3e621e36d934528c56505637faa835948ad638c1bf5a71a",
+   "note": "The book's “Winters extralimital, in S. America” carries the South America fill, and the Wikipedia breeding sentence names Alaska, “most of Canada” and the Adirondacks of New York. “Northern South America”, Virginia and the Antilles come from the migration sentences, and the map lists them as not drawn.",
+   "rests_on": [
+    "range2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s5",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “Winters extralimital, in S. America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "135b3d2f652158b68153c71700529c5c058f4eba00818a4a81fe6d70120db050",
+   "note": "“Winters extralimital, in S. America” says the bird winters in South America, which matches the Winters fill. The book means the continent, possibly only part of it, and the rule allows a part to fill the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2d080418e3e1a97afd8b5b337b11fd1b45a13ff93687e1e93d435c73a4e818bd",
+   "note": "“breeds … throughout most of Canada” says the bird breeds in Canada. The sentence covers only part of the land, which the rule allows.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "37cd4095be9c219b705ae2c7d7a11e91bcdf5af6efbcc1d6683e9e65235d5a93",
+   "note": "In “breeds in forests … from Alaska throughout […]”, Alaska is where the breeding range begins. It is therefore inside the breeding range, not merely a limit.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New York” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New York”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e0038681152f6cb4cb0562bab0f51941dd8efa0ddb30d202832ac97173017520",
+   "note": "“to the Adirondack […]” places breeding in a part of New York. The rule fills the whole state for a part.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ocean flight",
+   "key_sha256": "d0db3d8966c5d7def5e7fdb474d28d6a772dbd1498199fe6b06c9df3506a78ff",
+   "note": "The section below speaks of a “non-stop […]” and flights “over the Atlantic”. “The ocean flight” claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s6",
+    "wp:Migration/p2/s9",
+    "wp:Migration/p3/s1",
+    "wp:Migration/p2/s9",
+    "wp:Migration/p3/s1",
+    "wp:Migration/p2/s7",
+    "wp:Migration/p2/s8"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a blackpoll can weigh",
+   "key_sha256": "516222c5a415481c47939724b372287d174fa7870ea7bf04d2cba951329538cc",
+   "note": "The sentence says “Body mass can […]”. The label “What a blackpoll can weigh” over 9.7–21 g matches it.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "06c708f2108ab613b1dab26c3b3b68b342295c9e080d167a20c00a95cf071346",
+   "note": "The title stands over body length, wingspan and mass figures (12.5–15 cm, 20–25 cm, 9.7–21 g, average 12–15 g, more than 20 g on leaving the United States) and over descriptions of plumage and legs. All of these are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Migration/p2/s11",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rarely as many as 9.",
+   "key_sha256": "78fcfde8a481cec21e16f15ecc01e7890432a606afc1fd1d802971aebe3a5dca",
+   "note": "The line matches \"They lay 3 […] … rarely up to 9\": \"rarely as many as 9\" keeps both the hedge and the number.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "cf435d2b1f5943d716fe8264d175dae80d8a531f36f0f0e519dcb7e6b94187d0",
+   "note": "The ground cites Elliott Coues, Key to North American Birds, vol. 1, 1903. That is a book of 1903, and it gives \"eggs 5\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the line only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5ff4880d5555072b3f4b914fca1848536c455324ef0df13ddf0aa655529e075e",
+   "note": "What stands under the title is foraging style and perching, song and calls (\"simple repetitions of […]\", \"thin sits\"), and migration timing. All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p1/s4",
+    "wp:Migration/p1/s4",
+    "wp:Migration/p1/s5",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "nothreats",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether its numbers rise or fall. Read for it: Wikipedia, “Blackpoll warbler”, the revision of 17 October 2026: no sentence says whether its numbers rise or fall; one speaks of population trends without saying which way they go. Of dangers the article has those of the flight: some birds do not make it, and fatal obstacles and nocturnal accidents are named among the sources of data. Wikidata, item Q27075924, as it stood on 3 October 2026: the status alone. Coues, 1903, vol. 1, p. 326: nothing on it.",
+   "key_sha256": "7bce0ed03e95072fd60e32a2174fb049222b61150da305c78e3813a5f20d7094",
+   "note": "No sentence, list, table or box row says which way the numbers go. Foraging s5 only says there is \"no […]\", and the box gives a status, not a trend. The dangers the line names are there: \"Some birds, often […]\" and \"fatal obstacles\" (Migration p1 s2), \"nocturnal accidents\" (p2 s4); the Coues passages have nothing on numbers."
+  },
+  {
+   "bird": "Setophaga striata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "By the time it reaches South America it can have lost 4 grams or more.",
+   "key_sha256": "3376521a2e453657f64f6c6096e68e13b2e84bf7a49542a9a4bf350c8760b687",
+   "note": "Migration p2 s11: \"lose 4 or […].\" The line's \"can have lost 4 grams or more\" keeps the figure and the place and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Migration/p2/s11"
+   ]
+  }
+ ]
+}

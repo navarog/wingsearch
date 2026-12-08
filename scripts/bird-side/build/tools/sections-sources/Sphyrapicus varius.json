@@ -1,0 +1,26 @@
+{
+ "bird": "Sphyrapicus varius",
+ "files": {
+  "sections/wikipedia/Yellow-bellied_sapsucker.html": {
+   "url": "https://en.wikipedia.org/wiki/Yellow-bellied_sapsucker",
+   "fetched": "2026-12-06T15:47:28Z",
+   "bytes": 294854,
+   "sha256": "63a96ce251408e06e008aaa3906cffd008963d2dec9f63923d3b6e4b7ecaa7f1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q934735.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q934735.json",
+   "fetched": "2026-12-05T02:49:07Z",
+   "bytes": 154957,
+   "sha256": "76ce650718790945a23cfc766612052cd62e40df014b2d723d9133c57f6747c7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q934735.html": {
+   "url": "https://www.wikidata.org/wiki/Q934735",
+   "fetched": "2026-12-06T15:47:39Z",
+   "bytes": 563362,
+   "sha256": "650e7f35acf361bc306cddb9d907f7353866b6874f3a24662d8ac45857525cff",
+   "licence": "CC0 1.0"
+  }
+ }
+}

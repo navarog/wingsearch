@@ -1,0 +1,47 @@
+{
+ "bird": "Rynchops niger",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "also on the Pacific coast of Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "breeds",
+   "words": "South America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "Caribbean",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Atlantic and Gulf States",
+   "why": "two groups of states, told by the seas they lie on and not by the name of any one state or land",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. regularly to New Jersey",
+   "why": "a limit (“N. … to”): the book says how far north the bird regularly goes",
+   "fact": "nd2"
+  },
+  {
+   "words": "casually to New England and Nova Scotia",
+   "why": "the book says the bird comes that far only casually: a limit, and one reached only now and then",
+   "fact": "nd3"
+  },
+  {
+   "words": "S. in winter to South America",
+   "why": "a limit (“S. … to”): the book says how far south the bird goes in winter, not that it winters all through that continent",
+   "fact": "nd4"
+  }
+ ]
+}

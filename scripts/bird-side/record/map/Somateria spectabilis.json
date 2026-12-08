@@ -1,0 +1,55 @@
+{
+ "bird": "Somateria spectabilis",
+ "fills": [
+  {
+   "area": "US-AK",
+   "kind": "breeds",
+   "words": "Alaska, Canada, Greenland, Svalbard and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Alaska, Canada, Greenland, Svalbard and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRL",
+   "kind": "breeds",
+   "words": "Alaska, Canada, Greenland, Svalbard and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NSV",
+   "kind": "breeds",
+   "words": "Alaska, Canada, Greenland, Svalbard and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Alaska, Canada, Greenland, Svalbard and Russia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-region-eastern-canada",
+   "kind": "winters",
+   "words": "eastern Canada",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "winters",
+   "words": "northern Norway",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

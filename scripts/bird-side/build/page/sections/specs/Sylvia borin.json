@@ -1,0 +1,999 @@
+{
+ "bird": "Sylvia borin",
+ "slug": "garden-warbler",
+ "name": "Garden Warbler",
+ "sources": {
+  "wikipedia": "Garden_warbler",
+  "wikidata": "Q202478"
+ },
+ "why": [
+  "The lead is the plain bird with the rich song: Wikipedia has it without marks to tell it by and open to confusion with other warblers, and sets its song beside the blackcap’s, as the 1899 book does.",
+  "Where the sources give numbers they are shown, and drawn where two share a unit: the length against one wing and the spread wings, the usual weight against that of a bird fattened for migration, a typical life against the oldest in captivity. The map is the 1899 book’s, with two lands from Wikipedia; Europe is not filled whole, because the book takes lands out of it."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf171",
+  "alt": "An old black-and-white engraving of a small, plain bird perched on a sloping branch, seen from the side with its head raised to the right. It has a short thin bill, a dark eye, a darker back and wings, pale underparts and a longish tail; grasses and bushes stand behind it.",
+  "credit": "From Saunders, 1899, p. 49, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Plain feathers, a rich song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This warbler is plain to look at: brown above, dull white below. Its song is rich and tuneful, like that of its closest relative, the blackcap.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It has no marks that set it apart, so it can be mistaken for a number of other warblers without streaks.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The male usually sings from thick cover: a rich, musical warble, usually in bursts a few seconds long, though sometimes for longer.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14",
+        "unit": "cm",
+        "as": "14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Length of one wing",
+       "stat": {
+        "id": "wing",
+        "fig": "7.6–8.4",
+        "unit": "cm",
+        "as": "7.6–8.4 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "16–22",
+        "unit": "g",
+        "as": "typically 16–22 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "wing",
+        "label": "One wing"
+       },
+       {
+        "of": "span",
+        "label": "Both wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its usual weight"
+       },
+       {
+        "label": "Getting ready to migrate",
+        "other": true,
+        "stat": {
+         "id": "fat",
+         "fig": "35.5",
+         "unit": "g",
+         "as": "up to 35.5 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its name misleads. This warbler is no garden bird, and it rarely settles in gardens.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It breeds in open places with thick bushes, such as thickets and the edges of woods. It prefers shady spots with undergrowth, and woods beside a river or a reed bed.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "No other Sylvia warbler of Europe breeds so far north or so high up. It manages because it can live among birch, alder and willow.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of Wikipedia’s; “berries” is an 1899 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "While it breeds it eats mainly insects, and also other small creatures without backbones, such as spiders.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "After nesting it switches to a diet of fruit, a change controlled by its genes. It still eats insects while it fattens up before migrating: fruit and insects together add weight faster than either alone.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It likes soft fruit best, berries among them. For birds getting ready to migrate, figs are especially important.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "typically four or five eggs",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "11–12",
+        "unit": "days",
+        "as": "11–12 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "nest5",
+         "from": "13 days",
+         "to": "13 days"
+        }
+       }
+      },
+      {
+       "kicker": "Days in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "10",
+        "unit": "days",
+        "as": "about 10 days",
+        "on": [
+         "wp:Breeding/p3/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: usually whitish or buff, blotched with brown, purple and grey. A clutch can be as small as two eggs or as big as six.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Twigs, moss and dry grass make the cup of the nest; its soft lining is hair or finer bits of plants. It is hidden among plants, normally 0.3 to 1.2 metres above the ground.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book finds it generally in low brambles, shrubs and ferns, sometimes among peas or in a garden’s gooseberry bushes.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Both parents sit on the eggs, though only the female does so at night. The chicks hatch naked, with eyes closed, and both parents feed them.",
+      "on": [
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A garden warbler’s territory never overlaps a blackcap’s, though both birds live alike in the same woods: the two are aggressive to each other.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "To an 1899 book it seemed unable to bear a rival: often scarce where the Blackcap abounds, and common where that bird is scarce.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "The call heard most often is “kek-kek”, a sharp sound. An alarmed bird repeats it fast.",
+      "on": [
+       "wp:Voice/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "An 1899 book writes the alarm note as a harsh “teck”, like two small pebbles knocked together.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mig1",
+      "say": "The Sahara is crossed by night. In the daytime the birds rest in suitable shade, without moving and without feeding.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "generally distributed over the greater part of England",
+       "to": "generally distributed over the greater part of England"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "common in Southern Spain",
+       "to": "common in Southern Spain"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "FIN",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "south of 70° N. in Norway",
+       "to": "it is found breeding"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "only a wanderer to the Færoes",
+       "to": "only a wanderer to the Færoes"
+      },
+      "why": "the book calls the bird only a wanderer there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "through Europe down to the shores of the Mediterranean",
+       "to": "through Europe down to the shores of the Mediterranean"
+      },
+      "why": "the book gives the continent with limits, by lines of latitude in the north and “down to” a sea in the south, and names lands of it where the bird is not known to breed"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "is not known to breed in Sicily or Greece",
+       "to": "is not known to breed in Sicily or Greece"
+      },
+      "why": "the book says the bird is not known to breed in either"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "yet it does so in Palestine",
+       "to": "yet it does so in Palestine"
+      },
+      "why": "the book names it by itself, after ending the range in Europe at the shores of the Mediterranean and after two lands where the bird is not known to breed: a breeding place apart from the rest"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "passing through Asia Minor and Northern Africa",
+       "to": "down to Cape Colony"
+      },
+      "why": "the first two are lands the book has it pass through on migration; the third is a limit (“down to”): how far south it is found in winter"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "bounded by the Caspian and the Ural Mountains",
+       "to": "in Siberia"
+      },
+      "why": "limits to the east: a sea, a range of mountains, and a place in Siberia that the book gives only as possible (“possibly it may extend as far as”)"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, the main part of Spain, the main part of Norway, Finland and Russia in Europe are each filled whole, though the book means a part of each. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "voice1",
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "DEU",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p3/s1",
+      "from": "Germany"
+     }
+    },
+    {
+     "area": "IRL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "Ireland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Germany and Ireland, which sentences of Wikipedia’s add. Germany is filled whole, though its sentence speaks of the south of Germany. Most of Europe is breeding ground, as the first line below says, yet only these lands are filled. Africa, where it spends the winter, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range covers most of Europe and runs east across temperate Asia as far as Siberia’s Yenisei River.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "To an 1899 book its range seemed to end in the east at the Caspian and the Ural Mountains, though possibly it might reach Omsk in Siberia.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Every garden warbler migrates. Winter is spent in Africa south of the Sahara, and South Africa is the farthest south they go.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimated 17 to 31 million pairs breed in Europe. With the birds that breed in Asia, there are from 54 million to 124 million garden warblers in all.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred1",
+      "say": "Domestic cats and Eurasian sparrowhawks are the main hunters of this warbler.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "pred1b",
+      "say": "A brood parasite, the common cuckoo, has the garden warbler among its hosts. The blackcap is used far less, because it often rejects the cuckoo’s eggs.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s4",
+       "wp:Predators_and_parasites/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A typical life",
+        "stat": {
+         "id": "life",
+         "fig": "2",
+         "unit": "years",
+         "as": "two years",
+         "on": [
+          "wp:Breeding/p5/s4"
+         ]
+        }
+       },
+       {
+        "label": "The oldest in captivity",
+        "other": true,
+        "stat": {
+         "id": "captive",
+         "fig": "24",
+         "unit": "years",
+         "as": "up to 24 years",
+         "on": [
+          "wp:Breeding/p5/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "One bird in Sweden reached an age of ten years plus two months."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On its journey a garden warbler can burn more than body fat. It can also use up to 19% of the muscles of its breast and legs, and 39% of its gut.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A male builds several simple “cock’s nests” and shows them to his mate. Only rarely does she finish one; usually she starts afresh.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Aristotle held that a garden warbler in the end turned into a blackcap. It stands in his book History of Animals.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Italian it is the beccafico, “fig pecker”; a Portuguese name for it, felosa-das-figueiras, means “fig-tree warbler”. Both come from its taste for figs.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Borin, the second half of its scientific name, comes from what the bird was called around Genoa in Italy. That name goes back to bos, Latin for ox: this warbler was thought to keep company with oxen.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Old names for it include haychat, strawsmear and small straw; such names often come from what it builds its nest of. The commonest English folk name was “pettychaps”.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book calls the song continuous and mellow, yet softer and less rich than the Blackcap’s.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the page ran long; the lead’s lines from the article say what the song is like, and the book’s passage is cited for the alarm note"
+  },
+  {
+   "say": "In mountain woods that suit it, it is found as high as 2,600 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s7"
+   ],
+   "why": "the page ran long; Habitat says in words that it breeds higher up than its relatives"
+  },
+  {
+   "say": "Next to the blackcap’s song it is slightly lower in pitch, more mellow and less cut up into separate pieces; the two can be confused.",
+   "on": [
+    "wp:Voice/p1/s2"
+   ],
+   "why": "the lead already sets the two songs side by side; the page ran long"
+  },
+  {
+   "say": "It has a whitish ring round its black eye, bluish-grey legs and a strong grey bill.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long (60 statements); the lead says how plain it looks, and the picture shows the bird"
+  },
+  {
+   "say": "Male and female cannot be told apart by looking, not even by size.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; Its size keeps to the figures"
+  },
+  {
+   "say": "A young bird has looser feathers than an adult, paler and greyer above.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a detail of plumage; the page ran long"
+  },
+  {
+   "say": "The eastern birds are slightly bigger and paler; a wing longer than 80 mm tells them when birds are caught.",
+   "on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "In Ireland its favourite places are thickets beside small lakes.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long; the sentence fills Ireland on the map"
+  },
+  {
+   "say": "In Africa it uses many kinds of places with trees, but keeps out of closed forest and dry country.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s6",
+    "wp:lead/p2/s8"
+   ],
+   "why": "Habitat has four tiles; the page keeps to where it breeds"
+  },
+  {
+   "say": "It keeps away from full-grown conifers and dense plantations, though a young conifer plantation with thick undergrowth will do for a nest.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "a detail; Habitat has four tiles"
+  },
+  {
+   "say": "It takes prey from twigs and leaves, sometimes hovering, and normally feeds less than 6 m above the ground.",
+   "on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book: the nestlings are fed largely on insects, above all the caterpillar of the white cabbage-butterfly; later peas, fruit of all kinds and berries are eaten.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s lines say more, and of today; the book’s word “berries” stands under a food picture"
+  },
+  {
+   "say": "In Africa a favourite is the fruit of Spanish flag, a plant brought in from elsewhere.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "the plant would need explaining"
+  },
+  {
+   "say": "More than 35 kinds of plant are on record as its food in central Europe alone.",
+   "on": [
+    "wp:Feeding/p3/s3"
+   ],
+   "why": "a count that says little by itself; the page ran long"
+  },
+  {
+   "say": "Before the flight north the birds fatten even faster than before the flight south.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "the page ran long; the ruler of weights shows the fattening"
+  },
+  {
+   "say": "Over the Sahara the flight muscles and most inner organs get lighter, while the testes grow to four times their mass ahead of breeding.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the fun fact on the muscles and the gut says the like; hard words for a child"
+  },
+  {
+   "say": "An average egg measures 20 mm by 15 mm and weighs 2.2 g.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "An 1899 book: the eggs are white, marbled and blotched with greenish and buffish brown, and laid from 14 May onward.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the article’s line on the egg’s colour stands; the two do not quite agree (told in the doubts)"
+  },
+  {
+   "say": "One brood a year is normal, though second broods are known in a few cases. The 1899 book agrees: only one brood as a rule.",
+   "on": [
+    "wp:Breeding/p3/s11",
+    "nest5"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "The young are out of the nest a little before they can fly, and are helped with food for two more weeks.",
+   "on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "Typically 3 to 9 territories lie on a hectare, and one territory covers 0.2 to 0.76 ha.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "figures a child cannot picture; the page ran long"
+  },
+  {
+   "say": "About half of the adults live through a year, and 26% of the young through their first; just over half of the pairs raise at least one young bird.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s3"
+   ],
+   "why": "the ruler of life spans is the page’s picture of this; one ruler more would pass 60 statements"
+  },
+  {
+   "say": "The journey south begins in mid-July and peaks early in September; by the middle of that month most adults have left.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Once past the desert, many take a break of a few days and feed, then go on south.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "the page ran long; the line on the crossing by night stands"
+  },
+  {
+   "say": "An 1899 book: it seldom comes to England before the end of April or the beginning of May, and leaves Europe by the middle of October.",
+   "on": [
+    "voice1",
+    "range2"
+   ],
+   "why": "the page ran long; both passages stand in the map’s legend or its box"
+  },
+  {
+   "say": "Eleonora’s falcon hunts garden warblers, and many other small birds, as they migrate over the Mediterranean.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "one hunter more; the page ran long"
+  },
+  {
+   "say": "Jays, magpies, stoats, weasels and squirrels take eggs and young.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s3"
+   ],
+   "why": "the sentence says it of warblers, not of this species alone"
+  },
+  {
+   "say": "Numbers in Europe have gone down slightly since 1980, while in Scandinavia they are growing.",
+   "on": [
+    "wp:Status/p2/s1"
+   ],
+   "why": "the page ran long; the count of pairs stands"
+  },
+  {
+   "say": "Climate change seems to shift its migration: it now reaches Europe earlier than it used to, as the blackcap does.",
+   "on": [
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3"
+   ],
+   "why": "the page ran long, and half of it is said of the blackcap"
+  },
+  {
+   "say": "The composer Olivier Messiaen built a solo piano piece of 1971 on its song and gave it the bird’s French name.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about a person’s work more than about the bird"
+  },
+  {
+   "say": "Around the Mediterranean it is prized as a delicacy for the table.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "about people’s tables; not a fact for this page"
+  },
+  {
+   "say": "An 1899 book heads its account “The Garden-Warbler. Sylvia hortensis, Bechstein”. The article knows that name as one the bird once went by, confusingly, since hortensis is the western Orphean warbler’s own.",
+   "on": [
+    "H:s",
+    "wp:Taxonomy/p4/s3"
+   ],
+   "why": "needs scientific naming explained; told in the doubts"
+  },
+  {
+   "say": "The 1899 book adds that Beccafico is used for many other small birds as well.",
+   "on": [
+    "name1"
+   ],
+   "why": "the article’s line on the name stands; Its names has three tiles"
+  },
+  {
+   "say": "It and the blackcap are an old pair of species, split from the rest of their genus some 12 to 16 million years ago.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "The 1899 book’s wing: 3 inches to the tip of the third quill, which is 7.6 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "agrees with the lower end of the article’s span; told in the doubts"
+  },
+  {
+   "say": "Wikidata: 12 days on the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "lies inside the article’s 11–12 days, which is the figure shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 14 cm, the 1899 book 5·75 inches, which is 14.6 cm. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wing: Wikipedia gives a wing length of 7.6–8.4 cm; the book measures 3 inches (7.6 cm) to the tip of the third quill, the lower end of that span. The book’s measure is not shown.",
+  "The wingspan: the article gives none. Wikidata’s 22 cm is shown and named as Wikidata’s; its reference is a page of the British Trust for Ornithology’s BirdFacts. The card prints 20.",
+  "The clutch: Wikipedia has typically four or five, with two to six as the range; the 1899 book has “4–5”. They agree, and Wikipedia’s is the figure. Wikidata’s “litter size” is 4.5, by its look a mean: not shown.",
+  "Days on the eggs: Wikipedia 11–12, the 1899 book 13, Wikidata 12 (its source: the British Trust for Ornithology). Wikipedia’s is the figure and the book’s stands right under it; Wikidata’s lies inside Wikipedia’s span and is not shown.",
+  "The egg’s colour: Wikipedia has whitish or buff with blotches of grey, purple and brown; the book has white, marbled and blotched with greenish and buffish brown. The article’s stands on the face, the book’s among the candidates.",
+  "The call: Wikipedia writes it “kek-kek”, the 1899 book “teck”. Both are shown, each as its source’s.",
+  "The eastern end of the range: Wikipedia has the Yenisei River; the 1899 book has the Caspian and the Urals, possibly Omsk. Both are shown, the book’s as the book’s.",
+  "Gardens: Wikipedia says the bird is no garden bird and rarely uses gardens; the 1899 book finds the nest sometimes in a garden, among peas or gooseberry bushes. Both are shown; “rarely” and “sometimes” need not be at odds.",
+  "The scientific name: the 1899 book has Sylvia hortensis, Bechstein; the page’s is Sylvia borin. The article says the bird once went by the book’s name too, and that hortensis is the western Orphean warbler’s. Not shown on the face (it is among the candidates): it needs scientific naming explained.",
+  "The fun fact on the muscles and the gut: the article’s “up to” stands before the first of the two shares. The line keeps the article’s order, so that the hedge reads as the article’s does.",
+  "The cuckoo: the article’s sentence says that eggs of the cuckoo often get rejected and does not name who rejects them; the line reads it of the blackcap, of which the sentence speaks.",
+  "The note under the ruler of life spans says “one bird in Sweden”: the article’s sentence does not say in so many words that the bird was wild.",
+  "The map, Europe: the book has the bird breeding through Europe, but with limits (70° N. in Norway, about 65° N. in Finland and Russia, the shores of the Mediterranean) and with lands taken out (only a wanderer to the Færoes; not known to breed in Sicily or Greece). The continent of the map’s set holds those lands, and Iceland too, so it is not filled; the phrase is listed as not drawn.",
+  "The map, Norway, Finland and Russia: the book gives a line of latitude in each as the northern limit of breeding. That is read here as a part of each land (the land south of the line), which fills the land by the rule of names; a reader may take it for a limit. For Norway and for Spain the main part is taken and not the whole land, against the letter of the guide (“the whole land otherwise”): the whole of Norway in the set holds islands of the far north, where the article knows the bird only as a vagrant (Svalbard, Jan Mayen), and the whole of Spain holds islands that “Southern Spain” does not name. For Russia the part in Europe is taken: the book has the bird breeding “through Europe” and bounds its range at the Urals.",
+  "The map, Palestine: listed as not drawn, as a breeding place the book names by itself beyond the end of the range it gives. The Palestine of an 1899 book is also wider than any one area of today’s set, which has a State of Palestine and an Israel; to fill one or both would say less, or more, than the book.",
+  "The map, Wikipedia’s places: Germany (first eggs in its south; clause “part”) and Ireland (where it favours thickets by lakes; clause “named”, kind “Lives”, since the sentence does not say that it breeds). Not added: the United Kingdom (named for nest failures; the book’s England lies inside it, and the generator lets no sentence paint over a book’s fill), Finland (the book fills it already), South Africa and Kenya (ends of the winter range that would stand apart from every fill), Sweden, Poland and Bulgaria (named in passing: one old bird, two names of forms), Corsica and the lands of the vagrant list (a handful of winter records; vagrants). No sentence names a land of the winter range that the map could fill, so Africa is not drawn, and the line under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same in two sentences and names no year.",
+  "The article gives the size of the range with “km” where a square measure must be meant; the figure is not shown.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s), the “litter size” of 4.5, the 12 days on the eggs. No statement of the item has for its only reference an address of one of the sites that this site links and never copies.",
+  "The lead: the plain look with the rich song is taken as what the bird is known for; that it is no garden bird, for all its name, stands first under Habitat.",
+  "The picture: the credit names the upper part of the page, as the packet’s line of the figure does. No lettering was read on the cut, so the picture has no caption.",
+  "Length: 58 statements, and more words on the face than the guide’s aim; the map with its legend and its two lines, and the three rulers, take a good part of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

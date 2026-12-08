@@ -1,0 +1,39 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'H. næ′via. (Lat. nævia, spotted, varied; nævus, a birth-mark. Figs. 117, 118.) VARIED THRUSH. OREGON ROBIN.' The vernacular names are in capitals and small capitals (type style). The stress mark after 'næ' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place. All three places have a ligature: in the bold name it is clearly æ; in the two italic words (nævia, nævus) the left half of the ligature is round, as an italic a is, so by sight alone it cannot be told for certain from œ; read as æ. The point after '118' is faint but present.",
+   "words": "H. næ'via. (Lat. nævia, spotted, varied; nævus, a birth-mark. Figs. 117, 118.) Varied Thrush. Oregon Robin."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; range joined by a short dash.",
+   "words": "Length 9.50–10.00; extent about 16.00"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Pacific coast region, Alaska to Mexico, abundant, migratory; accidental in Mass., N. J., and Long Island."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; multiplication sign between the measures.",
+   "words": "Nest in bushes, of twigs, grasses, mosses, and lichens; eggs 1.12 × 0.80, light greenish-blue, speckled with dark brown."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Print reads 'Adult ♂, in summer:' after the small-capital names 'THRUSH. OREGON ROBIN.'; the colon stands a little apart from 'summer' (space width only). The male sign is clear.",
+   "words": "Adult ♂, in summer:"
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The full stop after 'Cal' at the end of the paragraph is very faint, only a weak dot; read as a full stop.",
+   "words": "Breeds S. to Humboldt Co., Cal."
+  },
+  "look1-2": {
+   "same": true,
+   "note": "Print reads 'A broad black collar across breast, mounting on side of neck and head.' over three lines. The first stroke of the 'm' of 'mounting' is slightly broken in the print but the letter reads as m.",
+   "words": "A broad black collar across breast, mounting on side of neck and head."
+  }
+ }
+}

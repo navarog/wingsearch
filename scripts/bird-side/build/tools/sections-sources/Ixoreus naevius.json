@@ -1,0 +1,26 @@
+{
+ "bird": "Ixoreus naevius",
+ "files": {
+  "sections/wikipedia/Varied_thrush.html": {
+   "url": "https://en.wikipedia.org/wiki/Varied_thrush",
+   "fetched": "2026-12-06T16:55:20Z",
+   "bytes": 254524,
+   "sha256": "00d37690bc59b81d71e705e7421aed521b3e1053e6751f3d1310814c66c06f73",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26656.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26656.json",
+   "fetched": "2026-12-05T05:52:49Z",
+   "bytes": 131632,
+   "sha256": "525940d85865da572e61da647b1ea68ee0dcf728a3ac3ce92127bcde70191da8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26656.html": {
+   "url": "https://www.wikidata.org/wiki/Q26656",
+   "fetched": "2026-12-06T16:55:35Z",
+   "bytes": 479639,
+   "sha256": "54b919e4a15ccdbdd5cee98bc10c5669799424054aad6c0ece88fd25c8526075",
+   "licence": "CC0 1.0"
+  }
+ }
+}

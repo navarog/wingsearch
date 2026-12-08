@@ -1,0 +1,817 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Empidonax virescens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What this bird is well known for: it manoeuvres in the air with great skill.",
+   "key_sha256": "e600aa7cfff586396e0ae76e0878eedf3be3956e57bf638c76d001da92aa1e0e",
+   "note": "\"well known for […]\" is fairly put as manoeuvring in the air with great skill.",
+   "rests_on": [
+    "wp:Distribution/p5/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its movements are quick and direct. For short spells it can hover and fly backwards.",
+   "key_sha256": "5b86ded60ceebf49d782da5d775568b147b7834c40d2f5ed259079e6fd15ad1a",
+   "note": "\"quick and direct […]\" is matched, and the line keeps the limit of short spells.",
+   "rests_on": [
+    "wp:Distribution/p5/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small bird that eats insects. Its family is that of the tyrant flycatchers.",
+   "key_sha256": "617eb839022e74a0611e2f7c7dc1a556eb978f653041cc493957aa41f57446ff",
+   "note": "\"a small insect […]\" says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are olive above, with wings and tail of a darker shade, and whitish below. There is a wash of olive on the breast.",
+   "key_sha256": "da2e9f7d2e3272e6b9442b66d5882f6e472e0defb80a01e537a9377c55791478",
+   "note": "\"Adults have olive […]\" and \"The breast is […]\" carry the whole line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the grown male and female as olive-green above: “clear, light, continuous and uniform”.",
+   "key_sha256": "726ebda97b27de3a77b0c2e700012949ae90ef1fa9930a205fe738762f97045a",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Adult ♂ ♀: Above, olive-green, clear, light, continuous and uniform\". The book, the year, both sexes and the quoted words all match.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Round each eye runs a white ring, and each wing has white bars. The bill is wide: dark on its upper part, yellowish on the lower.",
+   "key_sha256": "7c2448f83358d9eb05c13440c7ca98c722fb2164fc95b56e919e4ec7627c74f5",
+   "note": "\"white eye ring […]\" and \"upper part of […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book prints these figures for it, with no unit: “Largest: 5.75–6.25 — rather over than under 6.00; extent rather over than under 9.50”.",
+   "key_sha256": "b727d7fd25f2637192c2d2e9a37f00b728be80de95800a0ef5744c2f7cb1ee89",
+   "note": "The quote matches the 1903 Coues text word for word, and that text gives no unit.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in forests of deciduous trees, often ones near water. Its nests are mainly in forests of the lowlands and in marshy places.",
+   "key_sha256": "bbce12f6bf3713cda803804ac69f07a0d48f50e7cd6c654571431be8086f844b",
+   "note": "\"deciduous forests, often […]\" and \"primarily in lowland […]\" are kept, with their hedges \"often\" and \"mainly\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it an abundant bird of woodland in summer, in what the book calls “our middle districts”.",
+   "key_sha256": "d389deddfe28ae4d5c23944316aaa4f0664cf2285e69bb1c49014dc7017c78f4",
+   "note": "The 1903 Coues text has \"an abundant bird of woodland in our middle districts in summer\", and the line keeps the book's own phrase.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It perches in the middle part of a tree and waits. Then it flies out and catches an insect in flight. This is called hawking.",
+   "key_sha256": "63f2f989d6813bb32a020d431a1473d30a079748bdb33a203d7b87e6b5d67d51",
+   "note": "\"wait on a […])\" carries the line. Leaving out gleaning is no fault.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it also hovers and picks insects off the leaves. This is called gleaning.",
+   "key_sha256": "a79cc52e4a2334461513b451f03019b587fc7c9093f0fcc54ae115aa9c6faea6",
+   "note": "The grounds say \"also sometimes picking […])\". The line keeps the hedge \"sometimes\" and the name \"gleaning\".",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some seeds and berries may be eaten as well.",
+   "key_sha256": "ddae27a9f1b8971c1910cefce2c17906a39078b5fca1a0bdaa6804021db21d0b",
+   "note": "The grounds say \"They may eat […]\". The line keeps both \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Distribution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "cowfig",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cowbird young that fledge from its nests: 16%",
+   "key_sha256": "5bf6e60d01e94ed263d5b8f9a6b514ee156c704cdba147a3b95e0ffa4cb3c3d0",
+   "note": "The grounds say \"only 16% of […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is loose and shallow. It is made in a horizontal fork of a tree or shrub.",
+   "key_sha256": "2443d245896789c82922e98613c10b09a657f2c90e81ad3e53c4086fce819db0",
+   "note": "The grounds say \"a loose, shallow […]\". Leaving out the habitat is not a fault.",
+   "rests_on": [
+    "wp:Distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest in trees, low or at no great height, half hanging in the fork of a slender bough: thin, open-worked, flat, the shape of a saucer.",
+   "key_sha256": "78df1a1f98acd7c9b6ced6f56d652461697a2f760a604e0b6f83ee22da46aab0",
+   "note": "Coues 1903 says \"low or at no great elevation, semi-pensile in horizontal fork of a slender bough, thin and open-worked, shallow, flat, saucer-shaped\". \"Half hanging\" renders \"semi-pensile\"; the source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as creamy or pale buff, boldly spotted with reddish and darker browns, most of all about the larger end. It likens them to a Wood Pewee’s.",
+   "key_sha256": "23c04b839bdf22ffeb47208d3ef48ca67e457cd204a47f6845fa83d7006f1f81",
+   "note": "Coues 1903 says \"creamy or pale buff, boldly spotted with reddish and darker browns, especially about the larger end, like a Wood Pewee's\". The line follows it faithfully.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the bird breed mostly in June, but in May in the South.",
+   "key_sha256": "2087067a64a1510c0a8d406e60a3d64606bc141c796f2fc29a0651bb7616e1da",
+   "note": "Coues 1903 says \"breeds throughout its N. Am. range, mostly in June, but in May in the South\". The line keeps \"mostly\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "cow1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas this flycatcher’s nests get eggs laid in them by brown-headed cowbirds.",
+   "key_sha256": "9358e10c3d812660466f0cf50a13768a391ddbd8a1e1c38ea1e290c1e260870c",
+   "note": "The grounds say \"Brown-headed cowbirds […]\". The line keeps \"in some areas\".",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings “peet-sa”, in an explosive burst. Its call, “peet”, is soft.",
+   "key_sha256": "d051d9574344f7c77bf7b61831d9b3bfdf6f71bd66845e979a0f6be39aba717c",
+   "note": "The grounds say \"song is an […]\" and \"The call is […]\". The line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song of two notes, described as “ka-zeep”, is unique and helps people to tell this species.",
+   "key_sha256": "36fb56b8dc13443cb3d3ef6bf51b148c60ee300519d9de432023ded1696615a3",
+   "note": "The grounds say \"A unique two […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book hears “a harsh abrupt note of two syllables”.",
+   "key_sha256": "f43b47514da327c22130d48ba9f81492262fd52472818105e4f38eb4a6e5575b",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903, p. 528: \"it has a harsh abrupt note of two syllables\". The line quotes it exactly and names the right kind of source and year.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "voice3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One more call is like the call of the northern flicker.",
+   "key_sha256": "2fe8480206b472e57d8759ad798035d259c431305dce8f2d080a04f94d46eed9",
+   "note": "\"They also have […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Eastern U. S.”; the map fills the main part of the United States whole: the far West too, and New England, where the book calls the bird scarcely known. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "d157aaa54b1010cd9aecc5d6b38f50aa5ade7a79fc62699ed7d1cb5cc8373d2b",
+   "note": "The legend gives Breeds: \"Eastern U. S.\" drawn as \"United States (main part)\", which takes in the West and New England. The book says \"scarcely known in New England\", and the map lists \"Named in the book, not drawn\", so the line describes the grounds correctly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the east of the United States and in the south-west of Ontario.",
+   "key_sha256": "ca3ea073d037480d1a51dcd25d1edd4104ab9d7dde40682c9a3b62992e4b639f",
+   "note": "\"Its breeding habitat […].\" The line only leaves out the habitat, which is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its migration takes it by way of the Caribbean and eastern Mexico, to the south of Central America and to South America’s far north-west: Ecuador, Colombia and the west of Venezuela.",
+   "key_sha256": "21f63fd82a93033bc92d2794c59c13b619ceea47a26ac0ed2c8548d86e0984d7",
+   "note": "\"migrate through eastern […]\". The line matches this, with no added claims.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it scarcely known in New England. Inland, the book takes it north to southern New York, southern Michigan, Wisconsin and Minnesota, and rarely to Manitoba.",
+   "key_sha256": "ad362d180c071895aa81084de976e304a061a39e63a4e93e57f4d1db199e4363",
+   "note": "\"scarcely known in New England ... N. in the interior to southern New York, southern Michigan, Wisconsin, Minnesota, rarely Manitoba\" (Coues, 1903). The line keeps \"rarely\" for Manitoba.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Westward the book takes it to the limit of trees in Nebraska, Kansas, Indian Territory and Texas; in winter, south through Mexico to Ecuador.",
+   "key_sha256": "48f122a191669ac2c563b0325abb740cf0582aa9a1e64ed10cacc5ae7ef7dffc",
+   "note": "\"W. to the limit of trees in Nebraska, Kansas, Indian Territory, and Texas; S. in winter through Mexico to Ecuador\". The line matches this.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south of its range its numbers have gone down somewhat.",
+   "key_sha256": "0e323ec5a6f0763f77d1d84ec1df8aa992f92d8843407b1ca871e36a3d663188",
+   "note": "\"The numbers of […].\" The line keeps the hedge \"somewhat\".",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In September 2015 one of these birds turned up on a beach in England, at Dungeness in Kent. DNA from its droppings settled which bird it was.",
+   "key_sha256": "ccd0dac7f51bee1fcb059045642ce82f935747e4864c4f9f21b4f4373b72dd05",
+   "note": "\"a bird found […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution/p6/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By October 2015 Europe had two records of the species. The first was in Iceland in 1967, where a dead one was found.",
+   "key_sha256": "e43919e9944c8fb72f866efc028960733f8df53cd32e8ce22c05a8e42d9f618f",
+   "note": "\"As of October […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution/p6/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird hops and walks so little that there is no real information on how it does either.",
+   "key_sha256": "a1eb7d22bc874f3310843fd41c695ee2173fcfabcfcbebffea14e74e254f98ec",
+   "note": "The grounds say the bird \"does […]\"; \"no real information\" is a plain rewording of that.",
+   "rests_on": [
+    "wp:Distribution/p5/s3"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name goes back to a mix-up. Because Empidonax flycatchers look so much alike, the type specimen of the species was wrongly identified; it came from Nova Scotia, from the historic region of Acadia.",
+   "key_sha256": "6a969e1fa7054e2cb377cee4674ba99bfd55385340d4bcbdedf57b8e21575fc9",
+   "note": "The grounds say the name comes from \"a misidentified type specimen\", caused by \"the similar appearance […]\", and \"taken in the […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet neither Nova Scotia nor historic Acadia is part of the bird’s native range.",
+   "key_sha256": "1bf834d8b307de1b765503d1622dc0c0d86e6bd79afcf424de2bb54488dd6627",
+   "note": "The grounds say the bird \"does not have […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the long-established name acadicus “geographically false”, since the bird never reaches Acadia (Nova Scotia).",
+   "key_sha256": "3e2d16315e7592e437d0deaa194e6a75d8f7e730edb6c64d9eaa75be76cfd40d",
+   "note": "Coues 1903, a book: \"The long-established name acadicus, geographically false for a bird which never reaches Acadia (Nova Scotia)\". The year and the kind of source match.",
+   "rests_on": [
+    "acadia"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book heads its account the Small Green-crested “or so-called ‘Acadian’ Flycatcher”, and explains virescens as Latin for growing green, greenish.",
+   "key_sha256": "52cb5fd7c9402940b579333d6b980514b2dec879fbfc5a6b4bae09a913d6fa28",
+   "note": "The book gives \"(Lat. virescens, growing green, greenish.) Small Green-crested or so-called “Acadian” Flycatcher.\" The line quotes the heading and the gloss faithfully.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ornithologist Alexander Wilson first described the bird in 1810. Muscicapa querula was the first scientific name it had.",
+   "key_sha256": "62dae4929d6a5d0326887f7034eea8893b18cd0514209b06edcbc431f11987b7",
+   "note": "The grounds say \"Originally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its closest relatives are the willow flycatcher and the alder flycatcher.",
+   "key_sha256": "d00f18d21c7c0c72a5e9568f7146bfb83ce47a38dbe11a2380d201aaf76d52d2",
+   "note": "The grounds say the bird \"is most closely […]\"; \"closest relatives\" says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a weight. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Acadian flycatcher”, the revision of 23 October 2026: its section Description gives a weight in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 528: none. Wikidata, item Q252175, as it stood on 14 November 2026: no mass.",
+   "key_sha256": "666078e94e7400a31a0506bfcef481e05ceaa271083790a7b78282851d125081",
+   "note": "The weight stands only in the list under Description (\"Weight: 0.4–0.5 ounces (11–14 g)\"), after the sentence \"Measurements:\". No running sentence of the article gives a weight. The Coues passages give no weight, and Wikidata has no mass (P2067) statement."
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Acadian flycatcher”, the revision of 23 October 2026: its section Description gives a wingspan in a list under the word “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 528: an “extent” in figures without a unit, which the page gives in the book’s words. Wikidata, item Q252175, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "7e845535b83e1fc5ed47ccb6d9bf6738efbf46285ae79087b6faaab3a53616f5",
+   "note": "The wingspan stands only in the list under Description (\"Wingspan: 8.7–9.1 inches (22–23 cm)\"), not in a sentence. Coues gives \"extent rather over than under 9.50\" with no unit, and Wikidata has no wingspan (P2050) statement."
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s; of berries and seeds it says only that the bird may eat some.",
+   "key_sha256": "3d0837c72a86e888203c7dc5b1ab21006b7653d7b4c66131a0c3e32ce2ba8676",
+   "note": "The three words come from \"fly out to […]\" and \"They may eat […].\" The beetle picture is judged a stand-in for \"insects\", which the line's \"stands for\" admits, and the hedge \"may eat some\" is kept.",
+   "rests_on": [
+    "wp:Distribution/p3/s1",
+    "wp:Distribution/p3/s2",
+    "wp:Distribution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “scarcely known in New England, where it is rare or casual as far N. as Massachusetts”, and the map does not draw it: the book calls the bird scarcely known there, and rare or casual; “as far N. as” is a limit, and no area of the map’s set is named New England.",
+   "key_sha256": "35316f3d25d7f7e10eb0805e5b03c42eed5df44f56fd504a0fb1c8dd663b4025",
+   "note": "The book says \"scarcely known in New England, where it is rare or casual as far N. as Massachusetts\". The line keeps both hedges, rightly calls \"as far N. as\" a limit, and rightly says New England is no area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. in the interior to southern New York, southern Michigan, Wisconsin, Minnesota”, and the map does not draw it: a direction and limits (“N. … to”): the book says how far north the bird goes inland.",
+   "key_sha256": "60c1b05b36972e23a8063a3480a7e64d034eb4e966b505a9aaaa88e58c944c3e",
+   "note": "\"N. in the interior to southern New York, southern Michigan, Wisconsin, Minnesota\" is a direction with limits telling how far north the bird goes inland, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rarely Manitoba”, and the map does not draw it: the book says “rarely”, at the end of its northern limits: a place the bird seldom reaches.",
+   "key_sha256": "fb141205560127cc81b5356e4860f3949712d7160d65fe8cf1e1060849f878bb",
+   "note": "\"rarely Manitoba\" closes the book's northern limits, and the line keeps the hedge \"rarely\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to the limit of trees in Nebraska, Kansas, Indian Territory, and Texas”, and the map does not draw it: a direction and a limit (“W. to”): the book says how far west the bird goes.",
+   "key_sha256": "848dee23d959f2c5ceb143116254725d89b65e72ea51825a1c097eb44356cebb",
+   "note": "\"W. to the limit of trees in Nebraska, Kansas, Indian Territory, and Texas\" is a direction and a western limit, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Ecuador”, and the map does not draw it: a limit (“to”): the far end of the stretch the book gives for the winter.",
+   "key_sha256": "859f9beae3fa76f8b6c22855d05308b0245a4f030375db103f74c1b2970c3d46",
+   "note": "In \"S. in winter through Mexico to Ecuador\", the words \"to Ecuador\" are the far limit of the winter stretch, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “our middle districts”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "d39581ed068287aac6c66509f435f81575221c6c44c6dc4b0fec4ad537297d3c",
+   "note": "\"our middle districts\" names no area of the map's set, so it is not drawn.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States, Mexico and Cuba are filled from a book of 1903; Ontario, Colombia, Venezuela and Ecuador for sentences of Wikipedia’s. The south of Central America, named in the second line below, is not drawn, and of the Caribbean only Cuba, which the book names. Mexico is a winter land in the book; in that line the bird passes through its east.",
+   "key_sha256": "3abfd65ab7d8a83b147d97331feaed34a20d8256cba163390f9148e68837bcb1",
+   "note": "The book (Coues 1903) gives \"Eastern U. S.\", \"S. in winter through Mexico\" and \"Cuba\", and the Wikipedia sentences give Ontario, Colombia, western Venezuela […], which matches the map's lists. Southern Central America stands in the second page line and is not drawn, and the line \"Its migration takes it by way of ... eastern Mexico\" does have the bird pass through Mexico's east.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeds throughout its N. Am. range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "43aae2cf4a5fd17d89a0e752b65f848c28f3fff439365441c97ab72e73402859",
+   "note": "The book's \"Eastern U. S.\" names part of the area, which the rule allows, and \"breeds throughout its N. Am. range\" carries \"Breeds\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “S. in winter through Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a0949bec0c00aa621d9cd7bb977a743a82a8a6c24314c0c1f84da3abc573c783",
+   "note": "\"S. in winter through Mexico to Ecuador\" gives Mexico as part of the winter range, and \"winters extralimital\" agrees with this, so \"Winters\" is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "79ab64eab8eb091adf9e3123b18b0ea204145f91fc36708db45b51b9a33ab378",
+   "note": "The book's range list names \"Cuba\" as a place the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ontario” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southwestern Ontario”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b896c4d6f94a785d232b5777ba1680d760ccba9386df5de249558e653aace295",
+   "note": "\"Its breeding habitat is ... across the eastern […]\" names a part of Ontario as a breeding place, and the stated rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3c8e2d5034d16a27d40bef26ba1560f906a82941c0a0a27ff15bbef05c80cddf",
+   "note": "\"These birds migrate ... to ... South America in Colombia\" names Colombia, without a hedge, as a place the bird goes to and stays, which carries \"Lives\". \"Winters\" would be more exact, but \"Lives\" is not against the sentence.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8fd05b9eb02114bdbaf9c97bab8fce0358d07273191b6041b15ebf55f1203aa4",
+   "note": "\"western Venezuela\" is named as a place the birds migrate to; it is a part of the land, which the stated rule lets fill the whole under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2dc5bd1dcbb8e2fbc17cabec7ce006586ab53fefee0ede78c40bceed2983ffa7",
+   "note": "\"migrate ... to ... Ecuador\" names Ecuador, without a hedge, as a place the bird stays, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nimble in the air",
+   "key_sha256": "1175dccdb66c80fd4b2b5279d73862db268c0b6729c6d4d8909adc0f51b1d4df",
+   "note": "\"well known for […]\" and \"capable of hovering […]\" carry \"Nimble in the air\" as the title of the part on what the bird is known for.",
+   "rests_on": [
+    "wp:Distribution/p5/s1",
+    "wp:Distribution/p5/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ca0a95bf690011d09e3dbc4233b470633fede18c6c96528598b1eb41b66269cd",
+   "note": "Under the title stand the plumage and bill descriptions (look) and Coues's 1903 figures \"Largest: 5.75–6.25 ... extent rather over than under 9.50\" (size), so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "size1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "971f0fca8b729b292ac52491143d64bb615b7f24d116957528b73f0c4684b950",
+   "note": "Coues's \"Eggs 2–4, mostly 3\" is a count of the eggs laid, so \"Eggs in a clutch\" fits the figure \"2–4, mostly 3\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "94780d2af889299ee38af6769e2600461466ad98b51c9e1e2461eb94f81e3b31",
+   "note": "The source is Elliott Coues, Key to North American Birds, vol. 1, 1903, which is a book of 1903, and the figure quotes its words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "8e1f0c3d34b30b8fecbd657e27d493e43ad99919b4066cb3b18a7cea2a1153aa",
+   "note": "Wikidata's item Q252175 states \"litter size: 2\", which is the figure shown as \"2\".",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", which is what the page shows after the line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Empidonax virescens",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice",
+   "key_sha256": "7d0a338880e49c8ab188a55b6df635d8d0626d924ada5e51a0403a0347716ac9",
+   "note": "The title \"Its voice\" stands over lines on its song (\"explosive peet-sa\", \"ka-zeep\"), its calls (\"soft peet\", like the northern flicker) and a 1903 book's \"harsh abrupt note of two syllables\"; all are voice, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "voice2",
+    "wp:Description/p1/s6"
+   ]
+  }
+ ]
+}

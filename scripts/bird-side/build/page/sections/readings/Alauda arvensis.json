@@ -1,0 +1,978 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Alauda arvensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male skylark is known for his song. He sings it in the air, hovering high above the ground.",
+   "key_sha256": "443b3e53a5e71fb0fcb049eb034cf03f12e06b8be251fbcac9d679b5ee4ab9e6",
+   "note": "\"known for the […]\" supports singing in the air, hovering high above the ground.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "high",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high he sings: 50–100 m",
+   "key_sha256": "b64ac2441261177c4f5f935834432b0bb49feb427949b8df9b22e4d1ac4e7c7a",
+   "note": "\"delivered in hovering […]\" gives the same span and unit, and it is the height of the male's song.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Someone watching from below may see no more than a dot high in the sky.",
+   "key_sha256": "b94c5b71fded43beceb5c7bde642185d109037e06001ad700cfcbae2d6324397",
+   "note": "\"the singing bird […]\": the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it rise from the ground and soar, singing all the while, until it is almost lost to sight.",
+   "key_sha256": "a3f20f67065d0c2df1639db95d070532cfde8fe514d559736d4faa2c7acdfe0e",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, is a book of that year, and it says \"rising from the ground, it soars, still singing, until almost lost to sight\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird sings while it rises, circles or hovers high in the air: one long warble, clear and bubbling, with no break in it.",
+   "key_sha256": "ab1f94444edfa7d4b2197e1c246be1442a1c10cb799c5310b7f159a474ab4fc6",
+   "note": "\"The long, unbroken […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two to three minutes is the usual length of a song. Later on in the mating season songs tend to be longer, and can last 20 minutes or even more.",
+   "key_sha256": "cf3ab9703922a37f5df2723bb33ba30c725a276455c945dab1e38d60d4fbab06",
+   "note": "\"generally lasts two […]\" becomes \"usual length\"; \"tends to last […]\" and \"can last for […]\" are kept with their hedges.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 18–19 cm",
+   "key_sha256": "381d17e155a16fadc5544af3c9ccb82b26340c46e45982d9d5302a0072370787",
+   "note": "\"18–19 cm […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike: greyish-brown with streaks on the upper side and the breast, and buff-white on the belly.",
+   "key_sha256": "1f1b4fb244f0088fb7f185030aa204394a13ebb3fbcd7bae0443976c9b5cb594",
+   "note": "\"The sexes are alike\" and \"streaked greyish-brown […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can raise and lower the short, blunt crest on its head.",
+   "key_sha256": "c315a01def0a0055d7f6dc862eb52f225831cf6312b1373d875b7cd13da92191",
+   "note": "\"a short blunt […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its tail looks short and its wings short and broad. The white edges of the tail and of the wings’ back edge show when it flies away, not when it comes towards you.",
+   "key_sha256": "05078947c69ed0a45ce2bde0865585c9f87fc759f603fe57ada9e3c81ef5f29f",
+   "note": "\"shows a short […]\" and the white edges being \"visible when the […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open farmland and heath are where the skylark lives.",
+   "key_sha256": "1b6b36168c19f22cd85b217cc140cb3a8a2f96b430f068f46f81b8656c478184",
+   "note": "The ground says \"It is a […]\"; the line restates this and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it especially plentiful near fields of crops or pasture.",
+   "key_sha256": "1f204d0d4bb41ae999c67f801c56e4f480cbf2347a6e8db4caa4ae3b9051687a",
+   "note": "Saunders's 1899 Manual is a book, and it says \"especially abundant in the vicinity of arable or pasture land\". Arable land is crop land, so the line keeps both the meaning and the year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for its food on foot, walking over the ground and searching the top of the soil.",
+   "key_sha256": "b3cc4e42f12670b309b774ab8d5bc1fe29278a0c412c2ff97a3b396c341ee306",
+   "note": "The ground says it \"walks over the […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects and parts of plants: young leaves and seeds, for example. In summer, insects are an important part of its diet.",
+   "key_sha256": "75364757a9e87f4113a694c1325bffe09232b7d575f9c297823f70693918ef95",
+   "note": "The grounds give \"insects and plant […]\" and \"Insects form an […].\" The line keeps both, with \"for example\" matching \"such as\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It swallows seeds husk and all; a finch does not.",
+   "key_sha256": "94aaec20eea8e06cf7a510d22d68ea3a9245541811efc0b46522be24d63d5d5d",
+   "note": "The ground says \"Unlike a finch ... it swallows seeds […]\", so the contrast with the finch is carried.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "e8bd60f607a2a0b58d6aafd07c74911726a54c7676fcaee7338e7627eca40ac8",
+   "note": "The ground says \"The clutch is […]\", and the figure matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 11 days",
+   "key_sha256": "a0246eb7bc9946b8ecd8b49c16672f2e8039b7201471fd6fc0bbd5024333f4b3",
+   "note": "The ground says \"incubates for around […]\"; the line's \"about\" keeps that hedge.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a season: up to 4 broods",
+   "key_sha256": "937d865ed9d3b8d17861c6ebde7dc34f4235cbce995bd900671cc0343f2f649e",
+   "note": "The ground says \"can have up […]\"; the line keeps \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leaving the nest, after: 8–10 days",
+   "key_sha256": "f15317d7d86f6c7b099c8c69cd4878b156ec09d9ea2297b1486f3b38affadcda",
+   "note": "The ground says \"leave the nest […]\", and the figure matches.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Able to fly, at: 18–20 days",
+   "key_sha256": "e9d9d208d744ab47a2f8a4011248ce347b545e4830706ffefda3d5d2ecb2d7af",
+   "note": "The ground says \"until they can […]\", and the figure matches.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is open: a shallow dip in the earth, lined with grass, on open ground well clear of hedges, bushes and trees. Probably the female builds it alone.",
+   "key_sha256": "8ca63a9847719c7af616bff1e24bab530fb1d7c42872be879850c4952a946c1b",
+   "note": "The line matches 'open nest in […]' and 'lined with grasses'. It keeps the hedge in 'probably built by […]'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are grey-white or greenish with brown or olive spots. Only the female sits on them, and the chicks all hatch together.",
+   "key_sha256": "dc8541e3139d908826d4bc82c98733feeaca3aee108d9748f5fe2b6647a47782",
+   "note": "The line matches 'grey-white or […] … brown or olive spots', 'incubated only by […]' and 'hatch synchronously'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s wings are broader than the female’s, which helps him hover. That may have come about because females prefer a male who hovers and sings for longer.",
+   "key_sha256": "5a97375ce82ec51d17fe0a44cb11b23ae4761b0e5754f402a9aa5d23d87286f3",
+   "note": "The line matches 'broader wings than […]' and 'adaptation for more […]'. It keeps the hedge 'may have evolved' and the preference for 'males […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it sometimes sings on the ground too. Its writer had, exceptionally, seen one sing from the topmost branch of a tree some twenty feet high.",
+   "key_sha256": "c8990b58572ad9558ed6666805beeac7f0ee7148cda00239d9d21f7fc1f762ed",
+   "note": "Saunders, 1899: 'sometimes utters its song while on the ground' and 'exceptionally … on the topmost branch of a tree some twenty feet in height'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the skylark, like others of its family, is fond of dusting itself to get rid of insect parasites.",
+   "key_sha256": "13270d531b10bd18c7aeb7042235c2a389092d770e1435c08e65f105cfcb0665",
+   "note": "Saunders, 1899: 'Like other members of the family, the Sky-Lark is fond of dusting itself to get rid of insect parasites.'",
+   "rests_on": [
+    "dust"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Russia and the region Northern Africa are filled whole; so are the winter lands, India for the book’s “North-western India”, Iran for “Persia” and Turkey for “Asia Minor”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "bc56ec1d94e38c5927fdd76376456fad1bfa394f37dc2936a24739033170326e",
+   "note": "The line agrees with the legend: Europe, Russia and Northern Africa under Lives, and India, Iran and Turkey among the Winters lands for 'North-western India', 'Persia' and 'Asia Minor'. 'Named in the book, not drawn' lists the places left out; India is filled whole for the book's 'North-western India', which the rule allows.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range3",
+    "range1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Skylarks nest in the greater part of Europe and Asia. They also nest in mountains in the north of Africa.",
+   "key_sha256": "147c61924bb9e5b0787566a4691c45be46fcaf7f9878aa917bc02747e457ec6f",
+   "note": "'breeds across most […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west of that range it mostly stays all year; skylarks of the east migrate more and winter further south.",
+   "key_sha256": "befe335822d4d9d235bc4b8a86b4b2ffb7170b4ec6820144e86bc8bdbcc4efcb",
+   "note": "'mainly resident in […]'. The hedge 'mainly' is kept as 'mostly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "intro1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have taken the skylark to the Hawaiian Islands, Canada, Australia and New Zealand. By the 1920s it had spread all over New Zealand’s North and South Island; in Australia it has become widespread across the south-east.",
+   "key_sha256": "de46857b5f5c55dd88e130d36dae7a56117d4dad3926475a2e71c4db5b089e86",
+   "note": "'introduced populations in […]' and 'now widespread in […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p2/s1",
+    "wp:Introduced_populations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom skylark numbers have been falling since the 1970s. A count of birds begun early in the 1960s shows it.",
+   "key_sha256": "eae1a306229a37929891b4c75bbc1f3afea7f84a1db1d9a45e84c6ff64bd2633",
+   "note": "'In the UK … numbers have declined […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "uk10",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "UK loss in 10 years (a 2017 estimate): 4–10%",
+   "key_sha256": "0c1b50cef6c7dfc96ee0628ad3b0b5225a62d3a67bc548a366969864224d0e13",
+   "note": "The ground reads \"As of 2017 […]\". The figure, the span, the estimate hedge and the year all match.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "uk25",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "UK loss in 22–25 years (same estimate): 6–28%",
+   "key_sha256": "98d2f328cd5dbd50f1d58da21324593381e20b9e1e9ea55b39fe3a90551c7168",
+   "note": "The ground reads \"and by 6 […]\", from the same 2017 estimate. The figure and both spans match.",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The RSPB has shown that the main cause of this fall is a change in farming; pesticides are only part of it. Cereals are now sown in autumn, not in spring. By summer such fields are far too dense for a skylark to get about among the stems and find food.",
+   "key_sha256": "4373ba90c9a9d4d971c5509851540758b8b9e53549364604ab170483a1e6f8b3",
+   "note": "The ground says the decline is \"mainly […]\". It also says cereals are \"now […]\" and that the fields are \"much […] bird \"to walk and […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Threats/p1/s3",
+    "wp:Threats/p1/s4",
+    "wp:Threats/p1/s5",
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmers in England now get encouragement and pay to improve the skylark’s habitat: for one, by growing a spring cereal in place of a winter crop and leaving its stubble free of pesticide over winter.",
+   "key_sha256": "ef1eacb2d935b6b036539dd52cd8a2017e966dbb080470c13261573604f1b2a3",
+   "note": "The ground says \"English farmers are […] ... for improving the habitat\". It gives as an example the option to \"grow a […]\". The line marks this as one example.",
+   "rests_on": [
+    "wp:Threats/p2/s2",
+    "wp:Threats/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male skylarks have tiny local dialects: neighbours share song patterns that mark their group and help to tell a local bird from a stranger.",
+   "key_sha256": "9c799cff059ddbe9af27a8c909f4d93927cf8f7ee17a1e0098f645408415e6c0",
+   "note": "The ground says males \"display local microdialects […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The noise of wind turbines changes the song: at wind farms, males were found singing at higher frequencies.",
+   "key_sha256": "2dfaafae38a8738bbdcd5a93df8dc72d6beba86d92029c506adde68e7dd60537",
+   "note": "The ground reads \"At wind farm […].\" The line matches it.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells that on Heligoland as many as 15,000 skylarks have been caught in a single night.",
+   "key_sha256": "db45790b720cb8a1000261c30e23af8c09382d69622771ed1b4e92b5d965b977",
+   "note": "Saunders' 1899 Manual reads \"on Heligoland as many as 15,000 have been caught in a single night\". The book, the year and the figure are right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus named it Alauda arvensis in 1758, and that is still its scientific name. Alauda is Latin for lark; arvensis, also Latin, means “of the field”.",
+   "key_sha256": "8a7dc4f830e46363d9f6e1d2d67532017980aea866afc8e0763df47a521d22dc",
+   "note": "The grounds say the bird was \"described by ... Carl Linnaeus in 1758\" and \"retains its […]\". They give alauda as Latin for \"lark\" and arvensis as \"also Latin\", meaning \"of the field\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Say just “lark”, and this is usually the bird that is meant. Other names for it are sky lark and northern skylark.",
+   "key_sha256": "dec8a7e221cc18de415a7aa22db7413998655df5a3b280582e4e9b068c5c50b6",
+   "note": "The ground says the plain word \"lark\" \"usually refers to […]\", so the hedge is kept. It gives the other names as \"northern skylark and […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Sky-Lark” and says the bird is also known as the Laverock.",
+   "key_sha256": "c4553ce14de78a1d54806a0cfc8bbd423eea761b353a3c1caee8fc01f117a5ff",
+   "note": "Saunders' 1899 Manual heads the account \"THE SKY-LARK\" and says the bird is \"known also as the Laverock\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group of skylarks can be called an “exaltation”. The Oxford English Dictionary calls that use fanciful, yet follows it back to about 1430, to words of John Lydgate.",
+   "key_sha256": "b3522fc36b06bb8e23b99d4046a397255edf9f073fa985c0b1b5673ffb1f93ff",
+   "note": "The grounds say the collective noun is \"exaltation\", which the OED calls \"fanciful\" but traces to \"a quotation […]\". The line keeps the \"about\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2",
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a weight. Wikipedia gives one only for an egg, not for the bird, and this page does not show it. Read for it: Wikipedia, “Eurasian skylark”, the revision of 18 November 2026: its section Breeding gives the weight of an egg; no sentence, list, caption or row of the box gives the weight of the bird itself. Wikidata, item Q25961, as it stood on 14 November 2026: no mass. Saunders, 1899, pp. 249–250, in the passages held for this page: none.",
+   "key_sha256": "c4afde4bd1de371414b76fa18fdd67581df745cfd7564d101387586dd1070cb7",
+   "note": "The only weight in the article is Breeding s5, for an egg: \"weigh around 3.35 g\". No sentence, list, caption or box row gives the bird's weight, Wikidata has no P2067 mass, and the book passages give none."
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words.",
+   "key_sha256": "a3c6a608295d8451042bab3fdac79ab0d11f8ae3020859dee1f32259893ff47b",
+   "note": "Saunders 1899 p. 250 has \"insects and worms, with seeds of various kinds\". The picture under \"insects\" is a scarab beetle held as a stand-in, so \"a beetle stands for\" is fair.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks leave the nest long before they can fly. They hide among the plants, and their parents go on feeding them.",
+   "key_sha256": "d817c406a18722926958e813f64cbd54d181ea046ec304d60b2163b0885a5803",
+   "note": "The grounds have \"leave the nest […]\" and \"scatter and hide […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Asia generally north of the Himalayas, as far as the coast of the Pacific, the Kuril and other islands, and Japan”, and the map does not draw it: a part of Asia, bounded by a range of mountains, and after “as far as” the far ends of the range; the map draws whole areas and no such line.",
+   "key_sha256": "390f33e8ebea38f0e466b6b4115d3b41258528a7ef9a6d700fc9c4c54afa9aa3",
+   "note": "The book's words are \"Asia generally north of the Himalayas, as far as the coast of the Pacific, the Kuril and other islands, and Japan\". This is a region bounded by mountains, with limits after \"as far as\". Under the page's rule that explains why it is not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its migrations extending regularly to the Canaries and occasionally to Madeira”, and the map does not draw it: limits (“extending … to”): the book says how far its migrations reach, and Madeira it reaches only occasionally.",
+   "key_sha256": "1e95a75acd9f54025f27e24cd6058b3a30d2f49800dfde73c76f07e2d209f0a7",
+   "note": "The book has \"its migrations extending regularly to the Canaries and occasionally to Madeira\". These are limits of migration, and Madeira is reached only \"occasionally\", as the line says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “An example was shot at Hamilton, Bermudas, on June 12th 1850; while the importation of this species to the United States, Australia and New Zealand is notorious”, and the map does not draw it: one bird shot in Bermuda is a straggler; of the United States, Australia and New Zealand the book says that the bird was brought there, not that it lives there.",
+   "key_sha256": "35686f59df77a40172b347ad57da4208c7af1da3609ca6b448ac812a03b48170",
+   "note": "The book has \"An example was shot at Hamilton, Bermudas\", a single bird, and \"the importation of this species to the United States, Australia and New Zealand is notorious\", which speaks of bringing the bird, not of where it lives.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; New Zealand’s two main islands and three states of Australia are added for sentences of Wikipedia’s. Europe and Northern Africa are filled whole, though the first line below speaks of the greater part of Europe and of mountains in the north of Africa. Of Asia, where that line has the bird nest in the greater part, only Russia and the book’s winter lands are filled. Hawaii and Canada, named below, are not filled.",
+   "key_sha256": "dfccf8a15f39646442c5eecc4581007dacac170f86bc9cc4e0d358a3a6d84400",
+   "note": "The map lists Lives: Europe, Russia, Northern Africa, North and South Island, Victoria, Tasmania and New South Wales, and the book's winter lands under Winters; Hawaii and Canada are not filled. Wikipedia's \"breeds across most […]\" supports the contrast the line draws.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range3",
+    "range1",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p2/s4",
+    "wp:Introduced_populations/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p2/s1",
+    "wp:Introduced_populations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “During the summer it is found throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b7c53e7861ce6e15128f2288596a867d1359089f08d01584f501a4b410731355",
+   "note": "The book's words \"During the summer it is found throughout Europe\" name the area Europe and say the bird is found there, which fits the legend's \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “eastward it is found, in suitable localities, across Russia, Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ae99d968ce0bced5dfcebac9382325f2cdfd3768d1a133c29920790c19ac303d",
+   "note": "The book has \"it is found, in suitable localities, across Russia, Siberia\", naming Russia and Siberia as places the bird is found, which fits \"Lives\". \"In suitable localities\" means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “The Sky-Lark visits Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2028dfbdc66cea72d4ee3d57a72f01a7ab61a5fb393eee3c92ed8e24fef07d6d",
+   "note": "The book says \"The Sky-Lark visits Northern Africa, where a few breed on the slopes of the Atlas\", which names the area by its name and says the bird is found there, so \"Lives\" holds. The book likely means mainly the north-west (Atlas), which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "73061fbcc43f404fa7728ae7529da867c5700c4224f15dcca6d394d32828150f",
+   "note": "\"In winter it visits China\" names the land and says the bird spends the winter there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "96e062b23544710d4f7ccce9180a8e05c2e82c2c8c7ce6bfa7107b6a6b9be79d",
+   "note": "\"In winter it visits ... North-western India\" names India and says the bird winters there. The book means only the north-west, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "41531c58213ce51c8ae1b645823d0746e3d9f7a92987ec79f31968bb638cf6c2",
+   "note": "\"In winter it visits ... Afghanistan\" names the land and says the bird winters there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1247255b4e08aa93412ce3e7b146a02c0d51cec617e9807499884095867573b1",
+   "note": "\"In winter it visits ... Persia\"; Persia is the older name of Iran, and the book says the bird winters there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5be9be55e2355c8417a93edf0edd895cc0b7566c37eb95a6c1bf8787d1267843",
+   "note": "\"In winter it visits ... Asia Minor\"; Asia Minor is the older name for the Anatolian part of Turkey, and the book says the bird winters there. It is only a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “State of Palestine” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "33881ee1aa1eee5f442f41f65cc5fc97c8581b52ae8a0215c196a23d85a6668b",
+   "note": "\"In winter it visits ... Palestine\"; the book's Palestine is the wider historic region, which takes in the State of Palestine's land. The filled area holds no land the book's words do not cover.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it visits China, North-western India, Afghanistan, Persia, Asia Minor, Palestine and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e365b3e4277dd2dbe3012ecca5e02b3478bbc945f52ab7595108e45defe69582",
+   "note": "\"In winter it visits ... Egypt\" names the land and says the bird winters there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Island (New Zealand)” and “South Island (New Zealand)” are filled and listed under “Lives”, for these words of Wikipedia’s: “North and South Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c0a9a9fdcc39be76e068d2c82c9989026204b4a1363863b336726b55ed29c264",
+   "note": "\"had spread throughout […]\" names both islands as places where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Victoria” and “Tasmania” are filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria and Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f5d5a87b5c6ca7a3b2aafebf709dd317bbbd1370151a3796bcf0cab835034d8d",
+   "note": "\"It is widespread […]\" names both lands as places where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Introduced_populations/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “New South Wales”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5b1e81c00bf593d42809e68376ed98c2a557895ad753c83b852b2eb3858c8c6a",
+   "note": "\"In New South […]\" says the bird occurs in New South Wales, which carries the 'Lives' fill. The sentence names the land itself, with a part ('mostly south of 33°S') as a hedge, rather than only a part as the rule clause puts it.",
+   "rests_on": [
+    "wp:Introduced_populations/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song from the sky",
+   "key_sha256": "bee77d079ef5e73f9c0170bf53d9fa033624b5c19d541e4f886f4f05f3294022",
+   "note": "Everything under the title concerns the male's song delivered in the air: 'delivered in hovering […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "size1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "ef943fb714f112f7e99ebff32b58b9d96b50ea8b93169a787237ec451eb8beb2",
+   "note": "Wikidata: 'wingspan: 0.35 metre'. 'Wings spread' is a plain name for the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "060477c85e5f4fd977a6b660d39c48724d99773a94458bdc1be2ded4de4546f2",
+   "note": "The figure is from Wikidata's item Q25961: 'wingspan: 0.35 metre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1e6a07370f7c01ac32850af78c06a3c7574ab6d7d775b4008ba2d3e96d73a461",
+   "note": "What stands under it is length, wingspan, plumage, crest and flight appearance ('18–19 cm', 'streaked greyish-brown', 'short blunt crest'), all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "de73b7ba1618f2db41684a6df5529c51111c785df2fa449fd86ab3b5ae84fa59",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899: 'Incubation lasts fourteen days'. It is a book, and the year is right.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe, Russia and the region Northern Africa are filled whole; so are six of the book’s winter lands, India for its “North-western India”, Iran for “Persia” and Turkey for “Asia Minor”. Its seventh, “Palestine”, is not filled: the name of 1899 does not match one of today’s areas. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "e7ad1d9ae13d4876dda98a02420010557c4a11dc70beba762103aa8993acfda8",
+   "note": "The map's rule lists Europe, Russia and Northern Africa as filled areas, and six winter areas (China, India, Afghanistan, Iran, Turkey, Egypt) for the book's seven winter lands. 'Palestine' stands among 'Named in the book, not drawn', matching the line.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range3",
+    "range1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: a land’s name as it was used in 1899; it does not match one of the map’s areas of today.",
+   "key_sha256": "e6b98ae50e1b22b4a59642e8c823949988e7269b100d0907858217fef2f8bd6e",
+   "note": "The book's 1899 winter list names 'Palestine', and the map's rule lists it under 'Named in the book, not drawn'. The line says no more than this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Alauda arvensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; New Zealand’s two main islands and three states of Australia are added for sentences of Wikipedia’s. Europe and Northern Africa are filled whole, though the first line below speaks of the greater part of Europe and of mountains in the north of Africa. Of Asia, where that line has the bird nest in the greater part, only Russia and the book’s winter lands are filled, and of those not Palestine. Hawaii and Canada, named below, are not filled.",
+   "key_sha256": "a9316251c510e5b741b4cd21827f5081c707038b83b9125add046e50cafde7c7",
+   "note": "The map fills Europe and Northern Africa as areas, against the page line 'the greater part of Europe and Asia ... mountains in the north of Africa'. Of Asia only Russia and the winter areas are filled, with Palestine not drawn, and Hawaii and Canada are absent from the fills. New Zealand's two islands and Victoria, Tasmania and New South Wales rest on Wikipedia sentences.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range3",
+    "range1",
+    "range1",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p2/s4",
+    "wp:Introduced_populations/p2/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Introduced_populations/p1/s1",
+    "wp:Introduced_populations/p1/s2",
+    "wp:Introduced_populations/p2/s1",
+    "wp:Introduced_populations/p2/s2"
+   ]
+  }
+ ]
+}

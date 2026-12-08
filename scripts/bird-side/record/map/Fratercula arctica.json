@@ -1,0 +1,118 @@
+{
+ "bird": "Fratercula arctica",
+ "fills": [
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "Many haunts exist in Wales, as well as a few in the Isle of Man",
+   "fact": "map1"
+  },
+  {
+   "area": "IMN",
+   "kind": "lives",
+   "words": "Many haunts exist in Wales, as well as a few in the Isle of Man",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "the only resorts known on the east side of England",
+   "fact": "map2"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "the rock-birds which visit the Færoes",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland",
+   "fact": "map4"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "vast colonies on the coast of Norway—especially north of the Arctic circle—as well as in Iceland",
+   "fact": "map4"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "nests on many of the smaller Channel Islands, as well as on the coast of France",
+   "fact": "map5"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "Ireland, Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GBR",
+   "kind": "breeds",
+   "words": "Ireland, Britain",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NL",
+   "kind": "breeds",
+   "words": "Greenland, Newfoundland and Labrador, Nova Scotia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRL",
+   "kind": "breeds",
+   "words": "Greenland, Newfoundland and Labrador, Nova Scotia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-NS",
+   "kind": "breeds",
+   "words": "Greenland, Newfoundland and Labrador, Nova Scotia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ME",
+   "kind": "breeds",
+   "words": "Maine",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-MUR",
+   "kind": "lives",
+   "words": "Murmansk",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Isle of Wight, or on the mainland of Dorsetshire, Devon and Cornwall; but numbers breed in the Scilly Islands, and myriads burrow in the slopes of Lundy Island",
+   "why": "islands and counties, and no area of the map’s set has any of their names",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Atlantic coast of America down to the Bay of Fundy, migrating in winter as far as Massachusetts",
+   "why": "a coast of a continent, told by its ocean, and two limits (“down to”, “as far as”); “America” is no one area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "many of the smaller Channel Islands",
+   "why": "a group of islands; the book means only its smaller ones and names none of them",
+   "fact": "nd5"
+  },
+  {
+   "words": "off the Berlengas Islands in June; while in winter the bird is not uncommon in the Mediterranean as far east as Sicily, and it has wandered to the Canary Islands",
+   "why": "no area of the map’s set is named for the Berlengas, and the birds were seen off them, at sea; the Mediterranean is a sea and Sicily a limit (“as far east as”); to the Canary Islands the bird has only wandered",
+   "fact": "nd3"
+  }
+ ]
+}

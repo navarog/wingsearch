@@ -1,0 +1,26 @@
+{
+ "bird": "Circus aeruginosus",
+ "files": {
+  "sections/wikipedia/Western_marsh_harrier.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_marsh_harrier",
+   "fetched": "2026-12-06T17:05:07Z",
+   "bytes": 246888,
+   "sha256": "99067ddcb3bee529ea05775646cfff410a749600dd8e811d41e9c9dcf941df84",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26431.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26431.json",
+   "fetched": "2026-12-05T05:24:18Z",
+   "bytes": 207002,
+   "sha256": "30458729491732fc6397941ce200c9d9443917f5f7442592a227b702693817b4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26431.html": {
+   "url": "https://www.wikidata.org/wiki/Q26431",
+   "fetched": "2026-12-06T17:05:23Z",
+   "bytes": 730467,
+   "sha256": "06f8285cf579b660571b78e95e9691b226e9daad2d8069af0c423f395d52a81e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

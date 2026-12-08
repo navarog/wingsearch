@@ -1,0 +1,30 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'H. pi′nus. (Lat. pinus, a pine-tree. Fig. 168.) BLUE-WINGED YELLOW WARBLER.' The vernacular name is in capitals and small capitals (type style), '-winged' in small capitals only. The stress mark after 'pi' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place. The full stop after 'nus' is a heavy dot sitting a little above the baseline.",
+   "words": "H. pi'nus. (Lat. pinus, a pine-tree. Fig. 168.) Blue-winged Yellow Warbler."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; a semicolon follows '7.50' in print, after the last word given.",
+   "words": "Length about 4.75; extent 7.50"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The 'r' of 'migratory' is worn and looks like a short stroke without its arm; read as 'migratory'.",
+   "words": "Eastern U. S., N. to Massachusetts and Minnesota, W. to Kansas, Indian Territory, and Texas; common, migratory, breeding in most of range, wintering extralimital in Mexico and Central America."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; the multiplication sign begins the second line; 'eggs 4-5' joined by a short dash.",
+   "words": "Nest on the ground; eggs 4–5, 0.67 × 0.48, white, sprinkled with reddish-brown and blackish dots chiefly abounding near the large end, laid late in May and early in June."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "'Adult' ends the first line and the male sign with the colon begins the second.",
+   "words": "Adult ♂: Fore part of crown and entire under parts rich yellow; upper parts yellow-olive, becoming slaty-blue on wings and tail"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "bird": "Setophaga coronata",
+ "fills": [
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "Alaska; Washington; California; Arizona",
+   "fact": "map2"
+  },
+  {
+   "area": "US-WA",
+   "kind": "lives",
+   "words": "Alaska; Washington; California; Arizona",
+   "fact": "map2"
+  },
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "Alaska; Washington; California; Arizona",
+   "fact": "map2"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Alaska; Washington; California; Arizona",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USB",
+   "kind": "winters",
+   "words": "winters as far N. as New England, and thence through the U. S.",
+   "fact": "map3"
+  },
+  {
+   "area": "JAM",
+   "kind": "all-year",
+   "words": "resident in Jamaica",
+   "fact": "map4"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "Mexico, Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "Mexico, Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. Am., but chiefly eastern",
+   "why": "a part of the continent, told by a direction (“chiefly eastern”); and the book names the West Indies, Mexico and Central America apart from its “N. Am.”, so the words do not stand for the whole continent",
+   "fact": "nd0"
+  },
+  {
+   "words": "to the West Indies, Mexico, and Central America",
+   "why": "a limit (“to”): the book says how far the winter range reaches, not that the bird winters all through those lands; no land is filled for these words",
+   "fact": "nd1"
+  },
+  {
+   "words": "Breeds from our northern borders northward",
+   "why": "a limit and a direction (“from … northward”): the book says from where northward it breeds, and names no land",
+   "fact": "nd2"
+  }
+ ]
+}

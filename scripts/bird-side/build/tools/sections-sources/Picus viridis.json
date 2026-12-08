@@ -1,0 +1,26 @@
+{
+ "bird": "Picus viridis",
+ "files": {
+  "sections/wikipedia/Eurasian_green_woodpecker.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_green_woodpecker",
+   "fetched": "2026-12-06T15:54:30Z",
+   "bytes": 251346,
+   "sha256": "92e7df9c966b05959e41786e9505be369a7ab1a38f47cdffe9eb10355936b955",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q166171.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q166171.json",
+   "fetched": "2026-12-05T02:52:03Z",
+   "bytes": 189256,
+   "sha256": "c66a83faf964986f1121e045e846c3646256076aad91d9a08aa08eee0bbb2ee0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q166171.html": {
+   "url": "https://www.wikidata.org/wiki/Q166171",
+   "fetched": "2026-12-06T15:54:40Z",
+   "bytes": 675864,
+   "sha256": "2661b46961511cbccaf50d2c9dd7660f045ea76837c0e8648cb4619aa950acf1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

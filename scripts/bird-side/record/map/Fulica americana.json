@@ -2,10 +2,20 @@
  "bird": "Fulica americana",
  "fills": [
   {
-   "area": "con-north-america",
+   "area": "CAN",
    "kind": "lives",
    "words": "Entire temperate North America",
-   "fact": "map1"
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America, Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Entire temperate North America",
+   "fact": "map1",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s temperate North America, Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map1w"
   },
   {
    "area": "MEX",
@@ -43,12 +53,12 @@
  "not_drawn": [
   {
    "words": "even to Alaska",
-   "why": "a limit (“even to”): the book says how far the range reaches, so these words fill nothing. Alaska lies inside North America, which is filled whole for other words of the book",
+   "why": "a limit (“even to”): the book says how far the range reaches, so these words fill nothing, and Alaska is not drawn",
    "fact": "nd1"
   },
   {
    "words": "sometimes Greenland",
-   "why": "the book has the bird there only sometimes, so these words fill nothing. Greenland lies inside North America, which is filled whole for other words of the book",
+   "why": "the book has the bird there only sometimes, so these words fill nothing, and Greenland is not drawn",
    "fact": "nd2"
   },
   {

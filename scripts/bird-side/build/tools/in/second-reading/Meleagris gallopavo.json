@@ -1,0 +1,133 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "fam-1": {
+   "same": true,
+   "note": "MELEAGRIDIDÆ is printed in capitals with the Æ ligature, as in the words.",
+   "words": "Family MELEAGRIDIDÆ: Turkeys."
+  },
+  "g-1": {
+   "same": true,
+   "note": "Printed in capitals with the stress mark, as in the words.",
+   "words": "MELEA'GRIS."
+  },
+  "g-2": {
+   "same": true,
+   "words": "Lat. meleagris, a Guinea-fowl; transferred in ornithology to this genus."
+  },
+  "g-3": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (type style).",
+   "words": "Turkeys."
+  },
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style). The stress mark of gallopa'vo is printed as a straight tick, in the same place as in the words.",
+   "words": "M. gallopa'vo. (Lat. gallus, a cock, pavo, a pea-fowl. Figs. 488, 489.) The Turkey. Domestic Turkey. Mexican Turkey."
+  },
+  "f-1": {
+   "same": true,
+   "note": "The vernacular name is printed in capitals and small capitals (type style). The stress mark of fe'ra is printed as a straight tick, in the same place as in the words.",
+   "words": "M. g. fe'ra. (Lat. fera, wild. Fig. 491.) Common Wild Turkey of Eastern North America."
+  },
+  "wattles-1": {
+   "same": true,
+   "words": "Head and upper neck naked, carunculate; in our species with a dewlap on the throat, and erectile process on the crown."
+  },
+  "beard-1": {
+   "same": true,
+   "words": "Plumage compact, lustrous; in our species with a"
+  },
+  "beard-2": {
+   "same": true,
+   "words": "tuft of hair-like feathers hanging on the breast"
+  },
+  "sexes-1": {
+   "same": true,
+   "words": "Sexes similar in plumage, but ♀ less lustrous, smaller, and spurless."
+  },
+  "nestg-1": {
+   "same": true,
+   "words": "Nest on ground; eggs indefinitely numerous, colored."
+  },
+  "weight-1": {
+   "same": true,
+   "words": "Weight of ♂ up to 30 lbs. or more, though averaging much less; ♀ about 12 lbs."
+  },
+  "srange-1": {
+   "same": true,
+   "words": "Wild in western Texas, Colorado, New Mexico, Arizona, and southward; domesticated elsewhere."
+  },
+  "tame-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "is the original of the domestic",
+     "picture_has": "is the origi[broken letter]al of the domestic",
+     "class": "letter"
+    }
+   ],
+   "note": "The letter between origi and al is broken in the print: two short upright strokes with no clear join, looking as much like u (origiual) as like n. It cannot be read for certain. Everything else agrees, including the æ ligature of Linnæus; Europe, imposed and gallopavo are divided at line ends.",
+   "words": "The Mexican bird is the original of the domestic race; it was upon this form, imported into Europe, that Linnæus imposed the name gallopavo",
+   "then": "kept: enlarged to 400 %, the letter between “origi” and “al” is broken in the print: two upright strokes whose join did not print; the word can only be “original”, and it is given so; the letter itself cannot be read for certain"
+  },
+  "wild-1": {
+   "same": true,
+   "words": "This is the ordinary wild bird, having the ends of the feathers in mention rich chestnut or maroon brown; furthermore, the fleshy frontal finger and the dewlap never show the enormous development they usually acquire in the domestic gallopavo proper."
+  },
+  "frange-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "extirpated from all New England;",
+     "picture_has": "extirpated from all New Eugland;",
+     "class": "letter"
+    }
+   ],
+   "note": "The second letter of England is printed open at the top and closed at the foot, like a u (Eugland). It may be a turned or worn n; it cannot be read for certain as n. Everything else agrees.",
+   "words": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas; formerly N. E. to Maine, but long since extirpated from all New England; formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska, and become rare in Kansas and Missouri; still abundant in the Indian Territory and some parts of Texas, in different areas of which great State the present and both the preceding occur.",
+   "then": "corrected: enlarged to 400 %, the second letter of “England” has the shape of a u in the print (an n set upside down, or worn); the clause with that word (“formerly N. E. to Maine, but long since extirpated from all New England;”) is no longer part of the passage, which is now given in two parts, before and after it; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All the words given stand in the picture, from Eastern at the end of the first line to parts of Texas at the start of the fourth, and agree letter for letter and mark for mark, capitals included (Middle States, Gulf coast, Great Plains, southern Ontario with a small s). The print goes on after Texas with a semicolon and more words, which are not compared.",
+    "words": "Eastern U. S. from some of the Middle States, and also from southern Ontario, S. to the Gulf coast, W. to the edge of the Great Plains, in the wooded extensions up streams, S. W. to some parts of Texas"
+   }
+  },
+  "limits-1": {
+   "same": true,
+   "words": "The present northern limits of distribution include some portions of Pennsylvania, Ohio, Indiana, Illinois, probably southern Ontario, Michigan, Wisconsin, and Minnesota."
+  },
+  "woodland-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "is resident wherever found;",
+     "picture_has": "is resident wher- / found;",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The first line of the cut-out ends 'resident wher-' and the second begins 'found;'. The cut-out is trimmed at the left (its first line begins 'Wisconsin,' where limits-1.png shows the same line beginning 'gan, Wisconsin,'), so the 'ever' that should begin the second line is not in the picture and could not be compared. All the other words are there and agree.",
+   "words": "This Turkey inhabits woodland, and is resident wherever found; breeds Feb.–June, mostly in April and May.",
+   "then": "the cut-out given to the second reading missed “ever” at its left edge (the text layer places the start of that line late); the first reading stands, and the whole line was looked at again: it begins “ever found;”"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 10–14 or more, ordinarily a"
+  },
+  "eggs-2": {
+   "same": true,
+   "note": "Curly apostrophes in devil’s and baker’s in the print and in the words.",
+   "words": "devil’s or a baker’s dozen (11–13), creamy or buff, pretty regularly and uniformly spotted or speckled in fine pattern with chocolate and reddish-brown, rarely neutral tints; size averaging 2.45 × 1.85."
+  },
+  "cap491-1": {
+   "same": true,
+   "note": "FIG. is printed in capital and small capitals (type style). Curly double quotation marks in the print and in the words, with the comma inside the closing mark in both.",
+   "words": "Fig. 491. — Wild Turkey. (From “Game Birds of North America,” by D. G. Elliot.)"
+  },
+  "frange-2": {
+   "same": true,
+   "note": "All the words given stand in the picture, from formerly at the start of the first line to occur. with its full stop on the fourth, and agree letter for letter and mark for mark, capitals included (that state with a small s, great State with a capital S, Indian Territory). The print sets a space before each semicolon (Dakota ; and Missouri ;), which is width of spaces only. The second r of rare is lightly printed but reads as r. The print goes on after occur. with a new sentence, which is not compared.",
+   "words": "formerly N. W. in the Missouri region to North Dakota; lately extirpated from that state, South Dakota and Nebraska, and become rare in Kansas and Missouri; still abundant in the Indian Territory and some parts of Texas, in different areas of which great State the present and both the preceding occur."
+  }
+ }
+}

@@ -1,0 +1,1280 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Galerida cristata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This lark is named for the crest on its head. The crest shows at all times, and still more when the bird sings or displays, for a mate or over territory.",
+   "key_sha256": "c860d69f638e8dabb58c14023e911b16fde81c4cbfcfcf2437e9f333f93e8cb4",
+   "note": "Grounds: crest 'conspicuous at all […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the crest as long, drooping and pointed.",
+   "key_sha256": "b1fc6743bd645aae3b0d6517a027b504355ccba1354bdb63688aed1d11bc03c0",
+   "note": "Saunders 1899 names 'the long, drooping, pointed crest' among the species' characteristics. The source is a book and the year is right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Latin and names the crest twice: Galerida, from galerum, a cap, was what a crested lark was called, and cristata is “crested”.",
+   "key_sha256": "25c64b322dde90adffb622e8e2b8bb1cf3a34a48155f72183646c51014819e5d",
+   "note": "'derived from Latin'; 'Galerida was the […]\"'. Saying it names the crest twice is a fair reading of these words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height: 17 cm",
+   "key_sha256": "d9e4ecba32d45c112acd92165d38fae7be44e99ab92bda2e86aff2559864fc5e",
+   "note": "'with a height […])'. The number, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 29–38 cm",
+   "key_sha256": "b7f4ee36408cb0d96f22f94a2a7611be80783e4fa7bcd189294bd3dafac2fb1a",
+   "note": "'a wingspan of […]'. 'Wings spread' means the wingspan, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 37–55 g",
+   "key_sha256": "29255a19afbb20e580149d184a62fcacb907c67114be7889a0e526df14efad45",
+   "note": "'weighing between 37 […]'. This matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is roughly the size of a Eurasian skylark and looks very like one, but is shorter overall, with a bulkier head and body.",
+   "key_sha256": "74f5c89a966976305c11855e6e88a984c670a0924be1a0b5dcb6d0612ceff346",
+   "note": "'roughly the same […]'. The line keeps 'roughly'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small brown bird with a short tail. When it flies, its underwings look reddish. Male and female do not really differ; a young bird’s back is more spotted than an older one’s.",
+   "key_sha256": "408ff6aed6cfab93f9ed3f46e73f032f546e73e7486972353a0052a9569c7a6b",
+   "note": "'small, brown bird […]'. All parts are carried.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open, dry country is where this bird is common. It is often seen beside roads and in fields of cereals, and also on small sandy patches by docks, airfields and railways.",
+   "key_sha256": "2de3b82eada51c6172d99cf45855f2df5bf86ec07276863efdf2b1bcdf980963",
+   "note": "'common bird of […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p2/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book found it abundant in Central and Southern Europe, above all on dry sandy soils. It does best in warm countries, the book says, yet bears cold well.",
+   "key_sha256": "2c32f40118ca5b8c91516cabd062759a4019ee485a2525bcf9d41edd808619b0",
+   "note": "The book says it is abundant in Central and Southern Europe 'except in Corsica, Sardinia and Malta, in which it is nearly unknown'. The line drops this exception and so reads as abundant throughout. 'Found' also suggests the author's own observation, which the book does not say. The warm-countries and cold parts match 'flourishes best in warm countries, but it can bear cold well'.",
+   "rests_on": [
+    "range3",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crested larks eat mostly plants: above all grains and seeds, with wheat, barley and oats among them. They eat insects too, especially beetles. Food is picked up off the ground or dug out.",
+   "key_sha256": "1fe2807decfe050c8a36aab49c7a7b168cadfbcdd41bc74922b38d8031c15065",
+   "note": "Matches 'Largely vegetarian … primarily feed on […].'",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed on insects and their larvae, while seeds and grain are the main food. In snowy weather the lark may be seen looking through horse droppings.",
+   "key_sha256": "ac7f859c6a9136365f1cf4f8c3d408b1840226951b65a7ab55db6fa0dc16a733",
+   "note": "Matches Saunders 1899: 'young are fed on insects and their larvæ … seeds and grain form the principal food … in snowy weather it may be seen examining horse-droppings'. The hedge 'may' is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Because of its appetite for grain, people in the Middle East often see it as harmful to farm fields.",
+   "key_sha256": "5f39b3e2f1dd6ff84adfd693d92fa939b8f7240c28e98a547659c9b925d59d74",
+   "note": "The source says 'often seen as […]'. There 'in the Middle East' places the fields. The line instead makes people in the Middle East the ones who hold the view and leaves the fields unplaced.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p2/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "e9bd44526de3607490d4b9cb150df1052bd5d9f8f944a8a99909e3ed83abfe5c",
+   "note": "'Three to five … eggs … are laid at […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 11–12 days",
+   "key_sha256": "7c5855073ca450ae31e6153c00324639e2f6cd2e03e1a7d824345cb7b0951e32",
+   "note": "'will hatch after […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a year: usually 2 broods",
+   "key_sha256": "9a01453f4d6d48a53801bad00a9cb6bfb27555561fb2fa38676b7226e4ec179e",
+   "note": "'Two broods will […].' The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks leave nest, aged: about 8 days",
+   "key_sha256": "e326127551efb720ef7c025732f95d28f5299e1f6dfd93e270292a1479ea5eda",
+   "note": "'the chicks leave […].' The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks take flight, aged: 15–16 days",
+   "key_sha256": "f85b49a119f01b4290e83c12e182c92bdb36832c86425f23f5c5074c4cbfbb1a",
+   "note": "'take flight after […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies in a small hollow in the ground, often on waste land or at the edge of a town. It is untidy, built mainly of dead grass and roots.",
+   "key_sha256": "e938e1cc73f1939519d494920e3535a97b3f185d2b5af681400ba0da2bcc03af",
+   "note": "Matches 'small depressions in […]' and 'untidy structures composed […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names a hoof-print as such a hollow, and has the nest at times on an old wall or even on the ridge of a low thatched shed.",
+   "key_sha256": "41b293ba887a0904bbb45a0addfe088a201a6d9c9cf523d24da31ecfea396bb0",
+   "note": "Saunders 1899 says 'some depression of the dry ground, such as a hoof-print … at times on an old wall … or even on the ridge of a low thatched shed in the fields'. Leaving out 'in the fields' is no fault.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are brown with fine speckles, like a Eurasian skylark’s. Both parents feed the young.",
+   "key_sha256": "148c4453accb251783fb75d48f78c98215e4a608c0231d8dc94183935088e3a0",
+   "note": "The grounds say \"brown, finely speckled […]\" and \"Juvenile birds are […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has the eggs from greyish-white with brown and violet-grey spots to greenish-grey mottled with olive-brown. The sitting lasts a fortnight, it says, and the male takes part.",
+   "key_sha256": "c0bc7ee05f1a0c2622ec81b44748314bcd2809cad5ce8b4c72c5a9fd83a33b4c",
+   "note": "Saunders 1899 says the eggs \"vary from greyish-white distinctly spotted with brown and violet-grey, to greenish-grey mottled with olive-brown\" and \"Incubation, in which the male takes part, lasts a fortnight\". The book and year match.",
+   "rests_on": [
+    "nest3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "song1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is liquid and warbling. An 1899 book calls the male’s song short, flute-like and melodious, and writes the call-note as coo-hai.",
+   "key_sha256": "aabca0ae5a45d5233f7b8598c5369617acc05e2135ee6195e442a48df678bc01",
+   "note": "Wikipedia gives a \"liquid, warbling song\". Saunders 1899 gives \"short but rather liquid, flute-like and melodious song of the male\" and \"the call-note may be syllabled as coo-hai\"; the line's \"writes ... as\" fairly renders \"may be syllabled\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "singhigh",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it sings: about 30–60 m",
+   "key_sha256": "ecbeae56462321ca76f0a941c53cc58733a99536a2b6c22ac5be185c1beb468a",
+   "note": "The ground says \"at roughly 30 […] ... above the ground\" of where it sings in flight. The hedge \"about\" keeps \"roughly\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "sing2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings on the wing, high in the sky, or else on the ground. The related Eurasian skylark does much the same, but also sings on its way up.",
+   "key_sha256": "c2527849efb7debc3be29b023f0cf2e078110abfd6b7947243dbcd266a2e3549",
+   "note": "The ground says \"sings in flight […]\" and \"sings either at […]\". It also says the Eurasian skylark \"exhibits […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "sing2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has the male generally singing on the ground, though often during a short flight, and occasionally from a bush.",
+   "key_sha256": "bcffc3092d7db4080e3a45858d30f271bbbc56d9a90ee8122655ee86d27a53f4",
+   "note": "Saunders 1899 says the song \"is generally uttered on the ground, though often during a short flight, and occasionally from a bush\". The line keeps the hedges.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "tame1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it tame and easy to see: a bird of sandy roads, where it likes to dust itself, and a very fast runner. It is generally seen alone, or in pairs and family parties.",
+   "key_sha256": "021b2aee6f868dadf1853bf76949281e9d93589b7bc523a0c870578571a3e409",
+   "note": "Saunders 1899 calls it \"a tame and conspicuous bird, frequenting sandy roads—in which it is fond of dusting itself—and running with great rapidity\". He also says it is \"generally seen singly, or in pairs and family parties\".",
+   "rests_on": [
+    "habits1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sweden and Russia are filled whole, though the book has the bird there only as far north as 60°. Germany is filled whole for “Northern Germany”, France without Corsica for “the north of France”, and Northern Africa for “North Africa”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "2084dc39ab39c7c276d82fbb734c567f11d6f73841b56daf5845e8626d187246",
+   "note": "The map fills Sweden and Russia as All year for \"resident ... as far as 60° N. lat. in Sweden and Russia\", and the line itself says this covers only part of those lands. Germany, France (main part) and Northern Africa are filled for \"Northern Germany\", \"the north of France\" and \"North Africa\", which are partial meanings allowed by the rule. The unnamed areas are listed under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range takes in most of temperate Eurasia: Portugal is at one end, eastern India and the north-east of China at the other. In Africa it reaches south to Niger.",
+   "key_sha256": "5eb6514c6c4b22514b46b734c9276ba2856c61c3c16a4da254a2e85f5b02a7d0",
+   "note": "The ground says it \"breeds across most […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate. It breeds as near to Great Britain as northern France, yet Britain sees it only as a vagrant, and very rarely.",
+   "key_sha256": "a75b444a058959113a343b1c319e76a028e7eb324639cd40999599aded3f4628",
+   "note": "The ground says \"It is non […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book said much the same: tolerably common just across the Channel, yet proved specimens had seldom been got, even in the south of England.",
+   "key_sha256": "07c54c0e6dcf7c4d54fa5479be76a0fa7fd9538502f7946263f1bda1855dd6bc",
+   "note": "The book says 'tolerably common bird just across the Channel' and 'authenticated specimens have seldom been obtained, even in the south of England'. The 1899 Manual is named correctly, and 'proved' is a fair plain word for 'authenticated'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimates of the world’s mature crested larks run from 22 million to 91.2 million. For Europe they lie closer together: 3.6 to 7.6 million breeding pairs.",
+   "key_sha256": "8d0d6df7c9d60c14f0c8acfe5919452f2e0b1b2e5513b2440ef99027b235c6d4",
+   "note": "The ground gives 'range from 22,000,000 […]' mature individuals, and Europe 'less varied' at 'between 3,600,000 […]' breeding pairs. The line's figures and hedges match.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe its numbers have fallen overall since 1982, and so the species is assumed to be falling worldwide.",
+   "key_sha256": "f021003a5e46e561596eb22db9bd75a3438c669ff7305cf394852c5ba62fc01c",
+   "note": "The ground says 'trends since 1982 […]'. The line keeps both the overall decline and the word 'assumed'.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some countries of Europe have lost it. An 1899 book knew it as a resident of Sweden, in small numbers; six birds were reported there in 1992, and in 1993 it was gone. Switzerland (in the 1980s), Luxembourg (1973) and Norway (1972) are among the others.",
+   "key_sha256": "a801d5c3043962b6721c0f611aa2492e5bc47d9677b6685aac58c67fffff60de",
+   "note": "The book says 'resident in small numbers as far as 60° N. lat. in Sweden'. Wikipedia gives 'six individual birds […]' and 'extirpated in Sweden […]', and lists 'Norway (1972), Luxembourg […])' after 'including', which 'among the others' keeps.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s3",
+    "wp:Distribution_and_habitat[14]/p1/s4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To Francis of Assisi this lark had a special meaning. He saw likenesses between the bird and the Friars Minor’s way of life: feathers and hood plain and the colour of earth, humility, and time given to song.",
+   "key_sha256": "2726188af31df37f04d823f3684d37d92b1181741b79d2b9fb14cb4215e5b3e9",
+   "note": "The ground names 'special significance', 'similarities he perceived… life of the […]'. The line restates all of these.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1899 book saw one glide under a slowly walking horse rather than take wing.",
+   "key_sha256": "f21c2e2b8e924dd29d003cb94853001de3378608b9db77b0ab7f97d38d5012b1",
+   "note": "The book says 'I have actually seen it glide beneath a horse when at a slow walk, rather than take wing'. The 1899 book is named correctly.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the species in 1758. Until 1821 its genus was Alauda; then the German naturalist Friedrich Boie gave it a new one, Galerida.",
+   "key_sha256": "9951cc672b98da8895d18ca9b06d918edf489808510324f0521d58cbd58ccc06",
+   "note": "The ground gives 'described by Carl […]… 1758 10th edition' and 'classified in the […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists recognise 35 subspecies. Sometimes one of them, G. c. macrorhyncha, is counted as a species of its own: the Maghreb lark.",
+   "key_sha256": "c7cb7d0b649239bea805b2a4df6ed0fb7bf04c30cfb5336b471b41cf94678ed1",
+   "note": "The ground says 'Thirty-five subspecies […]' and 'G. c. macrorhyncha […]'. 'Sometimes' is kept.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that nearer the desert the bird is generally sandier in tint, and that such differences had led to the making of at least thirty species and subspecies.",
+   "key_sha256": "9e4d8335a1a05f58fb3aba0f99a7de0e43d067d6c863fd69b6ad1ff2a3f409cc",
+   "note": "The book says 'an approach to the desert is generally accompanied by a more sandy tint' and 'these and other climatic variations, which have led to the fabrication of at least thirty species and subspecies'. 'Generally' and 'at least' are kept.",
+   "rests_on": [
+    "range4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia gives a height; the 1899 book measured a length, and one wing.",
+   "key_sha256": "bae022c557c54f1ac22f245c669e6c95220a43213594d6ef619fae82cc657d95",
+   "note": "Wikipedia gives 'a height of […]', and the book gives 'length 7 in.' (17.8 cm) and 'wing 4·2 in.' (10.7 cm). The note matches what stands beside it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1899 book’s.",
+   "key_sha256": "d5e1577f6003dd7c43d6248bd3c66b78cd2787f1649fff054501a71c8c1baf1f",
+   "note": "Saunders 1899 says \"insects … seeds and grain\", so the three words are the book's. The picture under \"insects\" is a scarab beetle, judged a stand-in.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young larks are out of the nest some days before they fly.",
+   "key_sha256": "3a409d0ccc18aebbd312d81eb05ed34ff6de43c361648b3c7c957670a6f467d6",
+   "note": "The chicks \"leave […]\", so they are out of the nest some days before they fly.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “just across the Channel, for instance at Boulogne, Wimereux and Cape Gris Nez (J. H. Gurney), yet authenticated specimens have seldom been obtained, even in the south of England”, and the map does not draw it: two towns and a cape of the coast across the Channel, which no area of the map’s set names; and of the south of England the book says only that proved specimens were seldom got: a straggler there.",
+   "key_sha256": "a676c58b29cba8338418e7e5ece55b0ae03be2c623906f0bd799e5e2691e819e",
+   "note": "The book names only the towns Boulogne and Wimereux and Cape Gris Nez, not a land of the set. For the south of England it says \"authenticated specimens have seldom been obtained\", which fairly reads as a straggler there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Central and Southern Europe it is abundant, especially on dry sandy soils, except in Corsica, Sardinia and Malta, in which it is nearly unknown”, and the map does not draw it: Central Europe is no area of the map’s set, and its area Southern Europe holds Corsica, Sardinia and Malta, where the book says the bird is nearly unknown; an area is filled whole or not at all.",
+   "key_sha256": "0d787bf776574e5451dacdb2cb4f1a093758a733cc66ab5b3f9ca43bdde51652",
+   "note": "The book says \"abundant … except in Corsica, Sardinia and Malta, in which it is nearly unknown\". Central Europe is not an area of the set, and Southern Europe would hold the excepted islands.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as Senegal on the west”, and the map does not draw it: a limit (“as far south as”): the book says how far south the bird goes.",
+   "key_sha256": "2e734df767f8c9093a4bc02c38246aef52c259c9e498852d79d8d7702671b212",
+   "note": "\"as far south as Senegal on the west\" is worded as a limit, which the rule does not fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “range eastward from Morocco to Abyssinia, Arabia, and Northern China”, and the map does not draw it: a direction and the ends of a stretch (“eastward from … to …”), not places of their own.",
+   "key_sha256": "8fbdd604c3a369befa87d94f8d1b8bccbf9f100ec23755ac3525b4836b6b30f8",
+   "note": "\"range eastward from Morocco to Abyssinia, Arabia, and Northern China\" is a direction with the ends of a stretch.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, but for Niger, China and India, which a sentence of Wikipedia’s names as ends of the range; another leaves Sweden plain, where the lark was gone in 1993. Portugal, the other end in the first line below, is not filled, and much of the land between the ends stays plain too.",
+   "key_sha256": "2623d627cc7388484795cc2f1fe8182e757aa5ba5c8e5a45f4f09ec7493aa640",
+   "note": "The map's own description lists Sweden both under \"All year\" (for the book's \"resident … in Sweden and Russia\") and under \"Not here\". So it is unclear that the page leaves Sweden plain, as the line says. The rest holds: Niger, China and India rest on \"from Portugal to […]\", and Sweden was \"extirpated in Sweden […]\".",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "range4",
+    "wp:Distribution_and_habitat[14]/p1/s3",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “it is resident in small numbers as far as 60° N. lat. in Sweden and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2592bfd1bf11e928e1117fb25dbf7dbb93a9ace1ce0ec9728482feb75913beaf",
+   "note": "The book says \"it is resident in small numbers as far as 60° N. lat. in Sweden\". The limit is the latitude; Sweden is named as a place where the bird is resident, which fits \"All year\". The book means only the south of Sweden, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “it is resident in small numbers as far as 60° N. lat. in Sweden and Russia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5e3ce41b60255ff3f8e430922066eaa329a9315405e84b267efe6c9c6a08d4e3",
+   "note": "The book says \"resident in small numbers as far as 60° N. lat. in Sweden and Russia\", which fits \"All year\". The book covers only part of Russia, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "65d9307151263d209268490a5d0769de0c07737d2fc03538a2ec85eef48cba58",
+   "note": "\"In Denmark … it becomes more frequent\" says the bird is found in Denmark, which fits \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c49c0b7cf84de9b7fc4e55ce5314e1c2587080bebcc1f55d1970f9552d3c5d9b",
+   "note": "The book says 'In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent', so the bird is found there. It means only the north of Germany, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7d8ec275ce031a51291e1c4fc6f87aefc74fe3009f84265d62cfa407346ea8a5",
+   "note": "'Holland' is an older and shorter name for the Netherlands, and the book says the bird 'becomes more frequent' there, so it is found there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "09f402fcbbe765ed9d2a4a39b5b8be8d0c0b3c78a999dc92d10b5822f36912ec",
+   "note": "The book names Belgium among the lands where 'it becomes more frequent', so the bird is found there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the north of France it is fairly common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c943134b8b16b9afebd519ee95f4ed753b8dc5f0403a36380280123c1b9ef2f",
+   "note": "The book says 'in the north of France it is fairly common', so the bird is found there. It means only the north of France, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “It is numerous in North Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a65d9eed5c6252d93345116a4961d31ed31d16a5bdb949208f65b752abb7c34",
+   "note": "The book says 'It is numerous in North Africa', which carries 'Lives'. But the area as given holds Sudan, and it is unclear that the book's 'North Africa' covers Sudan.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Sweden”.",
+   "key_sha256": "9fbac478f84e3128f5072519e85274a4acb86b636684807b01317e64bca6e817",
+   "note": "The sentence says the bird was 'extirpated in Sweden […]', so it is missing there today.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Niger” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Niger”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8fac59592f0cf923ccdc2b3cc0a595b2c3fd06ea5938459b8887822670c709e3",
+   "note": "The sentence says it 'breeds ... in Africa south […]'. By the named ruling, a land given as an end of the range is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Breeds”, for these words of Wikipedia’s: “north-eastern China”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6d22d98e6886b499352e1cd657c340b4fbc836d49ea4a54341c7d5313634ab6a",
+   "note": "The sentence says it 'breeds ... from Portugal to […]', an end of the range under the named ruling. It means only part of China.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Breeds”, for these words of Wikipedia’s: “eastern India”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "255e66bc2119a23bf408955e025edc6bd2412f77d84a3459bfa82ce17d5b8da5",
+   "note": "The sentence says it 'breeds ... to ... eastern India', an end of the range under the named ruling. It means only part of India.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "929a2c6095c23a5e4463fa40efde06f6ed826ef99d03c60c4e8ad66df240eec4",
+   "note": "The sentence states only 'least concern' on the IUCN Red List and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "71e9191994027793f66b4cf5e6f703416987dbdd97634241c46ba129dda7aa16",
+   "note": "The sentence speaks only of the bird's extirpation in Sweden (six birds in 1992, extirpated 1993). It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "febbfdc0f24c0b0044a920b56a88af380845fd0534af7d36f4b4f6b8a7e6324b",
+   "note": "The sentence names extirpations in Norway (1972), Luxembourg […]). These are local losses, not a Red List status or a year for one.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p1/s4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crest",
+   "key_sha256": "b0633e70ae437a8c407e0cfe67aaba28dd06d243842d2a3c35891e79ff2d0b07",
+   "note": "Everything under the title speaks of the crest: 'The distinct crest […]', the 1899 'long, drooping, pointed crest', and the Latin names meaning cap and 'crested'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "look1",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its height",
+   "key_sha256": "5786004a13e753eabc3d13b2f5c245bd7059c9fa8d9864fbc8a23831c917ab61",
+   "note": "The sentence says 'with a height […])', which matches the row name and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f33e1189dc0cf97b7ab1246036faefa8a84dbdba667d872a6391971ec5c696f1",
+   "note": "'a wingspan of […]' is the span of the spread wings, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length, in an 1899 book",
+   "key_sha256": "b1a6cb47f443be3e5ba25a441b22c4dc149cb2ae440c3990febd87657f450815",
+   "note": "The 1899 Saunders book gives 'length 7 in', which is about 17.8 cm. Kind of source and year match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing, in the same book",
+   "key_sha256": "f76e7bf2c1ec90058b2010164a7a8a4a46e8a95c0d6ea769c78894abb397ea4a",
+   "note": "The same 1899 book gives 'wing 4·2 in', which is about 10.7 cm. The row is called 'Wing', not wingspan, which is correct.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0f856d56f400df9a446e7a64f24b7ac52153f01d3a70a5e07a9565c827aa717e",
+   "note": "What stands under the title is figures of size and words on appearance: 'very similar in appearance', 'small, brown bird', 'reddish underwings'. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "number2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "a7158396a35b41db9e93451ed5bd2b1a02ea73d1600e7e483a41ca0fada3c9c9",
+   "note": "The quoted 'The eggs, 4–5 in number' comes from Saunders, An Illustrated Manual of British Birds, 1899, so 'An 1899 book' is the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until the eggs hatch",
+   "key_sha256": "4d12d0e42f9f9e8dfe5aa46fd9873c89aea72506e29750871976225cfe2a1318",
+   "note": "The sentence says the eggs 'will hatch after […]', which the row name renders faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground\", and the label only introduces that value without adding anything.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and song",
+   "key_sha256": "27f304576a24571de92b8288c7e32c081abba11bd4478e6082187fb4a0488e78",
+   "note": "The items under the title cover song (\"liquid, warbling song\", the 1899 song and call-note, singing in flight or on the ground) and behaviour (\"tame and conspicuous\", dusting on sandy roads, \"running with great rapidity\", \"generally seen singly, or in pairs and family parties\"). \"Behaviour and song\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "voice2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "voice2",
+    "habits1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book calls it abundant in Central and Southern Europe, especially on dry sandy soils, but nearly unknown in Corsica, Sardinia and Malta.",
+   "key_sha256": "5fc649aa4047d6c8427db25b268b3cf555270268c5d5c269e70dcefc29c59350",
+   "note": "The 1899 Saunders text says \"in Central and Southern Europe it is abundant, especially on dry sandy soils, except in Corsica, Sardinia and Malta, in which it is nearly unknown\"; the line keeps this and the year.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "food4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the Middle East its appetite for grain often gets it seen as a destroyer of farm fields.",
+   "key_sha256": "16a94145c8854b9b756354b0d5b86ef0116800c722a2d4cbb142eddf2a230e95",
+   "note": "The ground says \"Due to its […]\"; the line keeps the \"often\" and the place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat[14]/p2/s2"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sweden and Russia are filled whole, though the book has the bird there only as far north as 60°. Germany is filled whole for “Northern Germany”, and France without Corsica for “the north of France”. North Africa, where the book calls the bird numerous, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "58af137e47e2d69acbd5b365f5bed077785a6ab9ef922a9d13cf8a8134468360",
+   "note": "The legend fills Sweden and Russia for \"resident ... as far as 60° N. lat.\", Germany for \"Northern Germany\" and France (main part) for \"the north of France\". \"It is numerous in North Africa\" stands among the places named in the book and not drawn.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “It is numerous in North Africa”, and the map does not draw it: the map’s area of that name, Northern Africa, also holds Sudan, which the book’s North Africa may not cover; no other area of the set has the name.",
+   "key_sha256": "6cd9ac0b10fe2152c9e8c355668a63d69dda34c16ca463130fe372afbd600497",
+   "note": "The book's words \"It is numerous in North Africa\" are given, but nothing in the grounds shows which lands the map's area \"Northern Africa\" holds, such as Sudan. Nor do they show that no other area of the set has the name.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for China and India, which a sentence of Wikipedia’s names as ends of the range, and Morocco and Tunisia, which another names for their larks. A third puts Sweden under “Not here”: the lark was gone from it in 1993. Portugal and Niger, the other ends in the first line below, are not filled, and much of the land between the ends stays plain too.",
+   "key_sha256": "6851f7d44b2b394bcaca6ad84f2d615f3657bf14a4e648242010ef4a0ed82fca",
+   "note": "China and India come from \"from Portugal to […]\", and Morocco and Tunisia from the Guillaumet sentence. \"extirpated in Sweden […]\" carries the Sweden line, and the map list shows Portugal and Niger unfilled.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat[14]/p1/s3",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s6",
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the areas “Morocco” and “Tunisia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Morocco and Tunisia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a85772b3ee9edfd83f0829be6afb67de6dc289f0f9a0b72dbed4acaaea1537c4",
+   "note": "The sentence names Morocco and Tunisia while speaking of bill length: \"birds in the […]\". That the birds live there is only implied, so it is unclear whether these words carry a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sweden and Russia are filled whole, though the book has the bird there only as far north as 60°. Germany is filled whole for “Northern Germany”, and France without Corsica for “the north of France”. North Africa, where the book calls the bird numerous, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "ed95d88901c61eb2688941e4a396528a4455167373abcb6db4dad695c32187c1",
+   "note": "The map gives All year: Sweden, Russia for \"as far as 60° N. lat. in Sweden and Russia\", Germany for \"Northern Germany\", and France (main part) for \"the north of France\". \"It is numerous in North Africa\" stands under \"Named in the book, not drawn\"; the grounds do not show that heading being called \"About this map\", but the listing itself holds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “It is numerous in North Africa”, and the map does not draw it: a part of a continent, told by a direction (“North”), and not a land by its own name.",
+   "key_sha256": "835b54899dc33bf8f10c0ae766a38f2cebc0cfcead34480b853f9cbf4dcd6bf5",
+   "note": "The book says \"It is numerous in North Africa\", and the map lists it under \"Named in the book, not drawn\". \"North Africa\" is a part of a continent named by a direction.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for China and India, which a sentence of Wikipedia’s names as ends of the range. Another puts Sweden under “Not here”: the lark was gone from it in 1993. Africa is not filled at all, nor are Portugal, the other end in the first line below, and much of the land between the ends.",
+   "key_sha256": "8afd24ad710679b9bbe7d3a230d0dd5db6564c32005203a5af4f36a8469204fb",
+   "note": "Only China and India are filled from Wikipedia's \"from Portugal to […]\"; the rest come from Saunders, 1899. Sweden is \"Not here\" because it was \"extirpated in Sweden […]\", and the map fills no African land and not Portugal.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat[14]/p1/s3",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "901",
+   "verdict": "doubt",
+   "line": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia, is left plain for a sentence of Wikipedia’s. Germany is filled whole for “Northern Germany”, and France without Corsica for “the north of France”. North Africa, where the book calls the bird numerous, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "33d0da1b250b1602a03cd031e453f4679339350c5d800f42acc16f6805b77fe2",
+   "note": "Russia, Germany, France (main part) and North Africa match the grounds: the legend has 'All year: … Sweden, Russia', Germany for 'Northern Germany', 'France (main part)', and 'It is numerous in North Africa' under 'Named in the book, not drawn' (the grounds do not show that heading is called 'About this map'). The Sweden claim is unclear: the map lists Sweden both under 'All year: Sweden, Russia' and under 'Not here: Sweden', so the grounds do not settle that it is 'left plain'.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "902",
+   "verdict": "true",
+   "line": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia, is marked “Not here” on the map, for a word of Wikipedia’s. Germany is filled whole for “Northern Germany”, and France without Corsica for “the north of France”. North Africa, where the book calls the bird numerous, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "54d3fb9a08c7d0c2c0d3cf3b437e03a56beea8053fd1683275e94adf92ebdf72",
+   "note": "Every claim matches the grounds. The legend gives All year for Russia and Sweden from the book's \"as far as 60° N. lat. in Sweden and Russia\", and Not here for \"Sweden\" (Wikipedia's words). Lives: Germany stands for \"Northern Germany\" and Lives: France (main part) for \"the north of France\", and \"It is numerous in North Africa\" is under \"Named in the book, not drawn\". I took \"France (main part)\" to mean without Corsica, and did not check that heading's name \"About this map\" against the grounds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia, is marked “Not here” on the map, for a word of Wikipedia’s. Germany is filled whole for “Northern Germany”, and France without Corsica for “the north of France”. North Africa, where the book calls the bird numerous, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "77106fe05dfdfbc566192e818b735bacf84bbad64118e0eddf21ce1a28b36b9d",
+   "note": "Russia, Germany ('Northern Germany') and North Africa ('It is numerous in North Africa', listed as named in the book but not drawn) match the grounds. Sweden is under 'Not here' for Wikipedia's 'Sweden', but the line leaves out that it is also filled 'All year'. And nothing in the grounds says that 'France (main part)' leaves out Corsica.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for China and India, which a sentence of Wikipedia’s names as ends of the range. Another puts Sweden under “Not here”: the lark was gone from it in 1993. Africa is not filled at all, nor are Portugal, the other end in the first line below, and much of the land between the ends.",
+   "key_sha256": "f89c82fd77aac81358b4bec2f10ccdc332e5a3e17d0c691eaf82b5bac4c0c7f2",
+   "note": "China and India are filled for 'from Portugal to […] Sweden is 'Not here' for 'becoming extirpated in […]'. The other fills are from Saunders 1899. The map's lists fill no part of Africa and not Portugal.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat[14]/p1/s3",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5d686caca2d17d30b90d63438e6c97b0188d4c4b92a666afab6d37c0bd29f0fe",
+   "note": "'Holland' is an older, shorter name for the Netherlands, and 'In … Holland … it becomes more frequent' says the bird is found there, which carries 'Lives'. The book may mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "952",
+   "verdict": "doubt",
+   "line": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia and the legend lists with it under “All year”, is marked “Not here” on the map, for a word of Wikipedia’s. Germany is filled whole for “Northern Germany”, and the main part of France for “the north of France”. North Africa, where the book calls the bird numerous, is among the places that “About this map” lists as not drawn.",
+   "key_sha256": "96c963aef923bde80f6e0bd0efe3b192fbbcb884b9f8f894b65be8ead4e6c27a",
+   "note": "Most of the line matches the grounds. The map has \"All year: Sweden, Russia\" and \"Not here: Sweden\" (Wikipedia's words), Germany is filled whole and France \"(main part)\", and \"Named in the book, not drawn\" holds \"It is numerous in North Africa\". The grounds never show a part of the page called \"About this map\", so it is unclear whether that title is right for the not-drawn list.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "953",
+   "verdict": "true",
+   "line": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia and the legend lists with it under “All year”, is marked “Not here” on the map, for a word of Wikipedia’s. Germany is filled whole for “Northern Germany”, and the main part of France for “the north of France”. North Africa, where the book calls the bird numerous, is among the places named in the book and not drawn.",
+   "key_sha256": "5f99a4101194b8951995b08b078ea6ba626b07f8ab93259b1ad9bf1534690601",
+   "note": "The map lists Russia and Germany under All year and Lives without \"main part\", France as \"France (main part)\", and Sweden both under All year and under Not here for Wikipedia's word \"Sweden\". The book says \"as far as 60° N. lat. in Sweden and Russia\", and \"It is numerous in North Africa\" stands among the places named in the book and not drawn, so each part of the line matches its grounds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Russia is filled whole, though the book has the bird there only as far north as 60°. Sweden, which the book names beside Russia and the legend lists with it under “All year”, is marked “Not here” on the map, for a word of Wikipedia’s. Germany is filled whole for “Northern Germany”, and the main part of France for “the north of France”. North Africa, where the book calls the bird numerous, is among the places named in the book and not drawn.",
+   "key_sha256": "e3cb2a84225b36d51666c33ca97d35ddf66d93b735fbc04b45bdaca2a0062fcc",
+   "note": "The legend and map put Sweden and Russia under All year for \"as far as 60° N. lat. in Sweden and Russia\". Sweden is also under Not here for Wikipedia's \"Sweden\", and Germany is filled whole and France (main part) for the book's \"Northern Germany\" and \"north of France\". \"It is numerous in North Africa\" stands among the places named in the book and not drawn.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for China and India, which a sentence of Wikipedia’s names as ends of the range. Another puts Sweden under “Not here”: the lark was gone from it in 1993. Africa is not filled at all, nor are Portugal, the other end in the first line below, and much of the land between the ends.",
+   "key_sha256": "42e07993bfcd969e31347dc10c83b09143fe2f2311fb4ebbf037e3dfa84d22ae",
+   "note": "Only China and India are filled for Wikipedia's \"from Portugal to […]\"; the other fills rest on the 1899 book. Sweden is under Not here for \"becoming extirpated in […]\", and no African land and not Portugal is among the map's fills.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range3",
+    "wp:Distribution_and_habitat[14]/p1/s3",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1",
+    "wp:Distribution_and_habitat[14]/p1/s1"
+   ]
+  },
+  {
+   "bird": "Galerida cristata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Denmark, Northern Germany, Holland and Belgium, it becomes more frequent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "358954bd98345358dcf3e2acb5c26ec5c9384ad8fbca1ff4cbf6790f53ab9e0a",
+   "note": "\"In Denmark ... it becomes more frequent\" names Denmark and says the bird is found there, which carries Lives. It is no limit, straggler or absence.",
+   "rests_on": [
+    "range3"
+   ]
+  }
+ ]
+}

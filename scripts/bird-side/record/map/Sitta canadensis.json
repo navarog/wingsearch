@@ -2,6 +2,22 @@
  "bird": "Sitta canadensis",
  "fills": [
   {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Temperate N. Am.",
+   "fact": "map2",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Temperate N. Am.",
+   "fact": "map2",
+   "why": "a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "why_fact": "map2w"
+  },
+  {
    "area": "US-region-south",
    "kind": "winters",
    "words": "winters S. through the S. States",
@@ -30,11 +46,6 @@
   }
  ],
  "not_drawn": [
-  {
-   "words": "Temperate N. Am.",
-   "why": "a part of a continent, told by its climate; no area of the map’s set has that name",
-   "fact": "nd1"
-  },
   {
    "words": "breeding from the northern tier of States northward, and further south only in mountainous regions",
    "why": "a limit and a direction (“from … northward”), then a kind of country (“mountainous regions”); no area of the map’s set is called the northern tier of States",

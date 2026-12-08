@@ -1,0 +1,867 @@
+{
+ "bird": "Calidris canutus",
+ "slug": "red-knot",
+ "name": "Red Knot",
+ "sources": {
+  "wikipedia": "Red_knot",
+  "wikidata": "Q27124"
+ },
+ "why": [
+  "The lead is the red knot’s journey: the article counts its migration among the longest that a land bird makes, over 14,000 km one way for some, flown in stages of about 2,400 km. The two figures stand on one ruler, so that a child sees how many stages the trip takes.",
+  "Wikidata gives a grown male and a grown female a weight each; they stand on a ruler under Wikipedia’s range. The eggs of the horseshoe crab are told under Food, the crabs’ over-harvest under Conservation. The map is filled from the 1899 book where it names a land of the map’s set, and from five sentences of Wikipedia’s for breeding grounds and winter lands that the book does not name."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf901",
+  "alt": "An old black-and-white engraving of two wading birds, each seen from the side and facing left, with a straight, pointed bill. The nearer one stands on grassy ground and has dark feathers with pale edges on its back, like scales; the one behind it is paler, and a low mound hides its legs.",
+  "credit": "From Saunders, 1899, p. 595, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long journey",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Every year some red knots leave the Arctic for the far southern end of South America, and later fly the whole way back.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far some fly, one way",
+       "stat": {
+        "id": "dist",
+        "fig": "14,000",
+        "unit": "km",
+        "as": "more than 14,000 km",
+        "on": [
+         "wp:Distribution_and_migration/p1/s2"
+        ],
+        "q": "over"
+       }
+      },
+      {
+       "kicker": "One stage of the trip",
+       "stat": {
+        "id": "leg",
+        "fig": "2,400",
+        "unit": "km",
+        "as": "about 2,400 km",
+        "on": [
+         "wp:Stopover_sites_and_food_availability/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "dist",
+        "label": "The whole trip, one way"
+       },
+       {
+        "of": "leg",
+        "label": "One stage of it",
+        "other": true
+       }
+      ],
+      "note": "The trip is flown in stages. Each ends at a stopping place visited every year."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Before it sets off, a red knot can double its weight.",
+      "on": [
+       "wp:Description_and_anatomy/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "23–26",
+        "unit": "cm",
+        "as": "23–26 cm",
+        "on": [
+         "wp:Description_and_anatomy/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "47–53",
+        "unit": "cm",
+        "as": "47–53 cm",
+        "on": [
+         "wp:Description_and_anatomy/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "100–200",
+        "unit": "g",
+        "as": "100–200 g",
+        "on": [
+         "wp:Description_and_anatomy/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "How heavy"
+       },
+       {
+        "label": "A grown male, by Wikidata",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        },
+        "other": true
+       },
+       {
+        "label": "A grown female, by Wikidata",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding plumage its face, throat and breast are cinnamon, and it is mottled grey above; an 1899 book calls cheeks, throat and breast chestnut. In winter it is pale grey all over.",
+      "on": [
+       "wp:Description_and_anatomy/p1/s5",
+       "wp:Description_and_anatomy/p1/s4",
+       "nest7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It nests on moist tundra in the far north, from June to August. For the winter it moves to sea coasts, where it feeds on mudflats.",
+      "on": [
+       "wp:Description_and_anatomy/p2/s4",
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_migration/p1/s1",
+       "wp:Diet_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book finds it most abundant in Great Britain on the sand-banks and mud-flats of the eastern estuaries.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s1",
+        "from": "larvae"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s1",
+        "from": "small crabs"
+       }
+      }
+     ],
+     "tiles_note": "“Larvae” and “small crabs” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Where it breeds it eats mostly larvae, spiders and arthropods, pecked from the surface, and some plant material.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter and on migration it eats prey with hard shells, such as mussels and small crabs. It swallows them whole, and its muscular stomach crushes them.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Horseshoe crabs spawn in Delaware Bay in spring, just when the knots arrive. Large numbers of the birds feed on the eggs: rich food, easy to digest.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s4",
+        "from": "three or more usually four"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "22",
+        "unit": "days",
+        "as": "around 22 days",
+        "on": [
+         "wp:Breeding/p2/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest, a shallow scrape in the ground, is lined with moss, lichens and leaves. It is usually inland, near water.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are light olive to a deep olive buff, and slightly glossy. Both parents sit on them, sharing the work equally.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Chicks hatch covered in down, and within a day they have left the nest. The mother leaves before they can fly; the father stays until they have fledged, and the young birds fly their first migration alone.",
+      "on": [
+       "wp:Breeding/p2/s12",
+       "wp:Breeding/p2/s13",
+       "wp:Breeding/p2/s19",
+       "wp:Breeding/p2/s20"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it is not breeding, the red knot gathers in enormous flocks. An 1899 book calls it remarkably gregarious.",
+      "on": [
+       "wp:lead/p2/s3",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "Feeding alone, it rarely calls. A flock in flight gives a low “knutt”, of one syllable; migrating birds call “knuup-knuup”.",
+      "on": [
+       "wp:Description_and_anatomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "In display the bird circles high on quivering wings, then tumbles to the ground with its wings held up. The male’s display song sounds fluty: “poor-me”.",
+      "on": [
+       "wp:Description_and_anatomy/p2/s6",
+       "wp:Description_and_anatomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "For its size it lives long. One ringed in northern Scotland in October 1978 was seen alive in the Netherlands over 27 years later, in February 2006.",
+      "on": [
+       "wp:Distribution_and_migration/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "GBR",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "name1",
+       "from": "a regular visitor to the British coasts",
+       "to": "a regular visitor to the British coasts"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest1",
+       "from": "large numbers remain with us",
+       "to": "until the following May"
+      }
+     },
+     {
+      "area": [
+       "ISL",
+       "GRL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "To Iceland and the south of Greenland",
+       "to": "the Knot is a visitor"
+      }
+     },
+     {
+      "area": [
+       "AUS",
+       "NZL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "it reaches Australia and New Zealand",
+       "to": "it reaches Australia and New Zealand"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "especially on the Humber",
+       "to": "down to Cornwall"
+      },
+      "why": "these words say where in Great Britain it is plentiful or rare; Great Britain is filled whole"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "its breeding-grounds",
+       "to": "Arctic America"
+      },
+      "why": "the book says only where the breeding grounds appear to be; Greenland is filled for the visitor to its south, and no area of the map’s set is named Arctic America"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "occurs sparingly in China and Japan on migration",
+       "to": "occurs sparingly in China and Japan on migration"
+      },
+      "why": "the book has it there sparingly, and on migration"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "the coasts of Western Europe",
+       "to": "Damara-land"
+      },
+      "why": "the coasts of a part of a continent, and a route told by a direction and a limit (“down … to”)"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "in America it is well-known",
+       "to": "exceptionally visits Jamaica and Brazil"
+      },
+      "why": "a coast, lakes and a river’s valley (not the state named for the river) are no lands of the map’s set; Jamaica and Brazil the bird visits only exceptionally"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United Kingdom is filled for the book’s “British coasts”, and Greenland whole, though the book speaks of its south. Australia and New Zealand are “Lives”: the book says only that the bird reaches them.",
+    "on": [
+     "name1",
+     "nest2",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-region-northern-canada",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "far north of Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_migration/p1/s8",
+      "from": "north-western Alaska"
+     }
+    },
+    {
+     "area": "RU-CHU",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_migration/p1/s5",
+      "from": "Chukchi Peninsula"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_migration/p1/s9",
+      "from": "South America"
+     }
+    },
+    {
+     "area": [
+      "sub-western-africa",
+      "sub-southern-africa"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_migration/p1/s4",
+      "from": "western and southern Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899 and, where the legend says “Wikipedia”, from the article. Alaska is filled whole for its north-west. Of Europe only the United Kingdom and Iceland are drawn; Papua New Guinea, named in the second line below, is not.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the high Arctic, all round the pole. In winter it is on coasts all over the world, from Shetland in the north to Tierra del Fuego in the south.",
+      "on": [
+       "wp:Distribution_and_migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Knots that breed in North America spend the winter on coasts of Europe and South America. Those of Eurasia winter in Australia, New Zealand, Papua New Guinea and Africa.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Europe it is rated least concern. In the United States the rufa subspecies was listed as threatened under the Endangered Species Act in the late fall of 2014.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Conservation_efforts/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The world holds about 1.1 million red knots. In recent years their numbers seem to have steadied, but at a low level.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Over-harvesting of horseshoe crabs and a changing climate both threaten red knots greatly.",
+      "on": [
+       "wp:Threats/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "From the 1980s to the 2000s the numbers counted in winter in Tierra del Fuego and in spring in Delaware Bay fell by about 75 percent.",
+      "on": [
+       "wp:Dependence_on_horseshoe_crab_eggs_as_food_source/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A red knot can tell where molluscs lie buried under wet sand: its bill senses changes in the water’s pressure.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its gizzard, where swallowed prey is broken up, grows thicker on the hard food of winter and shrinks on the softer food of the breeding grounds.",
+      "on": [
+       "wp:Description_and_anatomy/p4/s6",
+       "wp:Diet_and_feeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Such a change can be very fast, taking as few as six days.",
+      "on": [
+       "wp:Description_and_anatomy/p4/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says knots used to be caught in nets and fattened for the table, down to the end of the 1600s.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Knot” most likely imitates the bird’s grunting call; the word is first found in 1452, written “Knottys”. An 1899 book writes the call “knut, knut”.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In 1586 William Camden suggested that the knot was called after King Canute, the king in the legend of the tide, because it feeds along the tide line. Linnaeus accepted this, and so its scientific name is canutus.",
+      "on": [
+       "wp:Etymology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "History gives no ground for this as the origin of the name. An 1899 book, which dates Camden’s idea to 1607, calls it a fond idea.",
+      "on": [
+       "wp:Etymology/p1/s3",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male digs from three to five scrapes for nests in his territory before the females come.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long; Nesting keeps the nest itself"
+  },
+  {
+   "say": "A stop on the way lasts around 10 to 14 days, and a bird may double its weight there.",
+   "on": [
+    "wp:Dependence_on_horseshoe_crab_eggs_as_food_source/p1/s7"
+   ],
+   "why": "the page ran long; the lead says that it can double its weight"
+  },
+  {
+   "say": "By one estimate Delaware Bay feeds half to four fifths of all the rufa knots on migration each year.",
+   "on": [
+    "wp:Dependence_on_horseshoe_crab_eggs_as_food_source/p1/s8"
+   ],
+   "why": "a share of one subspecies; Food tells of the bay and its eggs"
+  },
+  {
+   "say": "The spring count in Delaware Bay came to 23,435 birds on average for the years 2024 to 2026.",
+   "on": [
+    "wp:Conservation_efforts/p1/s1"
+   ],
+   "why": "one bay’s count of one subspecies; Conservation gives the world’s number"
+  },
+  {
+   "say": "Moonbird, a male tagged B95, had reached 20 years or more by May 2014, when he was last seen.",
+   "on": [
+    "wp:Distribution_and_migration/p3/s2"
+   ],
+   "why": "a second record of age; Behaviour keeps the older bird"
+  },
+  {
+   "say": "An 1899 book tells of birds seen in July feeding eagerly on the buds of a saxifrage, and of one whose stomach held two caterpillars, a bee and pieces of an alga.",
+   "on": [
+    "food1"
+   ],
+   "why": "what a few birds ate on a few days; Food keeps the article’s account, which also names plant material"
+  },
+  {
+   "say": "An 1899 book: on 30 July 1876 a male and three nestlings were taken near a small lake on Grinnell Land, at 82° 33′ north.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the page ran long, and the map’s set has no area for Grinnell Land"
+  },
+  {
+   "say": "Birds of Greenland and of Canada’s high Arctic stop in Iceland on the way to Western Europe; those of the Taymyr Peninsula go on to the west and south of Africa.",
+   "on": [
+    "wp:Distribution_and_migration/p1/s9",
+    "wp:Distribution_and_migration/p1/s4"
+   ],
+   "why": "the page ran long; the map shows Iceland, Greenland and the two regions of Africa"
+  },
+  {
+   "say": "Six subspecies are told apart.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; the page names only rufa, where the status tile needs it"
+  },
+  {
+   "say": "Like many birds that migrate, it shrinks its digestive organs before the journey; its flight muscles grow and its leg muscles get smaller.",
+   "on": [
+    "wp:Description_and_anatomy/p4/s3",
+    "wp:Dependence_on_horseshoe_crab_eggs_as_food_source/p1/s1"
+   ],
+   "why": "the gizzard among the fun facts tells the same kind of change more simply"
+  },
+  {
+   "say": "As the Arctic breeding grounds warm, red knots have become smaller, and fewer of the birds born in warm years survive.",
+   "on": [
+    "wp:Threats/p1/s8"
+   ],
+   "why": "the page ran long; Conservation names the changing climate as a threat"
+  },
+  {
+   "say": "New Jersey limits the harvest of horseshoe crabs and closes beaches to protect the birds.",
+   "on": [
+    "wp:Conservation_efforts/p1/s2"
+   ],
+   "why": "a measure of one state; the page ran long"
+  },
+  {
+   "say": "In 2003 scientists reckoned that the rufa subspecies might be extinct by 2010; it was still there in 2026.",
+   "on": [
+    "wp:Conservation_efforts/p1/s1"
+   ],
+   "why": "a forecast of one subspecies that did not come true"
+  },
+  {
+   "say": "In west Africa wintering birds kept to one roost for several months; in the Wadden Sea they changed roosts every week.",
+   "on": [
+    "wp:Distribution_and_migration/p2/s1",
+    "wp:Distribution_and_migration/p2/s2"
+   ],
+   "why": "the figures beside it mix kilometres and square miles, so the page leaves the passage out"
+  },
+  {
+   "say": "In soft mud it may plough forward with its bill about 1 cm deep.",
+   "on": [
+    "wp:Diet_and_feeding/p2/s3"
+   ],
+   "why": "the page ran long; Food keeps what it eats"
+  },
+  {
+   "say": "An egg measures 43 mm by 30 mm.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long; the line on the eggs keeps their colour"
+  },
+  {
+   "say": "An 1899 book calls the young very unsuspicious when they arrive.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the page ran long; the line on flocks keeps the book’s word for the bird"
+  },
+  {
+   "say": "Its closest relative, shared with the great knot, is the surfbird.",
+   "on": [
+    "wp:Taxonomy,_systematics,_and_evolution/p2/s2"
+   ],
+   "why": "about its relatives, not about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The distance: one sentence of the article gives over 14,000 km one way for some birds of the rufa subspecies; another quotes 15,000 km from south to north. The first stands on the face with its hedge; the second agrees with it and is not shown.",
+  "The length: Wikipedia gives 23–26 cm; the 1899 book’s 10 inches (25.4 cm) lies inside that span and stands behind the “i”.",
+  "The wingspan: Wikipedia’s 47–53 cm stands alone. Wikidata’s 0.5 metre lies inside it and is not shown; the card prints 50.",
+  "The weight: Wikipedia gives 100–200 g and says that it varies with the subspecies. Wikidata’s 126 g (male) and 148 g (female), both marked as adult weights, stand on the ruler under it; its 19.3 g, marked as a birth weight, is not shown.",
+  "The clutch: the article gives three eggs, or four as the more usual number, in words that are no span; they stand as Wikipedia’s own words under “Eggs in a clutch”.",
+  "The colour: the article calls the breeding colour cinnamon, of face, throat and breast; the 1899 book calls cheeks, throat and breast chestnut. Both are in one line.",
+  "Camden’s year: the article says 1586, the 1899 book 1607. Both are shown under Its names.",
+  "The map, Britain: a first wording filled England, Scotland and Wales for the book’s “Great Britain”; a second reader would not take that name for any one of the three. The United Kingdom is now filled for the book’s “British coasts”, to which it calls the bird a regular visitor. “Winters” rests on the book’s words that large numbers stay until May. The places in Great Britain that the book names (the Humber, the Hebrides, the Solway, Cornwall) lie inside the fill.",
+  "The map, Greenland: the book calls the bird a visitor to the south of Greenland and says the breeding grounds appear to be chiefly in North Greenland. A first wording filled Greenland as “Breeds”; a second reader held that the book’s hedge is lost in a plain fill. Greenland now stands under “Lives” with Iceland, for the visitor. The article says of one subspecies that it breeds in Greenland; a sentence may not paint over a book’s fill, so the map does not show that.",
+  "The map, Australia and New Zealand: the book says only that the bird reaches them, so they are “Lives”; the article says birds winter there. A sentence may not paint over a book’s fill, and the line under the legend says how they stand.",
+  "The map, not filled from the book: China and Japan (it occurs there sparingly, on migration: taken as too slight for a fill), Western Europe (the set’s area of that name holds inland countries such as Austria and Switzerland and leaves out Britain and Spain, so the book’s coasts were not matched to it), “America” (the book names a coast, lakes and a river valley there; the word was not matched to the Americas), Jamaica and Brazil (exceptional visits). India is named in the same passage, but of another bird (T. crassirostris).",
+  "The map, from Wikipedia: five places. Northern Canada for Canada’s far north (clause “part”); Alaska for its north-west (“part”); the Chukchi Autonomous Okrug for the Chukchi Peninsula; South America, a continent, for the winter of the rufa birds; Western and Southern Africa, two regions of the set, for the west and south of Africa. Not added: the Taymyr Peninsula, Wrangel Island and the islands called New Siberian (no area of the set has those names), Yakutia (named with “possibly”), Florida, Panama and Venezuela (“apparently”), India (small numbers that decline), Papua New Guinea (left out to keep the list short; the line under the map says so), Western Europe (as for the book), and the states of the United States that are named for islands off their coasts or for their laws.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article says the same for the world and adds least concern for Europe; that, and the United States’ listing of the rufa subspecies in 2014, stand in the status tile as the article’s.",
+  "Not used from Wikidata: the range map image (a file, with no source of its own) and “endemic to: Maguri Motapung Beel”, whose only reference is a page of eBird, a site this project links and never copies; the statement also disagrees with every other source in hand.",
+  "The lead: the migration is taken as what the bird is known for; the horseshoe crabs’ eggs stand under Food and Conservation.",
+  "The article gives the feeding ranges in west Africa and in the Wadden Sea in kilometres, with square miles in brackets; the units do not agree, and the page shows neither.",
+  "“Arthropods” and “gastropods” are the article’s words. The page keeps the first, which it cannot explain from its sources, and leaves the second out.",
+  "Length: 57 statements and about 1,100 words on the face, above the guide’s aim. The map takes about 245 of them (a legend of eight places, the line under it and two lines of the range); three rulers and the fixed lines of the status tile take much of the rest. The cuts made for length are among the candidates.",
+  "The food pictures: “larvae” under the maggot and “small crabs” under the crab are new pairs, not yet held against their pictures by a reader of pictures. Bivalves and the eggs of the horseshoe crab, the foods the article makes most of, have no picture in the build and are told in lines.",
+  "The picture: the two lines that describe and credit it were written from the cut itself (two birds, the nearer darker and scaled, the farther paler) and wait for the reader of pictures. The book’s account says the adult in breeding dress stands in the foreground; the page’s description does not say which bird is which."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same Red List status for the world as Wikidata’s (near threatened), and another for Europe alone (least concern); no year; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Conservation_efforts/p2/s1",
+   "why": "another list’s status with a year, and of one subspecies: rufa, listed as threatened by the United States in 2014; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Conservation_efforts/p2/s2",
+   "why": "tells of the petitions and the lawsuit that came before the United States’ listing; it speaks of endangered species in general and states no status of this bird, and no year"
+  }
+ ]
+}

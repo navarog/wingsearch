@@ -1,0 +1,26 @@
+{
+ "bird": "Alauda arvensis",
+ "files": {
+  "sections/wikipedia/Eurasian_skylark.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_skylark",
+   "fetched": "2026-12-06T15:49:02Z",
+   "bytes": 290766,
+   "sha256": "8a092e2f531991f8ce43112d9b4ad89b9cde80ccfd37f288278ea1bcb6ed7734",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25961.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25961.json",
+   "fetched": "2026-12-05T05:45:20Z",
+   "bytes": 212084,
+   "sha256": "09ff2880768847532a58ff37bd94088ece4c70aa98f64857b39cf2f12df605ca",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25961.html": {
+   "url": "https://www.wikidata.org/wiki/Q25961",
+   "fetched": "2026-12-06T15:49:12Z",
+   "bytes": 759379,
+   "sha256": "a7484415422a6b4f00067e60734964de9adf088217069b581eb8d0af4a5a62d1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

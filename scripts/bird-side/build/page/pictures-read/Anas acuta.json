@@ -1,0 +1,25 @@
+{
+ "bird": "Anas acuta",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf685",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two ducks standing side by side on the ground among grass, both seen from the side and facing left. The nearer one has a dark head, a white breast, a white line running up the side of its neck and a long, thin, pointed tail; the one behind it is mottled all over.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving on yellowed paper of two ducks in profile facing left on bare ground with grass tufts; the nearer has a dark head, white breast, a white stripe running up the side of the neck and a long thin pointed tail, and the farther one is speckled on head and neck and scaled on back and wings, so every statement can be seen. The farther bird's thin leg shows faintly behind the nearer one's tail, so standing holds for both. Left out: the farther bird stands a little behind and to the right with its head held higher, the nearer bird has a dark stripe down the back of its neck, a finely barred grey body and webbed feet, and behind them are water drawn in level lines and a tall drooping reed.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf685",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 429, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 429 beside the running head ANATIDAE, and the figure sits in the upper part of the page, above the heading THE PINTAIL and the body text. I searched all four quarters and found no name, initials, monogram or title on the figure; the loose squiggles along its lower edge are grass and ground strokes, not letters I could read. The author Saunders and the year 1899 cannot be seen on these pictures (the page text only cites a journal of 1898, which does not contradict it), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

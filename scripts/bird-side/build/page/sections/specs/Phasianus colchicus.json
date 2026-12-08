@@ -1,0 +1,1044 @@
+{
+ "bird": "Phasianus colchicus",
+ "slug": "common-pheasant",
+ "name": "Common Pheasant",
+ "sources": {
+  "wikipedia": "Common_pheasant",
+  "wikidata": "Q25432"
+ },
+ "why": [
+  "The lead is the hunt: the article counts the pheasant among the most hunted birds anywhere and has people carry it to many regions for that. The number set free in one year on shooting estates is the page’s first figure; another sentence gives a rounder number for the United Kingdom, which counts nearly the same thing and is not shown beside it: the line under the figure tells the rest of that sentence.",
+  "Where the sources give numbers they are drawn: male and female each against the tail, and the two speeds of flight. The map’s Europe and Turkey are the 1899 book’s; China, Taiwan and four states of the United States are added from sentences of Wikipedia’s, since the old book took the pheasants of farther Asia for other species. The book’s weight of a cock stands in its own pounds under the article’s figure. A first draft had 91 statements; what was cut is among the candidates."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf779",
+  "alt": "An old black-and-white engraving of two birds with long, pointed, barred tails. The upper one stands on a sloping branch and bends its head down, its tail reaching far below its feet; the lower one sits low among ferns with its head raised.",
+  "credit": "From Saunders, 1899, p. 499, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hunted around the world",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The common pheasant is among the most hunted birds in the world. People took it to many regions for that purpose, and game farms breed it for sale.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Set free on shooting estates, each year",
+       "stat": {
+        "id": "freed",
+        "fig": "47,000,000",
+        "unit": "birds",
+        "as": "around 47,000,000 pheasants",
+        "on": [
+         "wp:British_Isles/p2/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Pheasants raised in captivity are let out each summer in the United Kingdom. Since the 1980s their number has grown a great deal.",
+      "on": [
+       "wp:Cultivation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Few of them last a year: most are shot while the hunting season is open.",
+      "on": [
+       "wp:Cultivation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "56–86",
+        "unit": "cm",
+        "as": "56–86 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.5–3",
+        "unit": "kg",
+        "as": "0.5 to 3 kg",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book, average of an old cock:",
+        "stat": {
+         "id": "w-book",
+         "word": "weight",
+         "from": "from 3–3½ lbs.",
+         "to": "from 3–3½ lbs."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Male of one subspecies",
+        "stat": {
+         "id": "len-m",
+         "fig": "60–89",
+         "unit": "cm",
+         "as": "60–89 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "His tail alone",
+        "stat": {
+         "id": "tail-m",
+         "fig": "50",
+         "unit": "cm",
+         "as": "almost 50 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "nearly"
+        }
+       },
+       {
+        "label": "Female",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "50–63",
+         "unit": "cm",
+         "as": "50–63 cm",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "Her tail alone",
+        "other": true,
+        "stat": {
+         "id": "tail-f",
+         "fig": "20",
+         "unit": "cm",
+         "as": "around 20 cm",
+         "on": [
+          "wp:Description/p3/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Each length counts the tail in. The male measured is of the subspecies named colchicus, like the species."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The body of a male of the subspecies colchicus is barred with chestnut-brown and with either a fiery copper-red or a bright gold, under a sheen of purple and green. His head is a shiny bottle green, with a small crest and a red wattle.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Mottled brown all over and duller in colour: the hen and the young are much less showy than the male.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Farmland and woodland, scrub and wetlands: pheasants are found in all of them.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its natural habitat is grassland with water close by and small clumps of trees. Dry soil or damp soil, it puts up with both.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1899 book says pheasants cannot do without water and cover. Trees, it says, they do not strictly need, for in summer they do not always roost in them.",
+      "on": [
+       "cover"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "word": "food",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Pheasants eat many kinds of food. From plants they take berries and other fruit, grain, seeds and leaves. Their animal food includes many kinds of small creatures without a backbone, such as earthworms and slugs, grasshoppers, caterpillars and other insects, wireworms, leatherjackets, and the eggs of ants.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then a pheasant takes a small animal with a backbone: a lizard, a small bird, a field vole or some other small mammal.",
+      "on": [
+       "wp:Ecology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1899 book adds acorns and snails, and says that ants and their larvae are the chief food of the young.",
+      "on": [
+       "food"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Nesting/p2/s2",
+        "from": "eight to fifteen eggs"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "10–14 eggs",
+         "to": "10–14 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wpw": "wp:Nesting/p2/s4",
+        "from": "twenty-three to twenty-five days"
+       }
+      },
+      {
+       "kicker": "The chicks fly after",
+       "stat": {
+        "id": "fly",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Nesting/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground: a hollow that the hen scrapes out and lines with some grass and dead leaves, often under thick cover or a hedge.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Breeding starts in April. The eggs are brown-olive, and it is the hen who sits on them. An 1899 book calls them olive-brown or sometimes pale blue.",
+      "on": [
+       "wp:Nesting/p2/s1",
+       "wp:Nesting/p2/s3",
+       "wp:Nesting/p2/s4",
+       "eggs"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The chicks are off the nest within a few hours of hatching, but for several weeks they keep close to the hen.",
+      "on": [
+       "wp:Nesting/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and flight",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pheasant flies well over a short distance, but it would rather run. When startled it can shoot up all at once, very fast, with a whirring sound of its wings, often calling kok kok kok, which warns other pheasants.",
+      "on": [
+       "wp:Ecology/p4/s1",
+       "wp:Ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Cruising flight",
+        "stat": {
+         "id": "cruise",
+         "fig": "43–61",
+         "unit": "km/h",
+         "as": "43–61 km/h",
+         "on": [
+          "wp:Ecology/p4/s3"
+         ]
+        }
+       },
+       {
+        "label": "When chased",
+        "other": true,
+        "stat": {
+         "id": "chased",
+         "fig": "90",
+         "unit": "km/h",
+         "as": "up to 90 km/h",
+         "on": [
+          "wp:Ecology/p4/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "europe",
+       "from": "it is met with in nearly every country of Europe",
+       "to": "it is met with in nearly every country of Europe"
+      }
+     },
+     {
+      "area": "TUR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "name",
+       "from": "it inhabits portions of Asia Minor, Turkey",
+       "to": "it inhabits portions of Asia Minor, Turkey"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "europe",
+       "from": "up to the southern districts of Sweden and Norway",
+       "to": "up to the southern districts of Sweden and Norway"
+      },
+      "why": "a limit (“up to”): the book says how far north in Europe the bird is met with"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "name",
+       "from": "the banks of the Colchian Phasis",
+       "to": "the modern Rion"
+      },
+      "why": "a river; the book names no land there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "name",
+       "from": "Roumelia",
+       "to": "Roumelia"
+      },
+      "why": "an old name of a region in the south-east of Europe, not the name of one land; it lies inside Europe, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "east",
+       "from": "along the southern shores of the Caspian",
+       "to": "about as far as Astrabad"
+      },
+      "why": "a stretch of the shore of a sea, with a limit (“about as far as”); the book names no land there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "east",
+       "from": "the various species which inhabit Afghanistan, Turkestan, Mongolia, and China",
+       "to": "the various species which inhabit Afghanistan, Turkestan, Mongolia, and China"
+      },
+      "why": "the book places other species of pheasant in these lands, and says a desert cuts this bird off from them"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "now",
+       "from": "some of the Outer Hebrides",
+       "to": "some of the Outer Hebrides"
+      },
+      "why": "a group of small islands off Scotland; they lie inside Europe, which is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says “nearly every country” and has the bird no farther north than the south of Sweden and Norway. Turkey stands for the book’s “Asia Minor” and “Turkey”. The United Kingdom, Greece, Albania and Corsica, which the book also names, lie inside the filled Europe.",
+    "on": [
+     "europe",
+     "name",
+     "now"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy_and_systematics/p3/s4",
+      "from": "China"
+     }
+    },
+    {
+     "area": "TWN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Taiwan"
+     }
+    },
+    {
+     "area": [
+      "US-CO",
+      "US-ID",
+      "US-MT",
+      "US-WY"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:North_America/p1/s3",
+      "from": "Colorado, Idaho, Montana, Wyoming"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe and Turkey are filled from a book of 1899, which took the pheasants of China for other species. China, Taiwan and four states of the United States are added for sentences of Wikipedia’s. The rest of Asia, where the first line below has the bird widespread, is left plain; so are Japan, New Zealand, Canada, Mexico and every other state of the United States.",
+    "of": [
+     "map1",
+     "map2",
+     "nd5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Asia is the pheasant’s own home, and there it is widespread. It is also native to the far south-east of Europe, in the foothills on the north side of the Caucasus Mountains.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have carried it far beyond that home: to the rest of Europe in Roman times, and to New Zealand, Japan and North America as well. In Japan the attempt has largely failed, and so have most of those south of the equator.",
+      "on": [
+       "wp:Introduced_populations/p1/s1",
+       "wp:Introduced_populations/p1/s3",
+       "wp:lead/p4/s3",
+       "wp:lead/p4/s4",
+       "wp:Introduced_populations/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In North America people began to release pheasants in 1773; the first big success came in 1881, in a valley of Oregon. Today the bird is well established across much of the Plains states, the Midwest and the states of the Rocky Mountains, and in Canada and Mexico as well.",
+      "on": [
+       "wp:North_America/p1/s1",
+       "wp:North_America/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the United States pheasants are in no danger, yet for 30 years their numbers have been going down, mostly in farming country.",
+      "on": [
+       "wp:Management_strategies/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many subspecies could disappear, because they breed with birds that people have brought in. Europe’s last black-necked pheasants live on in the Nestos delta in Greece; an estimate of 2012 put them at 100 to 250 birds.",
+      "on": [
+       "wp:Subspecies/p6/s1",
+       "wp:Subspecies/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Native species suffer badly from pheasant farming, which is common and often done intensively.",
+      "on": [
+       "wp:Cultivation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "South Dakota has the ring-necked pheasant for its state bird, although the species does not come from the United States. Only one other state’s bird is not a native either.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is common for pheasants to lay eggs in the nests of other birds. It has been seen with grey partridges, prairie chickens and several kinds of duck, rail and grouse.",
+      "on": [
+       "wp:Nesting/p3/s1",
+       "wp:Nesting/p3/s2",
+       "wp:Nesting/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says that pheasants, once well on the wing, fly at a tremendous pace and have been seen to cover nearly four miles without a stop. It adds that they swim quite easily too.",
+      "on": [
+       "flight"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Phasianus is Latin for pheasant; colchicus, also Latin, means “of Colchis”. Colchis lay in the west of today’s Georgia, on the Black Sea; in that country Europeans came to know pheasants.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3",
+       "wp:Taxonomy_and_systematics/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Europe, where no relative of it occurs, people simply say “the pheasant”; an 1899 book heads its account so. In North America the whole species is called the ring-necked pheasant, a name that also covers the subspecies with a white ring round the neck.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus described the species in 1758, under the scientific name it still bears. To tell it from every other species he knew, a few words were enough: a red pheasant with a blue head.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In China the bird is so familiar that people usually just say “mountain chicken”, a Chinese word for any pheasant.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "About 50 million pheasants are let out each summer in the United Kingdom.",
+   "on": [
+    "wp:Cultivation/p2/s1"
+   ],
+   "why": "it counts nearly the same thing as the lead’s figure of 47,000,000 a year; the page shows one count, and the line under the figure tells the rest of this sentence without its number"
+  },
+  {
+   "say": "As a game bird it is well known; of those that matter in more than one region it is perhaps the most ancient and the most widely spread on Earth.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "the page ran long; the lead’s first line and its title say as much"
+  },
+  {
+   "say": "Stone Age people already hunted pheasants where the bird lived by nature.",
+   "on": [
+    "wp:Introduced_populations/p1/s2"
+   ],
+   "why": "the page ran long; the lead keeps to the hunt of today"
+  },
+  {
+   "say": "On average a male weighs 1.2 kg and a female 0.9 kg; an 1899 book has a hen at about 2½ pounds.",
+   "on": [
+    "wp:Description/p1/s4",
+    "weight"
+   ],
+   "why": "the page ran long; the whole span of the weight stands as the figure, with the book’s cock under it"
+  },
+  {
+   "say": "Some races, colchicus among them, have no white neck ring.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; the ring is told under Its names, where the name ring-necked stands"
+  },
+  {
+   "say": "Males come in many colour forms, from nearly white ones to almost black ones, through breeding in captivity and the mixing of subspecies.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the look keeps to one male and to the hen"
+  },
+  {
+   "say": "Farmland cleared far and wide is poor ground, where pheasants cannot keep their own numbers up for long.",
+   "on": [
+    "wp:Ecology/p1/s3"
+   ],
+   "why": "the page ran long; Habitat keeps to where the bird does live"
+  },
+  {
+   "say": "For the night they go up into sheltered trees.",
+   "on": [
+    "wp:Nesting/p1/s3"
+   ],
+   "why": "the page ran long; the 1899 book’s word on roosting stands under Habitat, and the two are set side by side in the doubts"
+  },
+  {
+   "say": "A young male starts to grow his bright feathers when about 10 weeks old; by 15 weeks the young look like adults.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Nesting/p2/s6"
+   ],
+   "why": "a ruler of the two was drawn in a first draft; Nesting keeps the three figures of eggs and chicks"
+  },
+  {
+   "say": "Now and then one nests in a haystack or in another bird’s old nest; an 1899 book knew of nests in squirrels’ dreys and in old homes of other birds in trees, as exceptions.",
+   "on": [
+    "wp:Nesting/p1/s2",
+    "eggs"
+   ],
+   "why": "the page ran long; told in the doubts, since the article’s line before it says the ground alone"
+  },
+  {
+   "say": "An 1899 book gives 23 days on the eggs.",
+   "on": [
+    "incubation"
+   ],
+   "why": "it lies at the lower end of the article’s span, which is the figure shown"
+  },
+  {
+   "say": "Outside breeding time pheasants go about in loose flocks; a male mates with several females, who often go about with him.",
+   "on": [
+    "wp:Ecology/p2/s1",
+    "wp:Nesting/p1/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps to running and flying"
+  },
+  {
+   "say": "An 1899 book: the short crow of the cocks may be heard in March, when they fight for the hens.",
+   "on": [
+    "crow"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Where they are hunted, pheasants link people with danger and withdraw quickly when they hear hunters come.",
+   "on": [
+    "wp:Ecology/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The first range reached from the Caspian Sea and the east of the Black Sea as far as Taiwan, mainland China, Korea, Siberia and Manchuria.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "a list of lands; Range keeps one line on the bird’s own home, and the map shows China and Taiwan"
+  },
+  {
+   "say": "An 1899 book finds evidence that pheasants lived wild in the south of England before the Norman invasion; the article dates it for Great Britain to around 1059 and adds that the Romano-British may have brought the bird centuries before.",
+   "on": [
+    "intro",
+    "wp:British_Isles/p1/s1"
+   ],
+   "why": "the page ran long; Range says that the bird came to Europe in Roman times"
+  },
+  {
+   "say": "The likely causes of the fall in the United States: farming done in new ways, pesticides, habitat cut into pieces, and more hunting by other animals as the crops change.",
+   "on": [
+    "wp:Management_strategies/p2/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the fall itself"
+  },
+  {
+   "say": "Pheasants often compete with native birds; studies have shown that bobwhites and partridges can become fewer for it.",
+   "on": [
+    "wp:Competition/p2/s1",
+    "wp:Competition/p2/s2"
+   ],
+   "why": "the page ran long; the line on pheasant farming says that native species are harmed"
+  },
+  {
+   "say": "In South Dakota more than 200,000 hunters bring home more than a million birds every year.",
+   "on": [
+    "wp:North_America/p2/s4"
+   ],
+   "why": "the page ran long; a fill of South Dakota on the map rested on that sentence until a second reader doubted it"
+  },
+  {
+   "say": "Pheasant eggs need less time to hatch than many of the eggs beside them, and the bird on the nest may then give up her own.",
+   "on": [
+    "wp:Nesting/p3/s4"
+   ],
+   "why": "the page ran long; the fun fact keeps to whose nests the eggs are laid in"
+  },
+  {
+   "say": "An 1899 book says the bird owes both names to the tradition that it was brought from the banks of the Phasis in Colchis, a river now called the Rion.",
+   "on": [
+    "name"
+   ],
+   "why": "the article’s line on the two Latin words says nearly the same; the river stands among the places the map does not draw"
+  },
+  {
+   "say": "One study of 1979 found that pheasants won 78 per cent of their encounters with prairie chickens.",
+   "on": [
+    "wp:Competition/p2/s7"
+   ],
+   "why": "one study of one pair of birds; the three fun facts are things the bird does everywhere"
+  },
+  {
+   "say": "A king of Britain, George V, once shot more than a thousand pheasants in six days of December 1913, of 3,937 that fell in all.",
+   "on": [
+    "wp:As_gamebirds/p2/s3"
+   ],
+   "why": "about a king more than about the bird; the lead already tells how much the bird is shot"
+  },
+  {
+   "say": "A novel by Roald Dahl tells of a father and a son who poach pheasants.",
+   "on": [
+    "wp:As_gamebirds/p3/s2"
+   ],
+   "why": "the title of the novel is six words of the article in a row, so no line of the page may hold it; without the title the fact is thin"
+  },
+  {
+   "say": "An 1899 book: several hens will sometimes sit on one nest in peace, and in a few cases cocks have been seen sitting on eggs and rearing the brood.",
+   "on": [
+    "hens"
+   ],
+   "why": "Nesting and Fun facts are full; the eggs laid in other birds’ nests are the more surprising fact"
+  },
+  {
+   "say": "An 1899 book gives the size of an egg in inches.",
+   "on": [
+    "eggs"
+   ],
+   "why": "the book’s measures are no figures of the build; a measure of a book may stand only in the book’s own words, and Nesting is full"
+  },
+  {
+   "say": "The pheasant population of the United Kingdom swings within a year: 50 million in July, under 5 million in June.",
+   "on": [
+    "wp:Cultivation/p2/s3"
+   ],
+   "why": "the build writes no figure in millions on a ruler; the lead says that few released birds last a year"
+  },
+  {
+   "say": "In Britain the bird died out over most of the land early in the 17th century, was brought in again in the 18th, and was taken up as a game bird once more in the 1830s.",
+   "on": [
+    "wp:British_Isles/p1/s3",
+    "wp:British_Isles/p1/s4",
+    "wp:British_Isles/p1/s5"
+   ],
+   "why": "a long story of one country"
+  },
+  {
+   "say": "An 1899 book: no mention of the bird in Scotland before 1594, nor in Ireland before 1589; the article has the first mentions in Scotland late in the sixteenth century.",
+   "on": [
+    "intro",
+    "wp:British_Isles/p2/s1"
+   ],
+   "why": "the two agree; dates of first mentions are for a grown reader"
+  },
+  {
+   "say": "Bones found in the Balkans are far older than the Greek colonies in Colchis, so pheasants probably reached the Balkans by themselves.",
+   "on": [
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s3"
+   ],
+   "why": "needs the story of a myth told first; too long for a line"
+  },
+  {
+   "say": "In Bulgaria the native birds disappeared in the 1970s, through breeding with eastern subspecies brought in.",
+   "on": [
+    "wp:Distribution/p2/s6"
+   ],
+   "why": "Conservation keeps to the last such birds, in Greece"
+  },
+  {
+   "say": "Another sentence counts 100 to 200 adult birds in the forest of the Nestos.",
+   "on": [
+    "wp:Distribution/p2/s5"
+   ],
+   "why": "the estimate with a year, 100 to 250 in 2012, is the one told; set side by side in the doubts"
+  },
+  {
+   "say": "Pheasants may bring a disease called blackhead to native birds; they bear it well, while grey partridge, chukar and ruffed grouse do not.",
+   "on": [
+    "wp:Competition/p2/s4",
+    "wp:Competition/p2/s5"
+   ],
+   "why": "the page ran long; the harm to other birds has a line under Conservation"
+  },
+  {
+   "say": "The largest numbers in the United States live in one unbroken belt across the Great Plains and the corn and wheat country.",
+   "on": [
+    "wp:North_America/p1/s5"
+   ],
+   "why": "Range is full; the line on North America names the regions"
+  },
+  {
+   "say": "It has also been taken to the Hawaiian Islands, to five lands of South America, to South Africa and to Australia with Tasmania.",
+   "on": [
+    "wp:Introduced_populations/p2/s1"
+   ],
+   "why": "a list of lands, and the next sentence says that most attempts in the south failed; Range says that"
+  },
+  {
+   "say": "Behind its face the male has two ear-tufts, which make it look more alert.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "Size and look is full"
+  },
+  {
+   "say": "The green pheasant of Japan is very like it and is sometimes counted as a subspecies; the two breed with each other wherever they meet.",
+   "on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2",
+    "wp:Description/p4/s1"
+   ],
+   "why": "about another bird, and it needs “species” and “subspecies” explained"
+  },
+  {
+   "say": "Some 30 subspecies are counted, which fall into five to eight groups.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "a count that says little to a child; the page names one subspecies where the figures are its own"
+  },
+  {
+   "say": "As of 2005 its genome was the smallest known of an animal of its wide group.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ],
+   "why": "the same sentence then gives the record to a hummingbird, and a genome is hard to explain"
+  },
+  {
+   "say": "Cooks of Rome wrote of pheasant meat in the first century.",
+   "on": [
+    "wp:Introduced_populations/p1/s4"
+   ],
+   "why": "about cooking, not about the bird"
+  },
+  {
+   "say": "Wikidata: diel cycle, diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the item names its source only by an item number, and no sentence of the article says when the bird is active"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The number released: one sentence of the article has around 47,000,000 set free on shooting estates in a year (it stands in the section on the British Isles and names no land itself), another about 50 million each summer in the United Kingdom. The two count nearly the same thing. The page shows one count, the first, as the figure; the line under it tells what the second sentence says beside its number, and the second number is among the candidates (changed on 7 Dec, after the second reading).",
+  "The weight: the article gives a span, and an average for each sex (1.2 kg and 0.9 kg). The 1899 book’s averages, 3 to 3½ pounds for an old cock and about 2½ pounds for a hen, are about 1.4 to 1.6 kg and 1.1 kg: heavier than the article’s averages, and inside its span. The span stands as the figure, the book’s words for the cock right under it; the averages are among the candidates.",
+  "The length: the article’s 60–89 cm is of the adult male of one subspecies, colchicus; the female’s 50–63 cm is said of the female and the young. The ruler’s names and its note say so. The book gives no length in the passages held.",
+  "The wingspan: the article’s 56–86 cm stands on the face. Wikidata’s 68.1 (from a paper on take-off flight) lies inside it and is not shown: the item page has no words for its unit, and the generator refuses such a value. The game card prints 80.",
+  "The clutch: the article has eight to fifteen, the 1899 book 10–14. Both are shown; the article’s stands as its own words, since the build reads number words only up to twelve. Wikidata’s “litter size” of 9.9 is a fraction, by its look a mean, and is not shown.",
+  "Days on the eggs: the article has 23 to 25, written in words, and they are shown as its own words for the same reason; the 1899 book’s 23 lies at the lower end and is among the candidates.",
+  "Where the nest is: the article says on the ground only, and in its next sentence that now and then a haystack or another bird’s old nest is used; the 1899 book knew nests in squirrels’ dreys and in other birds’ old homes in trees as exceptions. The page says that the nest is on the ground and takes no side on “only” (changed on 7 Dec, after the second reading); the exceptions are among the candidates.",
+  "The egg colour: brown-olive in the article, olive-brown or sometimes pale blue in the 1899 book. Both are in one line.",
+  "Roosting: the article has the birds spend the night in sheltered trees; the 1899 book says they do not always roost in trees in summer. The book’s stands under Habitat, the article’s among the candidates.",
+  "The male’s tail: the article’s words for its colour can be read two ways (brown streaked with black, or black streaked with brown); the page leaves the tail’s colour out.",
+  "The species’ bounds: the 1899 book takes the pheasants of Afghanistan, Turkestan, Mongolia and China for other species, cut off from this bird by a desert; the article counts them as subspecies of the one bird, native across Asia. The map follows each source for its own lands, and the line under the map says so.",
+  "The map, Europe: filled whole as “Lives” for the book’s words that the bird is met with in nearly every country of Europe. The book’s limit, the south of Sweden and Norway, is not drawn, so Iceland and the far north are filled too; the line under the legend says so. The United Kingdom, Greece, Albania and Corsica, which the book also names, lie inside the map’s Europe and are not listed a second time.",
+  "The map, Turkey: filled whole for the book’s “Asia Minor” and “Turkey” (the Turkey of 1899 reached into Europe); the book says the bird inhabits portions of them.",
+  "The map, Ireland: in 1899 the book’s United Kingdom held all of Ireland. Ireland is filled as a part of the map’s Europe, not for that name.",
+  "The map, not drawn from the book: the river Phasis, where the book says the pure breed is still found (it lies in today’s Georgia, which the book does not name); Roumelia; the shore of the Caspian as far as Astrabad; the Outer Hebrides; and the four lands where the book places other species.",
+  "The map, from sentences: China is filled for the sentence that calls the bird familiar there (clause “named”); Taiwan as the far end of the first range, which joins China across a strait (clause “end”); Colorado, Idaho, Montana and Wyoming for the sentence that has the bird well established in a large part of the states of the Rocky Mountains (clause “part”). The populations of the four states were brought by people; the third line under the map tells it. South Dakota was filled at first, for the sentence on its yearly bag (clause “named”); the second reader of round 601 doubted it, since that sentence speaks of hunting and does not say that the bird lives there, and the fill was taken out.",
+  "The map, not added from sentences: Asia as a continent (it would fill India and Arabia for one word); Korea (one name over two lands of the map) and Siberia and Manchuria (no land of the map bears those names); Georgia (named for the bird’s name, in sentences about the name); Canada and Mexico (each would be filled whole for a bird of their southern and northern edge); Oregon, Washington and California (named for releases of the 1880s); Japan (the attempt largely failed) and New Zealand and the other southern lands (most attempts failed).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a Red List status of this bird.",
+  "Rome or later: the article says the bird came to Europe in the Roman period, and that Great Britain had it living wild from around 1059, though it may have come with the Romano-British; the 1899 book speaks of evidence from before the Norman invasion. Range tells the first; the rest is among the candidates.",
+  "The name’s home: the article’s opening equates Colchis with modern Georgia, a later sentence with the west of Georgia. The page says the west.",
+  "The Nestos: one sentence estimates 100 to 250 birds in 2012, another 100 to 200 adult birds without a year. The page tells the one with its year.",
+  "Not used from Wikidata: the two range map images (files, and without a source), the main foods and the habitats by land (no source), and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: its description names what can be seen on the cut. That the upper bird is the cock and the lower the hen is likely, but no lettering says so, and the page does not say it.",
+  "Length: 59 statements, just under the guide’s upper bound. The map takes 12 of them (two fills, six places not drawn, the line under the legend, three places from sentences)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Management_strategies/p1/s2",
+   "why": "it calls other birds threatened, those that pheasants are taken away from; it states no Red List status of the pheasant and no year"
+  }
+ ]
+}

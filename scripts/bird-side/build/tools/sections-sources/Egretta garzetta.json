@@ -1,0 +1,26 @@
+{
+ "bird": "Egretta garzetta",
+ "files": {
+  "sections/wikipedia/Little_egret.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_egret",
+   "fetched": "2026-12-06T17:05:38Z",
+   "bytes": 299352,
+   "sha256": "11069407f6ba1ed9e0935bcbabb9fb6271aec014547c98f73ab52fd23911a3eb",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q131709.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131709.json",
+   "fetched": "2026-12-05T05:25:56Z",
+   "bytes": 255284,
+   "sha256": "ba6837d23a32d9e52c054afdc5d53af15157234c50ef1bde951d4d311b8d9529",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q131709.html": {
+   "url": "https://www.wikidata.org/wiki/Q131709",
+   "fetched": "2026-12-06T17:05:54Z",
+   "bytes": 915474,
+   "sha256": "baac91e6e05f49f8ba729bf529bdc764b3f7f588386e861b5ef153d89a22aeb3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

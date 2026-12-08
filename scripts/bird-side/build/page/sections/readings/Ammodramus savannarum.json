@@ -1,0 +1,1055 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This sparrow has its name from the male’s main song: a series of short chips, then a high trill. The sound is like a grasshopper’s.",
+   "key_sha256": "252217f5b528cc1cb495b51e57b4ded139c50081ea896cde37bf24a3eaf41b81",
+   "note": "Grounds: 'a high trill […].' The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Primary_song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "notes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Notes that open the main song: 1–4 notes",
+   "key_sha256": "0486de22d14a1b7fdcb67aca166e25e69f028a9d3ede7b9c3dd750b634fd9d2c",
+   "note": "Grounds: '\"primary\" or \"buzz […]'. The figure 1–4 and its name match.",
+   "rests_on": [
+    "wp:Primary_song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "types",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kinds of song it sings: 2 types",
+   "key_sha256": "9e624da6bfc8c87a89cb98f5976bc4bf867f739c55ddd7833e6a570763d7d1c1",
+   "note": "Grounds: 'they sing two […] figure and its name match.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book hears “a peculiar chirring note, like the stridulation of a grasshopper”. For it the writer named the bird’s group the “Grasshopper Sparrows”.",
+   "key_sha256": "c7bfdf973b1c520fca39203f487e4079509b83113b1dd45e0220cf9ec9354be0",
+   "note": "Grounds: Coues, Key to North American Birds, 1903: 'peculiar chirring note, like the stridulation of a grasshopper, which made me give the name of \"Grasshopper Sparrows\" to this subgeneric group.' The quote, the kind of source and the year match. The passage is of the form passerinus, and 'the bird's group' is a fair plain word for 'subgeneric group'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10–14 cm",
+   "key_sha256": "cf16ea5b53172064d24e82bac2acbe1b3ed9e0f0edaad3e98ba5664b3f3d1f74",
+   "note": "Grounds: 'measure 10–14 […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 17.5 cm",
+   "key_sha256": "ddc89c15318f48cdf7e49d5a18316f68070abdaeb810d024c50ce6c4b7311556",
+   "note": "Grounds: 'span about 17.5 […]'. The hedge 'about' is kept and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 13.8–28.4 g",
+   "key_sha256": "314c3d61cac432ea845142183e9c3c66d67030f05677a4cc95051703b2069bf1",
+   "note": "Grounds: 'weigh from 13.8 […]'. The span matches; leaving out the average is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male cannot be told from a female by its feathers. Grown birds are streaked above in white, black, grey and brown; the breast is light brown, the belly white, the tail short.",
+   "key_sha256": "33eae9020ef48604707bd78fc25746bf557495a6ed9301e7de2392bf5c4327e5",
+   "note": "Grounds: 'Males and females […].' The line keeps all of it, only leaving out the tail's colour.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A white ring circles the eye in a light brown face. Down the middle of the dark brown crown runs a narrow light stripe.",
+   "key_sha256": "81460e681505ae79de4aa149264eea597a84eae2733de3cfe0002a475a9dcf8b",
+   "note": "Grounds: 'face is light […].' The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the crook of the underwing, grown birds have feathers of bright yellow.",
+   "key_sha256": "dfa61b7366c53a13dd6f7dd98cf2eaac0b5651d1eb8153ea79051131f2612a45",
+   "note": "Grounds: 'Adults sport bright […]'. The line says the same; leaving out the lore patch is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book, which also names the bird the Yellow-winged Sparrow, has the “edge of wing conspicuously yellow” in grown birds.",
+   "key_sha256": "8aeb8c073b465831c912fbe2bbbe24680c167434b7c8f221b428c3fc2d8443bb",
+   "note": "Coues 1903, p. 409, lists 'Yellow-winged Sparrow' among the names and gives 'Adult ♂ ♀: Edge of wing conspicuously yellow'. The book says this of the form passerinus, which the line does not set apart, but the book does not say otherwise of the species.",
+   "rests_on": [
+    "yellow",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open fields and prairie grassland. In the heart of its range it depends on large stretches of grassland, and there it keeps away from trees and shrubs.",
+   "key_sha256": "ff143d2fae5421fdc08e71c061c375697b88ff2d5fd64571c0d01c06f2b6cbd7",
+   "note": "'breeding habitat is […]' and 'In the core […]'. The line leaves out the countries, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for prairie that is a patchwork: dead grass in clumps, or other plants, to hide its nest in, and barer ground, where it finds its food.",
+   "key_sha256": "89e697a2e87350a88f20fcb937614a4d07017b6c2096090818bb1d01593df628",
+   "note": "'heterogenous patches of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its range is wetter, it prefers fields burned every 2 to 3 years, which holds back trees and shrubs. It also seeks out land that bison or cattle graze moderately.",
+   "key_sha256": "d0123dc885c4f918181b097dad4bccf0b1e075c568aee28ebbca9bc17b93e8a5",
+   "note": "'in the wetter […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it “abundant in rank herbage of old fields”, yet seen less often than it would be if it did not “hide so persistently”.",
+   "key_sha256": "7cec6c43fbb6e14602e9d99676750ba27ff77560eb2db56511b0e6f353737728",
+   "note": "The quotes match Coues 1903, p. 409: 'Abundant in rank herbage of old fields, but less frequently observed than it would be did it not hide so persistently'. The book says this of the form passerinus.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on barer ground: insects, grasshoppers above all, and also spiders and seeds.",
+   "key_sha256": "d0a9286eefaff60fa158b1d1354661a745cf89b4f3fec1eeeedc0645f122eb1e",
+   "note": "'barer ground where […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young in the nest are fed, above all, prey roughly 15 to 40 mm long. Small beetles, spiders and grasshoppers are chosen by preference.",
+   "key_sha256": "1d07b3c2ce772dbd161cc29416b24861936e32a992717610ae1690657d6002b0",
+   "note": "'Nestlings are fed […]'. The '~' is kept as 'roughly'.",
+   "rests_on": [
+    "wp:Breeding/p5/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "a10b43309dc28f42293c77e2785151dc131e0fed6525f70866f15b32fca532c1",
+   "note": "'Females typically lay […]'. 'typically' is kept as 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–12 days",
+   "key_sha256": "7172bfac0955f8825a29bc842a3076dff72eae4f6538f4162c0ec1a9a62d1ff7",
+   "note": "'Females incubate the […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the nestlings fledge: 6–9 days",
+   "key_sha256": "687edc5335093a9e32b7bd8f698e716eb511bda6945e2ee790ad5ffcbc729ae1",
+   "note": "'nestlings fledge after […]'.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest in a couple of days. It sits on the ground, dome-shaped, with a small opening at the side, and is typically very well hidden among grasses and other plants.",
+   "key_sha256": "fb69dbe6197032cdaac267fe81ffae55c62f4e783b148997281a45e2bc23baa0",
+   "note": "Grounds: 'Females construct nests […]' and 'a small side opening'. 'Other plants' is a plainer word for forbs.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a nest of grasses, “rather large for the size of the bird, and often somewhat domed or arched over”.",
+   "key_sha256": "13acce77f83c248dada23bce2dab44968cfb2af7051e8287e4270bdeba689402",
+   "note": "Coues, Key to North American Birds, 1903, says 'of grasses, rather large for the size of the bird, and often somewhat domed or arched over'. The line keeps the quote and its 'often'. The passage is of the form passerinus, which the line does not need to state.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are smooth, oval and cream-white, with reddish-brown speckles that crowd towards the larger end. The female sits on them.",
+   "key_sha256": "140222ab4cdcde49dcbd1a1d1c4dae9a05339129a76c76130a550ba6440151b8",
+   "note": "Grounds: 'smooth and oval-shaped', 'cream-white color […]' and 'Females incubate the eggs'.",
+   "rests_on": [
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "cow1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds lay their eggs in other birds’ nests, and this sparrow is one of their common hosts. In the populations surveyed, cowbirds had laid in 2% to 65% of nests.",
+   "key_sha256": "f00bbbbb837ba1e50529edc8220101032e1460438882c3f4853f3ef5501c2086",
+   "note": "Grounds: 'a common host […]' and 'In surveyed populations […]'.",
+   "rests_on": [
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p7/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "cow1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At least one young bird fledges from only 30% to 50% of nests.",
+   "key_sha256": "ccfcff2adb2986142c495ab352c6aa7a5c8757dbd7147b052a355e8f250daa1c",
+   "note": "Grounds: 'Only 30–50 […].' The line matches.",
+   "rests_on": [
+    "wp:Breeding/p9/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This species moves around a lot. Besides migrating every year, single birds often move on between one breeding attempt and the next, or between breeding seasons.",
+   "key_sha256": "485b7ed5cb8ddeddc224d4d4b3d3d8ebf561baefc358cf992947e542bf4e1884",
+   "note": "Grounds: 'moves around a […]'. 'Often' renders 'frequently'. The comparison with other grassland birds is only left out.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "back-md",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult males returning: Maryland: over 70%",
+   "key_sha256": "c6a8a9078b9923806eb0133177da0fd65bebc11af0c177beb2036ecedac1505a",
+   "note": "Grounds: 'over 70% in Maryland' of adult males […]. The hedge 'over' is kept.",
+   "rests_on": [
+    "wp:Dispersal/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "back-ca",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult males returning: California: 20%",
+   "key_sha256": "50cb04d55c4b0dcbc80e538db936842bec254b71e808e839d663647ef5c01d9a",
+   "note": "Grounds: '20% returned in California' of adult males.",
+   "rests_on": [
+    "wp:Dispersal/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "back-mt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult males returning: Montana: 8.9%",
+   "key_sha256": "9b9ca1e734d017b96066dee322d1b8631ed069b59457155f9bb13ece355ec275",
+   "note": "Grounds: '8.9% returned in Montana' of adult males.",
+   "rests_on": [
+    "wp:Dispersal/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "back-ne",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult males returning: Nebraska: 0%",
+   "key_sha256": "105450d776ae3365c07777646611bc59cfafa3b1b37c5b662b7fb1de86b9b060",
+   "note": "Grounds: '0% of adult […]'.",
+   "rests_on": [
+    "wp:Dispersal/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring a male picks a territory and defends it; after that a female joins him.",
+   "key_sha256": "b1e71ffa5de105e442beccd119ef019559f0397d9c7487783166548ecff1a287",
+   "note": "The line matches \"In the spring […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The other song, more musical than the main one, is a run of short notes lasting 5 to 15 seconds. It is usually sung from a fixed perch or in flight.",
+   "key_sha256": "920ee53ff0fc1d4d33c9b60f3eb264dc382a38564dc7fd20dd9d7d8486b4c7cf",
+   "note": "\"The song consists […]\" may describe the primary song, not \"the alternate song\". The line gives that length to the other song, which the grounds do not clearly carry. The rest, \"more musical\" and \"usually delivered from […]\", is faithful.",
+   "rests_on": [
+    "wp:Alternate_song/p1/s2",
+    "wp:Alternate_song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The main part of the United States, Canada and the Caribbean are each filled whole, though the book says “Eastern”, “southern” and “some of”. Central America is drawn with Mexico. The book writes of one form of the bird, passerinus.",
+   "key_sha256": "9390ca681e482a998d2bca8ebb4999dbbe0897df00ece7a20f1dc641faddcecd",
+   "note": "The legend's \"United States (main part), Canada\" and \"Caribbean, Central America\" against the book's \"Eastern\", \"southern\" and \"some of\" bear out the first sentence, and passerinus is the form named. But the grounds list only \"Central America\" on the map, not Mexico, so \"Central America is drawn with Mexico\" is not shown by them.",
+   "rests_on": [
+    "habitat4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Central America and the Caribbean, in Mexico, in the United States and in the south of Canada. A small population lives in the Andes, in Ecuador and Colombia.",
+   "key_sha256": "4b625984686829746b7b05ce2d98da337639f3c258fdfc0acf595ebf416e1162",
+   "note": "\"across southern Canada […]\" carries the breeding part. \"a small endangered […]\" carries the rest; leaving out \"endangered\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds breeding over most of the eastern United States and in southern Canada fly up to several thousand kilometres each year, to winter in the Caribbean and by the Gulf of Mexico. Those of the Caribbean and Central America do not migrate, as far as is known.",
+   "key_sha256": "ad9ecc195cafd9c46eae0608778acb7baf295832d748a6f24ff27611812d000f",
+   "note": "\"migrate latitudinally up […]\" carries the first sentence. \"including those living […]\" carries the second, with its hedge kept.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "mig1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far individuals migrated, on average (roughly): 2,500 km",
+   "key_sha256": "2790d2f9952060de57f9f5cf45cbfaf89e062e24ffd72fcb1d1cecaf75ed20d2",
+   "note": "The figure matches \"Individuals migrated an […]\", with the average and the approximation both kept.",
+   "rests_on": [
+    "wp:Migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "mig2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Travelled in one day of migration: about 82 km",
+   "key_sha256": "b6d35ac3eb205a1379a19536dfc86f509eae57ae235a6880de501251b1d06366",
+   "note": "The figure matches \"travel at about […]\", with the hedge \"about\" kept.",
+   "rests_on": [
+    "wp:Migration/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate for 2016 put the world’s grasshopper sparrows at around 31 million. Their numbers are falling steeply all over the range, even in the heart of the breeding range.",
+   "key_sha256": "c893e36604ac0d96c673b5bdba875bbf73b0faf1124691a8dc5621fce78ddb33",
+   "note": "\"in 2016 was […]\" carries the estimate. \"in steep decline […]\" carries the decline.",
+   "rests_on": [
+    "wp:Current_status/p1/s1",
+    "wp:lead/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The leading cause is tied to lost habitat and to how land is managed: above all, grassland turned into intensive farmland, and shrubs and trees moving in.",
+   "key_sha256": "f4909e34e87a0509bb1afac6c22417f35a1a2b16f58810d5f4b833fd2ee4c9a4",
+   "note": "The line follows \"linked to habitat […]\".",
+   "rests_on": [
+    "wp:Current_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated fall in numbers, 1970 to 2014: 68%",
+   "key_sha256": "b67110ef4b4344e7711789ff83f329ea4ac9b61659c5c7174293975c083411f4",
+   "note": "The figure matches \"estimated that the […]\", and the hedge \"estimated\" is kept.",
+   "rests_on": [
+    "wp:Current_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "fl1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, the Florida grasshopper sparrow, is highly endangered. In 2017 it was down to 15 breeding pairs, its lowest count ever; for 2022 a population of 120 was reported.",
+   "key_sha256": "d22998ffa9784b36c61bcaea25ac1db5c768818d51a552c53a56322bde4e6126",
+   "note": "The grounds give \"highly endangered\", \"all time population […]\"; the line keeps all three faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s10",
+    "wp:Current_status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sparrows reared in captivity showed that this bird comes ready to learn two different songs, but must hear songs typical of its species to sing one that sounds normal.",
+   "key_sha256": "75f16294dc5bb81aa22c2b1bf55238a92906f10a8a8e8b112f0c271639fcf136",
+   "note": "The line restates \"Captive-rearing experiments revealed … predisposed to learn […]\" without adding anything.",
+   "rests_on": [
+    "wp:Song_learning/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even ants have been seen eating this sparrow’s eggs and nestlings. So have opossums, hogs, armadillos, skunks, rats and snakes.",
+   "key_sha256": "9b7e27553a675c12d7374e19b2769d0b7d699eb22612450896eec2710b50aca5",
+   "note": "Snakes, rats, skunks, armadillos, hogs, opossums \"and even […]\"; the list and the \"even\" match the grounds.",
+   "rests_on": [
+    "wp:Breeding/p9/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the central United States these birds are quick to find newly opened habitat, and playing the song of their own species can draw them to a site.",
+   "key_sha256": "5f9ede2eaaf42eafb6b184cd9be19ffeb6425345fd45d42a585d83b31b771518",
+   "note": "The line keeps \"In the central […]\", including the hedge \"can\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Ray, an English parson and naturalist, described the bird in 1713 from a specimen taken in Jamaica. Hans Sloane described it again in 1725, with a picture. Both called it the “Savanna bird”.",
+   "key_sha256": "e5f67ff2c07f88027c35f163cb02e0cc057e596fc0ee4b7a2df4368284b66849",
+   "note": "Ray 1713 from a Jamaica specimen, Sloane 1725 \"described again and illustrated\", and \"Both authors used […]'\" all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1789 Johann Friedrich Gmelin put it among the finches, as Fringilla savannarum. Today its genus is Ammodramus, shared with two more American sparrows.",
+   "key_sha256": "df9b457a135d6ec2b36e366243f7ab7d4ab77d914609c354a8920813d1d515b1",
+   "note": "Gmelin in 1789 \"placed it with […] … Fringilla savannarum\", and it is \"now placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains savannarum as Latin for “of savannas”. One of the English names it gives is Quail Sparrow; it finds in the bird “a curious resemblance to a miniature Quail”.",
+   "key_sha256": "b6332a4e1072d2877b80282f8b5609123696ad52b8271ef84b93034db75cdadb",
+   "note": "Coues 1903 gives \"Lat. savannarum, of savannas\", lists \"Quail Sparrow\", and says \"a curious resemblance to a miniature Quail\". The book speaks of the form passerinus, which the line calls simply the bird; that is a minor narrowing.",
+   "rests_on": [
+    "H:s",
+    "quail"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s wingspan and the 1903 book’s “extent” do not agree: the book’s figure is the larger.",
+   "key_sha256": "05b226f462e22c64c589da662953032ffc50b6480b0b2d79eb2ababbfb31943f",
+   "note": "Wikipedia gives \"about 17.5 cm\" across the wings; the book's \"extent 8.00–8.50\" is shown as 20.3–21.6 cm, which is larger. The book's unit (inches) is implied by the page's conversion, not printed in the ground.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "ee5dec836b1058bacebdf6d4f73d8becef82cffae94058cff8bb758db00bb9d4",
+   "note": "The picture under \"insects\" was read as a scarab beetle and judged a stand-in, so \"A beetle stands for 'insects'\" holds. The words insects, grasshoppers and seeds are all in the Wikipedia sentence.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The share of adult males that came back to breed in a later year. It is far higher in the east of the breeding range.",
+   "key_sha256": "1a8b48ad0ddd65b68a13bf88f4a350d132242d0894eb15b6049051019ac728c7",
+   "note": "The grounds say \"adult males returning […]/years\" and \"Site fidelity is […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Dispersal/p2/s4",
+    "wp:Dispersal/p2/s5",
+    "wp:Dispersal/p2/s5",
+    "wp:Dispersal/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “W. to the Plains”, and the map does not draw it: a direction and a limit (“W. to”), and plains are no area of the map’s set.",
+   "key_sha256": "3d4c0b9eefaf9443ef7f0b9e0471db0c9f0d2583baef7be1cbc5dc69e8892d46",
+   "note": "\"W. to the Plains\" is a direction and limit (\"W. to\"), and \"the Plains\" is not an area of the map's set, so leaving it undrawn matches the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “resident in the Southern States”, and the map does not draw it: a group of states that the map’s set does not have under that name; the United States is already filled, as “Breeds”.",
+   "key_sha256": "19d4a33d32ab1789bc10a83d9b6aacc00059961f0488c80f9ed1cfe7f4607eba",
+   "note": "\"resident in the Southern States\" names no area of the set, and the map line shows \"Breeds: United States (main part)\", which the book's \"breeds throughout its range\" carries.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. Mexico, Central America and the Caribbean are winter lands there; the first line below has the bird breed in them too. The Andes, named in that line, are not drawn.",
+   "key_sha256": "3386267dd6cbc74050941909669a86d42b7b706cffe6315526ae1f546cfbed9a",
+   "note": "The ground gives the book as 1903. The book says \"extends in winter to some of the West India Islands, Mexico, and even Central America\", and the map lists Caribbean and Central America (which holds Mexico) under Winters. The page line says \"It breeds in Central America and the Caribbean, in Mexico\" and names the Andes, which the map leaves undrawn.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and southern Canada”. The legend’s word rests on: “breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e013517f58429bf346390bbcb94d5312c9c146e777ee14a39c636fcdbef3f4a9",
+   "note": "\"Eastern U. S.\" names the United States, and \"breeds throughout its range\" carries Breeds. The book means only the east, which the rule allows.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and southern Canada”. The legend’s word rests on: “breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b834ef0ad9d334c2f74dc3566bbaa7f306d123aa56ad3c19d88251063d16be8",
+   "note": "\"southern Canada\" names Canada, and \"breeds throughout its range\" carries Breeds. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “extends in winter to some of the West India Islands, Mexico, and even Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "471e90bd32ae940ef10caaf006e65c910eec25d4218f6ec8b4601e32240db764",
+   "note": "\"extends in winter to some of the West India Islands\": the West India Islands are an older name for the Caribbean, and the bird winters there. \"some of\" means only part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “extends in winter to some of the West India Islands, Mexico, and even Central America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28446199c0c001a69f1d03621069ec53feff71dfc22a325542de461d31e05330",
+   "note": "\"extends in winter to ... Mexico, and even Central America\" names both Mexico and Central America as winter lands, and the area as given holds Mexico.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e428951a6da6ea4cf5ac0ffec2555221d46df469239c7ed81ff6197a87d62c9a",
+   "note": "\"classified as Least […]\" matches the line's status and gives no newer year. The USFWS listing is not a Red List status.",
+   "rests_on": [
+    "wp:Current_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ae3da7103b4a992263724f7a6291985364485c7d0b269235bb4c3e0ca3b77a76",
+   "note": "\"classified as endangered […]\" is a status on a national list, given for the subspecies floridanus only, so it is not a Red List status of the bird.",
+   "rests_on": [
+    "wp:Current_status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d2b61499e02cdac0388ecb69633bf6fe0443bf2e5e9b95cea739d6f0473ac664",
+   "note": "\"The Florida grasshopper sparrow ... is highly endangered\" speaks of a subspecies only and names no Red List status.",
+   "rests_on": [
+    "wp:lead/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c4c733f676135832d1525e1da9ea46e0e3de993d31a5d2acada02d18476adf98",
+   "note": "The sentence says only that there is \"a […]\". That speaks of one population, not of a Red List status of the species, and it gives no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main song, as Wikipedia writes it",
+   "key_sha256": "175a034b25459d78753c560c06f71ce63d59263f10ee90685bc3e9a13d940251",
+   "note": "The sentence names the \"primary\" song and writes it as 'tup zeeee' or […]'. \"The main song\" is a plain rendering of \"primary\".",
+   "rests_on": [
+    "wp:Primary_song/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song like a grasshopper’s",
+   "key_sha256": "d2d68c63f9ebe8768dca2f56fb5b6159711c078e56d750256386c74ff6a50b87",
+   "note": "The grounds say the song \"is reminiscent of […]\", cite \"its similarity to […]\", and the 1903 book has \"like the stridulation of a grasshopper\".",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Primary_song/p1/s1",
+    "wp:Primary_song/p1/s1",
+    "wp:lead/p1/s6",
+    "wp:Primary_song/p1/s1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s “extent”:",
+   "key_sha256": "40e1980cc802cdeb45e65bc87b3c42c651f35f040669743a785b9a9ceb345951",
+   "note": "The grounds give \"extent 8.00–8.50\" from Coues, Key to North American Birds, 1903. The label names the right kind of source and year.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6627e382d41411a0096b41ba24f43310ee5866c01203546f417ab4c1c3363261",
+   "note": "The sentence says the birds \"measure 10–14 cm … in length\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "cf3884cb6c679b2123df9bc441bd009c8be0d417bd038943cc1aa13414c6a503",
+   "note": "The sentence says they \"span about 17.5 cm … across the wings\". That is the wingspan, which matches \"wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Extent” in a 1903 book",
+   "key_sha256": "41eaf24590fac4d40fc6c94b6e9423f2495d6edcd3a9a613d51ed6fc65f9c140",
+   "note": "The grounds give \"extent 8.00–8.50\" from the 1903 Coues book, and the label quotes the book's own word.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7334d1b6aa06c4668be6c4626fa4470ff79149fc4ee216b5f2b006975c99dc87",
+   "note": "Everything under the title is measurements and plumage from the article and the 1903 book (length, wingspan, extent, weight, feather colours). None of it goes beyond \"size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "yellow",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "c533166621d4542a76c7ef6ef062f8afce48b19a1ad4cf120eddb8a1d9396deb",
+   "note": "The quotation \"eggs 4–5, sometimes only 3\" is from Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c87e23066e79a5b402d2248181997a2e1f419042b928bbe0ecb3a2b5ef4096cf",
+   "note": "The title covers movement, territory defence ('males select and […]') and song ('The alternate song… delivered from fixed […]'), which are behaviour and voice. It claims nothing beyond them. The page line pinning the '5–15 second series' to the alternate song is not judged here.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Dispersal/p2/s4",
+    "wp:Dispersal/p2/s5",
+    "wp:Dispersal/p2/s5",
+    "wp:Dispersal/p2/s5",
+    "wp:Breeding/p1/s2",
+    "wp:Alternate_song/p1/s2",
+    "wp:Alternate_song/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In roughly 30 days.",
+   "key_sha256": "799a430a6a19072bccc8624f7f9bdb7e5cd3a629c68772272c2bc3cefe651e00",
+   "note": "'Individuals migrated an […].' 'Roughly 30 days' keeps the hedge of '~30 days'.",
+   "rests_on": [
+    "wp:Migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The other song is called the alternate, warble or sustained song. Males sing it in the breeding season, to form a bond with a mate and to keep it. It sounds more musical than the main song, and is usually sung from a fixed perch or in flight.",
+   "key_sha256": "b5284b8dde3f4cc8f5f10a7b6f68df0ed7c6b18ff844782bfae80eac6bc816cb",
+   "note": "Each part matches the grounds. Males sing \"alternate\", warble […]\". The song is \"more […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Alternate_song/p1/s1",
+    "wp:Alternate_song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States, Canada and the Caribbean are each filled whole, though the book says “Eastern”, “southern” and “some of”. The book writes of one form of the bird, passerinus.",
+   "key_sha256": "8dc3490c3f1f7cbc0e771a89791478a2249fe339b442383aa443dfb1a2ab28dc",
+   "note": "The note matches the legend: Breeds shows United States (main part) and Canada, and Winters shows Caribbean and Central America, each filled whole. The book's words do say \"Eastern U. S. and southern Canada\" and \"some of the West India Islands\", and the grounds mark the text \"of the form passerinus\".",
+   "rests_on": [
+    "habitat4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "23a7f2d6b9d7a197c5cae107afc06497fc8952a00617c6199cf56275ac10c1ae",
+   "note": "The title fits what stands under it. That covers movements and dispersal, site fidelity, males defending territories before a female joins, and the alternate song. It claims nothing beyond behaviour and voice.",
+   "rests_on": [
+    "wp:lead/p1/s8",
+    "wp:Dispersal/p2/s4",
+    "wp:Dispersal/p2/s5",
+    "wp:Dispersal/p2/s5",
+    "wp:Dispersal/p2/s5",
+    "wp:Breeding/p1/s2",
+    "wp:Alternate_song/p1/s1",
+    "wp:Alternate_song/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ammodramus savannarum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "559f147ff2d3cafb3bae75e946d4e184f85287dc045e0e4823f66c9374291967",
+   "note": "The sentence names \"insects (especially grasshoppers […]\", so all three words on the page are Wikipedia's. The beetle picture is judged a stand-in for \"insects\", and the line rightly says only that it \"stands for\" them; leaving out spiders is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5"
+   ]
+  }
+ ]
+}

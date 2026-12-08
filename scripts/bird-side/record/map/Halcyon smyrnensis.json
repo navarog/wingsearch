@@ -1,0 +1,63 @@
+{
+ "bird": "Halcyon smyrnensis",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Throughout India, Burma, and Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Throughout India, Burma, and Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Throughout India, Burma, and Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Persia",
+   "fact": "map2"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "China",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "except in the Himalayas",
+   "why": "a range of mountains, where the book has the bird only up to a moderate height in the west; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Malay Peninsula, Cochin China",
+   "why": "no area of the map’s set has either name",
+   "fact": "nd2"
+  },
+  {
+   "words": "to Southern China",
+   "why": "a limit (“to”): the book says how far the range runs that way",
+   "fact": "nd3"
+  },
+  {
+   "words": "Baluchistan",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "to Asia Minor and Cyprus",
+   "why": "a limit (“to”): the book says how far west the range runs",
+   "fact": "nd5"
+  }
+ ]
+}

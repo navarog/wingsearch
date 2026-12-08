@@ -1,0 +1,48 @@
+{
+ "bird": "Piranga olivacea",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S.",
+   "fact": "map1",
+   "why": "“breeds nearly through U. S. range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "winters in W. Indies, E. Mexico, Cent. Am.",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "winters in W. Indies, E. Mexico, Cent. Am.",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "winters in W. Indies, E. Mexico, Cent. Am.",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "adjoining British Provinces",
+   "why": "provinces told only by where they lie (“adjoining”): the book names none of them, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. to Kansas, Indian Ter., and Texas; not common N. of Massachusetts",
+   "why": "a limit and a direction (“W. to”, “N. of”): the book says how far west the bird goes and north of where it is not common, not that it fills those lands; the four lands it names lie inside the United States, which is filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "northern S. Am.",
+   "why": "a part of a continent, told by a direction (“northern”); no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

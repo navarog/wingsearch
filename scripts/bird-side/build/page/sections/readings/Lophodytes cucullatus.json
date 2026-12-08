@@ -1,0 +1,926 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both the male and the female have a crest, and can lift it up or let it down.",
+   "key_sha256": "97d3cd11075a10fff80ef840e5df7fec804bb3519cf585a7ac3477dc21fe0222",
+   "note": "The grounds say \"both sexes have […]\"; the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in breeding plumage has a large white patch on each side of his crest. The patches catch the eye most when he lifts the crest while courting.",
+   "key_sha256": "7a00c7ef58080dafe15a15c0d25408610b675a441c5ef0fdd034280cbbac53b4",
+   "note": "The grounds give \"large white patches […]\" for the mature male in breeding plumage, and say they are \"particularly […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book speaks of the head’s usually bushy look. On one crippled bird, it says, the crest was laid flat, and the head looked small and black.",
+   "key_sha256": "986ae3f6129ea5b21255c4ef72c9579ee8bea399e349d15f7de345404f97b3d6",
+   "note": "The 1899 Saunders manual says \"a crippled Hooded Merganser ... with the crest laid flat and the head looking small and black, very unlike its usually bushy aspect\". The kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is greyish-brown in body, with a narrow patch of white across her lower breast and her belly. Her crest is a light reddish-brown and reaches out from the back of her head.",
+   "key_sha256": "b18f59add664f483aa54ff55172aad45e89a9b2101cfe6e5fbc081b42c0aafa9",
+   "note": "The grounds say \"greyish-brown body […]\" and \"light reddish-brown […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in breeding plumage is mainly black, marked with white, on his head, neck, breast and upper side. Low on his flanks the colour is chestnut, a rich reddish-brown.",
+   "key_sha256": "7ae87c978bb1bb6f7197695899fd2743ab2d05e100742bcf690953addda6e65e",
+   "note": "The grounds say \"dorsal areas and […]\" and \"lower flanks are […]\". The hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season he looks much like her, though she has brown eyes and he has yellow ones.",
+   "key_sha256": "29d96eb9542c7b8389dfe626c34bf85538fcf9908f9e62e2f789a7fba59040d4",
+   "note": "The grounds say \"During the nonbreeding […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes small waters best, ponds and small estuaries for example, with plenty of water plants that stand up above the surface. Bigger wetlands, dammed waters, flooded woods and rivers are home to it as well.",
+   "key_sha256": "b44dad99ec3a9e2f639138961e0762c16948af8245a4e30d166abec928cb31e9",
+   "note": "The grounds say \"For preference ... small bodies of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fresh water is what it prefers, yet it turns up on brackish water too.",
+   "key_sha256": "2def34c9d46d3c1027e20bdfc63c930071772ca553d065db84678998acc18b8a",
+   "note": "The grounds say \"They prefer fresh […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book places it on fresh-water ponds in summer and, in winter, in deep creeks on the sea-coast.",
+   "key_sha256": "e80ae5aad95171d9bdba72b5bd4ec5740751382c4894b161d737d5c8121cd326",
+   "note": "The 1899 Saunders manual says \"the localities it affects are fresh-water ponds in summer, and deep creeks on the sea-coast in winter\". The kind of source and the year match.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hunter that dives. Under water it finds its prey largely by sight.",
+   "key_sha256": "7de4215f433c989224a43f59b409b9499d3853274f94c0541cbb520629892f96",
+   "note": "The grounds say \"a diving predator […]\". The hedge \"largely\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "fish",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish, usually the main food: 44–81%",
+   "key_sha256": "d99ee479a95bc32f891ee3654a17ed55cc1b8721bc2dfd529ccf7b970d633cb4",
+   "note": "The sentence reads \"usually being dominated […]%)\". The line keeps the \"usually\" and the figure.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "insects",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Water insects: 13–20%",
+   "key_sha256": "3f7c9ad237e77d453009194789044073478ea00439341fa9378101e93b3d8985",
+   "note": "The sentence reads \"aquatic insects (13 […])\". Figure and unit match.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "crabs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crabs, crayfish and the like: 22–50%",
+   "key_sha256": "00cd419e97e70579cc233eea86414c2900580ed11d91b729d40309cd8d9f135a",
+   "note": "The sentence reads \"other aquatic invertebrates […]%)\". \"And the like\" stands fairly for \"other aquatic invertebrates […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says just that this species feeds on fish.",
+   "key_sha256": "0abaf55ff9c12bb7f58575ff07e41129e8df82473b60fe7e14433ed92c15e41c",
+   "note": "The 1899 book (Saunders, Illustrated Manual of British Birds) says only \"This species feeds on fish\" about food. \"Says just that\" describes what the book says, not a claim that the bird eats nothing else.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 7–15 eggs",
+   "key_sha256": "09dfdf58e18da9fcc98af3ac120a5ed325c5409d48b8d21fe760bb4674110d7a",
+   "note": "The sentence reads \"a clutch of […]\". It matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height of nest holes they prefer: 1.2–4.6 m",
+   "key_sha256": "0ebd9000099e1dd66e3e2f5ec5d248d4ab747d3a93aaed5c5029d017b5fc7c8e",
+   "note": "The sentence reads \"They prefer cavities […]\". It matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatchlings stay in the nest at most: usually 24 hours",
+   "key_sha256": "820149890ae526acfb86295930b0168dafd7336647f9eb542a5cc33d0d2b2b0f",
+   "note": "The sentence reads \"usually leave the […]\". The line keeps the \"usually\", and \"at most\" renders \"within\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For her nest the female goes looking for a hole in a dead tree, or for a nest box of the kind people put up for wood ducks.",
+   "key_sha256": "82ed03a7886ab30cad366d53ff29a9178340827ea8d474dc66a0d46b302ef84d",
+   "note": "The sentence reads \"Females will actively […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: as far as was known then, it always nests in hollow trees and lines the nest with down, which one observer called dark, not white as it usually is in birds that nest in holes.",
+   "key_sha256": "8dcfd08538689e11b8e21cabbc516cf200f9f4df5bdcc92f1b4e68f6aa9bd438",
+   "note": "The 1899 book reads \"As far as our present knowledge goes … invariably makes its nest in the hollows of trees … down, which, according to Mr. G. A. Boardman, is dark-coloured, and not white, as the down of birds which nest in holes usually is\". The line keeps the hedges and the attribution to one observer.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She starts to sit only when the last egg is laid. So all the young hatch together and are the same size, which makes caring for them easier.",
+   "key_sha256": "abe83e3d2d4872ca528df432243fa58daf4f213af2c41790e764dc80036eb09c",
+   "note": "The grounds read \"only begins incubation […]\" and \"of the same […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs pure ivory-white, and oval or almost round as a ball in shape.",
+   "key_sha256": "f82c4b0cba402b919ab192337cd666a13bbf2f219f8a23f7744c69db008a5eb2",
+   "note": "The book says \"of a pure ivory-white, and of an oval or almost globular form\". \"Almost round as a ball\" is a plain word for \"almost globular\", and the 1899 book is named rightly.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "egglen",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s length: 4.3–6.2 cm",
+   "key_sha256": "88acfa98ac0f19ac7e2ef643d60a2a49af9a7234f2b4e3ae072c7e233a87dda3",
+   "note": "\"The eggs measure […] ... in length\": the number, unit and span match the sentence.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "eggwid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg’s width: 3.9–5.4 cm",
+   "key_sha256": "53006c8b8e6407cbd1a6a70325be9fc1376f1c775bc35637208aefe63d61afa8",
+   "note": "\"3.9–5.4 cm […]\": the number, unit and span match the sentence.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female pair up, one with one, and stay together until she has chosen a nest hole and laid all her eggs. Then he leaves; she alone sits on the eggs and cares for the young.",
+   "key_sha256": "5b9a85f6c89a6085a4e1fcc68526c32137177b53fd88b18a05396d3a248becae",
+   "note": "\"form monogamous pairs ... remain together until […]\" and \"the male leaves […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the time they are out of the nest the young can dive and find food. Still they stay with their mother, for warmth and to be safe.",
+   "key_sha256": "f59a829d7a3e1419a839584c4ffadebff5fa2e1cf198365aa496555ebc3583c4",
+   "note": "\"Once they leave […]\" says what the line says.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of a man who had got hold of some: they seemed to him to fly faster than their near relatives, with a more darting motion, and to dive as easily.",
+   "key_sha256": "b41a5218626fb33ec819121978b9f87a9f51fbb8829b17491ec545f77da0596f",
+   "note": "\"From what he saw of those he procured, they appeared to fly faster and with a more darting motion than their congeners, though diving with equal facility\" carries the line, and the 1899 book is named rightly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico, Cuba and Bermuda are each filled whole as winter lands, and North and South Carolina for “the Carolinas”. How far north the book finds the bird, up to the St. Lawrence and Alaska, is not drawn.",
+   "key_sha256": "e43841ccf061a703663bc44336c19f10d20cceac7defc16cefabd9540e84f44c",
+   "note": "The legend fills Mexico, Cuba and Bermuda under Winters and North and South Carolina under Breeds for \"the Carolinas\". The map lists \"up to the St. Lawrence on the east and Alaska on the west\" as named in the book, not drawn. The book's \"reaches Mexico\" likely means only part of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in two main ranges. One is in the east of the United States, from the border with southern Canada, along the coast of the Atlantic, as far as the Gulf coast around the delta of the Mississippi. The other is smaller: from Washington state and the south of British Columbia to the north of Idaho.",
+   "key_sha256": "3455646722574b1ed9a4924ced102f3feca13f20e71c75e46a5f3eef278243d9",
+   "note": "\"two major year […]\" and \"A smaller year […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To some extent it also breeds in regions between Missouri and the south of Canada, and between Nova Scotia and Saskatchewan with eastern North Dakota. Those birds migrate when they must, to get away from winter.",
+   "key_sha256": "6e00c44559544ae39f5d0e8c9693d96dde482c7ec19784132213d7ddf9fcf00b",
+   "note": "\"breed to some […]\": the hedge is kept, and the places and the reason match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate far. It winters in those regions of the United States where it is warm enough for ponds, lakes and rivers to stay free of ice.",
+   "key_sha256": "a5b67044cdc133ae32091d615d7281a4877e89881e281f1b68ddc85f01f107f9",
+   "note": "\"short-distance migrants […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the whole world its numbers are now going up fast. An estimate as of 2021: 1.1 million adult birds across its range.",
+   "key_sha256": "1826f2f4e6229ca4d6bcc576cdb5acacf2fc16e977bca6e33b765eafcac84b38",
+   "note": "The source says the global population is 'currently rapidly increasing' with 'an estimated 1.1 […]' as of 2021. The line keeps the estimate hedge, and 'adult' is a fair plain word for 'mature'.",
+   "rests_on": [
+    "wp:Management_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between 1966 and 2015 its numbers grew by more than 1.5% a year, all over the range it breeds in.",
+   "key_sha256": "5ce497e8b6836a30e5a70def91e9348ae66706f906b5b71f1426c91ba34f9584",
+   "note": "The source gives 'From 1966 to 2015 … a >1.5% yearly […]'. The line matches the span, the figure and the scope.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falls in its numbers in the past have been linked with the cutting down of forests on a large scale. It nests in holes and so needs full-grown trees that have them; it will also use nest boxes people put up.",
+   "key_sha256": "4a4e3dbf806d0146983aa2f3702785cd61342ebbf78dfeb5c3bcc9aa550d6096",
+   "note": "The line rests on 'Population declines historically […]' and 'require mature trees […]'. It adds nothing to them.",
+   "rests_on": [
+    "wp:Management_and_conservation/p1/s1",
+    "wp:Management_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It relies heavily on prey from the water, so many kinds of pollution can harm it. Some are poisons that build up in its prey and poison hunters far up the food chain; others simply leave it less prey.",
+   "key_sha256": "0524063ccb55d1815aa6f2ce1e8be16aee11517f9653fb50f3510f8869eb0368",
+   "note": "The line follows 'high reliance on […]' faithfully.",
+   "rests_on": [
+    "wp:Management_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only one kind of merganser is smaller than this one: the smew, a bird of Europe and Asia.",
+   "key_sha256": "f1b8bb0f3fa734d3448a4f8dda36a2236ef939bdd3c71d569f42861d3496c832",
+   "note": "The source says 'second-smallest species […]'. The 'only' is the source's own.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other merganser has a natural home limited to North America.",
+   "key_sha256": "0a0f30988b45c5e986a5ac2673a1c1be3684700893f076ea2118062604c74399",
+   "note": "The source says 'the only merganser […]'. The line restates this.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While she sits on her eggs, the female may lose between 8% and 16% of what she weighs.",
+   "key_sha256": "dead5a77c991b9d2463b0159a2879c726d414d7fa557f607d6875f157534fcbd",
+   "note": "The source says 'During incubation, the […]'. The line keeps the 'may' and the span.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is common in captivity, and most recorded in the wild there are counted as escaped birds or birds gone wild. A small number have been judged truly wild wanderers.",
+   "key_sha256": "71e8d63dee0fd6f30384fc72b37110557b4b6672b639c2df7e0d3ac4e7b92515",
+   "note": "The line keeps the source's qualifiers: 'common species in […]', and 'a small number … regarded as genuinely […]'.",
+   "rests_on": [
+    "wp:Feral_to_Europe/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In October 2000 one was sighted on North Uist: for now, that bird is Britain’s first accepted record. An 1899 book already speaks of reports from British waters, and says very few could be relied on.",
+   "key_sha256": "625aaa1f7829fd90354e70f3d3ea290e6885d8e786f01e03a9baee924e9e71f7",
+   "note": "Wikipedia says 'Britain's current first […]'. The book is Saunders, An Illustrated Manual of British Birds, 1899, which notes 'unauthenticated statements … in British waters' and that reliable records are 'very few in number'. The line names that book and year correctly.",
+   "rests_on": [
+    "wp:Feral_to_Europe/p1/s2",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lophodytes joins two Ancient Greek words: lophos, “crest”, and dutēs, “diver”. Cucullatus is Latin for “hooded”.",
+   "key_sha256": "1762965734ea90c76637915ed081777188aa7f8cc4927f5230e8c334a2812589",
+   "note": "The line matches 'combines the Ancient […]\"' and 'cucullatus is Latin […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described the bird in 1758 and named it Mergus cucullatus. An 1899 book still heads its account with that name.",
+   "key_sha256": "7e7f5611ce3a0317320f5aef37d37aff6073b32f117a2bbe4ab9f03e40c3af89",
+   "note": "The Wikipedia sentence gives 1758, the Swedish naturalist […] and \"Mergus cucullatus\". Saunders' 1899 Manual heads its account \"THE HOODED MERGANSER. Mergus cucullátus, Linnæus.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus Lophodytes dates from 1853, when Ludwig Reichenbach, a German naturalist, introduced it. Today this bird is the only living species in it.",
+   "key_sha256": "2db1412efc596d5c5f188ada88bf17bfcf3a68d90c4dfa3cb452676603b1511d",
+   "note": "The grounds say the genus Lophodytes \"was introduced in […]\" and that this bird is \"the only […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Hooded merganser”, the revision of 23 November 2026: a list under the heading “Description” has a line for the weight; no sentence gives one (one sentence tells only what share of her weight a sitting female may lose), and this page cites sentences alone, so the figure is not shown. Wikidata, item Q241349, as it stood on 14 November 2026: no mass. Saunders, 1899, pp. 477–478: none.",
+   "key_sha256": "216b502be563aa0a25b71fef64ac6d2b65a39aa7370773bc5f309dbf937cf543",
+   "note": "The weight (453–879 g) stands only in the list under \"Description\". The only sentence on weight is \"the female may […]\"; Wikidata has no P2067 and the book passages give no weight."
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: its wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Hooded merganser”, the revision of 23 November 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q241349, as it stood on 14 November 2026: one wingspan, whose own source is a printed handbook that this site does not copy; it is not shown. Saunders, 1899, pp. 477–478: the length of the wing, shown under Size and look; no wingspan.",
+   "key_sha256": "e9353a5560df72dc7f118d27d2a84a52b378d1d1d547a1d6715f88a808c3fad0",
+   "note": "The wingspan (60–66 cm) stands only in the list under \"Description\". Wikidata's P2050 wingspan of 63 cites the Handbook of the Birds of the World; Saunders gives only \"wing 7·75 in.\" The claim that it is shown under Size and look cannot be checked from these grounds."
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most studies say that what it eats changes with the circumstances. The three spans are shares of its diet.",
+   "key_sha256": "1d47c3d8f41dfafb2bccd862ef07881d39efd68df82abb5825f4d631533b2e90",
+   "note": "\"Most studies report […]\" carries the first sentence. The three figures are given as parts of the diet (\"13–20% of […]\"; fish 44–81%; crabs and crayfish […]%).",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “up to the St. Lawrence on the east and Alaska on the west”, and the map does not draw it: a limit (“up to”): the book says how far north the bird is found; the St. Lawrence is a river, and Alaska is named only as the end in the west.",
+   "key_sha256": "595310080720c6e3bb91e267d092355f16ee33750f855479aab25711d0b569e8",
+   "note": "\"northward it is found up to the St. Lawrence on the east and Alaska on the west\" is a northern limit. The St. Lawrence is a river, and Alaska is named as the western end of that limit.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “this North American species”, and the map does not draw it: the book calls the species North American in passing, in a sentence about British records; it does not say there in which lands of the continent the bird is found.",
+   "key_sha256": "ecfe3ab224db3a3be70b41047d7036b9941959f6cb2982272213645e7e9e44bb",
+   "note": "\"this North American species\" stands in a sentence about British records and names no land of the continent where the bird is found.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in British waters”, and the map does not draw it: the book says in the same sentence that the records it can rely on there are very few: at most a straggler.",
+   "key_sha256": "c9bcfddc40f4bca46799906db721a3ec6bd8edfcaf0b2a13b74c9a358dc0ff66",
+   "note": "The book says \"the records upon which reliance can be placed are very few in number\". \"At most a straggler\" is the page's reading of those words, offered as the reason the area is not drawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “on the Continent, nor, so far as I can discover, in Greenland”, and the map does not draw it: the book finds no proven record on the mainland of Europe or in Greenland: for the book the bird is missing there.",
+   "key_sha256": "600f1f322c385053da7354d0bef434daba77e4edc20fc70b40cc8b7f680a9071",
+   "note": "The book says \"no authenticated instance… on the Continent, nor, so far as I can discover, in Greenland\". It also reports that other authors call the bird an occasional visitor to Greenland, so \"for the book the bird is missing there\" drops the hedge \"so far as I can discover\".",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Washington, British Columbia and Idaho, which a sentence of Wikipedia’s adds, each filled whole. The eastern range of the first line below is not drawn as such, for its sentence names no state: of the east, the map has only the book’s Carolinas. The breeding regions of the second line and the winter regions of the third are not drawn either.",
+   "key_sha256": "619df4328cb5b951aa24cea76aaece07de71c93d69b362bac0b0b11e219a2851",
+   "note": "The map fills the Carolinas, Mexico, Cuba and Bermuda from the 1899 book, and fills Washington, British Columbia and Idaho whole from \"A smaller year […]\". The eastern-range sentence names no state, and the breeding and winter regions of the other two sentences are not drawn.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it reaches Mexico, Cuba and the Bermudas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "153033965fbd0341cbb35ca8c6a685c13564f713f2c225f5e547c81b09dd31cd",
+   "note": "\"In winter it reaches Mexico\" says the bird is in Mexico in winter. The book likely means only part of the country, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it reaches Mexico, Cuba and the Bermudas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "68ccb76a7b5ecc642af66c5c06a05945d79516d75ed1e04bc82d10693cb47302",
+   "note": "\"In winter it reaches ... Cuba\" says the bird is in Cuba in winter.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bermuda” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter it reaches Mexico, Cuba and the Bermudas”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06c63da0495b39d92a795fded6e50b9936c469614fcb7d8317a9ffe75c6f45ca",
+   "note": "\"the Bermudas\" is an older name for Bermuda, and the book places the bird there in winter.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Carolina” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is abundant in the Carolinas”. The legend’s word rests on: “which form its southern breeding-limit”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4bcb0bc292b2056af1de32b37eab32acd33064543799f0abf868d34d5a041083",
+   "note": "\"it is abundant in the Carolinas, which form its southern breeding-limit\" says the bird is found in the Carolinas and breeds there, at the south end of its breeding range. \"The Carolinas\" holds North Carolina. The book may mean only part of the state, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” (a state of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is abundant in the Carolinas”. The legend’s word rests on: “which form its southern breeding-limit”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f27cf3abfb6513f588fbbd384a46f417e4d40649fc26dab645d616836da10aa6",
+   "note": "\"it is abundant in the Carolinas, which form its southern breeding-limit\" places breeding in the Carolinas, which hold South Carolina. The book may mean only part of the state, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” is filled and listed under “All year”, for these words of Wikipedia’s: “Washington state”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "6a7aec37921076652bfd9ea513a20ccc7aca02af15a3fc0b30b1096980fe1796",
+   "note": "\"A smaller year […]\" puts Washington within the year-round range, so \"All year\" is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “All year”, for these words of Wikipedia’s: “southern British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ad87636ae3c3e16ed2e2a9ee6f9d1eadc03cc49f433594e49e84b27d11eb5823",
+   "note": "\"year-round range ... southern British Columbia\" names part of the land as in the year-round range. Under the ruling, a part fills the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Idaho” is filled and listed under “All year”, for these words of Wikipedia’s: “northern Idaho”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f71a0650e3ca2d5bc5acb67fdbfcea92dc7eae4582490fcf05dfcad6195b0845",
+   "note": "\"year-round range extends ... to northern Idaho\" puts northern Idaho within the year-round range. Under the ruling, a part fills the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crest",
+   "key_sha256": "be26bf789dde227b36481688d5eb8500aa6b8467f272831896744ea94b47b7e0",
+   "note": "Every line under the title speaks of the crest: both sexes \"have […]\", the white patches beside it, and the crest \"laid flat\" on the crippled bird.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p2/s1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "f2e0285422e482b85739656943340515d3f76809acb17372126077fe2154c599",
+   "note": "\"Length about 19 in.\" is a length, and \"about 48.3 cm\" keeps both the hedge and the figure.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measure.",
+   "key_sha256": "7a9fcfd73065e553b8a7f6836a2699bcb7d784bf06871f0057caaac03df05c1a",
+   "note": "Saunders' 1899 Manual gives \"Length about 19 in.\", which is about 48.3 cm, and the hedge \"about\" is kept. The line correctly names a book of 1899.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing",
+   "key_sha256": "802a2f5cfc2bad60448f0ac4af154fab63efc5ad3b101ae047e3e6176356140d",
+   "note": "The source has \"wing 7·75 in.\", which is 19.7 cm. It is the wing, so the name fits.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measure.",
+   "key_sha256": "f4d421453f372f9f80410fa0ad083f8e5767936349b1a32edaa59588eec79441",
+   "note": "The wing figure comes from Saunders' 1899 Manual (\"wing 7·75 in.\"), so \"An 1899 book's measure\" is right.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "80a694bee6760432d1e31eba8659d4b19718d0478664e3acbddd877f8624d6d4",
+   "note": "The row stands over \"Length about 19 in.\", which is the bird's length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing",
+   "key_sha256": "86aa3e5e39dbb36068de5769f1f4b92be28ceebf151c0df37be15e7c678dd1aa",
+   "note": "The row stands over \"wing 7·75 in.\", which is the wing.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b4b64062ff853ffa536d80dcd2f9c92565471de5a09ffe51e6a585786c8f0cee",
+   "note": "The part holds the length and wing measures and the plumage descriptions of the female, the breeding male and the nonbreeding male. These are size and look.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "464f966e1dc73c745fbbce82e71e19f77133458b446c2eabc2c8ecd9ee682d8d",
+   "note": "Saunders' 1899 Manual says \"The 5–8 eggs\", so the figure is that book's.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Lophodytes cucullatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “on the Continent, nor, so far as I can discover, in Greenland”, and the map does not draw it: the book knows of no proven record on the mainland of Europe nor, so far as its writer could find out, in Greenland; a land without a proven record is not filled.",
+   "key_sha256": "77b9e0970219e5444faacc945ea870f4acd57730f34d9721addce9ba0dd6d832",
+   "note": "The book says \"There is no authenticated instance of the occurrence of the Hooded Merganser on the Continent, nor, so far as I can discover, in Greenland\". The line keeps the hedge \"so far as I can discover\", and rendering \"the Continent\" as mainland Europe is the usual sense in a British book.",
+   "rests_on": [
+    "range5"
+   ]
+  }
+ ]
+}

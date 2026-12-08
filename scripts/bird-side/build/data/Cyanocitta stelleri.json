@@ -1,0 +1,316 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanocitta stelleri",
+ "common": "Steller's Jay",
+ "card": {
+  "id": 231,
+  "common": "Steller's Jay",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 48,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Naturalist Georg Steller saw this bird on a Russian exploration to Alaska in 1741.",
+  "power": "Gain 1 [seed] from the birdfeeder, if available. You may cache it on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     18
+    ],
+    [
+     551,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "C. stel'leri. (To G. W. Steller. Fig. 335.) Steller's Jay. Mountain Jay. Pine Jay.",
+     "text": "C. stel'leri. (To G. W. Steller. Fig. 335.) Steller’s Jay. Mountain Jay. Pine Jay.",
+     "differences": [
+      {
+       "text_layer": "Steller's",
+       "scan": "Steller’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. stelleri, “Steller’s Jay”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     37
+    ],
+    [
+     551,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "Pacific coast region, from portions of California tlirougli Oregon, Washington, and British C<dum- K,o. 3&-,. - Steller's Jay. bia to Cook Inlet, Alaska, especially in ]>ine belts, as of the (\"oast and Casca<k' ranges; but E. to the Rocky Mts., where inosculating witii mncwlopha.",
+     "text": "Pacific coast region, from portions of California through Oregon, Washington, and British Columbia to Cook Inlet, Alaska, especially in pine belts, as of the Coast and Cascade ranges; but E. to the Rocky Mts., where inosculating with macrolopha.",
+     "differences": [
+      {
+       "text_layer": "tlirougli",
+       "scan": "through"
+      },
+      {
+       "text_layer": "C<dum- K,o. 3&-,. - Steller's Jay. bia",
+       "scan": "Columbia"
+      },
+      {
+       "text_layer": "]>ine",
+       "scan": "pine"
+      },
+      {
+       "text_layer": "(\"oast",
+       "scan": "Coast"
+      },
+      {
+       "text_layer": "Casca<k'",
+       "scan": "Cascade"
+      },
+      {
+       "text_layer": "witii mncwlopha",
+       "scan": "with macrolopha"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     19
+    ],
+    [
+     551,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "J 9: Whole head, neck, and back sooty blackish, little if any lighter on throat, and with little if any blue on forehead or about eyes; this sooty color passing insensibly on rump and breast into dull blue.",
+     "text": "♂ ♀: Whole head, neck, and back sooty blackish, little if any lighter on throat, and with little if any blue on forehead or about eyes; this sooty color passing insensibly on rump and breast into dull blue.",
+     "differences": [
+      {
+       "text_layer": "J 9:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bars",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     26
+    ],
+    [
+     551,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "Wings and tail richer blue, crossed with numerous black bars, not on secondary coverts. Bill and feet black.",
+     "text": "Wings and tail richer blue, crossed with numerous black bars, not on secondary coverts. Bill and feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 551,
+   "page": "495",
+   "lines": [
+    [
+     551,
+     35
+    ],
+    [
+     551,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 551,
+     "page": "495",
+     "text_layer": "Size of the Eastern Blue Jay, or rather larger.",
+     "text": "Size of the Eastern Blue Jay, or rather larger.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n548/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "look",
+     "bars",
+     "size"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 551,
+   "parts": [
+    [
+     "Ilaliits, nest, and",
+     "and (>(')1."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 551,
+   "parts": [
+    [
+     "Apr. 1880, j).",
+     "the .V. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 551,
+   "parts": [
+    "U. Committee: see Auk, .Ian. 18!>0, p. (15 and p. 91.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "look",
+  "bars",
+  "size"
+ ]
+}

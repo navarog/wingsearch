@@ -14,16 +14,18 @@
    "fact": "map1"
   },
   {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence",
+   "fact": "map4",
+   "why": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+   "why_fact": "map4w"
+  },
+  {
    "area": "AFG",
    "kind": "lives",
    "words": "the hills of Afghanistan",
    "fact": "map2"
-  },
-  {
-   "area": "AUS",
-   "kind": "lives",
-   "words": "and even in Australia",
-   "fact": "map3"
   },
   {
    "area": "con-europe",
@@ -42,14 +44,14 @@
  ],
  "not_drawn": [
   {
-   "words": "Ceylon",
-   "why": "the book goes on to say that to the southward the bird is of rare occurrence, and those words can be read of Ceylon; the page leaves a land in such doubt unfilled",
-   "fact": "nd6"
-  },
-  {
    "words": "throughout the greater part of the Old World",
    "why": "no area of the map’s set has that name, and the book speaks only of the greater part of it",
    "fact": "nd1"
+  },
+  {
+   "words": "and even in Australia",
+   "why": "a far land that the book names by itself, with “even”; the page does not fill a far land for an old book’s words alone",
+   "fact": "nd7"
   },
   {
    "words": "throughout the Himalayas",

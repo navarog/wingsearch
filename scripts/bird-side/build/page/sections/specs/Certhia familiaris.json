@@ -1,0 +1,945 @@
+{
+ "bird": "Certhia familiaris",
+ "slug": "eurasian-treecreeper",
+ "name": "Eurasian Treecreeper",
+ "sources": {
+  "wikipedia": "Eurasian_treecreeper",
+  "wikidata": "Q193593"
+ },
+ "why": [
+  "The lead is the climb: Wikipedia likens the bird on a trunk to a mouse, and the 1899 book tells how tail and claws carry it up in jerks and spirals. A child can watch for exactly that on a tree.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the heights at which it breeds in three places, the bird’s weight against one egg, and how much more often nests are robbed where woodland is broken up. The map is the 1899 book’s; the line under it says where the lines below say less."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf261",
+  "alt": "An old black-and-white engraving of two small birds clinging to the rough, knobbly bark of a tree. The upper one, seen from behind, has a thin down-curved bill, dark wings with pale marks and long pointed tail feathers; the lower one shows a pale underside.",
+  "credit": "From Saunders, 1899, p. 117, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Up the trunk like a mouse",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It goes up a tree trunk like a mouse: in short hops, propped on its stiff tail, its feet spread wide.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Habits/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It usually starts near the foot of a tree and works its way upward. With its long, thin, curved bill it pulls insects and spiders out of cracks in the bark.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It does not climb down head first, the way a nuthatch does. Instead it flies to the foot of another tree close by.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book says that as it climbs it holds the stiff, pointed feathers of its tail pressed down, and that these and its long curved claws help it up, in short jerks and generally in spirals.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5",
+        "unit": "cm",
+        "as": "12.5 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "7–12.9",
+        "unit": "g",
+        "as": "7.0–12.9 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is warm brown with a fine pattern in white, buff and black; below it is whitish. The tail is plain brown. Male and female are similar.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in woods of every kind and likes full-grown trees best. Parks and big gardens have it too.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In most of Europe the short-toed treecreeper lives in the same lands. There this bird tends to keep mainly to conifer forest, spruce and fir above all.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In places such as the British Isles or the European part of Russia it has no other treecreeper beside it. There it goes for mixed or broadleaved woods rather than conifers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "In the northern part of its range it breeds as low as sea level. Farther south it tends to be a bird of the highlands.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "China: breeds at",
+        "stat": {
+         "id": "alt-cn",
+         "fig": "400–2,100",
+         "unit": "m",
+         "as": "400–2,100 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Southern Japan: breeds at",
+        "stat": {
+         "id": "alt-jp",
+         "fig": "1,065–2,135",
+         "unit": "m",
+         "as": "1,065–2,135 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Pyrenees: breeds above",
+        "other": true,
+        "stat": {
+         "id": "alt-py",
+         "fig": "1,370",
+         "unit": "m",
+         "as": "above 1,370 metres",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food3",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s, which says it eats mainly insects, and seeds of the Scotch fir only now and then."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater. In the colder months it may add some seeds of conifers.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The female feeds mainly on the upper part of a trunk, the male lower down.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, in Europe",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "typical clutch of five–six eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       },
+       "whose": "In Japan it lays three to five.",
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "6–9 eggs",
+         "to": "6–9 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–17",
+        "unit": "days",
+        "as": "13–17 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "15–17",
+        "unit": "days",
+        "as": "15–17 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest sits in a crack of a tree or behind a flake of bark. Bark, grass, pine needles or twigs make its base; the lining is finer: spider web, lichen, moss, wool or feathers, for example.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book says it not seldom puts its nest behind loose plaster or under the eaves of a shed or house, and sometimes in a pile of timber or bricks.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is white, and its broad end above all is dotted with pinkish speckles, very fine ones.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "The bird"
+       },
+       {
+        "label": "One egg",
+        "other": true,
+        "stat": {
+         "id": "eggw",
+         "fig": "1.2",
+         "unit": "g",
+         "as": "1.2 g",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its flight is distinctive, erratic and wavy: bouts of fluttering wing beats, like a butterfly’s, take turns with tumbles and slips to the side.",
+      "on": [
+       "wp:Habits/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is easily overlooked: a small bird of the woods with a quiet call and feathers that hide it well.",
+      "on": [
+       "wp:Habits/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Still, it is no wary bird: for the most part it takes no notice of people.",
+      "on": [
+       "wp:Habits/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p3/s1",
+      "from": "The contact call is a very quiet",
+      "to": "with a vibrato quality"
+     },
+     "lead_in": "Its calls, as Wikipedia writes them"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1899 book writes the call-note as “a feeble cheep, cheep”, and calls the song shrill but rather pleasing.",
+      "on": [
+       "voice2",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "distributed throughout Europe",
+       "to": "in suitable localities"
+      }
+     },
+     {
+      "area": "RUS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "Russia, and across Siberia",
+       "to": "to the Pacific"
+      }
+     },
+     {
+      "area": [
+       "JPN",
+       "CHN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range4",
+       "from": "Japan, Northern China",
+       "to": "Japan, Northern China"
+      }
+     },
+     {
+      "area": [
+       "IRN",
+       "TUR",
+       "TUN",
+       "DZA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range4",
+       "from": "Persia, Asia Minor, Tunisia, Algeria",
+       "to": "Persia, Asia Minor, Tunisia, Algeria"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "from Cornwall to Caithness",
+       "to": "not found in the Outer Hebrides"
+      },
+      "why": "counties and islands of Great Britain, for which the map’s set has no areas; the book has the bird only as a wanderer in the Orkneys and Shetlands, and missing from the Outer Hebrides"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "up to Trondhjems-fjord",
+       "to": "up to Trondhjems-fjord"
+      },
+      "why": "a limit (“up to”): how far north in Norway the book has the bird abundant; a fjord is no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "Asia down to the Himalayas",
+       "to": "Asia down to the Himalayas"
+      },
+      "why": "a part of a continent, told by a limit (“down to”); the book says other species replace it in those mountains and south of them"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "the basin of the Mediterranean",
+       "to": "the Spanish Peninsula"
+      },
+      "why": "the lands round a sea, told with a limit (“as far as”); no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole; Great Britain, Ireland, Norway and Sweden, which the book names one by one, lie inside it. “Persia” is drawn as Iran, “Asia Minor” as Turkey: the site’s own matches of old names. China is filled whole for “Northern China”. The book’s “Asia down to the Himalayas” is not drawn. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "range1",
+     "range2",
+     "range3",
+     "range4"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1899. The lines below name fewer lands than it fills: none of them names Tunisia, Algeria, Iran, Turkey, China or Russia. The Outer Hebrides, where the book did not find the bird, lie inside the filled Europe.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in temperate woodland from Ireland all the way to Japan, across the region called the Palearctic. No other bird of its genus is spread so widely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the west and the south of the range it breeds in, where it is milder, it does not migrate. Some birds of the north go south for the winter, and those nesting on mountains may come lower down in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book did not find it in the Outer Hebrides, islands of Scotland. Wikipedia’s article says it has spread to them, and that in 1993 it bred in the Netherlands for the first time.",
+      "on": [
+       "range1",
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is wide and its numbers are large: an estimated 11 to 20 million birds in Europe alone.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2",
+      "say": "Over much of its range it is common. In the farthest north it is rare: hard winters are a danger to it, above all when freezing rain or a glaze of ice on the trees gets in the way of its feeding.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Predation in fragmented landscapes",
+        "stat": {
+         "id": "pred1",
+         "fig": "32.4",
+         "unit": "%",
+         "as": "32.4%",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "In less fragmented woodlands",
+        "other": true,
+        "stat": {
+         "id": "pred2",
+         "fig": "12",
+         "unit": "%",
+         "as": "12.0%",
+         "on": [
+          "wp:Breeding/p3/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Predators such as small mustelids, the red squirrel and the great spotted woodpecker take nests and young: about three times as often where woodland is fragmented, that is broken up, as in solid woodland."
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "A typical life lasts two years. The oldest bird on record reached 8 years and 10 months.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Where the giant sequoia grows, a tree brought in from North America, it is a favourite for nesting: a hollow is easily made in its soft bark.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In winter each bird lives alone. But in cold weather as many as a dozen of them, or more, will roost together in one sheltered crack.",
+      "on": [
+       "wp:Habits/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The short-toed treecreeper looks much the same, and the song is the easiest way to tell the two apart. Yet birds of both kinds are known to have sung the other one’s song.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called the common treecreeper. In the British Isles no other living bird belongs to its genus, and there people just say treecreeper.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758 under the scientific name it still bears.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Certhia comes from kerthios, an Ancient Greek name for a small bird that lives in trees, which Aristotle and others described; familiaris is Latin for familiar or common.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its writer noticed the song to be much longer and more joyous in the south of Europe than in the north.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; the book’s call-note and its word on the song stand under Behaviour and voice"
+  },
+  {
+   "say": "Each year 47.7% of the adults survive; how many young birds do is not known.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "a share that says little to a child of ten; the two ages in the line on its life say more"
+  },
+  {
+   "say": "Now and then it will hunt on a wall, on bare ground or among pine needles that have fallen.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long; Food keeps what it eats and where each sex feeds"
+  },
+  {
+   "say": "In a Finnish study, a female whose male had disappeared fed lower down and stayed a shorter time on each tree.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "a detail of one study; the line on where each sex feeds stands"
+  },
+  {
+   "say": "Wood ants hunt on the same trunks. Finnish researchers found fewer small creatures where ants had been, and males stayed a shorter time on such spruces.",
+   "on": [
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s3"
+   ],
+   "why": "a good fact, but it takes two sentences to tell, and Fun facts has its three"
+  },
+  {
+   "say": "In winter it may sometimes go about with flocks of tits and goldcrests, perhaps only for the watchfulness of many eyes; the 1899 book saw it in the same company.",
+   "on": [
+    "wp:Feeding/p3/s1",
+    "range6"
+   ],
+   "why": "the page ran long; Behaviour and voice has its four tiles"
+  },
+  {
+   "say": "About a fifth of the pairs, mostly southern and western ones, bring up a second brood; the 1899 book says two broods are often reared.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "nest3"
+   ],
+   "why": "the two sources weigh it differently (see the doubts), and Nesting is full"
+  },
+  {
+   "say": "Only the female sits on the eggs and broods the chicks; father and mother both feed them.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "nest2"
+   ],
+   "why": "Nesting is full; the two spans of days from that sentence are shown as figures"
+  },
+  {
+   "say": "The young go back to their nest on a few nights more once they have fledged.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "An egg measures 16 mm by 12 mm; the 1899 book’s ·62 by ·47 inches is the same within half a millimetre.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "nest1"
+   ],
+   "why": "the egg’s weight set against the bird’s is the more telling figure"
+  },
+  {
+   "say": "An 1899 book: the eggs are white, spotted and blotched with reddish-brown and dull purple, mostly towards the larger end.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the egg stands; the two differ in the name of the colour (see the doubts)"
+  },
+  {
+   "say": "An 1899 book: the nest is of fine straw or twigs, roots, grass and moss, lined with wool, feathers and strips of inner bark, often the birch’s.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "it agrees with the article’s line on the nest, which stands"
+  },
+  {
+   "say": "An 1899 book has it making its nest towards the middle of April.",
+   "on": [
+    "food2"
+   ],
+   "why": "the article gives March to June for laying in Europe; Nesting is full and shows neither"
+  },
+  {
+   "say": "A young bird is duller above than a grown one, and dull white below with fine dark spots on its flanks.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "An 1899 book measures the wing at 2·5 inches, which is 6.3 cm.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing: a child would set it beside the spread wings on the ruler and find they do not fit"
+  },
+  {
+   "say": "Its subspecies number nine at least; the count is nine to twelve, by the view one takes.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p5/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "The brown creeper of North America has sometimes been counted as a subspecies of this bird.",
+   "on": [
+    "wp:Taxonomy/p4/s1"
+   ],
+   "why": "more about another bird than about this one"
+  },
+  {
+   "say": "In Turkey and in the Caucasus it is uncommon as well.",
+   "on": [
+    "wp:Conservation_status/p2/s2"
+   ],
+   "why": "two bare names; the line on the farthest north says why it is rare there"
+  },
+  {
+   "say": "Stray birds have reached the Faroe Islands, Mallorca and the Channel Islands, and Asian birds have been recorded in winter in China and South Korea.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "stray birds, not where it lives; see the doubts on the map"
+  },
+  {
+   "say": "A flea named after the moorhen lives as a parasite in its nests.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "a bare name; nothing a child would repeat"
+  },
+  {
+   "say": "An 1899 book: fairly numerous, yet not often noticed, being small, modestly coloured and quick to shift its place on a trunk or branch.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s line under Behaviour and voice says the same and stands"
+  },
+  {
+   "say": "An 1899 book: the sitting female is rather shy and slips off her nest when she sees an intruder.",
+   "on": [
+    "nest2"
+   ],
+   "why": "said of the sitting female only; beside the article’s line that the bird is not wary it would need explaining (see the doubts)"
+  },
+  {
+   "say": "Birds on migration may travel in the daytime or at night.",
+   "on": [
+    "wp:Habits/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Wikipedia’s article: in Norway it has moved farther north. The 1899 book had it abundant in the lower conifer woods up to the Trondhjem fjord.",
+   "on": [
+    "wp:Conservation_status/p2/s3",
+    "range3"
+   ],
+   "why": "the two cannot be set against each other: neither says how far north it went then or goes now"
+  },
+  {
+   "say": "Its plain tail tells it from the treecreeper with a barred tail, its white throat from the one with a brown throat.",
+   "on": [
+    "wp:Description/p5/s2"
+   ],
+   "why": "about telling Asian relatives apart; the short-toed treecreeper, the look-alike a reader in Europe meets, has its fun fact"
+  },
+  {
+   "say": "It first breeds when it is one year old.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "In conifer woods it may prefer a nest box or a flap put up for it, and now and then it uses a crack in a wall or a building.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the 1899 book’s plaster and eaves, in the small line under the nest, tell the same of buildings"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The map and Africa: the 1899 book has the bird in Tunisia and Algeria, and the map fills both by the rule of names. The article names no land of Africa in any sentence, and its table of subspecies (which a page cannot cite) lists none there; it treats the short-toed treecreeper as a species of its own, which the book’s account never names. The book may have counted that bird’s North African birds as this one. No source in hand says so, so the fills stand as the book’s, and the line under the map says that the lines below do not name these lands. This is the one disagreement I could not settle.",
+  "The map, Iran and Turkey: filled for the book’s “Persia” and “Asia Minor”. No sentence of the article names Iran; one sentence calls the bird uncommon in the Caucasus and in Turkey, and the article’s table of subspecies has a form from the Crimea and Turkey to northern Iran, so here book and article agree.",
+  "The map, Europe: the book’s “throughout Europe in suitable localities” fills the continent whole, Iceland, the Faroe Islands and the Channel Islands too. The article has the bird only as a vagrant on the Faroes and the Channel Islands (and on Mallorca); I did not take them out as “not here”: they are dots at the scale of a world map, the sentence speaks of stray birds and not of a land without the bird, and the legend would grow by two lines. No sentence names Iceland.",
+  "The map, Russia: filled whole for “Russia, and across Siberia, as far north as trees flourish, to the Pacific”. The limit to the north is kept in the legend’s words and not drawn. Great Britain, Ireland, Norway and Sweden are not listed as places of their own: they lie inside the filled Europe with the same word (Lives), and the line under the legend says so.",
+  "The map, Asia: “Asia down to the Himalayas” is not drawn. The continent filled whole would take in India, Arabia and the lands south of the mountains, where the book itself says other species replace the bird. Japan, China, Iran, Turkey and Russia, which the book names one by one, are drawn.",
+  "The map, what Wikipedia adds: nothing. South Korea is named for wintering birds that have been recorded (a hedge), the Netherlands and Ireland lie inside the filled Europe, Japan and China are the book’s fills already, and the Caucasus and the Pyrenees are no areas of the set.",
+  "The Outer Hebrides: the 1899 book says the bird was not found there; the article says it has spread to them. Both are told in one line under the map, each with its source. The map’s set has no area for the islands, which lie inside the filled United Kingdom.",
+  "The length: Wikipedia gives 12.5 cm, the 1899 book about 4·75 inches, which is about 12.1 cm. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 19 cm (its source is the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 20.",
+  "The clutch: Wikipedia has five to six as typical in Europe and three to five in Japan, the 1899 book 6–9. Wikipedia’s European figure is on the face, Japan in the small line under it, the book’s words below. The figure is named “Eggs in a clutch, in Europe”: a second reader read the bare name as false, because the sentence gives five to six for Europe alone; the checker takes a name that begins with the fixed words. Wikidata’s “litter size” is 4.2: no whole number, by its look a mean, and not shown.",
+  "Second broods: the 1899 book says two broods are often reared; the article says about a fifth of pairs raise a second, mostly southern and western pairs. Neither is on the face; both are among the candidates.",
+  "The eggs’ marks: the article calls the speckles pinkish and very fine, the 1899 book has spots and blotches of reddish-brown and dull purple. The page says the article’s; the book’s words are among the candidates.",
+  "Wary or not: the article says the bird is not wary and largely indifferent to people; the 1899 book calls the sitting female rather shy. The page gives the article’s line; the book speaks of a bird on its nest only.",
+  "The weight of an egg: the sentence says the eggs weigh 1.2 g; the page reads that as the weight of one egg (six would then weigh about as much as the lightest grown bird) and names the row “One egg”.",
+  "Predation: the sentence gives 32.4% against 12.0% without saying of what the shares are (of nests, by its context). The rows are named in the sentence’s own terms, “fragmented landscapes” and “less fragmented woodlands”, and the note under the ruler says what fragmented means.",
+  "The size of the range: the article’s sentence gives it as about 10 million km, with square miles in brackets; the unit of the first figure lacks its square. The page shows no figure for it and says only that the range is wide.",
+  "The sentence on July temperatures of the breeding areas is garbled in the pinned revision (its brackets do not match); nothing is taken from it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. Its sentence on the Red List’s measure of decline states no status.",
+  "Not used from Wikidata: the range map image (a file of someone else’s, without a source of its own), the length, the mass and the main food (each imported from Wikipedia, no source of its own), and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The lead: the mouse-like climb is taken as what the bird is known for; the curved bill and the stiff tail, which the article’s opening names too, stand in the lead’s lines.",
+  "The picture: the cut at the head of the book’s account shows two birds on a trunk; no lettering and no maker’s name were read on it, so the page gives no caption.",
+  "Length: 58 statements and about 1,280 words on the face, above the guide’s aim; the map with its legend and its three lines takes about 260 of them, the fixed lines of the status about 45. Three statements were cut for length and are among the candidates.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The line under the map now says that the book’s “Asia down to the Himalayas” is not drawn (ruled: not drawn, with the line under the map). No fill is changed: the pinned article says nothing of the bird of north-west Africa, so Tunisia and Algeria stay as the book has them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "names the Red List only for its measure of a decline; it states no status and no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

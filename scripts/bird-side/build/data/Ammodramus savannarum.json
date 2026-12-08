@@ -1,0 +1,676 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ammodramus savannarum",
+ "common": "Grasshopper Sparrow",
+ "card": {
+  "id": 130,
+  "common": "Grasshopper Sparrow",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The song of these sparrows is often mistaken for grasshoppers.",
+  "power": "Lay 1 [egg] on any bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     12
+    ],
+    [
+     465,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "A. (C.) savanna'rum passeri'nus. (Lat. savannarum, of savannas, genitive plural of sacuiina, Spanish, subcma, a meadow. Lat. passerinus, sparrow-like. Fig. 272.) Yellowwinged Sparrow. Quail Sparrow. Grasshopper Sparrow.",
+     "text": "A. (C.) savanna'rum passeri'nus. (Lat. savannarum, of savannas, genitive plural of savanna, Spanish, sabana, a meadow. Lat. passerinus, sparrow-like. Fig. 272.) Yellow-winged Sparrow. Quail Sparrow. Grasshopper Sparrow.",
+     "differences": [
+      {
+       "text_layer": "sacuiina",
+       "scan": "savanna"
+      },
+      {
+       "text_layer": "subcma",
+       "scan": "sabana"
+      },
+      {
+       "text_layer": "Yellowwinged",
+       "scan": "Yellow-winged"
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "A. (Coturniculus) savannarum passerinus, “Yellow-winged Sparrow”, “Grasshopper Sparrow”: the form of the card’s species in eastern North America",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "of": "of the form passerinus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "savanna'rum (straight upright apostrophe as stress mark)",
+        "picture_has": "savanna′rum (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       },
+       {
+        "words_have": "passeri'nus (straight upright apostrophe as stress mark)",
+        "picture_has": "passeri′nus (slanting stress mark, a prime-like stroke after the syllable)",
+        "class": "accent"
+       }
+      ],
+      "note": "Both stress marks stand at the same places as in the words; only the form of the mark differs (print: slanting stroke like a prime; words: straight apostrophe). All letters, points, brackets and 'Fig. 272.' agree. The English names are set in capitals and small capitals (large Y, S, Q, S, G, S; the w of WINGED is a small capital), which agrees with the capitals of the words. 'sa-vanna' is divided at a line end; 'YELLOW-' / 'WINGED' is also divided at a line end, so the cut-out cannot show whether the hyphen belongs to the name.",
+      "words": "A. (C.) savanna'rum passeri'nus. (Lat. savannarum, of savannas, genitive plural of savanna, Spanish, sabana, a meadow. Lat. passerinus, sparrow-like. Fig. 272.) Yellow-winged Sparrow. Quail Sparrow. Grasshopper Sparrow.",
+      "then": "kept: the mark after the stressed syllable is the book's stress mark, a slanted stroke; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     44
+    ],
+    [
+     465,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "Eastern U. S. and southern Canada, W. to the Plains; breeds throughout its range; resident in the Southern States, elsewhere a migrant and suMHiier visitant, extends in winter to some of tlic West India Islands, Mexic(), and evcMi Central America.",
+     "text": "Eastern U. S. and southern Canada, W. to the Plains; breeds throughout its range; resident in the Southern States, elsewhere a migrant and summer visitant, extends in winter to some of the West India Islands, Mexico, and even Central America.",
+     "differences": [
+      {
+       "text_layer": "suMHiier",
+       "scan": "summer"
+      },
+      {
+       "text_layer": "tlic West",
+       "scan": "the West"
+      },
+      {
+       "text_layer": "Mexic(),",
+       "scan": "Mexico,"
+      },
+      {
+       "text_layer": "evcMi",
+       "scan": "even"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     47
+    ],
+    [
+     465,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "Abundant in rank licrl>iigc of old fields, but less frequently observed tlian it would be did it not hide so persistently.",
+     "text": "Abundant in rank herbage of old fields, but less frequently observed than it would be did it not hide so persistently.",
+     "differences": [
+      {
+       "text_layer": "licrl>iigc",
+       "scan": "herbage"
+      },
+      {
+       "text_layer": "tlian",
+       "scan": "than"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     50
+    ],
+    [
+     465,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "It has a peculiar cbii-ring note, like the stridulation of a grasshopper, wliich made me give the name of \" Grasshopper Sparrows \" to this subgeneric group.",
+     "text": "It has a peculiar chirring note, like the stridulation of a grasshopper, which made me give the name of “Grasshopper Sparrows” to this subgeneric group.",
+     "differences": [
+      {
+       "text_layer": "cbii-ring",
+       "scan": "chirring"
+      },
+      {
+       "text_layer": "wliich",
+       "scan": "which"
+      },
+      {
+       "text_layer": "\" Grasshopper Sparrows \"",
+       "scan": "“Grasshopper Sparrows”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "yellow",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     14
+    ],
+    [
+     465,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "Adult ^?: Edge of wing conspicuously yellow; lesser wing-coverts greenish-yellow; a yellow loral spot; short line over eye buffy yellow.",
+     "text": "Adult ♂ ♀: Edge of wing conspicuously yellow; lesser wing-coverts greenish-yellow; a yellow loral spot; short line over eye buffy yellow.",
+     "differences": [
+      {
+       "text_layer": "^?:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     36
+    ],
+    [
+     465,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "Length 4.80-5.25",
+     "text": "Length 4.80–5.25",
+     "differences": [
+      {
+       "text_layer": "4.80-5.25",
+       "scan": "4.80–5.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "label": "Length",
+   "value": "4.80–5.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.2–13.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     37
+    ],
+    [
+     465,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "extent 8.00-8.50",
+     "text": "extent 8.00–8.50",
+     "differences": [
+      {
+       "text_layer": "8.00-8.50",
+       "scan": "8.00–8.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "label": "Extent",
+   "value": "8.00–8.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3–21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "quail",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     48
+    ],
+    [
+     465,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "This little Sparrow bus a curious rcscmlil;in<-(' to a miniatuH! Quail, whence the subgeneric name Coturniculus, diminutive of caiiinii.r, a (piail.",
+     "text": "This little Sparrow has a curious resemblance to a miniature Quail, whence the subgeneric name Coturniculus, diminutive of coturnix, a quail.",
+     "differences": [
+      {
+       "text_layer": "bus a",
+       "scan": "has a"
+      },
+      {
+       "text_layer": "rcscmlil;in<-('",
+       "scan": "resemblance"
+      },
+      {
+       "text_layer": "miniatuH!",
+       "scan": "miniature"
+      },
+      {
+       "text_layer": "caiiinii.r",
+       "scan": "coturnix"
+      },
+      {
+       "text_layer": "(piail",
+       "scan": "quail"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 465,
+   "page": "409",
+   "lines": [
+    [
+     465,
+     51
+    ],
+    [
+     466,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 465,
+     "page": "409",
+     "text_layer": "Tlie nest is built on the ground.",
+     "text": "The nest is built on the ground,",
+     "differences": [
+      {
+       "text_layer": "Tlie",
+       "scan": "The"
+      },
+      {
+       "text_layer": "ground.",
+       "scan": "ground,"
+      }
+     ]
+    },
+    {
+     "leaf": 466,
+     "page": "410",
+     "text_layer": "of grasses, rather large fur the size of the bird, and often somewhat domed or arched over; eggs 4-5, sometimes only 3, 0.72 X O.GO, crystal white, flecked with reddish-brown, iu which markings a few neutral tints or blackish specks may also appear.",
+     "text": "of grasses, rather large for the size of the bird, and often somewhat domed or arched over; eggs 4–5, sometimes only 3, 0.72 × 0.60, crystal white, flecked with reddish-brown, in which markings a few neutral tints or blackish specks may also appear.",
+     "differences": [
+      {
+       "text_layer": "fur the size",
+       "scan": "for the size"
+      },
+      {
+       "text_layer": "0.72 X O.GO",
+       "scan": "0.72 × 0.60"
+      },
+      {
+       "text_layer": "iu which",
+       "scan": "in which"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n462/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n463/mode/1up"
+   ],
+   "of": "of the form passerinus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat4",
+     "habitat5",
+     "voice2",
+     "yellow",
+     "len",
+     "ext",
+     "quail",
+     "nest"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 465,
+   "parts": [
+    "cuiina, Spanish, subcma, a meadow."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 465,
+   "parts": [
+    [
+     "When tlie feathers",
+     "under parts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 465,
+   "parts": [
+    [
+     "Wing-coverts and inner",
+     "Sparrow, reduced."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 465,
+   "parts": [
+    [
+     "Primaries and tail-feathers",
+     "not white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 466,
+   "parts": [
+    [
+     "Coturniculus imsseriniis of",
+     "Sloane, Nat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 465,
+   "parts": [
+    [
+     "Above, singularly variegated",
+     "and gray."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 465,
+   "parts": [
+    [
+     "Small: Length 4.80-5.25;",
+     "tarsus 0.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 465,
+   "parts": [
+    "Tlie nest is built on the ground."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 466,
+   "parts": [
+    [
+     "S YS TEMA TIC",
+     "also appear."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat4",
+  "habitat5",
+  "voice2",
+  "yellow",
+  "len",
+  "ext",
+  "quail",
+  "nest"
+ ]
+}

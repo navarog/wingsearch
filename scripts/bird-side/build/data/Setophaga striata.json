@@ -1,0 +1,425 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Setophaga striata",
+ "common": "Blackpoll Warbler",
+ "card": {
+  "id": 474,
+  "common": "Blackpoll Warbler",
+  "set": "promoCA",
+  "points": 2.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Shifting habitats threaten these long-haul migrants, which feed in mixed-species flocks.",
+  "power": "Play another bird in this bird's habitat, paying its normal food and egg cost. If you do, draw 1 new bonus card.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     12
+    ],
+    [
+     382,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "D. stria'ta. (Lat. striata, striped. Fig. 181.) IJlack-poll Warbler.",
+     "text": "D. stria'ta. (Lat. striata, striped. Fig. 181.) Black-poll Warbler.",
+     "differences": [
+      {
+       "text_layer": "IJlack-poll",
+       "scan": "Black-poll"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "D. striata, “Black-poll Warbler”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     24
+    ],
+    [
+     382,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "Length 5.25-5.75; extent 8.75-9.30",
+     "text": "Length 5.25–5.75; extent 8.75–9.30",
+     "differences": [
+      {
+       "text_layer": "5.25-5.75",
+       "scan": "5.25–5.75"
+      },
+      {
+       "text_layer": "8.75-9.30",
+       "scan": "8.75–9.30"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     36
+    ],
+    [
+     382,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "N. Am., excepting Western and most of Middle Province; N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado.",
+     "text": "N. Am., excepting Western and most of Middle Province; N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     38
+    ],
+    [
+     382,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "Winters extralimital, in S. America.",
+     "text": "Winters extralimital, in S. America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     39
+    ],
+    [
+     382,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "Breeds from northern New England and Michigan and mountainous parts of New York.",
+     "text": "Breeds from northern New England and Michigan and mountainous parts of New York.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     40
+    ],
+    [
+     382,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "Migrates late in spring, bringing up the rear-guard of the Warbler hosts; when the Black -polls appear in force the collecting season is about over!",
+     "text": "Migrates late in spring, bringing up the rear-guard of the Warbler hosts; when the Black-polls appear in force the collecting season is about over!",
+     "differences": [
+      {
+       "text_layer": "Black -polls",
+       "scan": "Black-polls"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     43
+    ],
+    [
+     382,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "Nests low in sprucetrees and other evergreens and sometimes on the ground, in high latitudes lined with feathers; eggs 5, 0.72 X 0.50, not peculiar, being white with a creamy or buft' tinge, very variably dotted, spotted, or blotched with different shades of brown, gray, and blackish.",
+     "text": "Nests low in spruce-trees and other evergreens and sometimes on the ground, in high latitudes lined with feathers; eggs 5, 0.72 × 0.50, not peculiar, being white with a creamy or buff tinge, very variably dotted, spotted, or blotched with different shades of brown, gray, and blackish.",
+     "differences": [
+      {
+       "text_layer": "sprucetrees",
+       "scan": "spruce-trees"
+      },
+      {
+       "text_layer": "0.72 X 0.50",
+       "scan": "0.72 × 0.50"
+      },
+      {
+       "text_layer": "buft' tinge",
+       "scan": "buff tinge"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 382,
+   "page": "326",
+   "lines": [
+    [
+     382,
+     12
+    ],
+    [
+     382,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "326",
+     "text_layer": "Adult ^: Back, rump, and upper tail-coverts grayish-olive, heavily streaked with black; whole crown pure glossy black.",
+     "text": "Adult ♂: Back, rump, and upper tail-coverts grayish-olive, heavily streaked with black; whole crown pure glossy black.",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "range2",
+     "habitat1",
+     "voice1",
+     "nest1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 382,
+   "parts": [
+    [
+     "Upper mandible brownish-black;",
+     "or yellowish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "range2",
+  "habitat1",
+  "voice1",
+  "nest1",
+  "look1"
+ ]
+}

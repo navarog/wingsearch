@@ -1,0 +1,963 @@
+{
+ "bird": "Setophaga cerulea",
+ "slug": "cerulean-warbler",
+ "name": "Cerulean Warbler",
+ "sources": {
+  "wikipedia": "Cerulean_warbler",
+  "wikidata": "Q25066647"
+ },
+ "why": [
+  "The lead is the male’s colour, which gave the bird its name: Wikipedia has him deep cerulean blue above and white below, and the 1903 book calls the bird a perfect little beauty for that contrast. With it stands where the bird keeps, high in the canopy, shown as the height of its nests, on which the two sources differ.",
+  "It is a bird of two forests far apart, so the migration (the distance, the days, the two routes) stands with the map under Range, and the shade coffee of its winter lands under Conservation. Where the sources give numbers they are shown: the length against the spread wings, the clutch as Wikipedia and as the book have it. The map is the 1903 book’s, with Ontario from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A little beauty in blue and white",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male’s back is deep cerulean blue all over; underneath he is white.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "In full dress, says a 1903 book, this bird is “a perfect little beauty”: it admires “the simple contrast of snowy-white with delicate azure-blue”.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It hunts for prey and builds its nest high up, in the canopy of the forest.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests are often higher than",
+       "stat": {
+        "id": "nest-high",
+        "fig": "30",
+        "unit": "m",
+        "as": "above heights of 30 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "nest-high-book",
+         "word": "size2",
+         "from": "20–50 feet from the ground",
+         "to": "20–50 feet from the ground"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11",
+        "unit": "cm",
+        "as": "about 11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "20",
+        "unit": "cm",
+        "as": "20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "8–10",
+        "unit": "g",
+        "as": "8–10 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A female or a young bird is bluish-green on top and yellow underneath, unstreaked, with a pale line above the eye.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Old or young, male or female, every fledged bird has white spots in the tail and two bold white wing-bars.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its favourite summer home is forest of deciduous hardwood trees: mature, large, and not broken up into pieces.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Forest that a population generally needs: more than",
+       "stat": {
+        "id": "pop",
+        "fig": "700",
+        "unit": "ha",
+        "as": "greater than 700 ha",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Altitude, in the range where it does not breed",
+       "stat": {
+        "id": "alt",
+        "fig": "500–2,000",
+        "unit": "m",
+        "as": "500–2,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p4/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p3/s1",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p3/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater. Its preferred prey is the larvae of butterflies and moths; it adds winged insects to them.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Small, soft-bodied insects are what it picks off twigs and leaves, hopping from one branch to the next.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "In the canopy, males tend to feed somewhat higher than the females; on average the gap is about 2 m.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "from 3 to 5 eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "eggs 4",
+         "to": "eggs 4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "around 12 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "hatch-w",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female pick the place together and both build the nest. It usually sits on a horizontal branch, high in the canopy, and is usually shaded by plants.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Lichens, grasses and tree bark go into it, woven together with spider thread and the silk of caterpillars.",
+      "on": [
+       "wp:Breeding/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book calls the nest small and neat, and well cupped. Its eggs, the book says, are creamy-white or faintly greenish, with heavy reddish-brown blotches, above all at the larger end.",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The male often carries food to his mate and to the young. Brooding the nest is the female’s job alone.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p5/s1",
+      "from": "a buzzed",
+      "to": "zeeee"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A male’s song stakes out his territory and is meant to bring in a possible mate.",
+      "on": [
+       "wp:Description/p5/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It can also copy what other birds sing, alongside its usual song.",
+      "on": [
+       "wp:Description/p5/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "A bird in the breeding season is very aggressive to any other of its own sex.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "arrive",
+      "say": "Males turn up on the breeding grounds first, about one or two weeks ahead of the females.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Range and migration",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      }
+     },
+     {
+      "area": [
+       "MEX",
+       "sub-central-america",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "in winter S. through Mexico, Central America, and much of S. America",
+       "to": "in winter S. through Mexico, Central America, and much of S. America"
+      }
+     },
+     {
+      "area": "CUB",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "rare in Cuba",
+       "to": "rare in Cuba"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "to the bordering British Provinces",
+       "to": "E. of the Alleghanies"
+      },
+      "why": "limits to the north (“to”, “N. to”) and a direction from a range of mountains (“E. of”): the book says how far the bird goes and where it is not common, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "W. ordinarily to the Plains",
+       "to": "in the latitude of Colorado"
+      },
+      "why": "limits (“W. … to”): the book says how far west the bird goes; the Plains and the Rocky Mts. are no areas of the map’s set, and Colorado is named only for its latitude"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "Mississippi Valley at large",
+       "to": "Mississippi Valley at large"
+      },
+      "why": "the valley of a river, not the state that has the river’s name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. Mexico, Central America and South America are filled whole as “Winters”, though the book says “much of S. America”. Cuba is filled too, though the book calls the bird rare there. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s1",
+      "from": "southern Ontario"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States (without Alaska and Hawaii), Mexico, Central America, South America and Cuba are filled from a book of 1903, each land whole. Ontario is filled whole for a sentence of Wikipedia’s. The lines below name less land: a breeding range between the Great Plains and the Atlantic Ocean, from Tennessee’s south to Ontario’s, and a winter range in the north of South America and along the Andes. They name Central America and Cuba only as places on the bird’s way.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It migrates over long distances. Its breeding forests are hardwood forests in the east of North America; it winters in South America, on the Andes’ eastern slope.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "Its breeding range runs from the south of Tennessee up to the south of Ontario. The Atlantic Ocean bounds it in the east, the Great Plains in the west.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Outside the breeding season its range takes in a wide stretch of the north of South America and reaches south along the Andes. It is often found all through Colombia and Venezuela, in the north; individual birds have been found southward as far as Bolivia.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In spring it travels overland through Central America and crosses water only at the Gulf of Mexico, by the Yucatán Peninsula. In autumn it may fly over the Caribbean Sea, from Florida by way of Cuba to the mainland of South America.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far it migrates between its two ranges",
+       "stat": {
+        "id": "mig-km",
+        "fig": "5,000",
+        "unit": "km",
+        "as": "over 5,000 km",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s1"
+        ],
+        "q": "over"
+       }
+      },
+      {
+       "kicker": "Days a migration takes",
+       "stat": {
+        "id": "mig-days",
+        "fig": "40–70",
+        "unit": "days",
+        "as": "40–70 days",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s4"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers have been falling fast, though the fall has slowed in recent years.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 2006 there were fewer than one-fifth as many as 40 years earlier, and no other warbler in the USA is declining faster.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "One of the many threats: in the northern Andes, the habitat where it winters is shrinking quickly.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "For the mature forest it needs, it depends on plantations of shade coffee. Many of these are being changed to sun coffee, which yields more, or to other crops.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4",
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A reserve that bears its name, Cerulean Warbler Bird Reserve, was created in 2008. No protected area had been made for a neotropical migrant before it.",
+      "on": [
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been seen to build nests in two storeys: a new nest laid right on top of one that was already there.",
+      "on": [
+       "wp:Breeding/p5/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Each time a nesting female goes off the nest, she gives a chip call. In answer the male comes back to the nest and stands guard on a perch close by.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A quarrel is typically fought with song, which marks a territory, but also with the body: in some attacks the birds may fall from a height of 20 m.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Alexander Wilson, an ornithologist, described it in 1810 under the name Sylvia cerulea.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The word cerulea is taken from caeruleus, a Latin word for blue or azure.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The female was at first taken for a species of her own: Wilson named her Sylvia rara in 1811. The two were merged in 1838 by Charles Lucien Bonaparte, a biologist.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book lists the bird under the name rara, which it explains as the Latin rarus, rare. It gives two English names: Cerulean Warbler and Azure Warbler.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Between 1897 and 1903 the accepted name was Dendroica rara, after the old name of the female. In 1903 that change was found to be invalid, and Dendroica cerulea came back.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1",
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book describes the grown male: upper parts sky-blue all over, with black streaks down the middle of the back.",
+   "on": [
+    "look1"
+   ],
+   "why": "the lead has Wikipedia’s line on the male’s colours and the book’s praise of them; a third line on the same blue was too much"
+  },
+  {
+   "say": "A 1903 book gives the measures “Length 4.00–4.50; wing 2.66; tail 2.00 or less.”",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit, so the page can neither turn the measures into metric nor say what they are measured in; told in the doubts"
+  },
+  {
+   "say": "The male wears a necklace, a band over the breast, somewhere between blue and almost black.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; Size and look keeps the female and what all birds share"
+  },
+  {
+   "say": "Older birds are more strongly coloured, with whiter whites, darker streaks and a broader band on the breast; males are a little bigger than females.",
+   "on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The folded wing measures 62–66 mm, the tail 40.6–42.7 mm, the beak’s upper edge 9.5–9.8 mm.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ],
+   "why": "measures for someone with a bird in the hand; the length, the wingspan and the weight say enough to a child"
+  },
+  {
+   "say": "A pair’s territory is typically some 2 ha.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; the forest a whole population needs is the more telling figure"
+  },
+  {
+   "say": "Tall forest is what it prefers, so it turns up where old subtropical forest stands, or coffee grown in shade.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ],
+   "why": "the line on shade coffee under Conservation says the main thing"
+  },
+  {
+   "say": "Places near rivers are commonly chosen.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "needs the word riparian explained, which the sources do not do"
+  },
+  {
+   "say": "It feeds in company with flocks of mixed species, American redstarts and Blackburnian and Tennessee warblers among them; the others feed at other heights.",
+   "on": [
+    "wp:Feeding/p2/s3",
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "the page ran long; Food keeps what it eats and how it hunts"
+  },
+  {
+   "say": "In its winter lands it likes best to feed in Inga trees; flowers too are searched for insects then.",
+   "on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long, and Inga is a name a child does not know"
+  },
+  {
+   "say": "Building a nest takes about a week, and a young bird is on its own some 12 days after it has left the nest.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p6/s2"
+   ],
+   "why": "a ruler of days stood under Nesting and was cut for length"
+  },
+  {
+   "say": "Nestlings stay altricial for 11 days on average.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "altricial is a hard word, and the build knows no hedge for an average"
+  },
+  {
+   "say": "The short season leaves time for one brood a year.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It likes to nest above an open gap, with no branch for 1 m or more below.",
+   "on": [
+    "wp:Breeding/p5/s3"
+   ],
+   "why": "the page ran long; the lead has the height of the nest"
+  },
+  {
+   "say": "After a failed nesting the birds often use stuff of the old nest once more, above all what binds it.",
+   "on": [
+    "wp:Breeding/p5/s5"
+   ],
+   "why": "stood under the nests in two storeys and was cut for length"
+  },
+  {
+   "say": "Females have been seen to go for other females and to destroy the eggs of those.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the page ran long; the fight that ends in a fall is among the fun facts"
+  },
+  {
+   "say": "The male also sings a quiet song near his mate, and guards her while she feeds, builds or looks for a nest site.",
+   "on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the page ran long; the chip call and the guarding male are among the fun facts"
+  },
+  {
+   "say": "Some young have another father than the male of the territory they are found on, as blood tests showed.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Between 34 and 62 in a hundred fledglings survive that stage; chipmunks often kill newly fledged birds.",
+   "on": [
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p6/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Nesting high up means fewer robbed nests; all the same snakes, chipmunks, squirrels, raccoons and birds too, blue jays above all, take eggs and young.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Where forest is cut into pieces, brown-headed cowbirds get at its nests; tall forest interiors used to keep them away.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ],
+   "why": "needs a nest parasite explained, which the cited sentences do not do"
+  },
+  {
+   "say": "Most of the birds breed in Appalachian mountain forests; smaller numbers in forests elsewhere in Canada and the United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "Range has four lines already; told in the doubts for the map"
+  },
+  {
+   "say": "Once it was common southward to Mississippi and Alabama; with the forest lost there, the middle of its breeding range has moved north.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Range keeps to where the bird is today"
+  },
+  {
+   "say": "A stop on migration lasts 2 to 18 days in one place.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "the page ran long; the days of the whole migration are shown"
+  },
+  {
+   "say": "It has strayed to Iceland, and one bird reached Florianópolis in Brazil’s far southeast, over 2,500 km beyond its usual winter range.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s2"
+   ],
+   "why": "stray birds; Range keeps to where the bird regularly is"
+  },
+  {
+   "say": "The American Bird Conservancy and its partner in Colombia, Fundación ProAves, work to protect winter habitat; with partners in South America they wrote a conservation plan for the winter grounds in 2009.",
+   "on": [
+    "wp:Status_and_conservation/p3/s2",
+    "wp:Status_and_conservation/p3/s4"
+   ],
+   "why": "names of organisations; the reserve of 2008 is shown"
+  },
+  {
+   "say": "Among Neotropical migrant songbirds it is the one declining fastest.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "the small line under the falling numbers says nearly the same of the warblers of the USA, with figures"
+  },
+  {
+   "say": "Audubon painted two of the birds on a holly bush for his Birds of America, as Plate 48.",
+   "on": [
+    "wp:In_art_and_culture/p1/s1"
+   ],
+   "why": "about a picture this page cannot show"
+  },
+  {
+   "say": "A yearly festival of migratory birds in San Vicente, Colombia, honours it; it figures in a novel of 2010 by Jonathan Franzen and in an episode of Curious George.",
+   "on": [
+    "wp:In_art_and_culture/p2/s1",
+    "wp:In_art_and_culture/p3/s1",
+    "wp:In_art_and_culture/p4/s1"
+   ],
+   "why": "about people more than about the bird; the three fun facts are things the bird does"
+  },
+  {
+   "say": "Its genus name Setophaga is Greek for moth and eating; the bird came into that genus in 2011, when Dendroica was merged into it.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s7"
+   ],
+   "why": "Its names has four lines already, and they keep to the bird’s own two names, cerulea and rara"
+  },
+  {
+   "say": "It has been seen to hybridise with the northern parula, which points to a close kinship.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "A 1903 book: the breeding range is chiefly the Mississippi Valley, from its middle districts northward.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the breeding range is the newer; the book’s words stand in the box of the map among the places not drawn"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The nest’s height: Wikipedia has nests often above 30 m, the 1903 book 20–50 feet from the ground, which is far lower. Wikipedia’s stands on the face in the lead, the book’s words right under it.",
+  "The clutch: Wikipedia has 3 to 5 eggs, the 1903 book 4. Both are shown.",
+  "The length: Wikipedia gives about 11 cm. The 1903 book’s measures (length, wing, tail) come without a unit in the passage; in inches the length would be about 10 to 11.5 cm and agree, but the passage does not say inches, so the page shows none of them.",
+  "The wingspan: Wikipedia’s 20 cm stands alone; the card prints 20 as well. The book’s “wing 2.66” is the length of one wing, not a wingspan.",
+  "The weight: Wikipedia’s 8–10 g is the grown bird’s. Wikidata’s only mass is 1.49 gram, marked “birth weight”; it is shown under Nesting, named as Wikidata’s.",
+  "The winter lands: the 1903 book has the bird in winter south through Mexico, Central America and much of South America; the article has it winter in South America alone (the north, and the Andes down to Bolivia) and only cross Central America in spring. The map is the book’s and fills all three; the lines under it are the article’s, and the line under the map says that they name less land.",
+  "The map, the United States: “Eastern U. S.” fills the main part of the country whole, as “Lives”. “Breeds” is not drawn from the book: its sentence on the breeding range names the Mississippi Valley, a river’s valley that is no area of the map’s set, and does not say that the bird breeds wherever it is found.",
+  "The map, the winter fill: the book’s “much of S. America” fills the continent whole by the rule of names; Brazil’s south-east, where the article knows one stray bird far outside the winter range, is thus filled too. No sentence says the bird is missing from a land of South America, so nothing is taken out.",
+  "The map, Cuba: filled as “Lives” for the book’s “rare in Cuba”. The book says the bird is there, though rarely; it does not call it a straggler. The article names Cuba as a land it may cross in autumn.",
+  "The map, the places not drawn from the book: the British Provinces and New England are northern limits (the second reached rarely), the Alleghanies a range of mountains, the Plains and the Rocky Mts. western limits, Colorado a latitude, the Mississippi Valley a river’s valley.",
+  "The map, Ontario: filled whole as “Breeds” for the article’s sentence that has the breeding range run to its south (clause “end”; it joins the filled United States). Not added from the article: Tennessee, the other end of that range, and Alabama, Mississippi and Indiana, which lie inside the book’s fill; Canada as a whole, named for smaller numbers, since the smaller area Ontario is taken; Colombia, Venezuela and Bolivia, inside the book’s South America; Florida and Cuba on the autumn route (hedged with “may”); Iceland and Brazil (stray birds).",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article states the same status in two sentences and names no year; both are listed in status_read and neither is shown beside the status.",
+  "The name rara: the 1903 book heads the account with the species name rara, written with a mark of stress, and not with cerulea. That fits the article, which has Dendroica rara accepted from 1897 until the change was undone in 1903. The page tells both and does not say that the book was behind its time: no source says so.",
+  "The book’s heading points to a figure (Fig. 178). The packet sets no figure for this bird, so the page has no picture and opens with its lead.",
+  "The song: the article writes it out in letters; the page shows those eight words as Wikipedia’s own, in a marked block. Two words the article sets in quotation marks, for the male’s breast band and for a nest built on a nest, are not quoted on the page; it says the things in its own words.",
+  "“A quarrel is typically fought with song”: the article’s sentence speaks of typical conflict in the breeding season, between birds of one sex; the page’s fun fact keeps “typically” and “may”.",
+  "The reserve: the article says a partnership of the American Bird Conservancy and its Colombian partner created it, but not in so many words where it lies; the page does not say where.",
+  "The article’s list of close relatives gives one scientific name to the wrong English name; the page uses nothing from that sentence.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s). Not used from the card: its food (it prints a seed beside the invertebrate, and no source in hand has the bird eat seeds) and its line on the loss of population.",
+  "Length: 60 statements, the upper end of the guide’s aim, and about 1,200 words on the face; the map with its legend, its box and its two lines takes eight statements and a good part of the words. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

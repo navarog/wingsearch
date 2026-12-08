@@ -1,0 +1,50 @@
+{
+ "bird": "Urodynamis taitensis",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "breeds",
+   "words": "it migrates to New Zealand",
+   "fact": "map1",
+   "why": "“visits our country in the summer and breeds with us”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "WSM",
+   "kind": "lives",
+   "words": "the occurrence of this species in Samoa",
+   "fact": "map2"
+  },
+  {
+   "area": "TON",
+   "kind": "lives",
+   "words": "the Friendly, the Society, the Marquesas, and the Fiji groups of islands",
+   "fact": "map3"
+  },
+  {
+   "area": "FJI",
+   "kind": "lives",
+   "words": "the Friendly, the Society, the Marquesas, and the Fiji groups of islands",
+   "fact": "map3"
+  },
+  {
+   "area": "NFK",
+   "kind": "all-year",
+   "words": "Norfolk Island",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the Society, the Marquesas",
+   "why": "these are two of the groups of islands that the book lists",
+   "fact": "nd1"
+  },
+  {
+   "words": "no mention of its occurrence in any part of Australia or Tasmania",
+   "why": "the book says that the work it cites makes no mention of the bird there",
+   "fact": "nd3"
+  }
+ ]
+}

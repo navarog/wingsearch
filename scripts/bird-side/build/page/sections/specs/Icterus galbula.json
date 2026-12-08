@@ -1,0 +1,951 @@
+{
+ "bird": "Icterus galbula",
+ "slug": "baltimore-oriole",
+ "name": "Baltimore Oriole",
+ "sources": {
+  "wikipedia": "Baltimore_oriole",
+  "wikidata": "Q805774"
+ },
+ "why": [
+  "The lead is the colours behind the name: Wikipedia’s opening and the heading of the 1903 book both tell how the male’s orange and black brought the bird the name of Lord Baltimore, and the opening adds Maryland and a baseball team. A child sees the colours first.",
+  "The hanging nest, which the 1903 book praises, fills Nesting; there the two sources differ on who builds it, and both are shown. Wikipedia gives its measures with units, so the length stands on one ruler with the spread wings, and the two ages on another. The packet names no figure of the book, so the page has no picture. The map is the book’s, with three provinces of Canada added from one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Lord Baltimore’s colours",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The grown male is orange and black. Lord Baltimore, who lived in the 17th century, had colours like these on his coat of arms, and that likeness gave the bird its common name.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The orange differs from male to male: in some it looks yellowish, in others very deep and flaming. White wing bars are always there on a grown bird.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book describes the grown male: head, neck and back black; the rump and all the under parts from the throat fiery orange, stronger or weaker with age and season.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says “Baltimore” is not from the city of that name. It is from the title of Sir George Calvert, the first baron of Baltimore; the bird’s colours were chosen for his livery, or are like those of his coat of arms.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Maryland has it as its state bird. A baseball team, the Baltimore Orioles, is named after it and has it as its mascot.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–22",
+        "unit": "cm",
+        "as": "17–22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "23–32",
+        "unit": "cm",
+        "as": "23–32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "22.3–42",
+        "unit": "g",
+        "as": "22.3 to 42 g",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "On average:",
+        "stat": {
+         "id": "weight-avg",
+         "fig": "33.8",
+         "unit": "g",
+         "as": "33.8 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On breast and belly the grown female is a dull orange-yellow; above she is yellow-brown, and her wings are darker.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A young oriole looks much like the female. A young male gets his adult feathers only in the fall of his second year.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Large, leafy deciduous trees are where it is often found, high up. Deep forest is generally not its home.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Suburbs, parks in towns, farmland and orchards are places where it is often found in recent times, so long as they keep their woodlots.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Flowering canopy trees are its winter home in Mexico; often they stand above plantations where coffee is grown in shade.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s7",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "What it mainly eats is nectar, berries and insects. People often see it sipping at feeders put out for hummingbirds.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Perhaps its favourite prey is the forest tent caterpillar, a moth that it typically eats in the larval stage. It beats the caterpillar on a branch until the hairs that protect it come off, and then eats it.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Spiders, bugs, wasps, grasshoppers and beetles are eaten too.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–7",
+        "unit": "eggs",
+        "as": "three to seven eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "Eggs 4–6, oftenest 4 or 5",
+         "to": "Eggs 4–6, oftenest 4 or 5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12 to 14 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Nest height, usually",
+       "stat": {
+        "id": "height",
+        "fig": "7–9",
+        "unit": "m",
+        "as": "around 7 to 9 m",
+        "q": "about",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: a pouch like a bundle, tightly woven from whatever fine stuff of plants or animals is at hand. It sits at a branch’s end and hangs down underneath.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has both sexes work at the nest, diligently and intelligently.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "A 1903 book: the nest is shaped like a pouch, with a rather narrow entrance; its walls are firm but thin, so the hollow inside is comparatively large.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The norm is around four eggs. They measure 2.3 cm by 1.6 cm on average, and their colour runs from a pale grey to a bluish white.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "care1",
+      "say": "Both parents feed the hatched nestlings by regurgitation, and for two weeks the female broods them. After that the young begin to fledge; soon they are largely independent.",
+      "on": [
+       "wp:Breeding/p2/s7",
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Sweet whistles that are easy to recognise make up its short song. In letters it comes out something like “tyew”, “pyeer”, “peededoo”, “teer”.",
+      "on": [
+       "wp:Song_and_calls/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "A male sings to announce his territory and protect it. The female sings as well, to communicate, and when she guards her nest she has a distinctive call like a fierce screech.",
+      "on": [
+       "wp:Song_and_calls/p2/s3",
+       "wp:Song_and_calls/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "show1",
+      "say": "A male sets up a territory in spring and then displays to females: singing and chattering, he hops from one perch to the next in front of them.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "show1b",
+      "say": "He also bows to them, his wings lowered and his tail fanned.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "U. S.",
+       "to": "U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range1",
+       "from": "breeds nearly throughout its N. Am. range",
+       "to": "breeds nearly throughout its N. Am. range"
+      }
+     },
+     {
+      "area": [
+       "MEX",
+       "sub-central-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "S. in winter through Mexico and Central Am. to Panama",
+       "to": "S. in winter through Mexico and Central Am. to Panama"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "adjoining British Provinces",
+       "to": "adjoining British Provinces"
+      },
+      "why": "a group of provinces told only by where they lie (“adjoining”); the book names none of them here, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "in the interior N. to Saskatchewan",
+       "to": "in Brit. Am. to Assiniboia"
+      },
+      "why": "limits (“N. to”, “W. … to”): the book says how far north and west the bird goes, not that it fills those lands; the three states it names lie inside the United States, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "accidental in Cuba and the Shetland Islands",
+       "to": "accidental in Cuba and the Shetland Islands"
+      },
+      "why": "the book calls the bird accidental there: a straggler, not a bird of the place"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "the Gulf coast region probably only excepted",
+       "to": "the Gulf coast region probably only excepted"
+      },
+      "why": "a stretch of coast for which the map’s set has no area; the book says the bird probably does not breed there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “U. S.”; the map fills the United States whole, without Alaska and Hawaii, and draws it as “Breeds” because the book has the bird breed nearly throughout its North American range. The fill takes in the West beyond the book’s western limit, and the Gulf coast, where the book says it probably does not breed. Mexico and Central America are filled whole as “Winters”.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-ON",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Ontario"
+     }
+    },
+    {
+     "area": "CA-QC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Quebec"
+     }
+    },
+    {
+     "area": "CA-NB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Brunswick"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States (without Alaska and Hawaii), Mexico and Central America are filled from a 1903 book, each whole. Ontario, Quebec and New Brunswick are filled whole for a sentence of Wikipedia’s, which names only the south of the first two. Not drawn, though the lines below name them: the Canadian Prairies, and northern South America, where it also winters.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a common breeding bird of eastern North America, and it migrates. In summer its range reaches north-west to eastern Montana and the Canadian Prairies; eastward it takes in the south of Ontario and of Quebec, and New Brunswick; southward it crosses the eastern United States, as far as northern Georgia, Alabama and central Mississippi.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates for the winter, mostly to northern South America and Central America. Its winter range goes north to Mexico, and sometimes, in the United States, to the southern coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it pass north in late April and May, reaching the northern districts about the middle of May.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers went down by more than 1.5% a year between 1966 and 2015, all through the north and east of its breeding range.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "One of the causes was Dutch elm disease: it destroyed a meaningful share of the elm trees, the bird’s favourite places to nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pred1",
+      "say": "Predators often met at its nests can include domestic cats, tree squirrels, black-billed magpies, blue jays, American crows and common grackles.",
+      "on": [
+       "wp:Mortality/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Oldest known in the wild, in full years",
+        "stat": {
+         "id": "life-wild",
+         "fig": "11",
+         "unit": "years",
+         "as": "11 years",
+         "on": [
+          "wp:Mortality/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Longest recorded in captivity",
+        "other": true,
+        "stat": {
+         "id": "life-cap",
+         "fig": "14",
+         "unit": "years",
+         "as": "up to 14 years",
+         "q": "up to",
+         "on": [
+          "wp:Mortality/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "In full, the wild bird’s age was 11 years plus 7 months."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The only fruit it seems to like is ripe and dark in colour. It seeks out the reddest cherries, the deepest-purple grapes, the darkest mulberries; yellow cherries and green grapes it will ignore, even ripe ones.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Sometimes it “gapes”: it stabs its closed bill into a soft fruit, then opens it and laps up the juice with its tongue.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Male and female both give warning calls, an unmusical chatter, in a fight. Orioles of other species that are nearby and hear this chatter will answer the alarm and try to help in defending the territory.",
+      "on": [
+       "wp:Song_and_calls/p2/s5",
+       "wp:Song_and_calls/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book lists more names for it: Golden Robin, Fire-bird, Pea-bird, Hammock-bird, Hanging-bird and Hang-nest.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "From 1973 until 1995 it counted as one single species together with Bullock’s oriole of the west; the species was called the northern oriole. The reason: the two had been observed to interbreed.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, the Swedish naturalist, formally described it in 1758 and named it Coracias galbula.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives two measures of the bird, a length of 7.50–8.00 and an extent of 11.50–12.50, and names no unit beside them.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure without a unit says little to a child; the article’s figures in centimetres stand on the face (told in the doubts)"
+  },
+  {
+   "say": "Its bill is thick and pointed, its legs fairly long, its tail longish and its body sturdy, as is typical of the icterids.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a list of body parts; Size and look keeps the colours of the female and the young"
+  },
+  {
+   "say": "The male is a little larger than the female; among icterids that is a small difference.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In summer and on migration it also turns up in open woodland, at forest edges, in wetlands with some trees and among trees beside rivers.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "Habitat has three lines; the page ran long"
+  },
+  {
+   "say": "It adapts very well and can breed in secondary habitats of many kinds.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "“secondary habitat” would need explaining to a child of ten"
+  },
+  {
+   "say": "It looks for food in shrubs and trees, and also catches insects on short flights; it clambers, hovers and hangs among the leaves like an acrobat.",
+   "on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the page ran long; Food keeps what it eats"
+  },
+  {
+   "say": "The forest tent caterpillars it eats are at the stage that does most harm to trees, so the bird matters to the forest.",
+   "on": [
+    "wp:Feeding/p1/s7"
+   ],
+   "why": "a judgement on the ecosystem more than a fact a child would repeat"
+  },
+  {
+   "say": "Many people draw it to their gardens with oriole feeders: much the same food as in a hummingbird feeder, but the feeder is orange, not red, and has bigger perches.",
+   "on": [
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "about people’s feeders more than about the bird; the page ran long"
+  },
+  {
+   "say": "It is fond of halved oranges and grape jelly too, and in its winter quarters of the red arils of the gumbo-limbo.",
+   "on": [
+    "wp:Feeding/p2/s7"
+   ],
+   "why": "“arils” would need explaining; the page ran long"
+  },
+  {
+   "say": "Orioles that find a well-kept feeder bring their young to it.",
+   "on": [
+    "wp:Feeding/p2/s8"
+   ],
+   "why": "three fun facts were chosen before it; the page ran long"
+  },
+  {
+   "say": "Fat made in spring and fall from sugary foods, nectar and fruit among them, is the fuel for its migration.",
+   "on": [
+    "wp:Feeding/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Trees it regularly picks for the nest are apple, willow, maple, cottonwood and elm.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "Nesting is full; the elm comes back under Conservation"
+  },
+  {
+   "say": "An oriole whose nest, young or eggs are destroyed is not able to replace them with another clutch.",
+   "on": [
+    "wp:Breeding/p2/s9"
+   ],
+   "why": "Nesting is full, and the page ran long"
+  },
+  {
+   "say": "A 1903 book: the nest is commonly 5 or 6 inches deep, sometimes more, and less wide; it generally sits high in a large tree, out at the tip of a branch.",
+   "on": [
+    "size4"
+   ],
+   "why": "a measure in inches; the height in metres is the article’s figure, and Nesting is full"
+  },
+  {
+   "say": "A 1903 book describes the eggs as a shaded white, irregularly spotted, blotched, clouded and above all scrawled with blackish-brown, and gives their size without a unit.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s colours stand on the face; told in the doubts"
+  },
+  {
+   "say": "A 1903 book: the stuff of the nest varies without end, since scarcely anything that can be woven or fitted comes amiss.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line on the nest says as much"
+  },
+  {
+   "say": "A 1903 book counts it among the famous beauties of bird life, noted for its flash of colour, its diligent singing and its skill at the loom.",
+   "on": [
+    "nest1"
+   ],
+   "why": "praise more than a fact; the lead keeps the book’s account of the name and of the male’s colours"
+  },
+  {
+   "say": "Among its calls are a low chatter, an unusual nasal “veeer” and two high calls.",
+   "on": [
+    "wp:Song_and_calls/p1/s2"
+   ],
+   "why": "Behaviour and voice keeps the song; the page ran long"
+  },
+  {
+   "say": "The male’s song is described a second time as a whistle, clear in tone, in which pairs of notes are repeated 2 to 7 times; it lasts 1 to 2 seconds.",
+   "on": [
+    "wp:Song_and_calls/p2/s1"
+   ],
+   "why": "a second account of the song in the same article; the first, with the whistles written out, is shown"
+  },
+  {
+   "say": "In the breeding season grown males sometimes produce a “flutter-drum” noise at each other in flight, with their wings.",
+   "on": [
+    "wp:Song_and_calls/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Outside the mating season it is basically solitary. It is generally held to keep one mate, though mating outside the pair seems to be relatively common.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the second half is not for a child of ten; the page ran long"
+  },
+  {
+   "say": "A female may ignore the male’s display, or answer with song, calls or a quiver of her wings.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the page ran long; the male’s display is shown"
+  },
+  {
+   "say": "Grown birds are commonly killed by predators, and so, typically, are eggs, nestlings and fledglings.",
+   "on": [
+    "wp:Mortality/p1/s1"
+   ],
+   "why": "the line on the robbers of nests says who"
+  },
+  {
+   "say": "Birds of prey commonly take young and grown orioles alike, most of all the eastern screech owl, Cooper’s hawk and the sharp-shinned hawk.",
+   "on": [
+    "wp:Mortality/p1/s3"
+   ],
+   "why": "Conservation has four tiles; the robbers of nests are shown"
+  },
+  {
+   "say": "Barn owls, great horned owls and peregrine falcons sometimes take one when the chance comes, and merlins may do so on migration.",
+   "on": [
+    "wp:Mortality/p1/s4"
+   ],
+   "why": "Conservation has four tiles"
+  },
+  {
+   "say": "Where feeders appeal to them, some areas in the south of the United States may keep their orioles the whole winter.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "the page ran long; the winter line names the southern coast"
+  },
+  {
+   "say": "In the Midwest it lives side by side with Bullock’s oriole, a similar bird, and fertile hybrids of the two occur.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "Its names tells of the two birds once counted as one"
+  },
+  {
+   "say": "In Western Europe it is a rare vagrant; a 1903 book calls it accidental in Cuba and the Shetland Islands.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1"
+   ],
+   "why": "stray birds; the box of the map lists the book’s two places as not drawn"
+  },
+  {
+   "say": "Studies by James Rising, a zoology professor from Toronto, and by others found that the two birds did not in fact interbreed to a significant degree.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the page stood at 60 statements; the line on the northern oriole gives the years in which the two counted as one"
+  },
+  {
+   "say": "Linnaeus named America as the place it came from; in 1931 that was narrowed to Virginia. He drew on the “Baltimore-Bird” of Mark Catesby, an English naturalist, whose book came out from 1729 to 1732.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a detail of naming for grown-ups; Its names keeps three lines"
+  },
+  {
+   "say": "Icterus, its genus, holds 32 orioles of the New World; the bird has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "needs “genus” and “subspecies” explained"
+  },
+  {
+   "say": "“Oriole” goes back to the Latin aureolus, golden; the New World orioles are named after an Old World family that looks similar and is not related.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "the page stood at 60 statements"
+  },
+  {
+   "say": "Icterus is from a Greek word for a yellow bird whose sight was believed to heal jaundice; galbula is Latin for a yellow bird. Both are commonly held to mean the golden oriole. A 1903 book: “some small yellow bird of the ancients”.",
+   "on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4",
+    "H:s"
+   ],
+   "why": "the page stood at 60 statements; Its names keeps the English names and the first description"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Who builds the nest: the article says the female; the 1903 book has both sexes at work. Both are shown, the book’s in the small line under the article’s.",
+  "The clutch: the article gives three to seven with a norm of around four; the 1903 book 4–6, oftenest 4 or 5. Both are shown. Wikidata’s “litter size” is 4.5 (its source is a paper on clutch sizes): by its look a mean, and a count with a fraction is not shown.",
+  "The 1903 book’s measures (a length of 7.50–8.00, an extent of 11.50–12.50, eggs from 0.85 × 0.60 to 1.00 × 0.65) stand in passages that name no unit. The page does not guess one and shows none of them. Only the depth of the nest has a unit there (inches); it is among the candidates.",
+  "The weight: the sentence gives an average and a range. The range stands as the figure and the average under it; “On average:” carries the sentence’s word, which is no hedge the generator knows.",
+  "The nest’s height: the sentence says “usually” some words before the figure and “around” beside it. The figure shows “about”; the name over it carries “usually”.",
+  "The oldest wild bird: the sentence gives years and months. The ruler shows the full years, its row says so, and the note under it gives the months.",
+  "The article’s “Nearctic” and “Neotropics” are not used: the page names the lands the sentences name. The southern end of the summer range is given for two states with one “central”; the page says “Alabama and central Mississippi”, which holds on either reading.",
+  "The map, the book: “U. S.” fills the main part of the United States (the map’s set has the land twice; the book’s range ends westward near the Rocky Mountains, and the book does not name Alaska). It is drawn as “Breeds” for the book’s words that the bird breeds nearly throughout its range in North America; the Gulf coast, which the book excepts with a “probably”, lies inside the fill. “Adjoining British Provinces” is not drawn: the words name no province, and the lands the book then names in Canada (Saskatchewan, Keewatin, Assiniboia) are limits. Mexico and Central America are “Winters”; Panama, the book’s southern end, lies inside Central America.",
+  "The map, the article: Ontario, Quebec and New Brunswick are filled as “Lives” for the sentence on the summer range, which says that the birds live there in summer, not that they breed (clauses “part”, “part” and “named”). They join the filled United States. Not filled: the Canadian Prairies (no area of that name, and the sentence names no province), Montana, Mississippi, Alabama and Georgia (inside the book’s fill), northern South America (a part of a continent named by the continent), the United States’ southern coast in winter (a “sometimes”, and inside the fill), Western Europe (a rare vagrant).",
+  "Mexico: the map shows it as a winter land for the book’s words. The article puts most wintering birds in northern South America and Central America and names Mexico as the northern end of the winter range. Both stand: the map with the book’s words, the article’s in the line under it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its sentence on falling numbers stands as a line under Conservation.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); “diel cycle: diurnality”, whose source is given only as an item number and whose word is not one for a child of ten.",
+  "The name: the article says the male’s colours resemble those on Lord Baltimore’s coat of arms. The 1903 book says the name is not from the city, and that the bird’s colours were chosen for Calvert’s livery or resemble his coat of arms. Both are shown, each as its source’s.",
+  "The song: the sentence that writes the whistles out has a stray quotation mark; the page gives the four sounds in the sentence’s order, each in marks of its own. Another sentence of the article describes the male’s song otherwise (a clear whistle of paired notes); it is among the candidates.",
+  "“By regurgitation” is kept as the article’s word and is not explained.",
+  "The predators at the nest: the sentence goes on to say which birds are most commonly caught. It is not clear whether that is said of the cats alone or of all six animals, and the page leaves it out.",
+  "The game card prints a wingspan of 30 cm, inside the article’s 23–32 cm; a page shows only the card’s nest type.",
+  "The lead: the colours and the name are taken as what the bird is known for; the hanging nest, for which the 1903 book also praises it, stands under Nesting.",
+  "Length: 60 statements and nearly 1,300 words on the face; the map with its legend and lines takes about 300 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,715 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Motacilla cinerea",
+ "common": "Gray Wagtail",
+ "card": {
+  "id": 392,
+  "common": "Gray Wagtail",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 26,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Wagtails constantly move their tails up and down as they forage in the rocky areas in rivers.",
+  "power": "If you used all 4 types of action this round, gain 2 [wild] from the supply.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 271,
+   "page": "125",
+   "lines": [
+    [
+     271,
+     2
+    ],
+    [
+     271,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "125",
+     "text_layer": "THE GREY WAGTAIL. MOTACILLA MELANOPE, PallaS.",
+     "text": "THE GREY WAGTAIL. Motacilla melanópe, Pallas.",
+     "differences": [
+      {
+       "text_layer": "MOTACILLA MELANOPE, PallaS",
+       "scan": "Motacilla melanópe, Pallas"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Grey Wagtail”, Motacilla melanope, Pallas: the card's bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 271,
+   "page": "125",
+   "lines": [
+    [
+     271,
+     4
+    ],
+    [
+     271,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "125",
+     "text_layer": "This beautiful species, easily recognizable by the yellow tints of its under parts and its exceptionally long tail, is resident, or partially migratory, throughout those portions of the British Islands where streams are found in the vicinity of mountains, or even hills; but to the flat country and the sea-coast it is chiefly a visitor on migration and in winter.",
+     "text": "This beautiful species, easily recognizable by the yellow tints of its under parts and its exceptionally long tail, is resident, or partially migratory, throughout those portions of the British Islands where streams are found in the vicinity of mountains, or even hills; but to the flat country and the sea-coast it is chiefly a visitor on migration and in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 271,
+   "page": "125",
+   "lines": [
+    [
+     271,
+     19
+    ],
+    [
+     271,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "125",
+     "text_layer": "On the Continent the Grey Wagtail barely reaches the extreme south of Sweden, and is very rare in Northern Germany, while in Russia it is hardly found beyond the latitude of Moscow; but in the mountainous and even rolling ground of the central and southern parts of Europe it is fairly common; breeding down to the basin of the Mediterranean, where it is a resident, as it is also in the Canaries, Madeira and the Azores.",
+     "text": "On the Continent the Grey Wagtail barely reaches the extreme south of Sweden, and is very rare in Northern Germany, while in Russia it is hardly found beyond the latitude of Moscow; but in the mountainous and even rolling ground of the central and southern parts of Europe it is fairly common; breeding down to the basin of the Mediterranean, where it is a resident, as it is also in the Canaries, Madeira and the Azores.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 271,
+   "page": "125",
+   "lines": [
+    [
+     271,
+     25
+    ],
+    [
+     272,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 271,
+     "page": "125",
+     "text_layer": "Eastward, it is",
+     "text": "Eastward, it is",
+     "differences": []
+    },
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "found in summer across Asia (south of about 67° N. lat.) to Persia, Turkestan, the Himalayas, Northern China and Japan; wintering as far south as the Indo-Malayan islands, and down to Somali-land in Africa.",
+     "text": "found in summer across Asia (south of about 67° N. lat.) to Persia, Turkestan, the Himalayas, Northern China and Japan; wintering as far south as the Indo-Malayan islands, and down to Somali-land in Africa.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n270/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     5
+    ],
+    [
+     272,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "The nest is placed usually near a stream, in some rugged portion of a bank, occasionally among the stems of a shrub, frequently in a rough stone wall or some crevice of the rocks.",
+     "text": "The nest is placed usually near a stream, in some rugged portion of a bank, occasionally among the stems of a shrub, frequently in a rough stone wall or some crevice of the rocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     7
+    ],
+    [
+     272,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "In the Pyrenees, where the Grey Wagtail is very abundant, I observed a nest behind a pair of votive crutches at the entrance to the grotto at Lourdes.",
+     "text": "In the Pyrenees, where the Grey Wagtail is very abundant, I observed a nest behind a pair of votive crutches at the entrance to the grotto at Lourdes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     10
+    ],
+    [
+     272,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "The materials employed are moss, soft grass and fine roots, with abundance of hair for a lining.",
+     "text": "The materials employed are moss, soft grass and fine roots, with abundance of hair for a lining.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     11
+    ],
+    [
+     272,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "The eggs, usually 5 in number, are greyish-white, mottled with pale clay-colour, and sometimes marked with a few black hair-streaks at the larger end: measurements 75 by -55 in.",
+     "text": "The eggs, usually 5 in number, are greyish-white, mottled with pale clay-colour, and sometimes marked with a few black hair-streaks at the larger end: measurements ·75 by ·55 in.",
+     "differences": [
+      {
+       "text_layer": "75 by -55",
+       "scan": "·75 by ·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     14
+    ],
+    [
+     272,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "Two broods are occasionally reared in the season; the first eggs being laid in April; and the male takes his share in the task of incubation.",
+     "text": "Two broods are occasionally reared in the season; the first eggs being laid in April; and the male takes his share in the task of incubation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     16
+    ],
+    [
+     272,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "The food consists of aquatic and other insects, small molluscs and crustaceans; and at the baths of Dax in the Landes, a pair of birds which frequented the courtyard of the hotel used to enter the open windows of the thronged corridors, with the utmost familiarity, in search of flies.",
+     "text": "The food consists of aquatic and other insects, small molluscs and crustaceans; and at the baths of Dax in the Landes, a pair of birds which frequented the courtyard of the hotel used to enter the open windows of the thronged corridors, with the utmost familiarity, in search of flies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     20
+    ],
+    [
+     272,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "The call-note is a sharply uttered zis zi.",
+     "text": "The call-note is a sharply uttered zis zi.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     21
+    ],
+    [
+     272,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "In its constant and rapid movements this species resembles its allies, but it is decidedly more addicted to perching on trees by the side of streams.",
+     "text": "In its constant and rapid movements this species resembles its allies, but it is decidedly more addicted to perching on trees by the side of streams.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     33
+    ],
+    [
+     272,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "Length from 7 to 7 -5 in., depending upon the length of the tail, which is variable; wing t^-t^ in.",
+     "text": "Length from 7 to 7·5 in., depending upon the length of the tail, which is variable; wing 3·3 in.",
+     "differences": [
+      {
+       "text_layer": "7 -5",
+       "scan": "7·5"
+      },
+      {
+       "text_layer": "t^-t^",
+       "scan": "3·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 272,
+   "page": "126",
+   "lines": [
+    [
+     272,
+     34
+    ],
+    [
+     272,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 272,
+     "page": "126",
+     "text_layer": "wing t^-t^ in.",
+     "text": "wing 3·3 in.",
+     "differences": [
+      {
+       "text_layer": "t^-t^",
+       "scan": "3·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n271/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "nest2",
+     "range2",
+     "nest3",
+     "nest4",
+     "habitat2",
+     "nest5",
+     "nest6",
+     "food1",
+     "voice1",
+     "habits2",
+     "size2",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 271,
+   "parts": [
+    [
+     "In Wales and",
+     "the northward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 271,
+   "parts": [
+    [
+     "In Scotland it",
+     "and Shetlands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 271,
+   "parts": [
+    [
+     "It breeds throughout",
+     "familiar species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 272,
+   "parts": [
+    [
+     "The adult male",
+     "pale brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "nest2",
+  "range2",
+  "nest3",
+  "nest4",
+  "habitat2",
+  "nest5",
+  "nest6",
+  "food1",
+  "voice1",
+  "habits2",
+  "size2",
+  "wing"
+ ]
+}

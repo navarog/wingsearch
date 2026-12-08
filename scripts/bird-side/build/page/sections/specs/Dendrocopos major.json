@@ -1,0 +1,1007 @@
+{
+ "bird": "Dendrocopos major",
+ "slug": "great-spotted-woodpecker",
+ "name": "Great Spotted Woodpecker",
+ "sources": {
+  "wikipedia": "Great_spotted_woodpecker",
+  "wikidata": "Q26209"
+ },
+ "why": [
+  "The lead is the drumming: Wikipedia tells how fast it is, what it is for and which of the pair does it, and the 1899 book describes the noise. The count of strikes in a second stands in a line, since the build has no unit for it.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, the heights the bird reaches in three parts of its range, and the bird against the depth of its nest hole. The map is filled from the 1899 book for Britain and the Canaries; five more lands come from three sentences of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf475",
+  "alt": "An old black-and-white engraving of one bird clinging upright to a rough tree trunk, seen from the side with its bill pointing left. It has a straight, pointed bill, a dark cap, a pale face and belly, a dark back with a large white patch at the shoulder, and rows of white spots across its dark wing.",
+  "credit": "From Saunders, 1899, p. 275, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The drummer",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It drums on dead branches and trees, and now and then on suitable things that people have made. Drumming keeps the two adults of a pair in touch and announces that a territory is owned.",
+      "on": [
+       "wp:Voice/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Where it lives, no other woodpecker drums as fast: around 10 to 16 strikes each second. The sound carries far. A burst typically lasts one second, but the bird repeats it often.",
+      "on": [
+       "wp:Voice/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Both sexes drum, but the male far more often, and mostly between mid-January and the time when the young have fledged.",
+      "on": [
+       "wp:Voice/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book says the male often makes a loud, vibrating noise by hammering rapidly with his bill on the bark of a tree.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–24",
+        "unit": "cm",
+        "as": "20–24 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "34–39",
+        "unit": "cm",
+        "as": "34–39 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "70–98",
+        "unit": "g",
+        "as": "70–98 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Medium-sized and pied: black and white. Above, it is a glossy blue-black, with a large white patch on the shoulder; the lower belly and the feathers under the tail are scarlet.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s nape, the back of the neck, has a patch of crimson; a female has none there and otherwise looks like him. On a young bird the top of the head is red.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is at home in woodland of many kinds: broadleaf, conifer or a mix of the two. It also lives in places that have been altered, such as olive groves, gardens and parks.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Europe",
+        "stat": {
+         "id": "alt-eu",
+         "fig": "2,000",
+         "unit": "m",
+         "as": "up to 2,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Morocco, up to",
+        "stat": {
+         "id": "alt-mar",
+         "fig": "2,200",
+         "unit": "m",
+         "as": "2,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Central Asia, up to",
+        "other": true,
+        "stat": {
+         "id": "alt-asia",
+         "fig": "2,500",
+         "unit": "m",
+         "as": "2,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Heights above sea level. It is found from sea level up to the tree line."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s1",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "acorns",
+        "to": "acorns"
+       }
+      }
+     ],
+     "tiles_note": "“Insect larvae” and “ants” are Wikipedia’s words; “acorns” is an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats animals and plants alike. It digs the larvae of beetles out of trees and takes many other small creatures without backbones, among them spiders, ants and grown beetles.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It may raid the nests of tits and other birds that breed in holes, taking eggs and chicks.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How deep it chisels for larvae",
+       "stat": {
+        "id": "depth",
+        "fig": "10",
+        "unit": "cm",
+        "as": "up to 10 cm",
+        "on": [
+         "wp:Feeding/p4/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Its tongue can reach past the bill",
+       "stat": {
+        "id": "tongue",
+        "fig": "40",
+        "unit": "mm",
+        "as": "40 mm",
+        "on": [
+         "wp:Feeding/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It chisels a hole to get at a larva and traps the soft insect with its tongue, which is covered in bristles and sticky spit. The tongue’s bone has long, bendy “horns” that wind round the skull and can slide forward; that is why it reaches so far.",
+      "on": [
+       "wp:Feeding/p4/s1",
+       "wp:Feeding/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, typically",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six glossy white eggs",
+        "on": [
+         "wp:Breeding/p5/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "6–7 eggs",
+         "to": "6–7 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–12",
+        "unit": "days",
+        "as": "10–12 days",
+        "on": [
+         "wp:Breeding/p5/s3"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "From hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "20–23",
+        "unit": "days",
+        "as": "20–23 days",
+        "on": [
+         "wp:Breeding/p5/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The pair dig a new nest hole, normally in a tree, which may be living or dead; the male does most of the chiselling. The hole has no lining, though chips of wood from the digging may cover its floor.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s5",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "label": "How deep the nest hole is",
+        "other": true,
+        "stat": {
+         "id": "hole",
+         "fig": "25–35",
+         "unit": "cm",
+         "as": "25–35 cm",
+         "on": [
+          "wp:Breeding/p3/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are glossy white. One measures 27 mm by 20 mm and weighs about 5.7 g.",
+      "on": [
+       "wp:Breeding/p5/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Much of its time goes on climbing trees, and its body is fitted for that. On each foot two toes point forward and two point back. Its stiff tail feathers prop it against the trunk.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Hammering makes great forces, which could harm the bird. A muscle braces the hinge between the skull and the upper half of the bill against the shock, and the outer layer of that upper half takes up much of the force. Narrow nostrils give protection from flying bits.",
+      "on": [
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2",
+       "wp:Behaviour/p2/s3",
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost1",
+      "say": "By night, and sometimes by day, it roosts in old nest holes that other woodpeckers dug.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a sharp “kik”. When disturbed, a bird may repeat it as a wooden rattle.",
+      "on": [
+       "wp:Voice/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "fairly distributed throughout the wooded portions of England",
+       "to": "fairly distributed throughout the wooded portions of England"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "scarce in Wales",
+       "to": "scarce in Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "in Scotland",
+       "to": "breeding in the south-east"
+      }
+     },
+     {
+      "area": "su-ESC",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "In the Canaries our northern form occurs",
+       "to": "In the Canaries our northern form occurs"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "habitat4",
+       "from": "Scandinavia",
+       "to": "where it breeds"
+      },
+      "why": {
+       "id": "map5w",
+       "say": "the book says “where it breeds”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "habitat4"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "nowhere in the British Islands",
+       "to": "abundant"
+      },
+      "why": "“the British Islands” is no one area of the map’s set, for the name holds several lands together"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat4",
+       "from": "has wandered to the Færoes",
+       "to": "has wandered to the Færoes"
+      },
+      "why": "the book says the bird has wandered there, which the page takes for a straggler"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat4",
+       "from": "up to 70° N. lat.",
+       "to": "up to 70° N. lat."
+      },
+      "why": "a limit (“up to”): how far north in Scandinavia the book has the bird breed"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat4",
+       "from": "regularly visits Heligoland in autumn",
+       "to": "regularly visits Heligoland in autumn"
+      },
+      "why": "the book has the bird there as a regular visitor in autumn, doubtless on its migration: a place it passes through, not one where it stays"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Wales and Scotland are each filled whole, though the book has the bird in the wooded parts of England, scarce in Wales and, in Scotland, only lately found breeding in the south-east. For the book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole, though the book has the bird breed there only up to 70° N.",
+    "on": [
+     "habitat2",
+     "nest1",
+     "habitat4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IRL",
+      "su-NIR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s3",
+      "from": "Ireland",
+      "to": "Northern Ireland"
+     }
+    },
+    {
+     "area": "MAR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p2/s3",
+      "from": "Morocco"
+     }
+    },
+    {
+     "area": [
+      "DZA",
+      "TUN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Description/p2/s4",
+      "from": "Algeria",
+      "to": "Tunisia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for the five lands marked “Wikipedia”. The first line below says far more than the map: only lands that a source names are filled, not the rest of Europe, nor Asia as far as Japan.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs right across Europe and Asia, with Ireland at one end and Japan at the other, and in North Africa between Morocco and Tunisia. It is missing only where the land is too cold or too dry for the woods it needs.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Mostly it stays all year where it lives. In the north of its range, though, big movements can happen when pine and spruce cones are short.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Young birds tend to wander from where they hatched: often as far away as 100 to 600 km, and now and then up to 3,000 km.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate puts the number of these woodpeckers at 73.7 to 110.3 million in all, 35% of them in Europe.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Europe its numbers have grown: forests were planted, which gives it places to breed, and there is more dead wood to be had. It gains, too, from being at ease in many kinds of woodland and close to people.",
+      "on": [
+       "wp:Status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Hard winters are a problem for it, and woodland broken into small pieces can cause trouble locally.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Oldest known age",
+       "stat": {
+        "id": "oldest",
+        "fig": "11",
+        "unit": "years",
+        "as": "just over 11 years",
+        "on": [
+         "wp:Breeding/p6/s2"
+        ],
+        "q": "over"
+       },
+       "whose": "The average life span is not known."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Even in the early 1900s people believed that this drumming might come from the voice. Only in 1943 was it proved at last to be purely mechanical: no voice is in it.",
+      "on": [
+       "wp:Voice/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Ireland lost this woodpecker in the 1600s, when its forests were cut down. The bird has come back by itself: in 2007 nesting was first proved, in County Down, and by 2021 it had reached every county but Mayo.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It will hammer hard things on an “anvil”: above all the cones of larch, spruce and pine, but also nuts, fruit and insects with hard bodies.",
+      "on": [
+       "wp:Feeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Dendrocopos, the first half of its scientific name, is built from two Greek words: kopos means “striking” and dendron means “tree”. The second half, major, is from the Latin maior, “greater”.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus described the bird in 1758 and called it Picus major. In 1816 Carl Ludwig Koch, a German naturalist, moved it to the genus it is in now.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is strongly territorial. A territory is typically about 5 ha, kept all year round, and mainly the male defends it.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page passed 60 statements when a fourth place was listed as not drawn; a size in hectares says little to a child"
+  },
+  {
+   "say": "An 1899 book says it is often thought rarer than it is, being retiring and keeping to the higher branches of trees.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the page ran long; Habitat keeps the article’s line and the ruler of heights"
+  },
+  {
+   "say": "In the north, conifer seeds and nuts matter most as food in winter, and can then give over 30% of the energy the bird needs.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "Food has four tiles, and the share would need a long name over it to stay true"
+  },
+  {
+   "say": "It also eats buds, berries and the sap of trees; for the sap it drills holes in rings round a trunk.",
+   "on": [
+    "wp:Feeding/p2/s2"
+   ],
+   "why": "Food is full, and three fun facts were chosen before it"
+  },
+  {
+   "say": "At bird feeders it takes seeds, suet and scraps; it may eat carrion, molluscs and crustaceans as well.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "a list; the line on its food names the main things"
+  },
+  {
+   "say": "Its repeated visits can destroy a colony of house martins.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "the small line on nest raids says enough for a child"
+  },
+  {
+   "say": "The nest hole is usually less than 8 m up and never under 0.3 m, though now and then far higher.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "Nesting has four tiles; the depth of the hole is drawn"
+  },
+  {
+   "say": "The way into the nest is 5–6 cm wide.",
+   "on": [
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "the page passed 60 statements; the ruler keeps the bird and the depth of its hole"
+  },
+  {
+   "say": "By day either parent sits on the eggs, by night the male; both feed the naked chicks and clean the nest.",
+   "on": [
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "the page ran long; the days on the eggs are shown"
+  },
+  {
+   "say": "Once the young have fledged, each parent looks after a share of them for about ten days.",
+   "on": [
+    "wp:Breeding/p5/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Only one brood is raised in a year; laying runs from the middle of April into June.",
+   "on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p5/s2"
+   ],
+   "why": "plain dates; Nesting is full"
+  },
+  {
+   "say": "An 1899 book: the eggs are creamy-white and laid on the bare wood about the middle of May, and several holes are often cut before the bird is satisfied.",
+   "on": [
+    "nest3",
+    "nest2"
+   ],
+   "why": "the article’s lines say as much of today; the book’s clutch is shown under the figure"
+  },
+  {
+   "say": "An 1899 book writes the note as a sharp keek or gick.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the article’s way of writing the call stands in the line; one is enough"
+  },
+  {
+   "say": "An 1899 book: in the wild it usually climbs upward slantwise or in a spiral; kept birds were seen to come down in jerks, tail first.",
+   "on": [
+    "range3"
+   ],
+   "why": "the page ran long; the article’s line on climbing is shown"
+  },
+  {
+   "say": "In winter, birds of the highlands often come down to lower ground.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book calls it an irregular migrant from the Continent to Britain, seen in autumn especially along the east coast.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "Range has its tiles; the article’s line on movements is shown"
+  },
+  {
+   "say": "Stray birds have got as far as Iceland, Hong Kong and the Faroe Islands, and a few have been seen in North America.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "strays, not part of the range; the map leaves those lands plain"
+  },
+  {
+   "say": "On the Isle of Man it has nested since 2009.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "a small island; the story of Ireland is told among the fun facts"
+  },
+  {
+   "say": "Authors count from 14 to nearly 30 subspecies; the northern forms are larger and whiter below.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Description/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "After breeding a grown bird changes all its feathers; that needs about 120 days.",
+   "on": [
+    "wp:Moult/p1/s1"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Sparrowhawks and goshawks hunt it.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "On Tenerife and Gran Canaria the use made of the pine forests may come to threaten the woodpeckers there.",
+   "on": [
+    "wp:Status/p2/s4"
+   ],
+   "why": "a possible threat to two island forms; Conservation keeps to the species as a whole"
+  },
+  {
+   "say": "Its numbers are held to be large, and steady or rising a little, in Britain above all.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the line on Europe’s growing numbers says the same more plainly"
+  },
+  {
+   "say": "A pair stays together for one breeding season and often parts before the next.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A study in Japan found its nests in trees of many families.",
+   "on": [
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "a list of tree names"
+  },
+  {
+   "say": "It has a courtship call too, heard mostly while the male flies in display.",
+   "on": [
+    "wp:Voice/p1/s2",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the usual call is shown"
+  },
+  {
+   "say": "An 1899 book heads its account “Great Spotted Woodpecker” and spells the scientific name Déndrocopus major.",
+   "on": [
+    "H:s"
+   ],
+   "why": "an old spelling without a story"
+  },
+  {
+   "say": "An 1899 book gives the folded wing as 5·5 inches (14.0 cm).",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing, not the wingspan"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 20–24 cm; the 1899 book’s 9·4 inches are 23.9 cm, inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia’s 34–39 cm stands alone. Wikidata’s 36 cm (its source is a page of the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 41, which lies above it.",
+  "The weight: Wikipedia’s 70–98 g stands. Wikidata’s 89 gram, marked “adult weight”, lies inside it and is not shown. Wikidata’s other mass, 5.7 gram marked “birth weight”, is not shown; the article gives 5.7 g as the weight of one egg.",
+  "The clutch: Wikipedia has four to six eggs and calls that the typical clutch; the 1899 book has 6–7. Both are shown. The figure’s own words could not hold “typical” within eight words, and a second reader doubted the figure without it; the name over the figure now says “typically”. Wikidata’s “litter size” is 5.9, no whole number, and is not shown.",
+  "Days on the eggs: Wikipedia gives 10–12, Wikidata 15 (its source: the British Trust for Ornithology). The two do not agree; both are shown, Wikipedia’s as the figure and Wikidata’s in a small line under it.",
+  "The drumming’s speed, 10 to 16 strikes in a second, stands in a line and not as a figure: the build has no unit for strikes. A request is written.",
+  "The heights: the article’s sentence sets its “up to” once, before the first of three heights. The first row carries the hedge in its figure; the other two carry it in the row’s name.",
+  "The lead: the drumming is taken as what the bird is known for. Its chiselling for food and its long tongue stand under Food.",
+  "“Fledged” is kept as the article’s word in the lead; Nesting names the days from hatching to fledging.",
+  "The map, Britain: England, Wales and Scotland are filled whole from the 1899 book, all as “Lives”. The book has the bird in the wooded parts of England (rare as a breeder north of Durham, and in treeless Cornwall), scarce in Wales, and in Scotland lately found breeding only in the south-east, though it once nested up to the Moray basin and autumn migrants occur from the Shetlands and Orkneys southward. Scotland could be read as a land named for one district; the page reads the south-east as a part, which fills the land. The line under the legend was worded three times: a second reader doubted first that “About this map” lists every place the book names, then a sentence on Heligoland and the northern isles; it now says only what is filled whole.",
+  "The map, the names not drawn: “the British Islands” and “Scandinavia” each hold several lands together and are not drawn (on the Herring Gull’s page of this batch a second reader doubted such fills). So Norway and Sweden stay plain, though the book has the bird breeding in Scandinavia up to 70° N. The Færoes, where the book says it has wandered, are not drawn. Heligoland is not drawn either: no area of the set has that name, but a second reader, who is not given the set, doubted that reason, so the page gives the one the book’s words carry (a regular visitor in autumn, doubtless on migration). The Shetlands and Orkneys, from which the book has autumn birds southward, and Durham, Cornwall, Brecon and the Moray basin lie inside lands that are filled and are not listed.",
+  "The map, the Canaries: filled whole for the book’s few words; the article places its two island forms on Tenerife and Gran Canaria.",
+  "The map, Wikipedia’s places: Ireland and Northern Ireland (the sentence on where their birds came from names both), Morocco, and Algeria with Tunisia (the sentences on the forms that live there); clause “named” each time. Not added: Japan, which the range sentence names as an end that would stand far apart from the other fills; Corsica and Sardinia; the Isle of Man; China, named only by its adjective. So the map shows the west end of a range that the first line under it carries to Japan, and the line under the map says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year. A third sentence the generator finds speaks of the bird’s loss from Ireland, not of a Red List status.",
+  "Ireland: the article’s sentences speak of the island and of its counties; the fun fact keeps their names (County Down, every county but Mayo) and does not say in which state a county lies.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the nineteen “main food source” statements, which name no source, and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture shows one bird; the page says only what can be seen, and not whether it is a male or a female.",
+  "Length: 60 statements and about 1,270 words on the face, above the guide’s aim. The map’s legend in the book’s own words, the lines of Range and four rulers take a good part of them. The line on the territory (about 5 ha) went to the candidates when Heligoland was listed, to keep the page at 60 statements.",
+  "Third pass (the builder, 7 Dec 2026), by the owner’s map rulings of that day and the answers to DECISION A; the map’s part alone is changed and every changed item was read again. The book’s “Scandinavia” now fills the main part of Norway and Sweden (ruled), as “Breeds”; the limit of 70° N. is listed as not drawn."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p3/s1",
+   "why": "no Red List status: the sentence tells that the bird was lost from Ireland in the 1600s and has come back since"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "bird": "Bubo virginianus",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "all-year",
+   "words": "a common inhabitant of North America at large",
+   "fact": "map1",
+   "why": "“It is non-migratory”",
+   "why_fact": "map1w"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "throughout Eastern N. Am., N. to Labrador, W. to the E. edge of the Great Plains",
+   "why": "the range of one form of the bird: a part of a continent, told by a direction, with two limits (“N. to”, “W. to”)",
+   "fact": "nd1"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "sub-caribbean",
+   "words": "West Indies",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ]
+}

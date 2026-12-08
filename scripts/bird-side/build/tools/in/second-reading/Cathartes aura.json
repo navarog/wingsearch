@@ -1,0 +1,105 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style). The stress mark of au'ra is printed as a straight tick, in the same place as in the words.",
+   "words": "C. au'ra. (Vox barb., name of the bird. Figs. 478, 479.) Common Turkey Vulture. Turkey Buzzard."
+  },
+  "g-1": {
+   "same": true,
+   "note": "Printed in capitals with the stress mark, as in the words. g-1, g-2 and g-3 show the same lines of the page.",
+   "words": "CATHAR'TES."
+  },
+  "g-2": {
+   "same": true,
+   "words": "kathartes, a purifier."
+  },
+  "g-3": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (type style).",
+   "words": "Turkey Buzzards."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "look-2": {
+   "same": true,
+   "words": "Head red, from livid crimson to pale carmine, with whitish specks usually; bill dead white; feet flesh-colored; iris brown."
+  },
+  "size-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "size-2": {
+   "same": true,
+   "note": "The dash between the two lengths stands at a line end in the print.",
+   "words": "Length 2¼–2½ feet; extent about 6 feet; wing 2 feet or less; tail a foot or less"
+  },
+  "extent-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "extent-2": {
+   "same": true,
+   "words": "extent about 6 feet"
+  },
+  "weight-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "weight-2": {
+   "same": true,
+   "words": "Weight 4–5 pounds."
+  },
+  "nestlings-1": {
+   "same": true,
+   "words": "Nestlings covered with whitish down"
+  },
+  "range-1": {
+   "same": true,
+   "words": "U. S. and British provinces, S. through Central and S. Am.; N. in Saskatchewan to about 55°; resident N. to about 40° on the Atlantic side, and a few degrees farther on Pacific coast, beyond which migratory, being starved out in winter; casual in New England; breeds in most of range."
+  },
+  "nest-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "as a Hawk or Heron, is used",
+     "picture_has": "as a Hawk or Herou, is used",
+     "class": "letter"
+    }
+   ],
+   "note": "The last letter of Heron is printed open at the top and closed at the foot, like a u (Herou), unlike the other n's of the same line. It may be a turned or worn n; it cannot be read for certain as n. Everything else agrees.",
+   "words": "Nests ordinarily on or near ground, in hollow stumps or logs, generally in communities; but sometimes in hollows of dead tree-tops at a great height, or again on rocky ledges; in some instances the old nest of another bird, as a Hawk or Heron, is used.",
+   "then": "corrected: enlarged to 400 %, the last letter of “Heron” has the shape of a u in the print (an n set upside down, or worn); the passage now ends before that clause, at “on rocky ledges”; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All the words given stand in the picture, on its second and third lines, and agree letter for letter and mark for mark. The print sets a space before each semicolon (communities ; and ledges ;), which is width of spaces only. The hyphen of tree-tops stands inside a line, so it belongs to the word. The print goes on after ledges with a semicolon and more words, which are not compared.",
+    "words": "Nests ordinarily on or near ground, in hollow stumps or logs, generally in communities; but sometimes in hollows of dead tree-tops at a great height, or again on rocky ledges"
+   }
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "The picture is of low resolution; 'Eggs commonly 2,' can be read and agrees.",
+   "words": "Eggs commonly 2,"
+  },
+  "eggs-2": {
+   "same": true,
+   "words": "sometimes 1, rarely 3, from 2.75 × 1.85 to 3.15 × 1.95, white or creamy, variously spotted and blotched with different browns, and with lavender or purplish-drab shell-markings, only exceptionally immaculate; they are laid from the middle of February on our southern border, to June in the highest latitudes frequented by the bird."
+  },
+  "young-1": {
+   "same": true,
+   "words": "The young are fed with filth, by regurgitation, like squabs and various altricial water-birds."
+  },
+  "possum-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print and in the words, with the comma inside the closing mark in both.",
+   "words": "This Vulture has a curious habit of “playing possum,” by simulating death when wounded and captured; the feint is admirably executed and often long protracted."
+  },
+  "sailing-1": {
+   "same": true,
+   "words": "They are noted for their extraordinary powers of sailing flight."
+  }
+ }
+}

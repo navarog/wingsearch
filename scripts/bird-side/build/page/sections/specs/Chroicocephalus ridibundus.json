@@ -405,7 +405,7 @@
      },
      {
       "area": [
-       "NOR",
+       "su-NOR",
        "SWE",
        "su-RUE"
       ],
@@ -487,7 +487,7 @@
    },
    "which": {
     "id": "which",
-    "say": "Each land is filled whole, though the book speaks of the south of Norway and Sweden, of Northern India and of the temperate portions of Siberia. Siberia is drawn as Russia in Asia, Asia Minor as Turkey. The Færoes, where the book knows one nesting place, are not filled; “About this map” lists more that the book names and the map leaves out, the “rest of Europe” among it.",
+    "say": "Each land is filled whole, Norway as its main part, though the book speaks of the south of Norway and Sweden, of Northern India and of the temperate portions of Siberia. Siberia is drawn as Russia in Asia, Asia Minor as Turkey. The Færoes, where the book knows one nesting place, are not filled; “About this map” lists more that the book names and the map leaves out, the “rest of Europe” among it.",
     "on": [
      "nests",
      "europe",
@@ -878,7 +878,8 @@
   "The call is given as the article writes it, “kree-ar”, inside a line of the page’s own.",
   "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
   "The second readings: round 601 doubted four items. The line on the look set the book’s pink tinge of the male beside “the same plumage” (now told apart, each with its source); the breeding range said “across northern Asia” where the sentence has “much of” (now “much of” both); the note under the food pictures named the picture that is not yet read (the clause is gone); and the fill of Europe (above).",
-  "Length: 60 statements and about 1,450 words on the face; the map’s legend, with nine places in the sources’ own words, makes Range the longest part. To stay at sixty, the line on winter flocks went to the candidates when the map gained its two places from Wikipedia."
+  "Length: 60 statements and about 1,450 words on the face; the map’s legend, with nine places in the sources’ own words, makes Range the longest part. To stay at sixty, the line on winter flocks went to the candidates when the map gained its two places from Wikipedia.",
+  "Mended on 7 Dec 2026 for the owner’s ruling of that day: a land of Europe is drawn as its main part where the source speaks of the bird in Europe. Norway, where the book has the bird nest sparingly in the south, is drawn as its main part; Svalbard and Jan Mayen are no longer filled."
  ],
  "status_read": []
 }

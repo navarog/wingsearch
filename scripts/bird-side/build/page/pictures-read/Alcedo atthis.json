@@ -1,0 +1,25 @@
+{
+ "bird": "Alcedo atthis",
+ "readings": [
+  {
+   "figure": "blanford1895-leaf136",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird’s head, seen from the side and facing right. It has a long, straight, dark bill that ends in a sharp point, a dark crown with fine pale marks and a pale throat.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white printed line figure of a bird's head in profile, facing right, with a long, straight, solid black bill that tapers to a sharp point; the crown is dark with rows of small pale flecks, and the throat is white with only a few fine dashes, closed below by a thin line. Everything the line says can be seen and it adds nothing that is not there. It leaves out that this is a kingfisher's head (the printed caption under it on the page reads Fig. 35, Head of A. ispida), that a dark band runs across the cheek below a pale streak behind the base of the bill, that the eye is hardly to be made out, and that the head is cut off at the neck with ragged feather ends at the left.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "blanford1895-leaf136",
+   "kind": "credit",
+   "text": "From Blanford, 1895, p. 123, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page shows the printed number 123 beside the running head ALCEDO, so the page number agrees. On the whole page the figure stands in the upper half, below the first ten lines of text and just above the middle, so upper part is right, though above the middle would be more exact. I searched all four quarters and found no name, initials, monogram or title on the figure; the only lettering near it is the printed caption beneath it, which lies outside the cut. The author Blanford and the year 1895 cannot be seen on these pictures, so I did not judge them.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

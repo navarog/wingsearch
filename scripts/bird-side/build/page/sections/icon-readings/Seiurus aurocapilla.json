@@ -1,0 +1,14 @@
+{
+ "bird": "Seiurus aurocapilla",
+ "readings": [
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries seen from the side, each a round fruit with a dent at the top, hanging on long thin stalks that meet at one point, with one leaf at the top (could also be: other small stalked round fruits or berries, such as crab apples; cherries are much likelier)",
+   "verdict": "fits",
+   "note": "The picture shows three cherries on their stalks with a leaf, a plain example of the group fruit.",
+   "round": "701"
+  }
+ ]
+}

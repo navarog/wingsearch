@@ -1,0 +1,355 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ixoreus naevius",
+ "common": "Varied Thrush",
+ "card": {
+  "id": 497,
+  "common": "Varied Thrush",
+  "set": "promoCA",
+  "points": 5.0,
+  "wingspan_cm": 36,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Varied thrushes mostly eat invertebrates during the summer but favor seeds and fruits in winter.",
+  "power": "For each bird in your [forest] with [invertebrate] or [fruit] in its food cost, including this one, cache 1 [invertebrate] or [fruit] on this bird from the supply.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 307,
+   "page": "251",
+   "lines": [
+    [
+     307,
+     4
+    ],
+    [
+     307,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "H. nae'via. (Lat. nrnvia, spotted, varied; ncevus, a birth-mark. Figs. 117, 118.) Varied Thrush. Oregon Robin.",
+     "text": "H. næ'via. (Lat. nævia, spotted, varied; nævus, a birth-mark. Figs. 117, 118.) Varied Thrush. Oregon Robin.",
+     "differences": [
+      {
+       "text_layer": "H. nae'via.",
+       "scan": "H. næ'via."
+      },
+      {
+       "text_layer": "nrnvia",
+       "scan": "nævia"
+      },
+      {
+       "text_layer": "ncevus",
+       "scan": "nævus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. nævia, “Varied Thrush”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 307,
+   "page": "251",
+   "lines": [
+    [
+     307,
+     26
+    ],
+    [
+     307,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "Length 9.50-10.00; extent about IG.OO",
+     "text": "Length 9.50–10.00; extent about 16.00",
+     "differences": [
+      {
+       "text_layer": "IG.OO",
+       "scan": "16.00"
+      },
+      {
+       "text_layer": "9.50-10.00",
+       "scan": "9.50–10.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 307,
+   "page": "251",
+   "lines": [
+    [
+     307,
+     37
+    ],
+    [
+     307,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "Pacific coast region, Alaslai to Mexico, abundant, migratory; accidental in Mass., N. J., and Long Island.",
+     "text": "Pacific coast region, Alaska to Mexico, abundant, migratory; accidental in Mass., N. J., and Long Island.",
+     "differences": [
+      {
+       "text_layer": "Alaslai",
+       "scan": "Alaska"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 307,
+   "page": "251",
+   "lines": [
+    [
+     307,
+     39
+    ],
+    [
+     307,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "Nest in bushes, of twigs, grasses, mosses, and lichens; eggs 1.12 X 0.80, light greenish-blue, speckled with dark brown.",
+     "text": "Nest in bushes, of twigs, grasses, mosses, and lichens; eggs 1.12 × 0.80, light greenish-blue, speckled with dark brown.",
+     "differences": [
+      {
+       "text_layer": "1.12 X 0.80",
+       "scan": "1.12 × 0.80"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 307,
+   "page": "251",
+   "lines": [
+    [
+     307,
+     5
+    ],
+    [
+     307,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "Adult (J, iu summer:",
+     "text": "Adult ♂, in summer:",
+     "differences": [
+      {
+       "text_layer": "Adult (J, iu summer:",
+       "scan": "Adult ♂, in summer:"
+      }
+     ]
+    },
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "A broad black collar across breast, mounting on side of neck and head.",
+     "text": "A broad black collar across breast, mounting on side of neck and head.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 307,
+   "page": "251",
+   "lines": [
+    [
+     307,
+     40
+    ],
+    [
+     307,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "251",
+     "text_layer": "Breeds S. to Humboldt Co., Cal.",
+     "text": "Breeds S. to Humboldt Co., Cal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n304/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range2",
+     "nest1",
+     "look1",
+     "range3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 307,
+   "parts": [
+    "Bill black; feet and claws dull yellowish."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 307,
+   "parts": [
+    [
+     "Adult 9, in summer:",
+     "lower belly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range2",
+  "nest1",
+  "look1",
+  "range3"
+ ]
+}

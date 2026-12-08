@@ -1,0 +1,26 @@
+{
+ "bird": "Fulica atra",
+ "files": {
+  "sections/wikipedia/Eurasian_coot.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_coot",
+   "fetched": "2026-12-06T17:04:36Z",
+   "bytes": 234071,
+   "sha256": "371947e81bba1a6249d2af6fa656b0df943c474ad381033344ae587447ef15e1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25376.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25376.json",
+   "fetched": "2026-12-05T05:23:58Z",
+   "bytes": 213649,
+   "sha256": "d457cd779226689b310c03d4cca86f7f04e5b76212d4276b4abd6834f27c0c79",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25376.html": {
+   "url": "https://www.wikidata.org/wiki/Q25376",
+   "fetched": "2026-12-06T17:04:52Z",
+   "bytes": 767019,
+   "sha256": "f82cc878bcb9b01f54831ec2ccf80811fb34bad85c92a342ecd6c05ce647574c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

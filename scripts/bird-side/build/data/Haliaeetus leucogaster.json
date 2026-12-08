@@ -1,0 +1,840 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haliaeetus leucogaster",
+ "common": "White-Bellied Sea-Eagle",
+ "card": {
+  "id": 353,
+  "common": "White-Bellied Sea-Eagle",
+  "set": "oceania",
+  "points": 7.0,
+  "wingspan_cm": 200,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "fish": 1,
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "These eagles are skilled fishers and hunters but also harass smaller raptors and steal prey.",
+  "power": "Reset the birdfeeder. Gain 1 [fish] or 1 [rodent] from the birdfeeder, if there is one, and cache it on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 27,
+   "page": "13",
+   "lines": [
+    [
+     27,
+     15
+    ],
+    [
+     27,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "13",
+     "text_layer": "Sp. 3. POLIOAETUS LEUCOGASTER. WHITE-BELLIED SEA-EAGLE.",
+     "text": "Sp. 3. POLIOAËTUS LEUCOGASTER. White-bellied Sea-eagle.",
+     "differences": [
+      {
+       "text_layer": "POLIOAETUS",
+       "scan": "POLIOAËTUS"
+      },
+      {
+       "text_layer": "WHITE-BELLIED SEA-EAGLE.",
+       "scan": "White-bellied Sea-eagle."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“White-bellied Sea-eagle”, Polioaëtus leucogaster: the card's bird under an older name of its genus",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n26/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the headings of the same book’s other birds in this build are.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 27,
+   "page": "13",
+   "lines": [
+    [
+     27,
+     28
+    ],
+    [
+     27,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "13",
+     "text_layer": "I have little doubt that this noble species of Sea-eagle will be found to extend its range over all those portions of the Australian continent that present situations suitable to its peculiar habits.",
+     "text": "I have little doubt that this noble species of Sea-eagle will be found to extend its range over all those portions of the Australian continent that present situations suitable to its peculiar habits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n26/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n26/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 27,
+   "page": "13",
+   "lines": [
+    [
+     27,
+     31
+    ],
+    [
+     28,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 27,
+     "page": "13",
+     "text_layer": "It has been observed along the whole southern coast, from Moreton Bay on the east to Swan River on the",
+     "text": "It has been observed along the whole southern coast, from Moreton Bay on the east to Swan River on the",
+     "differences": []
+    },
+    {
+     "leaf": 28,
+     "page": "14",
+     "text_layer": "west, including Tasmania and all the small islands in Bass’s Straits.",
+     "text": "west, including Tasmania and all the small islands in Bass’s Straits.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n26/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n26/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 28,
+   "page": "14",
+   "lines": [
+    [
+     28,
+     2
+    ],
+    [
+     28,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "14",
+     "text_layer": "It has neither the boldness nor the courage of the Wedge-tailed Eagle, Aguila audax, whose quarry is frequently the Kangaroo and the Bustard; and although, at first sight, its appearance would warrant the supposition that it pursues the same means for obtaining living prey as the true Pandion, by the act of submersion, yet I can affirm that this is not the case, and that it never plunges beneath the surface of the water, but depends almost entirely for its subsistence upon the dead Cetacea, fish, ete., that may be thrown up by the sea and left on the shore by the receding waves; to which, in all probability, are added living mollusks and other lower marine animals: its peculiar province is consequently the seashore; and it especially delights to take up its abode on the borders of small bays and inlets of the sea, and rivers as high as they are influenced by the tide; nevertheless it is to be met with, though more rarely, on the borders of lakes and inland streams, but never in the forests or sterile plains of the interior.",
+     "text": "It has neither the boldness nor the courage of the Wedge-tailed Eagle, Aquila audax, whose quarry is frequently the Kangaroo and the Bustard; and although, at first sight, its appearance would warrant the supposition that it pursues the same means for obtaining living prey as the true Pandion, by the act of submersion, yet I can affirm that this is not the case, and that it never plunges beneath the surface of the water, but depends almost entirely for its subsistence upon the dead Cetacea, fish, etc., that may be thrown up by the sea and left on the shore by the receding waves; to which, in all probability, are added living mollusks and other lower marine animals: its peculiar province is consequently the sea-shore; and it especially delights to take up its abode on the borders of small bays and inlets of the sea, and rivers as high as they are influenced by the tide; nevertheless it is to be met with, though more rarely, on the borders of lakes and inland streams, but never in the forests or sterile plains of the interior.",
+     "differences": [
+      {
+       "text_layer": "Aguila audax",
+       "scan": "Aquila audax"
+      },
+      {
+       "text_layer": "ete.,",
+       "scan": "etc.,"
+      },
+      {
+       "text_layer": "seashore",
+       "scan": "sea-shore"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 28,
+   "page": "14",
+   "lines": [
+    [
+     28,
+     19
+    ],
+    [
+     28,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "14",
+     "text_layer": "As it is almost invariably seen in pairs, it would appear to be permanently mated; each pair inhabiting a particular bay or inlet, to the exclusion of others of the same species.",
+     "text": "As it is almost invariably seen in pairs, it would appear to be permanently mated; each pair inhabiting a particular bay or inlet, to the exclusion of others of the same species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 28,
+   "page": "14",
+   "lines": [
+    [
+     28,
+     22
+    ],
+    [
+     28,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "14",
+     "text_layer": "Unless disturbed or harassed, the Whitebellied Sea-eagle does not shun the abode of man, but becomes fearless and familiar.",
+     "text": "Unless disturbed or harassed, the White-bellied Sea-eagle does not shun the abode of man, but becomes fearless and familiar.",
+     "differences": [
+      {
+       "text_layer": "Whitebellied",
+       "scan": "White-bellied"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 28,
+   "page": "14",
+   "lines": [
+    [
+     28,
+     33
+    ],
+    [
+     29,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "14",
+     "text_layer": "In Tasmania it is especially abundant in D’Entrecasteaux Channel, and along the banks of the Derwent and the Tamar; and there was scarcely one of the little",
+     "text": "In Tasmania it is especially abundant in D’Entrecasteaux Channel, and along the banks of the Derwent and the Tamar; and there was scarcely one of the little",
+     "differences": []
+    },
+    {
+     "leaf": 29,
+     "page": "15",
+     "text_layer": "islets in Bass’s Straits but was inhabited by a pair of these birds, which, in these cases, subsisted in a great measure on the Petrels and Penguins which resort there in great numbers to breed and which are very easily captured.",
+     "text": "islets in Bass’s Straits but was inhabited by a pair of these birds, which, in these cases, subsisted in a great measure on the Petrels and Penguins which resort there in great numbers to breed and which are very easily captured.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n27/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 29,
+   "page": "15",
+   "lines": [
+    [
+     29,
+     5
+    ],
+    [
+     29,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "15",
+     "text_layer": "With regard to the nidification of the White-bellied Sea-eagle, I could not fail to remark how readily the birds accommodate themselves to the different circumstances in which they are placed; for while on the mainland they invariably construct their large flat nest on a fork of the most lofty trees, on the islands, where not a tree is to be found, it is placed on the flat surface of a large stone, the materials of which it is formed being twigs and branches of the Barilla, a low shrub which is there plentiful.",
+     "text": "With regard to the nidification of the White-bellied Sea-eagle, I could not fail to remark how readily the birds accommodate themselves to the different circumstances in which they are placed; for while on the mainland they invariably construct their large flat nest on a fork of the most lofty trees, on the islands, where not a tree is to be found, it is placed on the flat surface of a large stone, the materials of which it is formed being twigs and branches of the Barilla, a low shrub which is there plentiful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 29,
+   "page": "15",
+   "lines": [
+    [
+     29,
+     13
+    ],
+    [
+     29,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "15",
+     "text_layer": "While traversing the woods in Recherche Bay, I observed a nest of this species near the top of a noble stringy-bark tree (Lwucalyptus), the bole of which measured forty-one feet round, and was certainly upwards of 200 feet high; this had probably been the site of a nest for many years, being secure even from the attacks of the natives, expert as they were at climbing.",
+     "text": "While traversing the woods in Recherche Bay, I observed a nest of this species near the top of a noble stringy-bark tree (Eucalyptus), the bole of which measured forty-one feet round, and was certainly upwards of 200 feet high; this had probably been the site of a nest for many years, being secure even from the attacks of the natives, expert as they were at climbing.",
+     "differences": [
+      {
+       "text_layer": "Lwucalyptus",
+       "scan": "Eucalyptus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 29,
+   "page": "15",
+   "lines": [
+    [
+     29,
+     27
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "15",
+     "text_layer": "The eggs are almost invariably two in number, of a dull white, faintly stamed with reddish brown, two inches and nine lines long, by two inches and three lines broad.",
+     "text": "The eggs are almost invariably two in number, of a dull white, faintly stained with reddish brown, two inches and nine lines long, by two inches and three lines broad.",
+     "differences": [
+      {
+       "text_layer": "stamed",
+       "scan": "stained"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     3
+    ],
+    [
+     30,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "Adults have the head, neck, all the under surface, and the terminal third of the tail-feathers white; primaries and base of the tail blackish brown, the remainder of the plumage grey; irides dark brown; bill bluish horn-colour, with the tip black; cere, lores, and horny space over the eye bluish lead-colour slightly tinged with green; legs and feet yellowish white; nails black.",
+     "text": "Adults have the head, neck, all the under surface, and the terminal third of the tail-feathers white; primaries and base of the tail blackish brown, the remainder of the plumage grey; irides dark brown; bill bluish horn-colour, with the tip black; cere, lores, and horny space over the eye bluish lead-colour slightly tinged with green; legs and feet yellowish white; nails black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     18
+    ],
+    [
+     30,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "Since the above was written, I have received an example from the north coast; and I have no doubt that its range extends over the islands of the eastern archipelago and the peninsula of India generally; indeed Mr. Jerdon states that it inhabits the sea-shores of the latter country, and occasionally ascends its larger rivers.",
+     "text": "Since the above was written, I have received an example from the north coast; and I have no doubt that its range extends over the islands of the eastern archipelago and the peninsula of India generally; indeed Mr. Jerdon states that it inhabits the sea-shores of the latter country, and occasionally ascends its larger rivers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     24
+    ],
+    [
+     30,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "Whether as a result of the progress of civilization and the destructive hand of man this fine bird has been extirpated from the precincts of the great city of Sydney and similarly populous places is for the present race of Australians to say; in all probability, this to a certain extent has been the case; still the bird will hold its own in other parts of the colony for along time to come; yet (and it is pitiable to comtemplate such a contingency) a period will doubtless arrive when the bays and inlets of the southern coast of Australia will no longer be adorned by the presence of this elegant species.",
+     "text": "Whether as a result of the progress of civilization and the destructive hand of man this fine bird has been extirpated from the precincts of the great city of Sydney and similarly populous places is for the present race of Australians to say; in all probability, this to a certain extent has been the case; still the bird will hold its own in other parts of the colony for a long time to come; yet (and it is pitiable to comtemplate such a contingency) a period will doubtless arrive when the bays and inlets of the southern coast of Australia will no longer be adorned by the presence of this elegant species.",
+     "differences": [
+      {
+       "text_layer": "for along time",
+       "scan": "for a long time"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "butterfly",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 29,
+   "page": "15",
+   "lines": [
+    [
+     29,
+     30
+    ],
+    [
+     29,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "15",
+     "text_layer": "This Sea-Eagle may be frequently seen floating about in the air above its hunting-ground, in circles, with the tips of its motionless wings turned upwards; the great breadth and roundness of the pinions, and the shortness of the neck and tail, giving it no unapt resemblance to a large butterfly.",
+     "text": "This Sea-Eagle may be frequently seen floating about in the air above its hunting-ground, in circles, with the tips of its motionless wings turned upwards; the great breadth and roundness of the pinions, and the shortness of the neck and tail, giving it no unapt resemblance to a large butterfly.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 30,
+   "page": "16",
+   "lines": [
+    [
+     30,
+     1
+    ],
+    [
+     30,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "16",
+     "text_layer": "The sexes are alike in plumage, but the female is considerably larger than her mate.",
+     "text": "The sexes are alike in plumage, but the female is considerably larger than her mate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "habitat1",
+     "food1",
+     "habits2",
+     "habits3",
+     "range2",
+     "nest1",
+     "size1",
+     "size2",
+     "size3",
+     "habitat2",
+     "range3",
+     "butterfly",
+     "sexes"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 27,
+   "parts": [
+    [
+     "Birds of Australia,",
+     "of Zool."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 27,
+   "parts": [
+    [
+     "Soc., 1837, part",
+     "Voég., p. 122."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 27,
+   "parts": [
+    [
+     "Ichthyiaetus leucogaster, Gould,",
+     "i. pl. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 28,
+   "parts": [
+    [
+     "Among the numerous",
+     "the scene."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 29,
+   "parts": [
+    [
+     "On a small island,",
+     "to correct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 30,
+   "parts": [
+    [
+     "An opinion has",
+     "been constructed"
+    ],
+    {
+     "leaf": 31,
+     "p": [
+      "by some species",
+      "present bird."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 31,
+   "parts": [
+    [
+     "“Near Point Possession,”",
+     "small cart."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 31,
+   "parts": [
+    [
+     "Captain Cook found",
+     "east coast.””"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 31,
+   "parts": [
+    [
+     "Subsequently Flinders found",
+     "64 and 81."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "habitat1",
+  "food1",
+  "habits2",
+  "habits3",
+  "range2",
+  "nest1",
+  "size1",
+  "size2",
+  "size3",
+  "habitat2",
+  "range3",
+  "butterfly",
+  "sexes"
+ ]
+}

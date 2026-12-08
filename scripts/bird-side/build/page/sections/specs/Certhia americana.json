@@ -1,0 +1,712 @@
+{
+ "bird": "Certhia americana",
+ "slug": "brown-creeper",
+ "name": "Brown Creeper",
+ "sources": {
+  "wikipedia": "Brown_creeper",
+  "wikidata": "Q490294"
+ },
+ "why": [
+  "The lead is the climb. What Wikipedia’s article tells of the bird keeps to tree trunks: it goes up one tree and flies down to the next, its tail props it, its colours match bark; and the 1903 book says it is generally seen winding up trunks. A child can watch for exactly that.",
+  "The article is short (44 sentences) and has the bird’s length, weight and wingspan only in a list, which a page cannot cite. So the figures are few (the eggs, the weeks on the eggs, a yearly rise), no two share a unit, and the one ruler has a single row: the span of the clutch. The page has no picture, since the packet names no figure of the book. The song is shown in Wikipedia’s own words, in the one marked block. The map is filled from one sentence of the article; the book’s words on the range fill no land by the rule of names and stand in a line."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Up the trunk",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small songbird looks for food on the trunks and branches of trees. Its usual way is to start at the foot of a trunk, zig-zag upward, and then fly down to the foot of another tree.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Slowly it creeps, its body flattened to the bark, probing for insects with its beak.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book, on the form it calls americana, says it is generally seen winding spirally up the trunks and larger branches of trees.",
+      "on": [
+       "habitat1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its long, stiff tail props it up as it creeps upward.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A 1903 book says of the typical creepers, this bird’s group, that they use the tail as woodpeckers do and never hang head downward like nuthatches.",
+      "on": [
+       "bark",
+       "H:sub"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are brown above with light spots, like a bit of tree bark, and white underneath.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is long and thin and curves slightly downward. A male’s bill is slightly larger than a female’s.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cmp1",
+      "say": "It is larger than a golden-crowned kinglet and smaller than a white-breasted nuthatch.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "A 1903 book measures the form it calls americana: a length, given for the male, and an extent. It names no unit beside them.",
+      "on": [
+       "size2",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "size1q",
+      "quote": "size2"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers mature, damp forests of conifers, or forests where conifers are mixed with leaf-shedding trees.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It generally nests in hardwood trees but prefers conifers for finding food. The rainforest on the outer coast it generally avoids.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p3/s3",
+       "wp:Distribution,_habitat_and_range/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Breeding birds generally need trees with thick trunks: the deeper furrows of their bark hold large numbers of invertebrates that live in bark, such as spiders.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "They also need snags to be renewed all the time. Where they breed in New Brunswick, they prefer balsam fir.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "In New Brunswick it has been shown to react badly even to moderate forestry. Conservation work there has aimed to keep unmanaged patches of mature forest, dense with trees and snags.",
+      "on": [
+       "wp:Conservation_status/p3/s1",
+       "wp:Conservation_status/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s4",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Small arthropods from the bark are its main food. In winter it will sometimes eat seeds too.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "It rarely feeds on the ground.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "foodb1",
+      "say": "A 1903 book says the typical creepers, this bird’s group, make a living by picking bugs out of cracks in bark.",
+      "on": [
+       "bark",
+       "H:sub"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–7",
+        "unit": "eggs",
+        "as": "3–7 eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "Eggs 5–9",
+         "to": "Eggs 5–9"
+        }
+       }
+      },
+      {
+       "kicker": "Sitting on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "approximately two weeks",
+        "q": "about",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "Eggs laid"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes the nest, a partial cup. She sets it under a bit of bark that has come partly loose from the tree, or else in a tree’s cavity.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "A 1903 book, on the form it calls americana: the eggs are white, speckled with reddish-brown, most of all about the large end.",
+      "on": [
+       "nest1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "Breeding typically starts in April. Both parents help to feed the chicks; they take turns at feeding the nestlings and at carrying sacs of droppings out of the nest.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its calls are single notes: very high, short, piercing and often insistent. They are written “see” or “swee”.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Description/p3/s2",
+      "from": "pee pee willow wee",
+      "to": "see tidle swee"
+     },
+     "lead_in": "The song’s rhythm is often like"
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "The notes of the song are like the notes of the calls.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "songb",
+      "say": "A 1903 book says the typical creepers, this bird’s group, are not noted for musical ability.",
+      "on": [
+       "lay",
+       "H:sub"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "detect1",
+      "say": "Surveys detect this bird at a low rate compared with other species. Three things add to that: it avoids edges, its plumage hides it, and its voice is high-pitched.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution,_habitat_and_range/p1/s2",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution,_habitat_and_range/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution,_habitat_and_range/p1/s2",
+      "from": "United States"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Canada and Alaska are each filled whole, though the sentence means mature forests in them. The United States’ main part is filled whole as “Lives”: by the sentence the bird breeds in the country’s north-east and west, and is in its south without breeding.",
+    "on": [
+     "wp:Distribution,_habitat_and_range/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from one sentence of Wikipedia’s, each land whole. It does not show where the bird stays all year, nor where the northern birds of the first line below migrate to. Bermuda and Central America, reached by stray birds (the last line below), are left unfilled. Of El Salvador the article says both: stray birds in its northern mountain chain, and breeding on record in one of its departments (the first fun fact).",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In North America some brown creepers migrate and others stay all year round. Through much of the range they are permanent residents; many birds of the north migrate into the United States’ southern half.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p1/s1",
+       "wp:Distribution,_habitat_and_range/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In 2008 breeding brown creepers were detected for the first time in the Northwest Territories, in the Liard Valley. This may come from the range spreading northward.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book puts the form it calls americana in the woodland of eastern North America: breeding chiefly from the northerly or mountainous parts of the United States northward, and wintering chiefly farther south.",
+      "on": [
+       "habitat1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Stray birds, called vagrants, have reached Bermuda. Others have reached mountains of Central America: in Honduras, in Guatemala and in El Salvador’s northern mountain chain.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Yearly growth in numbers since 1966, north-east and north-west of its range",
+       "stat": {
+        "id": "grow",
+        "fig": "1.5",
+        "unit": "%",
+        "as": "1.5%",
+        "on": [
+         "wp:Distribution,_habitat_and_range/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over much of North America its numbers have fallen. In Washington it seems to do well: that state’s survey of breeding birds shows a small rise since 1966, though the rise is not statistically significant.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book called the form it names americana abundant.",
+      "on": [
+       "habitat1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In Wyoming it has been found to prefer large, intact, mature stands of spruce, fir or lodgepole pine. Logging, climate change, or Ponderosa pine taking the place of those trees could therefore harm it.",
+      "on": [
+       "wp:Conservation_status/p2/s1",
+       "wp:Conservation_status/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Records from Chalatenango Department in El Salvador show brown creepers breeding in January and February: the dry season.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "For birds that eat insects this is unusual; in that region only the golden-fronted woodpecker shares the habit.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p5/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Creepers of the San Bernardino Mountains sing as many as 9 to 13 syllables in a song. Elsewhere in California a song has 4 to 9, in the same two seconds.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A brown creeper might conceivably stray to western Europe. Probably nobody would even suspect it there, except on a western island without trees: Europe’s two treecreepers are among that continent’s hardest species to tell apart.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p2/s1",
+       "wp:Distribution,_habitat_and_range/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Treecreepers are its family, the Certhiidae, and it is the only one of them in North America. It is also called the American treecreeper.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In the past it was at times counted as a subspecies of the common treecreeper. The short-toed treecreeper seems to be its closest relative, however; in its features it stands between the two.",
+      "on": [
+       "wp:Distribution,_habitat_and_range/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book heads its account C. familiaris americana, then “Brown Creeper”: it treats the bird as a form, americana. It explains familiaris from Latin: familia, family; domestic, home-like.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Thirteen subspecies of the brown creeper are recognised.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "In Washington the Cascade mountains divide it into two subspecies, as they do many of that state’s birds.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Ivory-billed woodcreepers have been seen to take brown creeper nestlings out of a nest and let them fall some way off.",
+   "on": [
+    "wp:Conservation_status/p4/s1"
+   ],
+   "why": "grim for a child of ten, and Nesting has four tiles already"
+  },
+  {
+   "say": "A 1903 book measures the eggs 0.60 by 0.45 and names no unit.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a measure without a unit says little to a child; the book’s count and colour of the eggs are shown"
+  },
+  {
+   "say": "A 1903 book says the typical creepers lay numerous white, speckled eggs and change their plumage only slightly with the season or the sex.",
+   "on": [
+    "lay"
+   ],
+   "why": "said of the subfamily; the book’s own count and colour of this bird’s eggs are shown, and the article’s line on the bill tells male from female"
+  },
+  {
+   "say": "A 1903 book says the typical creepers are not regularly migratory.",
+   "on": [
+    "lay"
+   ],
+   "why": "said of the subfamily, and against what the same book says of this bird (migratory to some extent); told in the doubts"
+  },
+  {
+   "say": "Its breeding habitat is mature forest, conifers above all.",
+   "on": [
+    "wp:Distribution,_habitat_and_range/p1/s2"
+   ],
+   "why": "the first line of Habitat says as much from another sentence; this sentence fills the map"
+  },
+  {
+   "say": "A stray bird in Europe would be hard to verify even on an island without trees.",
+   "on": [
+    "wp:Distribution,_habitat_and_range/p2/s3"
+   ],
+   "why": "the third fun fact is long enough without it"
+  },
+  {
+   "say": "Drier forests have it too, such as the forest of western larch and Engelmann’s spruce in eastern Washington.",
+   "on": [
+    "wp:Distribution,_habitat_and_range/p3/s2"
+   ],
+   "why": "the page ran long; Habitat keeps what the bird prefers and what it needs"
+  },
+  {
+   "say": "Even so, it is not thought to be of serious concern in Wyoming.",
+   "on": [
+    "wp:Conservation_status/p2/s3"
+   ],
+   "why": "the page ran long, and a state’s judgement beside the Red List status could be taken for a second status; the sentence is named in status_read"
+  },
+  {
+   "say": "A 1903 book calls the typical creepers chiefly insectivorous.",
+   "on": [
+    "lay"
+   ],
+   "why": "said of the subfamily; the line on picking bugs out of bark, from the same book, says as much in plainer words"
+  },
+  {
+   "say": "Wikidata gives a litter size of 5.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it"
+  },
+  {
+   "say": "Wikidata calls the bird diurnal (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a hard word for a child, its source is given only as an item number, and neither the article nor the book speaks of the time of day"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the bird’s weight as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Brown creeper”, the revision of 10 September 2026: a list under the heading “Description” has a line for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q490294, as it stood on 13 November 2026: no mass. Coues, 1903, vol. 1, pp. 279–280: none.",
+   "stands": true
+  },
+  {
+   "id": "nf-wingspan",
+   "what": "wingspan",
+   "none": "its wingspan as Wikipedia has it. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Brown creeper”, the revision of 10 September 2026: a list under the heading “Description” has a line for the wingspan; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Wikidata, item Q490294, as it stood on 13 November 2026: no wingspan. Coues, 1903, vol. 1, p. 280: an “extent” without a unit, shown under Size and look in the book’s own words.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia has it only in the list under “Measurements:” (with the weight and the wingspan), which the reader tool does not read as sentences. The generator has no kind of note for a length, so the page says nothing of it in the sources; the two notes there are for the weight and the wingspan. The page compares the bird with a kinglet and a nuthatch instead, as a sentence of the article does.",
+  "The 1903 book’s measures (the male’s length, the extent, the eggs) name no unit in the passages in hand. The length and the extent are shown in the book’s own words under Size and look; nothing is turned into metric.",
+  "The clutch: Wikipedia has 3–7 eggs, the 1903 book 5–9 (of the form americana). Both are shown. Wikidata’s “litter size” is 5.5, from a paper on clutch sizes: a number with a fraction, not shown.",
+  "Whose words the book’s are: Coues heads the account “C. familiaris americana … Brown Creeper” and so counts the card’s bird as a form of another creeper. Every line that rests on the account says “the form it calls americana”. The passages on the tail, on the bugs in bark and on musical ability are said of the subfamily, the book’s “Typical Creepers”; each line says so, and none of them is a fun fact.",
+  "The names: the article says the bird was sometimes counted in the past as a subspecies of the common treecreeper; the 1903 book’s heading sets it under C. familiaris. That C. familiaris is the common treecreeper stands in neither source in hand, so the page tells the two side by side under Its names and does not join them.",
+  "Migration: the 1903 book says of the subfamily that its birds are not regularly migratory, and of this bird that it is migratory to some extent; the article has it both migratory and resident. The page shows what the book says of the bird and what the article says; the subfamily’s line is among the candidates.",
+  "The range: the 1903 book has eastern North America; the article has Canada, Alaska and the north-east and west of the United States for breeding, and its list of subspecies (not cited: a list) reaches Mexico and Central America. Each stands as its source’s.",
+  "The map, the book: nothing is filled from the 1903 book. By the rule of names its “Eastern N. Am.” is a part of a continent told by a direction (the set has no such area, and the continent whole would run from Greenland to Panama); “from northerly or mountainous parts of the U. S. northward” is where the breeding range begins and a direction, a limit like the “from … northward” of other pages of this batch; “further S.” is a direction. So the map has the shape of a map without a book, and the book’s words on the range stand in the line of Range that names the book. A request asks whether a ruling should fill lands for “Eastern N. Am.”.",
+  "The map, the article: one sentence fills it. Canada and Alaska are “Breeds” (clause “named”). The United States’ main part is “Lives” and not “Breeds” (clause “part”): the same sentence has the bird breed in the north-east and the west and be in the south without breeding, a land has one kind on the map, and “Lives” is true of all three parts. The line under the legend says so.",
+  "The map, what is not filled: Bermuda, Guatemala, Honduras and El Salvador (vagrants, by the sentence’s own word; the breeding recorded in one department of El Salvador is a cut-off record); the southern group of states of the map’s set, since its states are not the sentence’s “southern part”; Washington, Wyoming, New Brunswick and the Northwest Territories, which lie inside lands already filled.",
+  "El Salvador: the article says two things of it that do not sit well together. One sentence counts the brown creepers of its northern mountain chain among the vagrants; another reports breeding on record in Chalatenango Department, in January and February. No sentence says how the two go together, nor where in the country that department lies. Each line of the page keeps to its own sentence (the last line of Range for the strays, the first fun fact for the breeding), and the line under the map says that the article says both; the land stays unfilled.",
+  "The outer coast: the sentence on the rainforest that the bird generally avoids names no state. The sentence before it speaks of the east of Washington, so that state’s coast may be meant, but no sentence says so; the line of Habitat keeps to “the outer coast” and names no state.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a Red List status; the article’s box of the species names the same status without a year, and the page does not cite the box. The sentence that Wyoming does not count the bird as of serious concern is a state’s judgement: it is among the candidates and named in status_read. The word “vulnerable” in the sentence before it is an everyday word there, not a status.",
+  "The decline: the article says its numbers have fallen over much of North America, and elsewhere that it has grown by 1.5% a year since 1966 in the north-east and the north-west of its range. Both are shown; the figure’s name says for which regions it holds.",
+  "The lead: the climb is taken as what the bird is known for; its likeness to bark stands under Size and look.",
+  "The song in syllables (4 to 9; up to 9 to 13 in one mountain range) would make a ruler of the bird’s own. The generator knows neither the unit nor the number word for thirteen; a request is written, and the fact stands as the second fun fact, in digits.",
+  "The words “snags” and “arthropods” are the article’s; the page keeps them and does not explain them, since no source in hand does.",
+  "The card: its nest type (“wild”) is shown as the card’s. The article has the nest under loose bark or inside a hollow of a tree. The card’s wingspan (19 cm) lies inside the span of the article’s list; only the nest is shown from the card.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the litter size (a fraction) and the diel cycle (among the candidates).",
+  "The picture: the book’s heading points to a figure (“Fig. 140”), but the packet sets no figure for this bird, so the page has no picture and opens with its lead.",
+  "The ruler: a page that shows figures must draw a bar, and no two figures of this page share a unit (eggs, weeks, per cent). So the one ruler, under Nesting, has a single row: the span of the clutch, 3 to 7 eggs.",
+  "Length: 56 statements and 1229 words on the face, above the guide’s aim. The map with its legend and its two lines takes 267 of them; no statement was added for length, and three were moved to the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s3",
+   "why": "a judgement of one state, Wyoming, in everyday words; it names no Red List status and no year"
+  }
+ ]
+}

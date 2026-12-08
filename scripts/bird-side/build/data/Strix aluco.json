@@ -1,0 +1,935 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Strix aluco",
+ "common": "Tawny Owl",
+ "card": {
+  "id": 566,
+  "common": "Tawny Owl",
+  "set": "promoUK",
+  "points": 6.0,
+  "wingspan_cm": 99,
+  "egg_limit": 1.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "The quavering “hoo” call of this owl is often used in TV and films to capture the essence of night.",
+  "power": "Tuck 1 [card] from your hand behind this bird. For each [rodent] in its food cost, cache 1 [rodent] from the supply on this bird.",
+  "color": "yellow",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 505,
+   "page": "297",
+   "lines": [
+    [
+     505,
+     2
+    ],
+    [
+     505,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "297",
+     "text_layer": "THE TAWNY OWL. Syrnium aluco (Linnaeus).",
+     "text": "THE TAWNY OWL. Sýrnium alúco (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Syrnium aluco (Linnaeus)",
+       "scan": "Sýrnium alúco (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Tawny Owl”, Syrnium aluco (Linnæus): the card's bird under the name Saunders gives it, an older name of its genus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 505,
+   "page": "297",
+   "lines": [
+    [
+     505,
+     4
+    ],
+    [
+     505,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "297",
+     "text_layer": "The Tawny, Brown, or Wood-Owl familiarly called \" the Hooter,\" is tolerably abundant in England and Wales, wherever there are woods or crags suited to its habits; it is in fact commoner in some places than the White or Barn-Owl, though decreasing in others.",
+     "text": "The Tawny, Brown, or Wood-Owl familiarly called “the Hooter,” is tolerably abundant in England and Wales, wherever there are woods or crags suited to its habits; it is in fact commoner in some places than the White or Barn-Owl, though decreasing in others.",
+     "differences": [
+      {
+       "text_layer": "\" the Hooter,\"",
+       "scan": "“the Hooter,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 505,
+   "page": "297",
+   "lines": [
+    [
+     505,
+     8
+    ],
+    [
+     505,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "297",
+     "text_layer": "In the south of Scotland it is well-known, while it is quite the most numerous Owl in the Moray basin, and has extended its range on the mainland to Caithness and Sutherland; in the west, it occurs in Skye and several of the Inner Hebrides.",
+     "text": "In the south of Scotland it is well-known, while it is quite the most numerous Owl in the Moray basin, and has extended its range on the mainland to Caithness and Sutherland; in the west, it occurs in Skye and several of the Inner Hebrides.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ireland",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 505,
+   "page": "297",
+   "lines": [
+    [
+     505,
+     11
+    ],
+    [
+     505,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "297",
+     "text_layer": "In Ireland its presence has not yet been authenticated.",
+     "text": "In Ireland its presence has not yet been authenticated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 505,
+   "page": "297",
+   "lines": [
+    [
+     505,
+     15
+    ],
+    [
+     505,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "297",
+     "text_layer": "In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country.",
+     "text": "In Norway it is numerous up to the Trondhjemsfjord, above which it becomes rare; but in Sweden its northern range is less extensive, though the bird is common in the southern parts of that country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 505,
+   "page": "297",
+   "lines": [
+    [
+     505,
+     19
+    ],
+    [
+     506,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "297",
+     "text_layer": "Below 6o°-6i° N. lat. in Russia it is generally distributed as far as the western slopes of the Ural Mountains, but on the east side it is scarce, and is as yet",
+     "text": "Below 60°–61° N. lat. in Russia it is generally distributed as far as the western slopes of the Ural Mountains, but on the east side it is scarce, and is as yet",
+     "differences": [
+      {
+       "text_layer": "6o°-6i°",
+       "scan": "60°–61°"
+      }
+     ]
+    },
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "unknown in Siberia.",
+     "text": "unknown in Siberia.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n504/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     1
+    ],
+    [
+     506,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "Throughout temperate Europe the Tawny Owl is found in suitable localities, but in the south it is very local, being almost confined to the higher wooded districts in the Spanish Peninsula and Italy, while it has not yet been obtained in Corsica or Sardinia.",
+     "text": "Throughout temperate Europe the Tawny Owl is found in suitable localities, but in the south it is very local, being almost confined to the higher wooded districts in the Spanish Peninsula and Italy, while it has not yet been obtained in Corsica or Sardinia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     5
+    ],
+    [
+     506,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "In North Africa and Asia Minor it is known to breed in small numbers, and Canon Tristram met with it among the cedars of Lebanon.",
+     "text": "In North Africa and Asia Minor it is known to breed in small numbers, and Canon Tristram met with it among the cedars of Lebanon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "early",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     9
+    ],
+    [
+     506,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "The Tawny Owl breeds early, sometimes having eggs at the end of February and often by the middle of March in England, though later in the north of Scotland.",
+     "text": "The Tawny Owl breeds early, sometimes having eggs at the end of February and often by the middle of March in England, though later in the north of Scotland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     11
+    ],
+    [
+     506,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "A hollow in the trunk of some decayed tree, especially when covered with ivy, is a favourite site; but old nests of Rooks (even in frequented rookeries), Crows, Magpies and other birds are often occupied, and ruins, barns, out-buildings, disused chimneys &c. are occasionally resorted to; while instances of eggs being laid in rabbit-burrows, on ledges of root-trellised crags, or on the bare ground under shelter of fir-branches, are common.",
+     "text": "A hollow in the trunk of some decayed tree, especially when covered with ivy, is a favourite site; but old nests of Rooks (even in frequented rookeries), Crows, Magpies and other birds are often occupied, and ruins, barns, out-buildings, disused chimneys &c. are occasionally resorted to; while instances of eggs being laid in rabbit-burrows, on ledges of root-trellised crags, or on the bare ground under shelter of fir-branches, are common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     18
+    ],
+    [
+     506,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "The 3-4 and even 6 white eggs are rather smooth in surface and nearly round in shape: measurements i'8 by i*5 in.",
+     "text": "The 3–4 and even 6 white eggs are rather smooth in surface and nearly round in shape: measurements 1·8 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "i'8",
+       "scan": "1·8"
+      },
+      {
+       "text_layer": "i*5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     19
+    ],
+    [
+     506,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "The clicking note of the young resembles the word kee-'wick; the old birds may be heard to utter their loud hoo-hoo, whoo-it, or tit-zvhit, to-who as it is rendered by Shakespeare, chiefly in the evening, but also shortly before dawn.",
+     "text": "The clicking note of the young resembles the word kee-wick; the old birds may be heard to utter their loud hoo-hoo, whoo-it, or tu-whit, to-who as it is rendered by Shakespeare, chiefly in the evening, but also shortly before dawn.",
+     "differences": [
+      {
+       "text_layer": "kee-'wick",
+       "scan": "kee-wick"
+      },
+      {
+       "text_layer": "tit-zvhit",
+       "scan": "tu-whit"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "day",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     23
+    ],
+    [
+     506,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "During the day this species remains concealed, and appears to dislike the sunlight more than any other British Owl; while it depends largely upon its sense of hearing.",
+     "text": "During the day this species remains concealed, and appears to dislike the sunlight more than any other British Owl; while it depends largely upon its sense of hearing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bold",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     26
+    ],
+    [
+     506,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "Some bold individuals resent an approach to their nest, and cases are known of distinct aggressiveness.",
+     "text": "Some bold individuals resent an approach to their nest, and cases are known of distinct aggressiveness.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     27
+    ],
+    [
+     506,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "The food consists chiefly of voles, rats, mice, shrews, squirrels, moles, and occasionally of small birds, insects, and surface-swimming fishes.",
+     "text": "The food consists chiefly of voles, rats, mice, shrews, squirrels, moles, and occasionally of small birds, insects, and surface-swimming fishes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     35
+    ],
+    [
+     506,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "Length about 15 in.",
+     "text": "Length about 15 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "label": "Length",
+   "value": "15",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     35
+    ],
+    [
+     506,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "wing 10 in.",
+     "text": "wing 10 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "10",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     35
+    ],
+    [
+     506,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "The female is much larger, and often more rufous in plumage.",
+     "text": "The female is much larger, and often more rufous in plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 506,
+   "page": "298",
+   "lines": [
+    [
+     506,
+     36
+    ],
+    [
+     506,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "298",
+     "text_layer": "This species is, however, subject to dichromatism, and there are two distinct phases— a red and a grey— the colour of which is independent of sex; the ruddy form being, perhaps, the more common in this country.",
+     "text": "This species is, however, subject to dichromatism, and there are two distinct phases—a red and a grey—the colour of which is independent of sex; the ruddy form being, perhaps, the more common in this country.",
+     "differences": [
+      {
+       "text_layer": "phases— a red",
+       "scan": "phases—a red"
+      },
+      {
+       "text_layer": "grey— the",
+       "scan": "grey—the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "ireland",
+     "range2",
+     "habitat1",
+     "habitat2",
+     "range3",
+     "early",
+     "nest2",
+     "nest3",
+     "voice2",
+     "day",
+     "bold",
+     "food1",
+     "number1",
+     "number2",
+     "female",
+     "range4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 506,
+   "parts": [
+    [
+     "The Tawny Owl",
+     "of Scotland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 506,
+   "parts": [
+    [
+     "Some bold individuals",
+     "distinct aggressiveness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 506,
+   "parts": [
+    "Length about 15 in.; wing 10 in."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "ireland",
+  "range2",
+  "habitat1",
+  "habitat2",
+  "range3",
+  "early",
+  "nest2",
+  "nest3",
+  "voice2",
+  "day",
+  "bold",
+  "food1",
+  "number1",
+  "number2",
+  "female",
+  "range4"
+ ]
+}

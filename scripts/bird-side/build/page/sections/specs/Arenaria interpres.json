@@ -346,7 +346,7 @@
       }
      },
      {
-      "area": "DNK",
+      "area": "su-DNK",
       "kind": "breeds",
       "word": {
        "id": "map2",
@@ -462,7 +462,7 @@
    "map_wikipedia": [
     {
      "area": [
-      "NOR",
+      "su-NOR",
       "SWE"
      ],
      "kind": "breeds",
@@ -996,7 +996,9 @@
   "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s); and “endemic to: Bakkhali”, whose only reference is an address at eBird, a site this page links and never copies, and which no other source in hand bears out for a bird found almost worldwide.",
   "The card’s own line on the stone-turning is not shown; only the card’s nest is.",
   "Length: 60 statements and about 1,120 words on the face, above the guide’s 900 to 1,000; Range alone has about 320 with its legend, which keeps two long stretches of the book’s own words.",
-  "Second pass (7 Dec 2026): the legend’s quotation for Europe and North America now begins with the book’s “On migration”, so that the season stands with the fill; the nest’s line now gives the book’s exception (fells away from the sea in three northern places)."
+  "Second pass (7 Dec 2026): the legend’s quotation for Europe and North America now begins with the book’s “On migration”, so that the season stands with the fill; the nest’s line now gives the book’s exception (fells away from the sea in three northern places).",
+  "Mended on 7 Dec 2026 for the owner’s ruling of that day: a land of Europe is drawn as its main part where the source speaks of the bird in Europe. Norway, which a sentence of the article names in a row of breeding lands, is drawn as its main part; Svalbard and Jan Mayen are no longer filled for it.",
+  "Second pass of 7 Dec 2026 (the three rulings of that day): Denmark, which the book names as a breeding land, is drawn as its main part (a land of Europe is drawn as its main part where the source speaks of the bird in Europe); Bornholm, which the set has apart, is no longer listed under “Breeds” and shows the “Lives” of Europe, which is filled whole."
  ],
  "status_read": [
   {

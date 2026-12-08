@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: THE ALPINE SWIFT. in capitals; the Latin name in small capitals with an acute on the E of melba; no accent can be seen on the Y of Cypselus; Linnæus with the æ ligature, in brackets, full stop after.",
+   "words": "THE ALPINE SWIFT. Cypselus mélba (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A small speck stands above the d of noticed; it looks like a blemish and changes no letter.",
+   "words": "This large Swift was first noticed as one of our occasional visitors about midsummer 1829, when one was shot off the coast of Ireland; and since that time three or four more have been obtained, at long intervals, in that island."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "It also nests sparsely in the Vosges and the Jura; while in some parts of Savoy, and more plentifully in Switzerland, it annually resorts to high crags and towers, arriving at the end of April and leaving in September or October."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "All the high mountains of Central and Southern Europe are frequented by it during the summer; as well as the ranges of North Africa, Asia Minor, Palestine, Persia, Turkestan, and India as far east as Assam."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In the cold season, and during a considerable"
+  },
+  "range5-2": {
+   "same": true,
+   "words": "portion of the year, it is found in Ceylon; also in suitable situations down to the extreme south of Africa, where it is supposed, though not yet proved, to breed."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Salève has a grave on the first e in print; suitable is divided at a line end (suit-able). The o of tower is slightly worn and looks a little like a c, but reads as o.",
+   "words": "A new spire now (1897) replaces the old tower of the cathedral at Berne, where many ornithologists have studied the breeding-habits of the Alpine Swift; but several places in that city still afford suitable resorts, while there are many such in Friburg, the cliffs of Mont Salève, and other localities."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Both decimal points (1·2, ·77) are raised points; ·77 has no figure before the point.",
+   "words": "I believe that the eggs are normally 2 in number, but as 3 and 4 are sometimes found, perhaps two birds lay in the same nest; the colour is dead-white: measurements 1·2 in. by ·77 in."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "Only one brood is reared in the season; the male and female taking turns in the duties of incubation."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Tabanus bovinus is in italics, full stop after.",
+   "words": "The food consists of insects: among these the pernicious Tabanus bovinus."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note is louder than that of the Common Swift, and the flight is more powerful; while the large size, browner colour and white belly are distinctive characters."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal point in 8·45 is a raised point.",
+   "words": "Excepting a blackish patch in front of the eye, the upper parts, sides of the neck, gorget and under tail-coverts are of a nearly uniform mouse-brown, with a metallic lustre on the wings and tail; throat and belly white; bill black; feet brown; length (from the tip of the bill to the end of the tail) 8 in.; wing 8·45 in."
+  },
+  "len-1": {
+   "same": true,
+   "words": "length (from the tip of the bill to the end of the tail) 8 in."
+  },
+  "wing-1": {
+   "same": true,
+   "note": "Decimal point in 8·45 is a raised point.",
+   "words": "wing 8·45 in."
+  }
+ }
+}

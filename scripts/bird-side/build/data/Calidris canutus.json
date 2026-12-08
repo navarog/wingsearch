@@ -1,0 +1,787 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calidris canutus",
+ "common": "Red Knot",
+ "card": {
+  "id": 196,
+  "common": "Red Knot",
+  "set": "european",
+  "points": 7.0,
+  "wingspan_cm": 50,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "This bird has one of the longest migrations, from the high Arctic to Chile and South Africa.",
+  "power": "Draw 1 new bonus card. Then draw 3 [card] and keep 1 of them.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 901,
+   "page": "595",
+   "lines": [
+    [
+     901,
+     2
+    ],
+    [
+     901,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 901,
+     "page": "595",
+     "text_layer": "THE KNOT. Tringa canutus, Linnaeus.",
+     "text": "THE KNOT. Tringa canútus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Tringa canutus, Linnaeus.",
+       "scan": "Tringa canútus, Linnæus."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Knot”, Tringa canutus, Linnæus: the card's bird under the name Saunders gives it, an older name of its genus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up",
+   "note": "The print sets the Latin name in small capitals with the stress mark on the u and the ligature æ; given here with small letters.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 901,
+   "page": "595",
+   "lines": [
+    [
+     901,
+     4
+    ],
+    [
+     901,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 901,
+     "page": "595",
+     "text_layer": "Camden (1607) connected with King Canute the trivial name of this species, and Drayton (1622) gave further currency to the fond idea; but the origin is probably to be sought in the call, knut, kniit.",
+     "text": "Camden (1607) connected with King Canute the trivial name of this species, and Drayton (1622) gave further currency to the fond idea; but the origin is probably to be sought in the call, knut, knut.",
+     "differences": [
+      {
+       "text_layer": "knut, kniit.",
+       "scan": "knut, knut."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 901,
+   "page": "595",
+   "lines": [
+    [
+     901,
+     7
+    ],
+    [
+     901,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 901,
+     "page": "595",
+     "text_layer": "The Knot has long been known as a regular visitor to the British coasts, and down to the end of the 17th century it was captured in nets and systematically fattened for the table.",
+     "text": "The Knot has long been known as a regular visitor to the British coasts, and down to the end of the 17th century it was captured in nets and systematically fattened for the table.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 901,
+   "page": "595",
+   "lines": [
+    [
+     901,
+     9
+    ],
+    [
+     901,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 901,
+     "page": "595",
+     "text_layer": "Flocks, mainly of young, make their appearance in mid-August, but the bulk of the adults arrive somewhat later, and large numbers remain with us until the following May; they are then joined by migrants which have developed in a higher degree the rich red tints of the nuptialdress under the influence of a warmer climate, and eventually all, except the non-breeding birds, depart for the far north-west.",
+     "text": "Flocks, mainly of young, make their appearance in mid-August, but the bulk of the adults arrive somewhat later, and large numbers remain with us until the following May; they are then joined by migrants which have developed in a higher degree the rich red tints of the nuptial-dress under the influence of a warmer climate, and eventually all, except the non-breeding birds, depart for the far north-west.",
+     "differences": [
+      {
+       "text_layer": "nuptialdress",
+       "scan": "nuptial-dress"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 901,
+   "page": "595",
+   "lines": [
+    [
+     901,
+     16
+    ],
+    [
+     901,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 901,
+     "page": "595",
+     "text_layer": "Nowhere in Great Britain is the Knot more abundant than on the extensive sand-banks and mud-flats of the estuaries on the east, especially on the Humber; but in the Hebrides and down the west side of Scotland it is comparatively rare until the Solway is reached, whence it becomes plentiful in suitable situations down to Cornwall.",
+     "text": "Nowhere in Great Britain is the Knot more abundant than on the extensive sand-banks and mud-flats of the estuaries on the east, especially on the Humber; but in the Hebrides and down the west side of Scotland it is comparatively rare until the Solway is reached, whence it becomes plentiful in suitable situations down to Cornwall.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n900/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     1
+    ],
+    [
+     902,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "To Iceland and the south of Greenland the Knot is a visitor on the way to its breeding-grounds, which appear to be chiefly in North Greenland and Arctic America.",
+     "text": "To Iceland and the south of Greenland the Knot is a visitor on the way to its breeding-grounds, which appear to be chiefly in North Greenland and Arctic America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     6
+    ],
+    [
+     902,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "On July 30th 1S76 Col. Feilden, naturalist to H.M.S. ' Alert,' obtained a male and three nestlings near a small lake on Grinnell Land in lat. 82° 33' N., while Mr. Chichester Hart, naturalist to H.M.S. ' Discovery,' had captured a brood of four in lat. 81° 44' on the nth, and three more were taken next day: a beautiful group of the old and young being in the British Museum.",
+     "text": "On July 30th 1876 Col. Feilden, naturalist to H.M.S. ‘Alert,’ obtained a male and three nestlings near a small lake on Grinnell Land in lat. 82° 33′ N., while Mr. Chichester Hart, naturalist to H.M.S. ‘Discovery,’ had captured a brood of four in lat. 81° 44′ on the 11th, and three more were taken next day: a beautiful group of the old and young being in the British Museum.",
+     "differences": [
+      {
+       "text_layer": "1S76",
+       "scan": "1876"
+      },
+      {
+       "text_layer": "' Alert,'",
+       "scan": "‘Alert,’"
+      },
+      {
+       "text_layer": "' Discovery,'",
+       "scan": "‘Discovery,’"
+      },
+      {
+       "text_layer": "on the nth",
+       "scan": "on the 11th"
+      },
+      {
+       "text_layer": "82° 33'",
+       "scan": "82° 33′"
+      },
+      {
+       "text_layer": "81° 44'",
+       "scan": "81° 44′"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     15
+    ],
+    [
+     902,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "In Arctic Siberia the representative is T. crassirostris, which has a black breast in summer, and visits India in winter; though our bird occurs sparingly in China and Japan on migration, when it reaches Australia and New Zealand.",
+     "text": "In Arctic Siberia the representative is T. crassirostris, which has a black breast in summer, and visits India in winter; though our bird occurs sparingly in China and Japan on migration, when it reaches Australia and New Zealand.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     21
+    ],
+    [
+     902,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "On passage it swarms on the coasts of Western Europe, and passes down the west side of Africa to Damara-land; while in America it is well-known on the Atlantic sea-board, as well as on the Great Lakes and in the Mississippi Valley, and exceptionally visits Jamaica and Brazil.",
+     "text": "On passage it swarms on the coasts of Western Europe, and passes down the west side of Africa to Damara-land; while in America it is well-known on the Atlantic sea-board, as well as on the Great Lakes and in the Mississippi Valley, and exceptionally visits Jamaica and Brazil.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     27
+    ],
+    [
+     902,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "The birds observed by Col. Feilden on and after July 5th were feeding eagerly on the buds o{ Saxifraga oppositifolia, while the stomach of one killed at Discovery Bay contained two caterpillars, a bee, and pieces of an Alga; in this country small bivalves are freely eaten.",
+     "text": "The birds observed by Col. Feilden on and after July 5th were feeding eagerly on the buds of Saxifraga oppositifolia, while the stomach of one killed at Discovery Bay contained two caterpillars, a bee, and pieces of an Alga; in this country small bivalves are freely eaten.",
+     "differences": [
+      {
+       "text_layer": "o{ Saxifraga",
+       "scan": "of Saxifraga"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     31
+    ],
+    [
+     902,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "The Knot is remarkably gregarious, and the young are very unsuspicious on their arrival.",
+     "text": "The Knot is remarkably gregarious, and the young are very unsuspicious on their arrival.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     34
+    ],
+    [
+     902,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "The adult in breeding-dress (in the foreground) has the head and hind-neck reddish-brown with darker streaks; feathers of the mantle blackish, spotted with chestnut and margined with white; tail-coverts white barred with black; cheeks, throat and breast chestnut; flanks and under tail-coverts whitish, mottled with black.",
+     "text": "The adult in breeding-dress (in the foreground) has the head and hind-neck reddish-brown with darker streaks; feathers of the mantle blackish, spotted with chestnut and margined with white; tail-coverts white barred with black; cheeks, throat and breast chestnut; flanks and under tail-coverts whitish, mottled with black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     38
+    ],
+    [
+     902,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "Length 10 in. (bill I '5), wing 6\"5 in.",
+     "text": "Length 10 in. (bill 1·5), wing 6·5 in.",
+     "differences": [
+      {
+       "text_layer": "(bill I '5), wing 6\"5 in.",
+       "scan": "(bill 1·5), wing 6·5 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     38
+    ],
+    [
+     902,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "Length 10 in.",
+     "text": "Length 10 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "label": "Length",
+   "value": "10",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 902,
+   "page": "596",
+   "lines": [
+    [
+     902,
+     39
+    ],
+    [
+     902,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 902,
+     "page": "596",
+     "text_layer": "In winter the upper parts are ash-grey, and the under-parts are white with grey flecks.",
+     "text": "In winter the upper parts are ash-grey, and the under-parts are white with grey flecks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n901/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "name1",
+     "nest1",
+     "range1",
+     "nest2",
+     "nest4",
+     "range3",
+     "habitat1",
+     "food1",
+     "habits1",
+     "nest7",
+     "size1",
+     "number1",
+     "range4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 901,
+   "parts": [
+    [
+     "Large numbers are",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 902,
+   "parts": [
+    [
+     "The earlier explorers",
+     "brought back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 902,
+   "parts": [
+    [
+     "Greely near Discovery",
+     "July nth."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 902,
+   "parts": [
+    [
+     "There is a presumption",
+     "Lord Lilford."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 902,
+   "parts": [
+    [
+     "In the young",
+     "dull olive."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "name1",
+  "nest1",
+  "range1",
+  "nest2",
+  "nest4",
+  "range3",
+  "habitat1",
+  "food1",
+  "habits1",
+  "nest7",
+  "size1",
+  "number1",
+  "range4"
+ ]
+}

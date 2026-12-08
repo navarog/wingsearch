@@ -1,0 +1,613 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lanius ludovicianus",
+ "common": "Loggerhead Shrike",
+ "card": {
+  "id": 164,
+  "common": "Loggerhead Shrike",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 30,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Shrikes impale their prey on thorns or barbed wire and may save them for later.",
+  "power": "When another player takes the “gain food” action, if they gain any number of [rodent], cache 1 [rodent] from the supply on this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 427,
+   "page": "371",
+   "lines": [
+    [
+     427,
+     33
+    ],
+    [
+     427,
+     33
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 427,
+     "page": "371",
+     "text_layer": "L. liidovicia'nus. (Lat. ludovicianus, of Louisiana. Fig. 235.) Loggerhead Shrike.",
+     "text": "L. ludovicia'nus. (Lat. ludovicianus, of Louisiana. Fig. 235.) Loggerhead Shrike.",
+     "differences": [
+      {
+       "text_layer": "liidovicia'nus",
+       "scan": "ludovicia'nus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "L. ludovicianus, “Loggerhead Shrike”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n424/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "ludovicia'nus",
+        "picture_has": "ludovicia′nus",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) after the a, the words give a straight upright apostrophe. All letters, points and the figure 235 agree; LOGGERHEAD SHRIKE is in capitals and small capitals.",
+      "words": "L. ludovicia'nus. (Lat. ludovicianus, of Louisiana. Fig. 235.) Loggerhead Shrike.",
+      "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-1",
+   "leaf": 427,
+   "page": "371",
+   "lines": [
+    [
+     427,
+     45
+    ],
+    [
+     427,
+     46
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 427,
+     "page": "371",
+     "text_layer": "L. 1. excubitori'des.",
+     "text": "L. l. excubitori'des.",
+     "differences": [
+      {
+       "text_layer": "L. 1. excubitori'des.",
+       "scan": "L. l. excubitori'des."
+      }
+     ]
+    },
+    {
+     "leaf": 427,
+     "page": "371",
+     "text_layer": "White-rumped Shrike. Common American Shrike.",
+     "text": "White-rumped Shrike. Common American Shrike.",
+     "differences": []
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form L. l. excubitorides, “White-rumped Shrike”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n424/mode/1up",
+   "of": "of the form excubitorides",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "excubitori'des",
+        "picture_has": "excubitori′des",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the stress mark differs: slanting stress stroke in the print, straight upright apostrophe in the words. Letters and full stops agree.",
+      "words": "L. l. excubitori'des.",
+      "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sub",
+   "volume": "coues1903-1",
+   "leaf": 425,
+   "page": "369",
+   "lines": [
+    [
+     425,
+     27
+    ],
+    [
+     425,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "369",
+     "text_layer": "Subfamily LANIIN>E: True Shrikes.",
+     "text": "Subfamily LANIINÆ: True Shrikes.",
+     "differences": [
+      {
+       "text_layer": "LANIIN>E",
+       "scan": "LANIINÆ"
+      }
+     ]
+    }
+   ],
+   "level": "subfamily",
+   "speaks_of": "the subfamily Laniinæ, “True Shrikes”: the group the book puts this bird in",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up",
+   "of": "of the subfamily Laniinæ (the book’s “True Shrikes”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 427,
+   "page": "371",
+   "lines": [
+    [
+     427,
+     38
+    ],
+    [
+     427,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 427,
+     "page": "371",
+     "text_layer": "Smaller: length 8.00-8.50; wing and tail each 4.00 or little more",
+     "text": "Smaller: length 8.00–8.50; wing and tail each 4.00 or little more",
+     "differences": [
+      {
+       "text_layer": "8.00-8.50",
+       "scan": "8.00–8.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n424/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n424/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 427,
+   "page": "371",
+   "lines": [
+    [
+     427,
+     41
+    ],
+    [
+     427,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 427,
+     "page": "371",
+     "text_layer": "Eastern and Southern U. S., resident, common; in its typical manifestation it is characteristic of the S. Atlantic States, and is known to occur in the Bahamas; but specimens more like ludovicianus than excubitorides occur N. to New England and W. to the Great Plains.",
+     "text": "Eastern and Southern U. S., resident, common; in its typical manifestation it is characteristic of the S. Atlantic States, and is known to occur in the Bahamas; but specimens more like ludovicianus than excubitorides occur N. to New England and W. to the Great Plains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n424/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n424/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 428,
+   "page": "372",
+   "lines": [
+    [
+     428,
+     4
+    ],
+    [
+     428,
+     6
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 428,
+     "page": "372",
+     "text_layer": "Middle and Western N. Am. and Mexico; N. to the",
+     "text": "Middle and Western N. Am. and Mexico; N. to the",
+     "differences": []
+    },
+    {
+     "leaf": 428,
+     "page": "372",
+     "text_layer": "Saskatchewan, E. to Ohio, New York, Canada, and even New England.",
+     "text": "Saskatchewan, E. to Ohio, New York, Canada, and even New England.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n425/mode/1up"
+   ],
+   "of": "of the form excubitorides",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap235",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 428,
+   "page": "372",
+   "lines": [
+    [
+     428,
+     5
+    ],
+    [
+     428,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 428,
+     "page": "372",
+     "text_layer": "Fig. l'SS. — Loggerhead Shrike.",
+     "text": "Fig. 235. — Loggerhead Shrike.",
+     "differences": [
+      {
+       "text_layer": "l'SS.",
+       "scan": "235."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n425/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n425/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on a page of the account, below the heading of the form in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bold",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 425,
+   "page": "369",
+   "lines": [
+    [
+     425,
+     39
+    ],
+    [
+     425,
+     41
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "369",
+     "text_layer": "Shrikes are bold, spirited birds, quarrelsome among tlioinselves, and tyrannical toward weaker species; in fact, their nature seems as liighly rapacious as that of the true l)irds of prey.",
+     "text": "Shrikes are bold, spirited birds, quarrelsome among themselves, and tyrannical toward weaker species; in fact, their nature seems as highly rapacious as that of the true birds of prey.",
+     "differences": [
+      {
+       "text_layer": "tlioinselves",
+       "scan": "themselves"
+      },
+      {
+       "text_layer": "liighly",
+       "scan": "highly"
+      },
+      {
+       "text_layer": "l)irds",
+       "scan": "birds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up"
+   ],
+   "of": "of the subfamily Laniinæ (the book’s “True Shrikes”), not of this bird alone",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "prey",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 425,
+   "page": "369",
+   "lines": [
+    [
+     425,
+     41
+    ],
+    [
+     425,
+     42
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "369",
+     "text_layer": "They are carnivorous, feeding on insects and such small birds and quadrupeds as tliey can capture and overpower",
+     "text": "They are carnivorous, feeding on insects and such small birds and quadrupeds as they can capture and overpower",
+     "differences": [
+      {
+       "text_layer": "tliey",
+       "scan": "they"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up"
+   ],
+   "of": "of the subfamily Laniinæ (the book’s “True Shrikes”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "impale",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 425,
+   "page": "369",
+   "lines": [
+    [
+     425,
+     44
+    ],
+    [
+     425,
+     45
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "369",
+     "text_layer": "But the most remarkable fact in the natural history of Shrikes is their habit of impaling their prey on thorns or sharp twigs.",
+     "text": "But the most remarkable fact in the natural history of Shrikes is their habit of impaling their prey on thorns or sharp twigs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up"
+   ],
+   "of": "of the subfamily Laniinæ (the book’s “True Shrikes”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestf",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 425,
+   "page": "369",
+   "lines": [
+    [
+     425,
+     46
+    ],
+    [
+     425,
+     46
+    ]
+   ],
+   "heading": "sub",
+   "parts": [
+    {
+     "leaf": 425,
+     "page": "369",
+     "text_layer": "They build a rather rude and bulky nest of twigs, and lay 4-6 speckled eggs.",
+     "text": "They build a rather rude and bulky nest of twigs, and lay 4–6 speckled eggs.",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n422/mode/1up"
+   ],
+   "of": "of the subfamily Laniinæ (the book’s “True Shrikes”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "habitat1",
+     "frange",
+     "cap235",
+     "bold",
+     "prey",
+     "impale",
+     "nestf"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 427,
+   "parts": [
+    [
+     "(Lat. excubitor, a",
+     "L. excuhitor.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 427,
+   "parts": [
+    "Bill and feet plumbeous-black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 427,
+   "parts": [
+    [
+     "Length under 9.00;",
+     "or more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "habitat1",
+  "frange",
+  "cap235",
+  "bold",
+  "prey",
+  "impale",
+  "nestf"
+ ]
+}

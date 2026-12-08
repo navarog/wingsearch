@@ -1,0 +1,26 @@
+{
+ "bird": "Histrionicus histrionicus",
+ "files": {
+  "sections/wikipedia/Harlequin_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Harlequin_duck",
+   "fetched": "2026-12-06T17:03:34Z",
+   "bytes": 250449,
+   "sha256": "44a013c6ed335c7501c4dc721452f2ba2807a30ea7691faf20fdd04d206556e4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q331179.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q331179.json",
+   "fetched": "2026-12-05T05:47:08Z",
+   "bytes": 169018,
+   "sha256": "f953dbce39e429fbfb5b87e4da0d79a57e51da1b09d80f3d6c4f911bfb7884ad",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q331179.html": {
+   "url": "https://www.wikidata.org/wiki/Q331179",
+   "fetched": "2026-12-06T17:03:49Z",
+   "bytes": 621148,
+   "sha256": "0062afc73670d8198e73a10b33f624bc753d3bf282dff15935ae79f1df3bf481",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,888 @@
+{
+ "bird": "Perisoreus canadensis",
+ "slug": "canada-jay",
+ "name": "Canada Jay",
+ "sources": {
+  "wikipedia": "Canada_jay",
+  "wikidata": "Q80858"
+ },
+ "why": [
+  "The lead is the bird’s boldness with people and their food: the 1903 book says it is noted for it and lists “Camp Robber” among its names, and Wikipedia says the same of today. The food it hides for the winter, to which the article gives the most room, stands with Food under a title of its own.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, as Wikipedia and the 1903 book give them, and the average life against the oldest bird known. Voice stands with Behaviour and the life span with Conservation. The page has no picture, because the packet names no figure of the book. The map is Maine from the book, with Canada, Alaska and five western States from sentences of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The camp robber",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Canada jays that are bold are known to come up to people for a treat, and to steal from food stores left unguarded.",
+      "on": [
+       "wp:Cultural_significance/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book lists “Camp Robber” among its names. It says the bird is noted for hanging about the hunter’s camp, familiar and impudent, to steal provisions.",
+      "on": [
+       "H:s",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Being watched by people does not change the way it feeds. And a jay that manages to connect people with food will not forget it.",
+      "on": [
+       "wp:Cultural_significance/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Typical adult: how long",
+       "stat": {
+        "id": "len",
+        "fig": "25–33",
+        "unit": "cm",
+        "as": "between 25 and 33 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "45",
+        "unit": "cm",
+        "as": "around 45 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "65–70",
+        "unit": "g",
+        "as": "about 65 to 70 g",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Wings spread, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is medium grey on the back and lighter grey below. The head is mostly white; nape and hood are dark grey or black, the short beak black, the eyes dark.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its plumage is thick, which keeps the bird warm in its cold native habitat. Male and female look alike, though males are slightly larger.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives all year on a territory it keeps, in conifer forest. By far most Canada jays live where lodgepole pine, jack pine, or black, white or Engelmann spruce is strongly present.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It may need two things above all: weather cold enough for stored food to keep, and bark with bendy scales that overlap like shingles, under which food can be wedged in a dry, hidden place.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "title": "Food and the winter store",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p3/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p3/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A rat stands for “small mammals”, cherries for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an omnivore. It preys on nestling birds and eggs, on small mammals such as rodents, shrews and young bats, on worms and on arthropods.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Seeds, fungi, carrion (animals found dead) and fruits such as chokecherry are eaten too.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "store1",
+      "say": "In summer it hides thousands of bits of food all over its territory for the winter that follows, and finds them again from memory, sometimes months later. This store lets it stay in its forests all year.",
+      "on": [
+       "wp:Caching/p1/s1",
+       "wp:Caching/p1/s5",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "store1b",
+      "say": "Each piece is worked in the mouth into a lump coated with sticky saliva, then tucked into a crack in bark, in among conifer needles or under a tuft of lichen.",
+      "on": [
+       "wp:Caching/p1/s2",
+       "wp:Caching/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "2 to 5 light green-grey eggs",
+        "on": [
+         "wp:Nesting/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size2",
+         "from": "3–4, rarely 5",
+         "to": "3–4, rarely 5"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "18.5",
+        "unit": "days",
+        "as": "an average of 18.5 days",
+        "on": [
+         "wp:Nesting/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The male picks the place, in a mature conifer, and leads the building. The nest is made of brittle dead twigs pulled from trees, strips of bark and lichens.",
+      "on": [
+       "wp:Nesting/p1/s2",
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The forest tent caterpillar’s cocoons fill the gaps in the nest and keep the warmth in. Feathers line the cup.",
+      "on": [
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Usually a nest is built on a tree’s south-west side, for the warmth of the sun, and typically 2.4 to 9.1 m up from the ground.",
+      "on": [
+       "wp:Nesting/p1/s6",
+       "wp:Nesting/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "A 1903 book: a large, substantial nest, usually on the bough of a spruce or another conifer, “7 or 8 inches across outside by 4 deep”.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are light green-grey with darker spots. They are laid in March, or even in February, while the boreal forest lies deep in snow.",
+      "on": [
+       "wp:Nesting/p2/s1",
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Family life and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for life; a bird whose partner dies takes a new one. A third bird, a young one from the season before, goes with the pair on its territory.",
+      "on": [
+       "wp:Mating/p1/s2",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When 55 to 65 days have passed, the young have a grown bird’s full measurements. Then they fight among themselves until one, the dominant one, forces its brothers and sisters out of the area where they were born.",
+      "on": [
+       "wp:Fledging/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds it can mimic, at least",
+       "stat": {
+        "id": "mimic",
+        "fig": "40",
+        "unit": "species",
+        "as": "at least 40 species",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It may copy the voices of other birds, above all predators. A survey of recordings found that it can mimic domestic cats and red squirrels too.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Its alarm tells where a predator was spotted: repeated whistles in a row for one in the air, harsh clicks in a row when the threat is on the ground.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-ME",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "resident",
+       "from": "breeds in Maine",
+       "to": "breeds in Maine"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Subarctic Am. to the limits of trees",
+       "to": "Subarctic Am. to the limits of trees"
+      },
+      "why": "a part of a continent told by its climate, with a limit (“to the limits of trees”); no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "S. into the N. States",
+       "to": "S. into the N. States"
+      },
+      "why": "a direction (“S. into”), and no area of the map’s set is named “the N. States”"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "N. W. to Alaska",
+       "to": "N. W. to Alaska"
+      },
+      "why": "a direction and a limit (“N. W. to”): the far end of the range"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest3",
+       "from": "in the U. S.",
+       "to": "in the U. S.",
+       "also": [
+        "range",
+        "resident"
+       ]
+      },
+      "why": "the book names the U. S. here to tell when young birds fly; where it gives the range it takes the bird only “S. into the N. States”, and the one State it names there is Maine"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Maine is filled whole for the book’s words. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range",
+     "resident",
+     "nest3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Cultural_significance/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "northern Alaska"
+     }
+    },
+    {
+     "area": [
+      "US-ID",
+      "US-UT",
+      "US-AZ",
+      "US-NM",
+      "US-CO"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Idaho, Utah",
+      "to": "central Colorado"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Maine is filled from a book of 1903; Canada, Alaska, Idaho, Utah, Arizona, New Mexico and Colorado for sentences of Wikipedia’s, each whole though a part may be meant. The other States that the lines below name are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range spans the north of North America, between northern Alaska in the west and Newfoundland and Labrador in the east. It is found north as far as the tree line.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Southward it reaches Utah, Idaho, central Colorado, northern California, the south-west of South Dakota, and parts of Arizona and New Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is found as well in the north of Michigan, Wisconsin and Minnesota, in the Adirondacks of New York and in New England.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book: it breeds in Maine and northward, is resident, and is seldom seen south of where it breeds.",
+      "on": [
+       "resident"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its populations are stable. They live across a very large stretch of boreal and subalpine habitat that people occupy only lightly.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People may still affect it significantly by warming the climate. Where its range ends in the south, a study of one shrinking population linked the fall in its breeding success to warmer weather in the autumns before.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Such warmth may make the stored food spoil, and nesting in late winter depends partly on that food.",
+      "on": [
+       "wp:Conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average life of a territory owner",
+        "stat": {
+         "id": "life",
+         "fig": "8",
+         "unit": "years",
+         "as": "eight years",
+         "on": [
+          "wp:Description/p1/s12"
+         ]
+        }
+       },
+       {
+        "label": "Oldest known wild jay, at least",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "17",
+         "unit": "years",
+         "as": "at least 17 years",
+         "on": [
+          "wp:Description/p1/s12"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "People have watched Canada jays land on moose to pull off swollen winter ticks and eat them. That was in Algonquin Provincial Park, in April and May.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In one nest researchers found three warm, swollen ticks beside the hatchlings. Too big for hatchlings to eat, the ticks may have worked like “hot water bottles” while the parents were away: that was the guess.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two Canada jays were once seen to eat slime mould, in Washington. No one had reported any bird eating slime mould in the field before.",
+      "on": [
+       "wp:Feeding/p3/s3",
+       "wp:Feeding/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2016 an internet poll and an expert panel, run by the magazine Canadian Geographic, picked it as Canada’s national bird. The choice is not formally recognised.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Whisky jack” is a form of the name Wisakedjak, a kindly trickster and hero in the stories of the Cree, the Algonquin and the Menominee.",
+      "on": [
+       "wp:Cultural_significance/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book writes “Wisskachon”, and from it “Whiskey John” and then “Whiskey Jack”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Until 2018 its common name was grey jay. That year the American Ornithological Society changed it to Canada jay.",
+      "on": [
+       "wp:Taxonomy/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The way it behaves around people’s food has inspired nicknames: “gorby”, “moose-bird”, “venison-hawk”, “meat-bird” and “lumberjack” among them.",
+      "on": [
+       "wp:Cultural_significance/p2/s2",
+       "wp:Cultural_significance/p2/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book: grey, paler below than above, whitening on head, neck and breast, with a dark cap from the crown to the nape.",
+   "on": [
+    "look"
+   ],
+   "why": "agrees with the article’s line on the look, which stands on the face; the page ran long"
+  },
+  {
+   "say": "A young bird is very dark grey at first, over its whole body; the grown bird’s plumage comes in July or August, with the first moult.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the page ran long; Size and look keeps to the grown bird"
+  },
+  {
+   "say": "Trappers baiting fur animals and travellers of early days guarding their winter food were vexed by the bird; campers are delighted.",
+   "on": [
+    "wp:Cultural_significance/p2/s2"
+   ],
+   "why": "the lead’s first line rests on the same sentence and keeps to what the bird does"
+  },
+  {
+   "say": "The Sierra Nevada of California is snowy and full of conifers, yet has no spruce, and no Canada jays live there.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the rule and leaves out the example"
+  },
+  {
+   "say": "One subspecies, obscurus, may be an exception: between Washington and the north of California it lives down to the coast, without the cold and without those trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s7"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Where its range ends in the south it stores no food in summer: the food could spoil, and less is needed for winter.",
+   "on": [
+    "wp:Caching/p3/s5"
+   ],
+   "why": "the page ran long; the line on warm autumns under Conservation tells of the spoiling"
+  },
+  {
+   "say": "Steller’s jays, and Canada jays of the territories next door, follow a jay to rob its stores.",
+   "on": [
+    "wp:Caching/p3/s1"
+   ],
+   "why": "the page ran long; Food keeps to how the store is made"
+  },
+  {
+   "say": "It wrenches, twists and tugs its food to pieces, where the blue jay holds its food and hammers at it.",
+   "on": [
+    "wp:Feeding/p3/s7"
+   ],
+   "why": "the page ran long; a comparison with another bird"
+  },
+  {
+   "say": "The nest’s cup is only just big enough for the mother bird and the eggs: about 76 mm wide and 51 mm deep.",
+   "on": [
+    "wp:Nesting/p1/s4"
+   ],
+   "why": "the hedge stands before the measure in inches, too far from the millimetres for a figure; the 1903 book’s measure of the nest stands in its place"
+  },
+  {
+   "say": "The young leave the nest 22 to 24 days after they hatch.",
+   "on": [
+    "wp:Fledging/p1/s7"
+   ],
+   "why": "the page was at its sixty statements; Nesting keeps the clutch and the days on the eggs"
+  },
+  {
+   "say": "Only the female sits on the eggs; her partner feeds her on the nest.",
+   "on": [
+    "wp:Nesting/p2/s3",
+    "wp:Nesting/p2/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The dominant young stays with the parents till the next season; the others join a pair, not related to them, that failed to breed.",
+   "on": [
+    "wp:Fledging/p2/s2"
+   ],
+   "why": "the page ran long; the line on the fight among the young says who has to go"
+  },
+  {
+   "say": "A field study of 1991 in Quebec and Ontario: in about 65% of trios the third bird was a dominant young of the pair’s own, in about 30% a young bird that had left other parents.",
+   "on": [
+    "wp:Mating/p2/s3"
+   ],
+   "why": "two shares that need “dominant” explained twice over; said more simply in the line on the pair and its third bird"
+  },
+  {
+   "say": "Of dominant young, 52% died between June and about the middle of October in studies in Ontario and Quebec; of the young that left, 85%.",
+   "on": [
+    "wp:Survival/p1/s1"
+   ],
+   "why": "grim, and hard to say plainly; the ruler of the life span shows how long a bird with a territory lives"
+  },
+  {
+   "say": "It travels in winter, at irregular times, to places such as the north-west of Nebraska, the south of Pennsylvania, Connecticut and Massachusetts.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "a list of places; Range has three lines under the map"
+  },
+  {
+   "say": "Fossils show that in the last ice age it lived as far to the south as Tennessee.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "weighed as a fun fact against the ticks, the slime mould and the poll, which a child would sooner repeat"
+  },
+  {
+   "say": "Lumberjacks of North America had a legend that a lumberjack who dies comes back as a Canada jay.",
+   "on": [
+    "wp:Cultural_significance/p3/s4"
+   ],
+   "why": "a legend about people’s beliefs, not a fact about the bird"
+  },
+  {
+   "say": "In the Ojibwe language its name is gwiingwiishi.",
+   "on": [
+    "wp:Cultural_significance/p1/s6"
+   ],
+   "why": "Its names has three tiles and keeps the English names"
+  },
+  {
+   "say": "Linnaeus gave it the name Corvus canadensis in 1766, after Brisson had described it in 1760 from a specimen that came from Canada.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps the names people use"
+  },
+  {
+   "say": "A 1903 book: young birds may be flying early in April in the U. S., though in arctic regions eggs may be taken in May.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line on March and February says when the eggs are laid; the page ran long"
+  },
+  {
+   "say": "A 1903 book lists more names: Whiskey John, Moose-bird, Grease Bird, Meat Hawk and Carrion Bird.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the lead gives the book’s “Camp Robber” and Its names the book’s “Whiskey Jack”; the page ran long"
+  },
+  {
+   "say": "Among its calls are a whistle written “quee-oo” and a mix of clicks and chuckles.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long; the voice has the mimicry and the alarm"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives about 45 cm, the 1903 book an “extent” of about 16 inches, which is 40.6 cm. They disagree and cannot be ranked by the page; Wikipedia’s stands as the figure (the newer source wins a figure of the living bird) and both stand on one ruler. The card prints 45.",
+  "The length: Wikipedia gives 25 to 33 cm for a typical adult, the 1903 book 11 to 12 inches (27.9–30.5 cm), which lies inside it. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The clutch: Wikipedia has 2 to 5 eggs, the 1903 book “3–4, rarely 5”; both are shown. Wikidata’s “litter size” is 4, from a paper on clutch sizes; it lies inside both and is not shown. The article also gives mean clutches of two parks (3.03 and 3.18), which are not shown.",
+  "When it nests: the 1903 book says February to March, the article’s Nesting part March or even February, and its Mating part March and April, by latitude. The page gives the Nesting part’s months.",
+  "The nest: the 1903 book’s nest is 7 or 8 inches across outside with a cavity of about 3 by 2.5 inches; the article’s cup is about 3 inches wide and 2 deep. They agree on the width of the cup. The page shows the book’s outside measure in the book’s own words and units.",
+  "“Typical adult” is kept in the name over the length, since the sentence says it of a typical adult; “on average” and “at least” are kept in the names over the days on the eggs, the birds it can mimic and the oldest bird, because the generator does not know those hedges.",
+  "The lead: its boldness at camps is taken as what the bird is known for (the 1903 book’s “noted for”, and most of its nicknames). The hidden winter food, which could have been the lead as well, stands under Food and in that part’s title.",
+  "The map, the book: only Maine is filled, as “Breeds”. The book’s line on the range has no other name the map’s set holds: “Subarctic Am.”, “the N. States” and the limit “N. W. to Alaska” are not drawn. The book also says “resident”, but of the bird and not of Maine by name, so the legend’s word is “Breeds”.",
+  "The map, the U. S.: in its passage on the young the book says they may be flying “in the U. S.” in April. By the letter of the rule of names that could fill the United States whole. It is not filled: the book’s own line on the range takes the bird only into the northern States, the one State it names is filled, and the guide says to take the smallest area named. The place stands in the list of what is not drawn, with this reason, for a second reader to judge. Two more of the book’s words are neither filled nor listed: “and northward” after Maine (a direction) and “arctic regions” (no area of the set).",
+  "The map, Wikipedia: Canada is filled for the sentence that has the bird all through Canada (clause “named”); Alaska for the northern Alaska where the range begins (clause “end”; a part as well); Idaho, Utah, Arizona, New Mexico and Colorado as southern ends of the range that join Canada and one another on the map (clause “end”). Each is filled whole, though the sentence names only a part of Alaska, Arizona, New Mexico and Colorado.",
+  "The map, not added: South Dakota (an end that would stand apart from the other fills); northern California (it would join the fills only through Arizona, far from where the bird lives in it); Minnesota, Wisconsin, Michigan and New York (parts of States, left out to keep the places from sentences at seven areas, above the guide’s six already); New England (no area of the set; Maine is the book’s); Washington, Oregon, Montana and Wyoming (named only in a sentence on genetic groups). The line under the map says that these States are not drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; two sentences of the article say the same and name no year. A third sentence calls another bird, the marbled murrelet, threatened; the generator does not count it among the status sentences, and it says nothing of this bird’s status.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the “litter size” (above).",
+  "The oldest bird: the article says “at least 17 years” twice, in Description and in Survival; the ruler rests on the first, which also gives the average life.",
+  "“Omnivore” stands for the article’s “omnivorous”, and “arthropods” is kept as the article’s word: the build has no picture for them and no source in hand explains the word.",
+  "Length: 60 statements and about 1,240 words on the face; the map with its legend and its lines takes some 200 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

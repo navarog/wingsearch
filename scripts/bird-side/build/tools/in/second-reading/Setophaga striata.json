@@ -1,0 +1,44 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'D. stria′ta. (Lat. striata, striped. Fig. 181.) BLACK-POLL WARBLER.' The vernacular name is in capitals and small capitals (type style), '-poll' in small capitals only. The stress mark after 'stria' is printed as a slanted prime-like stroke; the words give it as a straight apostrophe at the same place. The full stop after 'WARBLER' is a heavy dot sitting a little above the baseline.",
+   "words": "D. stria'ta. (Lat. striata, striped. Fig. 181.) Black-poll Warbler."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points on the baseline; ranges joined by a short dash.",
+   "words": "Length 5.25–5.75; extent 8.75–9.30"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "N. Am., excepting Western and most of Middle Province; N. to the Arctic Ocean, Greenland, Alaska; W. to Montana and Colorado."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'S.' ends one line and 'America.' begins the next.",
+   "words": "Winters extralimital, in S. America."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'Mich-igan' is divided at the line end.",
+   "words": "Breeds from northern New England and Michigan and mountainous parts of New York."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'War-bler' is divided at the line end; exclamation mark after 'over' as in the words.",
+   "words": "Migrates late in spring, bringing up the rear-guard of the Warbler hosts; when the Black-polls appear in force the collecting season is about over!"
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'spruce-' stands at a line end and 'trees' begins the next line, so the print alone does not show whether the hyphen belongs to the compound or only to the line division; the words have 'spruce-trees'. Decimal points on the baseline; the multiplication sign ends the third line.",
+   "words": "Nests low in spruce-trees and other evergreens and sometimes on the ground, in high latitudes lined with feathers; eggs 5, 0.72 × 0.50, not peculiar, being white with a creamy or buff tinge, very variably dotted, spotted, or blotched with different shades of brown, gray, and blackish."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The male sign stands after 'Adult'; 'grayish-olive' and 'glossy black' are in italics (type style). The third line is indented beside an engraving.",
+   "words": "Adult ♂: Back, rump, and upper tail-coverts grayish-olive, heavily streaked with black; whole crown pure glossy black."
+  }
+ }
+}

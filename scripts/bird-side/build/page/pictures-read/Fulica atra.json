@@ -1,0 +1,25 @@
+{
+ "bird": "Fulica atra",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf803",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a dark, round-bodied bird seen from the side, walking to the left on grassy ground. It has a pale bill, a pale patch on its forehead and very long toes; behind it are water, a bush and distant trees.",
+   "agrees": true,
+   "remark": "The cut is a black-and-white engraving of a dark, plump bird in side view facing left, one leg forward and one back in a walking stance on a grassy bank; the bill and the shield on the forehead are left white, the toes are very long, and behind it lie a sheet of water with trees on the far shore at the left and a bush at the right behind the tail. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the long toes carry scalloped lobes, that the eye is drawn pale with a dark pupil, that a narrow white streak runs along the lower edge of the folded wing, and that broad reed-like leaves stand on the bank at the left; the cut is an unframed vignette with no title lettered on it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf803",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 519, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The number printed at the top right of the page is 519, beside the running head RALLIDAE, and the figure stands in the upper part of the page, above the heading THE COOT. I searched the four quarters, the lower corners included, and read no name, initials or monogram; the one thing that gave me pause is a small cluster of heavier black strokes on the ground below the hind foot at the lower right (quarter 4), which I could not resolve into any letters and take for ground shading, so I cannot rule out an illegible mark there. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

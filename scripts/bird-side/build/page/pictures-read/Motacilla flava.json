@@ -1,0 +1,25 @@
+{
+ "bird": "Motacilla flava",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf273",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a slender bird standing on the ground among low plants, seen from the side and facing right. It has a thin pointed bill, a pale stripe over the eye, pale underparts and a long tail, and long blades of grass bend over behind it.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a slender bird standing on grassy ground in side view, head to the right, with a thin pointed bill, a pale stripe over the eye, pale throat and underparts and a long tail, and long broad blades of grass or reed arch over behind it on the left; everything the line says can be seen. It leaves out that the crown and cheek are dark, that the folded wing is dark with pale feather edges forming light bars, that the long tail slants down to the lower left, and that a stretch of water is drawn behind the bird on the right. Only one leg, with long toes and a long hind claw, is clearly drawn.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf273",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 127, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 127, beside the running head MOTACILLIDAE, and the figure stands in the upper part of the page above the heading THE BLUE-HEADED WAGTAIL and the text. I searched all four enlarged quarters and found no name, initials or monogram; the small squiggles in the ground at the lower left and by a grass stem at the upper left are plant and soil texture, not readable lettering. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

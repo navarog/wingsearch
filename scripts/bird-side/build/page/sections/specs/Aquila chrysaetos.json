@@ -1,0 +1,932 @@
+{
+ "bird": "Aquila chrysaetos",
+ "slug": "golden-eagle",
+ "name": "Golden Eagle",
+ "sources": {
+  "wikipedia": "Golden_eagle",
+  "wikidata": "Q41181"
+ },
+ "why": [
+  "The lead is the hunter: the article opens on the speed, the agility, the feet and the talons this eagle hunts with, and it measures the hind claw, the bill and three speeds of flight. The packet names no picture, so the page opens with its lead and a ruler: the hind claw against the bill.",
+  "Where the sources give numbers they are drawn: the male’s weight against the female’s, a day’s food against one big meal, the average life against the oldest wild bird. The 1899 book stands where it knows something of its own: the clutch, the platform of sticks, the food in Scotland, the voice, the name Black Eagle, and how the bird fared in the Highlands and in Ireland. The map has one fill from the book, Scotland, and six from sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The swift hunter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The golden eagle hunts with speed and agility. Strong feet and big, sharp talons let it take many kinds of prey.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Hind claw",
+        "stat": {
+         "id": "claw",
+         "fig": "4.5–6.34",
+         "unit": "cm",
+         "as": "4.5 to 6.34 cm",
+         "on": [
+          "wp:Size/p3/s4"
+         ]
+        }
+       },
+       {
+        "label": "Bill, from the gape",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "6",
+         "unit": "cm",
+         "as": "around 6 cm",
+         "on": [
+          "wp:Size/p3/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "A bald eagle’s hind claw is about one centimetre shorter."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Soaring at ease, it typically flies at around 45 to 52 kilometres an hour. In a fast glide, when it hunts or displays, it can get up to 190, and a dive after prey can take it to 240 to 320.",
+      "on": [
+       "wp:Flight/p2/s1",
+       "wp:Flight/p2/s2",
+       "wp:Flight/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In diving and gliding speed it apparently equals the peregrine falcon and may even beat it. That puts it among the two fastest animals alive.",
+      "on": [
+       "wp:Flight/p2/s5",
+       "wp:Flight/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "For centuries falconers have counted it among the birds they prize most. Some ancient, tribal cultures hold it in great mystic reverence for its skill at hunting.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "66–102",
+        "unit": "cm",
+        "as": "66 to 102 centimetres",
+        "on": [
+         "wp:Size/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.8–2.34",
+        "unit": "m",
+        "as": "1.8 to 2.34 metres",
+        "on": [
+         "wp:Size/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "3.6",
+         "unit": "kg",
+         "as": "around 3.6 kg",
+         "on": [
+          "wp:Size/p1/s8"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female’s weight, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "5.1",
+         "unit": "kg",
+         "as": "around 5.1 kg",
+         "on": [
+          "wp:Size/p1/s8"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look alike: mostly dark brown, with paler, typically golden feathers on the nape and the rear of the crown. The bird is named for that gold.",
+      "on": [
+       "wp:Colour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "About two-thirds of a young bird’s tail is white, and it ends in a broad black band. The full adult plumage is not complete until the bird is between five and a half and six and a half years old.",
+      "on": [
+       "wp:Colour/p2/s3",
+       "wp:Colour/p2/s13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is best at hunting over open or half-open country, and seeks such places out all year round. It typically keeps away from towns, farmland and thick forest.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2",
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Today the greatest numbers are found in mountain regions, where many eagles hunt and nest mostly on rock formations. Yet the bird is not bound to the heights alone: where the local habitat suits it, it can breed in the lowlands too.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s5",
+       "wp:Habitat_and_distribution/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s2",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, and a snake for “reptiles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives primarily on small mammals such as marmots, prairie dogs, ground squirrels, hares and rabbits.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "In smaller numbers it also takes reptiles, fish and other birds; the birds are usually of middle size, gamebirds for instance.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food-b",
+      "say": "An 1899 book says that in Scotland it fed to a great extent on mountain hares, and on the Continent on marmots and animals like them. It also took grouse and other birds, lambs and, when pressed by hunger, carrion.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Food a full-grown eagle needs in a day",
+        "stat": {
+         "id": "eat-day",
+         "fig": "230–250",
+         "unit": "g",
+         "as": "about 230 to 250 g",
+         "on": [
+          "wp:Feeding/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "One sitting, as known after up to a week without food",
+        "other": true,
+        "stat": {
+         "id": "eat-gorge",
+         "fig": "900",
+         "unit": "g",
+         "as": "up to 900 g",
+         "on": [
+          "wp:Feeding/p1/s3"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "In most eagles’ lives feast and famine take turns: eagles are known to have eaten nothing for as much as a week."
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "up to four eggs",
+        "on": [
+         "wp:lead/p2/s4"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "2 and sometimes 3",
+         "to": "2 and sometimes 3"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "6",
+        "unit": "weeks",
+        "as": "six weeks",
+        "on": [
+         "wp:lead/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is large and stands on a cliff or in some other high place. A pair typically builds several within its territory, cliffs for choice, and uses them by turns for several years.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Reproduction/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book describes the nest as usually a large platform of sticks with a softer lining, on a ledge of a crag in the mountains, but often in a tree and occasionally on the ground.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A chick may be heard inside its egg when hatching is still 15 hours away.",
+      "on": [
+       "wp:Reproduction/p1/s10"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "At about three months the young fledge; typically one or two live that long.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair usually stays together for life.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It often flies with its wings held in a slight, upward V. Flapping is rarer than soaring or gliding; when it flaps, it usually gives 6 to 8 deep wing-beats and then glides for 2 to 3 seconds.",
+      "on": [
+       "wp:Flight/p1/s3",
+       "wp:Flight/p1/s4",
+       "wp:Flight/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The eagle that holds a home range is usually aggressive toward birds that are not breeding. It normally chases them to what seems the edge of its range, but without touching them.",
+      "on": [
+       "wp:Territoriality/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Golden eagles tend to keep silent, even while breeding. Their voice is thought weak, high and shrill, and has been likened to a puppy’s.",
+      "on": [
+       "wp:Vocalisations/p1/s1",
+       "wp:Vocalisations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book calls its note a shrill squeal that ends in an abrupt bark.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "food1",
+       "from": "In Scotland",
+       "to": "In Scotland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "the mountains as well as some of the forests of Europe",
+       "to": "unknown in Iceland or Greenland"
+      },
+      "why": "four continents, each named only in part, by limits (“from … to”, “as far east as”, “southward to”, “north of”) or by a direction (“North”); the map fills whole areas, and its Europe would take in Iceland, where the book says the bird is unknown, and its Asia the lands south of the Himalayas"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits1",
+       "from": "In Ireland a few pairs remain in the north and west",
+       "to": "In Ireland a few pairs remain in the north and west"
+      },
+      "why": "only a few pairs, in two corners of an island that two lands of the map’s set share"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest1",
+       "from": "It no longer, however, nests in the Orkneys",
+       "to": "in the Shetlands"
+      },
+      "why": "the book says the bird does not nest there, and no area of the map’s set has either name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Scotland is filled whole, though the book has the bird breeding only in the Highlands and on islands off the west coast. “About this map” lists what the book names and the map does not draw: four continents named in part, Ireland’s few pairs, the Orkneys and the Shetlands. The lofty ranges of Central Asia and the Himalayas, where by the book the largest birds appear to live, are not drawn either.",
+    "on": [
+     "food1",
+     "habitat1",
+     "range4",
+     "habitat2",
+     "habits1",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "RUS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Eurasia/p1/s6",
+      "from": "Russia"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Eurasia/p3/s5",
+      "from": "Japan"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:North_America/p1/s2",
+      "from": "northern Alaska"
+     }
+    },
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:North_America/p1/s2",
+      "from": "northern Canada"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:North_America/p1/s7",
+      "from": "United States"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:North_America/p2/s3",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Scotland is filled from a book of 1899. Russia, Japan, Alaska, Canada, the main part of the United States and Mexico are filled for sentences of Wikipedia’s, each land whole. The first line below also has the bird in other parts of Eurasia and in parts of North Africa: those are not drawn, and the map does not tell the eagles that stay from those that migrate.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw6",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "No other eagle species is spread so widely. It is still found across large stretches of North America and Eurasia, and in parts of North Africa.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most populations stay put all year, but the species migrates in part. Eagles raised north of 60° N are usually migrants, and the whole population of northern Canada and of Alaska’s north and centre goes south.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s3",
+       "wp:Migration/p1/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "From Denali, Alaska, where they hatched, to the winter range",
+       "stat": {
+        "id": "mig-den",
+        "fig": "818–4,815",
+        "unit": "km",
+        "as": "818 to 4,815 km",
+        "on": [
+         "wp:Migration/p2/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "By estimate there are between 170,000 and 250,000 golden eagles across the range, and from 60,000 to 100,000 breeding pairs.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Where people live thickly, it has vanished from many areas.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Before the Industrial Revolution people did not widely see the golden eagle as a danger to their living. Then hunting for sport became widespread, and so did raising livestock for trade; guns and factory-made poisons made the birds easy to kill.",
+      "on": [
+       "wp:In_human_culture/p3/s1",
+       "wp:In_human_culture/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1899 book says that in the Highlands and on islands off the west coast its numbers had recovered to some extent, as many owners of deer forests protected it. In Ireland a few pairs remained, but, it says, their years were numbered.",
+      "on": [
+       "habitat1",
+       "habits1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Germany: life expectancy, on average",
+        "stat": {
+         "id": "life-de",
+         "fig": "13",
+         "unit": "years",
+         "as": "13 years",
+         "on": [
+          "wp:Longevity/p2/s6"
+         ]
+        }
+       },
+       {
+        "label": "Oldest wild eagle known: from banding to recovery, in Sweden",
+        "other": true,
+        "stat": {
+         "id": "life-wild",
+         "fig": "32",
+         "unit": "years",
+         "as": "32 years",
+         "on": [
+          "wp:Longevity/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In courtship the male picks up a small stick or a bit of rock, drops it, dives steeply after it and catches it in mid-air, three times or more. The female does the same with a clump of earth.",
+      "on": [
+       "wp:Reproduction/p1/s3",
+       "wp:Reproduction/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Golden eagles were trained by France’s army in 2017. Their task: catching drones.",
+      "on": [
+       "wp:In_human_culture/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On one bitterly cold winter night in eastern Idaho, 124 golden eagles sat close together along a row of 85 power poles: the largest gathering of them known.",
+      "on": [
+       "wp:Activity_and_movements/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Aquila is the Latin word for eagle. Chrysaetos was the golden eagle’s name in Ancient Greek, built from the words for gold and for eagle.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book says that in Scotland it is called the Black Eagle, and that some name of that kind is used wherever the bird is known.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On record, no wild golden eagle weighed more than a female of 7.7 kg, banded in 2006 near a forest in Wyoming.",
+   "on": [
+    "wp:Size/p2/s5"
+   ],
+   "why": "one bird’s record; the ruler keeps to the averages of the two sexes"
+  },
+  {
+   "say": "The longest-lived captive bird known, in Europe, reached 46 years.",
+   "on": [
+    "wp:Longevity/p1/s5"
+   ],
+   "why": "the page ran long; the ruler sets an average against the oldest wild bird"
+  },
+  {
+   "say": "In Scotland banded eagles were found again 44 km away on average, the young further off than older birds.",
+   "on": [
+    "wp:Migration/p2/s7"
+   ],
+   "why": "the page ran long; the journey of Denali’s birds stands as a figure"
+  },
+  {
+   "say": "Most banded young of Finland go 1,000 to 2,000 km due south, while the adults stay through the winter.",
+   "on": [
+    "wp:Migration/p1/s4"
+   ],
+   "why": "the page ran long; Range has its four tiles"
+  },
+  {
+   "say": "Some 4,000 of them may go by Mount Lorette, Alberta, in one autumn: no larger migration of golden eagles has been recorded.",
+   "on": [
+    "wp:Migration/p1/s9"
+   ],
+   "why": "a fourth fun fact; three stand"
+  },
+  {
+   "say": "In May 1975 one was recorded at 6,190 m, circling over Khumbu; in some mountain ranges the bird often lives higher than 2,500 m.",
+   "on": [
+    "wp:Eurasia/p3/s2",
+    "wp:Eurasia/p3/s4"
+   ],
+   "why": "a ruler of heights was cut for length; Habitat keeps two lines"
+  },
+  {
+   "say": "Once the chicks are out, the adult male does most of the providing: four in five of the food items are his catch.",
+   "on": [
+    "wp:Reproduction/p2/s7"
+   ],
+   "why": "Nesting has its tiles; the page ran long"
+  },
+  {
+   "say": "Idaho’s young fledge when 66 to 75 days old; Scotland’s, 70 to 81.",
+   "on": [
+    "wp:Reproduction/p2/s8"
+   ],
+   "why": "cut for length; the line on the young keeps the opening’s three months, which is a little more than these days"
+  },
+  {
+   "say": "Of 115 hunts watched in Idaho, one in five ended with prey.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "one study in one state; Food has its four tiles"
+  },
+  {
+   "say": "Rarely a fight ends with two birds gripping each other’s talons and tumbling down, in some cases as far as the ground.",
+   "on": [
+    "wp:Territoriality/p2/s10"
+   ],
+   "why": "the page ran long; the chase to the edge of the range is the usual case"
+  },
+  {
+   "say": "Outside the pair it usually lives very much alone, though exceptionally cold winter weather may bring eagles to perch together.",
+   "on": [
+    "wp:Activity_and_movements/p2/s6"
+   ],
+   "why": "the fun fact of the power poles tells it by one night"
+  },
+  {
+   "say": "Rome’s empire made it one of its chief emblems, and every legion bore an eagle.",
+   "on": [
+    "wp:In_human_culture/p2/s1",
+    "wp:In_human_culture/p2/s4"
+   ],
+   "why": "about people more than about the bird; three fun facts stand"
+  },
+  {
+   "say": "Utah has made it the state’s official bird of prey.",
+   "on": [
+    "wp:In_human_culture/p4/s2"
+   ],
+   "why": "an emblem of one state; Its names keeps to the names"
+  },
+  {
+   "say": "It belongs to the booted eagles, whose lower legs are feathered where many birds of the family have them bare.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "needs the family and the leg explained; the page ran long"
+  },
+  {
+   "say": "Linnaeus described it in 1758 as Falco chrysaetos; in 1760 Brisson, an ornithologist from France, put it in a new genus, Aquila.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "not for a child of ten; cut when the page passed 60 statements"
+  },
+  {
+   "say": "Its home ranges are among the largest known for any bird.",
+   "on": [
+    "wp:Territoriality/p1/s2"
+   ],
+   "why": "the pinned text gives the sizes in kilometres where an area is meant; no figure can be shown, and without one the line says little"
+  },
+  {
+   "say": "An 1899 book measures 81.3 to 91.4 cm of length and 61.0 to 68.6 cm of wing, and calls the female decidedly larger than the male.",
+   "on": [
+    "number1",
+    "number2",
+    "size1"
+   ],
+   "why": "the length lies inside the article’s span; the wing is one wing, which the article gives as 52 to 72 cm; the ruler of weights shows the larger female"
+  },
+  {
+   "say": "An 1899 book: the largest appear to live in the lofty ranges of Central Asia and the Himalayas, though some American birds are very large.",
+   "on": [
+    "range4"
+   ],
+   "why": "the page keeps the averages of the species; the line under the map’s legend names these ranges as not drawn"
+  },
+  {
+   "say": "An 1899 book has the eggs laid early in April, and tells of one clutch of four.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a date for Britain; the book’s usual clutch stands under the figure"
+  },
+  {
+   "say": "One eagle is on record as killed by the quills of a porcupine it tried to hunt, and on a Scottish island red deer have trampled a few to death.",
+   "on": [
+    "wp:Natural_mortality/p2/s2",
+    "wp:Natural_mortality/p2/s3"
+   ],
+   "why": "deaths of single birds; three fun facts stand"
+  },
+  {
+   "say": "Among eagles banded as nestlings in the west of the Rocky Mountains, half were dead at two and a half years.",
+   "on": [
+    "wp:Longevity/p2/s2"
+   ],
+   "why": "a hard figure from one region; the ruler of the life span says how far most fall short of the oldest"
+  },
+  {
+   "say": "A report tells of a forestry study by which the bird can come back to England after 150 years, and of eight areas marked for bringing it back.",
+   "on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ],
+   "why": "the article does not make plain what has been done and what is only planned"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: the article’s opening has up to four eggs; the 1899 book has 2 and sometimes 3, and one exceptional clutch of 4. Both are shown, the book’s under the article’s.",
+  "The length: the article gives 66 to 102 cm, the 1899 book 32–36 inches (81.3–91.4 cm), which lies inside it; the book’s is among the candidates. The book’s wing (61.0–68.6 cm) is one wing and lies inside the article’s span for the wing chord.",
+  "The wingspan: the article’s 1.8 to 2.34 m stands. Wikidata’s 2.03 m lies inside it and is not shown; the card prints 201 cm.",
+  "The weight: the article’s averages (males around 3.6 kg, females around 5.1 kg) stand on the ruler. Wikidata’s 3.572 kg for the male and 5.194 kg for the female agree with them and are not shown.",
+  "The speeds: the article writes them in kilometres per hour, spelled out, and the build’s unit km/h is known only in its short form; they stand in a line of the lead, not on a ruler. A request is written.",
+  "The home range: the pinned text gives its size as a number of kilometres beside square miles; the unit of an area is not there to read, so no figure is shown.",
+  "Fledging: the opening of the article says about three months; a later sentence gives days: for Idaho 66 to 75, for Scotland 70 to 81. The page keeps the opening’s words; the days are among the candidates.",
+  "The oldest wild bird: the article’s 32 years are the time from banding to recovery, and the row’s name says so.",
+  "The voice: the article has it weak, high and shrill; the 1899 book a shrill squeal ending in a bark. Both are shown.",
+  "The nest: the card prints “platform”, and the 1899 book’s nest is a large platform of sticks; the article speaks of large nests on cliffs. They agree.",
+  "Food pictures: only pairs that a reader of pictures has already held are used, a rat for the article’s small mammals and a snake for its reptiles, both stand-ins. The build’s rabbit was read under “rabbits” for another bird’s page alone.",
+  "The map, Europe: the book places the bird in the mountains and some forests of Europe, between Lapland and the Mediterranean, and says it is unknown in Iceland. The set’s Europe holds Iceland, and an area is filled whole or not at all, so Europe is not filled from the book. A request asks for a ruling.",
+  "The map, Asia and America: the book gives Asia only as far east as the Amur and southern Japan and as far south as the Himalayas, and America only north of latitude 35°. Neither is filled: the set’s Asia runs far south of the Himalayas, and no area ends at a line of latitude.",
+  "The map, North Africa: not drawn. On two earlier pages of the same book a second reader doubted the set’s Northern Africa for these words, because that area also holds Sudan.",
+  "The map, Scotland: filled as “Lives” for the book’s sentence on its food there. The book’s breeding places (the Highlands, the western islands) are no areas of the set, and it says the bird nests neither in the Orkneys nor in the Shetlands, which lie inside the filled Scotland; so the legend’s word is “Lives”, not “Breeds”, and the line under the legend says where the book has it breeding.",
+  "The map, Central Asia: not drawn. It was first filled as the set’s Central Asia for the book’s words on the lofty ranges where the largest birds appear to live, and a second reader doubted it: the words speak of ranges of mountains and of size, and in 1899 the name may not have meant the five lands the set’s area holds. The line under the legend names these ranges and the Himalayas as not drawn.",
+  "The map, Ireland: not drawn from the book (a few pairs in the north and west of an island that two lands share). The article has the bird dwelling in mountains there; no fill was added for it, to keep the places from sentences few.",
+  "The map, Wikipedia’s places: Russia (clause “named”: the sentence has the bird through its range there as far as the Pacific), Alaska and Canada (“part”: the sentence names their north), the main part of the United States (“part”: the sentence names plains at the foot of the Rocky Mountains there; the main part is taken because the article names Alaska by itself, and other sentences have the bird in the West, the Midwest and the East), Mexico (“named”), Japan (“part”: the sentence names its mountains; added when the book’s Central Asia was taken out, so that Asia beyond Russia has a place; Korea, named beside it, covers two areas of the set and is not filled). Not added: Sweden, Finland and Belarus (the same sentence as Russia), Morocco, Greece, Turkey, Iraq, Israel, Xinjiang, Tibet, Ethiopia, the single states of the United States and provinces of Canada: the guide asks for few places.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the IUCN does not count the bird as threatened worldwide, and names no year.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "Length: 60 statements and about 1,350 words on the face, above the guide’s aim. The lines of the lead and of Conservation are long, and the Range has seven places in its legend and two lines about the map. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "says the bird is gone from some of its old range or uncommon there, yet still widespread; it names no Red List category and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "says numbers have fallen sharply in many parts and that the bird is gone from some areas; no Red List category, no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s8",
+   "why": "says that worldwide the IUCN does not count the bird as threatened, which agrees with Wikidata’s Least Concern; it names no category and no year"
+  }
+ ]
+}

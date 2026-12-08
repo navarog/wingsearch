@@ -447,6 +447,26 @@
        "from": "It ranges across Northern Siberia",
        "to": "It ranges across Northern Siberia"
       }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map6",
+       "word": "habitat2",
+       "from": "Scandinavia",
+       "to": "Scandinavia"
+      },
+      "why": {
+       "id": "map6w",
+       "say": "the book says “This species breeds in”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "habitat2"
+       ]
+      }
      }
     ],
     "not_drawn": [
@@ -458,15 +478,6 @@
        "to": "less frequent in the Shetlands"
       },
       "why": "three groups of islands; no area of the map’s set has these names"
-     },
-     {
-      "word": {
-       "id": "nd2",
-       "word": "habitat2",
-       "from": "Scandinavia",
-       "to": "Scandinavia"
-      },
-      "why": "the book writes only “Scandinavia” here and names no country of it"
      },
      {
       "word": {
@@ -538,7 +549,7 @@
      }
     },
     {
-     "area": "NOR",
+     "area": "su-NOR",
      "kind": "lives",
      "rule": "named",
      "word": {
@@ -556,6 +567,7 @@
      "map3",
      "map4",
      "map5",
+     "map6",
      "mapw1",
      "mapw2",
      "rng1"
@@ -848,8 +860,8 @@
   "Food: no food pictures. The main food is small fish, for which the build has no picture; a frog and a beetle alone under Food would mislead.",
   "The map, the British Islands: England and Wales are “Winters”, Scotland “All year”, Ireland “Breeds”, each for the book’s own word. The book’s Ireland is the whole island and fills both Ireland and Northern Ireland. The article has the birds of Britain and Ireland largely staying all year; the map keeps the book’s words and the third line under it gives the article’s.",
   "The map, Russia: the book names Northern Russia as a breeding land and, apart from it, Northern Siberia as where the bird ranges in summer. Russia in Europe is filled as “Breeds” and Russia in Asia as “Lives”, each whole.",
-  "The map, not drawn for the book: Scandinavia (no country named), the Continent, the Baltic, the Mediterranean with Algeria and Egypt (a limit), Japan and China (limits of the range in winter; a reader took the words to mean that the bird does reach them then, and the small line under Range says so), India (one bird on record), America’s northern districts and the Bermudas (a limit).",
-  "The map, from Wikipedia: Norway is filled as “Lives” for the sentence that lists it among the lands where the birds largely stay; “All year” was not taken because of the sentence’s “largely”. The area Northern America (Canada, the United States, Greenland, Bermuda and Saint Pierre and Miquelon in the map’s set) is filled as “Breeds” for the article’s words on the north of North America, by the clause “part” (a first reader doubted the clause “named”, since the area holds the whole United States): the smaller area was taken, since the whole continent in the set reaches to Panama. Bermuda, which the book gives as the end of the winter range, lies inside that fill.",
+  "The map, not drawn for the book: the Continent, the Baltic, the Mediterranean with Algeria and Egypt (a limit), Japan and China (limits of the range in winter; a reader took the words to mean that the bird does reach them then, and the small line under Range says so), India (one bird on record), America’s northern districts and the Bermudas (a limit). Scandinavia, which the half listed here (no country named), is drawn since 7 Dec 2026: the owner ruled that the word is drawn as Norway’s main part and Sweden. A first fill without a ground was doubted in round 951 (the word is the name of neither land) and taken out; in the second pass of that day the fill names the ruling as its ground, as the generator lets a fill do, and that ground is handed to the second reader. Norway shows the “Lives” of the article’s sentence, which the generator paints inside the book’s fill; Sweden shows “Breeds”.",
+  "The map, from Wikipedia: Norway is filled as “Lives” for the sentence that lists it among the lands where the birds largely stay; “All year” was not taken because of the sentence’s “largely”. It is drawn as its main part (ruled on 7 Dec 2026: a land of Europe is drawn as its main part where the source speaks of the bird in Europe), so Svalbard and Jan Mayen are no longer filled. The area Northern America (Canada, the United States, Greenland, Bermuda and Saint Pierre and Miquelon in the map’s set) is filled as “Breeds” for the article’s words on the north of North America, by the clause “part” (a first reader doubted the clause “named”, since the area holds the whole United States): the smaller area was taken, since the whole continent in the set reaches to Panama. Bermuda, which the book gives as the end of the winter range, lies inside that fill.",
   "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The article’s opening also speaks of a threat from lost habitat in some areas; that is no listing, and the first line of Conservation rests on it.",
   "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
   "The Palearctic is named in the first line of Range as the article names it; no source in hand explains the word, so the page does not.",

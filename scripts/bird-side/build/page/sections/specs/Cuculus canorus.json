@@ -378,6 +378,23 @@
       }
      },
      {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence",
+       "to": "in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "a ruling of the map’s owner (7 Dec 2026): a land that a book calls rare for the bird is filled; rare is not a straggler",
+       "on": [
+        "range2"
+       ]
+      }
+     },
+     {
       "area": "AFG",
       "kind": "lives",
       "word": {
@@ -386,28 +403,9 @@
        "from": "the hills of Afghanistan",
        "to": "the hills of Afghanistan"
       }
-     },
-     {
-      "area": "AUS",
-      "kind": "lives",
-      "word": {
-       "id": "map3",
-       "word": "range1",
-       "from": "and even in Australia",
-       "to": "and even in Australia"
-      }
      }
     ],
     "not_drawn": [
-     {
-      "word": {
-       "id": "nd6",
-       "word": "range2",
-       "from": "Ceylon",
-       "to": "Ceylon"
-      },
-      "why": "the book goes on to say that to the southward the bird is of rare occurrence, and those words can be read of Ceylon; the page leaves a land in such doubt unfilled"
-     },
      {
       "word": {
        "id": "nd1",
@@ -416,6 +414,15 @@
        "to": "throughout the greater part of the Old World"
       },
       "why": "no area of the map’s set has that name, and the book speaks only of the greater part of it"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range1",
+       "from": "and even in Australia",
+       "to": "and even in Australia"
+      },
+      "why": "a far land that the book names by itself, with “even”; the page does not fill a far land for an old book’s words alone"
      },
      {
       "word": {
@@ -457,7 +464,7 @@
    },
    "which": {
     "id": "which",
-    "say": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is left plain, since the book’s “to the southward is of rare occurrence” can be read of it. “About this map” lists what else is not drawn.",
+    "say": "India, Myanmar (the book’s Burma) and Afghanistan are filled whole, though of Afghanistan the book names only the hills. Sri Lanka (its Ceylon) is filled whole too, though the book’s “to the southward is of rare occurrence” can be read of it. “About this map” lists what else is not drawn.",
     "on": [
      "range1",
      "range2",
@@ -488,11 +495,12 @@
     }
    ],
    "map_note": {
-    "text": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. Australia is filled for the book’s words; no line below names it.",
+    "text": "Filled from a book of 1895, but for Europe and Africa (Wikipedia’s). Europe is filled whole; the second line below names Iceland and the Faroe Islands for vagrants. The rest of Asia, named in the first line below, is not drawn. The book also finds the bird “even in Australia”; Australia is not filled, and no line below names it.",
     "of": [
      "map1",
      "map2",
-     "map3",
+     "map4",
+     "nd7",
      "mapw1",
      "mapw2",
      "rng1",
@@ -889,9 +897,9 @@
   "Wingspan: Wikipedia’s 55 to 60 cm stands; Wikidata’s 58 cm (from the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 57.",
   "Days to hatching: Wikipedia’s 11 to 13 days stands; Wikidata’s 12 days lies inside it and is not shown.",
   "The 1895 book’s measures (size1) name no unit. Read as inches, its length (about 13) agrees with the article’s 32 to 34 cm, but its tail (6·7 to 7·3) would be 17 to 18.5 cm against the article’s 13 to 15 cm. Neither the book’s measures nor the article’s tail are on the page.",
-  "The map, the book’s fills: “in almost any part of India, Ceylon, or Burma” fills India and Myanmar as “Lives” (the book has the bird there from July to April, outside the breeding months). Sri Lanka was filled with them at first; the second reader of round 601 doubted it, since the book goes on to say the bird is rare to the southward, which can be read of Ceylon. So Ceylon is not drawn. A first reason for that (Ceylon being the southernmost of the three) was read false in round 602, as a thing the book does not say; the reason now says only that the book’s words can be read of Ceylon. The India of an 1895 book on British India was wider than the area the map’s set calls India; the name fills the area that has it.",
+  "The map, the book’s fills: “in almost any part of India, Ceylon, or Burma” fills India and Myanmar as “Lives” (the book has the bird there from July to April, outside the breeding months). Sri Lanka was filled with them at first; the second reader of round 601 doubted it, since the book goes on to say the bird is rare to the southward, which can be read of Ceylon. So Ceylon is not drawn. A first reason for that (Ceylon being the southernmost of the three) was read false in round 602, as a thing the book does not say; the reason now says only that the book’s words can be read of Ceylon. The India of an 1895 book on British India was wider than the area the map’s set calls India; the name fills the area that has it. On 7 Dec 2026 the owner ruled that a land the book calls rare for the bird is filled (rare is not a straggler). Sri Lanka was filled again for that ruling, in three wordings (with India and Burma; by itself, with the words to the end of the clause on the south; by itself, with the book’s whole sentence). Each time the second reader doubted the fill for the same clause, the reader being told the rule of names and not the ruling; after the third wording the fill was dropped, as the build’s step 6 has it. In the second pass of that day Sri Lanka is filled once more, in a fill of its own on the book’s whole sentence, and the fill names the ruling as its ground, as the generator lets a fill do; that ground is handed to the second reader.",
   "The map, Afghanistan: filled as “Lives” for “the hills of Afghanistan”. It was “Breeds” at first, for the book’s “in the breeding-season, May and June”; the second reader of round 601 doubted it, since the book does not say in so many words that the bird breeds there. The third line of Range tells the season as the book does.",
-  "The map, Australia: filled as “Lives” for the book’s “and even in Australia”, by the rule of names. No sentence of the article names Australia, and the page cannot say from its sources whether the book’s Australian birds are this species as it is understood today. The line under the map says that Australia is filled for the book’s words and that no line below names it.",
+  "The map, Australia: not filled. It was filled as “Lives” for the book’s “and even in Australia”, by the rule of names, until 7 Dec 2026, when the owner ruled that a far land named only by an old book is not filled and that the book’s words stay as a line under the map. No sentence of the article names Australia or a region that holds it as a place of the bird (it names Europe, Asia and Africa, and other lands only for vagrants). The words are listed under “Named in the book, not drawn”, and the line under the map quotes them.",
   "Not drawn from the book: the Old World (no area’s name), the Himalayas (mountains), Baluchistan (the set has no such area), the forest country between Chutia Nagpur and the Godávari, Karennee and Pegu. The book’s guess that it probably breeds in the Burmese hills leaves Myanmar as “Lives”.",
   "The map, Wikipedia’s places: Europe as “Breeds” for the sentence that counts the birds breeding in Europe, Africa as “Winters” for the opening’s sentence (clause “named” for both). Asia, which the same opening names, could not be added: a fill of the whole continent would paint over the book’s fills of India, Myanmar and Afghanistan, which the generator refuses. So Asia outside the book’s lands is not drawn, and the line under the map says so.",
   "The map, Iceland and the Faroe Islands: both lie inside the map’s Europe and are filled with it, though the article names them only among the lands of vagrants. A land can be left plain (“not here”) only inside a fill of a book’s, not inside a fill that rests on a sentence. The line under the map points to the line on vagrants, which stands under the first line of Range, and a request is written. A first wording of the line under the map said the bird “only strays” there; a second reader doubted that the sentence carries “only”, and the line now says what the sentence says.",

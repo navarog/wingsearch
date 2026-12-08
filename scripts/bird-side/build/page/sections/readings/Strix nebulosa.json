@@ -948,6 +948,51 @@
     "wood",
     "range"
    ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "For the book Alaska alone is filled, and whole, though the book speaks of its wooded regions. What else the book names is not drawn for it; “About this map” lists it.",
+   "key_sha256": "91e358ee6e0cfd0f692dc758a3ac5e3a2911e405e082aee1fec62e532543ca8f",
+   "note": "The map lists only Alaska under Lives from the book's words \"common in wooded regions of the fur countries and Alaska\", and fills it whole although the book speaks of its wooded regions. The book's other places stand under \"Named in the book, not drawn\". Montana, Wyoming, Idaho, Oregon and California are filled, but only for Wikipedia's sentences, so \"not drawn for it\" holds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "Alaska is filled from a book of 1903. The other lands are filled for sentences of Wikipedia’s that name them, each whole but Norway, which is drawn as its main part; for “Russia” the map fills Russia in Europe. The first line below gives a wider breeding range, as far as the Pacific coast and across the north of Asia; where it names no land of the map, nothing is drawn.",
+   "key_sha256": "d2bf78a4b7c4941de04732bdd3a7ee14689616cb97d5b4f12751e6cf12a09034",
+   "note": "Alaska rests on Coues 1903, and each other land rests on a Wikipedia sentence that names it, with Norway drawn as its main part and Russia as Russia in Europe. The first line's wider range (\"to the Pacific […]\") is carried by its sentence.",
+   "rests_on": [
+    "range",
+    "wp:Range/p1/s3",
+    "wp:Range/p7/s1",
+    "wp:Range/p6/s1",
+    "wp:Range/p2/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Strix nebulosa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)”, “Sweden”, “Finland” and “Russia (in Europe)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Norway and Sweden and more numerously through Finland and Russia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5454583d204a31a345987ab7faf7954397bb5c4d5c54d9ee13c47e5c8bb4a183",
+   "note": "\"In Europe, they […]\" names all four lands as breeding places without a hedge. \"In Europe\" supports filling Russia in Europe only.",
+   "rests_on": [
+    "wp:Range/p1/s3"
+   ]
   }
  ]
 }

@@ -1,0 +1,394 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Seiurus aurocapilla",
+ "common": "Ovenbird",
+ "card": {
+  "id": 488,
+  "common": "Ovenbird",
+  "set": "promoCA",
+  "points": 4.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These diminutive warblers take their name from their idiosyncratic, dome-shaped nests.",
+  "power": "When another player plays a bird with a [star] nest, lay 1 [egg] on a bird with a [star] nest.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     6
+    ],
+    [
+     389,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "S. auricapillus. (Lat. aurum, gold; capillus, hair. Fig. 190.) Golden-crowned Wagtail Warbler. Golden-crowned Accentor. Golden-crowned Thrush. Ovenbird.",
+     "text": "S. auricapil'lus. (Lat. aurum, gold; capillus, hair. Fig. 190.) Golden-crowned Wagtail Warbler. Golden-crowned Accentor. Golden-crowned Thrush. Oven-bird.",
+     "differences": [
+      {
+       "text_layer": "S. auricapillus.",
+       "scan": "S. auricapil'lus."
+      },
+      {
+       "text_layer": "Ovenbird.",
+       "scan": "Oven-bird."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. auricapillus, “Golden-crowned Thrush”, “Oven-bird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "auricapil'lus",
+        "picture_has": "auricapil′lus",
+        "class": "accent"
+       }
+      ],
+      "note": "Only the form of the stress mark differs: the print has a slanting stress stroke (like a prime) between the two l's, the words give a straight upright apostrophe. All letters, points and the figure 190 agree. The English names are in capitals and small capitals (c of crowned a small capital each time); OVEN-/BIRD stands across a line end, so its hyphen cannot be told apart from a dividing hyphen (the body text on the same page prints Oven-bird with a hyphen within the line).",
+      "words": "S. auricapil'lus. (Lat. aurum, gold; capillus, hair. Fig. 190.) Golden-crowned Wagtail Warbler. Golden-crowned Accentor. Golden-crowned Thrush. Oven-bird.",
+      "then": "kept: looked at on the cut-out; the mark is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     15
+    ],
+    [
+     389,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "Length 5.75-6.50, usually 6.00-6.25",
+     "text": "Length 5.75–6.50, usually 6.00–6.25",
+     "differences": [
+      {
+       "text_layer": "5.75-6.50",
+       "scan": "5.75–6.50"
+      },
+      {
+       "text_layer": "6.00-6.25",
+       "scan": "6.00–6.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     23
+    ],
+    [
+     389,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "N. Am., W. to Colorado, Montana and Alaska; breeds throughout its N. Am. range; winters from our S. bt>rder southward.",
+     "text": "N. Am., W. to Colorado, Montana and Alaska; breeds throughout its N. Am. range; winters from our S. border southward.",
+     "differences": [
+      {
+       "text_layer": "bt>rder",
+       "scan": "border"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     25
+    ],
+    [
+     389,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "A pretty and engaging species, called Oven-bird from the way it has of roofing over its nest, abundant in woodland, migratory.",
+     "text": "A pretty and engaging species, called Oven-bird from the way it has of roofing over its nest, abundant in woodland, migratory.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     26
+    ],
+    [
+     389,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "In May the woods resound with its loud crescendo chant, so incessant and obtrusive that the bird was long in acquiring the reputation of musical ability to which its luxurious nuptial song entitles it not less than the Louisiana Water Thrush itself.",
+     "text": "In May the woods resound with its loud crescendo chant, so incessant and obtrusive that the bird was long in acquiring the reputation of musical ability to which its luxurious nuptial song entitles it not less than the Louisiana Water Thrush itself.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     30
+    ],
+    [
+     389,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "Nest on the ground, of leaves, grasses, etc.; eggs 4-6, white or slightly creamy, profusely speckled with reddish-brown and lilac, 0.85 X 0.65.",
+     "text": "Nest on the ground, of leaves, grasses, etc.; eggs 4–6, white or slightly creamy, profusely speckled with reddish-brown and lilac, 0.85 × 0.65.",
+     "differences": [
+      {
+       "text_layer": "0.85 X 0.65",
+       "scan": "0.85 × 0.65"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "walk",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 389,
+   "page": "333",
+   "lines": [
+    [
+     389,
+     29
+    ],
+    [
+     389,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 389,
+     "page": "333",
+     "text_layer": "The bird spends much of its time on the ground, trailing prettily among fallen leaves with mincing steps.",
+     "text": "The bird spends much of its time on the ground, trailing prettily among fallen leaves with mincing steps.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n386/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "voice1",
+     "nest2",
+     "walk"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "cap190",
+   "leaf": 389,
+   "parts": [
+    "Fio. 190. — Ovenbird, nat. size. (Ad.",
+    {
+     "p": "nat. del. E. C.)",
+     "joins": "runs on"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "voice1",
+  "nest2",
+  "walk"
+ ]
+}

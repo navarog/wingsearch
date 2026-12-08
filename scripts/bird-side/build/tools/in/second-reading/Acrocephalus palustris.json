@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE MARSH-WARBLER.'; second line set in capitals and small capitals 'ACROCEPHALUS PALÚSTRIS (Bechstein).' with the stress mark on the U, taken as type style. Full stops after WARBLER and after the closing bracket are in the print.",
+   "words": "THE MARSH-WARBLER. Acrocephalus palústris (Bechstein)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print divides 'spring-' / 'visitor' and 'neigh-' / 'bourhood' at line ends; whether 'spring-visitor' keeps its hyphen inside a line cannot be told from this cut-out, the words give it with a hyphen.",
+   "words": "The Marsh-Warbler was first noticed in England as a spring-visitor in small numbers to Somersetshire, particularly to the neighbourhood of Taunton; several nests have since been found near Bath, as well as in Gloucestershire, while in Oxfordshire the"
+  },
+  "nest1-2": {
+   "same": true,
+   "words": "bird has been watched year after year by Mr. W. Warde Fowler and others."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Denmark, and Revel in Esthonia, appear to be the northern limits of the breeding-range of the Marsh-Warbler; while eastward it extends across Russia to South-western Siberia, Turkestan and Persia; the bird wintering in many parts of Africa, as far south as Natal."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "South of the Baltic it is generally distributed in suitable localities throughout Europe, except in the extreme west, respecting which further information is desirable."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "Print has single curly quotation marks round Verderolle, the comma standing inside the closing mark, as in the words.",
+   "words": "The ‘Verderolle,’ as it is appropriately named in French, undoubtedly breeds in Picardy, and as far west as Normandy; but as yet no specimens are forthcoming from the Spanish Peninsula, where the Reed-Warbler breeds freely."
+  },
+  "voice7-1": {
+   "same": true,
+   "words": "The Marsh-Warbler does not frequent reeds, but often breeds in cornfields, far away from any water except a small brook, though usually in some swampy thicket or osier-bed."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'over-' / 'hang' is divided at a line end in the print.",
+   "words": "The nests never overhang the water, although often close to it, in low bushes, or among rank meadow-sweet, cow-parsnip and nettles; those which I have examined were composed of fine round grass-stalks and lined with horsehair."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "Print has a dash between 5 and 7 and raised points before 73 and 55. 'olive-' / 'brown' is divided at a line end, so the hyphen of 'olive-brown' cannot be told apart from a line-end hyphen in this cut-out.",
+   "words": "The 5–7 eggs are much whiter in their ground-colour than those of the Reed-Warbler, with spots and blotches of olive-brown and violet-grey: measurements ·73 by ·55 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Only one brood is reared in the season, but if the nest be taken, another is soon built, and fresh eggs have been found in the beginning of July."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "The male bird is often conspicuous at some distance from the nest; not skulking like the Reed-Warbler, but boldly pouring out a song far more melodious and imitative than that of its congeners."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The food is similar to that of the Reed-Warbler."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 5·25 and 2·7; semicolon after the first 'in.' and colon after the second, as in the words.",
+   "words": "Length 5·25 in.; wing to the end of the 3rd and longest primary 2·7 in.: longer than in the Reed-Warbler."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 5·25.",
+   "words": "Length 5·25 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·7; the words run over two lines of the cut-out.",
+   "words": "wing to the end of the 3rd and longest primary 2·7 in."
+  }
+ }
+}

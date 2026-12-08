@@ -1,0 +1,1004 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passerina ciris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "People often describe the male as North America’s most beautiful bird. That is why he is nicknamed nonpareil, which means “without equal”.",
+   "key_sha256": "2bfc562de7f9eab37f8d85db24239a3136f04f10ec42f61ba45570f18c76f47d",
+   "note": "The line keeps the hedge: \"often described as […]'\". \"That is why\" is a fair rendering of \"as such\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "His colours are a dark blue head, a green back, a red rump and underparts.",
+   "key_sha256": "a5979a51918295fde55be8d4c06896af9255c373dee524b42617f5e07767bd1d",
+   "note": "The line follows \"Its colors, dark […]\", which is said of the male. It keeps the source's own grouping of rump and underparts.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Those colours make him extremely easy to identify. Even so he can be hard to spot, because he often skulks among the leaves, even while singing.",
+   "key_sha256": "9dddafa63c7ae826f9445a63aca12aca51ad46987354b7efb346389c885a9d7c",
+   "note": "The line matches \"make it extremely […]\", hedge \"often\" kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The male’s bright plumage starts to grow in his second year of life. During his first year only a close look can tell him from a female.",
+   "key_sha256": "9f4bbb06f8d74d15d9d8f28e2968d6bc7440e27b2c71bd7ac411014211b7ef6a",
+   "note": "The line matches \"develops beginning in […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book calls it an exquisite little creature of matchless hues, well named the “incomparable”.",
+   "key_sha256": "21fc90911477bdd740a2dbb9ebe936783f14bf3fa46d86a8f05081f1fc625aa9",
+   "note": "The words match \"An exquisite little creature of matchless hues, well named the 'incomparable'\". The source is a book: Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How long adults can be: 12–14 cm",
+   "key_sha256": "e2123678a2e125e30c69b2c80b5c97ea3ccb98c1854a7f3ac4b40aff3e11e0de",
+   "note": "The figure and hedge match \"Adult painted buntings […] ... in length\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "span",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Their wings can span: 21–23 cm",
+   "key_sha256": "b68bb00bab24f284f51a7381bad7654a77b13eac5e834bd9cf143daa481fafb6",
+   "note": "The figure matches \"span 21–23 cm ... across the wings\" and is said of the wingspan, as in the source.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "What adults can weigh: 13–19 g",
+   "key_sha256": "5e0552e32d1a0af23c455ccd00f96c8c88c551bacfe486fd61dfd02e18788b3b",
+   "note": "The figure and hedge match \"weigh 13–19 g\" for adults.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Females and young birds are green and yellow-green. Those colours serve them as camouflage.",
+   "key_sha256": "3217feaa90d91c7aa9de8544f2471db9edaed3170f44596fe3ad9b9f7cf89787",
+   "note": "The line matches \"plumage of female […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book adds detail on the grown male: golden-green back, vermilion-red eyelids and under parts, a duller red rump.",
+   "key_sha256": "dd85d9d23be862b8cd970dacbad6be9f13c83bf7ae16b1d96aa129fa91e80c38",
+   "note": "The line matches the 1903 Coues text for the adult male: \"back and scapulars beautiful golden-green; eyelids and entire under parts intense vermilion-red; rump duller red\". It leaves out details but adds nothing.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It is a bird of thickets, of shrubbery and brushy places, and of woodland edges where riparian thickets grow.",
+   "key_sha256": "20d4618ddee098aececb8f7c9339455b7db5799ff3437a63e993380edd5b6e47",
+   "note": "Matches 'found in thickets […]'; nothing is added.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Today it is often seen beside roads and in suburbs, and in gardens where shrubs grow thick.",
+   "key_sha256": "5743185ccedefa2fe10fdf654ba95c85666b853461fee89888f3e762dfe64658",
+   "note": "'Often found along […]' is kept, hedge included. 'Seen' is a plain rewording of 'found'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its winter home is typically the shrubby edge of a tropical forest, or savanna with a dense cover of plants.",
+   "key_sha256": "7c539b114ed6ea414d5604efbfd8aad40ea57d6f1ea866520759763253f95845",
+   "note": "'Typically the shrubby […]' is kept, hedge included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In winter it eats seeds and almost nothing else.",
+   "key_sha256": "1335718d9f4f0e27b1e63bc5838c8e3aceea8e3b49fe5baa971549c9bae60a26",
+   "note": "'In winter painted […]' is rendered faithfully as 'almost nothing else'.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "While it breeds, and when it feeds its nestlings, it mainly seeks small animals without backbones, among them snails, spiders, and insects such as caterpillars and grasshoppers.",
+   "key_sha256": "1ec9f99326f3315441e7aa5fc89623bf178c205cc8922e7de8f98c74a9cc289b",
+   "note": "'While breeding, and […]' is kept, with 'mainly' preserved.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "food3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It often feeds on the ground: it hops along and warily stops every few moments for a look around.",
+   "key_sha256": "dcb4fc25e6b8ba8431e66aab9ae8858627cf447541c02f7db3436374843fc100",
+   "note": "'Often feed by […]' is kept; 'often' is preserved.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "124e3aa967715e3ca48bcbd5885ca91f1ce80af84930f6d973e7d56e42d309e5",
+   "note": "'Each brood contains […] ... eggs' gives 3–4 eggs per clutch.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 10 days",
+   "key_sha256": "6623bddf644ed643738f6e3d3dddba526e234ea1fe6bf89bcad8cf1b5074f464",
+   "note": "'Incubated for around […]' gives about 10 days, hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "Days the young are brooded: about 12–14 days",
+   "key_sha256": "efe2f95683d0a51d40d85e128555cd1228609ca70b374e66fb3f27019098cc41",
+   "note": "'Brooded for approximately […]' gives about 12–14 days, and the label correctly says brooded.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "second",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "A second brood usually follows the first hatch by: about 30 days",
+   "key_sha256": "0805f2d4acfdb294443fa1489c84f5f0f595e076c9472379edcd840330aed03c",
+   "note": "'About 30 days […]' is kept, with both 'about' and 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its eggs are a pale blue-white, with brown speckles or spots. Now and then a clutch has five of them.",
+   "key_sha256": "6938fb8f9c4633e0e5b469d31f79bf86e1f7cc4cd0b6a26ba43f97cbec28ced4",
+   "note": "The grounds say 'pale blue-white […]' and 'Three to four […])'. 'Now and then' keeps the hedge of 'occasionally'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The female builds the nest and weaves it into the plants around it, which makes it strong. Typically it lies hidden among low, dense plants.",
+   "key_sha256": "84dd9d47227b52fac8f17fecd18c8189f6f538a4e54698ac311c7adfa75ec8ea",
+   "note": "The grounds say the nest 'is […]'. The line keeps 'typically' and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The nest is cup-shaped. It usually sits in brush or in a low tree, as a rule 3 to 6 feet above the ground and at most 12 feet.",
+   "key_sha256": "b9cb488acf90b22102a8e07e65423a655ab78f0ea2c8854e7a22041b182fd3cf",
+   "note": "The grounds say 'cup-shaped nests […]'. 'At most 12 feet' matches 'up to 12 feet', and both 'usually' hedges are kept.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "This is a shy and secretive bird, and people often find it hard to watch. Where it has grown used to bird feeders, though, it can be fairly approachable.",
+   "key_sha256": "52d175d5dcb1ad855a31d6a56de8cee935efe1d91683ff40e0510ff136506599",
+   "note": "The grounds say 'shy, secretive and […]'. The 'often' and the 'can be' are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In spring the males sing from exposed perches; the song advertises their territories.",
+   "key_sha256": "486e8292f41e508c5af1f2937240bf962eafbf42efef293541702805382733a3",
+   "note": "The grounds say 'Males sing in […].' The line says the same.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "When the male arrives, the female is still about a week away. He starts to set up a small territory.",
+   "key_sha256": "192509e3398cd33061936f2441619640a284a77ee028777986c179134404880e",
+   "note": "The grounds say 'The male arrives […].' The line keeps 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Males also put on visual displays. One is a bouncing flight like a butterfly’s; others are the upright display, the body-fluff display, the bow display and the wing-quiver display.",
+   "key_sha256": "e5cfc3cfa85f83bf64a27258638efcae721ac6e0b484bc10198aba3a4ce050d5",
+   "note": "In the grounds, 'They also engage […]' follows the sentence about males, so 'They' means the males. The line lists the same displays: the butterfly-like bouncing flight, upright, body-fluff, bow and wing-quiver.",
+   "rests_on": [
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A male displays in a quarrel with another male, or to a female when breeding. The females rarely display.",
+   "key_sha256": "6fc2c94cb841544db2a4263a0c825e4549a6a302255f00f98d35041e634a7860",
+   "note": "The grounds say the displays are 'used […]'. The line matches, and 'rarely' is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The young are looked after by the female alone.",
+   "key_sha256": "133ff5d9373916d25cb7832da9da7753137b49b259d8335161b5ec03e3e02eaf",
+   "note": "The grounds say 'The female alone […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Mexico, Central America and Cuba are filled whole as “Winters”, for the book’s words. The other places the book names are not drawn from it; “About this map” lists them.",
+   "key_sha256": "e1511f0223588334c1f95b788b7be9df81d39f9c5de394438932167cf7c72504",
+   "note": "The book says 'winters in Mexico, C. Am., Cuba', and the map fills Mexico, Central America and Cuba as Winters. The other places in the book are listed as 'Named in the book, not drawn'. The grounds do not show the heading 'About this map', so only the existence of that list is checked; the book's 'etc.' is left undrawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It breeds in two areas that lie apart from each other. Together they take in southern and eastern Texas, Louisiana, Arkansas and Oklahoma, the south of Arizona and of New Mexico, northern Florida, the coast of Georgia, parts of South Carolina and the north of Mexico.",
+   "key_sha256": "a04b0e7dfb3d7006befbd4ef1a7d37015b94a530a55df65caa462f2456a3dc21",
+   "note": "Grounds: \"divided into two […]\" and they list every land the line names. \"Parts of South Carolina\" is a plainer form of \"the southern coast […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "It winters in the Bahamas, Cuba and South Florida, on both of Mexico’s coasts and in much of Central America.",
+   "key_sha256": "91087f7ea51d340db8382969e2cf56c6620875875bb0482038ba509d8583363b",
+   "note": "Matches \"They winter in […]\"; the hedge \"much of\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "When the breeding season has ended, the buntings migrate: they fly at night and cover short to medium distances.",
+   "key_sha256": "081b9a76eb0ba2d05495b48cd147226aa07db6d108e6335f06d03efc341b048d",
+   "note": "Matches \"When their breeding […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its numbers are falling, mainly because habitat is being lost to development.",
+   "key_sha256": "7a4c3fdfbb4cc46385daa969d61d43afa36872cd224ba3e791330a5e10a63f9c",
+   "note": "\"Primarily declining due […]\" becomes \"mainly because\", so the hedge is kept. Leaving out the named habitats is allowed.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The male used to be a very popular cage bird. Catching or keeping one has been illegal since 1918, under a law named Migratory Bird Treaty Act.",
+   "key_sha256": "2a2411c730759f81557da03a2ad8f6c279491ad53ba9e1da22cf8c8f4898b2fb",
+   "note": "Matches \"once a very […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In Central America it may still be trapped for sale overseas.",
+   "key_sha256": "3e7063c055b8bb4d45319d1ebd6c46930f22da7cd1a3d86f73dd833fc814194b",
+   "note": "Matches \"Trapping for overseas […]\"; the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "life",
+   "kind": "fig",
+   "round": "611",
+   "verdict": "true",
+   "line": "How old it can get: over 10 years",
+   "key_sha256": "2a51b0ce27bd9bab83f4044fe1d1d734e113ae4ec9f1ed8646125683269267b3",
+   "note": "\"Can live to […]\" fits the name \"How old it can get: over 10 years\". The figure, unit and the word \"over\" are the sentence's own.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Sometimes it goes to a spider’s web and picks off the insects caught in it.",
+   "key_sha256": "513961bd2d228a5189692bb0920b7f90063205fded9b729a45a8b0eae5cb49a9",
+   "note": "Matches \"Sometimes they visit […]\"; \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Occasionally males may come to blows, and in such a fight one may even kill the other.",
+   "key_sha256": "bbe57aa5d4544527f4bcff4bf716beff487d5adaef6a3ac8e77cf0c0720d532f",
+   "note": "Matches \"Occasionally, males may […]\"; \"occasionally\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book says a caged male is liable to lose his brilliant colours: the scarlet turns to orange.",
+   "key_sha256": "cdde3dd9d9889c22bf16b0c5b454b5dec3a3efcad6d84a9417e549e82a8fd4de",
+   "note": "Coues, Key to North American Birds, 1903, says \"In confinement the ♂ is liable to lose its brilliant colors, the scarlet turning to orange, etc.\" A book from 1903 is correctly named, and dropping \"etc.\" adds nothing.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Other names for it are nonpareil, pope, painted finch and Mexican canary.",
+   "key_sha256": "50efb74a6feebed554a878b3eeb511203837285d0bf0128d35c956a96bc0ebd5",
+   "note": "The ground gives exactly these four names: \"Mexican canary, painted […]\"; the line only changes their order.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with four names: Painted Finch, Painted Bunting, Nonpareil and Pope.",
+   "key_sha256": "46c5272e20c613bdd613ed690c1487bdf3a38e64ba6f2f0bbd24802dc44288e4",
+   "note": "Coues' Key, vol. 1, 1903, p. 450 has \"Painted Finch. Painted Bunting. Nonpareil. Pope.\" at the head of the account, after the etymology. The source kind and year match the grounds.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 under the name Emberiza ciris.",
+   "key_sha256": "0bdab398b9d6285451b6c704440dc33521e3a52e3f7fec198bcd51383418dd2c",
+   "note": "The ground says \"formally described in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "In Latin, ciris was the name of a mythical bird.",
+   "key_sha256": "4f5819f89bf6137dfd492e2b5e461689f663a84f00eddde8f43aaebad7758681",
+   "note": "The ground says \"ciris is the […]\". The line drops the Greek origin, which is only an omission.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "A 1903 book explains the name: keiris was a bird into which Scylla, daughter of Nisus, was transformed.",
+   "key_sha256": "888c99d5a77c0c6f1c3477bf6dd3b0b64b08e159266f559ca2f05702651aa150",
+   "note": "The 1903 book says \"keiris, name of a bird into which Scylla, daughter of Nisus, was transformed\"; the line follows these words.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are Wikipedia’s.",
+   "key_sha256": "ffb4c785bf6a8bd7ee97d92cfbc69de929cbf2c9e68b3814d057042678a21165",
+   "note": "The picture under \"insects\" is a scarab beetle held as a stand-in. \"seeds\", \"insects\" and \"caterpillars\" all stand in the Wikipedia sentences given.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “South Atlantic and Gulf States”, and the map does not draw it: the names of two groups of states; no area of the map’s set has either name.",
+   "key_sha256": "d7014370707deafa7c1bca5697d7c098df60fb390850cc6ad16e9b9a5fa71082",
+   "note": "\"South Atlantic and Gulf States\" names two groups of states rather than single areas, so the map does not draw it. The map's set of names is not among the grounds, so I could not check it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “up the coast to Carolina, and in the interior to Illinois and Kansas”, and the map does not draw it: limits (“up the coast to”, “in the interior to”): the book says how far the bird goes, not that it fills those lands.",
+   "key_sha256": "cad6623fd2870fb3c0b482f2dd04d28f45296a7fe238f1421d06d8d3db203ed6",
+   "note": "\"up the coast to Carolina, and in the interior to Illinois and Kansas\" are limits of how far the bird goes, so the map rightly does not fill those lands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book names “accidental in Mass.”, and the map does not draw it: the book calls the bird accidental there: a straggler, not a bird of the place.",
+   "key_sha256": "a523af4587f2ab7e50f2022da040c2e28d1897c2fbbdc455afc4c36e66064118",
+   "note": "The book says \"accidental in Mass.\", a straggler only, so leaving it unfilled is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "Mexico, Central America and Cuba are filled from a 1903 book, as winter lands. The seven states under “Breeds” are filled, each whole, for a sentence of Wikipedia’s that names only a part of Texas, Florida, Georgia and South Carolina. Not drawn, though the lines below name them: the south of Arizona and of New Mexico, and the Bahamas. Florida is drawn as “Breeds” though the bird winters in its south, and Mexico as “Winters” though it breeds in the north.",
+   "key_sha256": "de24ec98b1b25e41408c3d458f2d336eea12318495f1541be57ab37709548613",
+   "note": "The book has \"winters in Mexico, C. Am., Cuba\". The breeding sentence names only \"southern and eastern Texas\", \"northern Florida\", \"coastal Georgia\" and parts of South Carolina, and the map's lists omit southern Arizona, southern […] and the Bahamas. Wikipedia gives \"South Florida\" as winter range and \"northern Mexico\" as breeding range, as the note says.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in Mexico, C. Am., Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "400ecc7438de70478863541855681596da9f8d4a02d19dce00a2bd830eab57ee",
+   "note": "The book says \"winters in Mexico\". That names Mexico as a place where the bird spends the winter.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “winters in Mexico, C. Am., Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1454c497dcf83aa845f1937f47166aab7b99d22e86750ea15461d219c7ab202b",
+   "note": "The book says \"winters in Mexico, C. Am.\"; \"C. Am.\" is a short name for Central America. Mexico, which the area also holds, is named in the same words, so the whole area is covered.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in Mexico, C. Am., Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b194d14b5c2422b6a6f9e41fa3547369fae7503a5d5e88ca755b232b91c9d987",
+   "note": "The book says \"winters in … Cuba\". That names Cuba as a place where the bird spends the winter.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "On the map the areas “Oklahoma”, “Arkansas” and “Louisiana” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Oklahoma, Arkansas, Louisiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "14a12ff98e5359db1faa9eabc6be22eb1b7ad8899ebee6a83cbe2266262a8a71",
+   "note": "The sentence only says \"These include … Oklahoma, Arkansas, Louisiana\" and does not say what \"these\" are. Nothing in the grounds shows that these are breeding places, so \"Breeds\" is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "On the map the area “Texas” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern and eastern Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fd4e40ad626f46e988d8b8f1c1db857d8e05af00b573e6313e804abc36cab4c0",
+   "note": "\"southern and eastern Texas\" names a part of Texas, which the rule allows. But \"These include\" does not say these are breeding places, so \"Breeds\" is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "On the map the area “Florida” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Florida”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a392ac34e22f3b5eedfeae2fd398bfa4d6648ab1d6d6effbe3ba425c468aa7e8",
+   "note": "\"northern Florida\" names a part of Florida. But the sentence's \"These include\" does not show these are breeding places, so \"Breeds\" is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "On the map the area “Georgia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “coastal Georgia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2f9917cdd943f4deac0c7bd4bc6a0b3ad6e1cb0498f9b3fcb49a4315445aa84c",
+   "note": "\"coastal Georgia\" names a part of Georgia. But the sentence does not say what \"these\" are, so breeding is not shown.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "On the map the area “South Carolina” is filled and listed under “Breeds”, for these words of Wikipedia’s: “South Carolina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7fe259277463197ff626878fd9b44beddbaa328e30b2d6c3fd6345b8bfa509e4",
+   "note": "The words are \"the southern coast […] it is unclear whether \"the southern coast\" belongs to South Carolina. The sentence also never says these are breeding places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Nonpareil: “without equal”",
+   "key_sha256": "e69f06c923d3f250480c51b84466cce017e09956de6a9c4900c33aa1eb79b31e",
+   "note": "The source says the male \"has been nicknamed […]\\\"\". The title says no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "56587bce2c02ab3e1e29024ce0f0e7d60d368a686e66b9e90e1485511d163796",
+   "note": "The figure 12–14 cm is what the source gives \"in length\", so \"Its length\" names it rightly.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "bd800c0e2ae3d0efa93b6debfeeec3f36923dabb9c8ccbb7163eb70a716b4a0c",
+   "note": "The grounds say 'span 21–23 […]', so the row name fits the wingspan figure.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "046cb5db0bad5bb453893e784460fb5de16eee43fb68976dfdc1f115c37da9b4",
+   "note": "Under the title stand length, wingspan, weight and plumage colours from the article and the 1903 Coues description, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "41e3e014e9b73b3e1f3ec23061513f419e31102abf26959cb836277dd13f8bef",
+   "note": "The eggs 'are incubated for […]', so 'On the eggs' plainly names the time spent sitting on them; the hedge 'about' is kept in the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Hatchlings brooded",
+   "key_sha256": "2c5168101cb8daed06d6b4c64f9bae152e03161747b4c4778a19b834f282ba35",
+   "note": "'The hatchlings are […]': the row name matches the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "In the wild, most probably reach barely half that age.",
+   "key_sha256": "61b4eead626ff10b75bf4a602786d8e340aa545947046699f87f18eaa805d17a",
+   "note": "The line keeps the source's hedge in 'though most wild […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "611",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "fe28f2fd1c04303b337523cf7f52e386562689f9cd2fa5428104921bd438dcac",
+   "note": "The part holds the Wikidata IUCN status, the population decline and threats, and the 'over 10 years' life span, which matches 'Conservation and life span'.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "Mexico, Central America and Cuba are filled whole as “Winters”, for the book’s words. The other places the book names are not drawn from it; “About this map” lists them.",
+   "key_sha256": "cf4f6f9b42b4da8a8510d0df993ee6d51fecf125c3e22870526df386f13a2beb",
+   "note": "Coues 1903 says \"winters in Mexico, C. Am., Cuba, etc.\", and the map fills those three as Winters. Its other places (\"South Atlantic and Gulf States … Illinois and Kansas … accidental in Mass.\") stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Mexico, Central America and Cuba are filled from a 1903 book, as winter lands. The seven states under “Lives” are filled, each whole, for a sentence of Wikipedia’s that names only a part of Texas, Florida, Georgia and South Carolina; the first line below has the bird breed in them. Not drawn, though the lines below name them: the south of Arizona and of New Mexico, and the Bahamas. Mexico is drawn as “Winters” though the bird also breeds in its north.",
+   "key_sha256": "71e1b64a8a1d1b7e35dab00b41179fea90944bcaaab944d2beba00ca10742cc0",
+   "note": "The sentence names Oklahoma, Arkansas and Louisiana whole, but only parts of the other four (\"southern and eastern Texas\", \"northern Florida\", \"coastal […] … of South Carolina\"). It also lists \"southern Arizona, southern […]\" and \"northern Mexico\" in the breeding range, and the wintering sentence names \"the Bahamas\"; the map draws none of these except Mexico, as Winters.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the areas “Oklahoma”, “Arkansas” and “Louisiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “Oklahoma, Arkansas, Louisiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c44e1a4169ced60b3c6c8bfe1157d0134b5eeacc78e6c5ad7540c4b2fd93ebc3",
+   "note": "Among the breeding areas the sentence lists \"Oklahoma, Arkansas, Louisiana\" plainly, with no hedge and no part of the land meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern and eastern Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "59cefd86e8fa60f4f6b638a6dc90aea949d1ca81144a1088ef3900449251e075",
+   "note": "The sentence names \"southern and eastern Texas\" among the breeding areas, a part of Texas, and the rule fills a part as the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “Florida” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Florida”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e70c014d7e21dbb6a66ed5f2f34b2c4a0a4d0ea1c1ef2690209b848bd608ef31",
+   "note": "The sentence names \"northern Florida\" among the breeding areas, a part of Florida, and the rule fills it whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” is filled and listed under “Lives”, for these words of Wikipedia’s: “coastal Georgia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7014261076cfc0f59788b3d9b7313ecacffbe38d8a05e59756076f4c6385d4b9",
+   "note": "The sentence names \"coastal Georgia\" among the breeding areas, a part of Georgia, and the rule fills it whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Passerina ciris",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the area “South Carolina” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Carolina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "abe52052511115dfd2490e8763e9e12f5e54ca69424d8ffe92858a3eaad4d4b5",
+   "note": "The sentence names \"the southern coast […]\", a part of the state, and the line's clause says so. The words quoted, only \"South Carolina\", are shorter than the sentence's.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  }
+ ]
+}

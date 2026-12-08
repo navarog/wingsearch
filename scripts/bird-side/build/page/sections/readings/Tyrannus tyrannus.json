@@ -935,6 +935,159 @@
     "wp:Breeding/p1/s2",
     "wp:lead/p1/s4"
    ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "06a8cdf74db17ff3776d44f12f0a983c52d186ecee7c505eab45a97aca80f632",
+   "note": "The book says \"breeds throughout its range\", and the line's \"breeding throughout its range\" says the same. The ruling of 7 Dec 2026 is given as the map owner's ruling and is reported as it stands.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole for the book’s “Temperate N. Am.”, though the book says “chiefly U. S.” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. For “Central Am.” the seven lands from Guatemala and Belize to Panama are filled, each whole; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
+   "key_sha256": "b1454965d23df32d24d1901cdcf76e78953fd0416e19f339a3155ff3bcd72d5c",
+   "note": "The line matches the legend and map grounds (Canada, United States main part; Caribbean; the seven Central American lands; South America). It rightly sets these fills against the book's \"chiefly U. S.\", \"to Rocky Mts.\", \"some of the West Indies\" and \"to Bolivia\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "961",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1903. The first line below has the bird breeding across North America; the map fills Canada and the main part of the United States. The Caribbean is filled as a winter land for the book’s words; that line does not name it.",
+   "key_sha256": "bb4871419cdf2f500ddeb7bacba0059820637346ad82af12e506a0b8212c161d",
+   "note": "It is unclear which line is \"the first line below\". If it is the Wikipedia line (\"breeding range spread […]\"), the note holds. If it is the book's legend line \"Temperate N. Am., but chiefly U. S.\", then \"breeding across North America\" drops the book's \"chiefly U. S.\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am., but chiefly U. S.”. The legend’s word rests on: the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec103421a635fe4fa6e1439001d76dfec18b41052465935b7e210fc65f34a33b",
+   "note": "The book says \"breeds throughout its range\", and its range reaches \"N. in the interior to Saskatchewan and Athabascan regions\". By the ruling, \"Temperate N. Am.\" fills Canada whole, though the book means only part of Canada.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "961",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am., but chiefly U. S.”. The legend’s word rests on: the book has the bird “breeding throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d8bb6bd9890556948e183542bf4a515231805c20393d9c97e6ad9ef74407c19",
+   "note": "The book names \"chiefly U. S.\" and says \"breeds throughout its range\", which carries Breeds for the United States. The ruling fills the main part whole, though the book means chiefly the land to the Rocky Mts.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "962",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903: Canada and the main part of the United States as breeding lands, the Caribbean and the lands to the south as winter lands. A line below, from Wikipedia, has the bird breeding across North America and names no land of the Caribbean.",
+   "key_sha256": "3b7c1b55b911296da281be3c605c0108c4fa85d0243575927ac92ed5e18dccc0",
+   "note": "The map fills Canada and the United States (main part) as Breeds and the Caribbean, Central America and South America as Winters. This matches the 1903 Coues book's 'breeds throughout its range' and 'winters ... in some of the West Indies, and through Central Am. and S. Am.' The Wikipedia line says only 'breeding range spread […]', naming no Caribbean land.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "971",
+   "verdict": "true",
+   "line": "the book says “breeds throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "dbac2a6c209d5c1188e347d9a5a5451587bc10d20711fde2c5eb00154ff39f33",
+   "note": "The book does say “breeds throughout its range”. The ruling of 7 Dec 2026 is named in the item, and I judged by it as the instructions require.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "which",
+   "kind": "say",
+   "round": "971",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled whole for the book’s “Temperate N. Am.”, though the book says “chiefly U. S.” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. For “Central Am.” the seven lands from Guatemala and Belize to Panama are filled, each whole; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
+   "key_sha256": "ac4ff7f27402e6da2b8cd9885ddad04d9ef44a4bef2d381e7763dc26e8bdf2ae",
+   "note": "The line rightly says what the map's legend fills against the book's words: “chiefly U. S.”, “to Rocky Mts.”, “some of the West Indies”, “through Central Am. and S. Am. to Bolivia”. It gives the same seven Central American lands and openly marks where the fill goes beyond the words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "971",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The book’s fills are Canada and the main part of the United States as breeding lands, the Caribbean and the lands to the south as winter lands; British Columbia, a part of Canada, is a breeding land by both. A line below, from Wikipedia, has the bird breeding across North America and names no land of the Caribbean.",
+   "key_sha256": "a9ab5b6c5536728aaf033b13f08db665d6646fc5d0606995f51fdc1b32879e4f",
+   "note": "The book is of 1903, and the map's fills match the legend. The Wikipedia sentence has kingbirds nesting in southern British Columbia (its “may” hedges only the nest sites), so it carries breeding there. The Wikipedia line has breeding “across North America” and winter in “Central and […]”, with no Caribbean land named.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "971",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am., but chiefly U. S.”. The legend’s word rests on: the book says “breeds throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c7cb64d5f3e97d46814d6f2bb51342c623e5f7cfb0e5347df8317f9ca8bd172",
+   "note": "The book's “Temperate N. Am.” does not name Canada itself, but the named ruling fills Canada whole for it, and “breeds throughout its range” carries “Breeds”. The book means only part of Canada (“N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°”), which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "971",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Temperate N. Am., but chiefly U. S.”. The legend’s word rests on: the book says “breeds throughout its range”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Temperate N. Am.” Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "159da1e5d1d4538fb1da235111ad9862f9cecb98af59ce9d6b7882620ae5c116",
+   "note": "“chiefly U. S.” names the United States, and “breeds throughout its range” carries “Breeds”; the ruling also covers this fill. The book means mainly the part “to Rocky Mts.” and calls the bird “rare or casual on the Pacific slope”; filling only part is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
   }
  ]
 }

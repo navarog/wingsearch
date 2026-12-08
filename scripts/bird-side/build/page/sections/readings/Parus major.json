@@ -1010,6 +1010,220 @@
    "rests_on": [
     "voice1"
    ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "951",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Scotland is filled whole, though the book says “the greater part”. Palestine is not drawn; the islands of the Mediterranean are not drawn by themselves.",
+   "key_sha256": "7b6ef1f89f369bff2bf89181c0bc946a7fa0eadafcc280d9469ae57e434a3073",
+   "note": "The legend fills Europe and leaves Iceland 'Not here'. It fills Northern Africa for 'a great part of North Africa', Turkey and Iran for 'Asia Minor' and 'Persia', Ireland and Northern Ireland for 'Ireland', and Scotland for 'the greater part of Scotland'; Palestine and the Mediterranean islands are listed as not drawn. The line describes this accurately.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The book names “in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands”, and the map does not draw it: parts and islands of Scotland where the book has the bird uncommon or only a rare visitor; no area of the map’s set has these names, and Scotland is filled whole.",
+   "key_sha256": "dd7e773b5dc0f71dfc9442bc8e5807b363864a8041eae9fd3286b2b29d570f17",
+   "note": "'the latter' is Scotland, and the book names these places only as where the bird 'becomes uncommon' or is 'only a rare visitant'. The map lists them under 'Named in the book, not drawn' and fills Scotland under All year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "951",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. China is filled whole, though the first line below takes the range east only as far as the Amur River. More of Northern Africa is filled than that line names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+   "key_sha256": "cbf8cc153922c80f88198ee98ea6253657072c06aca28739181846c34bfa23b6",
+   "note": "The map adds Central Asia, Russia (in Asia), Mongolia and China from Wikipedia's words and lists Iceland as 'Not here'. The line 'as far east […]' and 'Morocco, Algeria and Tunisia' name less than the whole of China and Northern Africa that the map fills. Europe is filled whole, so northern Scandinavia stays filled, and only Turkey and Iran are drawn of the Middle East.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range2",
+    "wp:Distribution,_movements_and_habitat/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s4",
+    "wp:Distribution,_movements_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3",
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "df4a3d609da78a9e09c6f83a2ef8dff3796fd86eded41c5e8c2a34f444426b4e",
+   "note": "'resident and generally distributed ... throughout England' names England and says the bird is resident there, which fits All year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b454a265cb7789ff19ea130388e73377139ff7e5712c244f5a79f64ea5afb945",
+   "note": "'resident and generally distributed ... throughout England and Wales' names Wales and says the bird is resident there, which fits All year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "86dbe796c73ac4175e8b341bc8e88eeb1485205f57f98eb53119bee7dff0c1ee",
+   "note": "'resident ... throughout ... Ireland' names Ireland as a place where the bird is resident. The book's Ireland is the whole island, which holds this area.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "951",
+   "verdict": "doubt",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ed6bc1c00491c11662437ce4ca1e770c5f43583452164ab327eb752a8e7fffa2",
+   "note": "The book says 'resident ... throughout ... Ireland', and that island does hold Northern Ireland. But the words do not name Northern Ireland, and 'Ireland' is not an older or shorter name of that same land, so it is unclear whether the rule carries the fill.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "951",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eed1d81b2698f223017de13fd6e8e79e80debc6527f09b3e182f71b67786b3de",
+   "note": "'resident ... throughout ... the greater part of Scotland' names Scotland as resident, which fits All year. The book means only part of it: the north and west are uncommon, with Skye, Sutherland, the Orkneys and the Shetlands only rare visits. Under the rule a partial fill is no fault.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "952",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Scotland is filled whole, though the book says “the greater part”. Palestine is not drawn; the islands of the Mediterranean are not drawn by themselves.",
+   "key_sha256": "2f7e82d73670044f86cdfca5656ee4ebb1b37161ee69b79664f1bcc2b4281026",
+   "note": "The map lists Europe under Lives and Iceland under Not here. Northern Africa, Turkey, Iran, Ireland and Northern Ireland, and Scotland are filled, while Palestine and the Mediterranean islands are under 'Named in the book, not drawn', which matches the book's 'a great part of North Africa', 'Asia Minor … Persia' and 'the greater part of Scotland'.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "952",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. China is filled whole, though the first line below takes the range east only as far as the Amur River. More of Northern Africa is filled than that line names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+   "key_sha256": "edd406d1f030da864114299385a87d64985cb4434541ea0e1d56e15564c022ee",
+   "note": "The map fills Central Asia, Russia (in Asia), Mongolia and China from Wikipedia's words and lists Iceland under Not here. Wikipedia's 'as far east […]', 'Morocco, Algeria and Tunisia' and 'except for Iceland […]' bear out the caveats about China, Northern Africa and Scandinavia, though 'that line' for the North Africa line is loosely worded.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range2",
+    "voice1",
+    "wp:Distribution,_movements_and_habitat/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s4",
+    "wp:Distribution,_movements_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3",
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "952",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “the greater part of Scotland”. The legend’s word rests on: “resident and generally distributed in suitable localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "545ea32265c4a0c4b3ede7f699f0cde3ad69a76c9c8eb2a8219eae569c376c8a",
+   "note": "The book says the bird 'is resident and generally distributed … throughout … the greater part of Scotland', which carries All year. It means only part of Scotland, since it sets apart the north and west as uncommon, but the rule allows filling the whole area.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "which",
+   "kind": "say",
+   "round": "961",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Scotland is filled whole, though the book says “the greater part”. Palestine is not drawn; the islands of the Mediterranean are not drawn by themselves.",
+   "key_sha256": "6ee39e2235c0e7755af55ff24843a784a1713213e173f0730cdecaa5fa7fd278",
+   "note": "The map fills Europe, with Iceland as 'Not here', and fills Northern Africa, Turkey, Iran, Ireland, Northern Ireland and Scotland. The book says 'a great part of North Africa' and 'the greater part of Scotland', and the map lists Palestine and the Mediterranean islands as 'Named in the book, not drawn', all as the line says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The book names “the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands”, and the map does not draw it: parts and islands of Scotland where the book has the bird uncommon or only a rare visitor; no area of the map’s set has these names, and Scotland is filled whole.",
+   "key_sha256": "46ebee59f56a37d5d08880ecf6e3235148ed99ac57f0197e4e529521945eeccf",
+   "note": "The quoted words match the book's sentence, where the bird is 'uncommon' in the north and west and 'only a rare visitant' to Skye, Sutherland, the Orkneys and the Shetlands. The map fills Scotland whole and lists these words as not drawn. The area set itself is not among the grounds, but the map's 'not drawn' listing bears out the claim that no area has these names.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Parus major",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "961",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. China is filled whole, though the first line below takes the range east only as far as the Amur River. More of Northern Africa is filled than that line names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+   "key_sha256": "c17c7b7fda0d037a9e329dc8f57b9dc147a36e2a77bb249428736c63c5420f29",
+   "note": "Wikipedia's sentences give 'Central Asia', 'Siberia, Mongolia and China' and 'except for Iceland', and the first page line says 'as far east […]'. The line names only Morocco, Algeria and Tunisia while Northern Africa is filled whole, and Europe is filled whole though the page says the bird is missing from northern Scandinavia. Turkey and Iran are the only Middle Eastern lands filled.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "range2",
+    "voice1",
+    "wp:Distribution,_movements_and_habitat/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s4",
+    "wp:Distribution,_movements_and_habitat/p2/s6",
+    "wp:lead/p1/s2",
+    "wp:Distribution,_movements_and_habitat/p1/s3",
+    "wp:Distribution,_movements_and_habitat/p1/s2"
+   ]
   }
  ]
 }
