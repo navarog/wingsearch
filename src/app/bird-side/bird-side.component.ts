@@ -199,7 +199,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     const refused = read.refused
       ?? (!piece?.matches('div.seen') ? 'it is not one piece of a page'
         : piece.querySelector('a, button, img') ? 'it holds a link, a button or a picture'
-          : part && ids(piece).some(id => ids(part).includes(id)) ? 'an id of it is an id of the part about the bird'
+          : part && [piece.id, ...ids(piece)].some(id => id && ids(part).includes(id)) ? 'an id of it is an id of the part about the bird'
             : null)
     if (refused) {
       console.error(`The map of recorded sightings was not drawn (${seen.slug}): ${refused}.`)

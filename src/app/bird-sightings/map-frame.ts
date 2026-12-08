@@ -157,7 +157,10 @@ export class MapFrame {
     this.show(next, by > 0 ? 'right' : 'left')
   }
 
-  /** Puts a view on. `from`: the side it comes in from, where it is to slide; nothing slides without it. */
+  /**
+   * Puts a view on. `from`: the side it comes in from, where it is to slide; nothing slides without it,
+   * and nothing for a visitor who asked for less motion.
+   */
   show(view: View, from: 'left' | 'right' | null = null): void {
     const incoming = this.views.get(view)
     if (!incoming || view === this.current)
@@ -171,7 +174,7 @@ export class MapFrame {
     this.mark()
     for (const holder of this.views.values())
       holder.classList.remove('from-left', 'from-right')
-    if (from) {
+    if (from && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       incoming.classList.add(`from-${from}`)
       incoming.addEventListener('animationend', () => incoming.classList.remove('from-left', 'from-right'), { once: true })
     }

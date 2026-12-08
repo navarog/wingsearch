@@ -69,6 +69,23 @@ async function open(page: Page, id: number) {
   // A page holds back what its sheet holds until its symbols and its fonts are here.
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+  await rangeFirst(page)
+}
+
+/**
+ * The part as it was passed: its range map shown. A bird that has a map of recorded sightings too shows the
+ * two in one frame and opens with the sightings (e2e/map-two-views.spec.ts holds the frame). The tests of this
+ * file are about the range map, so they go to it first, by the frame's own chip, whichever bird it is. A bird
+ * without sightings has no frame, and nothing is pressed. The chip is pressed where it stands, without bringing
+ * it into the window: a test that opens a page has it at its top, where nothing of the part has come near.
+ */
+async function rangeFirst(page: Page) {
+  const toRange = side(page).locator('.map-frame .mf-chip').nth(1)
+  if (!await toRange.count() || await toRange.getAttribute('aria-pressed') === 'true') return
+  await toRange.dispatchEvent('click')
+  await expect(toRange).toHaveAttribute('aria-pressed', 'true')
+  // The view slides the last of its way: the map is measured where it stays.
+  await expect(side(page).locator('.map-frame .from-left, .map-frame .from-right')).toHaveCount(0)
 }
 
 /** The page of a card opened over the list that is there, as a press on the card's tile opens it. */
@@ -81,6 +98,7 @@ async function openFromList(page: Page, path: string) {
   await expect(side(page).locator('#sources')).toBeAttached()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+  await rangeFirst(page)
 }
 
 /** Every picture of the part and the lands of its map, without scrolling to them: as for paper. */
@@ -928,7 +946,7 @@ test('a picture and the lands of the map are asked for when their place comes ne
     // The page is at its top, where the card is: of the part only its style sheet has been asked for.
     expect(asked().filter(file => file !== 'part.css'), `${name}: asked for before the page was scrolled`).toEqual([])
 
-    const places = side(page).locator('img[data-figure], svg.rangemap')
+    const places = side(page).locator('img[data-figure], svg.rangemap:not(.seenmap)')
     const count = await places.count()
     expect(count, `${name}: pictures and the map`).toBeGreaterThan(0)
     for (let k = 0; k < count; k++) {
@@ -961,7 +979,8 @@ test('a picture and the lands of the map are asked for when their place comes ne
   await expect(birdTile(page, next.name)).toHaveCount(1)
   await birdTile(page, next.name).click()
   await expect(side(page).locator('#sources')).toBeAttached()
-  const map = side(page).locator('svg.rangemap')
+  await rangeFirst(page)
+  const map = side(page).locator('svg.rangemap:not(.seenmap)')
   await map.scrollIntoViewIfNeeded()
   await expect.poll(() => map.locator('g.rm-b path').count(), `${next.name}: the lands of the map`).toBeGreaterThan(100)
   expect(guard.requests.filter(url => /\/assets\/data\/bird-side\//.test(url)).map(url => url.split('/').pop()), 'the bird’s own file')
@@ -980,7 +999,7 @@ test('a map whose lands come late shows its places meanwhile, and nothing moves 
   })
   const { id } = THREE[1]
   await open(page, id)
-  const map = side(page).locator('svg.rangemap')
+  const map = side(page).locator('svg.rangemap:not(.seenmap)')
   await map.scrollIntoViewIfNeeded()
   await expect.poll(() => held, 'the lands were asked for').toBe(true)
   await twoFrames(page)
@@ -1021,7 +1040,7 @@ test('a map whose lands come late shows its places meanwhile, and nothing moves 
  */
 async function mapPicture(page: Page, folder: string, name: string) {
   const scale = await page.evaluate(() => devicePixelRatio)
-  const map = await side(page).locator('svg.rangemap').evaluate((svg, scale) => {
+  const map = await side(page).locator('svg.rangemap:not(.seenmap)').evaluate((svg, scale) => {
     svg.scrollIntoView({ block: 'center', behavior: 'instant' })
     const box = svg.getBoundingClientRect()
     const style = getComputedStyle(svg) as unknown as Record<string, string>
@@ -1091,7 +1110,7 @@ async function tallWindow(page: Page) {
 }
 
 /** What the map of the open page draws with a line, as the browser has worked it out. */
-const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg => {
+const mapLines = (page: Page) => side(page).locator('svg.rangemap:not(.seenmap)').evaluate(svg => {
   const stroked = (el: Element) => { const style = getComputedStyle(el); return style.stroke !== 'none' && parseFloat(style.strokeWidth) > 0 }
   const paths = Array.from(svg.querySelectorAll('g.rm-b path'))
   const areas = paths.filter(path => !path.closest('.coast'))
@@ -1157,9 +1176,10 @@ for (let k = 0; k < MAPS_TESTS; k++) {
         await goOnTo(page, id)
         await expect(side(page).locator(`svg[id="map-${slug}"]`), `${name}: the part is this bird's`).toBeAttached()
         await expect(side(page).locator('#sources')).toBeAttached()
+        await rangeFirst(page)
       } else await open(page, id)
       await allArrives(page)
-      await side(page).locator('svg.rangemap').scrollIntoViewIfNeeded()
+      await side(page).locator('svg.rangemap:not(.seenmap)').scrollIntoViewIfNeeded()
       const lines = await mapLines(page)
       expect(lines.paths, `${name}: the paths of the map`).toBe(coast + areas)
       expect(lines.coast, `${name}: the coast is drawn with its line`).toBe(coast)
@@ -1195,7 +1215,7 @@ test('the measure of the map’s seams says so when the land of a map is a shade
   const { id, slug } = THREE[0]
   await open(page, id)
   await allArrives(page)
-  await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
+  await side(page).locator('svg.rangemap:not(.seenmap)').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))
   await twoFrames(page)
   const shots = mkdtempSync(join(tmpdir(), 'bird-side-maps-'))
   await mapPicture(page, shots, `${slug}.off`)
@@ -1212,7 +1232,7 @@ test('the look at the map’s lines finds an area that is given a stroke', async
   await open(page, THREE[0].id)
   await allArrives(page)
   expect((await mapLines(page)).others).toEqual([])
-  await side(page).locator('svg.rangemap g.rm-b path:not(.coast path)').first()
+  await side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path:not(.coast path)').first()
     .evaluate((area: SVGElement) => { area.style.stroke = 'transparent'; area.style.strokeWidth = '1px' })
   expect((await mapLines(page)).others.length, 'areas with a stroke').toBe(1)
 })
@@ -1275,7 +1295,7 @@ test('on a device that asks for a dark page the part is as light as the page aro
     const of = (selector: string) => getComputedStyle(document.querySelector(selector))
     return {
       sheet: of('.card-page .sheet').backgroundColor, text: of('app-bird-side [data-fact]').color,
-      sea: of('app-bird-side svg.rangemap').backgroundColor, land: of('app-bird-side svg.rangemap .coast path').fill,
+      sea: of('app-bird-side svg.rangemap:not(.seenmap)').backgroundColor, land: of('app-bird-side svg.rangemap:not(.seenmap) .coast path').fill,
     }
   })
   const light = await drawn(page, 'app-bird-side main.bird')
@@ -1484,8 +1504,8 @@ test('with the cookie question answered with Accept, the part tells analytics no
   await expect(openBoxes(page)).toHaveCount(1)
   await page.keyboard.press('Escape')
   await side(page).locator('.sx-jump a').nth(6).click()
-  await side(page).locator('svg.rangemap').scrollIntoViewIfNeeded()
-  await expect.poll(() => side(page).locator('svg.rangemap g.rm-b path').count()).toBeGreaterThan(100)
+  await side(page).locator('svg.rangemap:not(.seenmap)').scrollIntoViewIfNeeded()
+  await expect.poll(() => side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path').count()).toBeGreaterThan(100)
   await side(page).locator('#sources').scrollIntoViewIfNeeded()
 
   expect(await said(), 'no command was given to the tag for any of it').toBe(before)
@@ -1544,7 +1564,7 @@ test('on paper a page with the part runs over as many sheets as it needs, with e
   await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
   const arrived = (all: HTMLImageElement[]) => all.every(picture => picture.complete && picture.naturalWidth > 0)
   await expect.poll(() => pictures.evaluateAll(arrived)).toBe(true)
-  await expect.poll(() => side(page).locator('svg.rangemap g.rm-b path').count()).toBeGreaterThan(100)
+  await expect.poll(() => side(page).locator('svg.rangemap:not(.seenmap) g.rm-b path').count()).toBeGreaterThan(100)
   expect(await page.locator('.card-page').evaluate(scroller => scroller.scrollTop), 'the page was not scrolled for it').toBe(0)
 
   // And nothing is left to scroll: the page is as tall as all of it, so a printer has all of it.

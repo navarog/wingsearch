@@ -11,6 +11,10 @@ end: nothing here writes into the repository, and no count of these tests is a f
 Three tests read the repository itself: that it passes the check as it stands, that its approved list is the
 words the tool writes, and that a second run of `--again` on it would change nothing.
 
+The last tests are of made_up_site.py, which writes made-up maps in the shape of the site's files for the
+browser tests and for pictures: that every file it writes says that it is made up, that it writes nowhere
+in a repository or a build, and that neither the way in nor the check takes what it wrote.
+
 Standard library only. No request.
 """
 import contextlib
@@ -27,6 +31,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import made_up  # noqa: E402
+import made_up_site  # noqa: E402
 import sightings  # noqa: E402
 import sightings_check  # noqa: E402
 import sightings_rule  # noqa: E402
@@ -637,6 +642,122 @@ class TheApprovedWords(unittest.TestCase):
         code, said = take_in(run, '--into', T.scratch())
         self.assertEqual(code, 2, said)
         self.assertIn('“eBird’s records are not counted.” is marked as a fixed word and is no line of labels-approved.txt', said)
+
+
+def a_made_up_site():
+    """(the folder made_up_site.py wrote, what it printed), made once."""
+    if 'site' not in _made:
+        folder = os.path.join(T.scratch(), 'made-up')
+        said, wrong = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(said), contextlib.redirect_stderr(wrong):
+            code = made_up_site.main([folder])
+        assert code == 0, said.getvalue() + wrong.getvalue()
+        _made['site'] = (folder, said.getvalue())
+    return _made['site']
+
+
+class TheMadeUpSite(unittest.TestCase):
+    def test_every_file_it_writes_says_that_it_is_made_up_and_every_piece_keeps_the_words(self):
+        folder, said = a_made_up_site()
+        self.assertIn('made_up_site: MADE-UP counts, not data. 8 birds; 6 get the view', said)
+        site = os.path.join(folder, 'site')
+        names = sorted(os.listdir(site))
+        self.assertEqual(names, ['acorn-woodpecker.json', 'american-robin.json', 'index.json', 'red-crossbill.json', 'sri-lanka-frogmouth.json',
+                                 'swainsons-hawk.json', 'trumpeter-swan.json'])
+        docs = {}
+        for name in names:
+            with open(os.path.join(site, name), encoding='utf-8') as f:
+                docs[name[:-5]] = json.load(f)
+            self.assertIs(docs[name[:-5]]['made_up'], True, name)                     # which no file of the site says
+        index = docs.pop('index')
+        self.assertIn('MADE-UP counts, not data', index['about'])
+        self.assertEqual(sorted(index['birds'].values()), sorted(docs))
+        checker = sightings_site.Site()
+        for name, doc in docs.items():
+            piece = doc['piece']
+            self.assertEqual(index['birds'][doc['bird']], name)
+            self.assertEqual(sorted(doc), ['bird', 'labels', 'made_up', 'piece', 'slug'])
+            # the words are in the heading and in the picture's description; the band, which no page can hold, is not in the piece
+            self.assertIn('<span data-seen="made-up">(made-up counts, not data)</span>', piece, name)
+            self.assertRegex(piece, r'<title[^>]*>Map of recorded sightings since 2000, drawn from made-up counts, not data\.', name)
+            for part in ('<rect', '<text', 'class="stamp"', 'Made-up counts, not data'):
+                self.assertNotIn(part, piece, name)
+            self.assertEqual(checker.markup_problems(piece, ''), [], name)          # what the site lets in, as it is
+            self.assertEqual(doc['labels'], sightings_site.labels_of(piece), name)
+            # and it is the tool's own piece but for the band: the run beside it has the piece whole
+            with open(os.path.join(folder, 'run', name + '.html'), encoding='utf-8', newline='') as f:
+                whole = f.read()
+            self.assertIn('Made-up counts, not data', whole)
+            self.assertEqual(made_up_site.STAMP.sub('', whole), piece, name)
+            with open(os.path.join(folder, 'run', name + '.json'), encoding='utf-8') as f:
+                self.assertIs(json.load(f)['made_up'], True, name)
+
+    def test_its_eight_birds_are_the_ones_the_frame_is_tried_on(self):
+        folder, _ = a_made_up_site()
+        with open(os.path.join(folder, 'birds.json'), encoding='utf-8') as f:
+            doc = json.load(f)
+        self.assertIs(doc['made_up'], True)
+        birds = {b['bird']: b for b in doc['birds']}
+        self.assertEqual(sorted(birds), ['Acorn Woodpecker', 'American Robin', 'Red Crossbill', 'Red Junglefowl', 'Sri Lanka Frogmouth',
+                                         "Swainson's Hawk", 'Trumpeter Swan', 'Wrybill'])
+        # both views; the range alone; the sightings alone; and the one number from both sides
+        for name in ('Acorn Woodpecker', 'Red Crossbill', 'Sri Lanka Frogmouth', "Swainson's Hawk"):
+            self.assertEqual((birds[name]['view'], birds[name]['part']), (True, True), name)
+            self.assertGreaterEqual(birds[name]['hexagons'], sightings_rule.MIN_HEXAGONS, name)
+        self.assertEqual((birds['Wrybill']['view'], birds['Wrybill']['part'], birds['Wrybill']['slug']), (False, True, None))
+        self.assertEqual((birds['American Robin']['view'], birds['American Robin']['part']), (True, False))
+        self.assertEqual((birds['Trumpeter Swan']['view'], birds['Trumpeter Swan']['hexagons']), (True, sightings_rule.MIN_HEXAGONS))
+        self.assertEqual((birds['Red Junglefowl']['view'], birds['Red Junglefowl']['hexagons']), (False, sightings_rule.MIN_HEXAGONS - 1))
+        self.assertGreaterEqual(birds['Red Junglefowl']['records'], sightings_rule.MIN_RECORDS)   # it is the hexagons that it lacks
+        with open(PARTS_INDEX, encoding='utf-8') as f:
+            parts = json.load(f)['birds']
+        cards = sightings_site.Site().cards
+        for b in doc['birds']:
+            self.assertEqual(cards[b['scientific']], b['bird'])
+            self.assertEqual(b['part'], b['scientific'] in parts, b['bird'])
+
+    def test_it_writes_nowhere_in_a_repository_or_a_build(self):
+        for mark in ('.git', 'angular.json', 'ngsw.json', 'index.html'):
+            for below in ('', 'made-up', os.path.join('a', 'folder', 'below')):
+                top = T.scratch()
+                with open(os.path.join(top, mark), 'w', encoding='utf-8') as f:
+                    f.write('')
+                folder = os.path.join(top, below) if below else top
+                said, wrong = io.StringIO(), io.StringIO()
+                with contextlib.redirect_stdout(said), contextlib.redirect_stderr(wrong):
+                    code = made_up_site.main([folder])
+                self.assertEqual(code, 2, (mark, below))
+                self.assertIn('made_up_site: nothing was written.', wrong.getvalue())
+                self.assertIn('lies in a repository or a built site (%s holds %s)' % ('a folder above it' if below else 'it', mark), wrong.getvalue())
+                self.assertEqual(sorted(os.listdir(top)), [mark], (mark, below))
+        # the repository itself, its data and a build of it
+        for folder in (ROOT, os.path.join(ROOT, *SERVED.split('/')), os.path.join(ROOT, *RECORDS.split('/')), os.path.join(ROOT, 'dist', 'wingsearch')):
+            self.assertIsNotNone(made_up_site.not_here(folder), folder)
+        code, said = the_command('made_up_site.py', os.path.join(ROOT, *SERVED.split('/')))
+        self.assertEqual(code, 2, said)
+        self.assertIn('made_up_site: nothing was written.', said)
+
+    def test_neither_the_way_in_nor_the_check_takes_what_it_wrote(self):
+        folder, _ = a_made_up_site()
+        # its run is a run of made-up counts
+        code, said = take_in(os.path.join(folder, 'run'), '--into', T.scratch())
+        self.assertEqual(code, 2, said)
+        self.assertIn('sightings_take_in: refused, and nothing written.', said)
+        self.assertIn('only the maps of a download come onto the site', said)
+        # a file of its site, put where the site's files are, with the list put right: the check names it
+        into = taken_in()
+        with open(os.path.join(folder, 'site', 'american-robin.json'), 'rb') as f:
+            plant(into, SERVED + '/american-robin.json', f.read())
+        code, said = check(into)
+        self.assertEqual(code, 1, said)
+        self.assertIn('american-robin', said)
+        # and so it does the list of the made-up site in the place of the site's own
+        into = taken_in()
+        with open(os.path.join(folder, 'site', 'index.json'), 'rb') as f:
+            plant(into, INDEX, f.read())
+        code, said = check(into)
+        self.assertEqual(code, 1, said)
+        self.assertIn(INDEX, said)
 
 
 if __name__ == '__main__':

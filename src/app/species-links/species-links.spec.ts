@@ -9,6 +9,7 @@ import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
+import { BirdSightingsService } from '../bird-sightings/bird-sightings.service'
 import { CommunityArtService } from '../fan-art/community-art.service'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
@@ -122,6 +123,8 @@ describe('species links', () => {
           // The page also asks for the file of the players' pictures before it shows itself, which is
           // not what is under test here: the only request these specs expect is the one for the links.
           { provide: CommunityArtService, useValue: { art: () => of({ pictures: {} }) } },
+          // So is the list of the birds that have a map of recorded sightings, which a card's page asks for.
+          { provide: BirdSightingsService, useValue: { seenOf: () => of(null) } },
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],
