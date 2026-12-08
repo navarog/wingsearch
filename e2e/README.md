@@ -2267,6 +2267,12 @@ which it shows under the published name (`count-stand-in.ts`),
 one test of `count.spec.ts` does the same by itself,
 and four specs do it for a file that they change on its way to the page (a language file, the plates' credits, a bird's part).
 Every such handler asks through `fromOwnServer` of [own-server.ts](own-server.ts).
+Some specs also ask the server from Node without a handler, with `request.get`, `page.request.get` or `context.request.get`.
+Those do not go through the helper and need not:
+one that is lost fails its test with one error at the line that asks,
+`apiRequestContext.get: socket hang up (ECONNRESET)`,
+with the address in its call log.
+They ask through an agent of the same kind, so the mend below is theirs as well.
 When the server does not answer,
 the page is told that its request failed,
 as a browser is told when a server hangs up,
@@ -2278,9 +2284,28 @@ then fails the test with that sentence,
 and only after that would look at what went wrong in the page:
 the request that failed is among that,
 and is not reported a second time.
-"Does not answer" is an error that Node names by a code (`ECONNRESET` for a connection that was closed or reset, `ECONNREFUSED` for a server that is gone), or no answer in the request's time.
-An error of any other kind is thrown on as it always was, a context that was closed under its handler among them.
+An error of the page that has nothing to do with the lost file is not shown in that run either: it shows in the next run, where the server answers.
+"Does not answer" is one of three things:
+an error that Node names by a code of the system's (`ECONNRESET` for a connection that was closed or reset, `ECONNREFUSED` for a server that is gone),
+no answer in the request's time,
+or an answer whose connection ended before the answer was whole,
+of which Playwright says `route.fetch: aborted`.
+An error of any other kind is thrown on as it always was:
+a context that was closed under its handler,
+and a mistake in what the handler asked,
+which Node names by a code of its own that begins with `ERR_` (an address that is none gives `route.fetch: Invalid URL`).
 Where the test needed the file, the test's own failure is reported first, and the sentence after it says what that failure may have come of.
+**Only a test that has the guard is failed in this way.**
+The guard says which test it watches, from before the test's own code runs to its look at the test's end, and only for such a test does the helper write a failed request down.
+Under the plain `test` of `@playwright/test` (which `own-server.spec.ts` and `visual-diff.spec.ts` have),
+in a `beforeAll`,
+which runs before the guard begins,
+and once the guard has looked,
+the helper throws the error on:
+nothing would read what it wrote down,
+and a test that lost a file would pass.
+Such a test fails as it did before there was a helper, with `route.fetch: socket hang up (ECONNRESET)` and the address in its call log, and after it with the step the test was at.
+No spec asks through the helper in one of those places today, and a test whose handler asks the server takes its `test` from `fixtures.ts`.
 **Nothing is asked a second time.**
 `route.fetch` can ask again by itself after a connection that was reset (`maxRetries`),
 and no handler sets it:
@@ -2292,12 +2317,18 @@ A test of the suite cannot fail and be green,
 so the spec starts a run of Playwright of its own (`own-server.planted.config.ts`) over the tests of `own-server.planted.ts`,
 a file that is no spec and that the suite itself never runs.
 That run goes against a server the spec makes,
-which ends the connection without an answer for two files,
-and the spec reads from the run's report that each of those tests failed once,
-with the sentence,
-and that a test whose files are all answered passed.
+which does not answer for some files,
+each in another way:
+it hangs up,
+resets the connection,
+ends it in the middle of its answer,
+stays silent,
+or is gone.
+The spec reads from the run's report that each of those tests failed once, with the sentence and the words Playwright has for that way.
+It reads that a test whose handler asked for something that is no address, and a test without the guard, failed as before, with the error of `route.fetch` and without the sentence.
+And it reads that a test whose files are all answered passed.
 The run keeps its files in the folder of the test that started it, so it empties nothing of the suite's `test-results`.
-It took 3.5 s on 8 Dec 2026, on a busy machine.
+It took 6.9 s on 8 Dec 2026, on a machine of 64 cores under a load of 24: every failing test of that run ends its worker, and the next test starts a new one.
 
 **A red job that says it** says nothing against the commit it ran on.
 A person can run the job again by hand, as was done on 7 Dec 2026; the tests themselves ask nothing twice.
@@ -2339,7 +2370,10 @@ has no time of its own after which it lets one go,
 and writes the next request on the connection that was used last,
 however long that has waited.
 A list that is loaded through the stand-in leaves over a hundred such connections behind, and whatever the page asks for six seconds later is written on them.
-Node's documentation has the case under `request.reusedSocket`: "if server closes connection at unfortunate time, client may run into a 'ECONNRESET' error".
+Node's documentation,
+in the words of the installed type definitions (`@types/node`),
+has the case under `request.reusedSocket`:
+"if server closes connection at unfortunate time, client may run into a 'ECONNRESET' error".
 
 **What was measured** (Node 22.23.5, Playwright 1.65.2, on a machine of 64 cores with a load of 33 to 71, 7 and 8 Dec 2026).
 The server closed a connection 6,019 to 6,020 ms after its last answer.
@@ -2371,7 +2405,7 @@ and the same three measurements lost 0 of 1,458 requests,
 and none in the 240 visits of the stand-in that were made with it (291 were made without).
 The stand-in's two numbers are small and would not carry the claim alone; the first measurement carries it, because with the mend the server closes no such connection at all.
 `test/own-server.test.mjs` holds the server to it: a connection that has waited seven seconds takes the next request.
-Not measured: the workflow's own machines, and the Node the workflow installs (22.23.2).
+Not measured: the workflow's own machines, and the Node the workflow installs (22.23.2), of which it was not looked up whether it adds the second; the mend does not depend on it.
 
 ## Visual comparison
 
