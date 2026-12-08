@@ -1236,6 +1236,11 @@ a bird or a handful of birds now,
 and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
 where that was measured to be the same look as a load.
 By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+That was with the part about the bird on twenty birds.
+With 110 the list is a quarter longer,
+and one machine's times laid on both lists make the slowest shard a quarter longer too:
+about 9 minutes of tests,
+with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1245,7 +1250,7 @@ and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 or 9 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 to 10 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).

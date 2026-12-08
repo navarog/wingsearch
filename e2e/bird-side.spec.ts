@@ -381,7 +381,7 @@ async function leaves(page: Page, way: WayOut, path: string) {
 // own address, as a link opens it, or over the list that is there, as a press on a tile opens it: the birds take
 // the two roads in turn.
 //
-// No limit of its own: on 7 Dec 2026 a bird took 2.6 to 4.1 s at the desktop's size and 2.6 to 3.3 s at the phone's,
+// No limit of its own: on 7 and 8 Dec 2026 a bird took 2 to 4.5 s at the desktop's size and 2 to 3.6 s at the phone's,
 // on a busy machine at four workers, of which the page's load is a second or two.
 for (const [index, { slug, id, name }] of BIRDS.entries()) {
   test(`every bird that has the part: the page draws it whole, as its record has it, and is left as any card’s page (${name})`, async ({
@@ -575,8 +575,8 @@ for (const { slug, id, name } of THREE) {
     test(`the part on the site is the page that was read and passed, element for element, from 320 to 1920px (${which})`, async ({
       page, browser, context, baseURL, isMobile,
     }) => {
-      // 20 s for the two pages and the boxes, and 3 s a width. On 7 Dec 2026 a bird took 9 to 13 s at the desktop's
-      // size and 7 to 9 s at the phone's, on a busy machine at four workers.
+      // 20 s for the two pages and the boxes, and 3 s a width. On 7 and 8 Dec 2026 a bird took 8 to 14 s at the
+      // desktop's size and 5 to 8 s at the phone's, on a busy machine at four workers.
       // The widths at which the part's layout changes, on both sides of each, and the ends.
       const widths = isMobile ? [320, 344, 360, 390, 430, 600, 760] : [761, 788, 789, 928, 929, 1000, 1028, 1029, 1199, 1200, 1280, 1423, 1440, 1920]
       test.setTimeout(20_000 + widths.length * 3_000)
@@ -1125,8 +1125,8 @@ for (let first = 0; first < BIRDS.length; first += MAPS_A_TEST) {
   const which = birds.length > 1 ? `${birds[0].name} to ${birds.at(-1).name}` : birds[0].name
   const title = `the map on the site draws the coast and no other line, and leaves no seam between two areas (${which})`
   test(title, async ({ page, context, baseURL }) => {
-    // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 Dec 2026 a test of five took
-    // 9 to 19 s at the desktop's size and 15 to 22 s at the phone's, on a busy machine at four workers; in the
+    // 40 s for the first page and for the measure to begin, and 20 s a map. On 7 and 8 Dec 2026 a test of five took
+    // 9 to 20 s at the desktop's size and 13 to 23 s at the phone's, on a busy machine at four workers; in the
     // workflow the one test of all the maps took 0.8 to 1.3 times what it took on that machine, when twenty birds
     // had the part.
     test.setTimeout(40_000 + birds.length * 20_000)
@@ -1707,8 +1707,8 @@ for (const [n, language] of OTHER_LANGUAGES.entries()) {
     const inside = 'the credit of a plate that the part follows is inside the room held for it, and nothing moves'
     test(`in another language, ${inside} (${language}, ${which})`, async ({ page, context, baseURL, isMobile }) => {
       test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-      // 20 s for the one load and the credit's arrival, and 2 s a bird. On 7 Dec 2026 a test of twenty birds took
-      // 8 to 15 s on a busy machine; a load took 1.5 s there and a page that goes on to the next bird half a second
+      // 20 s for the one load and the credit's arrival, and 2 s a bird. On 7 and 8 Dec 2026 a test of twenty birds
+      // took 7 to 12 s on a busy machine; a load took 1.5 s there and a page that goes on to the next bird half a second
       // with what is waited for. In the workflow the test of every language took 0.9 to 1.4 times what it took on
       // that machine, while it was one test.
       test.setTimeout(20_000 + birds.length * 2_000)

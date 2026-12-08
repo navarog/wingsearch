@@ -2266,6 +2266,25 @@ laid on the list as it is and played two at a time in the list's order;
 a test that is newer than the runs takes its time on another machine,
 brought to the run's speed by the test it took the place of.
 By it the slowest of nineteen shards takes a little over 7 minutes, one or two more 5 and a half to 7, and the rest under 5.
+That was with the part about the bird on twenty birds.
+With 110 the tests of `bird-side.spec.ts` are 276 on a screen where they were 50,
+none of them long,
+the list is a quarter longer,
+and a shard of nineteen holds 116 to 120 tests where it held 92 to 96.
+No run of the workflow has timed that list.
+One machine's times of 8 Dec 2026,
+laid on both lists and played the same way,
+give the slowest shard 5.6 minutes of tests where the list with twenty birds has 4.4:
+a quarter more,
+which would be about 9 minutes where the reckoning above has a little over 7.
+Four shards take 5.2 to 5.6 minutes on that machine and no other as much as 4:
+the second,
+with tests of `bird-side.spec.ts` on the desktop and nothing else,
+the eleventh and the twelfth,
+with its tests on the phone and nothing else,
+and the seventh,
+with the desktop tests of `plate-large.spec.ts`.
+A shard that holds only this file's tests is slow by their number and not by a long test, so it gets shorter with more shards, as a shard of the plates' tests does not.
 The slowest shards hold the tests of the same three files as before:
 the desktop tests of `plate-large.spec.ts`,
 about 9 minutes of tests in a row,

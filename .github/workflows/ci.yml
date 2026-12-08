@@ -159,7 +159,11 @@ jobs:
   # list as it is and played two at a time (a test that is newer than the logs takes its
   # time on another machine, brought to the log's speed by the test it took the place of):
   # the slowest of nineteen takes a little over 7 minutes of tests, one or two more 5 and
-  # a half to 7 minutes, and the rest under 5. More shards make the slowest one shorter
+  # a half to 7 minutes, and the rest under 5. That was with the part about the bird on
+  # twenty birds. With 110 the list is a quarter longer, and one machine's times laid on
+  # both lists make the slowest shard a quarter longer too: about 9 minutes of tests, with
+  # three more shards near it, which no run of the workflow has timed. More shards make
+  # the slowest one shorter
   # quickly up to about twelve and slowly after that: it takes about 13 minutes as six
   # shards, 11 as eight or ten, 8 to 8 and a half as twelve, just under 8 as sixteen and
   # 6 and a half to 7 as twenty-four. Add to each a shard's set-up: about a minute in
@@ -170,7 +174,7 @@ jobs:
   # test added anywhere before the slow ones moves the cuts: the slowest of nineteen can
   # come to a little over 8 minutes, and that of twelve to 10. The limit is for a stuck
   # run, not for a slow machine or a suite that has grown: it is four to five times the 8
-  # or 9 minutes expected for the slowest job. A shard that is slow by the three files
+  # to 10 minutes expected for the slowest job. A shard that is slow by the three files
   # named above gets shorter only when their tests do. When a shard that holds none of
   # them takes over 8 minutes, add shards.
   browser-tests:
