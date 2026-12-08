@@ -3,15 +3,17 @@
 
     python3 -I sightings.py <the zip, or its table> --keys <table of keys> --map <folder> --out <folder>
             [--cards 2,194,435,232,357 | --cards all]
-            [--date "7 December 2026" --doi 10.15468/dl.xxxxxx --licence "CC BY 4.0"] [--ebird-included]
+            [--meta gbif-<key>.meta.json | --date "08 December 2026" --doi 10.15468/dl.xxxxxx --licence "CC BY-NC 4.0"]
+            [--without-ebird]
             [--cell-letters from-origin|as-read] [--cell-degrees nearest-corner|lower-edge]
             [--index <the site's index of its pages>]
 
 What it writes into --out:
 
-    REPORT.md          the file (its SHA-256, its table, its columns), the birds with lines and without, the keys
-                       of the file that belong to no card, which birds get no map and why, and the birds whose
-                       map a small far group of hexagons decides
+    REPORT.md          the file (its SHA-256, its table, its columns), the download as its own record states it,
+                       the birds with lines and without, the keys of the file that belong to no card, which birds
+                       get no map and why, the birds whose map a small far group of hexagons decides, and, with
+                       --index, how many birds get which views on the site
     birds.tsv          a line for every card: its squares and records, its frame, its hexagons, the outcome
     no-card.tsv        the keys of the file that belong to no card
     <bird>.svg         the map of each card asked for with --cards (the base and the hexagons)
@@ -27,9 +29,16 @@ The folder --out holds what the last run wrote and nothing else: what an earlier
 is taken away before anything is written (a bird that had a map then and has none now keeps no old piece), and
 a folder that holds anything this command did not write is refused.
 
-A map drawn from a download carries the download's credit: without --date, --doi and --licence only the report
-is written. A file whose name, or whose zip's comment, says "made-up" needs none of the three: every map from it
-is marked "Made-up counts, not data" inside the picture, and its credit keeps the three places open.
+A map drawn from a download carries the download's credit: its date, its DOI and its licence. They are read
+from the download's own record, the file GBIF answers with when it is asked for the download: --meta, or the
+file gbif-<key>.meta.json that lies beside a file of counts named gbif-<key>.zip (sightings_download.py says what
+is held of it; one plain sentence stops the command, and nothing is written, where it does not hold). A run
+without that record takes the three from --date, --doi and --licence; without either only the report is
+written. A file whose name, or whose zip's comment, says "made-up" needs none of this: every map from it is
+marked "Made-up counts, not data" inside the picture, and its credit keeps the three places open.
+
+The request the download is made from counts eBird's records, and the maps say nothing of eBird. For a download
+whose request left eBird's dataset out, --without-ebird puts the sentence that says so under every map.
 
 The same file gives the same bytes on every run. Standard library only. No request.
 """
@@ -43,6 +52,7 @@ import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import sightings_download  # noqa: E402
 import sightings_draw  # noqa: E402
 import sightings_rule  # noqa: E402
 import sightings_words  # noqa: E402
@@ -161,7 +171,29 @@ def _so_many(count, one, many):
     return '1 %s' % one if count == 1 else '%s %s' % (sightings_words.number(count), many)
 
 
-def report(got, plans, asked, download, drew, far=None):
+# What a bird's page shows, by whether the bird has the part "The bird" on the site (its filled map stands
+# there) and whether it gets a map of sightings.
+VIEWS = (('both views, Sightings first', True, True), ('Range only', True, False),
+         ('Sightings alone', False, True), ('neither', False, False))
+
+
+def views(cards, plans, site):
+    """[(what a page shows, how many birds)] for the four cases, by the site's index of its pages."""
+    count = {name: 0 for name, _, _ in VIEWS}
+    for c in cards:
+        plan = plans.get(c['card'])
+        has = (c['scientific'] in site, bool(plan and plan['map']))
+        count[next(name for name, part, seen in VIEWS if (part, seen) == has)] += 1
+    return [(name, count[name]) for name, _, _ in VIEWS]
+
+
+def views_table(cards, plans, site):
+    out = ['| What the page shows | Birds |', '|---|---|']
+    out += ['| %s | %s |' % (name, sightings_words.number(k)) for name, k in views(cards, plans, site)]
+    return out
+
+
+def report(got, plans, asked, download, drew, far=None, site=None):
     n = sightings_words.number
     cards = got['cards']
     with_lines = [c for c in cards if c['card'] in got['rows']]
@@ -197,6 +229,17 @@ def report(got, plans, asked, download, drew, far=None):
         else:
             out.append('- The file holds too few lines near the equator and Greenwich to say whether the degrees were read the right way.')
         out.append('- Which quarter a letter names could not be checked against the file. A wrong reading moves a square by half a degree inside its own one-degree square.')
+    if download.get('doi'):
+        out += ['', '## The download', '']
+        if download.get('key'):
+            out.append('- Read from the download\'s own record. Key: `%s`. Created: %s.' % (download['key'], download['created']))
+        else:
+            out.append('- As the command was told (`--date`, `--doi`, `--licence`); no record of the download was read.')
+        out += ['- Citation: %s' % sightings_download.citation(download['date'], download['doi']),
+                '- Licence: %s (%s).' % (download['licence'], download['licence_address'])]
+        if download.get('total_records') is not None or download.get('datasets') is not None:
+            out.append('- The record says: `totalRecords` %s, `numberDatasets` %s.' % (download.get('total_records'), download.get('datasets')))
+        out += ['- %s' % line for line in download.get('request') or []]
     out += ['', '## The birds', '',
             '- Cards in the table of keys: %s. With lines in the file: %s. Without: %s.' % (n(len(cards)), n(len(with_lines)), n(len(without))),
             '- Found by their name, not by a key: %s.' % (', '.join('%s (card %d, %s lines)' % (c['name'], c['card'], n(got['joined_by_name'][c['card']]))
@@ -263,9 +306,16 @@ def report(got, plans, asked, download, drew, far=None):
             _so_many(far[c['card']]['records'], 'record', 'records'), _so_many(far[c['card']]['hexagons'], 'hexagon', 'hexagons')) for c in decided]
     elif decided:
         out += ['', 'They are listed in `birds.tsv` (column `far_groups_decide`).']
+    out += ['', '## The views on the site', '']
+    if site is None:
+        out.append('Not counted: without `--index` (the site\'s index of its pages) it is not known which birds have the part with a filled map.')
+    else:
+        out += ['A bird that has the part "The bird" has a map filled by named lands there (the view "Range"); a bird with a map of '
+                'sightings has the view "Sightings". Of the %s cards:' % n(len(cards)), '']
+        out += views_table(cards, plans, site)
     out += ['', '## The maps that were drawn', '']
     if not drew and asked:
-        out.append('None: a map from a download carries its credit. Give `--date`, `--doi` and `--licence` as the download\'s page states them.')
+        out.append('None: a map from a download carries its credit. Give the download\'s own record (`--meta`), or `--date`, `--doi` and `--licence`.')
     for card, slug, plan, w in drew:
         c = next(c for c in cards if c['card'] == card)
         if plan['map']:
@@ -284,10 +334,11 @@ def main(argv):
     p.add_argument('--map', default=None)
     p.add_argument('--out', required=True)
     p.add_argument('--cards', default=','.join(str(c) for c in SAMPLE), help='card ids divided by commas, or "all"')
+    p.add_argument('--meta', default=None, help='the download\'s own record (gbif-<key>.meta.json): the date, the DOI and the licence are read from it')
     p.add_argument('--date')
     p.add_argument('--doi')
     p.add_argument('--licence')
-    p.add_argument('--ebird-included', action='store_true', help='the download counts eBird\'s records too')
+    p.add_argument('--without-ebird', action='store_true', help='the download\'s request left eBird\'s dataset out: every map says so')
     p.add_argument('--cell-letters', choices=('from-origin', 'as-read'), default='from-origin')
     p.add_argument('--cell-degrees', choices=('nearest-corner', 'lower-edge'), default='nearest-corner')
     p.add_argument('--index', default=None, help='the site\'s index of its pages (index.json): a bird with a page gets the site\'s name for its files')
@@ -306,6 +357,21 @@ def main(argv):
         return 2
     try:
         site = names_of_the_site(args.index) if args.index else None
+    except Broken as e:
+        sys.stderr.write('sightings: nothing was written. %s\n' % e)
+        return 2
+    # the download, before the file of counts is read: its own record, or the three options
+    options = [name for name in ('date', 'doi', 'licence') if getattr(args, name)]
+    meta = args.meta or (None if options else sightings_download.meta_beside(args.file))
+    download = {'date': None, 'doi': None, 'licence': None, 'licence_address': None, 'key': None}
+    try:
+        if meta and options:
+            raise Broken('The date, the DOI and the licence are read from the download\'s own record (%s): leave out %s.'
+                         % (os.path.basename(meta), ', '.join('--' + name for name in options)))
+        if meta:
+            download = sightings_download.read_meta(meta, args.file, ebird_counted=not args.without_ebird)
+        elif len(options) == 3:
+            download = sightings_download.of_options(args.date, args.doi, args.licence)
     except Broken as e:
         sys.stderr.write('sightings: nothing was written. %s\n' % e)
         return 2
@@ -340,8 +406,7 @@ def main(argv):
     os.makedirs(args.out, exist_ok=True)
     for name in old:                                     # what an earlier run left: a bird without a map keeps no old piece
         os.remove(os.path.join(args.out, name))
-    download = {'date': args.date, 'doi': args.doi, 'licence': args.licence}
-    may_draw = got['made_up'] or all(download.values())
+    may_draw = got['made_up'] or bool(download['doi'])
     drew = []
     if may_draw:
         for card in asked:
@@ -352,14 +417,18 @@ def main(argv):
             if plan['map']:
                 squares = got['rows'][card].squares(got['has_years'])
                 w = sightings_words.words(plan, land, squares, made_up=got['made_up'], download=download,
-                                          ebird_included=args.ebird_included, has_years=got['has_years'])
+                                          ebird_included=not args.without_ebird, has_years=got['has_years'])
                 svg = sightings_draw.svg(plan, land, 'map-%s-seen' % slug, w['alt'], w['stamp'])
                 with open(os.path.join(args.out, slug + '.svg'), 'w', encoding='utf-8', newline='') as f:
                     f.write(svg + '\n')
                 with open(os.path.join(args.out, slug + '.html'), 'w', encoding='utf-8', newline='') as f:
                     f.write(sightings_draw.block(plan, land, slug, w) + '\n')
+                # what the map rests on: the file of counts by its SHA-256, the download by its DOI, its date, its
+                # licence and its key, and the bird by the keys its lines were asked under
                 numbers = {'card': card, 'bird': c['name'], 'scientific': c['scientific'], 'slug': slug, 'made_up': got['made_up'],
-                           'file_sha256': got['sha256'],
+                           'file_sha256': got['sha256'], 'keys': list(c['keys']),
+                           'doi': download['doi'], 'date': download['date'], 'licence': download['licence'],
+                           'licence_address': download['licence_address'], 'download_key': download['key'],
                            'drawn': [[h[0], h[1], plan['drawn'][h][0]] for h in sorted(plan['drawn'], key=lambda h: (h[1], h[0]))],
                            'frame': plan['frame']['id'], 'box': plan['frame']['box'], 'hexagon_width': plan['width'],
                            'hexagons': len(plan['drawn']), 'records': plan['records'],
@@ -396,13 +465,15 @@ def main(argv):
     _tsv(os.path.join(args.out, 'no-card.tsv'), ('specieskey', 'species', 'lines', 'records', 'counts'),
          [(k if k is not None else '', v[0], v[1], v[2], counts) for k, v in sorted(got['no_card'].items(), key=lambda kv: (kv[0] is None, kv[0] or 0))])
     with open(os.path.join(args.out, 'REPORT.md'), 'w', encoding='utf-8', newline='') as f:
-        f.write(report(got, plans, asked, download, drew, far))
+        f.write(report(got, plans, asked, download, drew, far, site))
     t4 = time.time()
     print('sightings: %s lines read in %.1f s; %d birds planned in %.1f s; %d maps drawn in %.1f s; report in %.1f s'
           % (sightings_words.number(got['lines']), t1 - t0, len(plans), t2 - t1, sum(1 for d in drew if d[2]['map']), t3 - t2, t4 - t3))
+    if site is not None:
+        print('sightings: of %d cards: %s' % (len(got['cards']), '; '.join('%s: %d' % line for line in views(got['cards'], plans, site))))
     if not may_draw:
         sys.stderr.write('sightings: the report was written and no map was drawn. A map from a download carries its credit: '
-                         'give --date, --doi and --licence as the download\'s page states them.\n')
+                         'give the download\'s own record (--meta), or --date, --doi and --licence.\n')
         return 3
     return 0
 

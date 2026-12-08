@@ -59,7 +59,7 @@ MIN_YEARS = 2
 # A file without the column of years: a hexagon then needs this many records, or a drawn neighbour.
 MIN_RECORDS_WITHOUT_YEARS = 2
 # The fallback: with fewer drawn hexagons, or fewer records in them, a bird gets no map of sightings.
-MIN_HEXAGONS = 6
+MIN_HEXAGONS = 8
 MIN_RECORDS = 50
 # A hexagon is drawn a little smaller than its place, so that two neighbours stay two.
 SHRINK = 0.92

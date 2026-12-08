@@ -36,6 +36,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import made_up  # noqa: E402
 import sightings  # noqa: E402
+import sightings_download  # noqa: E402
 import sightings_draw  # noqa: E402
 import sightings_grid  # noqa: E402
 import sightings_read  # noqa: E402
@@ -433,7 +434,7 @@ class WhatIsNotDrawn(unittest.TestCase):
         with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
             report = f.read()
         self.assertIn('### Birds whose map a small far group decides (1)', report)
-        self.assertIn('| 435 | Sri Lanka Frogmouth | no map (fewer than 6 hexagons are drawn; frame `pair-con-africa-con-europe`, hexagons 4° wide, 4 drawn) '
+        self.assertIn('| 435 | Sri Lanka Frogmouth | no map (fewer than 8 hexagons are drawn; frame `pair-con-africa-con-europe`, hexagons 4° wide, 4 drawn) '
                       '| frame `LKA`, hexagons 1° wide, 12 drawn | 2 records in 1 hexagon |', report)
         with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
             rows = [l.rstrip('\n').split('\t') for l in f]
@@ -675,8 +676,8 @@ class TheFrame(unittest.TestCase):
 
     def test_a_bird_on_both_shores_of_the_cut_is_drawn_in_one_piece(self):
         # the map is cut at 169 degrees west, between Chukotka and Alaska
-        chukotka = [(128 + i, 344 + j, 30, 3) for i in range(8) for j in range(10)]      # 64 to 68 N, 172 to 177 E
-        alaska = [(128 + i, -336 + j, 30, 3) for i in range(8) for j in range(5)]        # 64 to 68 N, 168 to 165.5 W
+        chukotka = [(128 + i, 344 + j, 30, 3) for i in range(10) for j in range(10)]     # 64 to 69 N, 172 to 177 E
+        alaska = [(128 + i, -336 + j, 30, 3) for i in range(10) for j in range(5)]       # 64 to 69 N, 168 to 165.5 W
         plan = sightings_rule.plan(chukotka + alaska, LAND)
         self.assertTrue(plan['map'])
         fx, fy, fw, fh = plan['frame']['box']
@@ -700,14 +701,15 @@ class TheFrame(unittest.TestCase):
 
 class TheFallback(unittest.TestCase):
     def test_too_few_hexagons_or_too_few_records_give_no_map(self):
-        self.assertEqual((sightings_rule.MIN_HEXAGONS, sightings_rule.MIN_RECORDS), (6, 50))
-        six = sightings_rule.plan(row_of_hexagons(6, records=10), LAND)
-        self.assertEqual((six['map'], len(six['drawn']), six['records'], six['width']), (True, 6, 60, 10))
-        five_ = sightings_rule.plan(row_of_hexagons(5, records=100), LAND)
-        self.assertEqual((five_['map'], five_['why'], len(five_['drawn'])), (False, 'few hexagons', 5))
-        thin = sightings_rule.plan(row_of_hexagons(6, records=8) + [(0, 34, 1, 1)], LAND)
+        # the one number: a bird has a map of sightings from eight drawn hexagons on, and none with seven
+        self.assertEqual((sightings_rule.MIN_HEXAGONS, sightings_rule.MIN_RECORDS), (8, 50))
+        eight = sightings_rule.plan(row_of_hexagons(8, records=10), LAND)
+        self.assertEqual((eight['map'], len(eight['drawn']), eight['records'], eight['width']), (True, 8, 80, 10))
+        seven = sightings_rule.plan(row_of_hexagons(7, records=100), LAND)
+        self.assertEqual((seven['map'], seven['why'], len(seven['drawn'])), (False, 'few hexagons', 7))
+        thin = sightings_rule.plan(row_of_hexagons(8, records=6) + [(0, 38, 1, 1)], LAND)
         self.assertEqual((thin['map'], thin['why'], thin['records']), (False, 'few records', 49))
-        just = sightings_rule.plan(row_of_hexagons(6, records=8) + [(0, 34, 2, 1)], LAND)
+        just = sightings_rule.plan(row_of_hexagons(8, records=6) + [(0, 38, 2, 1)], LAND)
         self.assertEqual((just['map'], just['records']), (True, 50))
         one_year = sightings_rule.plan(row_of_hexagons(9, records=40, years=1), LAND)
         self.assertEqual((one_year['map'], one_year['why']), (False, 'nothing drawn'))
@@ -1081,12 +1083,12 @@ class TheReport(unittest.TestCase):
                      '- Cards in the table of keys: 747. With lines in the file: 2. Without: 745.',
                      '- Lines of keys that belong to no card: 3, under 1 key (`no-card.tsv`).',
                      '- Birds that would get a map of sightings: 1. Birds with lines that fall back to their filled map: 1.',
-                     '  - fewer than 6 hexagons are drawn: 1.',
+                     '  - fewer than 8 hexagons are drawn: 1.',
                      '- Records in hexagons that the rule leaves out: 1 of 645 (0.16%).',
                      '### Birds that fall back (1)',
-                     '| 357 | Wrybill | fewer than 6 hexagons are drawn | 1 | 4 |',
+                     '| 357 | Wrybill | fewer than 8 hexagons are drawn | 1 | 4 |',
                      '### Birds whose map a small far group decides (0)',
-                     '- Card 357, Wrybill: no map. Only 1 hexagon would be drawn; a map needs 6.',
+                     '- Card 357, Wrybill: no map. Only 1 hexagon would be drawn; a map needs 8.',
                      '- Card 3, American Avocet: no map. The file has no line for this bird.'):
             self.assertIn(said, report)
         self.assertIn(sightings_read.sha256_of(a_small_file('made-up-small.tsv')), report)
@@ -1153,7 +1155,7 @@ class ThePicture(unittest.TestCase):
             ['REPORT.md', 'birds.tsv', 'no-card.tsv', 'seen.css'] + [b + e for b in self.svgs for e in ('.svg', '.html', '.json')]))
         with open(os.path.join(self.out, 'REPORT.md'), encoding='utf-8') as f:
             report = f.read()
-        self.assertIn('Card 357, Wrybill: no map. Only 3 hexagons would be drawn; a map needs 6.', report)
+        self.assertIn('Card 357, Wrybill: no map. Only 3 hexagons would be drawn; a map needs 8.', report)
         self.assertIn('**Made-up counts, not data.**', report)
         self.assertIn('With lines in the file: 5. Without: 742.', report)
         self.assertIn(sightings_read.sha256_of(five()), report)
@@ -1326,8 +1328,12 @@ class ThePicture(unittest.TestCase):
             self.assertEqual(svg, marked)
             with open(os.path.join(out, name + '.html'), encoding='utf-8') as f:
                 block = f.read()
-            self.assertIn('<span data-seen="credit">Sightings: GBIF.org (7 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123, CC BY 4.0.</span> '
+            self.assertIn('<span data-seen="credit">Sightings: GBIF.org (7 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. '
+                          'Licence: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/legalcode).</span> '
+                          '<span data-label>This site uses the counts for no commercial purpose.</span> '
                           '<span data-label>Counted by half-degree square.</span> <span data-label>Coast: Natural Earth, public domain.</span>', block)
+            # the request counts eBird's records, so no map says anything of eBird
+            self.assertNotIn('eBird', block)
             # every text of the piece stands in an element that says what it is
             words_outside = re.sub(r'<svg.*?</svg>', '', block, flags=re.S)
             words_outside = re.sub(r'<(span|p)\b[^>]*\sdata-(label|seen)(="[^"]*")?[^>]*>[^<]*</\1>', '', words_outside)
@@ -1336,6 +1342,260 @@ class ThePicture(unittest.TestCase):
             self.assertNotIn('ade-up', block)
             self.assertIn('<!--base--><!--/base-->', block)
             self.assertNotIn(LAND.base, block)
+
+
+# ---------------------------------------------------------------- the download's own record
+
+KEY = '0001234-261208123456789'
+META = {'key': KEY, 'doi': '10.15468/dl.abc123', 'license': 'http://creativecommons.org/licenses/by-nc/4.0/legalcode',
+        'created': '2026-12-08T10:15:30.123+00:00', 'status': 'SUCCEEDED', 'totalRecords': 2468013, 'numberDatasets': 1357,
+        'request': {'format': 'SQL_TSV_ZIP', 'sql': 'SELECT specieskey, species, FLOOR(decimallatitude * 2) AS lat_cell FROM occurrence '
+                                                    'WHERE license IN (\'CC0_1_0\', \'CC_BY_4_0\', \'CC_BY_NC_4_0\') AND "year" >= 2000'}}
+
+
+def a_gbif_download(meta=META, key=KEY, zipped=True):
+    """(the file of counts, its record) in a folder of their own, named as a download's two files are. The counts
+    are the made-up ones under a name that does not say so (a_download); `meta` is the record, None for no record."""
+    d = scratch()
+    counts = os.path.join(d, 'gbif-%s.zip' % key)
+    if zipped:
+        with zipfile.ZipFile(counts, 'w', zipfile.ZIP_DEFLATED) as z:
+            z.write(a_download(), '%s.csv' % key)
+    else:
+        counts = os.path.join(d, 'gbif-%s.tsv' % key)
+        shutil.copyfile(a_download(), counts)
+    record = None
+    if meta is not None:
+        record = os.path.join(d, 'gbif-%s.meta.json' % key)
+        with open(record, 'w', encoding='utf-8') as f:
+            json.dump(meta, f)
+    return counts, record
+
+
+class TheDownload(unittest.TestCase):
+    def test_the_credit_is_read_from_the_downloads_own_record(self):
+        counts, record = a_gbif_download()
+        d = sightings_download.read_meta(record, counts)
+        self.assertEqual((d['key'], d['doi'], d['date'], d['licence'], d['licence_address']),
+                         (KEY, '10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode'))
+        self.assertEqual(sightings_download.citation(d['date'], d['doi']),
+                         'GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123')
+        # the day is the one the time names, whatever its hour and however the time ends
+        for created, day in (('2026-12-08T23:59:59.999+00:00', '08 December 2026'), ('2026-01-31T00:00:00.000+0000', '31 January 2026'),
+                             ('2027-02-01', '01 February 2027'), ('2026-12-08 10:15', '08 December 2026')):
+            self.assertEqual(sightings_download.day_of(created), day)
+        for created in ('8 December 2026', '2026-13-01T00:00:00', '2026-02-30T00:00:00', '', None, 20261208):
+            self.assertIsNone(sightings_download.day_of(created), created)
+        # a licence is known by its address however it is written, and printed as the record writes it
+        for address, name in (('http://creativecommons.org/licenses/by-nc/4.0/legalcode', 'CC BY-NC 4.0'),
+                              ('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0'),
+                              ('http://creativecommons.org/publicdomain/zero/1.0/legalcode', 'CC0 1.0'),
+                              ('HTTPS://WWW.creativecommons.org/licenses/by/4.0/legalcode.en', 'CC BY 4.0')):
+            self.assertEqual(sightings_download.licence_of(address), (name, address))
+        # the command, with the record found beside the file of counts: no option names the download
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        with open(os.path.join(out, 'acorn-woodpecker.html'), encoding='utf-8') as f:
+            block = f.read()
+        self.assertIn('<span data-seen="credit">Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. '
+                      'Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).</span> '
+                      '<span data-label>This site uses the counts for no commercial purpose.</span>', block)
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        for line in ('## The download', '- Read from the download\'s own record. Key: `%s`. Created: 2026-12-08T10:15:30.123+00:00.' % KEY,
+                     '- Citation: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123',
+                     '- Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).',
+                     '- The record says: `totalRecords` 2468013, `numberDatasets` 1357.',
+                     '- The request does not leave eBird\'s dataset out: eBird\'s records are counted, and no map says otherwise.',
+                     '- The request counts from the year 2000 on, as the maps\' heading says.',
+                     '- Licences the request names: `CC0_1_0`, `CC_BY_4_0`, `CC_BY_NC_4_0`.'):
+            self.assertIn(line + '\n', report)
+        # given by --meta, from another folder, it is the same; a table that is no zip is taken as well
+        tsv, record_of_tsv = a_gbif_download(zipped=False)
+        elsewhere = os.path.join(scratch(), 'gbif-%s.meta.json' % KEY)
+        os.replace(record_of_tsv, elsewhere)
+        out2 = os.path.join(scratch(), 'out')
+        ran = run_the_command(tsv, out2, '--cards', '2', '--meta', elsewhere)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        with open(os.path.join(out2, 'acorn-woodpecker.html'), encoding='utf-8') as f:
+            self.assertEqual(f.read(), block)
+
+    def stopped(self, meta, said, key=KEY, more=()):
+        """The command stops with one plain sentence that holds `said`, and writes nothing."""
+        counts, record = a_gbif_download(meta, key)
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2', *more)
+        self.assertEqual(ran.returncode, 2, (said, ran.stderr))
+        self.assertEqual(ran.stderr.count('\n'), 1, ran.stderr)
+        self.assertTrue(ran.stderr.startswith('sightings: nothing was written. '), ran.stderr)
+        self.assertIn(said, ran.stderr)
+        self.assertNotIn('Traceback', ran.stderr)
+        self.assertFalse(os.path.exists(out), said)
+
+    def test_a_key_the_credit_needs_is_missed_in_one_plain_sentence(self):
+        self.assertEqual(sightings_download.NEEDED, ('key', 'doi', 'license', 'created', 'status'))
+        for key in sightings_download.NEEDED:
+            self.stopped({k: v for k, v in META.items() if k != key}, 'has no `%s`: a map\'s credit cannot be written without it.' % key)
+            self.stopped(dict(META, **{key: ''}), 'has no `%s`' % key)
+            self.stopped(dict(META, **{key: 7}), 'has 7 as its `%s`, which is no text.' % key)
+        # what a credit does not need may be missing: the two numbers, and the request
+        counts, record = a_gbif_download({k: META[k] for k in sightings_download.NEEDED})
+        d = sightings_download.read_meta(record, counts)
+        self.assertEqual((d['total_records'], d['datasets']), (None, None))
+        self.assertEqual(d['request'], ['The record does not hold the request (`request.sql`): nothing of the request was held.'])
+        # a file that is no record at all
+        counts, record = a_gbif_download()
+        for text in ('', '[1, 2]', '{"key": '):
+            with open(record, 'w', encoding='utf-8') as f:
+                f.write(text)
+            with self.assertRaises(Broken) as stop:
+                sightings_download.read_meta(record, counts)
+            self.assertIn('could not be read as the file GBIF answers with', str(stop.exception))
+        # a doi that is none, and a time that names no day
+        self.stopped(dict(META, doi='dl.abc123'), 'has "dl.abc123" as its `doi`, which is no DOI.')
+        self.stopped(dict(META, created='8 December 2026'), 'says it was `created` "8 December 2026", which is no time that begins with a day.')
+        # a doi written as an address is the same doi
+        counts, record = a_gbif_download(dict(META, doi='https://doi.org/10.15468/dl.abc123'))
+        self.assertEqual(sightings_download.read_meta(record, counts)['doi'], '10.15468/dl.abc123')
+
+    def test_a_licence_it_has_no_name_for_stops_it(self):
+        self.assertEqual([name for name, _ in sightings_download.LICENCES], ['CC0 1.0', 'CC BY 4.0', 'CC BY-NC 4.0'])
+        for address in ('http://creativecommons.org/licenses/by-nc-sa/4.0/legalcode', 'http://creativecommons.org/licenses/by/3.0/legalcode',
+                        'CC_BY_NC_4_0', 'unspecified', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode/more'):
+            self.stopped(dict(META, license=address),
+                         'states the licence %s, which is none this tool has a name for (it knows CC0 1.0, CC BY 4.0, CC BY-NC 4.0).' % json.dumps(address))
+
+    def test_the_record_has_to_be_the_zips_own(self):
+        other = '0009999-261208123456789'
+        self.stopped(dict(META, key=other), 'says its `key` is %s, and the file gbif-%s.zip is named for the download %s: they are not one download.'
+                     % (other, KEY, KEY))
+        # a file of counts that is not named for a download cannot be told to be the record's
+        counts, record = a_gbif_download()
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(a_download(), out, '--cards', '2', '--meta', record)
+        self.assertEqual(ran.returncode, 2, ran.stderr)
+        self.assertIn('The file of counts (counts.tsv) is not named gbif-<key>.zip', ran.stderr)
+        self.assertFalse(os.path.exists(out))
+
+    def test_only_a_finished_download_is_read(self):
+        # the word of a finished download is one constant, and the sentence prints what the record holds
+        self.assertEqual(sightings_download.FINISHED, 'SUCCEEDED')
+        for status in ('RUNNING', 'PREPARING', 'FAILED', 'succeeded', 'FILE_ERASED'):
+            self.stopped(dict(META, status=status), 'says its `status` is "%s", not SUCCEEDED: only a finished download is read.' % status)
+
+    def test_the_request_is_held_to_what_the_maps_say(self):
+        ebird = " AND datasetkey <> '4fa7b334-ce0d-4e88-aaae-2e0c138d049e'"
+        without = dict(META, request={'sql': META['request']['sql'] + ebird})
+        # a request that leaves eBird out, under maps that would count it: stopped; with --without-ebird the maps say so
+        self.stopped(without, 'holds a request that leaves eBird\'s dataset out')
+        counts, record = a_gbif_download(without)
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2', '--without-ebird')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        with open(os.path.join(out, 'acorn-woodpecker.html'), encoding='utf-8') as f:
+            self.assertIn('<span data-label>eBird’s records are not counted.</span>', f.read())
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            self.assertIn('- The request leaves eBird\'s dataset out, and the maps say so.\n', f.read())
+        # and the other way round
+        self.stopped(META, 'holds a request that does not leave eBird\'s dataset out, and --without-ebird', more=('--without-ebird',))
+        # the heading says "since 2000"
+        for sql in (META['request']['sql'].replace('"year" >= 2000', '"year" >= 1990'), META['request']['sql'].replace(' AND "year" >= 2000', '')):
+            self.stopped(dict(META, request={'sql': sql}), 'does not say `"year" >= 2000`, and every map\'s heading says "since 2000".')
+        self.assertEqual(sightings_download.SINCE, sightings_words.SINCE)
+        # however the service writes the request back
+        for sql in ('select * from occurrence where year >= 2000', 'SELECT 1 WHERE "YEAR">=2000 AND x'):
+            self.assertEqual(len(sightings_download.held_to(sql, True)), 3)
+
+    def test_the_three_options_do_without_the_record_and_never_beside_it(self):
+        counts, record = a_gbif_download()
+        out = os.path.join(scratch(), 'out')
+        for more, said in ((('--doi', '10.15468/dl.other'), 'leave out --doi.'),
+                           (('--date', '1 January 2027', '--licence', 'CC0 1.0'), 'leave out --date, --licence.')):
+            ran = run_the_command(counts, out, '--cards', '2', '--meta', record, *more)
+            self.assertEqual(ran.returncode, 2, ran.stderr)
+            self.assertIn('The date, the DOI and the licence are read from the download\'s own record (gbif-%s.meta.json): %s' % (KEY, said), ran.stderr)
+            self.assertFalse(os.path.exists(out))
+        # the three options name a download without its record: also where a record lies beside the file
+        ran = run_the_command(counts, out, '--cards', '2', '--date', '9 December 2026', '--doi', 'https://doi.org/10.15468/dl.other', '--licence', 'cc0 1.0')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        with open(os.path.join(out, 'acorn-woodpecker.json'), encoding='utf-8') as f:
+            numbers = json.load(f)
+        self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
+                         ('10.15468/dl.other', '9 December 2026', 'CC0 1.0', 'http://creativecommons.org/publicdomain/zero/1.0/legalcode', None))
+        # a licence that is none of the three, and a DOI that is none
+        for more, said in ((('--date', 'x', '--doi', '10.15468/dl.abc123', '--licence', 'CC BY-SA 4.0'),
+                            '--licence takes the name of a licence the download can state (CC0 1.0, CC BY 4.0, CC BY-NC 4.0); it was given "CC BY-SA 4.0".'),
+                           (('--date', 'x', '--doi', 'abc123', '--licence', 'CC0 1.0'), '--doi takes a DOI such as 10.15468/dl.abc123; it was given "abc123".')):
+            out = os.path.join(scratch(), 'out')
+            ran = run_the_command(a_download(), out, '--cards', '2', *more)
+            self.assertEqual(ran.returncode, 2, ran.stderr)
+            self.assertIn(said, ran.stderr)
+            self.assertFalse(os.path.exists(out))
+
+    def test_a_birds_record_keeps_what_its_map_rests_on(self):
+        counts, record = a_gbif_download()
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2,435')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        by_card = {c['card']: c for c in sightings_read.read_keys(KEYS)[0]}
+        for slug, card in (('acorn-woodpecker', 2), ('sri-lanka-frogmouth', 435)):
+            with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
+                numbers = json.load(f)
+            # the download by its DOI, its date, its licence and its key; the file of counts by its SHA-256; the bird by its keys
+            self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
+                             ('10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode', KEY))
+            self.assertEqual(numbers['file_sha256'], sightings_read.sha256_of(counts))
+            self.assertEqual(numbers['keys'], by_card[card]['keys'])
+            self.assertTrue(numbers['keys'] and all(isinstance(k, int) for k in numbers['keys']))
+            self.assertIs(numbers['made_up'], False)
+            self.assertIn('https://doi.org/%s' % numbers['doi'], numbers['words']['credit'])
+            self.assertIn('Licence: %s (%s).' % (numbers['licence'], numbers['licence_address']), numbers['words']['credit'])
+        # a map from made-up counts names no download
+        with open(os.path.join(TheDownload.made_up_out(), 'acorn-woodpecker.json'), encoding='utf-8') as f:
+            numbers = json.load(f)
+        self.assertEqual((numbers['made_up'], numbers['doi'], numbers['date'], numbers['licence'], numbers['download_key']), (True, None, None, None, None))
+
+    @staticmethod
+    def made_up_out():
+        if 'made-up-out' not in _made:
+            out = os.path.join(scratch(), 'out')
+            ran = run_the_command(five(), out, '--cards', '2')
+            assert ran.returncode == 0, ran.stderr
+            _made['made-up-out'] = out
+        return _made['made-up-out']
+
+
+class TheViews(unittest.TestCase):
+    def test_the_command_counts_which_views_the_birds_get(self):
+        # an index of the site's pages with three of the five birds and one bird the file has no line for
+        index = os.path.join(scratch(), 'index.json')
+        with open(index, 'w', encoding='utf-8') as f:
+            json.dump({'birds': {'Melanerpes formicivorus': 'acorn-woodpecker', 'Loxia curvirostra': 'red-crossbill',
+                                 'Anarhynchus frontalis': 'wrybill', 'Recurvirostra americana': 'american-avocet'}}, f)
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(five(), out, '--cards', 'all', '--index', index)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        # two have the part and a map; two the part and no map (the Wrybill falls back, the Avocet has no line);
+        # two a map and no part (the Frogmouth and the Hawk are not in this index); the other 741 neither
+        self.assertIn('sightings: of 747 cards: both views, Sightings first: 2; Range only: 2; Sightings alone: 2; neither: 741\n', ran.stdout)
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        self.assertIn('## The views on the site\n\nA bird that has the part "The bird" has a map filled by named lands there (the view "Range"); '
+                      'a bird with a map of sightings has the view "Sightings". Of the 747 cards:\n\n'
+                      '| What the page shows | Birds |\n|---|---|\n| both views, Sightings first | 2 |\n| Range only | 2 |\n'
+                      '| Sightings alone | 2 |\n| neither | 741 |\n', report)
+        # every card is in one of the four
+        cards = sightings_read.read_keys(KEYS)[0]
+        got, plans = plans_of_five()
+        self.assertEqual(sum(k for _, k in sightings.views(cards, plans, {})), len(cards))
+        self.assertEqual(sightings.views(cards, plans, {}), [('both views, Sightings first', 0), ('Range only', 0), ('Sightings alone', 4), ('neither', 743)])
+        # without the index the report says that it did not count, and the command prints no such line
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(five(), out, '--cards', '2')
+        self.assertNotIn('of 747 cards', ran.stdout)
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            self.assertIn('## The views on the site\n\nNot counted: without `--index`', f.read())
 
 
 # ---------------------------------------------------------------- the words
@@ -1354,19 +1614,31 @@ class TheWords(unittest.TestCase):
                       'that is drawn. So a single report far from all others does not show.', w['rule'])
         self.assertNotIn('stray', w['rule'] + sightings_words.RULE_WITHOUT_YEARS)
         self.assertIn('Left out here: %d records in %d hexagons.' % (plans[2]['records_left_out'], len(plans[2]['left_out'])), w['rule'])
-        self.assertIn('eBird’s records are not counted.', w['rule'])
-        self.assertNotIn('eBird', sightings_words.words(plans[2], LAND, squares, ebird_included=True)['rule'])
-        self.assertIn('GBIF.org (<date of the download>) GBIF Occurrence Download https://doi.org/<DOI>, <the licence the download states>', w['credit'])
-        real = sightings_words.words(plans[2], LAND, squares, download={'date': '7 December 2026', 'doi': '10.15468/dl.abc123', 'licence': 'CC0 1.0'})
-        self.assertEqual(real['credit'], 'Sightings: GBIF.org (7 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123, CC0 1.0. '
+        # the request counts eBird's records: a map says nothing of eBird, but for a download that left them out
+        self.assertNotIn('eBird', json.dumps(w, ensure_ascii=False))
+        self.assertIn('eBird’s records are not counted.', sightings_words.words(plans[2], LAND, squares, ebird_included=False)['rule'])
+        self.assertIn('GBIF.org (<date of the download>) GBIF Occurrence Download https://doi.org/<DOI>. Licence: <the licence the download states>.', w['credit'])
+        real = sightings_words.words(plans[2], LAND, squares, download={
+            'date': '08 December 2026', 'doi': '10.15468/dl.abc123', 'licence': 'CC BY-NC 4.0',
+            'licence_address': 'http://creativecommons.org/licenses/by-nc/4.0/legalcode'})
+        # the citation as GBIF asks for it, the licence as the download states it, and that the use is not commercial
+        self.assertEqual(real['credit'], 'Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. '
+                                         'Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). '
+                                         'This site uses the counts for no commercial purpose. '
                                          'Counted by half-degree square. Coast: Natural Earth, public domain.')
+        self.assertEqual(real['parts']['credit'][:2], [
+            ('credit', 'Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. '
+                       'Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).'),
+            ('label', 'This site uses the counts for no commercial purpose.')])
         self.assertEqual((real['heading'], real['stamp']), ('Recorded sightings since 2000', None))
         for text in real.values():
             self.assertNotIn('ade-up', json.dumps(text))
         # each piece of text says what it is: the same under every map, or this map's own
-        self.assertEqual([kind for kind, _ in w['parts']['rule']], ['label', 'left-out', 'hexagon', 'label'])
+        self.assertEqual([kind for kind, _ in w['parts']['rule']], ['label', 'left-out', 'hexagon'])
+        self.assertEqual([kind for kind, _ in sightings_words.words(plans[2], LAND, squares, ebird_included=False)['parts']['rule']],
+                         ['label', 'left-out', 'hexagon', 'label'])
         self.assertEqual([kind for kind, _ in w['parts']['heading']], ['label', 'made-up'])
-        self.assertEqual([kind for kind, _ in real['parts']['credit']], ['credit', 'label', 'label'])
+        self.assertEqual([kind for kind, _ in real['parts']['credit']], ['credit', 'label', 'label', 'label'])
         for name in ('heading', 'line', 'rule', 'credit'):
             self.assertEqual(' '.join(text for _, text in w['parts'][name]), w[name])
 

@@ -105,8 +105,8 @@ FAULTS = (
      'a hexagon is drawn only where the map has it first, not a turn on'),
 
     ('TheFallback.test_too_few_hexagons_or_too_few_records_give_no_map', 'sightings_rule.py',
-     'MIN_HEXAGONS = 6', 'MIN_HEXAGONS = 5',
-     'five hexagons are enough'),
+     'MIN_HEXAGONS = 8', 'MIN_HEXAGONS = 7',
+     'seven hexagons are enough'),
     ('TheFallback.test_the_made_up_bird_with_little_falls_back', 'sightings_rule.py',
      "if len(out['drawn']) < MIN_HEXAGONS:", 'if False:',
      'the number of hexagons is not asked'),
@@ -147,7 +147,7 @@ FAULTS = (
      "svg = sightings_draw.svg(plan, land, 'map-%s-seen' % slug, w['alt'], w['stamp'])", "svg = sightings_draw.svg(plan, land, 'map-%s-seen' % slug, w['alt'])",
      'the picture is written without its mark'),
     ('ThePicture.test_a_map_from_a_download_carries_its_credit_and_no_mark', 'sightings.py',
-     "may_draw = got['made_up'] or all(download.values())", 'may_draw = True',
+     "may_draw = got['made_up'] or bool(download['doi'])", 'may_draw = True',
      'a map is drawn from a download without its date, DOI and licence'),
 
     ('TheWords.test_the_line_says_what_the_map_is_and_is_not', 'sightings_words.py',
@@ -171,7 +171,7 @@ FAULTS = (
      "name = (site or {}).get(c['scientific']) or slug_of(c['name'])", "name = slug_of(c['name'])",
      'the site\'s own name for a bird\'s page is not asked'),
 
-    # ---- faults a second reader planted, or named: what the command writes, the edges of the world and of the map
+    # ---- more faults: what the command writes, the edges of the world and of the map
     ('TheFrame.test_the_five_birds_get_the_frames_and_the_numbers_the_report_states', 'sightings_rule.py',
      "ext = (ext[0], max(ext[1], wide[1]), ext[2], min(ext[3], wide[1] + wide[3]))", 'ext = tuple(ext)',
      'the box round the hexagons is not cut at the edge where the frames of the world end'),
@@ -243,6 +243,59 @@ FAULTS = (
      "COMMENT = b'Made-up counts, not data. Written by", "COMMENT = b'Counts. Written by",
      'the zip\'s comment does not say that the counts are made up'),
 
+    # ---- the download's own record, a bird's record, the views, and the words that follow the request
+    ('TheDownload.test_the_credit_is_read_from_the_downloads_own_record', 'sightings_download.py',
+     "return '%02d %s %d' % (day.day,", "return '%d %s %d' % (day.day,",
+     'the day of the citation loses its nought: "8 December 2026"'),
+    ('TheDownload.test_the_credit_is_read_from_the_downloads_own_record', 'sightings_download.py',
+     "return name, address.strip()", "return name, 'http://%s/legalcode' % plain",
+     'the licence\'s address is printed as the tool writes it, not as the record states it'),
+    ('TheDownload.test_a_key_the_credit_needs_is_missed_in_one_plain_sentence', 'sightings_download.py',
+     "if doc.get(key) in (None, ''):", 'if False:',
+     'a key that is missing is not asked for before it is read'),
+    ('TheDownload.test_a_key_the_credit_needs_is_missed_in_one_plain_sentence', 'sightings_download.py',
+     "    if not _DOI.match(doi):\n        raise Broken('The download\\'s own record", "    if False:\n        raise Broken('The download\\'s own record",
+     'whatever the record has as its DOI goes into the credit'),
+    ('TheDownload.test_a_licence_it_has_no_name_for_stops_it', 'sightings_download.py',
+     'if _plain(address) == plain:', 'if _plain(address).startswith(plain):',
+     'an address that only begins like a known licence\'s is taken for it'),
+    ('TheDownload.test_the_record_has_to_be_the_zips_own', 'sightings_download.py',
+     'if named is not None and named != key:', 'if False:',
+     'a record of another download is taken for the file\'s own'),
+    ('TheDownload.test_only_a_finished_download_is_read', 'sightings_download.py',
+     "if doc['status'] != FINISHED:", 'if False:',
+     'the status is not asked'),
+    ('TheDownload.test_the_request_is_held_to_what_the_maps_say', 'sightings_download.py',
+     'if without_ebird and ebird_counted:', 'if False:',
+     'a request that leaves eBird out goes under maps that say nothing of eBird'),
+    ('TheDownload.test_the_request_is_held_to_what_the_maps_say', 'sightings_download.py',
+     "if not re.search(r'year\"?\\s*>=\\s*%d\\b' % SINCE, sql, re.I):", 'if False:',
+     'the year the request counts from is not asked'),
+    ('TheDownload.test_the_three_options_do_without_the_record_and_never_beside_it', 'sightings.py',
+     '        if meta and options:\n', '        if False:\n',
+     'an option that names the download is taken beside its record, and silently loses'),
+    ('TheDownload.test_the_three_options_do_without_the_record_and_never_beside_it', 'sightings_download.py',
+     "    if known is None:\n        raise Broken('--licence takes", "    if False:\n        raise Broken('--licence takes",
+     'a licence that is none of the three is not refused'),
+    ('TheDownload.test_a_birds_record_keeps_what_its_map_rests_on', 'sightings.py',
+     "'doi': download['doi'], 'date': download['date'],", "'doi': None, 'date': download['date'],",
+     'a bird\'s record does not keep the DOI'),
+    ('TheDownload.test_a_birds_record_keeps_what_its_map_rests_on', 'sightings.py',
+     "'file_sha256': got['sha256'], 'keys': list(c['keys']),", "'file_sha256': got['sha256'], 'keys': [],",
+     'a bird\'s record does not keep the keys its lines were asked under'),
+    ('TheViews.test_the_command_counts_which_views_the_birds_get', 'sightings.py',
+     "has = (c['scientific'] in site, bool(plan and plan['map']))", "has = (c['scientific'] in site, bool(plan))",
+     'a bird whose lines give no map is counted as having the view'),
+    ('TheWords.test_the_line_says_what_the_map_is_and_is_not', 'sightings_words.py',
+     'download=None, ebird_included=True, has_years=True):', 'download=None, ebird_included=False, has_years=True):',
+     'a map says that eBird\'s records are not counted, under a request that counts them'),
+    ('TheWords.test_the_line_says_what_the_map_is_and_is_not', 'sightings_words.py',
+     "'credit': [('credit', sightings_credit(download)), ('label', NON_COMMERCIAL), ", "'credit': [('credit', sightings_credit(download)), ",
+     'the credit does not say that the use is not commercial'),
+    ('ThePicture.test_a_map_from_a_download_carries_its_credit_and_no_mark', 'sightings_words.py',
+     "licence = '%s (%s)' % (d['licence'], d['licence_address'])", "licence = d['licence']",
+     'the credit names the licence without its address'),
+
     ('TheFiles.test_no_file_names_a_place_on_a_machine_or_how_the_work_was_shared_out', 'sightings_words.py',
      'Standard library only. No request.\n"""', 'Standard library only. No request. See ' + '/ho' + 'me/someone/notes.\n"""',
      'a file names a folder of somebody\'s machine'),
@@ -252,10 +305,11 @@ _COPIED = ('.py', '.tsv', '.cjs', '.md')
 
 
 def copy_of_the_tool(to):
-    for folder in ('', 'sample'):
+    # (made-up-lists: the lands the made-up counts of the tests are made inside)
+    for folder in ('', 'sample', 'made-up-lists'):
         os.makedirs(os.path.join(to, folder), exist_ok=True)
         for name in sorted(os.listdir(os.path.join(HERE, folder))):
-            if name.endswith(_COPIED) and os.path.isfile(os.path.join(HERE, folder, name)):
+            if name.endswith(_COPIED + (('.json',) if folder == 'made-up-lists' else ())) and os.path.isfile(os.path.join(HERE, folder, name)):
                 shutil.copy(os.path.join(HERE, folder, name), os.path.join(to, folder, name))
     return to
 

@@ -31,7 +31,10 @@ RULE = ('A hexagon is drawn when one place in it has reports from at least %s di
         'a hexagon that is drawn. So a single report far from all others does not show.' % {2: 'two', 3: 'three'}.get(MIN_YEARS, MIN_YEARS))
 RULE_WITHOUT_YEARS = ('A hexagon is drawn when it holds at least %s records, or when it touches a hexagon that is drawn. '
                       'So a single report far from all others does not show.' % {2: 'two', 3: 'three'}.get(MIN_RECORDS_WITHOUT_YEARS, MIN_RECORDS_WITHOUT_YEARS))
+# Only under a map from a download whose request left eBird's dataset out (the command's --without-ebird).
 WITHOUT_EBIRD = 'eBird’s records are not counted.'
+# The counts come under the licence the download states, which can be one that allows no commercial use.
+NON_COMMERCIAL = 'This site uses the counts for no commercial purpose.'
 COUNTED_BY = 'Counted by half-degree square.'
 BASE_CREDIT = 'Coast: Natural Earth, public domain.'
 
@@ -167,18 +170,23 @@ def beyond_words(plan):
 
 
 def sightings_credit(download=None):
-    """The download's own credit. download: {'date', 'doi', 'licence'}; a place is marked where one is missing."""
+    """The download's own credit: the citation as GBIF asks for it, then the licence as the download states it, by
+    its name and its address. download: {'date', 'doi', 'licence', 'licence_address'}; a place is marked where one
+    is missing."""
     d = download or {}
-    return 'Sightings: GBIF.org (%s) GBIF Occurrence Download https://doi.org/%s, %s.' % (
-        d.get('date') or '<date of the download>', d.get('doi') or '<DOI>', d.get('licence') or '<the licence the download states>')
+    licence = d.get('licence') or '<the licence the download states>'
+    if d.get('licence') and d.get('licence_address'):
+        licence = '%s (%s)' % (d['licence'], d['licence_address'])
+    return 'Sightings: GBIF.org (%s) GBIF Occurrence Download https://doi.org/%s. Licence: %s.' % (
+        d.get('date') or '<date of the download>', d.get('doi') or '<DOI>', licence)
 
 
 def credit(download=None):
     """The credit under the map, whole."""
-    return '%s %s %s' % (sightings_credit(download), COUNTED_BY, BASE_CREDIT)
+    return '%s %s %s %s' % (sightings_credit(download), NON_COMMERCIAL, COUNTED_BY, BASE_CREDIT)
 
 
-def words(plan, land, squares, made_up=False, download=None, ebird_included=False, has_years=True):
+def words(plan, land, squares, made_up=False, download=None, ebird_included=True, has_years=True):
     """Everything a page says with the map. squares: the bird's squares, as the plan was made from."""
     heading = HEADING + (' (%s)' % MADE_UP.lower() if made_up else '')
     lie = where_words(plan, land, squares)
@@ -197,7 +205,7 @@ def words(plan, land, squares, made_up=False, download=None, ebird_included=Fals
                  ('beyond', beyond_words(plan)),
                  ('hexagon', 'A hexagon is about %s km wide in the middle of the map.' % number(hexagon_km(plan)))]
                 + ([] if ebird_included else [('label', WITHOUT_EBIRD)]),
-        'credit': [('credit', sightings_credit(download)), ('label', COUNTED_BY), ('label', BASE_CREDIT)],
+        'credit': [('credit', sightings_credit(download)), ('label', NON_COMMERCIAL), ('label', COUNTED_BY), ('label', BASE_CREDIT)],
     }
     parts = {name: [(kind, text) for kind, text in pieces if text] for name, pieces in parts.items()}
     said = {name: ' '.join(text for _, text in pieces) for name, pieces in parts.items()}

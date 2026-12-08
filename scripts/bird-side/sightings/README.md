@@ -73,7 +73,7 @@ name does not say so.
 ## What the rule does not stop
 
 One far square with reports from two different years is drawn, and the frame goes round every drawn hexagon.
-So a few far records can widen a bird's frame and its hexagons, until fewer than six are left and the bird has
+So a few far records can widen a bird's frame and its hexagons, until fewer than eight are left and the bird has
 no map. `REPORT.md` names every bird for which a small far group (hexagons that touch no other group and hold
 under 1% of the drawn records together) decides the frame, the width or the outcome; `birds.tsv` has the
 numbers. `sightings_rule.far_groups` is where it is worked out; nothing is left out by it.
