@@ -2,6 +2,8 @@
 // the data was once wrong in exactly this way. The JSON is generated from the spreadsheets
 // under scripts/transform/ and i18n/, so a failure here is fixed there and regenerated,
 // never by editing the JSON.
+// One check is of another kind and says so where it stands: the points of Horsfield's Bushlark
+// were read on no printed card.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
@@ -228,6 +230,34 @@ test('a translation that keeps the English bird counts keeps the English points'
     if (!seen.has(key)) bad.push(`${key} is listed as an exception but now matches English; remove it`)
   }
   assert.deepEqual(bad, [])
+})
+
+// Horsfield's Bushlark (card 297, Oceania expansion) is worth 3 points in this data, and the 3 was
+// not read on the printed card: no printed card and no file of the publisher's was read for it.
+// What it rests on:
+// - a visitor's report to this repository (issue 202, 8 December 2026), which says that the card's
+//   value is 3 and not the 2 the site showed;
+// - the Wingspan Wiki's page for the card (wingspan.miraheze.org/wiki/Horsfield%27s_Bushlark, read
+//   on 8 December 2026), which players write: "Points 3", with the wingspan, the egg limit and the
+//   nest this data has (22 cm, 2 eggs, ground). On eight other cards of the expansion that were
+//   looked at, that wiki's points and wingspan were this data's;
+// - this repository itself, which said 3 once before. The row came with 2 points in October 2020.
+//   Commit f5c20d0c (12 January 2025) made it 3, and its message says of the card: "in the game it
+//   scores 3 when played instead of 2". Commit f2399b48 (14 October 2025) brought the fan-designed
+//   promo packs and a spreadsheet that was changed in many places, and with it the 2 came back.
+//   The commit's message has no word on it, and of the 441 birds the data had before and after
+//   that commit this is the one whose points changed. The data said 2 from then until December
+//   2026.
+// So a spreadsheet that is brought in whole can bring the 2 once more, and this test is what says
+// so then. Whoever reads another number on the printed card changes the cell (the sheet Birds of
+// scripts/transform/wingspan-card-list.xlsx), makes the data again, and writes here where the
+// number was read.
+test('Horsfield\'s Bushlark is worth 3 points, as a visitor and the Wingspan Wiki say (no printed card was read)', () => {
+  const card = birds.find(bird => bird.id === 297)
+  assert.equal(card?.['Common name'], 'Horsfield\'s Bushlark')
+  assert.notEqual(card['Victory points'], 2,
+    'Horsfield\'s Bushlark is back at 2 points, the number this data had until December 2026')
+  assert.equal(card['Victory points'], 3)
 })
 
 test('no English card text has a raw line break (the app needs <br>)', () => {
