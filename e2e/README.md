@@ -1503,6 +1503,61 @@ in English ones;
 capitals included.
 The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
 
+[language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button at the end of the search row and the panel it opens.
+The site's own list has twelve languages and the picker is made for sixty and more, so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)).
+The build has no door for a list,
+so that file answers the request for the site's script itself,
+with the script as it was built but for the one list in it,
+and a test fails where the list was not put in exactly once.
+The tests hold the button's place and its name;
+the panel hung from the button,
+with two columns that read across and then down,
+scrolling by itself;
+on a phone the sheet from the bottom,
+with one column and rows a finger can press;
+"Your languages" for a browser that asks for two of the site's languages;
+the search field,
+by a language's own name,
+its English name and its code;
+the tag "partly translated" on a language that is only listed and on no other;
+the arrow keys and Escape;
+that a row is a button and no element of the page holds an address with a language in it;
+the panel inside the window with a language in use that reads right to left;
+the way to the dialog about helping with a language,
+at the panel's foot;
+the open panel inside the window,
+8px from its edges and taking its own presses,
+at eighteen sizes of the window,
+a test a size;
+the panel above its button where less than 320px are free under it;
+and,
+with the cookie question unanswered,
+the button and every part of the open picker taking a press at their middle at 1280x800,
+1000x800 and 390x844.
+
+[first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
+No language of the site but English has shipped,
+so these tests bring lists of their own as well:
+one where German has shipped with a printed edition behind it,
+and one where Arabic has shipped without.
+The test's browser says which languages it asks for (`navigator.languages`, set before the page's scripts run).
+A German browser is shown German with one line that says so, in German where the language has the words.
+"English" and "Keep German" are tried with the cookie question unanswered and after an answer:
+before the answer nothing is kept,
+the address carries the pick and a reload shows the same language;
+after it the pick is kept at once and the address stays plain;
+a visitor who never answers and comes back by the plain address gets the browser's language and the line again.
+A pick in the picker is a choice too.
+A link with a search text and no language is read in English, a link with filters alone is shown in the browser's language with the line, and a link that names a language is shown in it with no line.
+A browser whose language has shipped without an edition gets the English site and one line that offers the language, in that language where the list has the sentence and in English where not.
+No line is shown to a browser set to English, to one whose language is only listed, and, on the build as it is, to a German browser.
+With the cookie question unanswered each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
+The list stays where it is when the line goes.
+Two tests walk a first visit with the stand-in for the tag:
+nothing reaches an analytics host before an answer and after Decline,
+and after Accept no request holds a language,
+the tag hears of no change of the address and the title is the one title.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
 opens the copied address in a second browser profile and compares the figures and the cards in order;
@@ -1917,6 +1972,50 @@ The last tests are about the build as it is: a language asks for a rulings file 
 One reads the build's files alone: the rulings files it has are those of the languages whose language file says so, which today are none.
 The others are a test a language, read from the build's language files when the tests are listed, so that a language more is a test more and no test gets longer.
 Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for, which today are none.
+
+The same file holds what a translated ruling has beside and under it, a place a test.
+"English original" is under each ruling that is shown in translation and under no other:
+a button,
+closed at first;
+a press opens the English text beneath the translation,
+said to be English,
+under the sentence that the English text is the official one;
+the next ruling's stays closed;
+nothing is asked of the server for it.
+The note beside such a ruling says who translated it (a machine, and for one ruling of the made-up language players, by their name),
+and its button hands the form the language,
+the ruling,
+the first words of its English text and the translation;
+the note of a ruling that is shown in English says nothing of a translation.
+The form is on GitHub and no test goes there: the page's `window.open` is the test's own and writes down what it was asked to open ([correction-form.ts](correction-form.ts)).
+On a first visit, with the cookie question unanswered, the button and the note's button to the form take a press at their middle at the two usual sizes and at 1000px wide.
+On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
+Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
+
+[translation-note.spec.ts](translation-note.spec.ts) is about the note on a card's texts that are not a printed edition's.
+No language file of the site says of a text who wrote it,
+so the tests answer the request for the German file with one that does ([translated-cards.ts](translated-cards.ts)):
+a card of each kind,
+with texts by a machine,
+by players and from Wikidata beside printed ones.
+A test a kind of card holds the one mark,
+the row for each such text,
+the sentences under the rows,
+the tint on the named texts while the box is open,
+the box whole,
+inside the window and over none of the card's texts,
+and what each row's button hands to the form.
+A card that is printed throughout has no mark, a tile of the list has none, and on the build as it is German has neither a mark nor the footer's sentence.
+"Show the English text" shows the named texts in English, in place and marked, and back, with the box open and the focus on the button, on a bird's page and in a bonus card's dialog.
+In both places the keyboard opens the note and reaches its buttons,
+Escape closes the note and not the card,
+the mouse shows the note and may cross to it,
+and a finger's press opens it on a mark that takes 44px.
+On a first visit the mark and every button of its box take a press at their middle at the two usual sizes and at 1000px wide,
+with the cookie question still unanswered at the end and no cookie written.
+The footer's sentence is there in a language with a machine's text and not in English, and its button opens the form with the language alone.
+One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
+Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.
 
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
