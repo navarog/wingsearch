@@ -898,8 +898,13 @@ class Frame(unittest.TestCase):
         self.assertEqual(ps.lettering(leaf), {"apart": 1, "in_a_row": 0, "in_a_corner": 0})
 
 
+# The Python a test starts the tool with: -B, so that a child writes no bytecode beside the tool. A __pycache__ in
+# this folder is a file of another kind to test/plate-style.test.mjs, which fails on it.
+PYTHON = [sys.executable, "-B"]
+
+
 def run(*arguments):
-    return subprocess.run([sys.executable, str(HERE / "plate_style.py"), *map(str, arguments)], capture_output=True, text=True)
+    return subprocess.run([*PYTHON, str(HERE / "plate_style.py"), *map(str, arguments)], capture_output=True, text=True)
 
 
 class Check(unittest.TestCase):
@@ -1469,7 +1474,7 @@ class CloserLook(unittest.TestCase):
         before = ps.cutter.cut(plate.scan, {})
         (plate.folder / "before.webp").write_bytes(before)
         out = plate.folder / "views"
-        done = subprocess.run([sys.executable, str(HERE / "plate_view.py"), "verify", "--record", str(plate.folder / "7.json"), "--scan", str(plate.scan),
+        done = subprocess.run([*PYTHON, str(HERE / "plate_view.py"), "verify", "--record", str(plate.folder / "7.json"), "--scan", str(plate.scan),
                                "--before", str(plate.folder / "before.webp"), "--after", str(plate.folder / "after.webp"), "--out", str(out)],
                               capture_output=True, text=True)
         self.assertEqual(done.returncode, 0, done.stderr)
@@ -1483,7 +1488,7 @@ class CloserLook(unittest.TestCase):
         self.assertNotIn("not what the record makes", done.stdout)
         # another picture given as the one after: said
         (plate.folder / "after.webp").write_bytes(before)
-        other = subprocess.run([sys.executable, str(HERE / "plate_view.py"), "verify", "--record", str(plate.folder / "7.json"), "--scan", str(plate.scan),
+        other = subprocess.run([*PYTHON, str(HERE / "plate_view.py"), "verify", "--record", str(plate.folder / "7.json"), "--scan", str(plate.scan),
                                 "--before", str(plate.folder / "before.webp"), "--after", str(plate.folder / "after.webp"), "--out", str(out)],
                                capture_output=True, text=True)
         self.assertIn("is not what the record makes", other.stdout)

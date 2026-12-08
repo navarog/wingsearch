@@ -70,6 +70,7 @@ Run from the repository's root, with numpy, pillow and scipy in the versions of
 
 ```sh
 S=scripts/plates/style
+export PYTHONDONTWRITEBYTECODE=1   # Python then leaves no __pycache__ beside the tool, on which test/plate-style.test.mjs fails
 
 # 0. begin the record: the pack's pins and cut settings, nothing decided
 python $S/plate_style.py new --id <id> --scan <scan> --out <work>
