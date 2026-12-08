@@ -1,0 +1,291 @@
+import { signal } from '@angular/core'
+
+/** How long a box stays once the mouse has left its note, so that the mouse can cross to the box. */
+export const LEAVE_DELAY = 300
+/** The room kept between a box and the edge of the window, and between a box and its mark. */
+export const EDGE = 8
+export const GAP = 4
+/** The least room under its mark for which a box that only opens downward is shown under the mouse. */
+export const LEAST = 120
+/** The room kept above a mark when the page is moved up for its box: a page's bar stays over the page. */
+const HEAD = 72
+
+/** The parts of a note: a mark, which is a button, and the box the mark shows. */
+export interface NoteParts {
+  /** The note's own element: a press or a focus inside it is the note's. */
+  host: HTMLElement
+  /** The button. */
+  mark: () => HTMLElement
+  /** The box: an element with `popover="manual"`, written after the button. */
+  box: () => HTMLElement
+  /**
+   * Where the box may stand. `either`: under the mark, or over it where the window has no room below
+   * and has it above. `below`: under the mark only, for a note that stands under the texts it is
+   * about, which a box over the mark would cover.
+   */
+  side?: 'either' | 'below'
+  /** Told when the box has opened and when it has closed. */
+  changed?: (open: boolean) => void
+}
+
+/**
+ * How a note's box opens and closes: the one way of the site, for the note beside a ruling and for
+ * the note on a card's texts.
+ *
+ * The box shows on the mouse over the note, on the keyboard's focus and on a press. Only a mouse
+ * hovers: a finger's press reports a pointer too, and the click that follows opens the box. A press
+ * pins the box until the next press or a press anywhere else; the mouse and the focus only show it,
+ * and the mouse has `LEAVE_DELAY` to cross to the box.
+ *
+ * The box is a `popover`, so the browser draws it over everything else, in the window's own
+ * coordinates: a note stands in columns and in pages that scroll and cut off what reaches out of
+ * them, and a box laid out among them would be cut. In the document it stays where it is written,
+ * after the button, which is what keeps Tab going from the button into the box inside a dialog that
+ * holds the focus.
+ *
+ * Escape closes the box and stops there: the dialog or the page behind would close on the same
+ * key. It is heard on the document for as long as the box is open, and not on the note alone,
+ * because the box can be open while the focus is somewhere else: under the mouse, or after a
+ * press in a browser that does not give a pressed button the focus. With the box closed the key
+ * is not touched.
+ *
+ * A page is used again for the next card, and the note at one place then stands on another text.
+ * Its box closes (`another()`), and the focus that the page hands back to its mark opens nothing:
+ * only what the visitor does opens a note.
+ *
+ * A plain class and no directive: the component that owns the note hands it its elements and its
+ * events, so each note's template stays its own.
+ */
+export class NoteBox {
+  readonly open = signal(false)
+
+  /** A press keeps the box until the next press; the mouse and the focus only show it. */
+  private pinned = false
+  private leaving: ReturnType<typeof setTimeout> | null = null
+  /** While Escape hands the focus back to the mark. */
+  private returning = false
+  private frame = 0
+  private readonly follow = () => this.placeSoon()
+  private readonly pressElsewhere = (event: Event) => {
+    if (!this.parts.host.contains(event.target as Node)) this.hide()
+  }
+  /**
+   * Escape, heard on the document while the box is open and before the page hears it: the dialog
+   * behind listens for the same key on the document's body. The key is stopped and not cancelled.
+   * zone.js keeps one listener of the browser's for all the capturing key listeners of the
+   * document, the first of them is the CDK's own (it watches which device the visitor uses) and
+   * is passive, and a passive listener cannot cancel: the browser writes an error to the console
+   * instead. Escape has nothing to cancel here.
+   */
+  private readonly escape = (event: KeyboardEvent) => {
+    if (event.key !== 'Escape') return
+    event.stopPropagation()
+    const inBox = this.parts.box().contains(document.activeElement)
+    this.hide()
+    if (!inBox) return
+    // The focus was on a control of the box, which is gone with the box: it goes back to the mark,
+    // and that is not the keyboard arriving at the mark, which would open the box again.
+    this.returning = true
+    this.parts.mark().focus({ preventScroll: true })
+    this.returning = false
+  }
+  /**
+   * After another text took the place of the note's own, until the visitor presses a key or a
+   * pointer: a focus that arrives meanwhile is the page giving it back, not the keyboard.
+   */
+  private replaced = false
+  private readonly acted = () => this.settle()
+  /** What scrolls with the mark, while it has more room at its end than it had, for a box that opens downward. */
+  private lent: HTMLElement | null = null
+
+  constructor(private parts: NoteParts) {}
+
+  /** A click on the mark. */
+  press() {
+    if (this.open() && this.pinned) {
+      this.hide()
+    } else {
+      this.show(true)
+      this.pinned = true
+    }
+  }
+
+  /** `pointerenter` on the note. */
+  enter(event: PointerEvent) {
+    // A finger's press reports a pointer too, and is followed by its click: only the mouse hovers.
+    if (event.pointerType !== 'mouse') return
+    this.stay()
+    this.show(false)
+  }
+
+  /** `pointerleave` on the note. */
+  leave(event: PointerEvent) {
+    if (event.pointerType !== 'mouse' || this.pinned || this.holdsFocus()) return
+    this.stay()
+    this.leaving = setTimeout(() => this.hide(), LEAVE_DELAY)
+  }
+
+  /** `focusin` on the note. */
+  focusIn() {
+    if (this.returning || this.replaced) return
+    this.stay()
+    // A pointer's press gives the mark the focus too, before its click: the page is moved for the
+    // keyboard's focus only, or the mark would be gone from under the pointer before it is let go.
+    this.show(this.parts.mark().matches(':focus-visible'))
+  }
+
+  /** `focusout` on the note. */
+  focusOut(event: FocusEvent) {
+    if (!this.parts.host.contains(event.relatedTarget as Node | null)) this.hide()
+  }
+
+  /** Another text stands where the note's own stood: the box closes, and the page's own focus opens nothing. */
+  another() {
+    this.hide()
+    if (this.replaced) return
+    this.replaced = true
+    document.addEventListener('keydown', this.acted, true)
+    document.addEventListener('pointerdown', this.acted, true)
+  }
+
+  /** The note is taken away. */
+  destroy() {
+    this.hide()
+    this.settle()
+  }
+
+  /** What the box holds has changed, and it may be taller or lower than it was: it is put in its place again. */
+  again() {
+    if (this.open()) this.place(false)
+  }
+
+  hide() {
+    this.stay()
+    this.pinned = false
+    if (!this.open()) return
+    this.open.set(false)
+    const box = this.parts.box()
+    box.classList.remove('shown')
+    if (typeof box.hidePopover === 'function' && box.matches(':popover-open')) box.hidePopover()
+    cancelAnimationFrame(this.frame)
+    window.removeEventListener('scroll', this.follow, { capture: true })
+    window.removeEventListener('resize', this.follow)
+    document.removeEventListener('pointerdown', this.pressElsewhere, true)
+    document.removeEventListener('keydown', this.escape, true)
+    // The room the page was lent for the box goes back, and the page with it to where it ends.
+    this.lent?.remove()
+    this.lent = null
+    this.parts.changed?.(false)
+  }
+
+  private settle() {
+    if (!this.replaced) return
+    this.replaced = false
+    document.removeEventListener('keydown', this.acted, true)
+    document.removeEventListener('pointerdown', this.acted, true)
+  }
+
+  private holdsFocus(): boolean {
+    return this.parts.host.contains(document.activeElement)
+  }
+
+  private stay() {
+    if (this.leaving !== null) clearTimeout(this.leaving)
+    this.leaving = null
+  }
+
+  /** `asked`: by a press or by the keyboard, for which the page may be moved; the mouse over the note moves nothing. */
+  private show(asked: boolean) {
+    if (this.open()) {
+      // Shown under the mouse, and now asked for: a box that opens downward gets the room it lacked.
+      if (asked && this.parts.side === 'below') this.place(true)
+      return
+    }
+    const box = this.parts.box()
+    // A browser from before 2024 has no popover: there the box is shown by its class alone, laid
+    // out in the window's coordinates like the popover (not tried in such a browser).
+    if (typeof box.showPopover === 'function') box.showPopover()
+    box.classList.add('shown')
+    if (!this.place(asked)) {
+      // Under the mouse, with no room under the mark: nothing is shown, and a press shows it.
+      box.classList.remove('shown')
+      if (typeof box.hidePopover === 'function' && box.matches(':popover-open')) box.hidePopover()
+      return
+    }
+    this.open.set(true)
+    window.addEventListener('scroll', this.follow, { capture: true, passive: true })
+    window.addEventListener('resize', this.follow, { passive: true })
+    document.addEventListener('pointerdown', this.pressElsewhere, true)
+    document.addEventListener('keydown', this.escape, true)
+    this.parts.changed?.(true)
+  }
+
+  private placeSoon() {
+    cancelAnimationFrame(this.frame)
+    this.frame = requestAnimationFrame(() => { this.place(false) })
+  }
+
+  /**
+   * Under the mark, or over it where the window has no room below (`either`), and never out of the
+   * window. A box that opens downward only is cut to the room the window has under its mark, and
+   * scrolls inside. Where it was asked for by a press or by the keyboard, what the mark scrolls with
+   * is first moved up by what the box lacks, as far as the mark stays in sight; under the mouse
+   * nothing is moved, and a box that would have no room to speak of is not shown (the answer says so).
+   */
+  private place(asked: boolean): boolean {
+    const box = this.parts.box()
+    const mark = this.parts.mark()
+    const icon = (mark.querySelector('mat-icon') ?? mark).getBoundingClientRect()
+    const wide = document.documentElement.clientWidth
+    const tall = window.innerHeight
+    const width = box.offsetWidth
+    let left = Math.max(EDGE, Math.min(icon.left + icon.width / 2 - width / 2, wide - width - EDGE))
+    let top = icon.bottom + GAP
+    if (this.parts.side === 'below') {
+      box.style.maxHeight = ''
+      const height = box.offsetHeight
+      const lacks = top + height - (tall - EDGE)
+      if (asked && lacks > 0) top -= this.makeRoom(mark, Math.min(lacks, icon.top - HEAD))
+      const room = Math.round(tall - EDGE - top)
+      if (!asked && !this.open() && room < Math.min(height, LEAST)) return false
+      box.style.maxHeight = `${Math.max(room, 0)}px`
+      // Its far edge at the mark's, as the line it hangs from ends there.
+      left = Math.max(EDGE, Math.min(icon.right - width, wide - width - EDGE))
+    } else {
+      const height = box.offsetHeight
+      const above = icon.top - GAP - height
+      if (top + height > tall - EDGE && above >= EDGE) top = above
+    }
+    box.style.left = `${Math.round(left)}px`
+    box.style.top = `${Math.round(top)}px`
+    return true
+  }
+
+  /**
+   * Moves what the mark scrolls with up by `by` pixels, and says by how many it moved. Where the
+   * page ends before that, it is lent the room it lacks at its end for as long as the box is open:
+   * an empty element after what it holds. Not padding, which makes a box taller and no longer where
+   * the box takes its height from its own content.
+   */
+  private makeRoom(mark: HTMLElement, by: number): number {
+    if (by <= 0) return 0
+    for (let scroller = mark.parentElement; scroller; scroller = scroller.parentElement) {
+      if (!/auto|scroll/.test(getComputedStyle(scroller).overflowY)) continue
+      const before = scroller.scrollTop
+      scroller.scrollTop = before + by
+      const short = by - (scroller.scrollTop - before)
+      if (short >= 1) {
+        if (!this.lent) {
+          this.lent = document.createElement('div')
+          this.lent.setAttribute('aria-hidden', 'true')
+          this.lent.style.cssText = 'flex: none; height: 0; pointer-events: none'
+          scroller.appendChild(this.lent)
+        }
+        this.lent.style.height = `${Math.ceil(this.lent.offsetHeight + short)}px`
+        scroller.scrollTop = before + by
+      }
+      return scroller.scrollTop - before
+    }
+    return 0
+  }
+}
