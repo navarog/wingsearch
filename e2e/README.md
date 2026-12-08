@@ -376,7 +376,9 @@ and a press at its middle must leave the card for the list with the question sti
 A click beside the sheet leaves the card, and a selection dragged across the sheet's edge does not, whether it began on the text or beside the sheet.
 The headings must come in order,
 a ruling's link must draw the next card anew,
-and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
+and the page of a bird that has a historical plate must hold the plate on its first screen at both sizes,
+in a third column beside what the card says,
+where the page of a bird without one has two columns ([display-and-plate.spec.ts](display-and-plate.spec.ts) holds that plate for a visitor who has not chosen the plates).
 
 [way-back.spec.ts](way-back.spec.ts) holds where a card leads when the visitor leaves it: back to where they came from.
 There is one test for each place a card is opened from,
@@ -653,8 +655,13 @@ the longest name,
 the longest word,
 the most rulings,
 the longest power and the longest appendix entry.
+The page of a card the site has a historical plate for has one part more on every one of these walks,
+whatever the visitor chose,
+and the page of a card without one must have no plate;
+the card on the page must be painted with a plate only for a visitor who chose the plates.
 Last,
-the same walk for a visitor who has chosen the historical plates:
+the same walk for a visitor who has chosen the historical plates,
+whose card on the page is painted with the plate as well:
 the page of every card that has a plate,
 in English at both sizes,
 and the plates with the longest credits at 320,
@@ -665,8 +672,9 @@ and the plates with the longest credits at 320,
 1200,
 1423,
 1424 and 1920px.
-Such a page has one part more,
-and beyond the checks above the plate's frame must have the shape of its bird:
+On a page with a plate,
+on every walk,
+the plate's frame must have the shape of its bird:
 between twice as wide as tall and the picture's own shape,
 with the bird (the box of the picture's drawn pixels, from the build's `assets/data/plate-boxes.json`) in its middle,
 a margin of a twentieth of the frame's width on the two sides where the bird is nearest,
@@ -967,7 +975,8 @@ of the Fan Art Pack's (while the site has that filter; hidden, the switch and it
 and of an expansion's name.
 
 What it does not judge.
-The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+The tests hold only the views they open: not the rules question page, and not what the historical plates add for a visitor who chose them (their note, the list of credits).
+The bird's page they open is the Osprey's, which has a plate: the lines of the credit under it are read with the page, each on the sheet's paper.
 The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden): the cookie question.
 On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
 The footer's text is not looked at.
@@ -983,10 +992,12 @@ which are the last option of the "Bird display" select;
 the filter panel shows that select only while the search text is `images`,
 and has no other control for the plates.
 With nothing chosen,
-four pages of the grid and the page of a bird that has a plate,
-scrolled to its end,
-request no plate picture and no credits file and show no plate,
-and the same holds with Robbie's pack chosen.
+four pages of the grid paint no card with a plate and request no plate picture and no credits file;
+the page of a bird that has a plate then shows the plate with its credit beside a card that is the silhouette,
+and of the pack asks for the credits once and for that one picture,
+and the page of a bird without a plate has none.
+With Robbie's pack chosen the list asks for nothing of the pack either,
+and the page of a bird that has a plate and one of Robbie's drawings shows the plate beside a card that is painted with the drawing.
 Chosen in the list,
 in English and in German,
 the Common Grackle shows its plate (loaded from the site itself) with the printed beak direction beside it,
@@ -1064,7 +1075,7 @@ with the library the book's record names,
 the Archive as the link to the leaf,
 and the ground with what it has beside it;
 the bird's row in the list must say the same.
-The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+The Acorn Woodpecker's credit also follows a late language file.
 The American Coot's plate is one whose painted scene was left out:
 its credit must say "Edited for Wingsearch: painted scene removed." right under the artist,
 the work and the year,
@@ -1203,7 +1214,7 @@ at 1280,
 a press at the middle of the licence's link lands on it,
 under the plate and in the list,
 the question is still there and no cookie was written.
-With the silhouettes chosen, the Avocet's page has no plate and asks for no plate picture and no credits file.
+With the silhouettes chosen, the Avocet's page shows the plate with the licence's line under it, and its card stays the silhouette.
 
 [plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
 With the plates chosen,
@@ -1224,13 +1235,89 @@ in the same paragraph,
 that a painted scene was left out by the cut where a credit says "painted scene removed".
 The spec types no list of all edited plates, so a plate that is edited later changes nothing in it.
 In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
-With the silhouettes chosen, the page of an edited plate has no plate, says nothing of an edit and asks for nothing of the pack.
+With the silhouettes chosen,
+the page of an edited plate shows the edited picture in the plate's place with the line that says what was done,
+its card stays the silhouette,
+and of the pack's pictures only that page's own is asked for.
 That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
 that nothing moves when the credit arrives late,
 and that the room held for a credit is enough for the longest one,
 which is an edited plate's,
 is in [plates.spec.ts](plates.spec.ts),
 on the Acorn Woodpecker's plate.
+
+[display-and-plate.spec.ts](display-and-plate.spec.ts) is about the plate of a bird's page and the "Bird display" list, for the visitors who have not chosen the plates.
+The page of a card the site has a plate for shows the plate to every visitor, and the list says how the cards are painted and nothing else.
+A visitor who has not answered the cookie question,
+one who chose nothing,
+one who chose Robbie's birds and one whose stored choice is a pack the site no longer has each open the American Robin's page by its address:
+the plate must be there with its credit,
+line for line as the build's file of credits gives it,
+with the link to the scan's page opening a tab of its own and the button "Plate credits";
+the card on the page must be painted as the visitor chose (the silhouette, or Robbie's drawing) without the printed beak a card has under a plate,
+and the plate must stand beside the card at 1280px and under it on a phone;
+of the pack the page must ask for the credits,
+the boxes and that one picture,
+and the list behind it must paint no card with a plate and ask for nothing more.
+Nothing may be kept for a visitor who has not answered, and nobody's choice may have changed.
+The page of Abbott's Booby and of a hummingbird card without a plate must have no plate, two columns at 1280px, and no request to the pack.
+With the file of credits answered with a 404 the Greater Roadrunner's page must be the page of a bird without a plate,
+with no picture of the pack asked for,
+and the next page must ask for the file again and show its plate.
+Nothing may move when the credit arrives late.
+At 390,
+900,
+1200,
+1280,
+1424 and 1920px wide,
+once with the cookie question answered and once on a first visit,
+six pages are loaded with the file of credits and the file of boxes held back (the pages `plates.spec.ts` opens for a visitor who chose the plates:
+a short text beside the card,
+a long credit,
+a page that goes on with the part about the bird,
+a library named by a citation,
+a hummingbird,
+and the page whose plate column is the tallest by the most);
+the two files are let go one after the other,
+in either order,
+and after each every part of the sheet must begin where it began,
+with no layout shift inside the page.
+For every sixth bird that has the part about the bird and a plate,
+read from the build,
+one test loads the page with the credits held back,
+at a width that is another from bird to bird (the widths where the layout changes, 761 to 1440px on the desktop and 320 to 760px on the phone):
+every part of the sheet must begin where it began once the credit is there,
+the credit must fit the room held for it,
+and the plate,
+its credit and the part must stand clear of each other.
+On a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+the Greater Roadrunner's page is opened from the list:
+a press at the middle of the plate,
+of every line of its credit,
+of the link and of the button must land on it;
+a press on the plate must change nothing;
+the link is then pressed and must open the scan's page in a tab of its own that cannot reach the page it came from,
+and the button is pressed and must open the list of credits with that bird's row;
+the question must still be there at the end and no cookie may have been written.
+The link leaves the site,
+so that test opens a browser profile of its own in which every address of another host is answered by the test,
+as the licence's link is followed in `plates-licence.spec.ts`:
+nothing reaches the scan's host.
+In each of the site's other languages (the test counts eleven in `i18n/languages.json`),
+at both sizes,
+the Greater Roadrunner's page (the longest credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
+the credit's lines must read as the language file has them,
+a line the language has no words for must say that it is English and no other line may,
+nothing may be wider than the plate's column,
+no line may be cut or lie on another,
+the credit must fit the room held for it,
+no part of the sheet may lie on another,
+and every line,
+the link and the button must take a press at the middle.
+That is a test a language, with two pages loaded.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
@@ -1262,11 +1349,13 @@ and nothing in the page may move when the first arrives,
 when the second does and when the picture is drawn,
 with the boxes last on two pages and the credits last on two.
 What a card on the page does inside itself is left out there: a card fits its own text when its symbols arrive, and `fit-text.spec.ts` and `card-page.spec.ts` hold that.
-The file of boxes is asked for once,
+The file of boxes is asked for once a visit,
 with the credits,
-by the first page that shows a plate,
-and by no page of a visitor who has chosen nothing or another pack,
-nor by the list;
+by the first page that has a plate,
+whatever the visitor chose,
+and not by the list,
+with the plates chosen either,
+or by the page of a card without a plate;
 a page whose boxes cannot be had has no plate and is whole without it.
 And with the cookie question unanswered,
 on the page of the widest plate,
@@ -1627,7 +1716,11 @@ The list's link leads to the plain `/birdle` from a filtered list, the solved pa
 The first day whose bird has a historical plate is played twice.
 By a visitor who chose no "Bird display":
 the reveal and the guesses are silhouettes,
-and from the first load to the bird's own page nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for.
+and from the first load through the reveal nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for;
+the bird's own page,
+opened from the reveal's card,
+then shows the plate with its credit beside a card that is the silhouette,
+and asks for that one picture and the credits.
 By a visitor who chose the historical plates:
 the reveal's card is painted with the plate's file,
 loaded,
