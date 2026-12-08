@@ -108,6 +108,15 @@ export function serve(dir, port, base = '/wingsearch/') {
     }
   })
 
+  // The server never closes a connection that is kept open and has nothing to do: whoever asked closes it.
+  // Node's server closes such a connection after five seconds by default (`keepAliveTimeout`). A test that
+  // answers a page from this server asks through Playwright's `route.fetch`, which keeps its connections for
+  // as long as its browser context lives and writes the next request on one of them, however long it has had
+  // nothing to do. A request written in the few milliseconds in which the server was closing that connection
+  // was lost: `route.fetch: socket hang up (ECONNRESET)`, about once in sixty visits that asked at that moment
+  // (see "When the tests' own server does not answer" in README.md). With 0 there is no such moment.
+  server.keepAliveTimeout = 0
+
   return new Promise((ok, fail) => {
     server.once('error', fail)
     server.listen(port, '127.0.0.1', () => ok(server))
