@@ -440,8 +440,14 @@ def main(argv):
             print('  out: ' + rel)
         if build:
             print('The build:')
+            # What was here and changes stands first: a batch brings some hundreds of new files, whose names stand
+            # before most of the changed ones, and the list ends after 200 lines.
+            build.sort(key=lambda line: line.startswith('new: '))
             for line in build[:200]:
                 print('  ' + line)
+            if len(build) > 200:
+                print('  and %d more that are not listed here: %d new, %d changed' % (
+                    len(build) - 200, sum(1 for line in build[200:] if line.startswith('new: ')), sum(1 for line in build[200:] if line.startswith('changed: '))))
         if said:
             print('The birds, and what a reader has to look at:')
             for line in said:
