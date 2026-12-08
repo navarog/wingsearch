@@ -75,8 +75,8 @@ its fields,
 every header and its body.
 The live site and the counter are never asked.
 The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
-so that a test can have the views address set,
-which the build ships empty;
+so that a test can have each address set or empty,
+whatever the build's own lines hold;
 the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
@@ -1736,7 +1736,7 @@ and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
-The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, which the build ships empty.
+The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, whatever the build's own line holds.
 For a visitor who has not answered and for one who declined,
 a game that is won is one `wingsearch-birdle-start-<number>` at the first guess and one `wingsearch-birdle-finish-<number>` at the end,
 with the number the page shows:

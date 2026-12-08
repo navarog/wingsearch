@@ -1796,7 +1796,7 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 234px tall there,
+Without a views address the question is 234px tall there,
 in every language of the site (see "Cookies, consent, and preferences" for its size),
 so the cards of a first visit start 650px down the page at 1280×800 and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
@@ -1804,7 +1804,8 @@ With a views address the question has a sentence more and is 254px tall, 274px i
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
 34px further up,
-in every language.
+in every language,
+or with a views address 54px and in German and Japanese 74px.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
@@ -3064,7 +3065,7 @@ or the card before this one.
 - **The count without cookies is told what it is told at Back.**
   A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
-  The build ships without a views address and sends none of it.
+  A build without a views address sends none of it.
 
 ### A bird's page
 
@@ -4012,7 +4013,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 34px taller than the room has for it,
+  The question is 34px taller than the room has for it (with a views address 54px, and 74px in German and Japanese),
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -4229,9 +4230,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   Nothing on the page carries `appAnalyticsEvent`; a card opened over the puzzle, from a row or from the reveal, sends nothing.
 - **The count without cookies is told that a game began and that it ended**,
   with the puzzle's number,
-  once a views address is set;
-  the build ships without one,
-  and then a game sends nothing (see "The count without cookies").
+  while a views address is set;
+  a build without one sends nothing for a game (see "The count without cookies").
   The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, and only while games are counted.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
@@ -4586,15 +4586,15 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is two lines in every language of the site and the sentence under it at most four,
-  so from 850px the question is one height in all of them:
+  At 460px the line without a views address is two lines in every language of the site and the sentence under it at most four,
+  so from 850px the question is then one height in all of them:
   234px,
   where it was 200px in English and up to 240px in translation.
   On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 234 to 290px tall by the language,
   where it was 200 to 240px;
   on a screen 320px wide it is 290 to 350px,
   where it was 220 to 280px.
-  With a views address it has one sentence more: 254px from 850px (274px in German and Japanese) and 274 to 310px on a screen of 390px.
+  With a views address it has one sentence more: 254px from 850px (274px in German and Japanese), 274 to 310px on a screen of 390px and 330 to 390px on one 320px wide.
   **The two choices are `#005a00` and not `darkgreen`.**
   The picture the question stands on has a darker patch at its lower left,
   where the choices are,
@@ -4606,8 +4606,9 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 234px tall there in every language,
-  and the list goes up by those 34px;
+  the question is 234px tall there in every language without a views address,
+  and the list goes up by those 34px,
+  or with one by 54px and in German and Japanese by 74px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -4636,8 +4637,8 @@ That request is the whole count: no script of the counter's is loaded, and Googl
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
   `<meta name="count-visits">` holds this site's own counter, which counts visits: with its "Sessions" on, one browser name behind one internet address is one visit in eight hours.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind, and Birdle's games.
-  **It ships empty, so nothing is sent for a page view or for a game.**
-  Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  **It holds `https://navarog.goatcounter.com/count`, so a request is sent for a page view and for a game.**
+  Emptying it switches those off and nothing else.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
   The pages' words follow the lines,
