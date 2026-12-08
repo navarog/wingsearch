@@ -22,6 +22,8 @@ import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
 import { FanArtComponent } from '../../fan-art/fan-art.component'
 import { partFaults } from '../../fan-art/part-rule'
 import { fanArtBeakDiffers } from '../../store/fan-art'
+import { CorrectionComponent } from '../../correction/correction.component'
+import { TranslationNoteComponent } from '../../translation-note/translation-note.component'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
 
@@ -484,6 +486,152 @@ describe('BirdCardDetailComponent', () => {
 
         expect(el.querySelector('summary').textContent.trim()).withContext(phone ? 'a phone' : 'a wide screen').toBe('Die Karte in Worten')
       }
+    })
+  })
+
+  // The note on a card's texts that are not a printed edition's (translation-note.component.spec.ts
+  // has what it says). Here: which cards have it, where it stands, and what "Show the English text"
+  // does to the page. The cards are the site's own with a made-up German laid over them, as
+  // `setLanguage` leaves a card.
+  describe('the note on texts that are not a printed edition\'s', () => {
+    const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
+      .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+    const inGerman = () =>
+      store.setState({ app: { bonusCards: [], birdCards: [], expansion: {}, language: 'de', translatedContent: {} } })
+    const note = (el: HTMLElement) =>
+      el.querySelector('app-translation-note') as unknown as HTMLElement & { card: BirdCard, english: boolean }
+    const cuckoo = byName('Common Cuckoo')
+    // The usual card: printed name, power and flavor text, and an appendix entry by a machine.
+    const mixed = {
+      ...cuckoo, 'Common name': 'Kuckuck', 'Power text': 'Legt dieser Vogel 1 [egg] …', Note: '[star]-Nester zählen als [bowl].',
+      translated: ['Common name', 'Power text', 'Note'], m: ['Note'],
+    } as BirdCard
+    const printed = { ...mixed, m: undefined } as BirdCard
+
+    it('is on no card that is printed throughout, in English or in another language', () => {
+      for (const card of [cuckoo, printed, byName('Amethyst Woodstar')]) {
+        const el = open(card)
+        expect(note(el)).withContext(card['Common name']).toBeNull()
+        expect(el.querySelector('.sheet').hasAttribute('data-names')).toBeFalse()
+        fixture.destroy()
+      }
+      // The part under the name is what it was: the appendix entry alone.
+      expect(Array.from(open(printed).querySelector('.how').children).map(part => part.className)).toEqual(['note'])
+    })
+
+    it('stands at the end of what the card says, after the appendix entry, and nothing is added to the card', () => {
+      const el = open(mixed)
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
+      const how = Array.from(el.querySelector('.how').children)
+      expect(how.map(part => part.tagName === 'DIV' ? part.className : part.tagName.toLowerCase()))
+        .toEqual(['note', 'app-translation-note'])
+      expect(el.querySelectorAll('app-translation-note').length).toBe(1)
+      expect(note(el).card).toBe(mixed)
+      expect(note(el).english).toBeFalse()
+      // The card's wrapper holds what it held: the card, and the species links under it.
+      const wrapped = Array.from(el.querySelector('.card-wrapper').children)
+      expect(wrapped.map(part => part.tagName.toLowerCase() + (part.className ? '.' + part.className : '')))
+        .toEqual(['div.card-content', 'app-species-links'])
+      expect(el.querySelector('.card-content').children.length).toBe(1)
+    })
+
+    it('has the part under the name to itself on a card without an appendix entry', () => {
+      const weaver = byName('Baya Weaver')
+      expect(weaver.Note).toBeFalsy()
+      const el = open({
+        ...weaver, 'Flavor text': 'Dieser Vogel webt viele Nester.', translated: ['Flavor text'], c: { 'Flavor text': 'Vogelfreunde' },
+      } as BirdCard)
+      expect(parts(el)).toContain('how')
+      expect(Array.from(el.querySelector('.how').children).map(part => part.tagName.toLowerCase())).toEqual(['app-translation-note'])
+      expect(el.querySelector('.note')).toBeNull()
+    })
+
+    it('ends the name\'s part on a hummingbird\'s page, which has no part under it', () => {
+      const woodstar = {
+        ...byName('Amethyst Woodstar'), 'Common name': 'Amethystkolibri', translated: ['Common name'], c: { 'Common name': 'Wikidata' },
+      } as BirdCard
+      const el = open(woodstar)
+      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art'])
+      expect(el.querySelector('.head > :last-child').tagName.toLowerCase()).toBe('app-translation-note')
+      expect(note(el).card).toBe(woodstar)
+    })
+
+    it('shows the named texts in English in place when asked, says that they are English, and leaves the printed ones', () => {
+      inGerman()
+      const el = open(mixed)
+      const name = () => el.querySelector<HTMLElement>('h1.name')
+      const entry = () => el.querySelector<HTMLElement>('.how .note > div')
+      expect(entry().textContent).toContain('-Nester zählen als')
+      expect(entry().getAttribute('lang')).toBeNull()
+
+      fixture.componentInstance.showEnglish(true)
+      fixture.detectChanges()
+      expect(entry().textContent).toContain('nests count as')
+      expect(entry().getAttribute('lang')).toBe('en')
+      expect(entry().getAttribute('dir')).toBe('ltr')
+      // The printed name stays, and is not said to be English.
+      expect(name().textContent).toBe('Kuckuck')
+      expect(name().getAttribute('lang')).toBeNull()
+      // The card is handed the same texts, and the note still the card as the language has it.
+      const card = el.querySelector('app-bird-card') as unknown as { card: BirdCard }
+      expect(card.card.Note).toBe(cuckoo.Note)
+      expect(card.card['Power text']).toBe(mixed['Power text'])
+      expect(card.card.translated).toEqual(['Common name', 'Power text'])
+      expect(note(el).card).toBe(mixed)
+      expect(note(el).english).toBeTrue()
+
+      fixture.componentInstance.showEnglish(false)
+      fixture.detectChanges()
+      expect(entry().textContent).toContain('-Nester zählen als')
+      expect(entry().getAttribute('lang')).toBeNull()
+      expect(note(el).english).toBeFalse()
+      expect((el.querySelector('app-bird-card') as unknown as { card: BirdCard }).card).toBe(mixed)
+    })
+
+    it('keeps the card component it has when the English texts are shown: the card is the same card', () => {
+      const el = open(mixed)
+      const before = el.querySelector('app-bird-card')
+      fixture.componentInstance.showEnglish(true)
+      fixture.detectChanges()
+      expect(el.querySelector('app-bird-card')).toBe(before)
+    })
+
+    it('shows the next card as the language has it, and that card again when its language file arrives', () => {
+      inGerman()
+      const el = open(mixed)
+      fixture.componentInstance.showEnglish(true)
+      fixture.detectChanges()
+      const other = {
+        ...byName('Baya Weaver'), 'Flavor text': 'Webt viele Nester.', translated: ['Flavor text'], m: ['Flavor text'],
+      } as BirdCard
+      fixture.componentInstance.showCard(other)
+      fixture.detectChanges()
+      expect(note(el).card).toBe(other)
+      expect(note(el).english).toBeFalse()
+      expect((el.querySelector('app-bird-card') as unknown as { card: BirdCard }).card).toBe(other)
+      // The same card, made anew by the store: the English texts are not kept over its new ones.
+      fixture.componentInstance.showEnglish(true)
+      const again = { ...other, 'Flavor text': 'Webt sehr viele Nester.' } as BirdCard
+      fixture.componentInstance.showCard(again)
+      fixture.detectChanges()
+      expect(note(el).english).toBeFalse()
+      expect((el.querySelector('app-bird-card') as unknown as { card: BirdCard }).card).toBe(again)
+    })
+
+    it('says on the sheet which texts the open note names, for the tint, and nothing once it is closed', () => {
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', [TranslationNoteComponent, CorrectionComponent])
+      const el = open({ ...mixed, m: ['Common name', 'Note'] } as BirdCard)
+      document.body.appendChild(el)
+      const sheet = el.querySelector('.sheet')
+      expect(sheet.hasAttribute('data-names')).toBeFalse()
+      el.querySelector<HTMLButtonElement>('app-translation-note .mark').click()
+      fixture.detectChanges()
+      expect(sheet.getAttribute('data-names')).toBe('name note')
+      el.querySelector<HTMLButtonElement>('app-translation-note .mark').click()
+      fixture.detectChanges()
+      expect(sheet.hasAttribute('data-names')).toBeFalse()
+      el.remove()
     })
   })
 

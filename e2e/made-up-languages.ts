@@ -115,3 +115,30 @@ export async function withLanguages(context: BrowserContext | Page, list: Langua
   }
   return { times: () => times }
 }
+
+/** What a language file says of a card or of a word of the site: its texts, and who wrote those that are not printed. */
+export interface Entry { [text: string]: unknown }
+
+/** Entries to lay over a language file: cards by their id, the site's words by their English text. */
+export interface FileChange {
+  birds?: { [id: string]: Entry }
+  bonuses?: { [id: string]: Entry }
+  other?: { [english: string]: Entry | string }
+}
+
+/**
+ * The build's language file of `code` with `change` laid over it, entry by entry and field by
+ * field: a card's other texts stay what the build has. A word of `other` can be written as its
+ * translation alone. For a language file that says of some texts who wrote them (`m`, `c`), which
+ * no file of the build does.
+ */
+export function languageFile(code: string, change: FileChange): string {
+  const file = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${code}.json`), 'utf8'))
+  for (const sheet of ['birds', 'bonuses'] as const) {
+    for (const [id, entry] of Object.entries(change[sheet] ?? {})) file[sheet][id] = { ...file[sheet][id], ...entry }
+  }
+  for (const [english, entry] of Object.entries(change.other ?? {})) {
+    file.other[english] = { ...file.other[english], ...(typeof entry === 'string' ? { Translated: entry } : entry) }
+  }
+  return JSON.stringify(file)
+}

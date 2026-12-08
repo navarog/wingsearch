@@ -1,0 +1,232 @@
+// The note on a card's texts that are not a printed edition's: a line that ends in a mark, and the
+// box the mark shows. The line stands under the texts beside the card, as wide as they are, so the
+// box opens under them and over none of them. The box is the box of the note beside a ruling.
+$ink: #4a4139;
+$soft: #73675d;
+$line: #c7c1b3;
+$link: #33627a;
+// The widest a block of the page's running text gets (bird-card-detail.component.scss).
+$measure: 540px;
+// What a named text is tinted with while the box is open.
+$tint: #fff1b8;
+
+:host {
+    display: flex;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    max-width: $measure;
+    min-height: 28px;
+    margin-top: 10px;
+    // The texts beside it are set light and wide; the note's own type is set below.
+    line-height: 1;
+}
+
+.mark {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: $soft;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+
+    mat-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 20px;
+        line-height: 20px;
+    }
+
+    &:hover,
+    &[aria-expanded="true"] {
+        color: $ink;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $link;
+        outline-offset: -2px;
+    }
+}
+
+// A finger gets 44 by 44 pixels to aim at, around the mark, which stays the size it is.
+@media (max-width: 599px), (pointer: coarse) {
+    .mark::after {
+        content: "";
+        position: absolute;
+        inset: -8px;
+    }
+}
+
+.box {
+    // A popover is in the middle of the window unless told otherwise.
+    position: fixed;
+    inset: auto;
+    margin: 0;
+    box-sizing: border-box;
+    width: min(440px, calc(100vw - 16px));
+    padding: 10px 14px 6px;
+    overflow-y: auto;
+    border: 1px solid $line;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    color: $ink;
+    font-family: Jost, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-align: start;
+    text-transform: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: auto;
+
+    // Where the browser has no popover the box is drawn by this class alone.
+    &:not(.shown) {
+        display: none;
+    }
+
+    &.shown {
+        display: block;
+        z-index: 1100;
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    p {
+        margin: 0;
+    }
+
+    .title {
+        margin-bottom: 2px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #5e554c;
+    }
+
+    .rows {
+        margin: 0 0 6px;
+        padding: 0;
+        list-style: none;
+
+        li {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 0 12px;
+            border-bottom: 1px solid #e3dfd3;
+        }
+
+        .row {
+            flex: 1 1 auto;
+            padding: 4px 0;
+        }
+
+        .label {
+            font-weight: 600;
+        }
+    }
+
+    .others {
+        margin-top: 4px;
+        color: $soft;
+    }
+
+    .actions {
+        margin-top: 2px;
+    }
+
+    .swap {
+        min-height: 32px;
+        margin: 0;
+        padding: 4px 0;
+        border: 0;
+        background: transparent;
+        color: #1d5f8a;
+        font: inherit;
+        text-align: start;
+        text-decoration: underline;
+        cursor: pointer;
+
+        &:hover {
+            color: #134563;
+        }
+
+        &:focus-visible {
+            outline: 2px solid #1d5f8a;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+    }
+}
+
+@media (max-width: 599px), (pointer: coarse) {
+    .box .swap {
+        min-height: 44px;
+    }
+}
+
+// While the box is open the page says which texts it names (`data-names` on what holds the card and
+// its texts), and those are tinted, on the card and beside it, so that the eye finds them. Rules for
+// the page around the note, written from here so that they come with the note and not with every
+// page: nothing is added to the card, and the tint goes when the box closes.
+@mixin tinted {
+    border-radius: 2px;
+    background: $tint;
+    box-shadow: 0 0 0 3px $tint;
+}
+
+::ng-deep [data-names~="name"] {
+    .card-content app-bird-card .title > span,
+    .card-content app-hummingbird-card .title > span,
+    .card-content app-bonus-card .title,
+    h1.name {
+        @include tinted;
+    }
+
+    // The page's heading is a line as wide as its column: the tint is as wide as the name.
+    h1.name {
+        width: fit-content;
+    }
+}
+
+::ng-deep [data-names~="power"] {
+    .card-content app-bird-card .power .text > span:last-child,
+    app-card-tiles .power-text > span {
+        @include tinted;
+    }
+}
+
+::ng-deep [data-names~="flavor"] .card-content app-bird-card .footer-flavor .text {
+    @include tinted;
+}
+
+::ng-deep [data-names~="note"] .note > div {
+    @include tinted;
+}
+
+::ng-deep [data-names~="condition"] .card-content app-bonus-card .description {
+    @include tinted;
+}
+
+::ng-deep [data-names~="explanation"] .card-content app-bonus-card .explanation {
+    @include tinted;
+}
+
+::ng-deep [data-names~="points"] .card-content app-bonus-card .points {
+    @include tinted;
+}

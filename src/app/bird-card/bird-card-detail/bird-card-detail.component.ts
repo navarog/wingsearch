@@ -6,7 +6,8 @@ import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { combineLatest, firstValueFrom, Observable, Subscription } from 'rxjs'
 import { map, take } from 'rxjs/operators'
-import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard } from '../../store/app.interfaces'
+import { AppState, BirdCard, BonusCard, englishOnly, isHummingbirdCard, notPrinted } from '../../store/app.interfaces'
+import { withEnglish } from '../../store/english-card'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
@@ -141,6 +142,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // opened with the English card.
   showCard(card: BirdCard) {
     const again = card.id === this.data.card.id
+    // Another card, or this one with other texts: it is shown as the language has it.
+    this.own = null
+    this.names.set('')
     this.data = { ...this.data, card }
     this.show(again)
     this.changeDetector.markForCheck()
@@ -259,6 +263,43 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   /** Whether a text of the card is the English one, because the language's file has none for it. */
   readonly englishOnly = englishOnly
+
+  /**
+   * The card as the language has it, while the page shows its texts that are not a printed
+   * edition's in English ("Show the English text" in the note on those texts). `data.card` is then
+   * the card with those texts in English, which is what everything on the page draws.
+   */
+  private own: BirdCard | null = null
+
+  /** The texts the open note names, which are tinted while it is open (`data-names` on the sheet). */
+  readonly names = signal('')
+
+  /** The card the note on its texts is about: the language's own, whatever the page shows. */
+  get noted(): BirdCard {
+    return this.own ?? this.data.card
+  }
+
+  /** Whether the card has a text that is not a printed edition's, and so a note. */
+  get hasNote(): boolean {
+    return notPrinted(this.noted).length > 0
+  }
+
+  get showsEnglish(): boolean {
+    return this.own !== null
+  }
+
+  /**
+   * Shows the texts the note names in English, in place, or in the language again. Only the card
+   * changes: the page is not held back and nothing of it is asked for again, so the note stays
+   * open and the keyboard stays on its button.
+   */
+  showEnglish(english: boolean) {
+    const card = this.noted
+    this.own = english ? card : null
+    this.data = { ...this.data, card: english ? withEnglish(card) : card }
+    this.cards = [this.data.card]
+    this.changeDetector.markForCheck()
+  }
 
   // Getters rather than fields set in ngOnInit: `DisplayComponent` reuses an open page for the next
   // bird by replacing `data`, so anything worked out once would describe the previous card.
