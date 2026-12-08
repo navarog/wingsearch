@@ -223,6 +223,8 @@ with the part's style sheet,
 that a list,
 a file or a sheet that cannot be had is asked for again by the next page,
 that a page is held for the page's own three seconds and no later page for a request that has had that long,
+that the three seconds of a bird's file are counted from when that file was asked for,
+on a later page of a visit too,
 the frame in the Range section with its two chips,
 the range view as the bird's file has it,
 the arrows going round,
@@ -1100,7 +1102,8 @@ no line on a map of sightings but the coast's,
 and that the look finds a planted one;
 nothing moving when the lands or a plate's credit arrive late;
 the part waiting for the map,
-and not past the page's three seconds;
+and not past the page's three seconds,
+on the first page of a visit and on a later one;
 a list or a file that cannot be had,
 and the next page asking again;
 a piece with a script,
@@ -3964,6 +3967,7 @@ A bird's page can show where the bird has been reported since 2000: hexagons on 
 **No bird has such a map yet.**
 The download has not been made, `src/assets/data/bird-sightings/index.json` names no bird, and for a visitor every page is what it was.
 What is here is the tool that draws the maps, the one way they come in, the check, and the frame a page shows them in, built and held on made-up counts.
+**With the first maps some browser tests of other files go red**, because they speak of a bird's page as it is without one: `e2e/README.md` names them, after the frame's own tests.
 [scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
 
 - **GBIF's counts are a fifth kind of source.**
@@ -4044,6 +4048,7 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   Nothing moves that the visitor did not move.
   The part is drawn only once both answers are known, the part's and the sightings', so the frame is there when the part is first drawn.
   The wait for the sightings ends after the page's own three seconds (`ANSWER_WITHIN`), and a request that has had that long holds no later page.
+  The three seconds are counted from when the request that is still out was sent: the list's on the first page of a visit, and the bird's own file's on every page after it.
   The lands arrive into a map that has its size, and a plate's credit has its room (see "The bird side of a bird's page").
 - **One set of lands.**
   The lands of the world (`map-base.svg`) are in the page once.
@@ -5386,6 +5391,9 @@ The links to eBird and Wikipedia under an opened card are not drawn unless a car
 `assets/data/species/<language>.json`,
 is fetched on first use,
 and they lead to other sites).
+No map of recorded sightings is drawn either unless a card's page was opened with a connection before:
+the list of the birds that have one is fetched when the first card's page of a visit opens,
+and the worker keeps it from then on.
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
 The picture of a bird beside a guess is an `<img>`, which hides itself when it does not arrive (`pictureLost` in the row).

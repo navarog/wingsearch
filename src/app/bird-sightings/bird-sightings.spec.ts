@@ -198,6 +198,27 @@ describe('BirdSightingsService', () => {
     expect(third).toEqual([null])
   }))
 
+  it('waits the limit for the file of a bird first asked for on a later page of a visit, counted from its own request', fakeAsync(() => {
+    // The first page of the visit: the list and its bird's map arrive.
+    const first = ask('Avis sola')
+    http.expectOne(SIGHTINGS_LIST).flush(LIST)
+    http.expectOne(FILE).flush(ALONE)
+    arrives()
+    expect(first).toEqual([ALONE])
+
+    // A page that opens long after the list was asked for. Its bird's file is a request of its own.
+    tick(4 * ANSWER_WITHIN)
+    const other = seenOf({ bird: 'Avis altera', slug: 'another' })
+    const later = ask('Avis altera')
+    const file = http.expectOne('assets/data/bird-sightings/another.json')
+    tick(ANSWER_WITHIN - 1)
+    expect(later).toEqual([])
+    file.flush(other)
+    expect(later).toEqual([other])
+    tick(ANSWER_WITHIN)
+    expect(later).toEqual([other])
+  }))
+
   it('hands a late answer to the next page of the bird', fakeAsync(() => {
     const first = ask('Avis sola')
     http.expectOne(SIGHTINGS_LIST).flush(LIST)

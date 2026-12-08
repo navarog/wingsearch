@@ -116,9 +116,10 @@ export class BirdSightingsService {
       file = { answer, asked: 0 }
       this.files.set(scientificName, file)
     }
-    // The request that is still out: the list's, or the bird's own. A clock that was set back must not
-    // make the wait longer than the limit.
-    const out = this.listHere && file.asked ? file.asked : this.listAsked
+    // The request that is still out: the list's, or the bird's own, which goes out as this answer is
+    // first asked for when the list is already here (every page of a visit but its first). A clock that
+    // was set back must not make the wait longer than the limit.
+    const out = this.listHere ? file.asked || Date.now() : this.listAsked
     const left = Math.min(Math.max(out + ANSWER_WITHIN - Date.now(), 0), ANSWER_WITHIN)
     // An answer that is already there is handed over at once, before the timer is looked at.
     return race(file.answer, timer(left).pipe(map(() => null)))

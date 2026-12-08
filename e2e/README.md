@@ -227,6 +227,8 @@ Then, without a connection, the same first screen, panel and card must be whole,
 The guard still applies:
 a test names the requests it expects to fail (`guard.mayFail`),
 which are the species links' list under an opened card,
+the file of the players' pictures and the list of the birds that have a map of recorded sightings,
+which a bird's page asks for when the first one of a visit opens,
 the worker's own look for a new version,
 and the birds:
 in the first test those of cards the visit did not show,
@@ -2272,6 +2274,8 @@ in either view,
 and when a plate's credit does;
 that the part is first drawn with its frame,
 and without it once the sightings have not answered in the page's three seconds;
+that a bird opened later in a visit is waited for as the first is,
+with its three seconds counted from when its own file was asked for;
 a list or a file that fails,
 after which the page is today's and the next page asks again;
 a piece with a script,
@@ -2296,6 +2300,29 @@ for birds the list does not name,
 no frame,
 and at the list no request for anything of the sightings.
 The file takes its `test` from `fixtures.ts`, so an uncaught error, a console error, a failed request or a request to another host fails a test of it like any other.
+
+**Some tests of other files speak of a page as it is today, and will have to say what is so once birds have maps.**
+`bird-side.spec.ts` was run once, on the desktop screen, with the made-up maps answered to its pages too (one line in its `visitor()`, not kept).
+Its tests of the range map held, as did every test of a bird without a made-up map.
+These went red,
+each on a bird that has both maps or on what such a bird changes:
+the test of every bird's page against its record,
+because the page then has one text more than the record of the part,
+the words of the map of sightings;
+the comparisons with the passed page,
+element for element,
+because the frame stands where the range map's element stood and its chips make the Range section taller;
+`layoutFaults()`,
+because from 761px the frame's arrows stand in the sheet's padding,
+which that look takes for reaching past the sheet;
+and the test of the part's fonts,
+because it takes a bird without the part for a page without `app-bird-side`,
+and a bird with a map and no part has one.
+Not tried,
+and of the same kind:
+a test that takes a bird without the part for a page that asks for nothing of the part and ends with the fan art (`bird-side.spec.ts`, `fan-art-section.spec.ts`),
+and the tests that go by the part's list to know which pages end with `app-bird-side`,
+wait for it or go to paper whole (`every-card.spec.ts`, `plate-large.spec.ts`).
 
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,

@@ -174,6 +174,8 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   // The file of the pictures players sent is fetched when a bird's page is first opened, too.
   // Without it the page's "Fan art" part has no player's picture and does not say that there is none.
   guard.mayFail.push(/\/assets\/data\/community-art\.json$/)
+  // And so is the list of the birds that have a map of recorded sightings. Without it the page has no such map.
+  guard.mayFail.push(/\/assets\/data\/bird-sightings\/index\.json$/)
   // The birds of the cards the list makes ready below the screen, which no visit has shown.
   guard.mayFail.push(notShown(birds))
   // The birds of the first screen are there as well: the worker has them from the visit.
@@ -217,8 +219,9 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   // Nobody has seen a card yet, so no bird's own picture is kept. A card is then drawn without
   // its bird, and without a broken picture in its place: the bird is a background of the card.
   guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/, /\/assets\/data\/species\/en\.json$/)
-  // Nor has anybody opened a bird's page, which is what fetches the file of the players' pictures.
-  guard.mayFail.push(/\/assets\/data\/community-art\.json$/)
+  // Nor has anybody opened a bird's page, which is what fetches the file of the players' pictures
+  // and the list of the birds that have a map of recorded sightings.
+  guard.mayFail.push(/\/assets\/data\/community-art\.json$/, /\/assets\/data\/bird-sightings\/index\.json$/)
   const birds: string[] = []
   context.on('requestfailed', request => {
     if (/\/assets\/cards\/birds\/\d+\.webp$/.test(request.url())) birds.push(request.url())

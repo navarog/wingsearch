@@ -850,6 +850,36 @@ test('a map of sightings that has not come after the page’s three seconds is n
   expect(await state(page)).toEqual(SEEN_ON(bird))
 })
 
+test('the map of a bird that is opened later in a visit is waited for as the first is: its file has the page’s three seconds from when it was asked for', async ({
+  page, context, baseURL,
+}) => {
+  const [bird, next] = BOTH
+  await visitor(context, baseURL)
+  let arrive: () => void
+  const held = new Promise<void>(release => arrive = release)
+  let asked = 0
+  await serveMadeUp(context, async (route, answer) => {
+    if (route.request().url().endsWith(`/${slugOf(next)}.json`)) {
+      asked++
+      await held
+    }
+    await answer(route)
+  })
+  await open(page, bird.id)
+  await expect(frame(page)).toBeAttached()
+  // The list of the birds was asked for with this page. The next page opens when that is longer ago than a page waits.
+  await page.waitForTimeout(3200)
+  await page.keyboard.press('Escape')
+  await openFromList(page, next.id)
+  await expect.poll(() => asked).toBe(1)
+  await page.waitForTimeout(600)
+  await expect(side(page), 'the part is not drawn before the answer about its bird’s map').toHaveCount(0)
+
+  arrive()
+  await expect(frame(page)).toBeAttached()
+  expect(await state(page)).toEqual(SEEN_ON(next))
+})
+
 const CANNOT = [
   { what: 'the bird’s file cannot be fetched', file: (bird: Bird) => `${slugOf(bird)}.json`, answer: (route: Route) => route.fulfill({ status: 404, body: 'Not found' }) },
   { what: 'the list of the birds cannot be fetched', file: () => 'index.json', answer: (route: Route) => route.abort('connectionfailed') },

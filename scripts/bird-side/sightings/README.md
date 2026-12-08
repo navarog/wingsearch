@@ -82,6 +82,12 @@ It refuses the run whole, saying why bird by bird, when
 **3. Look**, then commit. `npm run test:data` holds every file to its hash and to the rule
 (`sightings_check.py`, through `test/bird-sightings.test.mjs`).
 
+**4. The browser tests.** The frame's own tests answer their pages with made-up maps and do not change.
+Some tests of other files speak of a bird's page as it is while no bird has a map: of a part that is its
+record's texts and no other, of a part that is the passed page element for element, of a page without the
+part that has no `app-bird-side`. They go red with the first maps and have to say what is so then;
+`e2e/README.md` names them, under the frame's tests.
+
 **When the map base changes** (a later hand-over of the bird pages can bring another), the pieces no
 longer are what their records make, and the check says so. The records do not change:
 
