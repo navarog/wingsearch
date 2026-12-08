@@ -531,6 +531,9 @@ const PLAIN_ADDRESS = /^https:\/\/[^\s?#]+$/
 const ARCHIVE_MACHINE = /^(?:ia|dn)\d+\.(?:us|ca)\./
 const LEAF_PICTURE = /^https:\/\/[\w.-]+\.archive\.org\/BookReader\/BookReaderImages\.php\?id=[\w.-]+&[^\s#]+$/
 const WIKISPECIES_PAGE = /^https:\/\/species\.wikimedia\.org\/wiki\/[^\s?#]+$/
+// The Internet Archive's own page of a book, at the address under which the file page of a scan at Wikimedia Commons
+// links the book (the Archive answers it with its page of the item), and the text of the book's scan as that page links it.
+const BOOK_PAGE = /^https:\/\/archive\.org\/stream\/([\w.-]+)(?:\/\1_djvu\.txt)?$/
 
 /** What is wrong with a fetch table, held against the records and the hand review; nothing for a table that is whole. */
 function tableProblems(rows, records, review) {
@@ -685,11 +688,12 @@ test('what a credit shows is in the words its record quotes', () => {
     for (const [id, plate] of Object.entries(everything)) {
         for (const entry of Object.values(plate.read).flat()) {
             assert.ok(entry.words?.trim(), `${id}: a quote without words`)
-            // Another fetched page: one of Wikimedia Commons, the text of the scan of a book at the Internet Archive, or
-            // the page that Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
+            // Another fetched page: one of Wikimedia Commons, the text of the scan of a book at the Internet Archive, the
+            // Archive's own page of a book with the text of its scan as that page links it (BOOK_PAGE), or the page that
+            // Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
             assert.ok(entry.in === undefined || /^https:\/\/commons\.wikimedia\.org\/wiki\/[^?#]+$/.test(entry.in)
                 || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in)
-                || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
+                || BOOK_PAGE.test(entry.in) || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
             // Words printed on the plate itself are read on its picture, so they name no page.
             assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined), `${id}: "on"`)
         }
@@ -890,6 +894,41 @@ test('where the hand review words a credit, the record shows those words', () =>
     assert.match(changed(records => { records[HERON].artist = 'Sydenham Edwards, Philip Reinagle, Charles Reuben Ryley, George Shaw, William Skelton and Sarah Stone' }),
         /^615 Boat-Billed Heron: the record shows "Sydenham Edwards, .* and Sarah Stone" as its artist, and the hand review words it "Charles Reuben Ryley"$/)
     assert.match(changed(records => { delete records[HERON] }), /^615: the hand review words the credit of a plate that has no record$/)
+})
+
+// The project notes say which corrected credits are of files that were found by the bird's name. They gave a number
+// that was one short, twice, because nothing held it. The sentence has no number now: it names each such plate by its
+// bird and its card, and this holds the names to the hand review, in both directions.
+const NAMED_AS_CORRECTED = /Some of the corrected credits are of files that were found by the bird's name: ([^.]+)\./
+const correctedProblems = (notes, credit = decisions.credit) => {
+    const said = notes.replace(/\s+/g, ' ').match(NAMED_AS_CORRECTED)
+    if (!said) return ['CLAUDE.md no longer has the sentence that names the corrected credits of files found by the bird\'s name']
+    const corrected = Object.keys(credit).filter(id => foundByName.includes(id))
+    const named = [...said[1].matchAll(/\(card (\d+)\)/g)].map(match => match[1])
+    return [...corrected.filter(id => !said[1].includes(`the ${everything[id].bird}'s (card ${id})`))
+        .map(id => `CLAUDE.md does not name the ${everything[id].bird}'s (card ${id}) among the corrected credits of files found by the bird's name`),
+    ...named.filter(id => !corrected.includes(id))
+        .map(id => `CLAUDE.md names card ${id} among the corrected credits of files found by the bird's name, and the hand review corrects no such credit`)]
+}
+
+test('the project notes name every corrected credit of a file found by the bird\'s name, and no other', () => {
+    const notes = read('CLAUDE.md')
+    assert.deepEqual(correctedProblems(notes), [])
+    assert.ok(Object.keys(decisions.credit).some(id => foundByName.includes(id)), 'the hand review corrects no credit of a file found by the bird\'s name')
+
+    // The sentence as it was, with a number and without the names; a name left out; a card that is none.
+    const sentence = notes.replace(/\s+/g, ' ').match(NAMED_AS_CORRECTED)[0]
+    const withSentence = other => notes.replace(/\s+/g, ' ').replace(sentence, other)
+    assert.match(correctedProblems(withSentence('Two corrected credits are of files that were found by the bird\'s name.')).join('\n'),
+        /^CLAUDE\.md no longer has the sentence that names the corrected credits/)
+    assert.match(correctedProblems(withSentence(sentence.replace('the Moltoni\'s Warbler\'s (card 168), ', ''))).join('\n'),
+        /^CLAUDE\.md does not name the Moltoni's Warbler's \(card 168\) among the corrected credits of files found by the bird's name$/)
+    assert.match(correctedProblems(withSentence(sentence.replace('(card 168)', '(card 168) and the Toco Toucan\'s (card 692)'))).join('\n'),
+        /^CLAUDE\.md names card 692 among the corrected credits of files found by the bird's name, and the hand review corrects no such credit$/)
+    // A credit that the review corrects later is asked for by the same sentence.
+    const [later] = foundByName.filter(id => !(id in decisions.credit))
+    assert.match(correctedProblems(notes, { ...decisions.credit, [later]: { bird: everything[later].bird } }).join('\n'),
+        new RegExp(`^CLAUDE\\.md does not name the .* \\(card ${later}\\) among the corrected credits`))
 })
 
 // Card ids are positional: a regenerated master.json that shifts them would put every later
