@@ -256,8 +256,9 @@ body {
     // Which puts the button in the corner the gutter and the card's own top margin leave empty.
     // Material's icon button is a 48px box around a 36px icon and the gutter is 40px at a 400px
     // viewport, so the box is trimmed to the icon it holds; below ~360px it reaches into the card's
-    // rounded corner, where nothing is painted anyway.
-    .card-detail-panel .mat-mdc-dialog-surface .mat-mdc-icon-button {
+    // rounded corner, where nothing is painted anyway. This is the bonus card's dialog: the cross in
+    // the bar of a bird's page is sized by the bar, which has to keep it large enough for a finger.
+    .card-detail-panel:not(.card-page-panel) .mat-mdc-dialog-surface .mat-mdc-icon-button {
         top: 0;
         right: 0;
         --mdc-icon-button-state-layer-size: 40px;

@@ -6,6 +6,10 @@ import { test, expect, expectPath } from './fixtures'
 // cards as a visitor gets them.
 //
 // Photographer pays 6 points for 6+ birds. The site said 7 from 2020 to December 2026.
+// The German and the Lithuanian card said 4 and 7 points for the English counts of birds until
+// then. They say the English card's 3 and 6 now, in their languages' own words for such a line:
+// a script wrote the numbers, and no printed German or Lithuanian card was read
+// (i18n/aligned-with-english.json is the record of that).
 //
 // Anatomist has two printings and one row. Its card on the site keeps the 7 points for 4+ birds of
 // the base game's card, and the last sentence of the note under the card says what the Asia
@@ -74,6 +78,30 @@ test('Photographer\'s card pays 3 points for 4 to 5 birds and 6 for 6+ birds', a
   await expect(dialogCard(page).locator('.title')).toHaveText('Photographer')
   await expect.poll(() => scoringLines(page)).toEqual(['4 to 5 birds: 3 [point]', '6+ birds: 6 [point]'])
 })
+
+// The card as a visitor who reads the site in German or Lithuanian gets it, at the card's own
+// address: the dialog is drawn with the English card first and gets the translated one when the
+// language file arrives. The name is the language file's own, so that a translator who corrects a
+// name changes nothing here.
+const TRANSLATED: Record<string, string[]> = {
+  de: ['4 - 5 Vögel: 3 [point]', '6+ Vögel: 6 [point]'],
+  lt: ['4–5 paukščiai: 3 [point]', '6+ paukščiai: 6 [point]'],
+}
+
+for (const [language, lines] of Object.entries(TRANSLATED)) {
+  test(`Photographer's card pays 3 and 6 points in the site's language ${language} too`, async ({ page, context, baseURL }) => {
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: language, url: baseURL }])
+    await page.goto('card/1023')
+    await expectPath(page, 'card/1023')
+    const name = await page.evaluate(async language => {
+      const file = await (await fetch(`assets/data/i18n/${language}.json`)).json()
+      return file.bonuses[1023].Name.trim() as string
+    }, language)
+    expect(name, 'the language has a name of its own for the card').not.toBe('Photographer')
+    await expect(dialogCard(page).locator('.title')).toHaveText(name)
+    await expect.poll(() => scoringLines(page)).toEqual(lines)
+  })
+}
 
 // 1280x800 and 390x844 are the two projects' own windows; the size between them is tried in the
 // desktop browser, where the phone's would say nothing new.

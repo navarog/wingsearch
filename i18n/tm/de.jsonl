@@ -146,7 +146,6 @@
 {"kind":"bonus.vp","en":"3[point] each","t":"3[point] pro Vogel","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}
 {"kind":"bonus.vp","en":"3[point] per column","t":"3[point] pro Spalte","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}
 {"kind":"bonus.vp","en":"4 to 5 birds: 3[point]; 6+ birds: 6[point]","t":"4 - 5 Vögel: 3[point]; 6+ Vögel: 6[point]","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}
-{"kind":"bonus.vp","en":"4 to 5 birds: 3[point]; 6+ birds: 6[point]","ctx":"Photographer","t":"4 - 5 Vögel: 4[point]; 6+ Vögel: 7[point]","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}
 {"kind":"bonus.vp","en":"4 to 5 birds: 4[point]; 6+ birds: 7[point]","t":"4 - 5 Vögel: 4[point]; 6+ Vögel: 7[point]","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}
 {"kind":"bonus.vp","en":"4 to 6 birds: 3[point]; 7+ birds: 6[point]","t":"4 - 6 Vögel: 3[point]; 7+ Vögel: 6[point]","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}
 {"kind":"bonus.vp","en":"5 to 6 birds: 3[point]; 6+ birds: 6[point]","t":"5 - 6 Vögel: 3[point]; 7+ Vögel: 6[point]","from":"official","source":"i18n/de.xlsx, sheet Bonuses: printed edition, typed in by a player"}

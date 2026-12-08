@@ -289,6 +289,12 @@ test('a cell changed in a workbook, and a line changed in a memory, are each fou
     }
   })
 
+  await t.test('a line that stands twice is the reader\'s to refuse, by its place, and the check\'s sentence does not name it', () => {
+    const [header, one, ...rest] = memory.split('\n')
+    assert.throws(() => check(copyOf(t, code, { memory: [header, one, one, ...rest].join('\n') })), /line 3: a second line for /)
+    assert.doesNotMatch(WRITTEN_OTHERWISE, /twice/)
+  })
+
   await t.test('a line that is not from a workbook is left alone, and the importer writes the memory right', () => {
     const machine = JSON.stringify({ kind: 'ui', en: 'A text no sheet has', t: 'x', from: 'machine', by: 'a model', run: 'a run' })
     const where = copyOf(t, code, { book: withCell(book, 'Birds', row.id, 'Common name', 'Neu getippt'), memory: `${memory}${machine}\n` })

@@ -2,7 +2,7 @@ import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { ChangeDetectorRef, NO_ERRORS_SCHEMA, Type } from '@angular/core'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
-import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
+import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Observable, Subject, of } from 'rxjs'
 import { BirdCardDetailComponent, WHOLE_WITHIN } from './bird-card-detail.component'
@@ -13,6 +13,7 @@ import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
+import { WayBackService } from '../../way-back.service'
 import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
@@ -39,14 +40,15 @@ describe('BirdCardDetailComponent', () => {
   let fixture: ComponentFixture<BirdCardDetailComponent>
   let store: MockStore
   let http: HttpTestingController
-  let closed: jasmine.Spy
+  // The wish to leave the card, which is all the page does about closing: it closes nothing itself.
+  let left: jasmine.Spy
   // What MAT_DIALOG_DATA hands the component; `open` fills it in before creating one.
   const data: CardPageData = { card: null }
 
-  const open = (card: BirdCard, phone = false, fromQuestion?: boolean, wayBack?: () => string): HTMLElement => {
+  // `leave` is the way out a page is handed when it is not a card of the list's: the daily puzzle's.
+  const open = (card: BirdCard, phone = false, leave?: (by?: Event) => void): HTMLElement => {
     data.card = card
-    data.fromQuestion = fromQuestion
-    data.wayBack = wayBack
+    data.leave = leave
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
     if (phone) {
@@ -69,7 +71,7 @@ describe('BirdCardDetailComponent', () => {
     pack?: PlatePack, assetPack = 'silhouette', drawn: Type<unknown>[] = [],
     players: Observable<CommunityArt | null> | null = of(NO_PICTURES),
   ) => {
-    closed = jasmine.createSpy('close')
+    left = jasmine.createSpy('leave')
     TestBed.configureTestingModule({
       declarations: [
         BirdCardDetailComponent, FanArtComponent, PackBeakComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...drawn,
@@ -82,7 +84,7 @@ describe('BirdCardDetailComponent', () => {
         provideHttpClient(),
         provideHttpClientTesting(),
         { provide: MAT_DIALOG_DATA, useValue: data },
-        { provide: MatDialogRef, useValue: { close: closed } },
+        { provide: WayBackService, useValue: { leave: left } },
         // The lookup the page's words go through.
         TranslatePipe,
         ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
@@ -177,44 +179,17 @@ describe('BirdCardDetailComponent', () => {
   })
 
   // The bar is left unrendered here, so what it is told is read from its element.
-  describe('the way back in the bar', () => {
-    const told = (el: HTMLElement) => (el.querySelector('app-card-page-bar') as HTMLElement & { fromQuestion: boolean }).fromQuestion
+  it('tells the bar the card\'s name and nothing of where the card was opened from', () => {
+    const el = open(byName('Bronzed Cowbird'))
+    const bar = el.querySelector('app-card-page-bar') as HTMLElement & { name: string, fromQuestion?: boolean }
 
-    it('is told that the card was opened from a rules question, and still after the page has moved to the next card', () => {
-      const el = open(byName('Bronzed Cowbird'), false, true)
-      expect(told(el)).toBe(true)
-
-      // A ruling's link on the page leads to another bird: `DisplayComponent` hands the open page the card.
-      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
-      fixture.detectChanges()
-      expect(el.querySelector('h1').textContent).toBe('Brown-Headed Cowbird')
-      expect(told(el)).toBe(true)
-    })
-
-    it('is told nothing of a question for a card that was opened from the list, before and after the next card', () => {
-      const el = open(byName('Bronzed Cowbird'), false, false)
-      expect(told(el)).toBe(false)
-      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
-      fixture.detectChanges()
-      expect(told(el)).toBe(false)
-
-      // And for a page that is told nothing at all.
-      expect(told(open(byName('Bronzed Cowbird')))).toBe(false)
-    })
-
-    // The daily puzzle opens a card with the words of its way back.
-    it('hands the bar the words of the way back it was opened with, and still after the page has moved to the next card', () => {
-      const handed = (el: HTMLElement) => (el.querySelector('app-card-page-bar') as HTMLElement & { wayBack?: () => string }).wayBack
-      const words = () => 'Back to Birdle'
-      const el = open(byName('Bronzed Cowbird'), false, undefined, words)
-      expect(handed(el)).toBe(words)
-      expect(told(el)).toBe(false)
-      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
-      fixture.detectChanges()
-      expect(handed(el)).toBe(words)
-
-      expect(handed(open(byName('Bronzed Cowbird')))).toBeUndefined()
-    })
+    expect(bar.name).toBe('Bronzed Cowbird')
+    expect(bar.fromQuestion).toBeUndefined()
+    expect((bar as HTMLElement & { wayBack?: unknown }).wayBack).toBeUndefined()
+    // A ruling's link on the page leads to another bird: `DisplayComponent` hands the open page the card.
+    fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
+    fixture.detectChanges()
+    expect(bar.name).toBe('Brown-Headed Cowbird')
   })
 
   it('translates its labels through the Other sheet', () => {
@@ -911,18 +886,22 @@ describe('BirdCardDetailComponent', () => {
     // keys that scroll the page do nothing.
     describe('the keyboard focus, when the page moves to another card', () => {
       let container: HTMLElement
-      let back: HTMLButtonElement
+      let cross: HTMLButtonElement
+      let link: HTMLAnchorElement
 
-      // The page inside a dialog's container, which is what has the focus when a page opens, and the
-      // way back in the bar, which is not rendered here.
+      // The page inside a dialog's container, which is what has the focus when a page opens; the
+      // cross of the bar, which is not rendered here; and a link in the sheet.
       const inDialog = (el: HTMLElement) => {
         container = document.createElement('mat-dialog-container')
         container.tabIndex = -1
         el.parentNode.insertBefore(container, el)
         container.appendChild(el)
-        back = document.createElement('button')
-        back.className = 'back'
-        el.querySelector('app-card-page-bar').appendChild(back)
+        cross = document.createElement('button')
+        cross.className = 'close'
+        el.querySelector('app-card-page-bar').appendChild(cross)
+        link = document.createElement('a')
+        link.href = '#'
+        el.querySelector('.sheet').appendChild(link)
       }
       const shownWith = async (card: BirdCard) => {
         const el = open(card)
@@ -939,24 +918,21 @@ describe('BirdCardDetailComponent', () => {
 
       afterEach(() => container?.remove())
 
-      it('is with the dialog while the next card is held back, and returns to the way back when the page is shown', async () => {
+      it('is with the dialog while the next card is held back, and returns to what had it when the page is shown', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        back.focus()
-        expect(document.activeElement).toBe(back)
+        link.focus()
+        expect(document.activeElement).toBe(link)
 
         await next(el, byName('Turkey Vulture'))
         expect(document.activeElement).toBe(container)
 
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
-        expect(document.activeElement).toBe(back)
+        expect(document.activeElement).toBe(link)
       })
 
       it('stays with the dialog when what had it is no longer in the page', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        const link = document.createElement('a')
-        link.href = '#'
-        el.querySelector('.sheet').appendChild(link)
         link.focus()
         expect(document.activeElement).toBe(link)
 
@@ -971,29 +947,111 @@ describe('BirdCardDetailComponent', () => {
 
       it('is left where the visitor has moved it while the next card was held back', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        const close = document.createElement('button')
-        el.querySelector('app-card-page-bar').appendChild(close)
-        back.focus()
+        link.focus()
 
         await next(el, byName('Turkey Vulture'))
-        close.focus()
+        cross.focus()
 
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
-        expect(document.activeElement).toBe(close)
+        expect(document.activeElement).toBe(cross)
       })
 
-      it('is left alone when it is on something that stays shown, or outside the page', async () => {
+      // The bar is not held back, so its cross is shown all the while and keeps the focus it has.
+      it('stays on the cross of the bar, which is never held back', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        const close = document.createElement('button')
-        el.querySelector('app-card-page-bar').appendChild(close)
-        close.focus()
+        cross.focus()
 
         await next(el, byName('Turkey Vulture'))
-        expect(document.activeElement).toBe(close)
+        expect(document.activeElement).toBe(cross)
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
-        expect(document.activeElement).toBe(close)
+        expect(document.activeElement).toBe(cross)
+      })
+
+      it('is left alone when it is outside the page', async () => {
+        const el = await shownWith(byName('Acorn Woodpecker'))
+        const outside = document.createElement('button')
+        container.parentNode.appendChild(outside)
+        outside.focus()
+
+        await next(el, byName('Turkey Vulture'))
+        expect(document.activeElement).toBe(outside)
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(document.activeElement).toBe(outside)
+        outside.remove()
+      })
+    })
+
+    // The sign is left unrendered here: what it is told is read from its element. It is in the page
+    // exactly while the sheet is held back; when it speaks is its own (card-page-sign.component.spec.ts).
+    describe('the sign of a page that waits', () => {
+      const sign = (el: HTMLElement) => el.querySelector('app-card-page-sign') as HTMLElement & { name: string }
+
+      it('is in the page with the card\'s name while the sheet is held back, and gone when the page is shown', async () => {
+        const el = open(byName('Acorn Woodpecker'))
+        expect(held(el)).toBe(true)
+        expect(el.querySelectorAll('app-card-page-sign').length).toBe(1)
+        expect(sign(el).name).toBe('Acorn Woodpecker')
+        // Beside the page, not in it: it lies over the page and takes no room in what scrolls.
+        expect(sign(el).closest('.card-page')).toBeNull()
+
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(sign(el)).toBeNull()
+      })
+
+      // The sign draws the name too, so it is told what the bar is told: whether the name is the
+      // English one, on a card the language's file has no name for.
+      it('is told whether the name is English, as the bar is', () => {
+        const told = (el: HTMLElement) => (sign(el) as unknown as { english: boolean }).english
+        const el = open({ ...byName('Acorn Woodpecker'), translated: ['Common name'] })
+        expect(held(el)).toBe(true)
+        expect(told(el)).toBe(false)
+
+        fixture.componentInstance.showCard(byName('Common Moorhen'))
+        fixture.detectChanges()
+        expect(held(el)).toBe(true)
+        expect(told(el)).toBe(true)
+      })
+
+      // The sign is placed in the page's own box, so that box is a positioned one while the sign is
+      // there. Left positioned on a page that is shown, a phone's browser drew the edges of the
+      // card's pictures a shade off, with nothing in another place.
+      it('is placed in the page\'s box, which is a positioned box only while the sheet is held back', async () => {
+        const el = open(byName('Acorn Woodpecker'))
+        expect(held(el)).toBe(true)
+        expect(getComputedStyle(el).position).toBe('relative')
+
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(getComputedStyle(el).position).toBe('static')
+
+        fixture.componentInstance.showCard(byName('Turkey Vulture'))
+        expect(held(el)).toBe(true)
+        expect(getComputedStyle(el).position).toBe('relative')
+      })
+
+      it('is there again, with the next card\'s name, while the next card is held back', async () => {
+        const el = open(byName('Acorn Woodpecker'))
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+
+        fixture.componentInstance.showCard(byName('Turkey Vulture'))
+        expect(held(el)).toBe(true)
+        expect(sign(el).name).toBe('Turkey Vulture')
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(sign(el)).toBeNull()
+      })
+
+      it('goes when the page gives up waiting', () => {
+        const el = open(byName('Acorn Woodpecker'))
+        expect(sign(el)).not.toBeNull()
+        jasmine.clock().tick(WHOLE_WITHIN)
+        expect(held(el)).toBe(false)
+        expect(sign(el)).toBeNull()
       })
     })
 
@@ -1142,31 +1200,31 @@ describe('BirdCardDetailComponent', () => {
       target.dispatchEvent(new MouseEvent('click', { bubbles: true }))
     }
 
-    it('goes back to the list on a click beside the sheet', () => {
+    it('asks to leave the card on a click beside the sheet', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.card-page'))
-      expect(closed).toHaveBeenCalledTimes(1)
+      expect(left).toHaveBeenCalledTimes(1)
     })
 
     it('does nothing on a click in the sheet', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.note'))
-      expect(closed).not.toHaveBeenCalled()
+      expect(left).not.toHaveBeenCalled()
     })
 
     it('does nothing when a selection of text is dragged out of the sheet and let go beside it', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.card-page'), el.querySelector('.note'), el.querySelector('.card-page'))
-      expect(closed).not.toHaveBeenCalled()
+      expect(left).not.toHaveBeenCalled()
     })
 
     it('does nothing when a selection is begun beside the sheet and let go on the text', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.card-page'), el.querySelector('.card-page'), el.querySelector('.note'))
-      expect(closed).not.toHaveBeenCalled()
-      // And the next plain click beside the sheet still closes the page.
+      expect(left).not.toHaveBeenCalled()
+      // And the next plain click beside the sheet still leaves the card.
       click(el.querySelector('.card-page'))
-      expect(closed).toHaveBeenCalledTimes(1)
+      expect(left).toHaveBeenCalledTimes(1)
     })
 
     // A box behind a small "i" of the part about the bird lies over the page, and a press beside it
@@ -1181,11 +1239,70 @@ describe('BirdCardDetailComponent', () => {
         return pending('this browser does not know such boxes')
       box.showPopover()
       click(el.querySelector('.card-page'))
-      expect(closed).not.toHaveBeenCalled()
+      expect(left).not.toHaveBeenCalled()
 
       box.hidePopover()
       click(el.querySelector('.card-page'))
-      expect(closed).toHaveBeenCalledTimes(1)
+      expect(left).toHaveBeenCalledTimes(1)
+    })
+  })
+
+  // The page closes nothing itself. Its bar tells it that the cross was pressed, and it asks to leave
+  // the card, as for a click beside the sheet: a card of the list's by WayBackService, which goes
+  // where the browser's Back goes, and a page that was opened another way by the way out it was handed.
+  describe('leaving the card', () => {
+    // The bar is left unrendered here: its `left` is told to the page as an event of its element.
+    const crossPressed = (el: HTMLElement, detail = 1) => {
+      const press = new MouseEvent('left', { detail })
+      el.querySelector('app-card-page-bar').dispatchEvent(press)
+      return press
+    }
+    const besideTheSheet = (el: HTMLElement) => {
+      const page = el.querySelector('.card-page')
+      page.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))
+      page.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
+      const click = new MouseEvent('click', { bubbles: true })
+      page.dispatchEvent(click)
+      return click
+    }
+
+    it('asks to leave the card when the bar says its cross was pressed, and hands the press on', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const press = crossPressed(el)
+
+      expect(left).toHaveBeenCalledOnceWith(press)
+      // The second press of a double press is handed on as it is: whether it is a wish of its own
+      // is WayBackService's to say.
+      const second = crossPressed(el, 2)
+      expect(left.calls.mostRecent().args[0]).toBe(second)
+    })
+
+    it('hands the click beside the sheet on as well', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const click = besideTheSheet(el)
+
+      expect(left).toHaveBeenCalledOnceWith(click)
+    })
+
+    // The daily puzzle opens the page over itself: no address names the card, so there is no step
+    // of the list's to take, and the puzzle hands the page its own way out.
+    it('is left by the way out it was handed, and not as a card of the list\'s, when it was handed one', () => {
+      const handed = jasmine.createSpy('the puzzle\'s way out')
+      const el = open(byName('Acorn Woodpecker'), false, handed)
+
+      const press = crossPressed(el)
+      expect(handed).toHaveBeenCalledOnceWith(press)
+      const click = besideTheSheet(el)
+      expect(handed.calls.mostRecent().args[0]).toBe(click)
+      expect(handed).toHaveBeenCalledTimes(2)
+      expect(left).not.toHaveBeenCalled()
+
+      // The next card of the same page keeps the way out it was opened with.
+      fixture.componentInstance.showCard(byName('Turkey Vulture'))
+      fixture.detectChanges()
+      crossPressed(el)
+      expect(handed).toHaveBeenCalledTimes(3)
+      expect(left).not.toHaveBeenCalled()
     })
   })
 

@@ -1,5 +1,7 @@
 // What a card's page does while it loads, written down by the page itself. card-page.spec.ts and
-// plates.spec.ts both hold the page to nothing moving in it, and both read what is written here.
+// plates.spec.ts both hold the page to nothing moving in it, card-page-sign.spec.ts holds the bar's
+// cross and the sign of a page that waits to their frames, and all three read what is written here.
+import { Page } from '@playwright/test'
 
 type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
 
@@ -7,7 +9,40 @@ type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, 
 export type Shift = { value: number, inPage: boolean, what: string }
 
 /** One frame of a page: how long after the page came, whether its content is drawn, what is outstanding. */
-export type Frame = { after: number, shown: boolean, pictures: number, fonts: boolean, faces: number }
+export type Frame = {
+  after: number, shown: boolean, pictures: number, fonts: boolean, faces: number,
+  /** The browser's own clock for the frame, in milliseconds: the one a stylesheet's animation runs by. */
+  clock: number,
+  /**
+   * How strongly the page's bar is seen, from 0 to 1. A page is put into the document in a frame
+   * in which it is not seen: its dialog fades in from the frame after.
+   */
+  barSeen: number,
+  /** Whether the bar's cross is drawn: the character, in the bar, with a box. */
+  control: boolean,
+  /** How strongly the sign of a page that waits is seen, from 0 to 1. 0 when the page has no sign. */
+  sign: number,
+  /** How long the sign's own clock has run, in milliseconds: it is seen once that is past half a second. */
+  signClock: number | null,
+  /** What the sign's status line says to a screen reader. */
+  told: string,
+}
+
+/** Answers the requests for an address only when let go, and all that were waiting then together. */
+export async function holdBack(page: Page, address: string | RegExp) {
+  let waiting: (() => void)[] | null = null
+  await page.route(address, async route => {
+    if (waiting) await new Promise<void>(done => waiting.push(done))
+    await route.continue()
+  })
+  return {
+    hold: () => { waiting = [] },
+    letGo: () => {
+      waiting?.forEach(done => done())
+      waiting = null
+    },
+  }
+}
 
 /**
  * Runs in the page before anything of it does (`page.addInitScript(watchThePage)`). It writes down
@@ -31,21 +66,33 @@ export const watchThePage = () => {
     if (!document.querySelector('.card-page')) return
     pageSince = performance.now()
     watcher.disconnect()
-    // From here on, frame by frame: whether a part of the sheet or the way back is drawn, how many
-    // pictures of the sheet have not arrived, whether a font is on its way and how many have come.
+    // From here on, frame by frame: whether a part of the sheet is drawn, how many pictures of the
+    // sheet have not arrived, whether a font is on its way and how many have come; and whether the
+    // bar has its cross, how strongly the sign of a page that waits is seen, and what it has told.
     const look = () => {
       const page = document.querySelector('.card-page')
       if (!page || frames.length === 600) return
+      const cross = page.querySelector('app-card-page-bar .close .cross')
+      const sign = document.querySelector('app-card-page-sign .sign')
+      let barSeen = page.querySelector('app-card-page-bar') ? 1 : 0
+      for (let el = page.querySelector('app-card-page-bar'); el; el = el.parentElement)
+        barSeen *= Number(getComputedStyle(el).opacity)
       frames.push({
         after: performance.now() - pageSince,
-        shown: Array.from(page.querySelectorAll('.sheet > *, app-card-page-bar .back'))
-          .some(el => el.checkVisibility({ visibilityProperty: true })),
+        clock: document.timeline.currentTime as number,
+        barSeen,
+        shown: Array.from(page.querySelectorAll('.sheet > *')).some(el => el.checkVisibility({ visibilityProperty: true })),
         // Not the pictures of the "Fan art" part: they are asked for when a reader comes near them,
         // and their places are held, so the page does not wait for them.
         pictures: Array.from(page.querySelectorAll<HTMLImageElement>('.sheet img'))
           .filter(picture => !picture.complete && !picture.closest('app-fan-art .piece')).length,
         fonts: document.fonts.status === 'loading',
         faces: Array.from(document.fonts).filter(face => face.status === 'loaded').length,
+        control: !!cross && cross.textContent.trim() === '×' && cross.checkVisibility({ visibilityProperty: true })
+          && cross.getBoundingClientRect().width > 0,
+        sign: sign ? Number(getComputedStyle(sign).opacity) : 0,
+        signClock: sign ? (sign.getAnimations()[0]?.currentTime as number ?? null) : null,
+        told: document.querySelector('app-card-page-sign [role="status"]')?.textContent ?? '',
       })
       requestAnimationFrame(look)
     }

@@ -45,7 +45,8 @@ const germanWith = (context: BrowserContext, rows: { [text: string]: string } = 
   context.route('**/assets/data/i18n/de.json', async route => {
     const response = await route.fetch()
     const file = await response.json()
-    for (const text of SENTENCES) file.other[text] = { Translated: null }
+    // With them the name of the cross of a card's page, which a guessed bird's card has in its bar.
+    for (const text of [...SENTENCES, 'Close']) file.other[text] = { Translated: null }
     for (const [text, Translated] of Object.entries(rows)) file.other[text] = { Translated }
     await route.fulfill({ response, json: file })
   })
@@ -153,14 +154,15 @@ test(marked, async ({ page, context, baseURL }) => {
   // A row's button holds a picture and no word: its name, English words round the bird's name, says its language.
   await expect(rows(page).first().locator('button.open')).toHaveAttribute('aria-label', `Open the card of ${inGerman(NAMED)}`)
   await expect(rows(page).first().locator('button.open')).toHaveAttribute('lang', 'en')
-  // A guessed bird's card, opened over the puzzle: the way back in its bar is the puzzle's sentence,
-  // handed to the card's page, and says that it is English like the page's own words.
+  // A guessed bird's card, opened over the puzzle: its bar has one control, the cross, and no way
+  // back in words. The cross's name is a row the language lacks, and says that it is English.
   await rows(page).first().locator('button.open').click()
-  const back = page.locator('.card-page-panel app-card-page-bar .back')
-  await expect(back).toHaveText('‹ Back to Birdle')
-  await expect(back.locator('span:not([aria-hidden])')).toHaveAttribute('lang', 'en')
-  await expect(back.locator('span:not([aria-hidden])')).toHaveAttribute('dir', 'ltr')
-  await back.click()
+  const cross = page.locator('.card-page-panel app-card-page-bar button.close')
+  await expect(page.locator('.card-page-panel app-card-page-bar button')).toHaveCount(1)
+  await expect(cross).toHaveAttribute('aria-label', 'Close')
+  await expect(cross).toHaveAttribute('lang', 'en')
+  await expect(cross).toHaveAttribute('dir', 'ltr')
+  await cross.click()
   await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   // The results.
@@ -210,7 +212,7 @@ test('a sentence of the puzzle the language has is shown in it and is not called
 }) => {
   await germanWith(context, {
     [TITLE_WORDS]: 'ein tägliches Wingspan-Rätsel', [WORDS.guessButton]: 'Raten', [WORDS.guessNumber]: 'Versuch {n}',
-    [WORDS.shareHint]: '1 Tipp', [WORDS.backTo]: 'Zurück zu {name}',
+    [WORDS.shareHint]: '1 Tipp', Close: 'Schließen',
   })
   await inGermanFor(page, baseURL)
   await refuseToCopy(page)
@@ -226,12 +228,12 @@ test('a sentence of the puzzle the language has is shown in it and is not called
   await expect(rows(page).first().locator('.label')).toHaveText('Versuch 3')
   await expect(rows(page).first().locator('.label')).not.toHaveAttribute('lang')
 
-  // The way back from a guessed bird's card is the puzzle's sentence with the puzzle's name in it.
+  // The cross of a guessed bird's card has its name in the language, and is not called English.
   await rows(page).first().locator('button.open').click()
-  const back = page.locator('.card-page-panel app-card-page-bar .back')
-  await expect(back).toHaveText('‹ Zurück zu Birdle')
-  await expect(back.locator('span:not([aria-hidden])')).not.toHaveAttribute('lang')
-  await back.click()
+  const cross = page.locator('.card-page-panel app-card-page-bar button.close')
+  await expect(cross).toHaveAttribute('aria-label', 'Schließen')
+  await expect(cross).not.toHaveAttribute('lang')
+  await cross.click()
   await expect(page.locator('.card-page-panel')).toHaveCount(0)
 
   await page.locator('button.hint').click()

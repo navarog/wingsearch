@@ -74,7 +74,8 @@ test('every icon in the list is drawn as one glyph of the icon font', async ({ p
   expect(glyphs, `glyphs drawn for "${control}", which is not an icon`).toBe(control.length)
 })
 
-test('the icons of the search form and of a card\'s dialog are each one glyph of the icon font', async ({ page }) => {
+test('the icons of the search form, of a bonus card and of a bird\'s page are each one glyph of the icon font; the page\'s bar draws none',
+  async ({ page }) => {
   const shown = async () => {
     await page.evaluate(() => document.fonts.ready)
     const icons = (await drawn(page, 'mat-icon.material-icons')).filter(icon => icon.width > 0)
@@ -110,17 +111,34 @@ test('the icons of the search form and of a card\'s dialog are each one glyph of
   await page.keyboard.press('Escape')
   await expect(languagePanel(page)).toHaveCount(0)
 
-  // A bird's dialog: its close button.
+  // What a card's dialog or page draws with the icon font, each of them one glyph of it.
+  const onCard = async () => {
+    await page.evaluate(() => document.fonts.ready)
+    const icons = (await drawn(page, '.cdk-overlay-container mat-icon.material-icons')).filter(icon => icon.width > 0)
+    for (const icon of icons) expect(icon.fonts, `what "${icon.name}" was drawn with`).toEqual(ONE_GLYPH)
+    return [...new Set(icons.map(icon => icon.name))].sort()
+  }
+
+  // A bonus card's dialog: its close button, and the mark of the note beside each of its rulings.
+  await page.goto('card/1000')
+  await expect(page.getByRole('dialog')).toHaveAccessibleName('Anatomist')
+  await expect(page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).locator('mat-icon')).toBeVisible()
+  const inDialog = await onCard()
+  expect(inDialog).toEqual(['close', 'info_outline'])
+
+  // A bird's page: none in its bar. The cross of the bar is a character of a font the device has, so
+  // that a page whose files are late can be left (card-page.spec.ts holds the cross itself). Under
+  // the bar the page draws one icon, the mark of the note beside each of its rulings.
   await page.goto('card/182')
   await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')
-  const close = page.getByRole('dialog').getByRole('button', { name: 'Close' }).locator('mat-icon')
-  await expect(close).toBeVisible()
-  await page.evaluate(() => document.fonts.ready)
-  const [icon] = await drawn(page, '.cdk-overlay-container mat-icon.material-icons')
-  expect(icon.name).toBe('close')
-  expect(icon.fonts).toEqual(ONE_GLYPH)
+  await expect(page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true })).toBeVisible()
+  await expect(page.locator('app-card-page-bar').locator('mat-icon, .material-icons')).toHaveCount(0)
+  // On a phone the related rulings are folded under their heading, and what a closed fold holds is not drawn.
+  for (const line of await page.getByRole('dialog').locator('details.related:not([open]) > summary').all()) await line.click()
+  const onPage = await onCard()
+  expect(onPage).toEqual(['info_outline'])
 
-  // Every icon these two views show is in the list. (The list may hold more: an icon of a view
+  // Every icon these four views show is in the list. (The list may hold more: an icon of a view
   // this test does not open is covered by the test above.)
-  for (const name of [...inPanel, ...inPicker, icon.name]) expect(ICONS).toContain(name)
+  for (const name of [...inPanel, ...inPicker, ...inDialog, ...onPage]) expect(ICONS).toContain(name)
 })
