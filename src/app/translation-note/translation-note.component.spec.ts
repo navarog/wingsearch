@@ -318,6 +318,69 @@ describe('TranslationNoteComponent', () => {
       expect(at.bottom).toBeLessThanOrEqual(window.innerHeight)
     })
 
+    it('begins no further back than what holds it, where that is narrower than the box: a drawn card can stand beside it', () => {
+      show(MACAW)
+      press()
+      const width = box().offsetWidth
+      press()
+      const wide = document.documentElement.clientWidth
+      expect(wide).withContext('the specs\' window has room for a column beside what holds the note').toBeGreaterThan(width + 108)
+      // What holds the note is 60px narrower than the box and begins 100px into the window, as the
+      // column beside a card does; the mark stands at its far end, where the box's own far edge is.
+      el.style.cssText = `position: fixed; top: 0; left: 100px; width: ${width - 60}px; height: 40px`
+      note().style.cssText = 'position: absolute; right: 0; top: 0'
+      press()
+      const at = box().getBoundingClientRect()
+      const holder = el.querySelector('.page').getBoundingClientRect()
+      expect(holder.left).toBe(100)
+      expect(mark().getBoundingClientRect().right).toBeLessThanOrEqual(holder.right)
+      // Not hung back from the mark by its whole width, which would reach 60px over what stands before the holder.
+      expect(at.left).toBe(holder.left)
+      expect(at.right).toBeLessThanOrEqual(wide - 8)
+      expect(at.top).toBeGreaterThanOrEqual(mark().getBoundingClientRect().bottom)
+    })
+
+    it('is no wider than the window has room from where its holder begins, and has its own width again elsewhere', async () => {
+      show(MACAW)
+      press()
+      const width = box().offsetWidth
+      press()
+      const wide = document.documentElement.clientWidth
+      expect(wide).withContext('the specs\' window has room for a column beside what holds the note').toBeGreaterThan(width + 108)
+      // What holds the note begins where the window has 40px less than the box's width left.
+      const from = wide - 8 - width + 40
+      el.style.cssText = `position: fixed; top: 0; left: ${from}px; width: ${width - 100}px; height: 40px`
+      note().style.cssText = 'position: absolute; right: 0; top: 0'
+      press()
+      const at = box().getBoundingClientRect()
+      expect(at.left).toBe(from)
+      expect(at.width).toBe(width - 40)
+      expect(at.right).toBeLessThanOrEqual(wide - 8)
+      // Put in its place again, as when the page scrolls: it is the same box.
+      window.dispatchEvent(new Event('resize'))
+      await new Promise(done => requestAnimationFrame(() => done(undefined)))
+      expect(box().getBoundingClientRect().width).toBe(width - 40)
+      // Closed and opened where its holder is wide, it has its own width again.
+      press()
+      el.style.cssText = `position: fixed; top: 0; left: 20px; width: ${width + 80}px; height: 40px`
+      press()
+      expect(box().getBoundingClientRect().width).toBe(width)
+    })
+
+    it('hangs back from its mark, its far edge at the mark\'s, where what holds it is wider than the box', () => {
+      show(MACAW)
+      press()
+      const width = box().offsetWidth
+      press()
+      el.style.cssText = `position: fixed; top: 0; left: 20px; width: ${width + 80}px; height: 40px`
+      note().style.cssText = 'position: absolute; right: 0; top: 0'
+      press()
+      const at = box().getBoundingClientRect()
+      const icon = (mark().querySelector('mat-icon') ?? mark()).getBoundingClientRect()
+      expect(Math.abs(at.right - icon.right)).toBeLessThanOrEqual(1)
+      expect(at.left).toBeGreaterThan(el.querySelector('.page').getBoundingClientRect().left)
+    })
+
     it('stands beside its mark, with nothing moved, where the window has no room under it and has room at its far side', () => {
       show(MACAW)
       // What holds the note ends 80px into the window, and the mark stands inside its edge.

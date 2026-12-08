@@ -26,9 +26,11 @@ export interface NoteParts {
    */
   side?: 'either' | 'below'
   /**
-   * What a box that stands beside the mark stands clear of: it begins where this ends. The mark
-   * itself where nothing is said; a note whose mark stands inside the edge of what holds its texts
-   * names that.
+   * What holds the texts a box that opens downward is about. A box that stands beside the mark
+   * stands clear of it: it begins where this ends. A box under the mark that is narrower than the
+   * window begins no further back than this begins, and is cut to the room the window has from
+   * there. The mark itself where nothing is said; a note whose mark stands inside the edge of
+   * what holds its texts names that.
    */
   clear?: () => Element
   /** Told when the box has opened and when it has closed. */
@@ -234,13 +236,17 @@ export class NoteBox {
 
   /**
    * Under the mark, or over it where the window has no room below (`either`), and never out of the
-   * window. A box that opens downward only never stands over its mark, where the texts it is about
-   * are. Where the window has no room for it under the mark and has room at the mark's far side, it
-   * stands beside the mark, and nothing is moved. Where it has neither, a box that was asked for by
-   * a press or by the keyboard gets the room: what the mark scrolls with is moved up by what the box
-   * lacks, as far as the mark stays in sight, and the box is cut to what is left and scrolls inside.
-   * Under the mouse nothing is moved, and a box that would have no room to speak of is not shown
-   * (the answer says so).
+   * window.
+   *
+   * A box that opens downward only never stands over its mark, where the texts it is about are.
+   * Under its mark a box that is narrower than the window begins no further back than what holds
+   * those texts (`clear`), and is no wider than the window has room from there. Where the window
+   * has no room for it under the mark and has room at the mark's far side, it stands beside the
+   * mark, and nothing is moved. Where it has neither, a box that was asked for by a press or by
+   * the keyboard gets the room: what the mark scrolls with is moved up by what the box lacks, as
+   * far as the mark stays in sight, and the box is cut to what is left and scrolls inside. Under
+   * the mouse nothing is moved, and a box that would have no room to speak of is not shown (the
+   * answer says so).
    */
   private place(asked: boolean): boolean {
     const box = this.parts.box()
@@ -248,6 +254,8 @@ export class NoteBox {
     const icon = (mark.querySelector('mat-icon') ?? mark).getBoundingClientRect()
     const wide = document.documentElement.clientWidth
     const tall = window.innerHeight
+    // As wide as its stylesheet makes it, whatever an earlier placing left on it.
+    box.style.maxWidth = ''
     const width = box.offsetWidth
     let left = Math.max(EDGE, Math.min(icon.left + icon.width / 2 - width / 2, wide - width - EDGE))
     let top = icon.bottom + GAP
@@ -262,12 +270,27 @@ export class NoteBox {
         left = edge
         top = tall - EDGE - height
       } else {
-        if (asked && lacks > 0) top -= this.makeRoom(mark, Math.min(lacks, icon.top - HEAD))
-        const room = Math.round(tall - EDGE - top)
-        if (!asked && !this.open() && room < Math.min(height, LEAST)) return false
-        box.style.maxHeight = `${Math.max(room, 0)}px`
         // Its far edge at the mark's, as the line it hangs from ends there.
         left = Math.max(EDGE, Math.min(icon.right - width, wide - width - EDGE))
+        // A box that is narrower than the window keeps to the column of its texts: it begins no
+        // further back than what holds them begins, and is no wider than the window has room from
+        // there. On a page with two columns the drawn card stands beside that column, and a box
+        // hung back from the mark by its whole width would lie over the card. A box that is as
+        // wide as the window lets it be has no column to keep to.
+        const held = this.parts.clear?.().getBoundingClientRect().left
+        let lacking = lacks
+        if (held !== undefined && width < wide - 2 * EDGE && left < held) {
+          left = held
+          if (left + width > wide - EDGE) {
+            // Narrower, and so taller: what it lacks under the mark is counted again.
+            box.style.maxWidth = `${Math.floor(wide - EDGE - left)}px`
+            lacking = top + box.offsetHeight - (tall - EDGE)
+          }
+        }
+        if (asked && lacking > 0) top -= this.makeRoom(mark, Math.min(lacking, icon.top - HEAD))
+        const room = Math.round(tall - EDGE - top)
+        if (!asked && !this.open() && room < Math.min(box.offsetHeight, LEAST)) return false
+        box.style.maxHeight = `${Math.max(room, 0)}px`
       }
     } else {
       const height = box.offsetHeight

@@ -505,6 +505,41 @@ test.describe('at 1000px wide', () => {
   }
 })
 
+// From 761px the page has two columns, and up to 819px the column beside the card is narrower than
+// the box. The box keeps to that column: it lies over none of the drawn card, whose texts it names.
+const overTheCard = (page: Page) => page.evaluate(() => {
+  const box = document.querySelector('.cdk-overlay-container app-translation-note .box').getBoundingClientRect()
+  const card = document.querySelector('.cdk-overlay-container .card-wrapper .card-content').getBoundingClientRect()
+  const wide = Math.min(box.right, card.right) - Math.max(box.left, card.left)
+  const tall = Math.min(box.bottom, card.bottom) - Math.max(box.top, card.top)
+  return wide > 0 && tall > 0 ? Math.round(wide * 10) / 10 : 0
+})
+const BESIDE_THE_CARD = [
+  'a bird whose name is Wikidata\'s and whose other texts are a machine\'s',
+  'a bird none of whose four texts is printed, which is the longest box',
+  'a hummingbird with a name from Wikidata',
+]
+
+for (const [width, height] of [[761, 800], [768, 1024], [800, 800], [819, 800]]) {
+  test.describe(`at ${width}x${height}, where the column beside the card is narrower than the box`, () => {
+    test.use({ viewport: { width, height } })
+    for (const name of BESIDE_THE_CARD) {
+      test(`${name}: the open box lies over none of the drawn card, and its buttons take a press`, async ({ page, isMobile }) => {
+        test.skip(isMobile, 'a window of this width is a desktop\'s')
+        const kind = KINDS[name]
+        await open(page, kind.id)
+        await mark(page).click()
+        await expect(box(page)).toBeVisible()
+        expect(await overTheCard(page), 'pixels of the drawn card\'s width under the box').toBe(0)
+        expect(await placed(page)).toEqual({ inside: true, whole: true, over: [], sideways: 0 })
+        for (const control of await box(page).getByRole('button').all()) {
+          expect(await takesPress(control), `"${await words(control)}" takes a press at its middle`).toBe(true)
+        }
+      })
+    }
+  })
+}
+
 test.describe('the footer', () => {
   const sentence = (page: Page) => page.locator('footer .translated')
 
