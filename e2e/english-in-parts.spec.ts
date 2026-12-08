@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { COUNTS, LINE, MORE, QUESTION, SAYS } from './count-lines'
 import { test, expect, openFilters } from './fixtures'
+import { fromOwnServer } from './own-server'
 
 // English inside another language says that it is English, in the parts of the site that say
 // their texts through their component: one view of each, in German. The German file is answered
@@ -20,7 +21,8 @@ type Rows = { [text: string]: string | null }
 /** The build's German file with `rows` set: a text for a row the language has, `null` for one it lacks. */
 const germanWith = (context: BrowserContext, rows: Rows) =>
   context.route('**/assets/data/i18n/de.json', async route => {
-    const response = await route.fetch()
+    const response = await fromOwnServer(route)
+    if (!response) return
     const file = await response.json()
     for (const [text, Translated] of Object.entries(rows)) file.other[text] = { Translated }
     await route.fulfill({ response, json: file })
@@ -388,7 +390,8 @@ test.describe('on a screen with two device pixels to a CSS pixel', () => {
     const PLATE = Number(Object.keys(plates).find(id => plates[id].large === 'scan' && !plates[id].licence))
     expect(Number.isFinite(PLATE), 'a plate with a larger picture').toBe(true)
     await context.route('**/assets/data/plates.json', async route => {
-      const response = await route.fetch()
+      const response = await fromOwnServer(route)
+      if (!response) return
       const file = await response.json()
       file.plates[PLATE].large = 'upscaled'
       await route.fulfill({ response, json: file })

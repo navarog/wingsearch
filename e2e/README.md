@@ -32,6 +32,9 @@ The count without cookies is no exception to that:
 the site sends it under its published name alone,
 so a build served here asks the counter for nothing,
 and a test in which it did would fail as for any other host.
+A test also fails when a handler that answers its page with a file of the build (the stand-in of the count, or a handler of the test's own) asked the tests' server for that file and got no answer,
+with one sentence that names each such file:
+see "When the tests' own server does not answer" below.
 
 [own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself.
 On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
@@ -66,7 +69,7 @@ whatever they answered about Google Analytics.
 The site counts only under its published name,
 so [count-stand-in.ts](count-stand-in.ts) shows the build under that name:
 the browser asks for `https://navarog.github.io/wingsearch/…`,
-every such request is answered from the local server that serves the build,
+every such request is answered from the local server that serves the build (which the stand-in asks through `fromOwnServer`, see "When the tests' own server does not answer"),
 and a request to a count address is answered by the stand-in and written down with its method,
 its fields,
 every header and its body.
@@ -2347,6 +2350,162 @@ with the pages `tools/card-pages` writes),
 and `404.html` with status 404 for any other path without a file,
 which still opens the app.
 `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by hand.
+
+### When the tests' own server does not answer
+
+A test can fail with this error.
+Where the page could do without the file it is the test's only error:
+
+```
+Error: The tests' own server did not answer for http://127.0.0.1:4173/wingsearch/assets/icons/png/wild-glow.webp (route.fetch: socket hang up (ECONNRESET)): the page was told that this request failed, whatever else this test reports may come of that, and "When the tests' own server does not answer" in e2e/README.md says what it means.
+```
+
+It means that the tests' own machinery failed, and says nothing against the site.
+Some handlers answer a page's request with a file of the build that they ask `pages-server.mjs` for themselves:
+the stand-in for the counter does it for every file of the site,
+which it shows under the published name (`count-stand-in.ts`),
+one test of `count.spec.ts` does the same by itself,
+and four specs do it for a file that they change on its way to the page (a language file, the plates' credits, a bird's part).
+Every such handler asks through `fromOwnServer` of [own-server.ts](own-server.ts).
+Some specs also ask the server from Node without a handler, with `request.get`, `page.request.get` or `context.request.get`.
+Those do not go through the helper and need not:
+one that is lost fails its test with one error at the line that asks,
+`apiRequestContext.get: socket hang up (ECONNRESET)`,
+with the address in its call log.
+They ask through an agent of the same kind, so the mend below is theirs as well.
+When the server does not answer,
+the page is told that its request failed,
+as a browser is told when a server hangs up,
+and the address and the error's words are written down for the test that is running.
+The test goes on to its end.
+There the guard of every test (`fixtures.ts`) looks for requests to another host first,
+as it always did,
+then fails the test with that sentence,
+and only after that would look at what went wrong in the page:
+the request that failed is among that,
+and is not reported a second time.
+An error of the page that has nothing to do with the lost file is not shown in that run either: it shows in the next run, where the server answers.
+"Does not answer" is one of three things:
+an error that Node names by a code of the system's (`ECONNRESET` for a connection that was closed or reset, `ECONNREFUSED` for a server that is gone),
+no answer in the request's time,
+or an answer whose connection ended before the answer was whole,
+of which Playwright says `route.fetch: aborted`.
+An error of any other kind is thrown on as it always was:
+a context that was closed under its handler,
+and a mistake in what the handler asked,
+which Node names by a code of its own that begins with `ERR_` (an address that is none gives `route.fetch: Invalid URL`).
+Where the test needed the file, the test's own failure is reported first, and the sentence after it says what that failure may have come of.
+**Only a test that has the guard is failed in this way.**
+The guard says which test it watches, from before the test's own code runs to its look at the test's end, and only for such a test does the helper write a failed request down.
+Under the plain `test` of `@playwright/test` (which `own-server.spec.ts` and `visual-diff.spec.ts` have),
+in a `beforeAll`,
+which runs before the guard begins,
+and once the guard has looked,
+the helper throws the error on:
+nothing would read what it wrote down,
+and a test that lost a file would pass.
+Such a test fails as it did before there was a helper, with `route.fetch: socket hang up (ECONNRESET)` and the address in its call log, and after it with the step the test was at.
+No spec asks through the helper in one of those places today, and a test whose handler asks the server takes its `test` from `fixtures.ts`.
+**Nothing is asked a second time.**
+`route.fetch` can ask again by itself after a connection that was reset (`maxRetries`),
+and no handler sets it:
+a request that would have passed at the second try is a failure here,
+as a test is (`retries: 0`).
+**A handler never calls `route.fetch` itself**; `test/own-server.test.mjs` fails on one that does.
+[own-server.spec.ts](own-server.spec.ts) holds the helper to all of this.
+A test of the suite cannot fail and be green,
+so the spec starts a run of Playwright of its own (`own-server.planted.config.ts`) over the tests of `own-server.planted.ts`,
+a file that is no spec and that the suite itself never runs.
+That run goes against a server the spec makes,
+which does not answer for some files,
+each in another way:
+it hangs up,
+resets the connection,
+ends it in the middle of its answer,
+stays silent,
+or is gone.
+The spec reads from the run's report that each of those tests failed once, with the sentence and the words Playwright has for that way.
+It reads that a test whose handler asked for something that is no address, and a test without the guard, failed as before, with the error of `route.fetch` and without the sentence.
+And it reads that a test whose files are all answered passed.
+The run keeps its files in the folder of the test that started it, so it empties nothing of the suite's `test-results`.
+It took 6.9 s on 8 Dec 2026, on a machine of 64 cores under a load of 24: every failing test of that run ends its worker, and the next test starts a new one.
+
+**A red job that says it** says nothing against the commit it ran on.
+A person can run the job again by hand, as was done on 7 Dec 2026; the tests themselves ask nothing twice.
+That it happened is worth writing down where the next reader finds it,
+with the sentence as the log has it:
+the server answers from files on the job's own machine,
+and the one cause that was found is mended (below),
+so the sentence then has a cause that is not known yet.
+A second time is a reason to look at the server and at the machine, not at the site.
+
+**How it came about.**
+On 7 Dec 2026 the run of the workflow that deploys `master` failed in one browser test, of `way-back.spec.ts` on the desktop, in the job of its tenth shard.
+The same test had passed on the same tree in the pull request's own run before it, and it passed when the failed job was run again.
+The log had two errors, and neither said what had happened:
+
+```
+Error: route.fetch: socket hang up (ECONNRESET)
+Call log:
+  - → GET http://127.0.0.1:4173/wingsearch/assets/icons/png/wild-glow.webp
+   at count-stand-in.ts:160
+
+Error: expect(locator).toHaveCount(expected) failed
+Locator:  locator('.card-page.arriving')
+Expected: 0
+Received: 1
+  - Test ended.
+   at shown (e2e/way-back.spec.ts:91:53)
+```
+
+Nothing answered the page's request,
+so the card's page went on waiting for its file,
+and an error that is thrown in a handler fails the test and ends it where it stands:
+the second error is only the step the test was at.
+The cause was a connection that the server closed in the moment the next request was written on it.
+Node's plain server closes a connection that is kept open and has had nothing to do for five seconds (`keepAliveTimeout`);
+Node 22.23.5 adds a second to that and tells the other side `Keep-Alive: timeout=5` all the same.
+`route.fetch` asks through an agent of its browser context that keeps its connections (`new http.Agent({ keepAlive: true })` in the installed Playwright),
+has no time of its own after which it lets one go,
+and writes the next request on the connection that was used last,
+however long that has waited.
+A list that is loaded through the stand-in leaves over a hundred such connections behind, and whatever the page asks for six seconds later is written on them.
+Node's documentation,
+in the words of the installed type definitions (`@types/node`),
+has the case under `request.reusedSocket`:
+"if server closes connection at unfortunate time, client may run into a 'ECONNRESET' error".
+
+**What was measured** (Node 22.23.5, Playwright 1.65.2, on a machine of 64 cores with a load of 33 to 71, 7 and 8 Dec 2026).
+The server closed a connection 6,019 to 6,020 ms after its last answer.
+A plain script that asked again on a kept connection after a pause of 5,970 to 6,050 ms lost 6 of 1,458 requests, all at pauses of 5,999 and 6,000 ms.
+Through `route.fetch`, as the stand-in asks, with 24 files asked for 5.9 to 6.04 s after a list had loaded: 18 of 2,784 requests were lost, in 4 of 116 visits, 17 of them with the words of the job.
+The stand-in itself,
+with a card opened 5.2 to 5.7 s after the list had come to rest:
+2 of 291 visits lost a request,
+both with the words of the job,
+with the card opened 5.34 and 5.35 s after the rest.
+"Rest" there is half a second without a request (Playwright's `networkidle`), so a connection had then waited that half second and more since the server's last answer on it.
+The test that failed, run 40 times as it was: no failure.
+So it takes a request on a connection that has waited six seconds to within some milliseconds, and most runs of most tests make none.
+A page that asks the server itself,
+as the pages of most tests do,
+lost none of 2,784 requests at the same pauses;
+whether the browser asks again by itself there,
+or never writes on such a connection,
+was not looked into.
+
+**The mend** is one line of `pages-server.mjs`,
+`server.keepAliveTimeout = 0`:
+the server never closes a kept connection that has nothing to do,
+and whoever asked closes it,
+a browser context when the context is closed.
+With it a connection was still open after 130 s,
+and the same three measurements lost 0 of 1,458 requests,
+0 of 2,784 in 116 visits,
+and none in the 240 visits of the stand-in that were made with it (291 were made without).
+The stand-in's two numbers are small and would not carry the claim alone; the first measurement carries it, because with the mend the server closes no such connection at all.
+`test/own-server.test.mjs` holds the server to it: a connection that has waited seven seconds takes the next request.
+Not measured: the workflow's own machines, and the Node the workflow installs (22.23.2), of which it was not looked up whether it adds the second; the mend does not depend on it.
 
 ## Visual comparison
 

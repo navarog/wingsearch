@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { ANALYTICS, test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
+import { fromOwnServer } from './own-server'
 import { device } from './analytics-stand-in'
 import { onPictures, paintedTexts } from './contrast'
 import {
@@ -374,7 +375,9 @@ test.describe(`the build as it is (${STATE})`, () => {
       const url = new URL(route.request().url())
       // As fixtures.ts does it: the site's own files are served, everything else is refused.
       if (url.origin !== LIVE_ORIGIN) return route.abort('blockedbyclient')
-      return route.fulfill({ response: await route.fetch({ url: new URL(baseURL).origin + url.pathname + url.search }) })
+      const response = await fromOwnServer(route, { url: new URL(baseURL).origin + url.pathname + url.search })
+      if (!response) return
+      return route.fulfill({ response })
     })
     context.on('requestfailed', request => {
       if (COUNTER.test(request.url())) ended.push(`${request.method()} ${request.url()} ${request.failure()?.errorText}`)

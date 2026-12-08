@@ -1099,6 +1099,23 @@ or a request to any other host:
 so no test reaches another server,
 and the only ones a page may even attempt are the analytics tag's after Accept.
 The count without cookies is sent from the published site alone, so the build under test never attempts it.
+**A handler that answers a page with a file of the build asks the tests' own server for it through `fromOwnServer` (`e2e/own-server.ts`), never with `route.fetch` itself.**
+When that server does not answer, the page is told that its request failed, and the test fails at its end with one sentence that names the file and the error's words; nothing is asked a second time.
+What fails the test is the guard of `e2e/fixtures.ts`,
+so **a test whose handler asks the server takes its `test` from `e2e/fixtures.ts`**:
+under any other `test`,
+and in a `beforeAll`,
+the helper throws the error on and the test fails as it did before there was a helper.
+`e2e/pages-server.mjs` never closes a connection that is kept open and has nothing to do.
+Node's server closes one after five seconds by default,
+and that close is how such a request was lost on 7 Dec 2026 (see "When the tests' own server does not answer" in [e2e/README.md](e2e/README.md)).
+`e2e/own-server.spec.ts` starts a run of tests that are made to fail (`e2e/own-server.planted.ts`),
+against a server that does not answer in each of the ways a server can (it hangs up, resets the connection, cuts its answer short, stays silent, or is gone),
+and holds each to failing once,
+with that sentence,
+and a test without the guard and one whose handler asked for something that is no address to failing as before,
+without it.
+`test/own-server.test.mjs` holds the server to keeping a connection that has had nothing to do for seven seconds, and the browser tests to no `route.fetch` outside the helper.
 `e2e/count.spec.ts` shows the build under the published name,
 with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
 and holds the count:
