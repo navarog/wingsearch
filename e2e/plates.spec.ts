@@ -11,10 +11,12 @@ import { QUESTION } from './count-lines'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // one more option of the "Bird display" select, which the filter panel shows only while the search
-// text is `images`. Chosen, a bird that has a plate is painted with it in the list and on its card,
-// and the bird's page shows the plate whole with its credit under it; a bird without one keeps its
-// silhouette and its page has no plate. With the silhouettes or another pack chosen nothing of the
-// pack is requested and no page has a plate. Each test runs at 1280x800 and at 390x844, and the
+// text is `images`. Chosen, a bird that has a plate is painted with it in the list and on its card;
+// a bird without one keeps its silhouette. The page of a bird that has a plate shows the plate whole
+// with its credit under it whatever is chosen, and a bird without one has no plate on its page. With
+// the silhouettes or another pack chosen the list and the cards ask for nothing of the pack, and a
+// bird's page for its own plate and the credits (display-and-plate.spec.ts holds that page for the
+// visitor who chose nothing). Each test runs at 1280x800 and at 390x844, and the
 // guard in fixtures.ts applies here too: no test reaches the sources the credits link to, which
 // are Wikimedia Commons and the Internet Archive.
 
@@ -370,7 +372,8 @@ async function find(page: Page, scientific: string) {
   return tiles(page).first()
 }
 
-test('with nothing chosen, nothing of the pack is requested, and the panel has no control for the plates', async ({ page, context }) => {
+test('with nothing chosen, the list asks for nothing of the pack and the panel has no control for the plates; '
+  + 'a bird\'s page asks for its own plate', async ({ page, context }) => {
   const seen = watch(context)
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
@@ -379,37 +382,52 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
   await expect(page.locator('.plates-toggle, .plates-credits, .assetPack-select')).toHaveCount(0)
   await expect(page.locator('mat-expansion-panel')).not.toContainText(/historical plates|(picture|plate) credits/i)
 
-  // More than the first screen: three more pages of the grid, then the page of a bird that has a
-  // plate, down to its end, which is where a plate would stand on a phone.
+  // More than the first screen: three more pages of the grid. No card of them is painted with a
+  // plate, and nothing of the pack is asked for.
   for (const count of [36, 54, 72]) {
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
     await expect(tiles(page)).toHaveCount(count)
   }
+  await expect(platesInGrid(page)).toHaveCount(0)
+  await page.waitForLoadState('networkidle')
+  expect(seen.plates, 'plate pictures requested by the list with nothing chosen').toEqual([])
+  expect(seen.larger, 'larger plate pictures requested by the list with nothing chosen').toEqual([])
+  expect(seen.credits, 'credits file requested by the list with nothing chosen').toEqual([])
+
+  // The page of a bird that has a plate: its card is the silhouette, without the printed beak a
+  // card has under a plate, and the plate stands in its own place with its credit under it.
   const grackle = await find(page, GRACKLE.scientific)
   await expect(art(grackle)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${GRACKLE.id}\\.webp`))
   await expect(grackle.locator('.beak')).toHaveCount(0)
   await grackle.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names.en)
+  await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${GRACKLE.id}\\.webp`))
+  await expect(dialog.locator('app-bird-card .beak.printed')).toHaveCount(0)
+  await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+  const whole = pagePlate(dialog).getByRole('img')
+  await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
+  await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(GRACKLE.id))
+  await expect(facts(dialog)).toHaveText(
+    [GRACKLE.credit, scanLine(text => text, GRACKLE.scanBy), GRACKLE.ground + GRACKLE.detail])
+  await expect(credit(dialog).locator('.note')).toHaveText(BEAK_NOTE)
+  // And the page of a bird the site has no plate for, down to its end, which is where a plate
+  // would stand on a phone.
+  await page.keyboard.press('Escape')
+  await expect(dialog).toHaveCount(0)
+  const booby = await find(page, BOOBY.scientific)
+  await booby.click()
+  await expect(dialog.locator('app-bird-card .title')).toHaveText(BOOBY.names.en)
   await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
-  // And the page of a bird whose plate is from a book at the Internet Archive.
-  await page.keyboard.press('Escape')
-  await expect(dialog).toHaveCount(0)
-  const woodpecker = await find(page, WOODPECKER.scientific)
-  await expect(art(woodpecker)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${WOODPECKER.id}\\.webp`))
-  await woodpecker.click()
-  await expect(dialog.locator('app-bird-card .title')).toHaveText(WOODPECKER.names.en)
-  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()
-  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
-  await expect(pagePlate(dialog)).toHaveCount(0)
 
+  // Of the pack, the one page asked for the credits and for its own picture, once each.
   await page.waitForLoadState('networkidle')
-  expect(seen.plates, 'plate pictures requested with nothing chosen').toEqual([])
-  expect(seen.larger, 'larger plate pictures requested with nothing chosen').toEqual([])
-  expect(seen.credits, 'credits file requested with nothing chosen').toEqual([])
+  expect([...seen.plates, ...seen.larger].map(url => pageFile(GRACKLE.id).test(url)), 'pictures of the pack that were asked for')
+    .toEqual([true])
+  expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
   expect(seen.sources).toEqual([])
 })
 
@@ -422,7 +440,8 @@ test('the "Bird display" list offers the silhouettes first and the historical pl
   await expect(page.getByRole('option', { selected: true })).toHaveText('Silhouettes')
 })
 
-test('with another pack chosen, no plate picture and no credits file is requested', async ({ page, context }) => {
+test('with another pack chosen, the list asks for nothing of the pack, '
+  + 'and a bird\'s page shows the plate beside a card in the chosen pack\'s picture', async ({ page, context }) => {
   const seen = watch(context)
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
@@ -433,30 +452,40 @@ test('with another pack chosen, no plate picture and no credits file is requeste
   await expect(packDialog(page).getByRole('button', { name: CREDITS_NAME })).toHaveCount(0)
   await packDialog(page).getByRole('button', { name: 'Close' }).click()
 
-  // A bird that has a plate and a picture in the chosen pack: the pack's picture, and no plate on its page.
+  // Two pages of every bird, so the count is over more than one card: no card is painted with a
+  // plate and nothing of the pack is asked for.
+  await searchBox(page).fill('')
+  await expect(tiles(page).nth(17)).toBeVisible()
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  await expect(tiles(page).nth(35)).toBeVisible()
+  await expect(platesInGrid(page)).toHaveCount(0)
+  await page.waitForLoadState('networkidle')
+  expect(seen.plates, 'plate pictures requested by the list with another pack chosen').toEqual([])
+  expect(seen.larger, 'larger plate pictures requested by the list with another pack chosen').toEqual([])
+  expect(seen.credits, 'credits file requested by the list with another pack chosen').toEqual([])
+
+  // A bird that has a plate and a picture in the chosen pack: the pack's picture in the list and on
+  // the card of its page, and the plate in its own place on that page, with its credit.
   const robin = await find(page, ROBIN.scientific)
   await expect(art(robin)).toHaveAttribute('style', new RegExp(`assets/cards/birds-robbie/${ROBIN.id}\\.webp`))
   await expect(robin.locator('.beak')).toHaveCount(0)
   await robin.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(ROBIN.name)
-  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
-  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
-  await expect(pagePlate(dialog)).toHaveCount(0)
+  await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-robbie/${ROBIN.id}\\.webp`))
+  await expect(dialog.locator('app-bird-card .beak.printed')).toHaveCount(0)
+  await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+  const whole = pagePlate(dialog).getByRole('img')
+  await expect(whole).toHaveAttribute('src', await pageSrc(page, ROBIN.id))
+  await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(ROBIN.id))
+  await expect(facts(dialog)).toHaveText([ROBIN.credit, sourceLine(text => text), ROBIN.ground + ROBIN.detail])
   await page.keyboard.press('Escape')
   await expect(dialog).toHaveCount(0)
 
-  // And two pages of every bird, so the count is over more than one card. At least two: a card has
-  // just been closed, and once in some fifty runs the list was then two pages long before the scroll.
-  await searchBox(page).fill('')
-  await expect(tiles(page).nth(17)).toBeVisible()
-  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
-  await expect(tiles(page).nth(35)).toBeVisible()
-
   await page.waitForLoadState('networkidle')
-  expect(seen.plates, 'plate pictures requested with another pack chosen').toEqual([])
-  expect(seen.larger, 'larger plate pictures requested with another pack chosen').toEqual([])
-  expect(seen.credits, 'credits file requested with another pack chosen').toEqual([])
+  expect([...seen.plates, ...seen.larger].map(url => pageFile(ROBIN.id).test(url)), 'pictures of the pack that were asked for')
+    .toEqual([true])
+  expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
   expect(seen.sources).toEqual([])
 })
 

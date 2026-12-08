@@ -1,4 +1,7 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { PNG } from 'pngjs'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
@@ -20,6 +23,14 @@ import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
 // These tests do load pages without a connection, and the guard in fixtures.ts still fails them
 // on a request that fails: each test names the few it expects to (`guard.mayFail`).
 test.use({ serviceWorkers: 'allow' })
+
+/**
+ * The credits of the historical plates, by card id: a bird has a plate exactly when it has a credit.
+ * `page` is where its scan is from, which the credit links to, and `large` says that the plate has
+ * a larger picture for a screen with more device pixels.
+ */
+const PLATES: Record<string, { page: string, large?: string }> =
+  JSON.parse(readFileSync(join(__dirname, '..', 'src/assets/data/plates.json'), 'utf8')).plates
 
 /** The page and what it is made of, as paths under the site's folder. */
 const path = (url: string, baseURL: string) => url.slice(baseURL.length).replace(/\?.*$/, '')
@@ -119,6 +130,13 @@ async function scrollToTile(page: Page, tile: Locator) {
 const notShown = (shown: string[]) =>
   new RegExp(`/assets/cards/birds/(?!(?:${shown.map(bird => bird.match(/(\d+)\.webp$/)[1]).join('|')})\\.webp$)\\d+\\.webp$`)
 
+/**
+ * The id of each tile's card, in the list's order: a bird's tile names it in the address of its
+ * picture. Nothing for another kind of tile.
+ */
+const cardsOfTiles = (page: Page) => tiles(page).evaluateAll(all => all.map(tile =>
+  Number(tile.querySelector<HTMLElement>('.content-wrapper')?.style.backgroundImage.match(/\/(\d+)\.webp/)?.[1] ?? 0)))
+
 /** The first screen, the filter panel and a card opened from the list, all with every picture. */
 async function expectWholeFirstScreen(page: Page, lost: string[]) {
   await expect(tiles(page)).toHaveCount(18)
@@ -127,8 +145,12 @@ async function expectWholeFirstScreen(page: Page, lost: string[]) {
   expect(await brokenPictures(page), 'broken pictures on the first screen, with the filter panel open').toEqual([])
   expect(lost, 'requests that failed on the first screen').toEqual([])
 
-  await scrollToTile(page, tiles(page).first())
-  await tiles(page).first().click()
+  // The first bird of the list that has no historical plate. The page of a bird that has one asks
+  // for the plate's credit and its picture as well, and what that page is without a connection
+  // has tests of its own below; which bird the list begins with is not what this one stands on.
+  const plain = tiles(page).nth((await cardsOfTiles(page)).findIndex(id => id > 0 && !PLATES[id]))
+  await scrollToTile(page, plain)
+  await plain.click()
   const card = page.locator('.card-detail-panel .card-content > app-bird-card')
   await expect(card).toBeVisible()
   await expect(card.locator('img').first()).toBeVisible()
@@ -226,6 +248,206 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   await page.goto('./')
   await expectWholeFirstScreen(page, lost)
   expect(birds.length, 'bird pictures that could not be loaded').toBeGreaterThanOrEqual(12)
+  expect(guard.blockedAnalytics).toEqual([])
+})
+
+// ---- the page of a bird that has a historical plate ----
+//
+// Such a page shows the plate to every visitor, whatever they chose for the cards. It asks for the
+// file of credits and the file of boxes when it opens and for the plate's picture when the plate's
+// place comes into view. The worker fetches none of them by itself: the two files are files of its
+// lazy group, kept once a visit has asked for them, and the pictures are a group of their own that
+// asks the network first and keeps what a visit was shown. So without a connection there are three
+// such pages, and each is held here for a visitor who chose nothing for the cards:
+// with neither file kept, the page of a bird without a plate;
+// with the files and the bird's picture kept, the page as with a connection;
+// with the files kept and not the picture, the plate's frame, empty, over the plate's credit.
+// The last is known and left as it is (a picture of the "Fan art" part that does not arrive leaves
+// its place empty over its credit too); whether the place should be given up then is open.
+
+const CREDITS = /\/assets\/data\/plates\.json$/
+const BOXES = /\/assets\/data\/plate-boxes\.json$/
+const PLATE_PICTURE = /\/assets\/cards\/birds-plates\/(?:large\/)?\d+\.webp$/
+/** What a page asks for besides its plate and may not get: the cards' own pictures, which the worker has of the birds a visit has shown, and three more. */
+const BESIDE_THE_PLATE = [
+  /\/assets\/cards\/birds\/\d+\.webp$/, /\/assets\/data\/species\/en\.json$/, /\/assets\/data\/community-art\.json$/,
+  // The part about the bird, on the birds that have one: the worker asks the network for its files first, as for a plate's picture.
+  /\/assets\/(?:data\/)?bird-side\//,
+  // The fan drawing of the "Fan art" part, on the birds that have one: it is asked for when its place comes near.
+  /\/assets\/cards\/birds-robbie\/\d+\.webp$/,
+]
+
+const openPage = (page: Page) => page.locator('.card-page')
+const plate = (page: Page) => openPage(page).locator('app-page-plate')
+
+/** One visit with a connection, to the list: the worker is in control when it ends and has what it fetches by itself. */
+async function visitTheList(page: Page, baseURL: string) {
+  const upFront = await fetchedUpFront(page, baseURL)
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await page.evaluate(() => document.fonts.ready)
+  await page.waitForLoadState('networkidle')
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 60_000 })
+  const missing = async () => {
+    const kept = await keptFiles(page, baseURL)
+    return upFront.filter(file => !kept.includes(file))
+  }
+  await expect.poll(missing, { message: 'files the worker has yet to fetch by itself', timeout: 60_000 }).toEqual([])
+}
+
+/** Opens a bird's page from its tile in the list, and returns the bird's name once the page shows what it holds. */
+async function openFromTheList(page: Page, id: number): Promise<string> {
+  const tile = tiles(page).nth((await cardsOfTiles(page)).indexOf(id))
+  const name = (await tile.locator('app-bird-card .title').textContent()).trim()
+  await scrollToTile(page, tile)
+  await tile.click()
+  await expect(openPage(page).locator('.card-content .content-wrapper').first()).toHaveAttribute('style', new RegExp(`/${id}\\.webp`))
+  await expect(openPage(page)).not.toHaveClass(/arriving/)
+  await expect(openPage(page).locator('.rail.links-pending')).toHaveCount(0)
+  await expect(page.locator('.mat-mdc-dialog-surface', { has: openPage(page) })).toHaveCSS('transform', 'none')
+  await expect(openPage(page).locator('.sheet h1')).toHaveText(name)
+  return name
+}
+
+/** Leaves the open page for the list it was opened from. */
+async function backToTheList(page: Page) {
+  await page.keyboard.press('Escape')
+  await expect(openPage(page)).toHaveCount(0)
+}
+
+/** The lines of the credit under the page's plate, as they read. */
+const creditLines = (page: Page) => plate(page).locator('figcaption > span').evaluateAll(lines => lines.map(line => line.textContent.trim()))
+
+/** Brings the plate's place into view, where the page puts the picture in, and returns the picture's element. */
+async function plateInView(page: Page) {
+  await plate(page).locator('.frame').evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  const picture = plate(page).locator('img')
+  await expect(picture).toHaveCount(1)
+  return picture
+}
+
+const NO_FILE_KEPT = 'after a visit to the list alone, the page of a bird that has a plate is the page of a bird without one, without a connection'
+test(NO_FILE_KEPT, async ({ page, context, guard, baseURL, isMobile }) => {
+  test.setTimeout(150_000)
+  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  await visitTheList(page, baseURL)
+
+  await goOffline(page, context, guard)
+  const lost = lostRequests(context, guard, baseURL)
+  guard.mayFail.push(...BESIDE_THE_PLATE)
+  // The page asks for the plate's credit and for where its bird is in the picture, and neither file arrives.
+  guard.mayFail.push(CREDITS, BOXES)
+  const asked: string[] = []
+  page.on('request', request => {
+    if (/\/assets\/(?:data\/plate|cards\/birds-plates\/)/.test(request.url())) asked.push(path(request.url(), baseURL))
+  })
+  await page.reload()
+  await expect(tiles(page)).toHaveCount(18)
+  const bird = (await cardsOfTiles(page)).find(id => PLATES[id])
+  expect(bird, 'a bird on the first screen that has a plate').toBeTruthy()
+  await openFromTheList(page, bird)
+
+  // A plate is never shown without its credit: the place is given up, and the page is the page of a bird without a plate.
+  await expect(plate(page)).toHaveCount(0)
+  await expect(openPage(page)).not.toHaveClass(/with-plate/)
+  if (!isMobile) {
+    const columns = await openPage(page).locator('.sheet')
+      .evaluate(sheet => getComputedStyle(sheet).gridTemplateColumns.trim().split(/\s+/).length)
+    expect(columns, 'columns of the sheet').toBe(2)
+  }
+  await openPage(page).evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
+  expect(await brokenPictures(page), 'broken pictures on the page').toEqual([])
+  expect(asked.sort(), 'what the page asked the pack for').toEqual(['assets/data/plate-boxes.json', 'assets/data/plates.json'])
+  expect(lost, 'requests that failed besides those').toEqual([])
+  expect(guard.blockedAnalytics).toEqual([])
+})
+
+const ONE_PAGE_READ = 'after a visit that read a bird\'s page down to its plate, that page is whole without a connection, '
+  + 'and the plate of a bird that was not read is an empty frame over its credit'
+test(ONE_PAGE_READ, async ({ page, context, guard, baseURL }) => {
+  test.setTimeout(150_000)
+  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  await visitTheList(page, baseURL)
+  // Two birds of the first screen whose plate has a larger picture: a screen with more device
+  // pixels is given that one, so each screen of the tests has a file of its own to keep and to miss.
+  const [read, unread] = (await cardsOfTiles(page)).filter(id => PLATES[id]?.large)
+  expect(unread, 'two birds on the first screen whose plate has a larger picture').toBeTruthy()
+  const dense = await page.evaluate(() => matchMedia('(min-resolution: 1.5dppx)').matches)
+
+  // With a connection: the first bird's page, read down to its plate.
+  await openFromTheList(page, read)
+  await expect(plate(page).locator('figcaption .credit')).not.toBeEmpty()
+  const drawnOnline = await plateInView(page)
+  await expect.poll(() => drawnOnline.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
+  const online = { lines: await creditLines(page), picture: await drawnOnline.getAttribute('src') }
+  expect(online.picture, 'the file of the plate on this screen').toBe(`assets/cards/birds-plates/${dense ? 'large/' : ''}${read}.webp`)
+  // The worker keeps what passed through it: the two files and this bird's picture.
+  const notKept = () => page.evaluate(async ({ base, files }) => {
+    const missing = new Set(files)
+    for (const name of await caches.keys())
+      for (const request of await (await caches.open(name)).keys()) missing.delete(request.url.slice(base.length))
+    return [...missing]
+  }, { base: baseURL, files: ['assets/data/plates.json', 'assets/data/plate-boxes.json', online.picture] })
+  await expect.poll(notKept, { message: 'files of the page that the worker has yet to keep', timeout: 20_000 }).toEqual([])
+  await backToTheList(page)
+
+  await goOffline(page, context, guard)
+  const lost = lostRequests(context, guard, baseURL)
+  guard.mayFail.push(...BESIDE_THE_PLATE)
+  // For a plate's picture the worker asks the network before it looks at what it keeps. That
+  // request of its own fails for either bird; what the page is answered is read below.
+  guard.mayFail.push(PLATE_PICTURE)
+  const refused: string[] = []
+  page.on('response', response => {
+    if (PLATE_PICTURE.test(response.url()) && response.status() !== 200)
+      refused.push(`${path(response.url(), baseURL)}: ${response.status()}${response.fromServiceWorker() ? ' from the worker' : ''}`)
+  })
+  await page.reload()
+  await expect(tiles(page)).toHaveCount(18)
+
+  // The bird whose page was read: the plate and its credit, as with a connection.
+  await openFromTheList(page, read)
+  await expect(plate(page).locator('figcaption .credit')).not.toBeEmpty()
+  expect(await creditLines(page), 'the credit without a connection').toEqual(online.lines)
+  const kept = await plateInView(page)
+  await expect.poll(() => kept.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0), 'the plate\'s picture has arrived')
+    .toBe(true)
+  expect(await kept.getAttribute('src')).toBe(online.picture)
+  expect(await brokenPictures(page), 'broken pictures on the page that was read').toEqual([])
+  expect(refused, 'pictures of the pack the page was refused, on the page that was read').toEqual([])
+  await backToTheList(page)
+
+  // A bird whose page was not read: the worker has the credits and the boxes, and not this picture.
+  const name = await openFromTheList(page, unread)
+  await expect(plate(page).locator('figcaption .source a')).toHaveAttribute('href', PLATES[unread].page)
+  const lines = await creditLines(page)
+  expect(lines.length, 'lines of the credit').toBeGreaterThanOrEqual(3)
+  const missed = await plateInView(page)
+  // A screen that is given the larger picture asks for that one first, gives it up and asks for the card's.
+  const file = `assets/cards/birds-plates/${unread}.webp`
+  await expect(missed).toHaveAttribute('src', file)
+  await expect.poll(() => missed.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth === 0), 'the picture has failed').toBe(true)
+  expect(refused, 'what the page was answered for the pictures of this plate').toEqual([
+    ...dense ? [`assets/cards/birds-plates/large/${unread}.webp: 504 from the worker`] : [],
+    `${file}: 504 from the worker`,
+  ])
+  expect(await brokenPictures(page), 'pictures of the page that did not arrive').toEqual([file])
+  // The picture still says what it is to a screen reader.
+  expect(await missed.getAttribute('alt')).toBe(`${name}: ${lines[0]}`)
+  // Nothing is drawn in the frame, no sign of a broken picture either: inside its border it is one colour.
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+  const frame = await plate(page).locator('.frame').boundingBox()
+  expect(frame.height, 'the height of the empty frame').toBeGreaterThan(frame.width / 2 - 1)
+  const inside = { x: frame.x + 6, y: frame.y + 6, width: frame.width - 12, height: frame.height - 12 }
+  const shot = PNG.sync.read(await page.screenshot({ clip: inside, scale: 'css' }))
+  const colours = new Set<string>()
+  for (let at = 0; at < shot.data.length; at += 4) colours.add(shot.data.subarray(at, at + 3).join(' '))
+  expect([...colours], 'colours inside the frame').toHaveLength(1)
+  // The credit stands under it, every line shown.
+  const caption = await plate(page).locator('figcaption').boundingBox()
+  expect(caption.y, 'the credit begins under the frame').toBeGreaterThanOrEqual(frame.y + frame.height - 0.5)
+  for (const line of await plate(page).locator('figcaption > span').all()) await expect(line).toBeVisible()
+  expect(lost, 'requests that failed besides those').toEqual([])
   expect(guard.blockedAnalytics).toEqual([])
 })
 
