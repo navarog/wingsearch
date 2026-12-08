@@ -71,7 +71,7 @@ as leaving it too. -->
                 heading, which some are written in icons. -->
                 <h3>
                   @if (entry.general) {
-                    <span appEnglish [innerHTML]="entry.name | iconize"></span>
+                    <span [appEnglish]="rulingTexts.headingInEnglish(entry.name)" [innerHTML]="rulingTexts.heading(entry.name) | iconize"></span>
                   } @else {
                     @for (card of entry.cards; track card.id) {
                       <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
@@ -96,7 +96,7 @@ as leaving it too. -->
                 <!-- What the text is. Its link is the same source, and is counted as the icon's is. -->
                 <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
               </div>
-              <div class="ruling-text" appEnglish [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
+              <div class="ruling-text" [appEnglish]="rulingTexts.inEnglish(entry.text)" [innerHTML]="rulingTexts.text(entry.text) | iconize | safe" appLinkWatcher></div>
               @if (entry.general && entry.cards.length) {
                 <div class="ruling-cards">
                   <span class="label" appWords="Applies to" after=":"></span>

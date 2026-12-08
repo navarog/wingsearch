@@ -20,9 +20,10 @@
 // The English card data is the measure for rule 2, so it is held to rule 1 here as well, and to
 // the pairs.
 //
-// The language files are made from the i18n/*.xlsx workbooks by language-to-json.ipynb. A
-// failure here is corrected in the workbook and the file is made again, never by editing the
-// JSON. The table of symbols a translator can use is in i18n/README.md.
+// The language files are made from the i18n/*.xlsx workbooks by `npm run i18n` (scripts/i18n: the
+// workbooks are read into the translation memory, and the files are built from it). A failure
+// here is corrected in the workbook and the file is made again, never by editing the JSON. The
+// table of symbols a translator can use is in i18n/README.md.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
