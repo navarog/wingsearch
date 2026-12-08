@@ -315,6 +315,11 @@ def drew(record):
     """Who the record says drew the plate: the names of its credit's first line.
 
     None where that line does not say: it ends "and others", or names nobody ("artist not named").
+
+    The line is cut into names at ", " and at " and ". A name that holds either (a "Jr." after a
+    comma, a firm of two names) would be read as two people, and its record refused for want of a
+    year of death for each half. That errs to the safe side, and no credit of the record is such a
+    name; the first that is needs a rule here, and the same rule in the data test's own reckoning.
     """
     credit = text(record.get('artist'))
     names = [name.strip() for name in re.split(r', | and ', credit)]
