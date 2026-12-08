@@ -559,9 +559,12 @@ test('the import passes an edited plate with the larger picture of its edit, and
         { prepare: pictures => copyFileSync(join(largeDir, `${other}.webp`), join(pictures, 'large', `${id}.webp`)) })
     assert.notEqual(swapped.code, 0)
     assert.match(swapped.stderr, new RegExp(`^${id} .*: (the larger picture is \\(\\d+, \\d+\\), not a WebP of|"large": the bytes and the SHA-256 are not those of the larger picture file)`, 'm'))
+    // A part of the scan of another shape: it gives another size whether the picture was made smaller or has the
+    // scan's own pixels. (A scan that is larger in the same shape gives the same size to a picture that fills the box.)
     const [wide, tall] = plates[id].large.scan
-    const short = await importOf(changed(id, plate => { plate.large.scan = [wide * 3, tall * 3] }))
-    assert.match(short.stderr, new RegExp(`^${id} .*: "large\\.size": .* is not what the rule gives for a bird of ${wide * 3} by ${tall * 3} in the scan`, 'm'))
+    const short = await importOf(changed(id, plate => { plate.large.scan = [wide * 3, tall] }))
+    assert.notEqual(short.code, 0, 'the picture of another part of the scan passed')
+    assert.match(short.stderr, new RegExp(`^${id} .*: "large\\.size": .* is not what the rule gives for a bird of ${wide * 3} by ${tall} in the scan`, 'm'))
 
     // What it cannot hold: a record that pins another picture of the right size passes here. Whose picture the
     // bytes are is for the tool's check and the cutter's check, which have the scan.
