@@ -51,7 +51,7 @@
       <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
         [attr.aria-label]="words('Search birds by applicable bonus cards')"
         [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
-        (pointerdown)="bonusPressed()" (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (blur)="bonusLeft()"
+        (focus)="bonusFocused()" (keydown)="bonusByKeys.set(true)" (pointerdown)="bonusByKeys.set(false)" (blur)="bonusByKeys.set(false)"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
         <button mat-icon-button matSuffix appLabel="Clear"

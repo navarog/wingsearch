@@ -519,7 +519,6 @@ for (const { name, answered } of VISITS) {
     test('a list that a pointer opened shows what it always showed: no ring on an option', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
-      await page.locator('body').click({ position: { x: 4, y: 4 } })
 
       for (const name of ['Language', 'Expansions']) {
         await select(page, name).click()
@@ -527,12 +526,14 @@ for (const { name, answered } of VISITS) {
         // The list still opens on an option, in Material's shade: that is not the keyboard's place.
         await expect(page.locator('mat-option.mat-mdc-option-active'), name).toHaveCount(1)
         expect(await ringedOptions(page), name).toEqual([])
-        await page.keyboard.press('Escape')
+        // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes.
+        await page.mouse.click(2, 2)
         await expect(select(page, name)).toHaveAttribute('aria-expanded', 'false')
-        await page.locator('body').click({ position: { x: 4, y: 4 } })
       }
 
-      await bonusField(page).click()
+      // A press on the field, where a visitor presses it: on a narrow screen that is on its label, which lies over its middle.
+      await page.locator('mat-form-field.long-field').click()
+      await expect(bonusField(page)).toBeFocused()
       await expect(bonusField(page)).toHaveAttribute('aria-expanded', 'true')
       await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
       expect(await ringedOptions(page), 'the suggestions, opened by a press').toEqual([])

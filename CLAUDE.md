@@ -4642,9 +4642,13 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   The two lists' rule asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
   The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
   So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
-  from the keyboard's arrival or from the first key pressed in the field,
+  when a key brought the focus to it and from the first key pressed in it,
   and not after a press with a pointer,
   whose list looks as it always did.
+  A press on the field's label gives the field the focus with no press on the field itself,
+  so what brought the focus is read from what the visitor last used on the page,
+  a key or a pointer,
+  which the CDK keeps (`InputModalityDetector`).
   A list is drawn outside the form, in a layer of the page's own, so the two rules begin at the page (`html:has(…)`, under `::ng-deep` in `keyboard.scss`).
 - **A press on a count in the header is the count's.**
   The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.

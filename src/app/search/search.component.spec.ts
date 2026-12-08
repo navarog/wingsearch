@@ -1803,19 +1803,26 @@ describe('SearchComponent template', () => {
 
   // The suggestions of the bonus cards field show which one the keyboard is on, by a ring, while
   // the keyboard works the field. A text field shows the keyboard however it was reached, so the
-  // form says it on the field, and the stylesheet draws the ring under that.
+  // form says it on the field, and the stylesheet draws the ring under that. What brought the
+  // focus is what the visitor last used on the page, a key or a pointer: a press on the field's
+  // label gives the field the focus too, with no press on the field itself.
   describe('the bonus cards field, worked by the keyboard or by a pointer', () => {
     const field = () => fixture.nativeElement.querySelector('.long-field') as HTMLElement
     const input = () => field().querySelector('input') as HTMLInputElement
-    const happens = (event: Event) => {
-      input().dispatchEvent(event)
+    const happens = (event: Event, on: EventTarget = input()) => {
+      on.dispatchEvent(event)
       fixture.detectChanges()
     }
     const byKeys = () => field().classList.contains('by-keys')
+    /** A key pressed somewhere else on the page, as Tab is on the control before the field. */
+    const keyElsewhere = () => happens(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true }), document.body)
+    /** A real press: a browser's has a button down, which is how one made up by a screen reader is told from it. */
+    const pressOn = (on: Element) => happens(new MouseEvent('mousedown', { bubbles: true, buttons: 1, detail: 1 }), on)
 
     it('says so when the keyboard comes to the field, and neither before nor when the field is left', () => {
       expect(byKeys()).toBe(false)
 
+      keyElsewhere()
       happens(new FocusEvent('focus'))
       expect(byKeys()).toBe(true)
 
@@ -1823,24 +1830,27 @@ describe('SearchComponent template', () => {
       expect(byKeys()).toBe(false)
     })
 
-    it('does not say so of a field that a pointer pressed, until a key is pressed in it', () => {
-      happens(new PointerEvent('pointerdown'))
+    it('does not say so of a field that a pointer pressed, on its label either, until a key is pressed in it', () => {
+      keyElsewhere()
+      pressOn(field().querySelector('label'))
       happens(new FocusEvent('focus'))
       expect(byKeys()).toBe(false)
 
-      happens(new KeyboardEvent('keydown', { key: 'b' }))
+      happens(new KeyboardEvent('keydown', { key: 'b', bubbles: true }))
       expect(byKeys()).toBe(true)
 
       // A press in the field that has the keyboard: the pointer has it again.
-      happens(new PointerEvent('pointerdown'))
+      happens(new PointerEvent('pointerdown', { bubbles: true }))
       expect(byKeys()).toBe(false)
     })
 
     it('says so again when the keyboard comes back after a pointer', () => {
-      happens(new PointerEvent('pointerdown'))
+      pressOn(input())
       happens(new FocusEvent('focus'))
       happens(new FocusEvent('blur'))
+      expect(byKeys()).toBe(false)
 
+      keyElsewhere()
       happens(new FocusEvent('focus'))
       expect(byKeys()).toBe(true)
     })

@@ -14,6 +14,7 @@ import { Observable } from 'rxjs'
 import { LabelType, Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
+import { InputModalityDetector } from '@angular/cdk/a11y'
 import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { LOCAL_PACKS } from '../store/local-packs'
@@ -534,25 +535,16 @@ export class SearchComponent implements OnInit {
    * Whether the keyboard works the bonus cards field: the keyboard came to it, or a key was pressed
    * in it. Its suggestions then show which one the keyboard is on (keyboard.scss), and show
    * nothing new to a visitor who pressed the field with a pointer and picks with one. A text field
-   * is `:focus-visible` however it was reached, so the stylesheet cannot tell the two apart.
+   * is `:focus-visible` however it was reached, so the stylesheet cannot tell the two apart, and
+   * a press on the field's label or beside its text gives the field the focus with no press on
+   * the field itself: what brought the focus is what the visitor last used, a key or a pointer,
+   * which the CDK keeps track of for the whole page.
    */
   readonly bonusByKeys = signal(false)
-  private bonusByPointer = false
-
-  /** A press in the field comes before the focus it gives. */
-  bonusPressed() {
-    this.bonusByPointer = true
-    this.bonusByKeys.set(false)
-  }
+  private lastUsed = inject(InputModalityDetector)
 
   bonusFocused() {
-    if (!this.bonusByPointer)
-      this.bonusByKeys.set(true)
-  }
-
-  bonusLeft() {
-    this.bonusByPointer = false
-    this.bonusByKeys.set(false)
+    this.bonusByKeys.set(this.lastUsed.mostRecentModality === 'keyboard')
   }
 
   toggleNest(nest: string) {
