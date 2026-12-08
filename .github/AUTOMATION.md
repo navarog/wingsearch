@@ -41,7 +41,7 @@ AWS account whose trust policy names `repo:navarog/wingsearch:*`, granting
 `bedrock:InvokeModel`, `bedrock:InvokeModelWithResponseStream`,
 `bedrock:ListInferenceProfiles` and `bedrock:GetInferenceProfile`.
 
-The profile the `scripts/rulings/` tooling uses locally is `rufus-science-uk` — an employer
+The profile the `scripts/rulings/` tooling uses locally is `<your-profile>` (the one you export as `AWS_PROFILE`) — an employer
 account. Wiring it up here would mean adding an OIDC identity provider in that account that
 trusts a personal public GitHub repository, and billing this project's inference to it.
 That is a decision for whoever owns the account, not a config detail, and it is the reason
