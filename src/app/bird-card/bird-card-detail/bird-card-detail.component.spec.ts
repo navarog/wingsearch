@@ -499,8 +499,14 @@ describe('BirdCardDetailComponent', () => {
     })
 
     it('stands at the end of what the card says, after the appendix entry, and nothing is added to the card', () => {
+      const asPrinted = parts(open(printed))
+      fixture.destroy()
       const el = open(mixed)
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
+      // The note is no part of its own: the sheet has the parts it has for the same card printed
+      // throughout. The last of them is the bird's plate, which the site has of this bird and
+      // shows after everything the card says, whatever is chosen for the cards (here nothing is).
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
+      expect(parts(el)).toEqual(asPrinted)
       const how = Array.from(el.querySelector('.how').children)
       expect(how.map(part => part.tagName === 'DIV' ? part.className : part.tagName.toLowerCase()))
         .toEqual(['note', 'app-translation-note'])
@@ -529,8 +535,13 @@ describe('BirdCardDetailComponent', () => {
       const woodstar = {
         ...byName('Amethyst Woodstar'), 'Common name': 'Amethystkolibri', translated: ['Common name'], c: { 'Common name': 'Wikidata' },
       } as BirdCard
+      const asPrinted = parts(open(byName('Amethyst Woodstar')))
+      fixture.destroy()
       const el = open(woodstar)
-      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art'])
+      // No part is added here either. The site has a plate of this hummingbird, which is the page's
+      // last part with the note and without it.
+      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art', 'app-page-plate'])
+      expect(parts(el)).toEqual(asPrinted)
       expect(el.querySelector('.head > :last-child').tagName.toLowerCase()).toBe('app-translation-note')
       expect(note(el).card).toBe(woodstar)
     })
