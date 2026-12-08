@@ -468,6 +468,8 @@ every record names its two rows of the fetch table and the table has no row it c
 and only the picture of a leaf may have a query in its address),
 what a credit shows is in the words its record quotes,
 a credit that the hand review worded is the credit its record shows,
+this file names each corrected credit of a file that was found by the bird's name,
+and no other,
 a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
@@ -5883,9 +5885,22 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
-  One corrected credit is of a file that was found by the bird's name:
-  the Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it,
-  so the credit names that one.
+  Some of the corrected credits are of files that were found by the bird's name:
+  the Moltoni's Warbler's (card 168),
+  the Boat-Billed Heron's (card 615) and the Southern Rough-Winged Swallow's (card 681).
+  The Moltoni's Warbler's page names C. J. Temminck,
+  the author of its book,
+  in its Author field;
+  the work's title page says that its plates are after the drawings of Huet and Prêtre,
+  and the plate's leaf at the Internet Archive is lettered "Prêtre.",
+  so the credit names Jean Gabriel Prêtre.
+  The Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it, so the credit names that one.
+  The Southern Rough-Winged Swallow's page (card 681) names the author of its book, Richard Bowdler Sharpe, and nobody else, and links the volume at the Internet Archive.
+  The Archive's page of that volume says "Plates illustrated by C.W. Wyatt" and gives his life dates,
+  and the text of the volume's scan has his initials before "del" at the plate's caption,
+  as a machine read them.
+  So the credit names Claude W. Wyatt, and the ground counts him and Sharpe, who died last and is named in the ground's line.
+  Nobody has looked at the leaf itself.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive;
@@ -6296,7 +6311,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and those of the files found after these 20,
   16 in all,
   on 7 December),
-  the leaves and records of the books at the Internet Archive from 4 to 6 December,
+  the leaves and records of the books at the Internet Archive from 4 to 8 December,
+  the last two of them on the 8th (the Archive's page of the volume that the Southern Rough-Winged Swallow's file page links and the text of that volume's scan),
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
@@ -6507,6 +6523,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   who is not counted;
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
+  A page can also name no illustrator at all where its book has one, and no test can see that.
+  The Southern Rough-Winged Swallow's page (card 681) names nobody but the author of its book:
+  who drew its plate was read on the Internet Archive's page of the volume that the file page links,
+  and the plate's leaf has his initials,
+  as a machine read them.
   `evidence.names` says how the names are accounted for:
   `one` (the source names one artist),
   `linked` (its page links every name to life dates, kept in `pageSays.people`),
