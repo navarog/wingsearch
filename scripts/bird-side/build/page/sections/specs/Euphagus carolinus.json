@@ -1,0 +1,703 @@
+{
+ "bird": "Euphagus carolinus",
+ "slug": "rusty-blackbird",
+ "name": "Rusty Blackbird",
+ "sources": {
+  "wikipedia": "Rusty_blackbird",
+  "wikidata": "Q1314688"
+ },
+ "why": [
+  "The lead is the decline: the article’s opening says how fast the bird has fallen, a 1903 book still calls it abundant, and the one figure the article gives for the fall is drawn as a bar against the whole. Conservation then holds the status, the likely causes and what is done.",
+  "The rusty winter feathers that gave the bird its name stand under Size and look, with the two weights Wikidata has on one ruler. The article gives no length, no wingspan and no clutch: those are the 1903 book’s, in the book’s own words. The bird has no picture: the packet names no figure of its book that the build can cut."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The fast decline",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Once this was an abundant bird. Its fall in recent years is among the fastest of any abundant bird in North America.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Drop in its numbers, past 40 years",
+        "stat": {
+         "id": "drop",
+         "fig": "85–98",
+         "unit": "%",
+         "as": "85%–98%",
+         "on": [
+          "wp:Population/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Worked out by citizen science projects, the Christmas Bird Count among them."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it abundant.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Why its numbers fell so fast is not well understood.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Scientists are working with urgency to learn what causes it.",
+      "on": [
+       "wp:Population/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s: one for a grown male, one for a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "len-book",
+      "say": "A 1903 book gives the bird’s length as 9.00 to 9.50 and its “extent” as 14.00 to 15.00. It names no unit there; the nest it measures in inches.",
+      "on": [
+       "size1",
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a pale yellow eye and a pointed bill. Its feathers are black with a faint gloss of green and purple; the female is greyer.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In winter its feathers are brownish. That is the “rusty” of its name.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book: as usually found in flocks in the United States, in fall, winter and early spring, young and old of both sexes are very rusty, with a light line over the eye.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers wooded places that are wet, and breeds in muskeg and boreal forest.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It looks for food where the ground is wet or the water shallow.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book has it breeding in swampy tangle, in loose colonies.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s2",
+        "from": "grains"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In the breeding season it eats mainly insects, crustaceans and small fish.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Dragonflies are an important summer food, both as larvae and when they emerge.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Winter makes it more flexible: its food then includes grains, such as rice and corn, and other seeds.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "4–5, usually 4",
+        "to": "4–5, usually 4"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually nests by the edge of a pond or a wetland. The nest is a cup in a dense shrub or a tree, often above the water.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book describes a firm, bulky nest of sticks and grasses mixed with moss and mud, 7 inches or more across on the outside and 5 deep.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs, says a 1903 book, are dull greenish, bluish or greyish white, flecked and mottled with dark browns.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "incub",
+      "say": "The same book: the eggs are said to be sat on for 14 days, and the young are said to leave the nest at 16 days.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "early",
+      "say": "For a bird of the boreal forest it nests rather early.",
+      "on": [
+       "wp:Behavior/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "On migration and on its winter grounds it feeds in flocks, some all of its own kind, some mixed with European starlings, common grackles and red-winged blackbirds.",
+      "on": [
+       "wp:Behavior/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "More often it roosts together with other blackbirds. Some of its roosts are small, in the brush of old fields; others are huge mixed flocks, sometimes in built-up areas.",
+      "on": [
+       "wp:Behavior/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Male and female both sing in late winter and in spring, above all on warm days. For most of the winter, and while migrating in fall, the bird is fairly quiet.",
+      "on": [
+       "wp:Behavior/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Its song is made of gurgles and high squeaks.",
+      "on": [
+       "wp:Behavior/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "in winter, more or less dispersed in the U. S.",
+       "to": "in winter, more or less dispersed in the U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "E. N. Am.",
+       "to": "E. N. Am."
+      },
+      "why": "the eastern part of a continent, named as a whole; these words name no land by itself"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "N. to Labrador",
+       "to": "Behring Sea"
+      },
+      "why": "limits (“N. to”, “N. W. to”): the book says how far north and north-west the range runs, and these words by themselves fill no land; a bay and a sea are no lands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "extending W. regularly",
+       "to": "sparingly to the Rocky Mts."
+      },
+      "why": "limits (“W. … to”): the book says how far west the bird goes inside the United States; the last of them is a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "accidental in Greenland and Lower California",
+       "to": "accidental in Greenland and Lower California"
+      },
+      "why": "the book calls the bird accidental there: a straggler, not a bird that lives there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest1",
+       "from": "breeding from N. New England",
+       "to": "northward"
+      },
+      "why": "a limit (“from … northward”): the book says from where northward it breeds, not that it breeds all through those states"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s “E. N. Am.”, eastern North America, is not drawn by that name: the United States is filled whole, without Alaska and Hawaii, for the book’s “in winter, more or less dispersed in the U. S.”, and Canada for a sentence of Wikipedia’s. In summer the book has the bird breeding from northern New England, New York and Michigan northward. Greenland and Lower California, where it calls the bird accidental, are not drawn.",
+    "on": [
+     "nest1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CAN",
+      "US-AK"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "Canada",
+      "to": "Alaska"
+     }
+    },
+    {
+     "area": [
+      "US-ME",
+      "US-NH",
+      "US-VT",
+      "US-MA",
+      "US-RI",
+      "US-CT"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat/p1/s1",
+      "from": "New England"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States, without Alaska and Hawaii, is filled as a winter land from a 1903 book. Canada and Alaska are marked “Breeds” for a sentence of Wikipedia’s. So are the six states of New England, which the same sentence names as a whole: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island and Connecticut. The sentence also names parts of Michigan and New York as breeding places; those two states are not marked as breeding lands. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Canada and in Alaska, and also in the Adirondack Mountains of New York, on Michigan’s Upper Peninsula and in New England.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it migrates south-east, to the United States: to the east and south-east of the country and, in parts, to the Grain Belt.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The lower Mississippi Valley has the biggest winter gatherings. Smaller ones are on the south Atlantic coastal plain and on the Piedmont.",
+      "on": [
+       "wp:Behavior/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Some stray into Mexico at times. Strays have also been reported from Greenland and from Russian Siberia.",
+      "on": [
+       "wp:Habitat/p2/s1",
+       "wp:Habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "It was moved up from Least Concern to Vulnerable on the Red List of 2007: it had proved rarer than was believed before.",
+      "on": [
+       "wp:Population/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody is sure of the reasons. Losing its habitat is likely a big part of the decline.",
+      "on": [
+       "wp:Population/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "That loss likely has several causes, among them forests cleared for forestry, hydroelectric projects, and development for mining, gas and oil.",
+      "on": [
+       "wp:Population/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the south-eastern U.S., mixed flocks of blackbirds are poisoned on purpose, to kill brown-headed cowbirds, red-winged blackbirds and common grackles. That may play a part too; so far nobody has estimated how many rusty blackbirds it kills.",
+      "on": [
+       "wp:Population/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "For the birds of north-eastern North America, contamination with mercury may be a problem. Acid rain, in the east of the range, may be leaving fewer of the calcium-rich invertebrates it depends on for food.",
+      "on": [
+       "wp:Population/p1/s4",
+       "wp:Population/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Since 2005 an international working group for this bird has coordinated and carried out research on it.",
+      "on": [
+       "wp:Population/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Very rarely, when food is extremely short, it attacks small passerine birds (perching birds).",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its autumn migration is slow: birds often stay well into December in the northern states. In spring it migrates much faster.",
+      "on": [
+       "wp:Behavior/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is one of the New World blackbirds, a medium-sized one, and a close relative of the grackles. An older name for it is “rusty grackle”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book gives it two English names: Rusty Grackle and Thrush Blackbird.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Latin carolinus, says the 1903 book, means “of Charles” and points to what is now North or South Carolina, a name found in French as early as 1564.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Which King Charles is meant, the book leaves open: Charles II of England or Charles IX of France.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Brewer’s blackbird, the western bird of the same genus, looks like it, but its bill is longer and the male has an iridescent green head.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a child of ten is unlikely to know the other bird; the page ran long"
+  },
+  {
+   "say": "In broken-up landscapes, birds wintering there may depend as well on mast, the crop of seed-bearing trees such as oaks and pecans.",
+   "on": [
+    "wp:Behavior/p1/s3"
+   ],
+   "why": "a hedged fact about one kind of landscape, with a hard word; the page ran long"
+  },
+  {
+   "say": "Before it leaves, it lingers in the boreal zone until its moult is complete.",
+   "on": [
+    "wp:Behavior/p3/s2"
+   ],
+   "why": "the sentence does not say “before it leaves”; the slow autumn among the fun facts tells the story"
+  },
+  {
+   "say": "Services that collect sightings ask bird watchers to look out for this bird and report it.",
+   "on": [
+    "wp:Population/p2/s3"
+   ],
+   "why": "the sentence names one service, a site that this page links and never names in its text; without the name little is left"
+  },
+  {
+   "say": "A 1903 book: its eggs have little or no fine line-marks and so look more like the Yellow-headed Blackbird’s than the Red-winged’s.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a comparison for someone who knows the other eggs; not for a child of ten"
+  },
+  {
+   "say": "A 1903 book: the nest is lined with fine grasses and rootlets, and its hollow is about 3.50 by 2.50.",
+   "on": [
+    "size2"
+   ],
+   "why": "the line on the nest is long enough, and the hollow’s measure names no unit"
+  },
+  {
+   "say": "A 1903 book: the nestlings are grey.",
+   "on": [
+    "nest3"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "A 1903 book: in the west of its range it meets the next species of the book in fall and mixes with it.",
+   "on": [
+    "range2"
+   ],
+   "why": "the passage does not name the other bird"
+  },
+  {
+   "say": "A 1903 book runs its range north to Labrador and the Hudson Bay region, north-west to Alaska and the Bering Sea, and west regularly to the Dakotas, Nebraska, Indian Territory and Texas.",
+   "on": [
+    "range2"
+   ],
+   "why": "a list of limits; the lines under the map give today’s range, and “About this map” shows the book’s words"
+  },
+  {
+   "say": "A 1903 book: the wing is under 5.00, the tail 4.00 or less, the bill 0.80.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of parts, without a unit; the length and the extent are enough"
+  },
+  {
+   "say": "It breeds in wet conifer forest and muskeg.",
+   "on": [
+    "wp:Habitat/p1/s1"
+   ],
+   "why": "said under Habitat from the article’s opening, which calls the forest boreal"
+  },
+  {
+   "say": "The game card gives a wingspan of 36 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "a page shows of the card only the nest"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "Length and wingspan: the article gives neither, and Wikidata has none. The 1903 book gives “Length 9.00–9.50; extent 14.00–15.00” without a unit (the book’s measures are in inches, as its line on the nest shows). They stand in a line, in the book’s figures, and the line says that no unit is named there. The card’s wingspan of 36 cm is not shown.",
+  "Weight: the article gives none. Wikidata has three masses from one paper: 64.3 g for a grown male, 55.2 g for a grown female, and 4.62 g marked as a birth weight; the two adult weights are shown on a ruler, the third is not.",
+  "The clutch, the days on the eggs and the days in the nest are the 1903 book’s alone; the book itself says “is said to” of the two spans of days, and the line keeps that.",
+  "The forest: the article’s opening has the bird breeding in boreal forest and muskeg, its part on habitat in wet temperate conifer forest and muskeg. Habitat follows the opening.",
+  "Then and now: the 1903 book calls the bird abundant; the article says formerly abundant, with a drop of 85 to 98 per cent over 40 years. The sentence names no year from which the 40 are counted. The lead shows both.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. The article states the same status and one year, 2007, for the move up from Least Concern; that is shown under the status as the article’s (S3).",
+  "A sentence of the article names a service for sending in sightings; the service is one of the sites this page links and never copies, so the page does not name it and the fact stands among the candidates.",
+  "The map, the book’s fill: the United States, main part, is filled whole as “Winters” for the book’s “in winter, more or less dispersed in the U. S.” (the rule of names; the main part, since the book names Alaska by itself). The book’s “E. N. Am.” was first drawn as Canada and the main part of the United States, as “Lives”, by the ruling of 7 Dec 2026 for “Eastern N. Am.”. Second readers answered “false” to both areas in rounds 601 and 602: the words are a region told by a direction and name neither land. So the same lands are drawn the other way: the United States for the book’s own naming of it, Canada for a sentence of the article, and “E. N. Am.” stands among the places not drawn. Its reason there first said what the ruling draws for the words; a second reader in round 603 would not pass that (no ground shows the ruling), so the reason keeps to the words themselves, and the line under the legend says for which words the two lands are filled. In the second pass of 7 Dec 2026 the reason was worded anew, since “told by a direction” reads as a cause the ruling set aside: a wording that named the two lands as filled for other words was doubted in round 702 (no ground shows what the map fills), and the present one, which says only that the words name no land by itself, was read true in round 703. The book’s limits north, north-west and west, its southern edge of the breeding range (from northern New England, New York and Michigan northward) and its two accidental lands (Greenland, Lower California) are not drawn.",
+  "The map, Wikipedia’s fills (S1): the sentence on the breeding habitat names its lands in one row. Canada and Alaska, the two it names outright as lands, are marked “Breeds” (clause “named”), as one place of the legend that shows the whole row in the sentence’s words. Michigan and New York, which the row names each by a part (the Upper Peninsula, the Adirondack Mountains), were first filled whole as “Breeds” by the clause “part”; a second reader in round 601 would not pass that, and the ruling of 7 Dec 2026 lets a land stay unfilled where the part is small beside it. They keep the “Winters” of the United States, and the line under the map says that they are not marked as breeding lands. The legend shows the row whole for a second reason too: the record of round 601 keeps the item of that first fill with the row’s words in it, and the checker allows a reading to hold only such words of the article as the page shows as Wikipedia’s.",
+  "The map, not filled: New England (the sentence names it as a breeding land, but no area of the map’s set has that name; it is a group of six states, as the “Middle States” of other pages are a group, and it is not drawn); Mexico (strays, “sometimes”), Greenland and Siberia (vagrants reported): hedged, by the rule not filled. The winter lands the article names (the lower Mississippi Valley, the Piedmont, the south Atlantic coastal plain, the Grain Belt) are no areas of the set. The article’s own naming of the United States as the winter land is not drawn a second time: the book’s fill says the same.",
+  "Food pictures: “insects” under the beetle (a stand-in) and “grains” under the sack of grain were read before. A shrimp under “crustaceans” was tried and taken out: no reader of pictures has held that pair, and a second reader would not pass the line that named it. The build holds no picture of a fish or of a dragonfly. Crustaceans, small fish and dragonflies are said in lines.",
+  "Length: 55 statements and about 1,160 words on the face, above the 500 to 800 aimed at; the legend, the two lines of the map, the status and the two rulers take over 300 of them. Two lines were moved to the candidates for it."
+ ]
+}

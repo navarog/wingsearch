@@ -1,0 +1,162 @@
+{
+ "bird": "Aquila fasciata",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "so well known in Southern Europe and Northern India",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "lives",
+   "words": "speak of its common occurrence in Spain",
+   "fact": "map2"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "lives",
+   "words": "France",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MAR",
+   "kind": "lives",
+   "words": "Morocco northeasterly through the lower parts of the Atlas Mountains in northern Algeria and northern Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "Morocco northeasterly through the lower parts of the Atlas Mountains in northern Algeria and northern Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "Morocco northeasterly through the lower parts of the Atlas Mountains in northern Algeria and northern Tunisia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CYP",
+   "kind": "lives",
+   "words": "Cyprus, Lebanon, Israel, western Jordan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LBN",
+   "kind": "lives",
+   "words": "Cyprus, Lebanon, Israel, western Jordan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ISR",
+   "kind": "lives",
+   "words": "Cyprus, Lebanon, Israel, western Jordan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JOR",
+   "kind": "lives",
+   "words": "Cyprus, Lebanon, Israel, western Jordan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "lives",
+   "words": "Iraq and west, south, and northeastern Iran",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iraq and west, south, and northeastern Iran",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan and Pakistan",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Afghanistan and Pakistan",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Myanmar",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Thailand and northern Laos",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "Thailand and northern Laos",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-YN",
+   "kind": "all-year",
+   "words": "Yunnan, Guangxi, and Guangdong",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-GX",
+   "kind": "all-year",
+   "words": "Yunnan, Guangxi, and Guangdong",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CN-GD",
+   "kind": "all-year",
+   "words": "Yunnan, Guangxi, and Guangdong",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "has been once procured in Ceylon",
+   "why": "the book says only that it has been procured there once",
+   "fact": "nd1"
+  },
+  {
+   "words": "has met with it in Sardinia",
+   "why": "the book says only that one man, Mr. Brooke, has met with it there",
+   "fact": "nd2"
+  }
+ ]
+}

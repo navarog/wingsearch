@@ -1,0 +1,20 @@
+{
+ "bird": "Mergus octosetaceus",
+ "fills": [
+  {
+   "area": "BR-GO",
+   "kind": "lives",
+   "words": "Goiás (rio Paranã)",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BR-TO",
+   "kind": "lives",
+   "words": "Tocantins (rio Novo)",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

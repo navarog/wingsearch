@@ -1,0 +1,40 @@
+{
+ "bird": "Thraupis episcopus",
+ "files": {
+  "sections/wikipedia/Blue-gray_tanager.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-gray_tanager",
+   "fetched": "2026-12-07T13:27:29Z",
+   "bytes": 198802,
+   "sha256": "c50c927313c8db83697df3aac1acf726c7d05989f61c0217aa43e9ebc30d56cd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q883102.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q883102.json",
+   "fetched": "2026-12-05T05:30:19Z",
+   "bytes": 108510,
+   "sha256": "9c711086631c5e18bb90aa280e428f30900d4a0cd1b564cba0aa20295d0cb2c8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q883102.html": {
+   "url": "https://www.wikidata.org/wiki/Q883102",
+   "fetched": "2026-12-07T13:27:35Z",
+   "bytes": 404436,
+   "sha256": "291887aa258a5c81dca05e972d884ffc73a981fc4f7e46ba3a67a894d2a56510",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28920876.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28920876.json",
+   "fetched": "2026-12-06T13:16:35Z",
+   "bytes": 22494,
+   "sha256": "3ffe61ca82d162308d9912d81f0266d6532c56dc1c1cac6a001e76c052e6f8d6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28920876.html": {
+   "url": "https://www.wikidata.org/wiki/Q28920876",
+   "fetched": "2026-12-07T13:27:40Z",
+   "bytes": 124873,
+   "sha256": "c457445355a161997743225e28a4f3c416c019d059085fa1ebc6752c09018191",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,1050 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Glossy ruby red covers a male’s crown and his nape.",
+   "key_sha256": "a722619368e3edee670a55e3f018b37a3f5452b66918d3ca160c7a181db923f5",
+   "note": "'Its crown and […]' follows 'The male has…', so it speaks of the male.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually his breast and throat are golden and iridescent; sometimes they are emerald green.",
+   "key_sha256": "60f1a3912364a9a3ab2cdec76126ecc6572e9d9acb8efdf1603ded8be0c3ee2e",
+   "note": "'the throat and […]' keeps both hedges.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s upperparts are dark brown and have an olive gloss. His tail is chestnut with a black tip, and what is left of his underparts is brown.",
+   "key_sha256": "c4999aa352acf52df30170d92dad1bed0e51c82e44c3f26a66b142a1e4024649",
+   "note": "'dark brown upperparts […]' and 'The rest of […]' match the line.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is pale grey on her underparts, and her upperparts are bronze-green.",
+   "key_sha256": "f070ab8bdb74aeaeb16e386a92d8210076056b7765632347bbbe39ecc5737f8a",
+   "note": "'bronze-green upperparts […]' matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chestnut is the main colour of her tail. Near its end runs a dark band, and the tip is white; the middle feathers are olive green.",
+   "key_sha256": "1184e4940eebdf3e1accafe44db237c31d3bc4fdf73e2a19107a54ad640065b1",
+   "note": "'mostly chestnut with […]' matches. 'Main colour' keeps 'mostly', and 'near its end' renders 'subterminal'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8–9.5 cm",
+   "key_sha256": "c5e59f0bd4d1c995eddeda4011891117933cd2b811187527d114c596838dc81b",
+   "note": "'8 to 9.5 cm … long' gives the same span, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2.5–5 g",
+   "key_sha256": "6672ebf36c3184849fe2f658050af68b73152b762f5f1cbb97d4088a1fd4d146",
+   "note": "'weighs 2.5 to […]' gives the same span, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its black bill is almost straight. Next to the bills of most other hummingbirds it is rather short.",
+   "key_sha256": "b71419c807561be28563f8b0bdf1e752570332f8b83d01392baf1664caa182eb",
+   "note": "'almost straight, black […]' matches, and 'rather short' keeps 'relatively'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young females look like grown females, except for the tail: it is dusky brown and tipped with white.",
+   "key_sha256": "0097c0d9837b14fafd7c1bcb6025e455b6b93740bb5da73fcad13cb226f06017",
+   "note": "'Juvenile females are […]' matches.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young males look like young females, but with some iridescent orange on the throat. How much of it there is varies.",
+   "key_sha256": "2d66ce533c625e7c3af6d0e664386ae03be082ebb3f357f8be08001393851ecb",
+   "note": "'resemble the juvenile […]' matches.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country that is like savanna, in its inner parts and at its edges, and on dry hillsides where shrubs grow.",
+   "key_sha256": "4ba7ec2863c2603dc3343ecaa8d44ab349f508a1f9b418a63924eee097a9eff6",
+   "note": "Matches \"inhabits the interior […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gardens and farmed land are among its places too.",
+   "key_sha256": "8842cf638bda8d417db153f9d497cd759f47b4bd3c24974537053af053453422",
+   "note": "Matches \"it is found […]\"; \"farmed land\" is a plain word for cultivated areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It occurs mostly lower than 500 m of elevation, yet is found as far up as 1,700 m.",
+   "key_sha256": "fa42b0a3744805ae9d582e36c1499c11439a4b38c2e34ba0ad5b3ffb343824a5",
+   "note": "Keeps the hedge \"mostly occurs below […]\" and \"found as high […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar. It takes it from many kinds of flowering plants: shrubs, trees, cacti, crops and epiphytes.",
+   "key_sha256": "5df7a64eb98fe6ba60e9886eca4dcd6529acdbded608b1d0251cc123aeaf9e7b",
+   "note": "Matches \"feeds on nectar […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiders and small insects are caught in flight; sometimes it picks them from among the leaves.",
+   "key_sha256": "03f7dae5aee7f052392b5bdc21d77599c237e899a7c3f61f83d7d83718c38a3d",
+   "note": "Matches \"catches small insects […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "Matches \"The clutch size […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 15–16 days",
+   "key_sha256": "b5e02a245f015a986913ba2a2d1f3e536c416dceef939a316e907a211bfd6c47",
+   "note": "Matches \"The incubation time […]\"; \"days on the eggs\" names the incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching to fledging: usually 19–22 days",
+   "key_sha256": "8c7206c02136edb87126d854ef59695295b79888faca35e3298478b103fb8f8f",
+   "note": "Matches \"fledging usually 19 […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a tiny cup. The female builds it of spider silk and fine fibres from plants, and lichens deck its outside.",
+   "key_sha256": "8ed4a484231baa0bccb0638711086564192d40b62e8aae472e1a2fba9e2f44e2",
+   "note": "Matches \"The female makes […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its place is a branch, or a fork of one; typically the nest is 1 to 4 metres above the ground.",
+   "key_sha256": "0ea19335823c7980229bbf96eb1287a7281565fe235cdce34c885bfbe806c588",
+   "note": "Matches \"places it on […] above the ground\"; the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds differs across its range. In the northern part the season runs December to June; for much of Brazil the months are September to March.",
+   "key_sha256": "654dac40a8214d99299b98930cc62816ef6997119ef473e61c993f9b939d5110",
+   "note": "Matches \"breeding season varies […]\" and \"northern part … December to June […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch has two eggs, and they are sat on for 15 to 16 days.",
+   "key_sha256": "db91153687b2891b344acb1264754964a8d603263f5e392ee48550a954d52081",
+   "note": "Matches \"clutch size is […]\" and \"incubation time is […]\". The line leaves out the fledging times, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males defend the territories in which they feed.",
+   "key_sha256": "3afac6bdde4868958f2e34ba592eb45fc7d711cfef1fccf1e896b16e38c4466e",
+   "note": "A plain restatement of \"Males defend feeding territories\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is described as doubled, and is written “tliii … tliii … tliii”. Usually the bird sings it from a perch high up.",
+   "key_sha256": "0042e58761388af4bf513d050120ae7d367f227c9defaf7043b696f4591ae480",
+   "note": "Matches \"a doubled 'tliii […]'\" and \"usually given from […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates. But the pattern and the timing of its moves are not well defined, and they vary from one part of its range to another.",
+   "key_sha256": "3f7c6765d94d2cc27955666c179dca20f46aa50b612ba219af9a780d695eae52",
+   "note": "Matches \"is migratory, though […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within Brazil its moves seem to go north and south. Along South America’s north coast and the islands off it, they seem to go east and west.",
+   "key_sha256": "81b8e8c7eac6fb88e00d908d4cd63a7ca0b666a1fb41ee7b1904d353be80035f",
+   "note": "\"Seem\" keeps the hedge of \"appears to move […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Panama, Colombia, Brazil and Bolivia are filled whole, though the sentences name only parts of them: eastern Panama, northern Colombia, central and eastern Brazil, eastern Bolivia.",
+   "key_sha256": "4bb3da4471c381b1e5e5d4e54b13e1f53006f650e8fb1c22f9610f49065a0bd3",
+   "note": "The map fills Panama, Colombia, Brazil and Bolivia under Lives. The sentences name \"eastern Panama\", \"northern Colombia\", \"central and eastern Brazil\" (and northeastern Brazil) and \"eastern Bolivia\", so the line describes the page correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range starts in eastern Panama. From there it runs east across northern Colombia, then through Venezuela and the Guianas, and on into the north-east of Brazil.",
+   "key_sha256": "237ba5bc748498bd899a547b076638f7173633625f16c91975962f797335b905",
+   "note": "Matches \"from eastern Panama […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil it goes on through the centre and the east, south as far as Mato Grosso, and then west into eastern Bolivia.",
+   "key_sha256": "c1c9d9eb91fc083c858b5b8ed055e701bcde7d00559721404028fca52a009d88",
+   "note": "Matches \"through central and […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside Colombia the range reaches south between the three ranges of the Andes. The bird lives on the ABC Islands too, and on Trinidad and Tobago.",
+   "key_sha256": "566dd3ea0026c5d82b7551d62299d1822a8256a50e900e52ab93908506bea6f7",
+   "note": "Matches \"In Colombia its […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its lands by name: Aruba, Bonaire and Curaçao; Trinidad and Tobago; Panama, Colombia, Venezuela, Guyana, Suriname, French Guiana, Brazil and Bolivia.",
+   "key_sha256": "5ba15d8e4d7ac45b392fe14af9d6c6755798213016999fdff3c37fcafac14b3a",
+   "note": "The line names the same twelve lands as \"It is found […]\", only grouped differently.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina and Peru each have records of it as a vagrant. For Paraguay there is one unconfirmed sighting at least.",
+   "key_sha256": "d2fb09ccb0d83386d3a8058e813190b4510cb0487be4557785e6d905a1dbdfa5",
+   "note": "The grounds say only that it \"has been […]\", which may mean a single record in each. \"Each have records\" adds a plural the grounds do not carry. The Paraguay part matches \"at least one […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are, or whether they are getting more or fewer.",
+   "key_sha256": "b669f198bae85c20839c4ba36bce93fb88dc2a5b28342abb345a7f47b1d6d36f",
+   "note": "This matches \"its population size […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is called a common resident of the lowlands and of the coastal ranges, and is said to accept habitats made by people readily.",
+   "key_sha256": "9dad22234509dcf1a035ada9d8563978e5bb22706a9cf38da37657a94469ebcb",
+   "note": "This matches the quoted \"[c]ommon resident […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chrysolampis, the name of its genus, comes from an Ancient Greek word that means “glow-worm”.",
+   "key_sha256": "41890c38a7e55833de670367adb395830fc8c48aa5f09d9776d8a9a1fb5ec66d",
+   "note": "This matches \"from the Ancient […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mosquitus, its species name, is a Spanish word for “little fly”.",
+   "key_sha256": "9937a2d2c4777786c9a1659eeca6b764bc53c45a18f2a40f0219cea14df08e72",
+   "note": "This matches \"a Spanish diminutive […]'\"; calling it a word for \"little fly\" is a plainer wording.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite flowers are those of the Ixora plant and the samaan tree: they are rich in sugar.",
+   "key_sha256": "31daa8435c934ca313a68475bdab21db77d4de3a2671ef240cb37327ecf78439",
+   "note": "\"They prefer the […]\" carries both the preference and the reason.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commonly called just the ruby topaz.",
+   "key_sha256": "b09a45bb357954c7308867083e01b75de5e05e7835d65bea3f9853d32c6a98df",
+   "note": "This matches \"commonly referred to […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hummingbird of the subfamily Polytminae, which is known as the mangoes.",
+   "key_sha256": "213ec6bad0f831764017a9b5f2a377593b39faea717ada1629d0d2f3f5824925",
+   "note": "This matches \"a species of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it formally in 1758. This was in his Systema Naturae, tenth edition, and the name he gave it was Trochilus mosquitus.",
+   "key_sha256": "3e6fbc3b228cee9fa5a97bd254a7a08c8f728a5bc5dbb0b0f98e9c83619f103b",
+   "note": "Linnaeus, Swedish, 1758, the tenth edition of Systema Naturae and Trochilus mosquitus all match the grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today no other species is placed in its genus, Chrysolampis. Friedrich Boie, a German zoologist, introduced that genus in 1831.",
+   "key_sha256": "be97f07d6f27fcc41777cff2fe2fbb96f6ae19c7fadef4f88b2acb3975a600e0",
+   "note": "\"now the only […]\" carries the line in full.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No subspecies of it are recognised.",
+   "key_sha256": "4c1da2a3e5df79565955ac97e55bf27ecb91585688c67a4842f146875fc758d7",
+   "note": "\"The species is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Ruby-topaz hummingbird”, the revision of 18 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1072367, as it stood on 30 September 2026: no wingspan.",
+   "key_sha256": "8d08ec1a14fb4368f80f401b611e78c35f0a93e1b55ad0727f38f675a02d79b4",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. The Wikidata read covered P2050 (wingspan) and shows no such statement."
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird. Read for it: Wikipedia, “Ruby-topaz hummingbird”, the revision of 18 November 2026: no sentence names a threat; one says that the bird’s numbers and their trend are not known. Wikidata, item Q1072367, as it stood on 30 September 2026: no statement on a threat.",
+   "key_sha256": "02e79ef13281ddcca8b0d00991cf420ff7d545fc19add503e7d1ed1f0e75aba3",
+   "note": "No part of the article names a threat; CITES Appendix II in the box is a listing, not a threat. Status/p1/s1 says \"its population size […]\", as the line reports, and Wikidata has no threat statement."
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower row is Wikidata’s figure; the item marks it as an adult’s weight.",
+   "key_sha256": "2f22b3f431863bc5c9b1144a0b6be66249ba78cd6062f27249152f1ac58caef9",
+   "note": "Wikidata gives \"mass: 3.9 gram\" with the role \"adult weight\", and the page shows it as the row \"An adult’s weight: 3.9 g\" beneath the article's 2.5–5 g.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The ones it catches are small, and it catches spiders too.",
+   "key_sha256": "2b5634343eaa7a384164d2410e561246e49caa14621123edf5b1973942720f56",
+   "note": "\"catches small insects […]\" carries both \"small\" and \"spiders too\". The beetle picture is a stand-in for the word \"insects\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it is as much as 28 days before the young fledge.",
+   "key_sha256": "fb1d8eef02a9508b9b5c92ab481674e0cbd8e2cfb73ff4f4accd816bfbd02be4",
+   "note": "\"fledging usually 19 […]\". Under the hatching-to-fledging row, \"as much as 28 days\" keeps the source's \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Panama, Colombia, Brazil and Bolivia are filled whole, though the first lines below tell of parts alone: the east of Panama, the north of Colombia, the north-east, centre and east of Brazil, the east of Bolivia. Mato Grosso, the southern end in Brazil, lies inside Brazil’s fill. Bonaire is not drawn: the map’s set has no area of that name. Argentina, Peru and Paraguay stay plain: the bird is a vagrant in the first two, and Paraguay has only a sighting that is not confirmed.",
+   "key_sha256": "9f13f77eb5e40246c399dfb5616b5e772304c7bad38006d3a4d45a9a3b3a288c",
+   "note": "The parts named (eastern Panama, northern Colombia, northeastern/central/eastern Brazil, eastern Bolivia), Mato Grosso as the southern limit, and the vagrants in Argentina and Peru match the grounds. But \"Paraguay has only a sighting\" narrows the source's \"at least one […]\"; the map set's lack of Bonaire is shown only by the fill list, not by the set itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f601b943fc7d16012ed3e7569261f24861bfa0a92a8fe8229e96f4773eca7d03",
+   "note": "\"found from eastern Panama\" says the bird lives in a part of Panama, and the stated clause fills the land whole from a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "afe5e5c2e372480a6449285f81b31501b5c1b78da96f63a3b27ff1d5d517a35b",
+   "note": "\"through northern Colombia\" says the bird lives in a part of Colombia, and the stated clause fills the land whole from a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fb64189068a338e7183b00dfffe0e036ff37e0500e5544d2edefc95479b28e1c",
+   "note": "The sentence \"It is found in ... and Venezuela\" names Venezuela, without hedge, as a place the bird is found.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guyana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2484041f145cc9643288b937a8213605b2af1ee33933032f26b31f845fb2175a",
+   "note": "\"It is found in ... Guyana ...\" names Guyana, without hedge, as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Lives”, for these words of Wikipedia’s: “Suriname”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c147591bdb8e03b32e10cc44074a318fbcbf93f0681b9de3239d4a3e6a76affc",
+   "note": "\"It is found in ... Suriname ...\" names Suriname, without hedge, as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” is filled and listed under “Lives”, for these words of Wikipedia’s: “French Guiana”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "89166f0be660e95244c76e210d7496280567056bd9a465e4d82cf55df964c09d",
+   "note": "\"It is found in ... French Guiana ...\" names French Guiana, without hedge, as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3809f0c2a0eab56e45895ffd8ac20e1820a67b15456e3bf36082ed6f54118a23",
+   "note": "\"It is found […]\" says the bird lives in Brazil. Only a part is meant, which the page's rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b8cd8611eabe1aac46c2427a757a200af741db0f661be0659da7d012c11b5c90",
+   "note": "\"Westward into eastern Bolivia\", read with \"it is found\", says the bird lives in Bolivia. Only the eastern part is meant, which the page's rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "840af30907aa92e112898005e92d7206c479077c44b1811b0c79a2501c3e8e85",
+   "note": "\"It is found in ... Trinidad and Tobago ...\" names that land, without hedge, as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Aruba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Aruba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e0d2d3ccf5a64aad4fb89408d75b33367198db7e5f9ec6322dd1ff6dd886bab8",
+   "note": "\"It is found […] ...\" names Aruba, without hedge, as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Curaçao” is filled and listed under “Lives”, for these words of Wikipedia’s: “Curaçao”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e411ce2d3f648dcf0fd3c3c55620f7fab85852f93c3e7c0c03fcd468e7a39242",
+   "note": "\"It is found in ... Curaçao ...\" names Curaçao, without hedge, as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1719046b651407d3abccfc7c33d285e99181184c2527732e6521416cb1afe635",
+   "note": "The sentence states only \"Least Concern\", with no year, so it gives no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Ruby red and gold",
+   "key_sha256": "777a4b60fd453174f176ca6356c498cc6f533193f9ee8d6b79d1c8143cd68a33",
+   "note": "The grounds give ruby red for the male's crown and nape and say the throat and […]\". The title drops that hedge, and it also stands over the female's bronze-green and pale grey, which are neither ruby nor gold.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "93febea7fc62304351b32e72c17fb51c490a0ec74913bc3123c94290a1b6f29d",
+   "note": "\"weighs 2.5 to […]\" matches the row's figure, so the name \"Its weight\" fits it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight",
+   "key_sha256": "088d0fc06655800c61864c2d490e40f5099177db18982257aa0828fa332d7687",
+   "note": "Wikidata gives \"mass: 3.9 gram\" with the role \"adult weight\", which the name \"An adult's weight\" says and no more.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f10e1dab6120142198fe3efe7c2bf6b1ae07844813dd16b533a36ac43f42f102",
+   "note": "Under the title stand the length (\"8 to 9.5 cm\"), the weights, the bill and how young birds look. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "88439dfa240c82caa02ed5ca3ac683ef0c9c6d95cc4d9dfc96fe77cdb4cfe9b4",
+   "note": "Wikidata's \"litter size: 2\" is the figure that follows, so \"Wikidata has:\" names the right source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", and that is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A female is pale grey on her underparts, and her upperparts are bronze-green. Chestnut is the main colour of her tail; near its end runs a dark band, the tip is white, and the middle feathers are olive green.",
+   "key_sha256": "4a5c7e10e8041470c5d736f8647c1ee1e2a6a735883aa3a5b5dae2502aa820f3",
+   "note": "Each part matches the grounds: \"bronze-green upperparts […]\" and \"mostly chestnut with […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Young females look like grown females, except for the tail: it is dusky brown and tipped with white. Young males look like young females, but with some iridescent orange on the throat; how much of it there is varies.",
+   "key_sha256": "9afe784a5f0b786dbd3102e0403fcf491b75aeb45a76c74f9d2d6f22a0bd57b1",
+   "note": "Matches \"similar to adult […]\" and \"resemble the juvenile […]\". \"Some\" plus \"how much varies\" keeps the sense of \"variable amount\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "As a vagrant it is on record from Argentina and from Peru. For Paraguay there is one unconfirmed sighting at least.",
+   "key_sha256": "0dfafa91537d554a99073b28033729a458373348481badd767f12e0a7acfca09",
+   "note": "Matches \"recorded as a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Panama, Colombia, Brazil and Bolivia are filled whole, though the first lines below tell of parts alone: the east of Panama, the north of Colombia, the north-east, centre and east of Brazil, the east of Bolivia. Mato Grosso, the southern end in Brazil, lies inside Brazil’s fill. Bonaire, named in a line below, is not drawn: the map has no area for it. Argentina, Peru and Paraguay stay plain: the bird is on record as a vagrant in the first two, and Paraguay is named for one unconfirmed sighting or more.",
+   "key_sha256": "65907f02ec50d01c81e5ab42d3230d505a92723e8e8f7c4b2282093606045782",
+   "note": "The note matches the Lives list (no Bonaire, no Argentina, Peru or Paraguay) and the sentences on \"eastern Panama\", \"northern Colombia\", \"northeastern Brazil\", \"central and eastern […] \"eastern Bolivia\". It also matches the vagrant and unconfirmed-record sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male’s ruby crown",
+   "key_sha256": "1918496391c2ac0fe7e69d1f7211cc77c156d6e5c44fa7f9c41e119fe6f8edbb",
+   "note": "The title claims only that the male's crown is ruby, which \"Its crown and […]\" carries. It adds nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5ec41ac0d1f258843130dd16eb6f6ef2bfee03679000257fc3ca1ccb3fda67d3",
+   "note": "What stands under the title is size (8–9.5 cm), weight (2.5–5 g, 3.9 g) and plumage and bill descriptions. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "The song is described as doubled. Usually the bird sings it from a perch high up.",
+   "key_sha256": "0da2e605d0c9056c9594f41b0d8f3d3ceee4ec0e3a3240a679b3647deea33828",
+   "note": "The grounds say the song is \"a […]\". The line keeps both \"doubled\" and the hedge \"usually\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chrysolampis mosquitus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Panama, Colombia, Brazil and Bolivia are filled whole, though the first lines below tell of parts alone: the east of Panama, the north of Colombia, the north-east, centre and east of Brazil, the east of Bolivia. Mato Grosso, the southern end in Brazil, lies inside Brazil’s fill. Bonaire, named in a line below, is not filled: this map has it only in one area with two other islands, Saba and Sint Eustatius, which no line below names. Argentina, Peru and Paraguay stay plain: the bird is on record as a vagrant in the first two, and Paraguay is named for one unconfirmed sighting or more.",
+   "key_sha256": "a07cd713fa290436bd7b23435ec9ee77a96494de50ccee92adbaae11abede05b",
+   "note": "Most of the note agrees with the grounds: the parts named (eastern Panama, northern Colombia, northeastern, central and eastern Brazil, eastern Bolivia), \"as far south […]\", the vagrants in Argentina and Peru, \"at least one […]\", and Bonaire missing from the map's Lives list. But the grounds never give the map's set of areas, so the claim that Bonaire stands there only in one area with Saba and Sint Eustatius cannot be checked from them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  }
+ ]
+}

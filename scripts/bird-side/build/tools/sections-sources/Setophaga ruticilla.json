@@ -1,0 +1,26 @@
+{
+ "bird": "Setophaga ruticilla",
+ "files": {
+  "sections/wikipedia/American_redstart.html": {
+   "url": "https://en.wikipedia.org/wiki/American_redstart",
+   "fetched": "2026-12-07T12:33:24Z",
+   "bytes": 208144,
+   "sha256": "a8cc44afb196a57e0051387e04234496bc984fe2038011f7fc446c68eb1ca004",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q922772.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q922772.json",
+   "fetched": "2026-12-05T02:35:33Z",
+   "bytes": 152835,
+   "sha256": "e3b98850524b5f8622dbbcc06444291fbd9dd19813c86e12298749841ce4d892",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q922772.html": {
+   "url": "https://www.wikidata.org/wiki/Q922772",
+   "fetched": "2026-12-07T12:33:40Z",
+   "bytes": 556932,
+   "sha256": "729cffa13cc50ea76a5e515c880c277fa1c8416a11b92dce19142c8ae959549d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

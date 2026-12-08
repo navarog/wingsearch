@@ -1,0 +1,26 @@
+{
+ "bird": "Sayornis phoebe",
+ "files": {
+  "sections/wikipedia/Eastern_phoebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_phoebe",
+   "fetched": "2026-12-07T12:41:11Z",
+   "bytes": 174838,
+   "sha256": "7161ae319963cf79c5c683a9e2d032eae5a999d053a2dacb0320baf02d96050f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q748192.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q748192.json",
+   "fetched": "2026-12-05T02:41:13Z",
+   "bytes": 147069,
+   "sha256": "7e8b9bc9bdff0d96666d595a000c62c65317e38ca3b7177de8a184bec03d9708",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q748192.html": {
+   "url": "https://www.wikidata.org/wiki/Q748192",
+   "fetched": "2026-12-07T12:41:48Z",
+   "bytes": 540349,
+   "sha256": "484989f07ed97d1add6ccdf70666a742a25a132cedc08e9b6731d05b57dd9a78",
+   "licence": "CC0 1.0"
+  }
+ }
+}

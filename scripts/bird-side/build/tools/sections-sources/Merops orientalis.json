@@ -1,0 +1,26 @@
+{
+ "bird": "Merops orientalis",
+ "files": {
+  "sections/wikipedia/Asian_green_bee-eater.html": {
+   "url": "https://en.wikipedia.org/wiki/Asian_green_bee-eater",
+   "fetched": "2026-12-07T12:44:28Z",
+   "bytes": 231867,
+   "sha256": "b6d2546a80df3bdac9dd2fa17ae5e2fa20f3a684d6875b52eeccbb78f58b2fb8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q420840.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q420840.json",
+   "fetched": "2026-12-05T05:25:20Z",
+   "bytes": 147949,
+   "sha256": "bc5a68792a4c6f65f531318cf1fff496c71c8e413651572350c85572f9a68ce3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q420840.html": {
+   "url": "https://www.wikidata.org/wiki/Q420840",
+   "fetched": "2026-12-07T12:45:05Z",
+   "bytes": 513475,
+   "sha256": "228ca443961719ecf8e8ce4357a9c81657305e0781a7542744a2d077314b77b2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

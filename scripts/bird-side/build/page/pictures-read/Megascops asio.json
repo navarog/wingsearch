@@ -1,0 +1,25 @@
+{
+ "bird": "Megascops asio",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf113",
+   "kind": "alt",
+   "text": "An old black-and-white picture of a whole owl with two upright ear tufts, perched on a broken stump, with sprigs of long needles beside it. Its breast is pale with dark streaks.",
+   "agrees": true,
+   "remark": "The figure is a grey halftone on cream paper of one complete owl with both ear tufts upright, sitting on a short, thick, ragged-ended upright stub of wood, with sprigs of long pine needles at the right behind its wing and at the lower left; the breast is pale with dark vertical streaks. Everything the line says can be seen and it says nothing that is not there. It leaves out that the head is turned to the owl's right (the viewer's left) so the face is in three-quarter view with one eye fully open, the dark rim round the facial disc, the fine cross-bars on the breast streaks, the folded wing with pale spots, the one foot gripping the stub, and the pine cone at the lower left of the stub.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  },
+  {
+   "figure": "coues1903-2-leaf113",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 2, p. 633, in the middle of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 633 beside the running head 'STRIGIDAE: OTHER OWLS.', and the figure stands in the middle of the page's height, set into the right side of the text, with the printed caption 'Fig. 435. - Screech Owl, Gray Plumage.' beneath it and outside the cut. I searched all four quarters and read no name, initials or monogram; the only marks that are not plainly bird, stub or needles are a few faint pale vertical strokes hanging below the base of the stub at the bottom edge (bottom left corner of quarter 4), which I could not resolve into letters and which look like the faded ragged end of the stub, and faint show-through of print from the back of the leaf near the top. The author Coues, the year 1903 and the volume number 2 cannot be seen on these pictures, so they are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "620"
+  }
+ ]
+}

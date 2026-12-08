@@ -1,0 +1,851 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Chenonetta jubata",
+ "common": "Maned Duck",
+ "card": {
+  "id": 311,
+  "common": "Maned Duck",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 79,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "In autumn, flocks of maned ducks may spend over half the day eating to build up their fat reserves.",
+  "power": "Tuck up to 3 [card] from your hand behind this bird. If you tuck at least 1 [card], gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 366,
+   "page": "354",
+   "lines": [
+    [
+     366,
+     10
+    ],
+    [
+     366,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 366,
+     "page": "354",
+     "text_layer": "Sp. 580. CHLAMYDOCHEN JUBATA. Manep Goose.",
+     "text": "Sp. 580. CHLAMYDOCHEN JUBATA. Maned Goose.",
+     "differences": [
+      {
+       "text_layer": "Manep Goose.",
+       "scan": "Maned Goose."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Chlamydochen jubata, “Maned Goose”: the card's bird under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 366,
+   "page": "354",
+   "lines": [
+    [
+     366,
+     20
+    ],
+    [
+     366,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 366,
+     "page": "354",
+     "text_layer": "Wood Duck, Colonists of New South Wales and Swan River.",
+     "text": "Wood Duck, Colonists of New South Wales and Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 366,
+   "page": "354",
+   "lines": [
+    [
+     366,
+     22
+    ],
+    [
+     366,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 366,
+     "page": "354",
+     "text_layer": "During the period I had the privilege of observing the birds of Australia in a state of nature, no one of the natatorial forms interested me more than the present species. ‘The result of my observations enables me to state that it seldom, if ever, visits Tasmania or any of the islands in Bass’s Straits; but that on the continent of Australia it is met with at Swan River in South Australia and on the east coast generally, and that its probable range extends across the country between the 25th and 30th degrees of south latitude..",
+     "text": "During the period I had the privilege of observing the birds of Australia in a state of nature, no one of the natatorial forms interested me more than the present species. The result of my observations enables me to state that it seldom, if ever, visits Tasmania or any of the islands in Bass’s Straits; but that on the continent of Australia it is met with at Swan River in South Australia and on the east coast generally, and that its probable range extends across the country between the 25th and 30th degrees of south latitude.",
+     "differences": [
+      {
+       "text_layer": "‘The result",
+       "scan": "The result"
+      },
+      {
+       "text_layer": "south latitude..",
+       "scan": "south latitude."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     4
+    ],
+    [
+     367,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "In South Australia it is one of the commonest of the water birds, frequenting the brooks of the interior.",
+     "text": "In South Australia it is one of the commonest of the water birds, frequenting the brooks of the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     6
+    ],
+    [
+     367,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "No specimen has yet been procured at Port Essington, nor, as far as I am aware, on any part of the north coast.",
+     "text": "No specimen has yet been procured at Port Essington, nor, as far as I am aware, on any part of the north coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     8
+    ],
+    [
+     367,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "It presents a very pleasing appearance while flying up and down the brooks in flocks of from six to thirty in number, and is equally interesting when perched in small companies on the branches of fallen trees which have found a resting-place in the beds of the rivers and water-holes, or when sitting on the topmost branches of the high gum-trees in the midst of the woods.",
+     "text": "It presents a very pleasing appearance while flying up and down the brooks in flocks of from six to thirty in number, and is equally interesting when perched in small companies on the branches of fallen trees which have found a resting-place in the beds of the rivers and water-holes, or when sitting on the topmost branches of the high gum-trees in the midst of the woods.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     16
+    ],
+    [
+     367,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "It frequently utters a loud barking note so unlike the voice of any other goose, as at once to excite the attention of any person who may be traversing the parts of the country it inhabits.",
+     "text": "It frequently utters a loud barking note so unlike the voice of any other goose, as at once to excite the attention of any person who may be traversing the parts of the country it inhabits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     22
+    ],
+    [
+     367,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "It usually breeds in the hollow parts of large trees, those chosen for the purpose being often situated in the bush far ~ away from water.",
+     "text": "It usually breeds in the hollow parts of large trees, those chosen for the purpose being often situated in the bush far away from water.",
+     "differences": [
+      {
+       "text_layer": "far ~ away",
+       "scan": "far away"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     25
+    ],
+    [
+     367,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "The food consists of grasses and aquatic plants, snails, and insects.",
+     "text": "The food consists of grasses and aquatic plants, snails, and insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     30
+    ],
+    [
+     368,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "The male has the head and neck rich brown; the lengthened plumes down the back of the neck black; back, lesser wing-coverts, tertiaries and scapularies brownish grey; the scapularies very broadly margined on their external webs, and very narrowly on their internal webs, with deep velvety black; lower part of the back, rump, upper tail-coverts and tail deep 2a 2",
+     "text": "The male has the head and neck rich brown; the lengthened plumes down the back of the neck black; back, lesser wing-coverts, tertiaries and scapularies brownish grey; the scapularies very broadly margined on their external webs, and very narrowly on their internal webs, with deep velvety black; lower part of the back, rump, upper tail-coverts and tail deep",
+     "differences": [
+      {
+       "text_layer": "deep 2a 2",
+       "scan": "deep"
+      }
+     ]
+    },
+    {
+     "leaf": 368,
+     "page": "356",
+     "text_layer": "black; greater wing-coverts dark grey largely tipped with pure white, the two colours separated by a narrow line of black; spurious wing and primaries very dark brown, the latter deepening into black at their extremities; outer webs of the secondaries or speculum rich glossy green broadly margined with white, their inner webs grey; the last two have their outer webs entirely glossy green and their inner webs grey, with the exception of a narrow margin of white; breastfeathers buffy white, each feather crossed by two irregular bands of brown, the margin between the bands freckled with brown, and a spot of black at each end of the band nearest the tip, giving the whole a mottled appearance; flanks silvergrey, delicately pencilled with fine wavy lines of black; centre of the abdomen and under tail-coverts deep glossy black; bill olive-brown; irides very dark brown; legs and feet dark brown.",
+     "text": "black; greater wing-coverts dark grey largely tipped with pure white, the two colours separated by a narrow line of black; spurious wing and primaries very dark brown, the latter deepening into black at their extremities; outer webs of the secondaries or speculum rich glossy green broadly margined with white, their inner webs grey; the last two have their outer webs entirely glossy green and their inner webs grey, with the exception of a narrow margin of white; breast-feathers buffy white, each feather crossed by two irregular bands of brown, the margin between the bands freckled with brown, and a spot of black at each end of the band nearest the tip, giving the whole a mottled appearance; flanks silver-grey, delicately pencilled with fine wavy lines of black; centre of the abdomen and under tail-coverts deep glossy black; bill olive-brown; irides very dark brown; legs and feet dark brown.",
+     "differences": [
+      {
+       "text_layer": "breastfeathers",
+       "scan": "breast-feathers"
+      },
+      {
+       "text_layer": "silvergrey",
+       "scan": "silver-grey"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "early1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 366,
+   "page": "354",
+   "lines": [
+    [
+     366,
+     30
+    ],
+    [
+     367,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 366,
+     "page": "354",
+     "text_layer": "During the early days of the colony of New South Wales, it was very",
+     "text": "During the early days of the colony of New South Wales, it was very",
+     "differences": []
+    },
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "common on the rivers near Sydney, particularly on the Hawkesbury; at the present time it is sometimes seen there, and is still numerous on the Hunter and other rivers towards the interior limits of the colony.",
+     "text": "common on the rivers near Sydney, particularly on the Hawkesbury; at the present time it is sometimes seen there, and is still numerous on the Hunter and other rivers towards the interior limits of the colony.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n365/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flesh1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     14
+    ],
+    [
+     367,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "Its flesh is excellent, and not untrequently forms an acceptable repast for the settled colonist and the weary traveller.",
+     "text": "Its flesh is excellent, and not unfrequently forms an acceptable repast for the settled colonist and the weary traveller.",
+     "differences": [
+      {
+       "text_layer": "untrequently",
+       "scan": "unfrequently"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tame1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     19
+    ],
+    [
+     367,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "I found it to be tolerably tame in disposition, which circumstance enabled me to procure numerous examples without difficulty.",
+     "text": "I found it to be tolerably tame in disposition, which circumstance enabled me to procure numerous examples without difficulty.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 367,
+   "page": "355",
+   "lines": [
+    [
+     367,
+     27
+    ],
+    [
+     367,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 367,
+     "page": "355",
+     "text_layer": "The sexes vary considerably in size and in the beauty of their plumage, the male far exceeding the female in both respects.",
+     "text": "The sexes vary considerably in size and in the beauty of their plumage, the male far exceeding the female in both respects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n366/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 368,
+   "page": "356",
+   "lines": [
+    [
+     368,
+     17
+    ],
+    [
+     368,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "356",
+     "text_layer": "The female has the head and neck pale brown, speckled with white on the sides of the face; all the upper surface and wings greyish brown; the scapularies stained with black on their outer webs; lower part of the back black; primaries brown; secondaries and greater coverts tipped with white, the former with a trace of the glossy green so conspicuous in the male, at the base of the outer webs; the markings of the breast are similar to those of the male, but they are larger and paler, and the feathers are destitute of the minute freckles on the margins of the feathers; flanks light brown, crossed with bars of white freckled with brown; centre of the abdomen and under tail-coverts white.",
+     "text": "The female has the head and neck pale brown, speckled with white on the sides of the face; all the upper surface and wings greyish brown; the scapularies stained with black on their outer webs; lower part of the back black; primaries brown; secondaries and greater coverts tipped with white, the former with a trace of the glossy green so conspicuous in the male, at the base of the outer webs; the markings of the breast are similar to those of the male, but they are larger and paler, and the feathers are destitute of the minute freckles on the margins of the feathers; flanks light brown, crossed with bars of white freckled with brown; centre of the abdomen and under tail-coverts white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "goose1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 368,
+   "page": "356",
+   "lines": [
+    [
+     368,
+     29
+    ],
+    [
+     368,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 368,
+     "page": "356",
+     "text_layer": "Although I have applied the trivial name of goose to this bird it has but little relationship to the typical member of the genus Axser, none of which, as stated in the mtroduction, exist in Australia, nor, so far as | am aware, in any of the Polynesian Islands.",
+     "text": "Although I have applied the trivial name of goose to this bird it has but little relationship to the typical member of the genus Anser, none of which, as stated in the introduction, exist in Australia, nor, so far as I am aware, in any of the Polynesian Islands.",
+     "differences": [
+      {
+       "text_layer": "Axser",
+       "scan": "Anser"
+      },
+      {
+       "text_layer": "mtroduction",
+       "scan": "introduction"
+      },
+      {
+       "text_layer": "as | am",
+       "scan": "as I am"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n367/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n367/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "range2",
+     "range3",
+     "nest1",
+     "voice1",
+     "habitat4",
+     "food1",
+     "size1",
+     "early1",
+     "flesh1",
+     "tame1",
+     "sexes1",
+     "female1",
+     "goose1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 366,
+   "parts": [
+    "Supp., vol. u. p. 358, pl. in titlepage."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 366,
+   "parts": [
+    [
+     "Mat'-rang-an-ner, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 366,
+   "parts": [
+    [
+     "Bernicla jubata, Gould,",
+     "vii. pl. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 366,
+   "parts": [
+    [
+     "During the early",
+     "was very"
+    ],
+    {
+     "leaf": 367,
+     "p": [
+      "common on the",
+      "the colony."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 367,
+   "parts": [
+    [
+     "I found it to",
+     "without difficulty."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 368,
+   "parts": [
+    [
+     "Although I have",
+     "Polynesian Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "range2",
+  "range3",
+  "nest1",
+  "voice1",
+  "habitat4",
+  "food1",
+  "size1",
+  "early1",
+  "flesh1",
+  "tame1",
+  "sexes1",
+  "female1",
+  "goose1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Cursorius coromandelicus",
+ "files": {
+  "sections/wikipedia/Indian_courser.html": {
+   "url": "https://en.wikipedia.org/wiki/Indian_courser",
+   "fetched": "2026-12-07T12:58:50Z",
+   "bytes": 194246,
+   "sha256": "3673ebbff5f73ee4e8cf309b2cbde39d45907bfc805806576e44dc300cc0b35d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q546548.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q546548.json",
+   "fetched": "2026-12-05T05:47:18Z",
+   "bytes": 119144,
+   "sha256": "a13fe4364df3dce3565d1f2786937c75d9e9ebd9b381f975157743b81fd384fa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q546548.html": {
+   "url": "https://www.wikidata.org/wiki/Q546548",
+   "fetched": "2026-12-07T12:59:06Z",
+   "bytes": 421299,
+   "sha256": "63553e62324960865aaa5a00430682aef19a303aa23379b2303c64bcde8dba23",
+   "licence": "CC0 1.0"
+  }
+ }
+}

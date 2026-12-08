@@ -1,0 +1,27 @@
+{
+ "bird": "Psittrichas fulgidus",
+ "fills": [
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

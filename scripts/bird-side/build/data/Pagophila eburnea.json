@@ -1,0 +1,472 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pagophila eburnea",
+ "common": "Ivory Gull",
+ "card": {
+  "id": 484,
+  "common": "Ivory Gull",
+  "set": "promoCA",
+  "points": 3.0,
+  "wingspan_cm": 114,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "wild": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The varied diet of this consummate scavenger includes carrion, feces, and seal placentae.",
+  "power": "Choose a food in the cost of the [card] on top of the discard pile. Cache 1 of that food from the supply on this bird. You may spend food on this bird when activating a bird power.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     29
+    ],
+    [
+     474,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "P. al'ba. (Lat. aZ&a, white.) Ivory GuLL. Snow Gull.",
+     "text": "P. al'ba. (Lat. alba, white.) Ivory Gull. Snow Gull.",
+     "differences": [
+      {
+       "text_layer": "aZ&a",
+       "scan": "alba"
+      },
+      {
+       "text_layer": "Ivory GuLL.",
+       "scan": "Ivory Gull."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. alba, “Ivory Gull”, “Snow Gull”: the card's bird under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     30
+    ],
+    [
+     474,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "Bill greenish-gray, yellow at tip and along cutting edges; feet black; eyes brown; edges of eyelids red.",
+     "text": "Bill greenish-gray, yellow at tip and along cutting edges; feet black; eyes brown; edges of eyelids red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     35
+    ],
+    [
+     474,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "Length 16.00-19.00; extent 41.00; wing 13.25; bill above 1.40; along gape 2.10; height at nostrils 0.45; tarsus 1.45; middle toe and claw 1.75.",
+     "text": "Length 16.00–19.00; extent 41.00; wing 13.25; bill above 1.40; along gape 2.10; height at nostrils 0.45; tarsus 1.45; middle toe and claw 1.75.",
+     "differences": [
+      {
+       "text_layer": "16.00-19.00",
+       "scan": "16.00–19.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     36
+    ],
+    [
+     474,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "Circumpolar regions, breeding only in very high latitudes, S. rarely to the U. S. in winter; New Brunswick casually.",
+     "text": "Circumpolar regions, breeding only in very high latitudes, S. rarely to the U. S. in winter; New Brunswick casually.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     38
+    ],
+    [
+     474,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "The bird abounds in summer in its Arctic breeding resorts, where it usually nests on cliffs like a Kittiwake, sometimes on low ground.",
+     "text": "The bird abounds in summer in its Arctic breeding resorts, where it usually nests on cliffs like a Kittiwake, sometimes on low ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     39
+    ],
+    [
+     474,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "Eggs 2-4, 2.25-2.45 X about 1.70, olivaceous-bufi\", marked with different shades of brown and gray; laid late in June and in July.",
+     "text": "Eggs 2–4, 2.25–2.45 × about 1.70, olivaceous-buff, marked with different shades of brown and gray; laid late in June and in July.",
+     "differences": [
+      {
+       "text_layer": "2.25-2.45 X",
+       "scan": "2.25-2.45 ×"
+      },
+      {
+       "text_layer": "olivaceous-bufi\",",
+       "scan": "olivaceous-buff,"
+      },
+      {
+       "text_layer": "2-4",
+       "scan": "2–4"
+      },
+      {
+       "text_layer": "2.25-2.45",
+       "scan": "2.25–2.45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     35
+    ],
+    [
+     474,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "Length 16.00-19.00",
+     "text": "Length 16.00–19.00",
+     "differences": [
+      {
+       "text_layer": "16.00-19.00",
+       "scan": "16.00–19.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "label": "Length",
+   "value": "16.00–19.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6–48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     35
+    ],
+    [
+     474,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "extent 41.00",
+     "text": "extent 41.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "41.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "104.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 474,
+   "page": "994",
+   "lines": [
+    [
+     474,
+     35
+    ],
+    [
+     474,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 474,
+     "page": "994",
+     "text_layer": "wing 13.25",
+     "text": "wing 13.25",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n473/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "13.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "33.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "nest1",
+     "nest2",
+     "nest3",
+     "len",
+     "ext",
+     "wing"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "size2",
+  "nest1",
+  "nest2",
+  "nest3",
+  "len",
+  "ext",
+  "wing"
+ ]
+}

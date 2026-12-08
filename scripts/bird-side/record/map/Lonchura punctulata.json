@@ -1,0 +1,214 @@
+{
+ "bird": "Lonchura punctulata",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "the most numerous of the family of Munias inhabiting Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "In India it is very abundant",
+   "fact": "map2"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iran",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal, Bangladesh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Nepal, Bangladesh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Thailand",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "Philippines",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-AC",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "lives",
+   "words": "Singapore and Sumatra",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BT",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BA",
+   "kind": "lives",
+   "words": "Java, Bali",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SA",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-GO",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-ST",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SR",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SN",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SG",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "'WHITE IBIS.' is set in capitals and small capitals (type style); the Latin name is in full capitals as in the words.",
+   "words": "Sp. 539. THRESKIORNIS STRICTIPENNIS. White Ibis."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A small dot stands after the first 'of' ('of. the Colonists'); it is lighter than the final full stop and looks like a speck on the page.",
+   "words": "White Ibis of the Colonists of New South Wales."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Read line by line, all 13 lines agree; three Latin names are divided at line ends.",
+   "words": "The same cause that induced the Straw-necked Ibis (Carphibis spinicollis) to visit New South Wales in such abundance during the year 1839 acted equally on the present bird, which was not only observed at the same period, but the two species were frequently seen in company; one marked difference, however, was noticed, namely, that while the Carphibis spinicollis visited equally the lagoons and the plains, the Threskiornis strictipennis confined itself solely to the wet hollows of flats, the banks of rivers, lagoons, &c., wading knee-deep among the rushes and green herbage in search of frogs, newts, and insects, upon which it feeds; when satiated it mounted upon the bare branches of the large gum-trees bordering the feeding-place, and then became so watchful that it could not be approached within gun-shot without the utmost caution."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The natives as well as the colonists assured me that it was seldom so abundant as at the period of my visit, and I believe that many seasons sometimes elapse without its appearing there at all."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Not certain: the mark after 'number' is a comma with a small dot just above it, so that it resembles a semicolon. It stands close against the word with no space before it, whereas the semicolons of this book are set off by a space, so it looks like a comma with a speck above; but a worn semicolon cannot be excluded.",
+   "words": "I encountered this bird either in pairs or in small flocks of from five to twenty in number, but it was never a hundredth part so plentiful as the Carphibis spinicollis."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Like that bird it must retire to some unknown part of Australia, doubtless towards the interior, a single skin from the north coast being all that I have ever seen from any other part of the country."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Head and upper half of the neck bare, and with the bill of a deep slaty black; back of the head and neck crossed by ten narrow distinct bands of rose-pink, and on the crown of the head a series of oval spots, arranged in the form of a star, of the same colour; the whole of the body and wings white, tinged with buff; the feathers on the fore part of the neck long, narrow, lanceolate and stiff; primaries tipped with deep bluish green; webs of the tertiaries extremely prolonged and recurved, and of a deep blue-black mingled with white; thighs and knees deep purple; tarsi and feet light purple; irides dark brown."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 30 inches"
+  }
+ }
+}

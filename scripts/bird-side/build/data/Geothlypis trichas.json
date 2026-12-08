@@ -1,0 +1,404 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Geothlypis trichas",
+ "common": "Common Yellowthroat",
+ "card": {
+  "id": 94,
+  "common": "Common Yellowthroat",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 18,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This was one of the first American birds to be cataloged by Linnaeus, in 1766.",
+  "power": "Draw 2 [card]. If you do, discard 1 [card] from your hand at the end of your turn.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 393,
+   "page": "337",
+   "lines": [
+    [
+     393,
+     14
+    ],
+    [
+     393,
+     15
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "337",
+     "text_layer": "O. trich'as. (Gr. Tpt^aft Qiii^e of some bird in Aristotle. Fig. 194.) Ykllow-throated Gkound Warbler. Maryland Yellow-throat. Black-masked Warbler.",
+     "text": "G. trich'as. (Gr. τριχάς, name of some bird in Aristotle. Fig. 194.) Yellow-throated Ground Warbler. Maryland Yellow-throat. Black-masked Warbler.",
+     "differences": [
+      {
+       "text_layer": "O. trich'as",
+       "scan": "G. trich'as"
+      },
+      {
+       "text_layer": "Tpt^aft Qiii^e",
+       "scan": "τριχάς, name"
+      },
+      {
+       "text_layer": "Ykllow-throated Gkound",
+       "scan": "Yellow-throated Ground"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "G. trichas, “Yellow-throated Ground Warbler”, “Maryland Yellow-throat”: the card’s bird, the Common Yellowthroat, under older English names",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 393,
+   "page": "337",
+   "lines": [
+    [
+     393,
+     33
+    ],
+    [
+     393,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "337",
+     "text_layer": "Easteni U. S. and British Provinces, N. to Labrador, W. in the Mississippi Valley; breeds throughout most of this range; winters from the S. Atlantic and Gulf States southward to the We.st Indies, Eastern Mexico, and Central America, but is occa.sionally found at this season N. to Massachusetts.",
+     "text": "Eastern U. S. and British Provinces, N. to Labrador, W. in the Mississippi Valley; breeds throughout most of this range; winters from the S. Atlantic and Gulf States southward to the West Indies, Eastern Mexico, and Central America, but is occasionally found at this season N. to Massachusetts.",
+     "differences": [
+      {
+       "text_layer": "Easteni",
+       "scan": "Eastern"
+      },
+      {
+       "text_layer": "We.st",
+       "scan": "West"
+      },
+      {
+       "text_layer": "occa.sionally",
+       "scan": "occasionally"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 393,
+   "page": "337",
+   "lines": [
+    [
+     393,
+     36
+    ],
+    [
+     393,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "337",
+     "text_layer": "An abundant and familiar inhabitant of shrubbery and underbrush, the sameness of which is enlivened by its sprightly pre.seuce and hearty song throughout the summer months.",
+     "text": "An abundant and familiar inhabitant of shrubbery and underbrush, the sameness of which is enlivened by its sprightly presence and hearty song throughout the summer months.",
+     "differences": [
+      {
+       "text_layer": "pre.seuce",
+       "scan": "presence"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 393,
+   "page": "337",
+   "lines": [
+    [
+     393,
+     38
+    ],
+    [
+     393,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "337",
+     "text_layer": "Nest on the ground or near it, usually carefully concealed, of large size and built of any rubbish; eggs 4-6, usually 0.60-0.70 long by 0..50-0..55, white, rather sparingly sprinkled, and mostly at the large end, with several shades of brown: but the markings, like the size and shape of the egtrs, are very variable.",
+     "text": "Nest on the ground or near it, usually carefully concealed, of large size and built of any rubbish; eggs 4–6, usually 0.60–0.70 long by 0.50–0.55, white, rather sparingly sprinkled, and mostly at the large end, with several shades of brown: but the markings, like the size and shape of the eggs, are very variable.",
+     "differences": [
+      {
+       "text_layer": "0..50-0..55",
+       "scan": "0.50-0.55"
+      },
+      {
+       "text_layer": "egtrs",
+       "scan": "eggs"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      },
+      {
+       "text_layer": "0.60-0.70",
+       "scan": "0.60–0.70"
+      },
+      {
+       "text_layer": "0.50-0.55",
+       "scan": "0.50–0.55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 393,
+   "page": "337",
+   "lines": [
+    [
+     393,
+     21
+    ],
+    [
+     393,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "337",
+     "text_layer": "Length 4.7.5-5.00; extent 6.50-6.90; wing 1.90-2.10; tail liardly more; tarsus 0.7.5.",
+     "text": "Length 4.75–5.00; extent 6.50–6.90; wing 1.90–2.10; tail hardly more; tarsus 0.75.",
+     "differences": [
+      {
+       "text_layer": "4.7.5-5.00",
+       "scan": "4.75-5.00"
+      },
+      {
+       "text_layer": "liardly",
+       "scan": "hardly"
+      },
+      {
+       "text_layer": "0.7.5.",
+       "scan": "0.75."
+      },
+      {
+       "text_layer": "4.75-5.00",
+       "scan": "4.75–5.00"
+      },
+      {
+       "text_layer": "6.50-6.90",
+       "scan": "6.50–6.90"
+      },
+      {
+       "text_layer": "1.90-2.10",
+       "scan": "1.90–2.10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 393,
+   "page": "337",
+   "lines": [
+    [
+     393,
+     15
+    ],
+    [
+     393,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 393,
+     "page": "337",
+     "text_layer": "$, in summer: Upper parts rich olive, inclining to grayish on head, brightest on rump. Wings and tail brown, edged with color of back. Chin, throat, and breast, with under wing- and tail-coverts, rich yellow. Middle under parts dull whitish, shaded on sides. A broad black mask on front and sides of head, bordered behind by hoary-ash.",
+     "text": "♂, in summer: Upper parts rich olive, inclining to grayish on head, brightest on rump. Wings and tail brown, edged with color of back. Chin, throat, and breast, with under wing- and tail-coverts, rich yellow. Middle under parts dull whitish, shaded on sides. A broad black mask on front and sides of head, bordered behind by hoary-ash.",
+     "differences": [
+      {
+       "text_layer": "$, in summer:",
+       "scan": "♂, in summer:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n390/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "voice1",
+     "nest1",
+     "size3",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 393,
+   "parts": [
+    "Bill black; feet flesh -colored."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 393,
+   "parts": [
+    [
+     "The adults, in",
+     "are wanting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 393,
+   "parts": [
+    [
+     "Length 4.7.5-5.00; extent",
+     "Yellow. reddish-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "voice1",
+  "nest1",
+  "size3",
+  "look1"
+ ]
+}

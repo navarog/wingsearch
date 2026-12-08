@@ -1,0 +1,990 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Notiomystis cincta",
+ "common": "Stitchbird",
+ "card": {
+  "id": 542,
+  "common": "Stitchbird",
+  "set": "promoNZ",
+  "points": 2.0,
+  "wingspan_cm": 24,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The idiosyncratic stitchbird is the only bird known to mate face to face.",
+  "power": "Discard 1 [wild] to draw and discard 1 [card] from the deck. If it has a beak that points left, lay 2 [egg] on this bird; otherwise, lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 130,
+   "page": "98",
+   "lines": [
+    [
+     130,
+     1
+    ],
+    [
+     130,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "98",
+     "text_layer": "POGONORNIS CINCTA (STITCH-BIRD.)",
+     "text": "POGONORNIS CINCTA. (STITCH-BIRD.)",
+     "differences": [
+      {
+       "text_layer": "CINCTA (STITCH",
+       "scan": "CINCTA. (STITCH"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Pogonornis cincta”, “Stitch-bird”: the card’s bird by its English name and its species word, under an older name of its genus",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 130,
+   "page": "98",
+   "lines": [
+    [
+     130,
+     7
+    ],
+    [
+     130,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "98",
+     "text_layer": "Native names. Thi, Hihi, Tihe, Kotihe, and Kotihewera",
+     "text": "Native names. Ihi, Hihi, Tihe, Kotihe, and Kotihewera",
+     "differences": [
+      {
+       "text_layer": "Thi,",
+       "scan": "Ihi,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 130,
+   "page": "98",
+   "lines": [
+    [
+     130,
+     33
+    ],
+    [
+     130,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "98",
+     "text_layer": "Total length 8 inches; extent of wings 12°5; wing, from flexure, 4; tail 3; bill, along the ridge *60, along the edge of the lower mandible:75; tarsus 1; middle toe and claw 1; hind toe and claw °75.",
+     "text": "Total length 8 inches; extent of wings 12·5; wing, from flexure, 4; tail 3; bill, along the ridge ·60, along the edge of the lower mandible ·75; tarsus 1; middle toe and claw 1; hind toe and claw ·75.",
+     "differences": [
+      {
+       "text_layer": "12°5",
+       "scan": "12·5"
+      },
+      {
+       "text_layer": "*60",
+       "scan": "·60"
+      },
+      {
+       "text_layer": "mandible:75",
+       "scan": "mandible ·75"
+      },
+      {
+       "text_layer": "claw °75",
+       "scan": "claw ·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 130,
+   "page": "98",
+   "lines": [
+    [
+     130,
+     33
+    ],
+    [
+     130,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "98",
+     "text_layer": "Total length 8 inches",
+     "text": "Total length 8 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "8",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 130,
+   "page": "98",
+   "lines": [
+    [
+     130,
+     33
+    ],
+    [
+     130,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "98",
+     "text_layer": "Total length 8 inches; extent of wings 12°5",
+     "text": "Total length 8 inches; extent of wings 12·5",
+     "differences": [
+      {
+       "text_layer": "12°5",
+       "scan": "12·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up"
+   ],
+   "label": "Extent of wings, male",
+   "value": "12·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 130,
+   "page": "98",
+   "lines": [
+    [
+     130,
+     36
+    ],
+    [
+     131,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 130,
+     "page": "98",
+     "text_layer": "Female.",
+     "text": "Female.",
+     "differences": []
+    },
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "Total length 7°25 inches; wing, from flexure, 3°75; tail 2°75; culmen °55; tarsus 1.",
+     "text": "Total length 7·25 inches; wing, from flexure, 3·75; tail 2·75; culmen ·55; tarsus 1.",
+     "differences": [
+      {
+       "text_layer": "7°25",
+       "scan": "7·25"
+      },
+      {
+       "text_layer": "3°75",
+       "scan": "3·75"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "°55",
+       "scan": "·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n129/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     18
+    ],
+    [
+     131,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "It is comparatively common in the southern parts of the North Island, and may be met with as far north as the wooded ranges between Waikato Heads and Raglan, beyond which it is extremely rare.",
+     "text": "It is comparatively common in the southern parts of the North Island, and may be met with as far north as the wooded ranges between Waikato Heads and Raglan, beyond which it is extremely rare.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     20
+    ],
+    [
+     131,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "It is never found in the country north of Auckland, with the exception of one locality, the Barrier Islands, where Captain Hutton records it “not uncommon” in December 1868.",
+     "text": "It is never found in the country north of Auckland, with the exception of one locality, the Barrier Islands, where Captain Hutton records it “not uncommon” in December 1868.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     22
+    ],
+    [
+     131,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "I have never heard of its occurrence anywhere in the South Island.",
+     "text": "I have never heard of its occurrence anywhere in the South Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     23
+    ],
+    [
+     131,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "It affects deep wooded gullies, and is seldom found on the summits of the ranges.",
+     "text": "It affects deep wooded gullies, and is seldom found on the summits of the ranges.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     27
+    ],
+    [
+     131,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "Its food consists of insects, the honey of various bush-flowers, and the smaller kinds of berries.",
+     "text": "Its food consists of insects, the honey of various bush-flowers, and the smaller kinds of berries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     33
+    ],
+    [
+     131,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "The male bird erects the tail and spreads the ear-tufts when excited or alarmed; but the female habitually carries the tail perfectly erect.",
+     "text": "The male bird erects the tail and spreads the ear-tufts when excited or alarmed; but the female habitually carries the tail perfectly erect.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     34
+    ],
+    [
+     131,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "The sexes vary so much in appearance that many of the natives regard them as distinct species, and call them by different names. ‘The male bird utters at short intervals and with startling energy a melodious whistling call of three notes.",
+     "text": "The sexes vary so much in appearance that many of the natives regard them as distinct species, and call them by different names. The male bird utters at short intervals and with startling energy a melodious whistling call of three notes.",
+     "differences": [
+      {
+       "text_layer": "‘The male",
+       "scan": "The male"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     37
+    ],
+    [
+     131,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "At other times he produces a sharp clicking sound like the striking of two quartz stones together: the sound has a fanciful resemblance to the word “ stitch,’ whence the popular name of the bird is derived.",
+     "text": "At other times he produces a sharp clicking sound like the striking of two quartz stones together: the sound has a fanciful resemblance to the word “stitch,” whence the popular name of the bird is derived.",
+     "differences": [
+      {
+       "text_layer": "“ stitch,’",
+       "scan": "“stitch,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 131,
+   "page": "99",
+   "lines": [
+    [
+     131,
+     41
+    ],
+    [
+     132,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 131,
+     "page": "99",
+     "text_layer": "A nest assigned to it,",
+     "text": "A nest assigned to it,",
+     "differences": []
+    },
+    {
+     "leaf": 132,
+     "page": "100",
+     "text_layer": "and I believe correctly, was discovered about three years ago in the bush above the Kai-warawara stream, in the vicinity of Wellington, and is still preserved in the Colonial Museum.",
+     "text": "and I believe correctly, was discovered about three years ago in the bush above the Kai-warawara stream, in the vicinity of Wellington, and is still preserved in the Colonial Museum.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n130/mode/1up",
+    "https://archive.org/details/historyofbirdsof00bull/page/n131/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 132,
+   "page": "100",
+   "lines": [
+    [
+     132,
+     2
+    ],
+    [
+     132,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 132,
+     "page": "100",
+     "text_layer": "It isa shallow structure, with thin walls, and measures 4°75 inches across the top, with a cavity of 2°35 by 1:35. It is built of sprays, above which are laid fibres and dry rootlets of tree-fern; and the cavity is formed of fine grass, lined with cow-hair. This nest contained a single egg, of a narrow ovoid form, measuring 75 inch in length by ‘6 in breadth, of a yellowish-white colour, thickly spotted and clouded with pale rufous.",
+     "text": "It is a shallow structure, with thin walls, and measures 4·75 inches across the top, with a cavity of 2·35 by 1·35. It is built of sprays, above which are laid fibres and dry rootlets of tree-fern; and the cavity is formed of fine grass, lined with cow-hair. This nest contained a single egg, of a narrow ovoid form, measuring ·75 inch in length by ·6 in breadth, of a yellowish-white colour, thickly spotted and clouded with pale rufous.",
+     "differences": [
+      {
+       "text_layer": "It isa",
+       "scan": "It is a"
+      },
+      {
+       "text_layer": "4°75",
+       "scan": "4·75"
+      },
+      {
+       "text_layer": "2°35",
+       "scan": "2·35"
+      },
+      {
+       "text_layer": "1:35",
+       "scan": "1·35"
+      },
+      {
+       "text_layer": "measuring 75 inch",
+       "scan": "measuring ·75 inch"
+      },
+      {
+       "text_layer": "‘6 in",
+       "scan": "·6 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n131/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n131/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name4",
+     "size1",
+     "number1",
+     "number2",
+     "size2",
+     "habitat1",
+     "range2",
+     "range3",
+     "habitat2",
+     "food1",
+     "habits3",
+     "voice1",
+     "name3",
+     "nest4",
+     "nest3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 130,
+   "parts": [
+    "Pogonornis cincta, Gray, Gen. of B. i. p. 125 (1846)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 131,
+   "parts": [
+    [
+     "This species is",
+     "in length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 131,
+   "parts": [
+    [
+     "The tongue has",
+     "slightly cuneiform."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 131,
+   "parts": [
+    [
+     "This New-Zealand form",
+     "originally placed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 131,
+   "parts": [
+    "Tuis handsome species has only a limited range."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 131,
+   "parts": [
+    [
+     "In the dense",
+     "the forest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 131,
+   "parts": [
+    [
+     "It is, moreover,",
+     "easily shot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 131,
+   "parts": [
+    [
+     "It often frequents",
+     "of insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 131,
+   "parts": [
+    [
+     "If disturbed by",
+     "wings at all."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 131,
+   "parts": [
+    [
+     "The female also",
+     "seldom seen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 131,
+   "parts": [
+    [
+     "Very little is",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 131,
+   "parts": [
+    "A nest assigned to it, 02",
+    {
+     "leaf": 132,
+     "p": [
+      "and I believe",
+      "Colonial Museum."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 132,
+   "parts": [
+    [
+     "It is built of",
+     "with cow-hair."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 132,
+   "parts": [
+    [
+     "This nest contained",
+     "pale rufous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 132,
+   "parts": [
+    [
+     "It isa shallow",
+     "by 1:35."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name4",
+  "size1",
+  "number1",
+  "number2",
+  "size2",
+  "habitat1",
+  "range2",
+  "range3",
+  "habitat2",
+  "food1",
+  "habits3",
+  "voice1",
+  "name3",
+  "nest4",
+  "nest3"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Tachybaptus ruficollis",
+ "files": {
+  "sections/wikipedia/Little_grebe.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_grebe",
+   "fetched": "2026-12-07T14:22:35Z",
+   "bytes": 237619,
+   "sha256": "05ee62a4b7be9b1ea55073d644633444abbc340fed740c9ca1e33ee46a5fbf6f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25421.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25421.json",
+   "fetched": "2026-12-05T00:44:00Z",
+   "bytes": 215866,
+   "sha256": "8b9697cb63eb1ebd5ff69ae0489207a021fa3984d370f3d01a147337231c0d77",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25421.html": {
+   "url": "https://www.wikidata.org/wiki/Q25421",
+   "fetched": "2026-12-07T14:22:40Z",
+   "bytes": 759359,
+   "sha256": "4148cf799b460222c74845d5bbe786452bf21a603588e393ca3f752eb3f6d8a9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

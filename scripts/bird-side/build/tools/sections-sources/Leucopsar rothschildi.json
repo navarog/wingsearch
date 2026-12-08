@@ -1,0 +1,26 @@
+{
+ "bird": "Leucopsar rothschildi",
+ "files": {
+  "sections/wikipedia/Bali_starling.html": {
+   "url": "https://en.wikipedia.org/wiki/Bali_starling",
+   "fetched": "2026-12-07T12:38:56Z",
+   "bytes": 280023,
+   "sha256": "f2bda1d1f1bc60490fc3b0a8a8b497c75662d519ba4f54ce4efbbf48c3d34abd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q756868.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q756868.json",
+   "fetched": "2026-12-05T05:41:54Z",
+   "bytes": 136684,
+   "sha256": "63086d53da66228158630e7594380f5a4d4327030a93b17c989578b654ab0abb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q756868.html": {
+   "url": "https://www.wikidata.org/wiki/Q756868",
+   "fetched": "2026-12-07T12:39:43Z",
+   "bytes": 488307,
+   "sha256": "f2e926932da5869c3221bb83695994e6c89a240f41dea5b70e67fae220a02980",
+   "licence": "CC0 1.0"
+  }
+ }
+}

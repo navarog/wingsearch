@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Houbaropsis bengalensis",
+ "common": "Bengal Florican",
+ "card": {
+  "id": 449,
+  "common": "Bengal Florican",
+  "set": "promoAsia",
+  "points": 6.0,
+  "wingspan_cm": 141,
+  "egg_limit": 1.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This critically endangered bustard is restricted to a shrinking, fragmented grassland habitat.",
+  "power": "Draw and discard 3 new bonus cards and score 1 of them now: For each point, cache 1 [seed] from the supply on this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Houbaropsis bengalensis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 42,
+  "volumes_not_searched": 0,
+  "headings_found": 38,
+  "lines_to_read": 55,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. This bird’s account stands in Hume and Marshall’s Game Birds of India, vol. 1 (the Archive’s item gamebirdsofindia01hume), leaves 47 to 55, under “THE BENGAL FLORICAN. Sypheotis bengalensis”, and vol. 3 (gamebirdsofindia03hume), leaf 532, adds to it. That book is one of the books that are out (tools/in/books-out.json: the year of death of one of its two writers was not found in a held file), so it is no source and no volume of it is a volume of the build: the bird is written without a book, and the report names the volumes and the leaves for the day the book comes back in. “1. Houbaropsis bengalensis.” in the British Museum’s Catalogue of Birds, vol. 23, leaf 333, heads a catalogue’s entry (older names, plumage, measures, a line of where it is found), which is no account. The other headings with the species word are other birds’: a coucal, an owl, a kingfisher, a vulture, a pitta, a grass-warbler, an ibis and a weaver; the lines in lists are indexes."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

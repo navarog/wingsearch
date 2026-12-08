@@ -1,0 +1,125 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two printed lines. LOBIVANELLUS PERSONATUS in full capitals as in the words; 'Gould.' in italics; the English name is set in capitals and small capitals (large M and P), read as type style. A round speck above the P of PERSONATUS is a stain, not print.",
+   "words": "Sp. 501. LOBIVANELLUS PERSONATUS, Gould. Masked Plover."
+  },
+  "w-1": {
+   "same": true,
+   "note": "Two printed lines. LOBIVANELLUS LOBATUS in full capitals followed by a full stop and no author's name, as in the words; the English name is set in capitals and small capitals (large W and P), read as type style.",
+   "words": "Sp. 500. LOBIVANELLUS LOBATUS. Wattled Plover."
+  },
+  "g-1": {
+   "same": true,
+   "note": "LOBIVANELLUS in full capitals, 'Strickland.' in italics.",
+   "words": "Genus LOBIVANELLUS, Strickland."
+  },
+  "two1-1": {
+   "same": true,
+   "words": "Two species of this beautiful form inhabit Australia, one the northern and the other the southern parts of the country; I believe they are both confined to this portion of the globe."
+  },
+  "native1-1": {
+   "same": true,
+   "note": "Three hyphens in 'Al-ga-ra-ra', all within the line.",
+   "words": "Al-ga-ra-ra, Aborigines of Port Essington."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A thin slanting hairline (a scratch on the scan, not print) stands between 'developed' and the semicolon that ends the stretch; the semicolon itself is clear.",
+   "words": "This Plover, which is as abundant in the northern parts of Australia as the Wattled Pewit is in the eastern, is more elegantly formed than that species, being of the same size in the body, but with more lengthened legs; the fleshy wattles surrounding the eyes are much more extensively developed;"
+  },
+  "range1-2": {
+   "same": true,
+   "words": "the crown of the head only in the present species is black, while in the Wattled Plover the sides of the chest and upper part of the back are of the same colour."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'a very' is set with a very narrow space in the print; two words.",
+   "words": "It is a very common bird in the Cobourg Peninsula, inhabiting swamps, the borders of lakes, and open spots among the mangroves, and, like its near ally, is mostly seen associated in small families."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is rather a noisy species, frequently uttering a note, which is not unlike its native name, both while on the wing and on the ground."
+  },
+  "spur1-1": {
+   "same": true,
+   "note": "In the print 'sand-' ends a line and 'banks' begins the next, so the picture alone cannot show whether the hyphen of 'sand-banks' is a true hyphen or only the division at the line end. The first e of 'feathers' is filled in by a brown blot but the word reads 'feathers'; a speck stands above the 'a' in 'of a flower'; the y of 'by' at the right edge of its line is slightly clipped but reads 'by'.",
+   "words": "T. F. Gregory, Esq., informs me that he found this beautiful little wader at Breaker Inlet; where it frequented the sand-banks in pairs, and was very shy; that the hood or membranous sheath which covers more than half the head is of the clearest gamboge-yellow, and, when the bird is alive, resembles the petal of a flower; and that it lies close over the feathers, and protects them when the beak is plunged into the sand in search of food; the eye is also bright yellow; that the spine at the shoulder is used very vigorously and with advantage when attacked by birds of prey."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The stomach of the Masked Plover is very muscular, and its food, while living in the marshes, consists of aquatic coleoptera and small crustaceous animals, but when on the plains of the interior it readily accommodates itself to the kind of insect-food it may find there."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'olive-/yellow' and 'three-/sixteenths' both fall at line ends, so for these two the picture alone cannot show whether the hyphen is a true hyphen or the division at the line end; the same cut-out prints 'olive-brown' and 'five-eighths' with a hyphen inside the line, which agrees with the words.",
+   "words": "The task of incubation is performed during the months of August and September, the eggs, which are two or three in number, being laid in a hollow on the bare ground at the edge of a flat adjoining a salt-marsh; they are of a dull olive-yellow, dashed all over with spots and markings of blackish brown and dark olive-brown, particularly at the larger end; they are one inch and five-eighths long by one inch and three-sixteenths broad, somewhat pointed at the smaller end."
+  },
+  "looks1-1": {
+   "same": true,
+   "note": "A short faint horizontal stroke touches the left side of the n of 'neck' (looks like a blemish of the type or paper, too low and too close to be a hyphen); the words 'the neck' read clearly.",
+   "words": "Crown of the head and occiput jet-black; sides of the face, back of the neck, rump, and all the under surface pure white;"
+  },
+  "looks1-2": {
+   "same": true,
+   "note": "A small dot under the last letter of 'primaries' is a speck, not punctuation. All hyphens (wing-coverts, cinnamon-grey twice, primrose-yellow, lemon-yellow twice, carmine-red) stand inside lines.",
+   "words": "back and scapularies light brownish grey; wing-coverts grey; primaries deep black; secondaries white at the base on their inner webs, cinnamon-grey on their outer webs, and largely tipped with black; tail white at the base, largely tipped with black, the extreme ends of the feathers being cinnamon-grey, particularly the two centre ones; irides primrose-yellow; wattles lemon-yellow; bill lemon-yellow at the base, black at the tip; legs and feet carmine-red; the scales in front blackish green."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The line goes on after the words given ('; bill 1 3/4 ; wing 8 3/4 ; tail 4 ; tarsi 2 3/4.'), which is not compared. The figure reads 12.",
+   "words": "Total length 12 inches"
+  },
+  "common5-1": {
+   "same": true,
+   "note": "A thin slanting hairline (a scratch on the scan, not print) crosses the s of 'Wales'; the word and the comma after it are clear.",
+   "words": "This species is common in most parts of New South Wales,"
+  },
+  "common5-2": {
+   "same": true,
+   "note": "The apostrophe in Bass's is a curved printed apostrophe, as in the words. The year reads 1839.",
+   "words": "and on some of the islands in Bass’s Straits, particularly on Green Island, where it was breeding at the period of my visit in January 1839."
+  },
+  "tasmania1-1": {
+   "same": true,
+   "words": "I did not observe it in Tasmania, but it is not improbable that it will hereafter be found to be an inhabitant of that country as well as of those above mentioned."
+  },
+  "west1-1": {
+   "same": true,
+   "words": "It has not yet been seen in Western Australia, neither have I heard of its occurrence on the northern coast of the continent."
+  },
+  "tame1-1": {
+   "same": true,
+   "words": "It is an attractive and showy bird, and when unmolested approaches sufficiently close to the dwellings of the settlers to permit its actions and manners to be minutely observed."
+  },
+  "flats1-1": {
+   "same": true,
+   "note": "The apostrophe in Bass's is a curved printed apostrophe, as in the words. A small speck after 'the' before 'islands' is a stain, not a mark of punctuation.",
+   "words": "Open flats and high dry grounds appeared to be equally suitable to its existence; for nothing could be more sterile and parched than the islands in Bass’s Straits, when compared with the humid flats of the Upper Hunter, covered as they are with grasses and rank vegetation; yet in both these situations I observed it at nearly the same season of the year."
+  },
+  "food5-1": {
+   "same": true,
+   "words": "Its food consists of insects and worms."
+  },
+  "pewit1-1": {
+   "same": true,
+   "note": "'run-/ning' and 'dif-/ference' are divided at line ends and are single words. 'Vanellus cristatus' is in italics inside round brackets, followed by a comma. Specks at the foot of 'ning' and under 'conspicuous' are stains.",
+   "words": "While on the ground it has much of the carriage of the common European Pewit (Vanellus cristatus), but a decided difference is observable in its mode of running, and in its bold and attractive manners. The more lengthened form of its wings also induces a considerable difference in its flight, which has less of the flapping laboured action so conspicuous in that of the Pewit."
+  },
+  "alarm1-1": {
+   "same": true,
+   "words": "In some parts of New South Wales this ornamental bird has obtained the name of the Alarm-bird from its rising in the air, flying round and screaming at the approach of an intruder, causing not only all of its own species to follow its example, but every other animal in the district to be on the alert."
+  },
+  "sexes1-1": {
+   "same": true,
+   "words": "The sexes are scarcely to be distinguished from each other, either in size or plumage; both possess the spur on the shoulder, but it is much more developed in the male than in the female; the beautiful primrose-coloured wattle, with which the colouring of the bill and the bold eye closely assimilate, the pinky vermilion hue of its legs, and the strongly contrasted colours of its plumage, render it one of the most beautiful of the Plovers yet discovered."
+  },
+  "looks5-1": {
+   "same": true,
+   "note": "'in-/clining' and 'prim-/rose-yellow' are divided at line ends; the same cut-out prints 'primrose-yellow' whole inside a line, so 'primrose' is one word.",
+   "words": "Head, back of the neck, and sides of the chest black; back, wing-coverts, and scapularies dark greyish brown inclining to cinnamon; primaries black; tail white, crossed near the extremity by a broad band of black; sides of the face, throat, and all the under surface white; eye rich primrose-yellow; wattles primrose-yellow; bill pale yellow, with a horn-coloured tip; tarsi purplish red; scales black; spur yellow."
+  }
+ }
+}

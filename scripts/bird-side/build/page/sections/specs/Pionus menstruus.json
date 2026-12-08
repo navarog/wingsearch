@@ -1,0 +1,689 @@
+{
+ "bird": "Pionus menstruus",
+ "slug": "blue-headed-parrot",
+ "name": "Blue-Headed Parrot",
+ "sources": {
+  "wikipedia": "Blue-headed_parrot",
+  "wikidata": "Q641947"
+ },
+ "why": [
+  "The article begins with the colours, and the bird’s name says the same: green, with blue on the head and neck. So the lead is the blue hood, with what the article tells of how slowly a young bird comes by it; the measures of the body stand under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and its one more statement with a reference, and on the card’s nest. The article is short (37 sentences), so the parts are short too. The map is filled only for sentences that name a land of the map’s set, each with its clause."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blue hood",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Most of this parrot is green. Its head, its neck and the top of its breast are blue.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A young bird’s head is not so blue yet.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Grown-up feathers come at",
+       "stat": {
+        "id": "moult",
+        "fig": "8",
+        "unit": "months",
+        "as": "about 8 months",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "The whole hood can take",
+       "stat": {
+        "id": "hood",
+        "fig": "2",
+        "unit": "years",
+        "as": "up to two years",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28",
+        "unit": "cm",
+        "as": "about 28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "245",
+        "unit": "g",
+        "as": "245 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "mid",
+      "say": "For a parrot it is of middle size.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "len27",
+      "say": "One sentence of the article gives about 27 cm for its length.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Under the tail its feathers are red, and the wings have some yellowish in them.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The upper half of its bill is black, with a reddish patch on either side. By each ear it has a dark patch.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "same",
+      "say": "A male and a female look the same.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ssp",
+      "say": "One subspecies, found in the Chocó and in southern Central America, is paler all over and typically has a pinkish patch on its throat.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forest and in half-open country. Farmed land is part of that.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Mostly it is found only where the land is humid, or half humid. In some places it also reaches drier country, at least along rivers.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for fruit of any kind."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit, seeds and flowers are its food. Now and then it eats grain as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s2",
+        "from": "usually three to five"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "26",
+         "unit": "days",
+         "as": "about 26 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Days until chicks leave",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "70",
+         "unit": "days",
+         "as": "about 70 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The second count begins when the chicks hatch."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. The female is the one that sits on them.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole in a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These parrots are noisy. Their calls are light, high squeaks: sweenk.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "They sleep in groups, in palms and other trees.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "At dawn and at dusk, large numbers of them can be seen where they roost.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "day",
+      "say": "It is active by day; Wikidata’s word for that is diurnality.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range/p1/s2",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range/p1/s4",
+      "from": "northwestern Colombia"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Trinidad"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Range/p1/s4",
+      "from": "southern Ecuador"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Bolivia"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia and Ecuador are filled whole, though their sentence names only the south of Ecuador and, in north-western Colombia, the areas by the Caribbean. Venezuela is filled whole too, though the bird avoids an area in the middle of that land. So is Brazil, though within South America the bird is mainly Amazonian and has a population apart on Brazil’s Atlantic coast.",
+    "on": [
+     "wp:Range/p1/s4",
+     "wp:Range/p1/s3",
+     "wp:Range/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s, land by land. South America and Central America are not filled as wholes: the first line below names only a part of each. Colombia and Ecuador are filled whole, though the sentence they are filled for names north-western Colombia and southern Ecuador. Venezuela and Brazil are filled whole: the lines tell which stretch of Venezuela the bird avoids, and that within South America it is mainly Amazonian. Pernambuco and Espírito Santo have no fill of their own; they lie inside Brazil. French Guiana is not filled: the page names it, under Its names, only as the land where a bird of an old account was collected. A land that no sentence names stays plain.",
+    "of": [
+     "nam2b",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year round. Its home is the tropical and subtropical parts of South America, and the south of Central America.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the north it reaches Venezuela, Costa Rica and the island of Trinidad; in the south, Brazil and Bolivia.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Within South America it is, in the main, an Amazonian bird.",
+      "on": [
+       "wp:Range/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "On the Atlantic coast of Brazil lives a population cut off from the rest. Its strip of coast runs about 1,500 km, from Pernambuco down to Espírito Santo.",
+      "on": [
+       "wp:Range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A strip of Pacific coast is part of the range too: it begins in southern Ecuador and runs north, to the Caribbean parts of north-western Colombia and to western Venezuela. From the north-west of South America the range goes on through Panama, as far as Costa Rica.",
+      "on": [
+       "wp:Range/p1/s4",
+       "wp:Range/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It keeps away from the spine of the northern Andes. It also avoids a smaller stretch of northern Colombia and central Venezuela.",
+      "on": [
+       "wp:Range/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Three subspecies are told apart. One of them, reichenowi, is counted as a species of its own by BirdLife International and the IUCN: the blue-breasted parrot.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "That one lives in the Atlantic Forest of eastern Brazil. Its bill is paler, and most of its underside is blue.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is a popular pet. Beside other parrots, such as amazons, it is very quiet.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Though it is a loving bird, it is not known for being able to talk.",
+      "on": [
+       "wp:lead/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1764 a book by George Edwards showed a live one of these parrots, in an etching coloured by hand.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Some people call it the blue-headed pionus instead.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a naturalist from Sweden, described it for science in 1766. He named it Psittacus menstruus, in one genus with every other parrot.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He worked from older accounts. One, of 1760, was by Mathurin Jacques Brisson: he described a preserved bird which someone had collected in French Guiana.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it is one of the eight parrots of the genus Pionus. Johann Georg Wagler, a German naturalist, set that genus up in 1832.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The name Pionus goes back to an Ancient Greek word that means fat.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young bird has red or pinkish feathers round its cere.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the cere is a word a child of ten does not know, and the article does not say what it is; the page may not add an explanation without a source"
+  },
+  {
+   "say": "The second word of its scientific name is Latin for “menstrual”.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "the article gives the meaning and not the reason for it; nothing a child would ask first"
+  },
+  {
+   "say": "In the south-east its Amazonian range ends with the river system of the Araguaia and the Tocantins.",
+   "on": [
+    "wp:Range/p1/s1"
+   ],
+   "why": "two river names more in a part that already names eleven lands; left out for a child’s sake"
+  },
+  {
+   "say": "Brisson’s account of 1760 called it, in French, the blue-headed parrot of Guiana.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the French name would be Wikipedia’s own words, and the page has few of those to spend; the land the bird came from is told under Its names"
+  },
+  {
+   "say": "Linnaeus’s account stands in his Systema Naturae, twelfth edition; Edwards’s picture is in volume three of his Gleanings.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "titles of books; the years and the men are told"
+  },
+  {
+   "say": "It lays its eggs, three to five of them, in a hollow of a tree.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the opening says once more what the part on breeding says with its hedge; the figure rests on the hedged sentence"
+  },
+  {
+   "say": "The game card prints a wingspan of 56 cm.",
+   "on": [],
+   "why": "only the card’s nest is shown on a page; no source in hand gives a wingspan"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Blue-headed parrot”, the revision of 5 December 2026: no sentence gives one. Wikidata, item Q641947, revision 2576029522: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Blue-headed parrot”, the revision of 5 December 2026: no sentence names a threat or says how its numbers change; it says only that the bird is liked as a pet. Wikidata, item Q641947, revision 2576029522: a status, and no statement of a threat or of numbers."
+  }
+ ],
+ "doubts": [
+  "The length: the article’s first sentence has about 27 cm, its part on the bird’s look about 28 cm, with the weight. The figure on the face is the second; the first stands in a small line under it.",
+  "Noisy or quiet: one sentence of the opening calls these parrots noisy, another, in the paragraph on pets, calls them very quiet beside other parrots. The page says both, each with its sentence: the first under Behaviour, the second as a fun fact.",
+  "The clutch: the opening gives three to five eggs without a hedge, the part on breeding the same span with “usually”. The figure rests on the hedged sentence.",
+  "What the species takes in: the article counts three subspecies and says that BirdLife International and the IUCN count one of them, the one of eastern Brazil, as a species apart. Wikidata’s status cites the Red List (edition 2021.3), so it may be the status of the bird without that subspecies; no source in hand says so, and the page says only what the sentence says, under Conservation. The sentence names the IUCN and states no status: it is listed under status_read.",
+  "The map rests on sentences alone. Filled, each whole, as lands where the bird lives: Costa Rica, Venezuela, Trinidad, Bolivia and Brazil (the opening names them as the ends of the range, north and south; each joins the other fills, Trinidad lying just off Venezuela), Panama (named as a land the range runs into), Colombia and Ecuador (one sentence names the north-west of the one and the south of the other; the set has no such parts, so each land is filled whole by the clause for a part). Eight places, two more than the guide’s “about six”: they are the lands the sentences give, and they lie side by side.",
+  "Ecuador is filled as the whole land, which on the map takes in the Galapagos Islands, where no sentence places the bird. The guide’s rule for a land the set has twice gives the whole land unless a source names the far part by itself; the ruling of 7 Dec 2026 on main parts speaks of lands of Europe. The line under the map said so at first; a second reader in round 602 would not pass it, since what a reader is given does not show what the area holds, and the words were taken out. The page therefore does not tell that the islands are coloured. Said in the hand-back as a question for the builder: the area “Ecuador (main part)” would leave them plain.",
+  "Brazil is filled whole for the opening’s sentence, though the sentence on the range tells where in Brazil: the Amazon lands, and a coast strip between two states that the set has, Pernambuco and Espírito Santo. Those two are not filled by themselves: they are named for a population cut off from the rest and as the two ends of its strip. The rule that fills a land in its named parts only was not applied, since the only parts the set has are those of the cut-off population and the main range has no area of its own.",
+  "Not filled: South America and Central America as wholes (the sentence names a part of each and then lists lands); French Guiana (named once, for a preserved bird of 1760 in a sentence about an old account, not as a place where the bird lives today; the line under the map says so); the state Amazonas and the state Tocantins (the article’s words are for the Amazon lands and for a river system, not for the states); Peru and the Guianas, which no sentence names though they lie between filled lands.",
+  "Venezuela is filled whole though one sentence says the bird avoids an area of its middle and another names its west; the line under the map and the lines of the part say so.",
+  "The food pictures: a cherry stands for fruit; the pairs of picture and word that are new have yet to be read by a reader of pictures. Flowers have no picture in the build and are said in the line.",
+  "Wikidata’s range map (P181) has no source and is a file of someone else’s: not shown, and nothing was read from it.",
+  "The meaning of Pionus: the sentence gives two Greek forms, one with a letter outside plain Latin; the page gives the meaning and not the forms."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Taxonomy/p3/s1",
+   "why": "names the IUCN, with BirdLife, for how it counts one subspecies (as a species apart); it states no status of this bird and no year"
+  }
+ ]
+}

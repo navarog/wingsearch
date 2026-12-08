@@ -1,0 +1,51 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aratinga nenday",
+ "common": "Nanday Parakeet",
+ "card": {
+  "id": 652,
+  "common": "Nanday Parakeet",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 55,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "When kept as pets, these social birds can learn to mimic words and phrases.",
+  "power": "Tuck 1 from your hand behind this bird. If you do, copy a brown power on the player mat of the player to your right.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Aratinga nenday.json",
+  "result": "the name stands in a list of a book (its contents or its index): look for the account there",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 4,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The bird’s name stands only in a list: “C. nenday.” in a line of names in Gray’s Genera of Birds, vol. 3, leaf 461. The genus headings the look names are of other parrots (Gray’s Genera, vol. 3, leaf 479; Swainson’s Zoological Illustrations, leaf 139). No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

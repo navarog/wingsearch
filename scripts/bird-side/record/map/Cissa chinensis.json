@@ -1,0 +1,134 @@
+{
+ "bird": "Cissa chinensis",
+ "fills": [
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepaul",
+   "fact": "map1"
+  },
+  {
+   "area": "IN-TR",
+   "kind": "lives",
+   "words": "the hills of Tipperah",
+   "fact": "map3"
+  },
+  {
+   "area": "IN-AS",
+   "kind": "lives",
+   "words": "north eastern India",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-ML",
+   "kind": "lives",
+   "words": "north eastern India",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-MN",
+   "kind": "lives",
+   "words": "north eastern India",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-MZ",
+   "kind": "lives",
+   "words": "north eastern India",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IN-NL",
+   "kind": "lives",
+   "words": "north eastern India",
+   "fact": "mapw0",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "central Thailand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Malaysia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-AC",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the south-eastern parts of the Himalayas",
+   "why": "a range of mountains, and a part of it at that; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "Arakan and Tenasserim",
+   "why": "the book gives these two only on report (“said to be found”), not as its own finding",
+   "fact": "nd2"
+  }
+ ]
+}

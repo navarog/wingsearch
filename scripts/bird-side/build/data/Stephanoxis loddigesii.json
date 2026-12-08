@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Stephanoxis loddigesii",
+ "common": "Purple-Crowned Plovercrest",
+ "card": {
+  "id": 2019,
+  "common": "Purple-Crowned Plovercrest",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Stephanoxis loddigesii.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 9,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No heading carries the bird’s own name. The headings of the older genus Trochilus are other hummingbirds’: Trochilus colubris and T. violijugularis (Coues’s Key, vol. 2, leaves 26 and 630), the Mango, the Anna and the Ruby-throated Humming-bird under Audubon’s “Genus I—TROCHILUS” (vol. 4, leaves 351 to 377), T. alexandri (Cassin, leaf 271; the Biologia Centrali-Americana, Aves vol. 2, leaf 368) and T. anna (the Pacific Railroad Reports, vol. 10, leaf 828); “Sylvia trochilus” is a warbler (Gould’s Birds of Europe, vol. 2, leaves 336 and 337; Gray’s Genera, vol. 3, leaf 480). No heading and no account of a plovercrest was found. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,862 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anas superciliosa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body is dark and its head paler. The crown is dark, and stripes mark the face.",
+   "key_sha256": "c282876df406aad7ebf3553f363feb8640cd7b442eae7edac15f37e1b9a2146d",
+   "note": "The ground says \"a dark body […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name, superciliosa, is Latin for “supercilious” or “eye-browed”. It refers to the bird’s bold eye-stripe.",
+   "key_sha256": "92313144630abbd9e0268a646d9b4e932229c017c5c56b3c44c47295e965f57b",
+   "note": "The ground gives \"supercilious\" or \"eye-browed\" and \"a reference to […]\"; \"bold\" is a fair plain word for \"prominent\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the head very dark brown, and says what is buff:",
+   "key_sha256": "630d0185cd73aa93cfb844cef0e16705cf42af50de973bda6c62bffecc6774f6",
+   "note": "Gould's 1865 Handbook says \"Head very dark brown\" and then lists what is buff. The kind of source and the year match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its size: 54–61 cm",
+   "key_sha256": "46c9c9c7c68faebf9159afd9e2ed56a359aecc5f04a5781445d27f3d2e6f3b26",
+   "note": "The ground has \"The size range […]\", and the figure, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "size2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males tend to be the bigger birds. On some islands the ducks are of smaller, darker forms than the main populations.",
+   "key_sha256": "e4bf6e839db660cfc6663311ba47a710be8e687a5d45407c1971997cdbefeac5",
+   "note": "The ground has \"males tend to […]\" (the hedge \"tend\" is kept) and \"some island […]\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All its plumages look much the same. In flight a green speculum shows, and the underwing is pale.",
+   "key_sha256": "f6104c0a59da7dedcd6937f8ecd0bededbaebd4bdd7d98e9d7097ce465696cc2",
+   "note": "The grounds say \"All plumages are similar\" and \"In flight, it […]\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says its dress is generally sombre and changes little in the course of the year, and that the sexes cannot be told apart by colour.",
+   "key_sha256": "3fe621a3cae8f34d6c65e44d844c408b9774c88194c5888d51eb952ca68f45e2",
+   "note": "Gould 1865 says \"subject to but little periodical change, is generally clothed in a sombre-coloured dress\" and \"neither do the sexes offer sufficient difference of colour by which the one may be distinguished from the other\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wetlands of many kinds.",
+   "key_sha256": "d7059e8b05e1a63a618727b631562ea32272b87ca2650e0c1352e08920162e66",
+   "note": "The ground says it \"is found in […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book names its favourite haunts: arms of the sea, rivers with sedgy banks, lagoons and water-holes.",
+   "key_sha256": "6351bafbfa1737e41d9dff8326affd7501480f35e46616d4f42967e31ddcd1cb",
+   "note": "Gould 1865 says \"Arms of the sea, rivers with sedgy banks, lagoons, and water-holes are its favourite places of resort\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mainly a plant-eater and feeds on the seeds of water plants.",
+   "key_sha256": "5a28aed8fb0569fb0d820241dfaa83495f74c666fe969d1e6c7859307f92be75",
+   "note": "The ground says it is \"mainly vegetarian […]\", and the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Water insects, molluscs and small crustaceans add to this diet.",
+   "key_sha256": "34a46555567ae4933687c5d7fa713374b3bf86e6c9fa9b7643162f7a273df130",
+   "note": "Matches 'This diet is […]'; 'water insects' is a plainer word for 'aquatic insects'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by dabbling: head and neck plunge under water and the duck upends, its rear end pointing straight up out of the water.",
+   "key_sha256": "02f1987fc8437a2c42afbc975f4bc41ac6ad02d88737ca82e55dcbe544005ad9",
+   "note": "Matches 'plunges its head […]'; 'straight up' renders 'vertically'.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Occasionally it also seeks food on damp, grassy land.",
+   "key_sha256": "7ce492ba83132b3bfadffd65cd994016af3be88693c7783f509962a9a466a96c",
+   "note": "Keeps the hedge 'Occasionally' and the place 'on land in […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–10 eggs",
+   "key_sha256": "4b6a2fa3ae8ea884c6bf096ceab1066554e2c113b562d40e318b0272bc664bf6",
+   "note": "'The clutch of […]': the number, the span and the name agree.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: 26–32 days",
+   "key_sha256": "33a70e0a3d1c728c8a2b3c58f521db814092da9da95464c68265cb9d4dd3f50f",
+   "note": "'The eggs hatch […]': the figure and the name agree.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when able to fly: about 58 days",
+   "key_sha256": "be6aef36c642c39a24bbd46a271c1c96acfbe066279a090976d814242743a2e6",
+   "note": "'They can fly […]': 'about' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is usually in a tree hole. Sometimes it uses a corvid’s old nest, and occasionally it nests on the ground.",
+   "key_sha256": "e1e9283d0fae08436290b798e8a192ae17abddb8544b4c2d705871d58539cf3b",
+   "note": "Keeps 'usually in a hole […]' and 'occasionally ... on the ground' with their hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it laying sometimes among long grass and sedges, and not seldom in hollow spouts and boles of trees.",
+   "key_sha256": "4551931cee6b69f098be0387949c3c0aee2e67cf33354e1b2598aaaf420e0dfb",
+   "note": "Gould 1865 says 'sometimes depositing its eggs among long grass and sedges, and not unfrequently resorting to hollow spouts and boles of trees'; 'not seldom' keeps 'not unfrequently', and the source kind and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale cream, and only the female sits on them. Once dry, the downy young leave the nest site, and she looks after them.",
+   "key_sha256": "943e9b3d6e5f20f83502a26a1ba9c1fa41301556ff64b29662fb1be87adacafd",
+   "note": "Grounds say 'pale cream eggs […]' and 'downy ducklings leave […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells of nine eggs taken in September from a hollow tree in Western Australia: dark cream, two inches and a quarter long.",
+   "key_sha256": "95a99ad21f667bfde3ad9cb97699cd61afc4e37e718fc4de36a1bcb2b30b17b9",
+   "note": "Gould 1865 says 'Nine eggs, taken in September from the hollow part of a tree at Moore's River in Western Australia, were of a dark cream-colour, two inches and a quarter long'; the line drops only the place detail and the breadth.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable duck.",
+   "key_sha256": "1043c715f164be1d8a9ecc6da4f377cff15cd16b7d01be6e7ee406182b2119c5",
+   "note": "The grounds say \"This sociable duck\", which carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book met it often: sometimes in flocks, at other times alone or in pairs, and not seldom in company with other species.",
+   "key_sha256": "0625e356ef46675c41fdfbd529c84b168748e3fcaabc324466312f3cfbb641bd",
+   "note": "This matches \"I met with it often … sometimes in flocks, at others either singly or in pairs, and not unfrequently in company with other species\". \"Not seldom\" renders \"not unfrequently\", and the grounds show the 1865 book.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On rivers rarely visited by people, the writer of the 1865 book found it much less shy than on the waters of populated districts.",
+   "key_sha256": "f5866e4aecff4cd8ba894a92d1ff0105d0354009276b5455214878619da37127",
+   "note": "This matches \"in some of the rivers … which are rarely visited, it evinced much less shyness than when observed on the waters of the populated districts\". The line's general \"rivers rarely visited\" is a fair plain rendering of the book's examples.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book says it may be considered the Australian representative of Europe’s Common Wild Duck, and finds the two most closely alike in habits and manners.",
+   "key_sha256": "d213c528747fd9554cc5568a46fd34629fc350678b9bc53e4c76cacf6db39a86",
+   "note": "The book's hedge is kept: \"may be considered as the Australian representative of the Common Wild Duck … of Europe\". \"In habits, manners, and general economy the European and Australian species approximate most closely\" carries the second part.",
+   "rests_on": [
+    "range4",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole for the book’s words on its interior; of the range the book says “all the southern portion of the continent”. The islands in Bass’s Straits are not drawn.",
+   "key_sha256": "7129c0dc514db1a48740065e08c15c55196129c7536a15903570c33125e4c214",
+   "note": "The line reports the legend accurately: \"Lives: 'the interior of the continent of Australia' … on the map: Australia (main part)\" and \"Named in the book, not drawn: the Islands in Bass's Straits\". The quotation \"all the southern portion of the continent\" is the book's own.",
+   "rests_on": [
+    "voice1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found across much of New Zealand, Australia, New Guinea and Indonesia, and on many islands of the south-western Pacific.",
+   "key_sha256": "3fa85b732f7cab869871c7da19b41cded04718a489bf78023c2d59e6e59c9f8b",
+   "note": "This matches \"found in much […]\", and the hedge \"much of\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northwards the range reaches as far as the Caroline Islands; eastwards, French Polynesia.",
+   "key_sha256": "64f4f1e9fdb2cdfe440fa0b9bceee6a4fc704398dce9bfdb87fcf8be9e3753b5",
+   "note": "This matches \"reaching to the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives all the southern part of the continent, Tasmania and the islands in Bass’s Straits. Its writer held New Zealand’s birds to be the same: specimens from there differed so slightly.",
+   "key_sha256": "a57cc96a648ba2cd3bc6a81fcf2b85605936b29a8f97ec9cbb5410d040ae3eee",
+   "note": "This matches \"all the southern portion of the continent, Tasmania, and the Islands in Bass's Straits … specimens from thence offer so slight a variation that I cannot consider them to be otherwise than identical\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Marianas it is no resident, though it sometimes occurs there on migration.",
+   "key_sha256": "0020febd8cfc181726d49d9c4d8d6f6238ab47fafdb35a821be1bfefabdf64b7",
+   "note": "This matches \"It is not […]\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book has it everywhere either staying put or making only very partial migrations.",
+   "key_sha256": "ea22069e9c2526a8eadf0283f2c47abd7fac52775e09d51d74f65e70594ea439",
+   "note": "This matches \"It is everywhere either a stationary species or subject to very partial migrations\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On several Australian islands and in New Zealand its numbers have dropped sharply. The cause: the mallard, a duck brought in by people, which competes and interbreeds with it.",
+   "key_sha256": "1b847b5b6486e72b324c0037282d355ccf98b333fbd209cdff876370fe49ff68",
+   "note": "Matches \"declined sharply in […]\"; \"brought in by people\" is a plain rendering of \"introduced\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many parts of Australia see the same effect, notably Adelaide and Tasmania.",
+   "key_sha256": "0c0a7b3200804954c2fc61252c2df319de554a38240c34e66ac58f345c5b070d",
+   "note": "Matches \"occurring in many […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rhymer and others said in 1994 that their data point to New Zealand’s grey duck losing, in time, its identity as a separate species, with a swarm of hybrids taking over.",
+   "key_sha256": "9c2733e58388b32dbf0c95ed56a37e34dc0b6986e7e3817a7c85c766bd5ca86c",
+   "note": "Matches \"Rhymer et al. (1994)\" and \"eventual loss of […]\". Leaving out the Mariana Mallard comparison is no fault.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Why do mallards displace it? The main reasons seem to be that the larger mallards dominate it physically, and that too much hunting in the middle of the 20th century had markedly cut its numbers.",
+   "key_sha256": "d88a83203c650fb0aaa377067c1e6b9a7324dd5eacdf7a431ca667e622294182",
+   "note": "The hedge \"seem to be\" is kept, and the line matches \"physical dominance of […]\" and \"marked population decline ... due to overhunting […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it was as much sought after for the table in Australia as the European species was in Europe.",
+   "key_sha256": "5fd4b88e834ebd3726a1cf0692f5d8a8487c7e61ad7d6ca8e1b6df400c2e9cf7",
+   "note": "The ground is Gould's Handbook, a book of 1865, which says \"as highly esteemed and as much sought after for the table in Australia as the other is in Europe\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The holotype for this species is a picture. Georg Forster drew the duck in water-colour; he had gone along on James Cook’s second Pacific voyage.",
+   "key_sha256": "29a0ef2320fe3d954030e760f129faf8d6e310b8f8e4d5527129d3906aefb330",
+   "note": "Matches \"This picture is […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forster drew it in New Zealand, on its south-west corner, at a fiord called Dusky Sound. London’s Natural History Museum holds it now.",
+   "key_sha256": "5d975b4ec286280ff9a968945622cf08850e9829801f133f0a3c5d90b2aea21d",
+   "note": "Matches \"drawn at Dusky […]\" and \"now held by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Mariana mallard, now extinct, probably first arose from hybrids of this duck with the mallard, which had come to the islands on migration and settled there.",
+   "key_sha256": "b1da7e0773747978339f51c97b8cdcb76e13cc7916f16481fe3b3387bc83b5d3",
+   "note": "The hedge \"probably\" is kept, and the line matches \"originally derived from […]\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like two relatives, the American black duck and the mallard, it is one of the ducks able to quack. The female’s quacking is a fast, harsh run that gets quieter.",
+   "key_sha256": "56eb78154fc85243ed812810a3fe095c8c3cefd3e6d5b2fc2df2ff95551231ea",
+   "note": "Matches \"Like its relatives […]\" and \"raucous, rapid quacking […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in New Zealand usually call it the grey duck. There it also has a Māori name, pārera.",
+   "key_sha256": "2d769cc74d6a41f146a28cbeb164f9e0deea7f3133f425ee2c8a3aef5eb3a54c",
+   "note": "Matches \"usually called the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, described it formally in 1789 and coined its scientific name, Anas superciliosa.",
+   "key_sha256": "3d838504fb161cb1d66bd36d5e96994c6173402c8829083816b82fe116cd552b",
+   "note": "The grounds say it was \"formally described […]\" and that he \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gmelin’s description rests on the “Supercilious duck” of John Latham, an English ornithologist, who had described it in 1785. Anas is Latin for a duck.",
+   "key_sha256": "a948d48baaab2fb72f59d688bb1a5ab7a2ac544a8d8bc005f868b1f3fe42c9d9",
+   "note": "The grounds say \"Gmelin based his […]\" and \"Anas is the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Australian Wild Duck”. As colonists’ names it gives “Black Duck” in New South Wales and Tasmania, and “Grey Duck” at Swan River.",
+   "key_sha256": "12bb31045e148c7f401c7d8d2ffe128c74935c07dc4a7a4957a275c8ceb64da4",
+   "note": "Gould's Handbook of 1865, p. 363, heads its account \"Australian Wild Duck\". It gives \"Black Duck, Colonists of New South Wales and Tasmania\" and \"Grey Duck, Colonists of Swan River\".",
+   "rests_on": [
+    "H:s",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised today. A third from Australia, rogersi, has sometimes been recognised too, but cannot be told from the nominate race by genes or by outward form.",
+   "key_sha256": "aafa5e351c43db09f1d8a8e9eaf823317dc6fb92e295a608fdfc8bef8866fc1d",
+   "note": "The grounds say \"Two subspecies are […]\" and that rogersi \"has sometimes been […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in the article or the book. Read for it: Wikipedia, “Pacific black duck”, the revision of 7 November 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 363–364: none. Wikidata, item Q757271, as it stood on 1 September 2026: one wingspan, 87.5 (its unit is not put in words), stated in the Handbook of the Birds of the World; this page shows no figure that rests on that work.",
+   "key_sha256": "215f2fbfc5920d2342787ff1027aa1e90ec8dc2cd8d4c05d3d2dfb957eb778c8",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the only size is \"The size range […]\". Wikidata has P2050 87.5 with a unit given only as Q174728, sourced to HBW, as the line says. For Gould only the excerpted passages could be checked, and none of them gives one."
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "04a1dd3aa7185b6800f1984e790c037192dc45bdc3260d8f314dde2163c8691a",
+   "note": "The page names \"insects\" from \"aquatic insects\". The picture is a winged scarab beetle, judged a \"stand-in\", and the line claims only that it stands for insects.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "0b42e0f29ecf27d432bebfca0b2bc4a3756db23a481ea27f4c5c667de0a5d4f0",
+   "note": "The book names \"the Islands in Bass's Straits\" among places of the bird's range. The map's words list it as \"Named in the book, not drawn: the Islands in Bass's Straits\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s mainland, Tasmania and New Zealand are filled from a book of 1865. Indonesia is filled whole for a sentence of Wikipedia’s, which says “much of” it. New Guinea, the Pacific islands, the Caroline Islands, French Polynesia and the Marianas, all named in the lines below, have no fill of their own.",
+   "key_sha256": "95e621e9540f90ed4081cbbb786951376d9e49d26162307657db1434a428900d",
+   "note": "The map lists \"Lives: Australia (main part), Tasmania, New Zealand, Indonesia\"; the first three rest on Gould 1865. Indonesia rests on the lead's \"found in much […]\", and the note says openly that it is filled whole for \"much of\". The other places named are not among the filled areas.",
+   "rests_on": [
+    "voice1",
+    "habits1",
+    "habits1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the interior of the continent of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "78a5b24a686d23ca1761a48d4a6423ee8a9899ea13ee2254556e476dc9272260",
+   "note": "Gould says that in rivers \"in the interior of the continent of Australia\" the bird \"evinced much less shyness\", so it was found there, and \"Australia\" names the area. The book means only the interior, which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fd4935dd9432ff8ef9a28d9474a22a0e9f7c216420f8fa42fd8ca3e6241b3049",
+   "note": "Gould says \"It enjoys a wide range of habitat, all the southern portion of the continent, Tasmania\", which says the bird is found in Tasmania. That carries \"Lives\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it also inhabits New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9d83363830655b9e8fe9b6aaab6b612c579c6823cd1c7a83adb57c5135cd7a93",
+   "note": "Gould writes \"it also inhabits New Zealand\", which names the area and says the bird lives there. The \"at least specimens from thence\" clause is about whether the birds are the same species, not about whether they are present.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "79ad4eb5926ab6eb675148c7ab0b0d0929adddd6607c248fbffdcb232158de85",
+   "note": "The sentence says the duck is \"found in much […]\": it names the land as a place where the bird lives. \"Much of\" means a part of it, which the page's part clause allows to fill the whole.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The striped face",
+   "key_sha256": "cefe1da46bc74abb476a747f5f70241238c534bcf8f065c84ccd8fbc8c425718",
+   "note": "The grounds say \"a paler head […]\" and \"the prominent supercilium […]\", so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Taxonomy/p1/s8",
+    "look1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male weighs",
+   "key_sha256": "f9ed1028fea41a41dc85f5f8be8448f95d4cb8ef9aa8aa2fc3816c8fae429207",
+   "note": "Wikidata gives mass 1.089 kilogram, marked male organism, with the role adult weight; \"A grown male weighs\" says no more than that.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "6fa9636afd77f1e46ea11ae8dda4300f0e1c2d01ac37eecb98a459a3fb1dfc05",
+   "note": "The 1.089 kg figure stands in Wikidata's item Q757271, so \"Wikidata's figure\" is correct.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "aa41149eb56afe7c96b9fa5734de21285a3333e9eadbff297cc965bdeaa13d84",
+   "note": "Wikidata gives mass 981 gram, marked female organism, with the role adult weight; the name matches.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "7d713e4a6eb1ddc7678b7bd14ed2b1c9a14ee72d9af0e12ad8a45ded19bfcb28",
+   "note": "The 981 g figure stands in Wikidata's item Q757271, so \"Wikidata's figure\" is correct.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f66f907dddbf6cfb015b4deb55e1b32c603bd3ece6608f03e1a48b239b9954a4",
+   "note": "What stands under the title is size (54–61 cm, the weights) and appearance (plumage, speculum, sombre dress), which \"Size and look\" covers without claiming more.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s2",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, to hatching",
+   "key_sha256": "32bc91043db5386c109110e9b8d245490cfecef4d737a12379ce9242552c3b8a",
+   "note": "\"The eggs hatch […]\" carries \"The eggs, to hatching\" as the name of the 26–32 days row.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "603",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in the article or the book. Read for it: Wikipedia, “Pacific black duck”, the revision of 7 November 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 363–364: none. Wikidata, item Q757271, as it stood on 1 September 2026: one wingspan, 87.5 (its unit is not put in words), whose only source is a handbook that this site may link to and may not copy; this page shows no figure that rests on that work.",
+   "key_sha256": "928d4451373f927a7e4cc0e9767fe12dd651b1c4f27d743d0ac7164cbd83036a",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the only size, \"The size range […]\", is a length. The Gould passages give no wingspan either, though only the excerpts taken, not the whole pages, can be checked. Wikidata has one wingspan, \"87.5 Q174728\", with its unit as an item code rather than in words and its only source the Handbook of the Birds of the World, as the line says."
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "627",
+   "verdict": "false",
+   "line": "The mainland of Australia is filled whole for the book’s words on its interior; of the range the book says “all the southern portion of the continent”. No fill of their own is made for the islands in Bass’s Straits; those of them that belong to Tasmania are filled with it.",
+   "key_sha256": "b6729932a20eae77e9a395c87e852685705a98e25f9446d86f9e7b8359d79b38",
+   "note": "The legend and the quote “all the southern portion of the continent” match the grounds. But the grounds say only “Named in the book, not drawn: the Islands in Bass’s Straits”; nothing in them says that any of those islands belong to Tasmania or are filled with it, so the last claim is added.",
+   "rests_on": [
+    "voice1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "con3",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "Why do mallards displace the grey duck, as the bird is called in New Zealand? The main reasons seem to be that the larger mallards dominate it physically, and that too much hunting in the middle of the 20th century had markedly cut its numbers.",
+   "key_sha256": "ca7f423bfd9e1d10a0e8d238efd4db201034a4ea4ce2c960ea5e11fd09827bf1",
+   "note": "The line keeps the hedge in “The main reasons … seem to be […]”. The name rests on “It is usually […]”; dropping “usually” is only a plainer wording.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anas superciliosa",
+   "fact": "which",
+   "kind": "say",
+   "round": "628",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole for the book’s words on its interior; of the range the book says “all the southern portion of the continent”. No fill of their own is made for the islands in Bass’s Straits.",
+   "key_sha256": "ec1051340192ddcd057972c2cfa59bbebf8ac82424c22a956135240e96ea9670",
+   "note": "The legend fills 'Australia (main part)' for 'the interior of the continent of Australia', where Gould says he met the bird on rivers. The quote 'all the southern portion of the continent' is the book's own, and the map lists 'the Islands in Bass's Straits' as 'Named in the book, not drawn', so the line matches its grounds.",
+   "rests_on": [
+    "voice1",
+    "habits1"
+   ]
+  }
+ ]
+}

@@ -81,7 +81,7 @@ where neither list speaks, and requires each refusal.
 | `map/` | the map base (`base.svg`), its areas and frames, and the rule of the map (`RULE.md`) |
 | `borders.json` | how the base fills each place where maps of the world differ |
 | `RULES-SECTIONS.md` | the rule of a page in sections, in full |
-| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the tools. `build/README-SECTIONS.md` says what is where |
+| `build/` | the build as handed over: generator, checker, planted faults, specs, second readings, the approved fixed words, icons, the pictures cut from the books, the proved passages, the books and volumes that later birds brought, the list of ties with the two files it is made from, the tools. `build/README-SECTIONS.md` says what is where |
 
 What the site serves is made from these and committed: `src/assets/data/bird-side/<bird>.json` (the
 part's markup and its boxes, fetched when the bird's page is opened), `index.json` beside it (which
@@ -93,19 +93,19 @@ sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every 
 
 | | runs | needs |
 |---|---|---|
-| `check.py`: the files, the page from its pieces, the texts against the record, the readings, the sources' marks, the map's drawing and strokes, the markup, the order | `npm run test:data`, in the workflow | `python3` |
+| `check.py`: the files, the page from its pieces, the texts against the record, the readings, the sources' marks, the map's drawing and strokes, the markup, the order | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
 | the build's own `test_map.py`, `test_page_maps.py`, `test_borders.py` (but for its one test that reads Natural Earth's layers) | inside `check.py` | `python3` |
-| `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`, in the workflow | `python3` |
-| `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`, in the workflow | `python3` |
-| `test_site_maps.py`: which paths hold a point, as `site-maps.py` answers it, is what the build's own tool answers, on rings made up for the test and on the base's own, and the build's function finds the same edges with either | `npm run test:data`, in the workflow | `python3` |
-| `test/bird-side.test.mjs`: the four above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
+| `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
+| `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
+| `test_site_maps.py`: which paths hold a point, as `site-maps.py` answers it, is what the build's own tool answers, on rings made up for the test and on the base's own, and the build's function finds the same edges with either | `npm run test:data`; in the workflow, the job `bird-pages` | `python3` |
+| `test/bird-side.test.mjs`: the four above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`; in the workflow the four run in the job `bird-pages` and the frame's checks with the other data tests | |
 | `tools/card-pages/bird-side.test.mjs`: the build serves the repository's files and fetches none ahead of time | `npm run test:pages`, in the workflow | a build |
 | `e2e/bird-side.spec.ts`: the part as a browser draws it, against the record and against the handed-over page; `site-maps.py` on pictures of every bird's map | `npm run test:e2e`, in the workflow | a build, `python3` |
 | `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |
 | the one test of `test_borders.py` that reads Natural Earth's layers | by hand: `NATURAL_EARTH_DIR=<folder>` with either of the two above | the layers (49 MB) |
 
 ```bash
-npm run test:data                                                    # what the workflow runs
+npm run test:data                                                    # what the workflow runs, in two jobs
 BIRD_SIDE_SOURCES=<folder> NATURAL_EARTH_DIR=<folder> python3 -I scripts/bird-side/with-sources.py --scrub origin/master
 ```
 

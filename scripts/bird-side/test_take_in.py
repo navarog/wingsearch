@@ -25,6 +25,12 @@ on that folder and on changed copies of it:
                              of the map's source), each among the files a list takes: each refused, exit 2;
   a scan's picture           among the records of the scans, of which a list takes the records: refused, exit 2;
   a folder of sources        at the hand-over's top, with a pinned article in it: refused, exit 2;
+  a batch's table            of the lines under the maps, at the hand-over's top: left where it is, nothing to
+                             change, exit 0;
+  a later bird's book        a volume of one changed, a new volume and a new book: exit 1, each listed among the
+                             files of the build;
+  no list of ties            or none of the two files it is made from, of its tool, of the checker's changed copies
+                             of its pages: each refused, exit 2, the file named as one the repository keeps;
   more files of the build    than the list of them shows (200 lines): exit 1, a file that was here and changes is
                              listed before the new ones, and the list says how many it does not show;
   a page the record lacks    refused, exit 2.
@@ -218,6 +224,44 @@ def cases(given):
     shutil.rmtree(folder)
     yield ('a folder of pinned sources at the top of the hand-over: refused, and the article is named',
            code == 2 and 'refused, and nothing written' in said and 'sources/sections/wikipedia/Avis nova.html' in said, said)
+
+    # ---- a report that a batch lays at the top of its hand-over
+    folder = copy_of(given)
+    write(folder, 'MAP-NAMED.tsv', 'bird\tthe line under the map\tthe lands it names\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('the table of the lines under the maps at the top of a hand-over: left where it is, and nothing changes',
+           code == 0 and 'Nothing to change.' in said, said)
+
+    # ---- what the generator and the checker read of a later bird's book
+    inside = 'build/tools/in'
+    volumes = sorted(name for name in os.listdir(os.path.join(given, *inside.split('/'), 'volumes')) if name.endswith('.json'))
+    volume = '%s/volumes/%s' % (inside, volumes[0]) if volumes else None
+    new = ('%s/volumes/avisnova1900.json' % inside, '%s/works/avisnova.json' % inside)
+    folder = copy_of(given)
+    if volume:
+        write(folder, volume, read(folder, volume) + '\n')
+    for rel in new:
+        write(folder, rel, '{}\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    listed = said.split('The build:\n', 1)[1].split('\n') if 'The build:\n' in said else []
+    yield ('a volume that a later bird brought, changed, a new volume and a new book: each is listed among the files of the build',
+           code == 1 and volume is not None and '  changed: %s/%s' % (pieces.HOME, volume) in listed
+           and all('  new: %s/%s' % (pieces.HOME, rel) in listed for rel in new), said)
+
+    # ---- the list of ties with what it is made from, its tool and the checker's changed copies of its pages
+    ties = ('%s/ties.json' % inside, 'build/lists/THE-44.tsv', 'build/lists/THE-44-ANSWERS.md', 'build/tools/ties.py', 'build/page/red_run_ties.py')
+    passed = []
+    for rel in ties:
+        folder = copy_of(given)
+        os.remove(os.path.join(folder, *rel.split('/')))
+        code, said = take_in(folder)
+        shutil.rmtree(folder)
+        if not (code == 2 and 'refused, and nothing written' in said and 'lacks what the repository keeps of a build' in said and '\n  %s\n' % rel in said):
+            passed.append('%s: exit %d\n%s' % (rel, code, said[-400:]))
+    yield ('a hand-over without the list of ties, without one of the two files it is made from, without its tool or without the '
+           'checker’s changed copies of its pages: each refused, and the file is named', not passed, '\n'.join(passed))
 
     # ---- more files of the build than the list of them shows
     folder = copy_of(given)

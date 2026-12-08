@@ -1,0 +1,97 @@
+{
+ "bird": "Corvus splendens",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "very abundant in Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "su-INX",
+   "kind": "lives",
+   "words": "inhabits the whole of India from the south to the Himalayas; it is found in Nepal",
+   "fact": "map2"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "inhabits the whole of India from the south to the Himalayas; it is found in Nepal",
+   "fact": "map2"
+  },
+  {
+   "area": "su-INL",
+   "kind": "lives",
+   "words": "extends across to the Laccadive Islands",
+   "fact": "map3"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MDV",
+   "kind": "lives",
+   "words": "Maldives",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "southern Myanmar, south Thailand",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "southern Myanmar, south Thailand",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "coastal southern Iran",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Peninsular Malaysia",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Singapore",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "as far to the north-west as Sindh",
+   "why": "an end of the range: the book says how far to the north-west the bird extends",
+   "fact": "nd1"
+  },
+  {
+   "words": "it reappears, whether as a migrant or resident is still uncertain, in Malacca",
+   "why": "a place beyond the lands of the dark race, cut off from the rest of the range, where the book cannot say whether the bird is a migrant or a resident",
+   "fact": "nd2"
+  }
+ ]
+}

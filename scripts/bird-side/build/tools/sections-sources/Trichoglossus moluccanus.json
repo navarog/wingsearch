@@ -1,0 +1,26 @@
+{
+ "bird": "Trichoglossus moluccanus",
+ "files": {
+  "sections/wikipedia/Rainbow_lorikeet.html": {
+   "url": "https://en.wikipedia.org/wiki/Rainbow_lorikeet",
+   "fetched": "2026-12-07T12:29:26Z",
+   "bytes": 258359,
+   "sha256": "b0020eb8ab5e9f42f3e7bc1382eb02079eade018a2f7e5377c02bf56d85e448f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1809222.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1809222.json",
+   "fetched": "2026-12-05T03:05:12Z",
+   "bytes": 90148,
+   "sha256": "f019ed0d1f5a84c90c00e5382f8f43611d66d6f1bbe38388a0d7e229bbc40a60",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1809222.html": {
+   "url": "https://www.wikidata.org/wiki/Q1809222",
+   "fetched": "2026-12-07T12:29:41Z",
+   "bytes": 339035,
+   "sha256": "b73446183d50e812b62ce16161fb790a6a9afb48b7d0bf3ba04fc2d88a45f3ff",
+   "licence": "CC0 1.0"
+  }
+ }
+}

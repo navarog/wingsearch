@@ -1,0 +1,963 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ara ararauna",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around the world, people keep this macaw as a pet or a companion bird more often than any other macaw.",
+   "key_sha256": "b240469274fdd4051798574a1b6e5d1f9c843415a05d2d08566cf06b9ec93175",
+   "note": "The grounds say \"the most commonly […] the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2025, a million of these macaws live with people around the world: one of the biggest numbers for any large parrot that people keep.",
+   "key_sha256": "738405f4cdc8259cf92606990ec2d5e6c645083982218331bbf8f18ee3bc083a",
+   "note": "The grounds say \"As of 2025 […]\". The line keeps the date, the figure and the hedge \"one of\".",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bird keepers like it for four things: its striking colours, the way it can talk, how easy it is to buy, and how closely it bonds with people.",
+   "key_sha256": "3d4eda00c6ac4cf3309b2738b66e089f52b16f6e29c86cb289fd349e0e5c1c96",
+   "note": "The four reasons match: \"striking color, ability […]\". \"Easy to buy\" is a fair plainer wording of \"ready availability\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the large macaws, it is the one that costs the least.",
+   "key_sha256": "c6b3b3386a461442cd129e6619ef64dc7ffeb1f30d169dd8dc06f26602189077",
+   "note": "The grounds say \"also the cheapest […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds can live: 30–35 years",
+   "key_sha256": "4646541aad7678b1f0115ee3b72c75a26af44f5217e603738d2ac3d8478a193c",
+   "note": "The grounds say \"can live from […]\". The figure, the span and the hedge \"can\" all match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "life-kept",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Macaws kept by people, or more: 60 years",
+   "key_sha256": "dd8e9753f7ad4af263ab26bc7dd9516e6c0dbcd4156a3d999381917bbd666edc",
+   "note": "The grounds say kept macaws \"kept with […]\". The line drops the condition of good care and the hedge \"known to have\", so it can be read as a usual lifespan for all kept birds. Its name, with \"or more\" placed in the label, is also muddled.",
+   "rests_on": [
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 81–91 cm",
+   "key_sha256": "310387b2d271ee3f89f546049693a9de955ffa3dba7c1139eb879f5c8a38a487",
+   "note": "The grounds say \"can reach a […]\", and the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 1.0–1.5 kg",
+   "key_sha256": "1a515eea87e8df9fea93dd9a0198b002dc2f50f09aff5779e879bc43100dfb06",
+   "note": "The grounds say \"weigh 1.0–1.5 kg\", and the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On top its body wears bright aqua-blue feathers; the head alone is lime-coloured. Underneath it is deep yellow to light orange, a rich colour.",
+   "key_sha256": "564fcb5f61d0a54e101fdf9efbafe1847d0046061bffa277a971f146c4f0d6a9",
+   "note": "The grounds say \"bright aqua blue […]\" and \"The bottom, however […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black: the beak, the feathers under the chin and the claws. Grey: the feet.",
+   "key_sha256": "4125d617ebfdbd8f45697896658ac6d8390db86f223ebb58639938eb96349d25",
+   "note": "The grounds say \"Their beak is […]\" and \"Its feet are […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "face1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its skin is white. The face is nearly bare: just a few black feathers, set apart from one another, that make a pattern of stripes round the eyes.",
+   "key_sha256": "2d63b33b92e651b7d2501da4a30dcd3c2e0237e271bbd78f6e0a40d950ca2dc0",
+   "note": "Matches 'white skin', 'nearly no feathers […]'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "face1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The coloured rings of its eyes are a pale, light yellow.",
+   "key_sha256": "338cd743cf160e72188694e48b73d50db897fac5179314d6c7038ae6159518f4",
+   "note": "'The irises are […]'. The coloured rings of the eyes are a plain rendering of irises.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "var1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some birds are more orange or “butterscotch” below, above all on the breast. That was often seen in birds from Trinidad and elsewhere around the Caribbean.",
+   "key_sha256": "128377c26f2cae542e4695f203fd9ab96bce1036d5e5b1cd016a2caa02505560",
+   "note": "Keeps 'Some birds', 'more orange or \"butterscotch\"', 'particularly on the breast' and 'often seen in […]'.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the tropics of Central and South America, where there is forest, woodland or savannah.",
+   "key_sha256": "3ab4f59aef0a7e6ed99f5145ec0e54819584d299d37a6bf5189983af67bd9c55",
+   "note": "'forest ..., woodland, and […]'. Leaving out Trinidad is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all it is found in the forest called varzea, and also in open stretches of terra firme, forest that does not flood.",
+   "key_sha256": "85ccc55d4205295ac7c310eeefa4e34d57ce38747330a73c1c8add417a1d2fb4",
+   "note": "'especially varzea, but […]'. 'Above all' renders 'especially'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of them breed in the countryside and in forest. Small numbers breed in cities: in Rondonópolis in Brazil, for one, they nest in dead palms planted along the streets for show.",
+   "key_sha256": "69a96d082acafd4e1eca8d23607943c365b037e8f0bfe218bce41311e0bea9ab",
+   "note": "'most breed in […]'. 'For one' keeps 'such as'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its strong beak it cracks open the shells of nuts.",
+   "key_sha256": "bd1b8b58bef03f69fa694d03cb831173ddb8d815ea470f58e3e1f310d275bf5d",
+   "note": "'uses its powerful […]'.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides nuts it eats plant matter, bark and leaves. Insects and snails are on the list too, it is reported, but rarely.",
+   "key_sha256": "7aa92ad18176684471acf31d04378a10940882ccebc05605131a2ff265c3993a",
+   "note": "'vegetable matter, bark […]'. The hedge is kept, and seeds and fruits are only left out.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–3 eggs",
+   "key_sha256": "5acb0034ab12fb600ca3e1f0f13b76a3d897008ab71e87c1f1742d17b8023574",
+   "note": "'typically lays two […]'. 'Usually 2–3' keeps the hedge and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 28 days",
+   "key_sha256": "da9305180f8862a5bdf73f0b80a8a9170accca9e2af879e674e6277d8ed729a8",
+   "note": "'incubates the eggs […]'. The hedge and the number match.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in dead palm trees and almost nowhere else. Most of the nests are in one kind of palm, Mauritia flexuosa.",
+   "key_sha256": "de2ebadf1019bafd035c7868e59c856fd6bdb41f2928d3d49ec9c193677fb809",
+   "note": "The grounds say \"nest almost exclusively […]\"; the line keeps both hedges.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female that sits on the eggs.",
+   "key_sha256": "861cf62c9c8e469946cc85c07c4fed730f5b49732d7eca8d0323679832d718a7",
+   "note": "The grounds say \"The female incubates […]\"; the line leaves out the 28 days, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One chick is the boss and is fed the most. The other chicks die in the nest.",
+   "key_sha256": "61f1d89280a31c722b6c1fce796ceaed9f657727adeac62ecd64484607c7b5f4",
+   "note": "The grounds say \"One chick is […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to leaving the nest: about […]",
+   "key_sha256": "5b2136c294795ef9dea14baf33eed473308570c18f8993dd4efac50d8ac91061",
+   "note": "The grounds say \"fledge from the […]\"; the figure, the unit, the hedge \"about\" and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule, a pair stays together for life.",
+   "key_sha256": "09882ef19a1c1279e5701799fe12b01cf09ab26d7e7553ae6ec7d9039fbaebfe",
+   "note": "The grounds say \"generally mates for life\"; \"As a rule\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird is grown up enough to breed at some age between 3 and 6 years.",
+   "key_sha256": "c8a10c2eaabd7950aaf7f755d51f81c5f7f146a6f6c7322572d992d597ef68fb",
+   "note": "The grounds say \"reach sexual maturity […]\"; the line gives the same span.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s colours show when he is ready to breed. The brighter and bolder they are, the better his chance of winning a mate.",
+   "key_sha256": "6984a324ac96fba38a92e4e7231a5ec85133a29b27292e96e4602e52a67cade3",
+   "note": "The grounds say \"The male bird's […]\" and \"The brighter and […]\"; read together, these carry \"his chance\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Loud calls, most of all “flock calls”, belong to its nature, and so does chewing things to pieces.",
+   "key_sha256": "de6563f1e40580268b87cbcd2eb7e4deb8957b06de6bcaf518c62d0b3ec6f75e",
+   "note": "The grounds say \"Loud vocalizations, especially […]\"; the line leaves out the part about captivity, which is no fault.",
+   "rests_on": [
+    "wp:Aviculture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even a bird that is well cared for is known to “scream” to get attention.",
+   "key_sha256": "d12717d0d39a8bf29804896c84b26e2c1fdd0e7ef3b8ed0e41db3d44d4d3edf1",
+   "note": "The grounds say \"Even well-tended […]\"; the line keeps \"known to\".",
+   "rests_on": [
+    "wp:Aviculture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its strong beak is also a tool for climbing up trees and hanging from them.",
+   "key_sha256": "255f96e2968e6fed13372d9c102abf78d7fdc0cb228f6ebac25e7e3f2e25afd4",
+   "note": "The grounds say the bird \"uses its powerful […]\"; \"also\" is carried by the nutshell use.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "1df36ed36aa89ffd352d1e51f023a15c389f40accd47614d159bd383dd26fc01",
+   "note": "Wikidata gives 'diel cycle: diurnality', which is 'active by day'. The cited source is a Night Parrot paper, but the statement itself is there.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The sentence that lists the lands gives only their names, so each one is filled whole. Of Trinidad and Tobago, the island of Trinidad alone is filled, for the article’s opening names that island.",
+   "key_sha256": "f1d2c79fc699be1b98afe07c17d3eb6050cd3de2da6608cbbae1924b159a704a",
+   "note": "Trinidad alone rests on 'as well as […]', but the grounds do not show that this sentence is the article's opening. The line also says the listed lands are each filled whole, yet the listed 'Trinidad and Tobago' is not.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in twelve lands: Panama, Colombia, Venezuela, Guyana, Suriname, French Guiana, Brazil, Ecuador, Peru, Bolivia, Paraguay, and Trinidad and Tobago.",
+   "key_sha256": "cd6f26e30992945b95020c900d5716593abf6ea3d0a4f68f8f486e4ae85a7ab9",
+   "note": "'This species occurs […], … and Paraguay' names exactly these twelve.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It reaches only a little way into Central America: there it lives in Panama alone.",
+   "key_sha256": "025646350892c33820949e763054c234ef1f920d68d21e67ae7c98b47960bd78",
+   "note": "'extends slightly into […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that people brought in have started two small groups elsewhere. One breeds in Puerto Rico. The other is in Florida, and has been in Miami-Dade County since the middle of the 1980s.",
+   "key_sha256": "1bec1704d66130e0623356330a53d978a7c3c2d196c97a66026986175cc6c64a",
+   "note": "'A small breeding […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN still lists the bird as wiped out in Trinidad, though wild birds were moved there from Guyana between 1999 and 2003.",
+   "key_sha256": "6157e0241347dc128fe2e39cc6755cbae9fe8611e74769c9aed163c6d3dbcbb8",
+   "note": "'Between 1999 and […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Paraguay it is close to dying out. But over a large part of the South American mainland it is still fairly common and widespread.",
+   "key_sha256": "48c028142ca2759148c4e77770ca568827668edc5f28e22d162962fe0656f615",
+   "note": "'on the verge […]'.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has counted the wild birds. There are believed to be more than 10,000, and the number is going down.",
+   "key_sha256": "939ca92a21840c821938d313b9249b8f1df8fc4f52cb1b4c5eb4ac0015158b06",
+   "note": "'has not been […]'; the hedge 'believed' is kept.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1970s, what people did had nearly wiped it out on Trinidad. A recent programme to bring it back has proved a success.",
+   "key_sha256": "7277c8d81d9b5e47a435e991a63a0783df68fafbeb3d65fc782528393f8e3ba6",
+   "note": "'nearly extirpated in […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is on Appendix II of CITES, which means that trade in it is restricted.",
+   "key_sha256": "1ef011c13da8cfdac7a7d4525f7383d47ab4994f599e8ab035f4b41b5a342cf9",
+   "note": "'listed on CITES […]'.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This macaw has been seen to blush. When it is busy with people, the bare skin of its face blushes, and it fluffs up the feathers on its head, its nape and its cheeks.",
+   "key_sha256": "65558acef82130741d94209d9fe417d603a6c7b277c8a256a93dd9143d31a736",
+   "note": "\"has been noted […]\". The line keeps the same parts and keeps \"noted\" as \"seen\".",
+   "rests_on": [
+    "wp:Aviculture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That may be a way of showing how it feels.",
+   "key_sha256": "23b17b53d9f8c56d4096413bffd68debd95c0aee93de54cd691000e6f93a30e8",
+   "note": "\"This may be […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Aviculture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers lay in a tomb of the Yschma, close to the temple of Pachacamac. They show that people traded across the Andes around the years 1000 to 1470.",
+   "key_sha256": "259ba1aa46965b75777afae4e391f856b5a57eae417ec6d75b209a7994b8df93",
+   "note": "\"feathers found in […]\". The \"c.\" is kept as \"around\".",
+   "rests_on": [
+    "wp:Aviculture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A macaw may live longer than the person who owns it. Anyone thinking of keeping one has to bear that in mind.",
+   "key_sha256": "969b737318b1a96652783d5ea927dc1712a4d4d551f711c579b732d83141d9d3",
+   "note": "\"must be aware […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Aviculture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being so big, it needs plenty of room to fly. The World Parrot Trust says that, if possible, its enclosure should measure 15 m or more from end to end.",
+   "key_sha256": "d6b3e5bb1d98d4931e91caf6e14979c6c1235b24e3c57be34a977be2ca632a45",
+   "note": "\"require plentiful space […]\" and \"should, if possible […]\". \"If possible\", \"at least\" and the unit are all kept.",
+   "rests_on": [
+    "wp:Aviculture/p1/s3",
+    "wp:Aviculture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it “blue-and-gold macaw”.",
+   "key_sha256": "5febb855910a3022e1bd4e3c44638472b7890455f5200633e9b2bab7f2bde317",
+   "note": "\"also known as […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it for science in 1758. He named it Psittacus ararauna and put it into one group, Psittacus, together with every other parrot.",
+   "key_sha256": "9fa328c656610cacd48577e6af61d533688f50cc0596e23430b7449f7576ae32",
+   "note": "\"formally described by […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ara comes from ará, which means “macaw” in Tupi, a language of Brazil. The word copies the sound of the birds’ call.",
+   "key_sha256": "1626901fadf47f0e494e1df9b46b97bfe015c970d9f62f69bae48e1ffd531f61",
+   "note": "\"from ará meaning […]\" and \"an onomatopoeia based […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word, ararauna, is Tupi too. It goes back to a Tupi name of the hyacinth macaw, Arára úna, which means a parrot that is big and dark.",
+   "key_sha256": "3ed7a3bd4c5b5d53bf666992799c19ead6be993bd9b2b550ae4067fc3c815915",
+   "note": "\"ararauna comes from […]\". Saying the epithet is Tupi follows from this source.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blue-and-yellow macaw”, the revision of 22 November 2026: no sentence gives one. Wikidata, item Q205477, revision 2569022349: no wingspan among its statements.",
+   "key_sha256": "083ffd80d79d26c2fa17eb8d4e08a2d7fa07df768d45eac72f875db0bc6567ee",
+   "note": "The article's only size figures are length (81–91 cm) and weight; no sentence, list, table, caption or box gives a wingspan. The Wikidata statements hold no P2050, and the revision date of 22 November 2026 matches the article text."
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second bar is said of macaws that people keep with good food, exercise and a vet’s care.",
+   "key_sha256": "5c670ae1200eb89037948c5008a38526b89604c25fed89bc0d78611e7dd5fff9",
+   "note": "The ground says \"Captive macaws, kept […]\", which is the second bar.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "cb4cb6686aa13a8d37d365fe34ae1747924372a3fe070e4bcd26121d9599a059",
+   "note": "The cherry picture stands under \"fruits\" and was judged a stand-in; the line says only that it stands for fruits.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s, and shows every land of the first line below. Trinidad and Tobago is filled in one part only, the island of Trinidad, which the article names by itself. Puerto Rico and Florida, where the small groups of brought-in birds live, are left unfilled.",
+   "key_sha256": "f24ab119a52efe1f5aaaff44c6a79d237e6bf83850467d547d4f975bccdace81",
+   "note": "The map's Lives list matches the twelve lands of \"This species occurs […]…\". The article names \"the island of Trinidad\" by itself, and Puerto Rico and Florida do not appear on the map's list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "24f16b8b864c65656250aabfc6373f302c963a374de92e08a980ea19d2bea998",
+   "note": "\"This species occurs […]\" names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colombia”, “Suriname”, “French Guiana”, “Venezuela”, “Guyana”, “Peru”, “Brazil”, “Bolivia”, “Ecuador” and “Paraguay” are filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia, Suriname, French Guiana, Venezuela, Guyana, Peru, Brazil, Bolivia, Ecuador, and Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6ef5309d3c17b53004255a18794ffe87115bc00e8ae4885805a4dfcedf6cd6b6",
+   "note": "The same sentence, \"This species occurs in … Colombia, Suriname, French […]\", names all ten lands without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "60c9d7b129fe7dd0bd96a98c3cd310459294d99a7ed1a93eb7262b5af06f31c8",
+   "note": "\"It inhabits … as well as […]\" says the bird lives on Trinidad.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "741e4c498af81900988fe28f8c43b9a3b1bd5bc2a7ac9c4db1e39e6786581f18",
+   "note": "\"listed as Least […]\" gives the same status as Wikidata and no newer year.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5708ccfcb187f923b16de5b5dc750b087d088f6e9eb233faa50455c9ae790d00",
+   "note": "\"nearly extirpated in Trinidad … reintroduction has proved successful\" speaks of a local decline, not of a Red List status.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5f3fafb43dbd514fe8ae73828f98e626579d4354ee4c6137102812971e1e0338",
+   "note": "\"on the verge […] … widespread and fairly common\" is local, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The macaw people keep",
+   "key_sha256": "9441f27270d7132a3429eb28840daa562edf6bfa06a9c77e46c7849ad793d5dd",
+   "note": "The title fits what stands under it: \"the most commonly […]\". It claims nothing beyond those lines.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "889e9a8d61e32cc1a778b28fe71857cd6950077e12044d1c9a976083582c0165",
+   "note": "The title \"Size and look\" fits what stands under it: length 81–91 cm, weight 1.0–1.5 kg, and the colours of feathers, beak, feet, skin and irises. It claims nothing beyond those sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "b304511f1b61b316bb5b80cc298a9d47a122fbec8a05750a5235b2a690c5055b",
+   "note": "The row name \"On the eggs\" stands beside \"about 28 days\", resting on \"The female incubates […].\" Read as time spent sitting on the eggs, it claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "\"On the game card, the nest is:\" introduces exactly what the card prints, \"nest: cavity.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "life-kept",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Well-kept macaws have reached: 60 years",
+   "key_sha256": "375e542d7f739012807c86bdd7bf5c6828cfee3273ddff82196a01ceb8e1853f",
+   "note": "The source says captive macaws \"are known to […]\"; the figure \"60 years\" drops the \"or more\", so its hedge is not the sentence's. The name \"Well-kept macaws\" fairly renders \"kept with good […]\".",
+   "rests_on": [
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The sentence that lists the lands gives only their names. Each of them is filled whole but one: of Trinidad and Tobago the island of Trinidad alone is filled, for another sentence names that island by itself.",
+   "key_sha256": "2f43c8d1b8f1d3e665ab3a218c4a3709def1c6429949e6661fdebe0427d9b7a6",
+   "note": "The listing sentence gives only names, including \"Trinidad and Tobago\". The legend fills the other lands whole but only \"Trinidad (main part)\", drawn from the second sentence's \"the island of […]\", so the line describes the map correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The second bar is said of macaws that people keep with good food, exercise and a vet’s care; the source says 60 years or more.",
+   "key_sha256": "6013e9df2de1066bdb0cbff1c16e68d56dd945005d618c2f7ea127eea40ae69a",
+   "note": "The grounds say \"Captive macaws, kept […]\", which matches the note's wording and its \"60 years or more\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "life-kept",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "Well-kept macaws have lived at least: 60 years",
+   "key_sha256": "f8eb5762bfc248a8abdab3519e57f00f1490f149838226a0459a1d967f83ecc1",
+   "note": "The source says captive macaws \"kept […]\". \"Well-kept\" and \"at least 60 years\" match this, with the same number, unit and lower bound.",
+   "rests_on": [
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The second bar is said of macaws that people keep with good food, exercise and a vet’s care; the source says 60 years or more.",
+   "key_sha256": "3ede6a60adb94d6d19397ad298fdea718d0f5000dcba89dd0e37e5681121a866",
+   "note": "The second bar rests on \"Captive macaws, kept […] ... 60 or more years\". The note restates both the condition and the figure faithfully.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Aviculture/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The sentence that lists the lands gives only their names. Each of them is filled whole but one: of Trinidad and Tobago the island of Trinidad alone is filled, for another sentence names that island by itself.",
+   "key_sha256": "d9ea85c219970e355cc81734cd4929f477c534f4095de284189b69379b099ff6",
+   "note": "The sentence \"This species occurs […], … and Paraguay\" gives names only. The legend fills each of them whole except Trinidad and Tobago, where only \"Trinidad (main part)\" is filled, resting on the separate words \"as well as […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s, and shows every land of the first line below. Trinidad and Tobago is filled in one part only, the island of Trinidad, which the article names by itself. Puerto Rico and Florida, where the small groups of brought-in birds live, are left unfilled.",
+   "key_sha256": "b6b3a23b3514de230f11b904f258dfd189b5680d5810024e8754dcc061c3e24b",
+   "note": "Every fill in the legend rests on Wikipedia's words. All twelve lands of \"It lives in twelve lands\" are on the map, with Trinidad and Tobago filled only as \"Trinidad (main part)\" from \"the island of Trinidad\". Puerto Rico and Miami-Dade County, Florida (\"descended from introduced birds\") are absent from the map's Lives list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ara ararauna",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the areas “Bolivia”, “Brazil”, “Colombia”, “Ecuador”, “French Guiana”, “Guyana”, “Paraguay”, “Peru”, “Suriname” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia, Suriname, French Guiana, Venezuela, Guyana, Peru, Brazil, Bolivia, Ecuador, and Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1d962f7f09a6d5a865e5bfc4bed8dd24018c597d5847a903a1778b35ca3543ef",
+   "note": "\"This species occurs in … Colombia, Suriname, French […]\" names each land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "bird": "Hymenolaimus malacorhynchos",
+ "fills": [
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "It does not, however, occur out of New Zealand",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "at the far north",
+   "why": "a direction, not the name of a land; and the writer never got a specimen there",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Canterbury Museum",
+   "why": "the name of a museum that keeps eggs of the bird; the book does not say there that the bird lives in Canterbury",
+   "fact": "nd3"
+  }
+ ]
+}

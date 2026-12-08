@@ -1,0 +1,56 @@
+{
+ "bird": "Thryothorus ludovicianus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern U. S., southerly",
+   "fact": "map1"
+  },
+  {
+   "area": "MX-TAM",
+   "kind": "lives",
+   "words": "Coahuila, Nuevo León, San Luis Potosí and Tamaulipas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-SLP",
+   "kind": "lives",
+   "words": "Coahuila, Nuevo León, San Luis Potosí and Tamaulipas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-NLE",
+   "kind": "lives",
+   "words": "Coahuila, Nuevo León, San Luis Potosí and Tamaulipas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-COA",
+   "kind": "lives",
+   "words": "Coahuila, Nuevo León, San Luis Potosí and Tamaulipas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. regularly to the Middle States",
+   "why": "a limit (“N. … to”): the book says how far north the bird regularly goes; and no area of the map’s set is called the Middle States",
+   "fact": "nd1"
+  },
+  {
+   "words": "rarely to Massachusetts and Ontario",
+   "why": "a limit too (“N. … rarely to”): the book says how far north the bird rarely goes, and does not name the two as places of their own",
+   "fact": "nd2"
+  },
+  {
+   "words": "Michigan; Nebraska",
+   "why": "the two names close the book’s run of northern limits (“N. … rarely to”); the book does not say there that the bird lives in them",
+   "fact": "nd3"
+  }
+ ]
+}

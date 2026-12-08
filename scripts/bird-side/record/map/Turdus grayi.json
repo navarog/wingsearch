@@ -1,0 +1,13 @@
+{
+ "bird": "Turdus grayi",
+ "fills": [
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Costa Rica",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

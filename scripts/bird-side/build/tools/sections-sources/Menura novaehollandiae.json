@@ -1,0 +1,26 @@
+{
+ "bird": "Menura novaehollandiae",
+ "files": {
+  "sections/wikipedia/Superb_lyrebird.html": {
+   "url": "https://en.wikipedia.org/wiki/Superb_lyrebird",
+   "fetched": "2026-12-07T12:29:52Z",
+   "bytes": 309509,
+   "sha256": "40e9d18a9ca98001762c7d5d2bc9e6b9af0a121069d1b1bc8a7fe2d0f200e0ea",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q757013.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q757013.json",
+   "fetched": "2026-12-05T03:06:55Z",
+   "bytes": 130696,
+   "sha256": "6cde962a5022957c84a13f11f8b378bc70f453d3b06ad01408cef0d4d6d7cec8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q757013.html": {
+   "url": "https://www.wikidata.org/wiki/Q757013",
+   "fetched": "2026-12-07T12:30:07Z",
+   "bytes": 473458,
+   "sha256": "3574958e786cbc5126e437d6f2f9ff2f909dc8050d4bc7803b4780d6b4b4f0bb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

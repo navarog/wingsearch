@@ -1,0 +1,900 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carolina wrens are wary birds, heard more often than they are seen. They are generally hard to notice, and keep out of the open for long stretches.",
+   "key_sha256": "d13331435fa65d36ae55a60cfbadf84a26ba8feacbac6aaba73b2ac10965a7b8",
+   "note": "The line matches \"wary, and are […]\" and \"generally inconspicuous, avoiding […]\"; the hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a common and well-known bird of the shrubbery, shy and secretive, with a loud ringing song.",
+   "key_sha256": "57b1ec6f52d0102cb2e02b9dc4dbd2f506291f25a764d435c69fea56e44e1944",
+   "note": "Coues 1903 says \"A common and well-known inhabitant of shrubbery, with a loud ringing song; shy and secretive\", and the source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the male sings. He has twenty or more different patterns of song phrases, thirty-two on average.",
+   "key_sha256": "55401cdba16b507fa14a3adb22ad98a57a2a6543c22c0289843b90bec0434de6",
+   "note": "\"Males alone sing\" carries \"Only the male sings\". \"At least twenty […]\" matches \"twenty or more\" and \"thirty-two on average\".",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carolina wrens sing the whole year through, at any time of day, except in the harshest weather.",
+   "key_sha256": "9cc70e0f93a2ab5d5ef220a9623a1a804c9576745c98c50d4e994e19b3446e02",
+   "note": "The source says they \"sing year round […]\", which the line says plainly.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5–14 cm",
+   "key_sha256": "60c7162d51e5fc970e8f56b2af7ac4b800960d4af4e79f2588fc40af1ae02d73",
+   "note": "The source gives \"12.5 to 14 […]\"; the number, unit and span match, and the label is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 29 cm",
+   "key_sha256": "0ff6a9431f2e1893451a88d852561b9eae3ca1fd369a4d2a5f3e5e8a2ea17155",
+   "note": "The source gives \"a 29 cm […]\", which matches the label and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 18–23 g",
+   "key_sha256": "9a39d7f12725f5c95ae9c64bff46ef15b7d1d8ede9395e97e002fa1680bf9a3d",
+   "note": "The source gives \"a weight of […]\"; the hedge \"about\" is kept and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a wren it is fairly big. Among the wrens of the United States, only the cactus wren is larger.",
+   "key_sha256": "3d8d7faac88d097e92fa6bf69fe97384547b66fd9aa69a4f3b81b74f9cd7d1a2",
+   "note": "\"A fairly large […]\" carries both \"fairly big\" and \"only the cactus wren is larger\" among US wrens.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes it: reddish-brown above, brightest on the rump, with a long whitish line over the eye; below, a rusty or muddy whitish.",
+   "key_sha256": "3a084380fb06600d21dcd91da73b9b91c499c0c558e40ef8db9f585b7ec3aa2d",
+   "note": "Coues 1903 says \"Upper parts uniform reddish-brown, brightest on rump\", \"a long whitish superciliary line\" and \"Below, rusty or muddy whitish\". The line leaves details out but adds nothing.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite places are forest along rivers, swamps, brushy edges, overgrown farmland, parks, and suburban yards with plenty of thick shrubs and trees.",
+   "key_sha256": "a22a17c60331f8a5f83f34637ae10089f606d8dbb9982c85d7e0e27c16b23300",
+   "note": "The source lists \"riparian forest, brushy […]\". \"Forest along rivers\" is a plain rendering of riparian forest.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s3"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where people have built, it is drawn to run-down buildings and untidy yards.",
+   "key_sha256": "bb47940c4deced59e3f8d02a780c6f359313d90d36eaff31e0f615baf0b6edee",
+   "note": "\"affinity for dilapidated […]\" is carried by \"drawn to run-down buildings and untidy yards\" where people have built.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p3/s4"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats invertebrates, animals without a backbone, such as spiders, wasps, bees, ants, katydids, grasshoppers, true bugs and beetles.",
+   "key_sha256": "45dbd8fc047e94622f170e839e10521e528101e758f785aec888ad3a219d1beb",
+   "note": "The same list of invertebrates as \"beetles, true […]\"; the gloss \"animals without a backbone\" only explains the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also catches tree frogs and small lizards. Plant food, such as seeds and the pulp of fruit, is only a small share of its diet.",
+   "key_sha256": "1684871b98420ee9c89879ab1ed5b36203add41e168affc6c466558a5cf343a6",
+   "note": "\"Small lizards and […]\" and \"fruit pulp and […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends most of its time looking for food on the ground or close to it, or among tangled plants and vines.",
+   "key_sha256": "2dac74ea3f11b096f91e39225119d31f972afc45555a73df729b19c5fb1d5bec",
+   "note": "\"spend the majority […]\" matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–6 eggs",
+   "key_sha256": "05a1a942957f2a3ef1f0683c4429d5eb129bcbf5d8c85f84eb9e0bf77c1ee33c",
+   "note": "\"generally three to […]\" gives 3–6, and the hedge \"generally\" is kept as \"usually\"; leaving out the Texas seven is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–16 days",
+   "key_sha256": "4885b7c5249081c11c582f113e29e69dff1cd3214703b40f127db32902942d40",
+   "note": "\"incubated by the […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to fledging: 12–14 days",
+   "key_sha256": "63b30b14074a5cd993fe1937f4297f350ae9f100c2ae4ca520f1ac76ee8d746e",
+   "note": "\"After the young hatch ... fledge in 12 […]\" gives hatching to fledging as 12–14 days.",
+   "rests_on": [
+    "wp:Breeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are a creamy white, with spots of reddish brown or brown that are heavier at the broad end. A pair may raise up to three broods in one breeding season.",
+   "key_sha256": "f3cdeb0f8daaa3e8380f0e4b0a058e9e2d50aa55afa6c6a7521d4a8566b4fcbe",
+   "note": "\"creamy white with […]\" and \"As many as […]\" are carried, hedge included.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nst1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is arched over, with its entrance in the side. It is built of strips of bark or dried plants, with wool, string, horsehair and cast-off snake skins as well.",
+   "key_sha256": "2cda1c10474c9e094d8b15bad9a9774fd01b5c90fd979ba295344f0c762d69f2",
+   "note": "\"arch-shaped structures […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nst1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds the nest in any nook about out-buildings, trees or stumps, or in shrubbery, where it is usually roofed over.",
+   "key_sha256": "e2b5dad88e21927678e78a1b9b5335fcc158b426c8f0ce13d599a1a4a30f29cd",
+   "note": "Coues, Key to North American Birds, 1903: \"in any nook about out-buildings, trees or stumps, or in shrubbery, when in the latter usually roofed over\". The line ties \"usually roofed over\" to the shrubbery, as the book does, and the year is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nst2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests sit in tree cavities, or in things people have made such as bird-boxes and buildings, 1 to 3 m above the ground and rarely higher.",
+   "key_sha256": "0e71844b6c679a5555481c575a6f6f2f8344909b0c029513c8f77ce120f6b075",
+   "note": "Grounds: 'cavities in trees […]…' and 'from 1–3 m … from the ground […]'. The line only leaves things out.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair usually stays together for life. The two hold a territory, and both defend it.",
+   "key_sha256": "64e43e5a9a17940341174ba70126b8b056fdcdd2fce932e34cf35e0b239c5678",
+   "note": "'will usually mate […]' keeps its hedge as 'usually'. 'pairs maintain a […]' carry the rest.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:lead/p2/s4",
+    "wp:Territorial_and_predator_defense/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground it moves in jerky hops. It can also crawl like a creeper, and hang upside down as a nuthatch does.",
+   "key_sha256": "7eb2b9a58f25309327802029e04d1a242b2fe7ae0a1088c5549a59835ff77976",
+   "note": "'move in jerky hops' and 'crawling like a […]' match the line.",
+   "rests_on": [
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flights are generally short, fast, low and wavelike. It can also fly straight up a tree, from foot to top, in one wing-assisted bound.",
+   "key_sha256": "e47358080f069b1e99dd5cce9d2154e339163960306541951e13fbc91fa1ca07",
+   "note": "'generally of short […]' keeps 'generally'. 'flying vertically from […]' matches.",
+   "rests_on": [
+    "wp:Movement/p2/s1",
+    "wp:Movement/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S., southerly” the main part of the United States is filled whole, which is more land than the book means. Michigan and Nebraska, which the book names by themselves, lie inside that fill. “About this map” lists the book’s northern limits, which are not drawn.",
+   "key_sha256": "a0fbc8546a4586082ccfbb796549cfa25c7ac2e951665fd19d52997079ba82e7",
+   "note": "The legend fills 'United States (main part)' for 'Eastern U. S., southerly' and lists Michigan and Nebraska separately. The map's words give 'Named in the book, not drawn: N. regularly to the Middle States; rarely to Massachusetts and Ontario'. The grounds do not show the heading 'About this map' itself.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This wren is common in the east of the United States, in the far south of Ontario in Canada, in north-eastern and south-eastern Mexico, and on into the north of Central America.",
+   "key_sha256": "216731664c4ffa7b84b7373d6be593754207cd89f4852fdfc324e0785c6491e7",
+   "note": "This is a faithful rendering of 'common in the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It largely stays where it lives, and spreads beyond its range only after mild winters. A 1903 book calls it resident in most of its range.",
+   "key_sha256": "706f183267614032db1e3a1384af1f1cf48e57311d845cf74b2beed9a3cdd4b9",
+   "note": "'largely resident, and […]' matches the first sentence. Coues's Key, 1903, has 'resident in most of its range'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the last few centuries its range has grown north and west in several regions. A 1903 book has it going north regularly to the Middle States, and rarely to Massachusetts and Ontario.",
+   "key_sha256": "e1107630d9ffe05180f5dfe0aee8596ef49bc816bdc56be3d266dcd3c23482b7",
+   "note": "'increased northward and […]' matches the first sentence. Coues 1903 has 'N. regularly to the Middle States, rarely to Massachusetts and Ontario'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Severe winters hold back the northern edge of its range. In favourable weather the breeding range stretches farther north.",
+   "key_sha256": "eb14a7a30a87bd6bfb25aeecac81b91f58cb1b6f46f758454ce1e860aa0391f5",
+   "note": "'Severe winters restrict […]' matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across most of the northern part of its range, its numbers grew by more than 1.5% a year from 1966 to 2015.",
+   "key_sha256": "70e28492133a924db753ae52a468947b664b2e87c5ef59f3281c1e80aad55621",
+   "note": "'From 1966 to 2015 … greater than 1.5 […]' matches. The line only omits the stated extent.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds commonly lay their eggs in its nests. A female cowbird sometimes throws out wren eggs before she lays her own.",
+   "key_sha256": "02c40c08aa66ca2a1f5c6b7329d198ef0f26cfad578ce7238768bbbbb5720ef0",
+   "note": "The grounds say 'brood parasitism by […]', which carries 'commonly'. They also say 'Female cowbirds sometimes […] the line keeps the 'sometimes'.",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s1",
+    "wp:Predation_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Domestic cats are among the main hunters of grown wrens, and so are snakes. Black rat snakes and raccoons eat eggs and nestlings.",
+   "key_sha256": "343142401226593711fb2ed2c4b5558bab3c7a636bfafa8c8df40a451f3b1751",
+   "note": "'Among the top […]' is rendered fairly as 'among the main hunters of grown wrens'. 'Raccoons and black […]' matches the second sentence of the line.",
+   "rests_on": [
+    "wp:Predation_and_threats/p3/s1",
+    "wp:Predation_and_threats/p3/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "cow1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests hit by cowbirds, in certain regions: up to 25%",
+   "key_sha256": "61ef6b2da5af7d6eb1106e5928b2ae5c30f91c21c4a3086ed7b2bfd8791929e3",
+   "note": "The figure matches 'up to 25 […]', with the hedge 'up to' and the scope 'in certain regions' both kept.",
+   "rests_on": [
+    "wp:Predation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests turn up in tin cans and mailboxes, in the pockets of jackets hanging in sheds, even in a tractor in daily use.",
+   "key_sha256": "e012140ddbfcc84ba30a97135c54c17f2767a873295456a629006254a9286bd4",
+   "note": "Every place in the line stands in the grounds: 'tin cans, mailboxes', 'pockets of hanging […]' and 'in a tractor […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wren can tell from an intruder’s song how near the intruder is. If the song sounds degraded, it takes the threat to be far away and does not answer; if not, it attacks.",
+   "key_sha256": "247a72ceab4b647786fa0477f869212f38b04056d7ad1b3ed6c10b6e65e241ad",
+   "note": "The line matches 'Song degradation can […]' and 'will assume that […]'.",
+   "rests_on": [
+    "wp:Territorial_and_predator_defense/p1/s4",
+    "wp:Territorial_and_predator_defense/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1939 South Carolina’s lawmakers named the northern mockingbird their state bird. In 1948 they took that back and made the wren the state’s official bird.",
+   "key_sha256": "31cb00bdf74aa6a291c4f502409ba458af120be0efde25c4be16e4b8e9192710",
+   "note": "The grounds say '1939, when the […]' and 'In 1948, the […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham first described it in 1790, as Sylvia ludoviciana. Louis Pierre Vieillot later moved it to Thryothorus, a genus he created in 1816.",
+   "key_sha256": "47a8bcfb10fc59eb07d95ffa0ebaf24383374beb2551c4f1bc6cff152a501b86",
+   "note": "The grounds say 'first described under […]' and 'subsequently placed it […]'. 'Later moved it' fits 'subsequently placed it'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thryothorus comes from Greek and means “reed jumper”. Ludovicianus means “of Louisiana”: the specimen was collected near New Orleans.",
+   "key_sha256": "a17128835c47411eb576f57d0e0a7d72275046c9c49788566c67ddbc5d47c205",
+   "note": "The grounds say 'Thryothorus is of […]', 'Thryothorus means reed jumper', and ludovicianus means 'of Louisiana' and 'identifies the locality […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the bird the Great Carolina Wren, and gives Ludovicianus as Louisiana, from Ludovicus, Louis XIV of France.",
+   "key_sha256": "5bab8633233de179e94b4acf3fbd4c6209f165a0531ef62d08d166fc902ca3a4",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, so the book and year are right. The book gives 'Great Carolina Wren' and 'Lat. Ludovicianus, Louisiana; of Ludovicus, Louis XIV., of France'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it copies other kinds of birds. In Pennsylvania that has given it another name, “mocking wren”.",
+   "key_sha256": "54f8360b49c0c1185b062056d6d524283f197294c9ccd13d3bf2d2061f5a7946",
+   "note": "The grounds say 'Occasionally, the wrens […]'. 'Now and then' keeps the hedge 'occasionally'.",
+   "rests_on": [
+    "wp:Song_and_calls/p5/s4"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two sources do not agree: the book’s bird is longer, and its spread wings are much shorter.",
+   "key_sha256": "552815296446400d06b3659602f37b8f61902238eb1c953f1f8e6517f2376487",
+   "note": "The book gives 'Length 6.00' (15.2 cm), more than Wikipedia's 12.5 to 14 cm. It gives 'extent nearly 7.50' (about 19.1 cm), much less than the 29 cm wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "c166a8cdc9e698065ba1d6d88da9ccaf6cb1d946909b202ba72d0936e2020071",
+   "note": "The reader judged the flying-beetle picture a 'stand-in' for 'beetles', and the line says only that it stands for beetles.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. regularly to the Middle States”, and the map does not draw it: a limit (“N. … to”): the book says how far north the bird regularly goes; and no area of the map’s set is called the Middle States.",
+   "key_sha256": "985b1c50951dd5e7ba0d6a46647eaf5c5713776635efa585312f4e01c833cc2a",
+   "note": "'N. regularly to the Middle States' gives a northern limit, and the map's set has no area called the Middle States.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rarely to Massachusetts and Ontario”, and the map does not draw it: a limit too (“N. … rarely to”): the book says how far north the bird rarely goes, and does not name the two as places of their own.",
+   "key_sha256": "ddc0ad215f2ad6541edfec52d2a327ad0db90e001a1b31b025b6bf60dd47297a",
+   "note": "'rarely to Massachusetts and Ontario' continues the 'N. … to' limit with 'rarely'. The two are named as how far north the bird goes, not as places where it lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The main part of the United States is filled whole from a book of 1903, though the book and the first line below have the bird in the east. Four states of Mexico are filled for a sentence of Wikipedia’s, and Mexico in those parts only. Ontario is left plain: the first line below names only its far south. Central America, whose north that line names, is not drawn.",
+   "key_sha256": "12f5644197a5f7320e0909bd375194be91972e56fec8a87dca8bcba6632fdd4e",
+   "note": "The fills, the eastern wording and Central America not being drawn all match the map and its sources. But the reason given for leaving Ontario plain ('names only its far south') is not shown by the grounds: the page's rule fills a whole area even for a part, and the book names Ontario only in a 'rarely to' limit.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S., southerly”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e67d9642e45e9e2c7546a972ca53a20e16282dc4432605dbe33897f342699c47",
+   "note": "'Eastern U. S., southerly' says the bird is found in the U.S. The book means only the east and south of it, which the rule allows; this is no fault.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Michigan” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Michigan; Nebraska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5db5711bb662507f25ba48570e541f2241c5920ccd356bde0a7d20d7df802913",
+   "note": "In 'N. regularly to the Middle States, rarely to Massachusetts and Ontario; Michigan; Nebraska', Michigan stands in the run of northern limits and rare points. The book does not name it as a place where the bird lives.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Nebraska” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Michigan; Nebraska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "164a4e5cb3b16567ccb0f9a2cdc7f611628e25e700bce46f043f246baf545860",
+   "note": "Nebraska, like Michigan, ends the 'N. … rarely to' run of limits in the book. The book does not say the bird lives there.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Coahuila”, “Nuevo León”, “San Luis Potosí” and “Tamaulipas” are filled and listed under “Lives”, for these words of Wikipedia’s: “Coahuila, Nuevo León, San Luis Potosí and Tamaulipas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ef6facdc2dc4bf5edf18d201a2ce74aa9762298cea2986eacb7fb48cbdf9c490",
+   "note": "'Permanent breeding locations […]' names these four as places of the bird's permanent range, which carries 'Lives'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "4c5e1ab129ce874738d5c6c04894b9869be228b82c4a082abb2adbcafdcb5b32",
+   "note": "The words beneath are Wikipedia's own: 'Some general vocalizations […]…', so the title 'Its voice' fits.",
+   "rests_on": [
+    "wp:Song_and_calls/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A loud song from the shrubbery",
+   "key_sha256": "f95b8c53d7e94f2b19358c0b9c79d21ac601c329999205264620d9d0f92ee21f",
+   "note": "The 1903 book calls it \"a common and well-known inhabitant of shrubbery, with a loud ringing song\". The article adds that it is \"more often heard […]\". So the title claims nothing beyond these words.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:lead/p2/s2",
+    "voice1",
+    "wp:Song_and_calls/p1/s2",
+    "wp:Song_and_calls/p1/s1",
+    "wp:Song_and_calls/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, in a 1903 book",
+   "key_sha256": "b1b84dab1827e1dc0d7fd7f0a8e01ba7b93cc02bb9af4d2981d1daaf7ddd0291",
+   "note": "The row stands over \"Length 6.00\" from Coues, Key to North American Birds, 1903. The grounds name no unit, but \"How long\" matches \"Length\" and the source and year are right.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in a 1903 book",
+   "key_sha256": "3bf1cfbdaf383dec751c52a20b4e1e8e4660859f0bd7c8b1ac0a70a60b138fae",
+   "note": "The row stands over \"extent nearly 7.50\" from the 1903 Coues book. In that book's usage the \"extent\" is the spread of the wings, so the name fits and the year is right.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "75654f63d6c5e001468c68119f2c545c20938f52028ee97d7308bac075d7c155",
+   "note": "Under the title stand the lengths, the wingspan and the weight (\"12.5 to 14 cm\", \"29 cm\", \"about 18 to […]\"), plus the 1903 description of the plumage. Both size and look are covered, and nothing more is claimed.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "look"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "dedf5d12ddb89156385bfeebbba71f5fcc329a5c9a89a5caf6057aaad1d29198",
+   "note": "The quoted \"eggs 4–7\" is cited to Elliott Coues, Key to North American Birds, vol. 1, 1903, so it is a 1903 book.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and dangers",
+   "key_sha256": "d785cfe10e7c98534edad4546a5e97a26ec97d1b763ea59c8e1c324886ee77ab",
+   "note": "Under the title stand the IUCN status \"least concern\" and the population trend. It also covers the dangers: cowbird brood parasitism and predators (\"domestic cats\", \"snakes\", \"Raccoons and black […]\").",
+   "rests_on": [
+    "wd:P141",
+    "wp:Habitat_and_distribution/p2/s5",
+    "wp:Predation_and_threats/p1/s1",
+    "wp:Predation_and_threats/p1/s3",
+    "wp:Predation_and_threats/p3/s1",
+    "wp:Predation_and_threats/p3/s2",
+    "wp:Predation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S., southerly” the main part of the United States is filled whole, which is more land than the book means. “About this map” lists the book’s northern limits, which are not drawn as places of their own.",
+   "key_sha256": "a6ddd6ba389989d147b20c442d94f9df2563f9dddb922dc8cf8e3ef026283c1d",
+   "note": "The legend maps the book's \"Eastern U. S., southerly\" onto \"United States (main part)\", which is more than the book's eastern, southerly range. The map's rule lists \"Named in the book, not drawn: N. regularly to the Middle States; rarely to Massachusetts and Ontario; Michigan; Nebraska\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Michigan; Nebraska”, and the map does not draw it: the two names close the book’s run of northern limits (“N. … rarely to”); the book does not say there that the bird lives in them.",
+   "key_sha256": "b418259100382c31924a9833d4d4aebb2ab3135c2a598bbb9d53db8dcdb5b465",
+   "note": "The book gives \"N. regularly to the Middle States, rarely to Massachusetts and Ontario; Michigan; Nebraska\", so the two names stand among its northward limits and are not said to be where it lives. The map lists them as not drawn. It is a little unclear whether they fall under \"rarely to\" or only under \"N.\", but the note's claim holds either way.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of 1903, though the book and the first line below have the bird in the east. Four states of Mexico are filled for a sentence of Wikipedia’s, and Mexico in those parts only. Ontario is not filled, though the first line below names its far south. Central America, whose north that line names, is not drawn either.",
+   "key_sha256": "eff6ab32676d5a68e6d5500d3eb6074a78b25d2a325ab6efb2c0b55081307a28",
+   "note": "The map fills \"United States (main part)\" for Coues 1903's \"Eastern U. S., southerly\", and the lede says \"eastern United States\". The four Mexican states are filled for the Wikipedia sentence. Ontario and Central America are not filled, though the lede names \"the extreme south […]\" and \"northern Central America\".",
+   "rests_on": [
+    "range1",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "For the book’s “Eastern U. S., southerly” the main part of the United States is filled whole, which is more land than the book means. “About this map” lists the book’s northern limits, which are not drawn as places of their own.",
+   "key_sha256": "b90cc6cb8533eff33fe09203e97c4d5f44b11db95d2c88f42493214bf94eb8bc",
+   "note": "The legend fills \"United States (main part)\" for the book's \"Eastern U. S., southerly\", which is more land than the book means. The map's text lists \"N. regularly to the Middle States; rarely to Massachusetts and Ontario; Michigan; Nebraska\" as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of 1903, though the book and the first line below have the bird in the east. Four states of Mexico are filled for a sentence of Wikipedia’s, and Mexico in those parts only. Ontario is not filled, though the first line below names its far south. Central America, whose north that line names, is not drawn either.",
+   "key_sha256": "11164359e330481e08a1b99d5be1baea5d3d1e0c172975f29b8192750c9700d4",
+   "note": "The map fills \"United States (main part)\" from Coues 1903 (\"Eastern U. S., southerly\"), and the page line also says \"the east of the United States\". Only the four Mexican states are filled, from the Wikipedia sentence. The Lives list has neither Ontario (\"far south of Ontario\") nor Central America (\"into the north of Central America\"), so \"not drawn\" reads as not filled.",
+   "rests_on": [
+    "range1",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the areas “Tamaulipas”, “San Luis Potosí”, “Nuevo León” and “Coahuila” are filled and listed under “Lives”, for these words of Wikipedia’s: “Coahuila, Nuevo León, San Luis Potosí and Tamaulipas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "764287191e996f8fe0ab7b5febae7b2a321169aa3a3a0397d5d261d4b255809f",
+   "note": "The sentence says \"Permanent breeding locations […]\". That names these four states as an end of the year-round range, which carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole from a book of 1903, though the book and the first line below have the bird in the east. Four states of Mexico are filled for a sentence of Wikipedia’s, and Mexico in those parts only: its south-east is not drawn. Ontario is not filled, though the first line below names its far south. Central America, whose north that line names, is not drawn either.",
+   "key_sha256": "4475c4065dd730dd0deca17ee3d80782cad0b53cd3d39fb8bdc2e0a84ce78283",
+   "note": "The map's rule gives 'Lives: United States (main part)' from Coues 1903, whose words are 'Eastern U. S., southerly', and the first line says 'east of the United States'. Only Coahuila, Nuevo León […] are filled, while the first line names south-eastern Mexico; Ontario is not filled though the line names its 'far south'; and 'The picture shows' names only Mexico and the United States, not Central America, though the line names 'the north of Central America'.",
+   "rests_on": [
+    "range1",
+    "wp:Habitat_and_distribution/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thryothorus ludovicianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”.",
+   "key_sha256": "2ee4160e8d7459d2476959476e4a0c30a05876b8e3b035cabf8450db02652b5c",
+   "note": "The diet sentence names \"beetles\", and the reader saw the picture as \"a beetle … with wings spread out\". The note says only that a flying beetle \"stands for\" beetles, which matches the stand-in judgment and claims nothing more.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s3"
+   ]
+  }
+ ]
+}

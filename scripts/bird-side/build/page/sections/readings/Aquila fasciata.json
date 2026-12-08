@@ -1,0 +1,1324 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aquila fasciata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This eagle is a powerful hunter. One description of it is rather bold and rapacious; an 1880 book calls it bold and daring.",
+   "key_sha256": "b2d027249ac13e5cd9019fef701a194745ede73fd43f4f28624907fea7971b1d",
+   "note": "The line rests on \"has been described […]'\" and on Legge's 1880 book (A History of the Birds of Ceylon), which calls it \"this bold and daring Eagle\". Both are carried as the line puts them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 55–74 cm",
+   "key_sha256": "59839fdbdc43c2a11fcc5beec9b8395ae8a28c302d23f3c653af64136d9e1f86",
+   "note": "\"Total length in […]\" matches the figure, the unit and the name.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread: 143–163 cm",
+   "key_sha256": "f6abdb900d581137e429011818d9f4b0fbd008ed354d763c7ddc48ef00d89d43",
+   "note": "\"Wingspan in males […]\" matches.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread: 156–180 cm",
+   "key_sha256": "7643b485b53bde87d1cd6e335e9343042062eebdd00fec0fc63fb6995a838607",
+   "note": "\"that of the […]\" matches. Here \"may vary from\" only states the range, like \"can vary\" for males, so dropping it weakens nothing.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest way to hunt is to sit and watch, often from a hidden perch in a tree or from a high point among rocks. When prey shows, it often dashes out fast, to catch a bird as it flies up or a mammal running for cover.",
+   "key_sha256": "07dc09cf9051d09a15f29b0d62deef5e6a60b1a3d878668614912176618af312",
+   "note": "\"Most commonly, this […]\" and \"often dashes out […]\" carry the line, and its hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair that keeps together for life quite commonly hunts as a team. One bird tends to fly right above its mate, and in several cases one scattered a flock of birds so that the other could quickly pick one out.",
+   "key_sha256": "191f2f9923b446f6f60f2c4e287cc81cd74bbd084a84f0bebcedde049b793db3",
+   "note": "\"Tandem hunting by […]\" and \"One eagle tends […]\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Weight of a male: 1.4–2.24 kg",
+   "key_sha256": "1664e9911d2f4c31bf241b29af8acd0908223c1236023b547ff8f571dc7be893",
+   "note": "The range 1.4–2.24 kg is from \"a large sample […]\" (91 birds). The page's name gives it as the weight of males in general.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Weight of a female: 2.1–3.03 kg",
+   "key_sha256": "b25513871f93215790a59d22ee92d382f001436c86c5780a17cf66a842826945",
+   "note": "The range 2.1–3.03 kg is from 87 females of the western European sample. The page's name gives it as the weight of females in general.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As in most birds of prey, and unlike most other kinds of bird, the female is the bigger: on average she may be about 10% larger.",
+   "key_sha256": "411e55d576dfa0f2b827b25a98f1471b5c747a335434d85f5c4e37582ea1a25f",
+   "note": "\"Like most birds […]\" is carried, and the hedges are kept.",
+   "rests_on": [
+    "wp:Size_and_form/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is dark brown above. On its mantle it has a white patch of irregular shape, nearly absent on some birds and quite large on others. Its underside is cream, with dark streaks or drop-shaped marks that are sparse and vary in number.",
+   "key_sha256": "0adb101ef4768fe79ae426adabc52d5a5f8c4e29f8a5fba6fd307c1e30e2cf5f",
+   "note": "\"Adult are dark […]\" carry the line.",
+   "rests_on": [
+    "wp:Colouring_and_identification/p1/s1",
+    "wp:Colouring_and_identification/p1/s3",
+    "wp:Colouring_and_identification/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book has the female a little longer than the male. Its measures of a grown male, in inches:",
+   "key_sha256": "d1cabbb17ef9415b9c848a4a743d69512b00e928341dd1885305034622d0fe60",
+   "note": "The book gives lengths 'to front of cere' of 25·0 to 26·5 for the male and 26·0 to 27·0 for the female. It never says the female is 'a little longer'; that is the line's own reading of overlapping ranges.",
+   "rests_on": [
+    "size11",
+    "size12"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hills and mountains with crags or walls of rock are often its home, from sea level up to 1,500 m. An 1880 book gives its home as rocky wooded hills, mountainous jungles, and forests near high land.",
+   "key_sha256": "b8f0963edd79127db6467979e23fa6f34fb473cef60d74d190696c191e21dcfc",
+   "note": "'often occurs in […]' keeps the hedge. 'Rocky wooded hills, mountainous jungles, and forests in the vicinity of high land' is the book's habitat, from Legge 1880.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives lower down and in more open country, semi-desert and plains. It often prefers wetter places, such as marshes, lakes and the mouths of big rivers, where prey is likelier to gather.",
+   "key_sha256": "2f889c73fcb3f164fa18fc810fdcbabd63bd9a0136f54e9798e27a2a74e973fe",
+   "note": "'In winter... lower elevations and […]' and 'often prefers wetter […]' are carried. The line leaves out the home-range qualifier, which is allowed.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts mainly birds and mammals. Reptiles and other kinds of prey it takes more locally, and from time to time.",
+   "key_sha256": "55cfd9da76e27be0a8de76f15a84743fa3d309a1a30551b72db0e4eb110fb6e0",
+   "note": "'mainly hunts birds […]' is restated faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it counts as something of a specialist on rabbits and partridges. Pigeons, gulls and birds of the crow family are sometimes taken as often or more, depending on how the local prey numbers stand.",
+   "key_sha256": "b58eb05ab62769fbf6a654fd6ef12e7a315c0bc0de4c274e81c1118a1db77c23",
+   "note": "'considered something of […]' and 'pigeons, gulls and […]' are kept with their hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it preying largely on various birds, such as junglefowl, partridges, ducks and herons, and known to kill hares and the smaller kinds of game with ease.",
+   "key_sha256": "271136d5b3b24f41c8e75574b5dba8dfa04a5b4495418646518b0dc22bc40aef",
+   "note": "'preys largely on various birds, such as Jungle-fowl, Partridges, Ducks, and Herons' and 'known to kill the smaller kinds of game and hares with ease' come from Legge 1880. The line leaves out the peafowl, which is allowed.",
+   "rests_on": [
+    "food2",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, in Europe: 37–41 days",
+   "key_sha256": "63050d323998513abe2e74203a4da02c296ca368ceb137c24f66e8cb43a02bfa",
+   "note": "'Incubation lasts for […]' matches the number, the unit, the span and the place in the label.",
+   "rests_on": [
+    "wp:Development_of_young/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a huge pile of sticks and branches, often high on the ledge of a cliff, or else in a big tree, 5 to 40 m above the ground. It may be lined with greenery, though that is rarer and thinner than in the nests of many another bird of prey.",
+   "key_sha256": "0c94b2015132fc54b7c2a5b05dd40ab752db9b557231ec91f342e2b108914604",
+   "note": "'huge structure of […]... in large trees', and 'may line... with greenery, it […]' all carry the line.",
+   "rests_on": [
+    "wp:Nests/p1/s3",
+    "wp:Nests/p2/s1",
+    "wp:Nests/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it a huge platform of sticks with a layer of fresh green leaves in the middle, on which the eggs are laid; one nest it tells of was five feet across.",
+   "key_sha256": "d8e6409d570e4d9576d73a4239430ca930292d193e21d127cab34c5c46fd575b",
+   "note": "'a huge platform of sticks, containing in the centre a circle or layer of fresh green leaves, on which the eggs are laid' is from Legge 1880. The book reports 'one nest visited as being five feet in diameter', citing Hume.",
+   "rests_on": [
+    "nest5",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are mostly white, often with a few spots and streaks of brown. Usually there are two, though a single egg is laid not infrequently. An 1880 book gives their average size in inches:",
+   "key_sha256": "c9807c336f4da81439e9af989196efcdd5eb7624c67551ddc87df7e34d4dd281",
+   "note": "'largely white but […]' and 'usually 2, though […]' carry the line. 'They average in size 2·78 by 2·1 inches' is from Legge 1880.",
+   "rests_on": [
+    "wp:Development_of_young/p1/s3",
+    "wp:Development_of_young/p1/s1",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It holds its territory by displays in the air, most often a sky-dance near the nest: one of the pair dives head first from high up, wings nearly shut, then pulls up, circles back to where it began and dives again. The whole sequence may be repeated as many as 5–10 times.",
+   "key_sha256": "56852f558d8a6f9e188476122cf888afe17ee77b10f198f14e80cfc153ba4fcf",
+   "note": "Matches \"most frequently, sky […]\", the plunge \"with its wings […]\", and \"may be repeated […]\"; hedges are kept.",
+   "rests_on": [
+    "wp:Pair_formation_and_nest_distribution/p1/s3",
+    "wp:Pair_formation_and_nest_distribution/p1/s4",
+    "wp:Pair_formation_and_nest_distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season it is largely silent, and even when breeding it calls rather seldom. Its main call, given in courtship display and sometimes at the nest, is a loud, shrill scream that carries rather far. An 1880 book has its note described as a “shrill croaking cry”.",
+   "key_sha256": "80b0004027fffb207e97c23c62c3c7d3d85b13dd8ecc86dcb5f62eddab25ee06",
+   "note": "Matches \"largely silent outside […]\", \"somewhat infrequent vocalizer\", the call given \"during the courtship […]\" and the \"loud, shrill, somewhat […]\". Legge's 1880 book says the note \"is described as being a 'shrill croaking cry'\".",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southern Europe is drawn as the region of that name, and India is filled whole, though the book has the bird chiefly in the northern part of the Indian peninsula. Spain and Sardinia, which the book also names, are parts of Southern Europe and have no fill of their own. Not drawn for the book’s words: the northern coasts of Africa, where it names no land; Palestine; and Sri Lanka, to which the book calls the bird only a straggler, once procured.",
+   "key_sha256": "e3bf4c373a66610ab0bbc4c0cf012ca017a6bcd7f8ace0cd68680d8b81de9170",
+   "note": "The legend fills \"Southern Europe, India\" from \"Southern Europe and Northern India\", and the book says the bird is \"chiefly confined to the northern part\". Spain and Sardinia fall within Southern Europe. \"northern coasts of Africa\" names no land, and Palestine and Ceylon are listed as not drawn, with Ceylon called \"once procured\" and \"a straggler\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range5",
+    "habitat2",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in southern Europe, in Africa on the mountainous edge of the Sahara, and through the Indian subcontinent, as far as Indonesia, where an isolated population lives on the Lesser Sunda Islands. It is usually a bird that stays all year where it breeds.",
+   "key_sha256": "97d964481236c39570c62a68b74ffe988c63b061ad72019d49f7fcc06bbfdd1b",
+   "note": "Matches \"breeds from southern […]\" and \"usually a resident breeder\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p4/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From west to east in Europe and Asia it may be found from Portugal to south-eastern China and Thailand. Its range today is patchy and thin; in Italy it now seems to be left as a breeding bird only on Sardinia and Sicily.",
+   "key_sha256": "9e85d5b6f57d412b3398c8850369e0c1a60ccdf5fbb8828bd4d51529a58bcf6e",
+   "note": "Matches \"may be found […]\" and \"spotty and sparse\". \"Seemingly solely left […] ... Sardinia and Sicily\" keeps its hedge as \"seems\".",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says the eagle had been procured on the island once, and counts it a straggler there. In Sri Lanka it occurs only as a vagrant.",
+   "key_sha256": "914e38906dfe3c1fd23e787cd563f844d2e867d02deb4358ee8b7495b415cd1a",
+   "note": "Legge's 1880 \"History of the Birds of Ceylon\" says \"has been once procured in Ceylon\" and calls it \"a straggler to the island\". Wikipedia says it \"only occur[s] as a vagrant […]\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "in Europe its pairs were put at 1500 by the 2000s, at least 30% fewer than in the 1950s; that qualified the species there for a local status of critically endangered.",
+   "key_sha256": "a7d7b2bf6dec9e7ee61201895dd444f5224adc5b69663215c3a4f7bea779e684",
+   "note": "Matches \"an estimate of […]\" by the 2000s, \"at least a […]\"; \"put at\" keeps the estimate.",
+   "rests_on": [
+    "wp:Conservation_and_rehabilitation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It still holds on across a large range, but in various parts of it its numbers have fallen steeply, in almost all of its range in Europe among them, and it may possibly die out in places.",
+   "key_sha256": "9c4363f2bb2c610d56fcc58b274ddbd29a3b36f040f2bdd7b8dc633876b480d6",
+   "note": "Matches \"persistence over a […]\".",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The causes of its decline: its habitat is destroyed far and wide, birds are killed by the current of electricity pylons, and people keep persecuting it.",
+   "key_sha256": "f12cc9468e66e2cf30005d95d26ae582da96e728dc03b8a5475cfcce24d0bdd0",
+   "note": "Matches \"widespread habitat destruction […]\".",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of 424 recorded dead in Spain from 1990 to 1996, 55% had died by electrocution and 26% by poison or shooting.",
+   "key_sha256": "ac3fe9a0eefdc7364be7873aec3097697d475c4ae44df4dd1981be3d728a1bce",
+   "note": "Matches \"From 1990 to […]\".",
+   "rests_on": [
+    "wp:Conservation_and_rehabilitation/p4/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Research indicated that if just 27% of all pylons where the eagles live were changed, 99% of the bird deaths would be taken away.",
+   "key_sha256": "f9985d9f76660f66a495ce0f5b97ba22f620dc571faa51fb50df235ddf3edc50",
+   "note": "Grounds: \"99% of avian […]\". The line keeps both figures and the \"only\".",
+   "rests_on": [
+    "wp:Conservation_efforts/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Research published in 2024 indicates that the eagle came late to Europe and the lands round the Mediterranean: it spread there about 50,000 years ago, helped by humans.",
+   "key_sha256": "1b5e16a49c71d017cb5dbc2d7ec4d970fb075ee3576902da39fd7216f6405fe2",
+   "note": "Grounds: \"research published in […]\". The year, the hedge and the human help are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The study’s idea: golden eagles, the stronger rival, put up with people less well. When the first modern humans reached Europe, golden eagles left some territories nearest to their settlements, and Bonelli’s eagles, coming from the Middle East, began to take them over.",
+   "key_sha256": "f949a36754e45a66f16f6160998e6431dc97b5908d94345ac85457bc42f375d3",
+   "note": "Grounds: \"less tolerant of humans\", \"golden eagle is […]\", \"hypothesize\", \"some of the […]\". The line keeps it as a hypothesis and keeps \"some\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s2",
+    "wp:Distribution_and_habitat/p6/s3",
+    "wp:Distribution_and_habitat/p6/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its rear toe bears the long talon that almost all birds of its family kill with. On this eagle that talon is longer than the eastern imperial eagle’s, though that bird is much larger.",
+   "key_sha256": "4325900434a2264bd804517f6082275af0071c03a0701d4ad24e2613df8ade62",
+   "note": "Grounds: \"elongated talon on […]\", and the bird belongs to the […].",
+   "rests_on": [
+    "wp:Size_and_form/p4/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is counted a “super predator”, as are goshawks, golden eagles and eagle-owls, because it habitually hunts other predators. At least once it has taken even a grown Eurasian eagle-owl.",
+   "key_sha256": "63cab44c178e02f20ab42e33217ae37a6daeaa32ffba700c28aba3be7320b02f",
+   "note": "Grounds: \"considered a 'super […]\" and \"in at least […]\".",
+   "rests_on": [
+    "wp:Interspecies_predatory_relationships/p4/s1",
+    "wp:Interspecies_predatory_relationships/p4/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name remembers Franco Andrea Bonelli, an Italian ornithologist and collector. The credit for collecting the type specimen goes to him; it was most likely gathered on an exploration of Sardinia.",
+   "key_sha256": "cd6071b65ee915d046da437583610a5ce265379cc880f99f12846a9466e0936f",
+   "note": "Grounds: \"commemorates the Italian […]\" and \"credited with gathering […]\". The hedge \"most likely\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Nisaetus fasciatus” and lists other names: the Crestless Hawk-Eagle, the Genoese Eagle, and Mhorungi, marked “Hind.”, which it gives as, literally, “Peacock-killer”.",
+   "key_sha256": "93961bed3dedd8e517df6df4110082670c7c5193f146b7102a9774e264e11083",
+   "note": "Legge, 1880, p. 36 heads the account \"NISAETUS FASCIATUS\" and lists \"The Crestless Hawk-Eagle\", \"The Genoese Eagle\" and \"Mhorungi, lit. 'Peacock-killer,' Hind.\". The line names the source and year correctly.",
+   "rests_on": [
+    "H:s",
+    "name6",
+    "name8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book quotes a writer who has it prey on “even Peafowl”. At times it has killed even grown Indian peafowl, which may weigh up to 6 kg.",
+   "key_sha256": "615214cb728ae474294c69bcedf0197108057ad8b1e06ea28d8091938c2ea2bc",
+   "note": "The book (p. 38) says \"according to Jerdon 'even Peafowl'\". The line's second sentence is not attributed to the book and matches Wikipedia's \"At times, even […]\".",
+   "rests_on": [
+    "food2",
+    "wp:Gamebirds_and_pigeons/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "From one large sample: 91 full-grown males of western Europe, and 87 females.",
+   "key_sha256": "4e9bd070ff75c5b62b56ed4dc17b47949cc2773fcb68ebea7212eb48e29580b2",
+   "note": "The sentence calls only the males \"a large sample […]\" (sample size of 91), then gives \"87 females\" without saying where they came from or that they were in the same sample. \"From one large sample\" may claim more than the grounds carry.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4",
+    "wp:Size_and_form/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s.",
+   "key_sha256": "3e1fec63babaa3cbbd87e2381429a09d7e26c013bf27c0d022f264ef8f625b62",
+   "note": "The words \"rabbits\" and \"pigeons\" under the pictures stand in Wikipedia's sentence \"specialist predator on […]...\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6",
+    "wp:Behaviour_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been once procured in Ceylon”, and the map does not draw it: the book says only that it has been procured there once.",
+   "key_sha256": "d732d1862f3a19e91df661d0cdce4e35fe38ef29bed57089da3f99b51f6dd326",
+   "note": "The book says \"has been once procured in Ceylon\" and \"can therefore only be looked upon as a straggler\", which matches the line's reason for not drawing it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “more common in Palestine than the next species”, and the map does not draw it: named on Canon Tristram’s remark, for wooded hills about Carmel, Tabor and the Lake of Galilee.",
+   "key_sha256": "ff3784304dff221a309f77205aea0b00536ce3177500ed32fba77d5eeef8cf90",
+   "note": "The book does give Tristram's remark that the bird is \"generally found in the wooded hills about Carmel, Tabor, and the Lake of Galilee\". But the line drops \"generally\", and the grounds do not show why Palestine is not drawn, so the stated reason is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Southern Europe is filled whole, as the region of that name, for the book’s words; by the line below, the bird now seems to breed in Italy only on Sardinia and Sicily. The region as drawn takes in the Canary Islands, the Azores and Madeira, where no line here places the bird. A land is filled whole where its source names a part: India (the north), France (the south), Morocco (the Anti-Atlas), Algeria and Tunisia (the north), Turkey (the west and south), Jordan (the west), Iraq (the east), Iran (the west, south and north-east), Afghanistan (the east), Myanmar (the centre), Thailand (the north-west) and Laos (the north). Of China only Yunnan, Guangxi and Guangdong are filled; of the Indian subcontinent, which the first line below names whole, only India and Pakistan. Not filled: Indonesia, with a population cut off on the Lesser Sunda Islands, and Sri Lanka, which the bird reaches only as a straggler.",
+   "key_sha256": "73bc4accefd694ec4651ccb95696afdfbd5ec3c7a48d632cde87ad74a4f4acb5",
+   "note": "Most parts match the grounds: northern India, southern France, the Anti-Atlas, northern Algeria and Tunisia, western and southern Turkey, western Jordan, eastern Iraq, Iran, eastern Afghanistan, central Myanmar, the three Chinese provinces, the Lesser Sundas and the Sri Lanka straggler. The claim that the region as drawn takes in the Canary Islands, the Azores and Madeira is not shown by any ground; the region's list names only Spain and Portugal as wholes.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p4/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Europe” (a subregion of the map’s set; it holds: Albania, Andorra, Bosnia and Herzegovina, Spain, Corsica, Greece, Croatia, Italy, North Macedonia, Malta, Montenegro, Portugal, San Marino, Serbia, Slovenia, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “so well known in Southern Europe and Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9724424b7b70a19cf1951287e5ea605f650e25b9ad5755bf613da9eb904d0227",
+   "note": "\"so well known in Southern Europe\" names the area and says the bird is found there, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “so well known in Southern Europe and Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a28ac7508a79243d7f9a5b034da6cbbd6b5eb0d7a9d2b107989cc19fe1ea6ff5",
+   "note": "\"Northern India\" names a part of India where the bird is well known; under the rule a part fills India whole.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "600df1930c8d5ab2dcd503d4dcecbcfe19bf08ea9659507f814d16b75e5b684f",
+   "note": "\"they range patchily ... into southern France […]\" places the bird in a part of France.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Morocco”, “Algeria” and “Tunisia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Morocco northeasterly through the lower parts of the Atlas Mountains in northern Algeria and northern Tunisia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c9438426315ad5389afa51d39b3b6fd9b0cf5d4c6d0bce38c5237e9e7777c7f9",
+   "note": "\"It is distributed ... from the Anti […]\" places the bird in parts of all three lands.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "019fe060ef26320adf6ed2b9b849a15b7fff555c4079d89618dc742026dab19c",
+   "note": "\"they may be […]\" names parts of Turkey as places of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Cyprus”, “Lebanon”, “Israel” and “Jordan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Cyprus, Lebanon, Israel, western Jordan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dbb4498dfead8c55abecfd596f637e1902fecabda319a79ff24cf9dd4d6f0b34",
+   "note": "\"may be found in ... the isle of […]\" carries no special hedge of these lands, unlike Syria's \"possibly but most […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Yemen”, “Oman” and “United Arab Emirates” are filled and listed under “Lives”, for these words of Wikipedia’s: “Yemen, Oman, and the United Arab Emirates”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1f5d2197d3987e0340330e04142a0476dd3a924a5235f7bc696333b1ac3d4d40",
+   "note": "In \"possibly but not […]\", the hedge may reach the \"elsewhere\" clause. \"to Yemen ...\" may also be read as a limit rather than a place of the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iraq” and “Iran” are filled and listed under “Lives”, for these words of Wikipedia’s: “Iraq and west, south, and northeastern Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ed6e7fbbc51759b409344a32f9c93ce21ebd5c9d5cbc64cb7fc83da1c296c321",
+   "note": "\"their range includes […]\" says the bird lives in parts of both lands. A part filling the whole land is allowed by the page's rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Afghanistan” and “Pakistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan and Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "13cdf3e77c69f314685992812e4b78c0e9bef35b87eedb8ab63859fc883e8085",
+   "note": "\"their distribution includes […]\" says the bird lives there. Eastern Afghanistan is only a part, which the rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "52eeb3a059cec91ce07524146f677949c6c8604cf59b7ceeffd7ec508feabcb5",
+   "note": "\"From central Myanmar […]…\" places central Myanmar within the range. A part fills the land under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Thailand” and “Laos” are filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand and northern Laos”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0b2e0f2ff002b260419c9e6b565d17081ac8f980f24198f62707e2e979d449f9",
+   "note": "\"they range across […]\" states presence without a hedge. The hedge \"possibly only as […]\" touches only breeding, so \"Lives\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Yunnan”, “Guangxi” and “Guangdong” are filled and listed under “All year”, for these words of Wikipedia’s: “Yunnan, Guangxi, and Guangdong”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7896b3e956241e7cc21c5617c5179856e0b44b4747307f5e60caac21ca466f52",
+   "note": "\"their resident range […]\" names these lands, without a hedge, as resident range, which carries \"All year\". Only Hong Kong is hedged with \"rarely\", and it is not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a979fdf1247e01b8df5b0607bc3ad8bf5a9250bc963b5d94fd92489f02453581",
+   "note": "\"its continued classification […]\" matches the status shown. The sentence gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "308952c1c29340aa03e939d04b810df088d78c6695af03ddb6d314b0ec246ed6",
+   "note": "The sentence says only that the IUCN Red List \"mapped out a […]\". It states no status and no year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e4e6e5d0e4a10c56548c46e1ddb72a8500690644a1b43fdebb9d2cc108800bdb",
+   "note": "The sentence lists range lands only and states no Red List status or year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "791eea9c65b389b9d84db71457dfb174e9e028fd3934e4658708568959fb1cd7",
+   "note": "\"listed today on […]\" is a range listing for Bosnia and Herzegovina, not a Red List category. It gives no newer year.",
+   "rests_on": [
+    "wp:Conservation_and_rehabilitation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9188929e0d0aa1febc78f7a188b415931e3eefb5f2379c7e6c8fad4ecee547c8",
+   "note": "\"considered the second […] is a regional judgement, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_and_rehabilitation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6557597fb2864797dda36e7a06ab23e35eb4634ba697ff86bf6cf1280b0c57c6",
+   "note": "The sentence only says that lack of research may be keeping the IUCN Red […]' the bird. It names no Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_and_rehabilitation/p3/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bold hunter",
+   "key_sha256": "68c54f4f991e439f657756d9e0981c192dd7c2500d7176cc17be0a67e2dd1af8",
+   "note": "'Bold' rests on 'bold and rapacious' and the 1880 book's 'bold and daring'. 'Hunter' rests on 'a powerful predator' and the hunting sentences below the title.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "habitat3",
+    "wp:Size_and_form/p2/s1",
+    "wp:Size_and_form/p2/s2",
+    "wp:Size_and_form/p2/s2",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "48338891988cdc98bd1df07c8d11ad866fddddfe56ade7f079367b28cb000e50",
+   "note": "What stands under the title is weights, lengths, wingspans, the 10% size difference and the adult plumage, which is size and look.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4",
+    "wp:Size_and_form/p2/s4",
+    "wp:Size_and_form/p1/s4",
+    "wp:Colouring_and_identification/p1/s1",
+    "wp:Colouring_and_identification/p1/s3",
+    "wp:Colouring_and_identification/p1/s6",
+    "size11",
+    "size12",
+    "size11"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "01d7337791d17f58442b85d25133679c48df814b35a40dca9811e47b32347d10",
+   "note": "The name stands over 'usually 2', from 'The clutch size […]'. It claims nothing beyond the figure.",
+   "rests_on": [
+    "wp:Development_of_young/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Weight of 91 males, western Europe: 1.4–2.24 kg",
+   "key_sha256": "090a8ee4391bd264070e49289049e842480ddf260d2a13c3f5df72cdbebe747c",
+   "note": "The ground says \"full grown males […] ... (sample size of 91)\". The number, unit, span and group all match.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Weight of 87 females: 2.1–3.03 kg",
+   "key_sha256": "65c81a4595400e33698f738a1ec24a68c0fd25cec7dffc8939448697a7ad97d9",
+   "note": "The ground says \"87 females ... with a range […]\". The figure and the sample size match, and leaving out the region is no fault.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1880 book gives these measures of a grown male, in inches:",
+   "key_sha256": "5c49dc36daa537346086225ad98b57a8a821da8b7643e6401afc169c71d08bf7",
+   "note": "The ground is Legge's 1880 book, which gives \"Adult male. Length to front of cere 25·0 to 26·5 inches ...\". It is a book, of 1880, about an adult male, in inches.",
+   "rests_on": [
+    "size11"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Southern Europe is drawn as the region of that name, and India is filled whole, though the book has the bird chiefly in the northern part of the Indian peninsula. Spain and Sardinia, which the book also names, are parts of Southern Europe and have no fill of their own. Not drawn for the book’s words: the northern coasts of Africa, where it names no land; Palestine; and Sri Lanka, to which the book calls the bird only a straggler, once procured.",
+   "key_sha256": "a40d6ee55030df6532429d78567c9377bc0bfcfad0abbd12297059cc737bd832",
+   "note": "The book says \"so well known in Southern Europe and Northern India\" and that the bird is \"chiefly confined to the northern part\" of the peninsula. It names Spain and Sardinia, gives only \"the northern coasts of Africa\" with no land named, and calls Ceylon home to \"a straggler\" that \"has been once procured\". The line reports all of this rightly.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range5",
+    "habitat2",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Southern Europe is filled whole, as the region of that name, for the book’s words; by the line below, the bird now seems to breed in Italy only on Sardinia and Sicily. A land is filled whole where its source names a part: India (the north), France (the south), Morocco (the Anti-Atlas), Algeria and Tunisia (the north), Turkey (the west and south), Jordan (the west), Iraq (the east), Iran (the west, south and north-east), Afghanistan (the east), Myanmar (the centre), Thailand (the north-west) and Laos (the north). Of China only Yunnan, Guangxi and Guangdong are filled; of the Indian subcontinent, which the first line below names whole, only India and Pakistan. Not filled: Indonesia, with a population cut off on the Lesser Sunda Islands, and Sri Lanka, which the bird reaches only as a straggler.",
+   "key_sha256": "596a861572e456ac4fbe2af3fe7023f4d8ae6b8b0147cfd682b5b830d17badbd",
+   "note": "Each part the note names is in its sentence: \"Northern India\", \"southern France\", \"the Anti-Atlas […]\", \"western and southern Turkey\", \"western Jordan\", \"eastern Iraq\", \"west, south, and […]\", \"eastern Afghanistan\", \"central Myanmar\", \"northwestern Thailand and […]\". The sentences also carry \"solely left as […] ... Sardinia and Sicily\", the Indian subcontinent named whole, the Lesser Sundas population and the Sri Lanka vagrant.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p4/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” is filled and listed under “Lives”, for these words of Wikipedia’s: “Morocco”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b1f8d98e1cc12306af45c7a86d3803b1aab857a54ce8f62bf11596cc566bc9d9",
+   "note": "The sentence says the bird \"is distributed in […]\". That names a part of Morocco where it lives, so the fill under Lives holds by the part clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the areas “Algeria” and “Tunisia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Algeria and northern Tunisia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "db891c0c82398d4c3d467f3a513c883fd0395bc215453c541f6ff6cee608e7d2",
+   "note": "The sentence says it is distributed \"through the lower […]\". That names parts of both lands as places where it lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1ff270fd99f9e9cc02923c6eb8560ceac4c50eba3f27a03c103b8075f720be50",
+   "note": "Under the title stand the weights, the female being \"about 10% larger\", the colours of the adult plumage and the 1880 measurements of an adult male. All of these are size and look.",
+   "rests_on": [
+    "wp:Size_and_form/p2/s4",
+    "wp:Size_and_form/p2/s4",
+    "wp:Size_and_form/p1/s4",
+    "wp:Colouring_and_identification/p1/s1",
+    "wp:Colouring_and_identification/p1/s3",
+    "wp:Colouring_and_identification/p1/s6",
+    "size11",
+    "size11"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its main call, in Wikipedia’s words",
+   "key_sha256": "eeaf67e1f232dece06afb32cb2aec04f282cb53334d8de6c2142801f5643a102",
+   "note": "The ground begins \"Its main call […]\". The words shown are Wikipedia's own.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "days",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In Europe the sitting on the eggs takes 37–41 days. The young fly when 56–65 days old, or in rare cases not until 70.",
+   "key_sha256": "d99165162119b339271b9b7f5148f82d403bbe21156bb9c199bd975c5b76cc0f",
+   "note": "The grounds say \"Incubation lasts for […]\" and \"Fledgling period is […])\"; the line keeps the place, both spans and the \"rarely\".",
+   "rests_on": [
+    "wp:Development_of_young/p1/s6",
+    "wp:Development_of_young/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Southern Europe is drawn as the region of that name, and India is filled whole, though the book has the bird chiefly in the northern part of the Indian peninsula. Spain and Sardinia, which the book also names, are parts of Southern Europe and have no fill of their own. Not drawn for the book’s words: the northern coasts of Africa, where it names no land; Palestine; and Sri Lanka, to which the book calls the bird only a straggler, once procured.",
+   "key_sha256": "274517d8f5b4a5d4ec33fb750a532f23ce79d88e00295f80681c32edc3f15920",
+   "note": "The book says \"so well known in Southern Europe and Northern India\" and \"chiefly confined to the northern part\" of the Indian peninsula, and it names Spain, Sardinia, Palestine and the \"northern coasts of Africa\" without a land for the last. It calls Ceylon only \"a straggler\", \"once procured\"; the line matches all of this and the map legend.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range5",
+    "habitat2",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Southern Europe is filled whole, as the region of that name, for the book’s words; by the line below, the bird now seems to breed in Italy only on Sardinia and Sicily. A land is filled whole where its source names a part: India (the north), France (the south), Morocco (the Anti-Atlas), Algeria and Tunisia (the north), Turkey (the west and south), Jordan (the west), Iraq (the east), Iran (the west, south and north-east), Afghanistan (the east), Myanmar (the centre), Thailand (the north-west) and Laos (the north). Of China only Yunnan, Guangxi and Guangdong are filled; of the Indian subcontinent, which the first line below names whole, only India and Pakistan. Not filled: Indonesia, with a population cut off on the Lesser Sunda Islands; Sri Lanka, which the bird reaches only as a straggler; and the lands of Arabia in the block of Wikipedia’s words below, which follow hedged words on Saudi Arabia.",
+   "key_sha256": "0754c86c62762a9c3125db3bd93e5c3c229d443cb087a42f16b8b0353f67cd6f",
+   "note": "Each part the note names matches its sentence: southern France, the Anti-Atlas, northern Algeria and Tunisia, western and southern Turkey, western Jordan, eastern Iraq, Iran's west, south and north-east, eastern Afghanistan, central Myanmar, north-western Thailand and northern Laos. The Italy line, the Lesser Sunda population, the Sri Lanka \"vagrant\"/\"straggler\" and the Arabia lands after \"possibly but not certainly\" Saudi Arabia also match, as does the map's list of filled lands.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p4/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Of Arabia: after Saudi Arabia, named as possible but not certain, Wikipedia’s sentence adds",
+   "key_sha256": "4f64238192b80c75d171fd3a568711c54b713ec5d0155a794101ba97e579cf19",
+   "note": "The sentence reads \"possibly but not […]\"; the label says just that and claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Southern Europe is drawn as the region of that name, and India is filled whole, though the book has the bird chiefly in the northern part of the Indian peninsula. Spain and Sardinia, which the book also names, are parts of Southern Europe and have no fill of their own. Not drawn for the book’s words: the northern coasts of Africa, where it names no land; Palestine; and Sri Lanka, to which the book calls the bird only a straggler, once procured.",
+   "key_sha256": "abd720c97276e11f955759a68ccb0794a0314ba8fa5e6cb70d32f1eef377ce15",
+   "note": "The book says \"so well known in Southern Europe and Northern India\" and \"chiefly confined to the northern part\" of the Indian peninsula. It names Spain and Sardinia, speaks of \"the northern coasts of Africa\" without naming a land, mentions Palestine, and calls the bird \"a straggler\" to Ceylon, \"once procured\". The line keeps each of these.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range5",
+    "habitat2",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Southern Europe is filled whole, as the region of that name, for the book’s words; by the line below, the bird now seems to breed in Italy only on Sardinia and Sicily. The Canary Islands, which the region would take in, are left plain: only vagrants have been reported there. A land is filled whole where its source names a part: India (the north), France (the south), Morocco (the Anti-Atlas), Algeria and Tunisia (the north), Turkey (the west and south), Jordan (the west), Iraq (the east), Iran (the west, south and north-east), Afghanistan (the east), Myanmar (the centre), Thailand (the north-west) and Laos (the north). Of China only Yunnan, Guangxi and Guangdong are filled; of the Indian subcontinent, which the first line below names whole, only India and Pakistan. Not filled: Indonesia, with a population cut off on the Lesser Sunda Islands; Sri Lanka, which the bird reaches only as a straggler; and the lands of Arabia in the block of Wikipedia’s words below, which follow hedged words on Saudi Arabia.",
+   "key_sha256": "36cff18b7d891b54cb6c4ae675c06af417b70a2d6b1f72ac157a7139f429d009",
+   "note": "The parts of each land and the hedges are carried by the grounds, among them \"seemingly solely left […]\" and \"possibly but not certainly\" for Saudi Arabia. But \"only vagrants have been reported\" adds an \"only\" to \"vagrants have been […]\", and nothing in the grounds says the Southern Europe region would take in the Canary Islands.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p4/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p7/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "606",
+   "verdict": "false",
+   "line": "On the map the area “Canary Islands” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Canary Islands”.",
+   "key_sha256": "c3eb909d746958fedfc1c4cba48600dacba6e9e6d32c7beb6a2009e462c62cd9",
+   "note": "The sentence says \"vagrants have been […]\". That is something else than saying the bird is missing there, so it does not carry a \"Not here\" listing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p7/s4"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Of Arabia: after Saudi Arabia, named as possible but not certain, Wikipedia’s sentence goes on",
+   "key_sha256": "1c44c339f95f1ca8e0a01a12a3d99331d997210249d74f675b5fbf2ef95b11c8",
+   "note": "The sentence reads \"possibly but not […]\". This matches the title.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s.",
+   "key_sha256": "347dd9953df3221bcca8a3f22204691a2373fe9b403fab388aabd97fa59f5343",
+   "note": "Both words under the pictures, \"rabbits\" and \"pigeons\", stand in the Wikipedia sentence \"a specialist predator […]... sometimes are taken\". The note claims only that the words are Wikipedia's, not that the pigeon picture (a stand-in) shows a pigeon.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6",
+    "wp:Behaviour_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "which",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "India is filled whole, though the book has the bird chiefly in the northern part of the Indian peninsula. The book’s Southern Europe is not drawn as a region: of Europe the map fills only lands that a source names, each as its main part, Spain for the book and France for Wikipedia. Not drawn for the book’s words: Sardinia, where it says only that one man has met with the bird; the northern coasts of Africa, where it names no land; Palestine; and Sri Lanka, to which the book calls the bird only a straggler, once procured.",
+   "key_sha256": "c9ccbc060321c179a7166908b628a48e5531dac19d8a47abe7a61b43a14e4449",
+   "note": "The line matches the book's words: \"chiefly confined to the northern part\" of the Indian peninsula, \"common occurrence in Spain\", \"Mr. Brooke has met with it in Sardinia\", \"on the northern coasts of Africa\" with no land named, and \"once procured in Ceylon\" as \"a straggler\". It also matches the map: Palestine is not drawn for the book, and Israel is filled only from Wikipedia's words.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range3",
+    "range5",
+    "habitat2",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "The book names “has met with it in Sardinia”, and the map does not draw it: the book says only that one man, Mr. Brooke, has met with it there.",
+   "key_sha256": "5ab593c67e8e831839f41384bf9287ff8f7386c303d48bad395e94e088783d1a",
+   "note": "The book says only \"Mr. Brooke has met with it in Sardinia\", and the map lists Sardinia as named in the book but not drawn.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "630",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. For southern Europe the map shows less than the lines below say: only Spain and France are filled, each as its main part. Portugal stays plain, and so does Italy with Sardinia and Sicily, the two islands where, by a line below, the bird now seems to breed. A land is filled whole where its source names a part: India (the north), France (the south), Morocco (the Anti-Atlas), Algeria and Tunisia (the north), Turkey (the west and south), Jordan (the west), Iraq (the east), Iran (the west, south and north-east), Afghanistan (the east), Myanmar (the centre), Thailand (the north-west) and Laos (the north). Of China only Yunnan, Guangxi and Guangdong are filled; of the Indian subcontinent, which the first line below names whole, only India and Pakistan. Not filled: Indonesia, with a population cut off on the Lesser Sunda Islands; Sri Lanka, which the bird reaches only as a straggler; and the lands of Arabia in the block of Wikipedia’s words below, which follow hedged words on Saudi Arabia.",
+   "key_sha256": "c1b682f6f7887b0196935048ab64fccee3130da5516b5f450b67eb974caf4345",
+   "note": "Each part named matches its ground: Spain and France are the only European fills, and the bird is \"seemingly solely left […]\". The partial areas (north India, southern France, the Anti-Atlas, eastern Iraq, central Myanmar and the rest) fit, as do \"through the Indian subcontinent\", the Lesser Sundas, Sri Lanka as a vagrant, and the Arabian lands following \"possibly but not certainly ... Saudi Arabia\".",
+   "rests_on": [
+    "range1",
+    "range5",
+    "range1",
+    "habitat2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s4",
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Distribution_and_habitat/p4/s6",
+    "wp:lead/p1/s7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aquila fasciata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "630",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “speak of its common occurrence in Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "189a19d0aae28b3a9c90bad1109ff2f45ecbe72df6f41d0d186107aeb6beaa49",
+   "note": "The book's \"speak of its common occurrence in Spain\" names Spain and says the bird is found there, which carries \"Lives\"; filling Spain's main part whole is allowed under the rule.",
+   "rests_on": [
+    "range5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after bel is printed as a short straight slanting stroke (a prime), not a curly apostrophe; the words set it as a straight mark. The apostrophe in BELL'S is printed curly (comma-shaped), as the words have it. BELL'S GREENLET is in small capitals with capital B and G.",
+   "words": "V. bel'li. (To J. G. Bell, of New York. Fig. 229.) Bell’s Greenlet."
+  },
+  "look-1": {
+   "same": true,
+   "note": "exactly and sulphury-yellowish are divided at line ends (ex- / actly, sulphury-yel- / lowish); the hyphen after sulphury stands in mid-line.",
+   "words": "Olive-green, brighter on rump, ashier on head, but without decided contrasts; head-markings almost exactly as in gilvus; below, sulphury-yellowish, only whitish on chin and middle of belly; inner quills edged with whitish; two whitish wing-bands, but one more conspicuous than the other."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Hardly or not 5.00 long; wing scarcely over 2.00; tail under 2.00"
+  },
+  "like-1": {
+   "same": true,
+   "words": "pretty little species,"
+  },
+  "like-2": {
+   "same": true,
+   "words": "like a miniature of gilvus, but readily distinguished from that species by"
+  },
+  "like-3": {
+   "same": true,
+   "note": "wing-formula is divided at a line end (wing- / formula), so its hyphen cannot be told apart from a line-end hyphen. wing-bars and under-parts are printed with hyphens in mid-line.",
+   "words": "its small size, presence of decided wing-bars, more yellowish under-parts, and different wing-formula."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Middle region of the U. S., W. to the Rocky Mts., E. to the valley of the Ohio, N. to the valley of the Red River in Minnesota and Dakota; an abundant species, inhabiting copses and shrubbery in open country, with much the same sprightly ways and loud song as those of noveboracensis."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest in bushes; eggs 0.67 × 0.48."
+  }
+ }
+}

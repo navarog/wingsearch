@@ -1,0 +1,550 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This finch is known for an unusual habit: it drinks other birds’ blood.",
+   "key_sha256": "e033532457471e9a3dfb9b79d80a6f8091733c4b6c0cf46cabac6c005435cd89",
+   "note": "Grounds: 'known for its […]'. 'Unusual' is weaker than 'unique', and the line adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With its sharp beak it pecks at a bird’s skin until the blood comes.",
+   "key_sha256": "e133b5f08142a6f86e321675cf493907c2658b39fa930b5ddc74823f39f5b60c",
+   "note": "Grounds: 'pecking at their […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds it bleeds are mostly boobies of two kinds: the Nazca booby and the blue-footed booby.",
+   "key_sha256": "9c34a34e527bf7d935adfd123781233c034e3cf2b142c3767e3ff076366179b1",
+   "note": "Grounds: 'chiefly the Nazca […]'. 'Mostly' keeps the hedge of 'chiefly'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does this now and then, when other food is scarce.",
+   "key_sha256": "6aa0d5851a5c7051aa081836f0db64b6f81bb29e9a50e4e0cf513fd9f7a6b080",
+   "note": "Grounds: 'When alternative sources […]'. 'Now and then' keeps 'occasionally'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In dry seasons, when it is short of seeds and other prey, it drinks more blood. Once the rainy season starts it eats all kinds of food again.",
+   "key_sha256": "15129ad69ef48c5085a50e3af1bbc908ffe490e6859345a080a4ae0b4853c6f5",
+   "note": "Grounds: 'drink more blood […]'. 'Eats all kinds of food' is a plain rendering of 'omnivory'.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A booby will usually swat at a finch that pecks it. But one booby may have several finches feeding on it at once, and then it can hardly defend itself.",
+   "key_sha256": "8da66e9055a1211ae6be27e36cf29f6b4bde03e1a5ccf5f03757116a5a78694c",
+   "note": "Grounds: 'boobies will typically […]'. 'Usually' and 'may' keep the hedges.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small bird. Males are mostly black; females are grey with streaks of brown.",
+   "key_sha256": "b1a921b58148979f6405b5296d2196a8ddc55a29c32a268584d663b9bad0b70d",
+   "note": "Grounds: 'a small bird' and 'males being primarily […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such a difference between the sexes is usual in its genus.",
+   "key_sha256": "694820965e66da7e498934d24fff6f64f695f2576982b564b7d0e323fb974196",
+   "note": "Grounds: 'sexually dimorphic as […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Wolf Island its song is lilting; on Darwin Island the song is a buzz.",
+   "key_sha256": "a1a601a1a38e9d2a237a128dead28b5ae15e9d9efe1d8f7a00fbc392b33341bb",
+   "note": "Grounds: 'a lilting song ... on Wolf, a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Wolf it also gives a long-drawn, buzzing call, and on both islands it has whistling calls.",
+   "key_sha256": "759e882dd1de1ed003604ba8ff4f6701ebf1a9047ad91bb34a250268dc24f45d",
+   "note": "Grounds: 'a drawn-out […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and invertebrates are the main part of its food, as for other birds of its genus.",
+   "key_sha256": "6d83f5e9112b734608f3e857e21374f56d00067a889c082f016393ef040ac6fc",
+   "note": "\"the mainstay of […]\". The line says the same.",
+   "rests_on": [
+    "wp:Diet/p3/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats the boobies’ eggs as well, and so the boobies are unwilling to get up from their nests and put a stop to the blood-taking.",
+   "key_sha256": "4e59c49be810bccb568500247d02d75306ce586dde07c28f3ad54c02578088b5",
+   "note": "\"The finches also […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guano, and fish that other predators have left, are food for it too.",
+   "key_sha256": "681bc5112e858751a8f9a5906d6931e55972e0d0cc80dc6cd08a367fff82e1df",
+   "note": "\"Guano and leftover […]\". The line matches.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Wolf Island, at least, it also drinks nectar from the flowers of the Galápagos prickly pear.",
+   "key_sha256": "f57ad55ec479e1ebe095845ee44bf7d58a9ee000273a945d63d7c7333fb1412a",
+   "note": "\"they also take […]\". The line keeps the hedge \"at least\".",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For birds that is a more ordinary food, yet in its genus, Geospiza, it is still unusual.",
+   "key_sha256": "cc2e5293966f2b09356abb113bc05412122eaef0423d4e00abb97e35819af55c",
+   "note": "\"More conventionally for […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole of the Galápagos Islands is filled, for the sentence that calls the bird native to them. Another sentence says it lives only on Wolf and Darwin Island; these two are not drawn by themselves.",
+   "key_sha256": "3150a173fd2e0cabc416d0c49055c6340c5e874aa2cbcd10616339dafe37175c",
+   "note": "The map fills only the Galapagos Islands under Lives, for \"native to the […]\" is not drawn separately, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Galápagos Islands are its home, and it lives on two islands alone: Wolf and Darwin.",
+   "key_sha256": "7430d4d42b8c3ff4661110e343e1efc462e5980e799ec844d1680cd3baed3fd1",
+   "note": "\"native to the […]\" and \"endemic to Wolf […]\" carry both \"home\" and \"two islands alone\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home islands lack fresh water. That is the reason for its odd ways of feeding.",
+   "key_sha256": "3a3ecce5435adedf3895aa093e70a13772c7dd95ae2de4af8b6e64e9dc1029ed",
+   "note": "\"The reason for […]\". The line matches.",
+   "rests_on": [
+    "wp:Diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Grown birds, fewer than: 1,000 birds",
+   "key_sha256": "5b2841d95ba8f3070635aa69f01d54ae66d74d6be35e3047966758bf5cf06967",
+   "note": "The sentence says \"As of 2022 […] ... are estimated\". The figure drops the hedge \"estimated\" and the year, so its hedge is not the sentence's.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN’s reasons for this status: the bird’s range is very limited and its population small.",
+   "key_sha256": "9ec41da3e104b0871607b4bc9416fcd4a38176d0e4efb47499175e0a5bdd874d",
+   "note": "\"classified as vulnerable […]\". The line gives the same reasons.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is protected mainly by biosecurity measures and by limits on who may visit Darwin and Wolf. The aim is to stop disease and invasive species from spreading.",
+   "key_sha256": "c930c9fe6d921cc7028be15325ef59f6dd58177a7f2af2166aee7b2c937599b9",
+   "note": "\"primarily involve biosecurity […]\": the hedge \"primarily\" is kept as \"mainly\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its population is isolated, which leaves it open to possible threats. Among them are an invasive fly, the avian vampire fly, and viruses like avian pox. So far there is no report of either from Wolf or Darwin.",
+   "key_sha256": "4a3b2e3a9ab9ac3b6a490a946b3caef6c5d19249bc365344e10693b9fa07fef9",
+   "note": "\"isolated population makes […]\": every part, hedges included, is carried.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its gut is rich in microbes named peptostreptococcaceae, and so is a vampire bat’s.",
+   "key_sha256": "caae0286531844b0661a9cad7fd47661d304979dfaf576962d61c0a4f674f93a",
+   "note": "\"intestinal microbial communities […]\": the line says the same.",
+   "rests_on": [
+    "wp:Diet/p2/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the microbes of the gut, vampire ground finches stand clearly apart from other finches.",
+   "key_sha256": "893cfe57c3c6e7b8b2f11faaca7a3e87101b0c869729671343efd72d046a8d25",
+   "note": "\"a clear separation […]\" in \"intestinal microbial community structure\": the line says the same.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The habit may have started as a help to both birds: the finches took parasites out of the boobies’ feathers. Over time it turned into living at the boobies’ cost.",
+   "key_sha256": "03826c89549bc54a41a3f13a0835ff7799614203f59ae304d82414b0f2d5cc55",
+   "note": "\"may have evolved […]\": the \"may\" is kept. \"Symbiotic\", set against \"parasitic\", carries \"a help to both birds\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the vampire finch.",
+   "key_sha256": "8be5de1b1c81e5ca29b8ba9798542fdfcaeb9dfff6eeddb1413c2a807aaf8eaa",
+   "note": "\"The Vampire ground […]\": the second name is given in the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the group of birds called Darwin’s finches.",
+   "key_sha256": "701a32dc5ff56612b4bfee90ba0a414e25211dd761babcd1fa4cd6bf60ccef7a",
+   "note": "\"A member of […]\": the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Earlier it was held to be a subspecies, though a very distinct one, of another ground finch, the sharp-beaked one (Geospiza difficilis).",
+   "key_sha256": "9e686cb1db4851e7581e5e779ab36bc02c27f561251b4349ac14003bf6ccb475",
+   "note": "\"previously considered a […])\": the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is now a species of its own. The International Ornithologists’ Union split the two because strong genetic evidence shows they are not close relatives, and because they differ in form and in song.",
+   "key_sha256": "680878d09dd0eb22c81f94aaba555fbb4bd6bee3b1ec1b0dd2632b7d8538a8b8",
+   "note": "\"the International Ornithologists […]\": this carries the split and both reasons.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Vampire ground finch”, the revision of 11 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q55118761, as it stood on 24 November 2026: no mass.",
+   "key_sha256": "84fb283057dc337b7b92f6d43b5399888ab7d0876269958c0947e16ca740993e",
+   "note": "No sentence, box row, list item or caption of the article gives a weight. The Wikidata statements read show only P141 and P181, with no P2067 mass."
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Vampire ground finch”, the revision of 11 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q55118761, as it stood on 24 November 2026: no wingspan.",
+   "key_sha256": "fb68ce1ce42d8c534c9f38863851c49ac426245142b8d1dd279d3bd06d3b571b",
+   "note": "No sentence, box row or list item of the article gives a wingspan. The Wikidata item has only P141 and P181, with no P2050."
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Vampire ground finch”, the revision of 11 November 2026: the article says nothing of the bird’s own nest or eggs; the only eggs it names are the boobies’. Wikidata, item Q55118761, as it stood on 24 November 2026: no number of eggs.",
+   "key_sha256": "1beec061518cc04ff59950409a78f9cbba672b988bff33cbedd774c5d2c85943",
+   "note": "The only eggs and nests the article names are the boobies' ('predate the boobies' eggs', 'reluctant to leave […]'). Wikidata has no P7725."
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names the Galápagos Islands: the whole group is filled. The first line below says more exactly where the bird lives: on Wolf and Darwin alone.",
+   "key_sha256": "4cce780ad43fc1fba02a97b58c5231265a242b699c3d20c2e4fb5860eff44edd",
+   "note": "'native to the […]' carries the filled group, and 'It is endemic […]' carries 'on Wolf and Darwin alone'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is an estimate, as of 2022.",
+   "key_sha256": "bc630ddc2a95367e1dcc31791f74a00d02cbe45ef1a1c34a3f3c80f777123209",
+   "note": "'As of 2022 […] … are estimated' carries both the estimate and the year.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Galápagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0bae997f118a432edf03f2b5b1b5f46d9ad1cb926603b989694efc6e9fd229d2",
+   "note": "'a small bird […]' names the land as the bird's home, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "14c3512642509f55aa0f953154ae02cf45bdd340050c48da43ba9f09e5689c0a",
+   "note": "The sentence says only 'classified as vulnerable […]' and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blood drinker",
+   "key_sha256": "9506ebd2b77fdc4570f8a86a230fc1267bbf6477ef4c29a89892ceebd9faa4d0",
+   "note": "The lines under the title rest on 'known for its […]' and on the Diet sentences. The hedges 'occasionally', 'chiefly' and 'typically' are kept as 'now and then', 'mostly' and 'usually'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Look and voice",
+   "key_sha256": "b12acdadb14e19e7666882171a277c73156cbacf29bedbb0bd72dfa2a402e0c5",
+   "note": "The lines under the title rest on 'small bird', 'sexually dimorphic … males being primarily […]', and the song and call sentence for Wolf and Darwin.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "753f49ec578a3a15fb9366a3c08241d38b7e0e783e1a5e9f91e92121410de7a7",
+   "note": "The lines under the title rest on 'native to the […]', and 'the lack of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Diet/p3/s2"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimate of 2022, grown birds: fewer than: 1,000 birds",
+   "key_sha256": "a95c66c8f46dc143d71047cb049d130a576d58c2c8ef728703b9adc2fd2f3e95",
+   "note": "The sentence says \"As of 2022 […] ... are estimated\". The line keeps the year, the hedge \"fewer than\", the figure, and \"estimate\"; \"grown birds\" plainly renders \"mature individuals\".",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Geospiza septentrionalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bar shows the upper limit: the estimate is of fewer birds than that.",
+   "key_sha256": "d0bded3d9f301f97fc1e4535d907e981ee049efe7f9fa27d554cac24e35ceb0e",
+   "note": "The figure \"fewer than 1,000\" is an upper bound. The note says the bar marks that limit and that the estimate is below it, which claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  }
+ ]
+}

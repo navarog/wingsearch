@@ -1,0 +1,1008 @@
+{
+ "bird": "Sterna hirundo",
+ "slug": "common-tern",
+ "name": "Common Tern",
+ "sources": {
+  "wikipedia": "Common_tern",
+  "wikidata": "Q18875"
+ },
+ "why": [
+  "The lead is the old nickname “sea swallow”, which the article and the 1903 book both carry, with the look that earned it. The packet sets no figure of the book, so the page has no picture and the lead carries a ruler: the article’s length and wingspan beside the 1903 book’s two averages.",
+  "Where the sources give numbers they are drawn: the height of the dive and the length of the prey, how high the nesting places lie, the pairs of Europe and North America, and the life span. The map is the 1903 book’s alone, which names five continents; the line under it says what the article’s sentences add."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sea swallow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It has long been nicknamed the “sea swallow”: the name is on record from the 1600s at the latest. A swallow is no relative, but the tern looks a little like one, with its light build and its long forked tail.",
+      "on": [
+       "wp:Taxonomy/p3/s4",
+       "wp:Taxonomy/p3/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length, nominate subspecies",
+        "stat": {
+         "id": "len",
+         "fig": "31–35",
+         "unit": "cm",
+         "as": "31–35 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length, on average, in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Wingspan, nominate subspecies",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "77–98",
+         "unit": "cm",
+         "as": "77–98 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread, on average, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ],
+      "note": "The 1903 book’s average length is longer than the span above it; its average for the spread wings fits inside the span above it."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It flies with great agility: it can turn and swoop quickly, hover, and take off straight upwards.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "110–141",
+        "unit": "g",
+        "as": "110–141 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Tail fork, nominate subspecies",
+       "stat": {
+        "id": "fork",
+        "fig": "6–9",
+        "unit": "cm",
+        "as": "6–9 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A breeding adult wears a black cap. Its legs are orange-red and its bill is narrow and pointed; above it is light grey, below white or a very light grey. Its bill may be red for the most part and tipped with black, or black all over: that depends on the subspecies.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "None of its relatives breeds in so many kinds of place. Nearly any flat, open spot close to the sea or to fresh water will do: most often an island, but also a beach of sand or shingle, firm dunes or a salt marsh.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1",
+       "wp:Distribution_and_habitat/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It takes readily to floating rafts made by people, and it may even nest on the flat roof of a factory.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "In Armenia it nests",
+        "stat": {
+         "id": "alt-arm",
+         "fig": "2,000",
+         "unit": "m",
+         "as": "up to 2,000 m",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "In Asia it nests up to",
+        "other": true,
+        "stat": {
+         "id": "alt-asia",
+         "fig": "4,800",
+         "unit": "m",
+         "as": "4,800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Both are altitudes of places where it nests."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds by plunge-diving: it drops into the water after fish, at sea or on large rivers and freshwater lakes.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Before a dive it may hover or fly in a circle; then it plunges straight in. It may go under for about a second, never more than 50 cm deep.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it dives from",
+       "stat": {
+        "id": "dive",
+        "fig": "1–6",
+        "unit": "m",
+        "as": "1–6 m",
+        "on": [
+         "wp:Food_and_feeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Length of the fish it prefers",
+       "stat": {
+        "id": "fishlen",
+        "fig": "5–15",
+        "unit": "cm",
+        "as": "5–15 cm",
+        "on": [
+         "wp:Food_and_feeding/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p3/s4",
+        "from": "shrimp"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p3/s5",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In some areas animals without a backbone may be an important part of its food. Among them may be worms, leeches, small squid, shrimp, prawns and mole crabs. In freshwater areas it may catch large insects, among them moths, beetles and cockchafers.",
+      "on": [
+       "wp:lead/p2/s6",
+       "wp:Food_and_feeding/p3/s4",
+       "wp:Food_and_feeding/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "Up to three eggs",
+        "on": [
+         "wp:lead/p2/s3"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "Eggs 2–3, rarely 4",
+         "to": "Eggs 2–3, rarely 4"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21–22",
+        "unit": "days",
+        "as": "21–22 days",
+        "on": [
+         "wp:Breeding/p3/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until a chick fledges",
+       "stat": {
+        "id": "fledge",
+        "fig": "22–28",
+        "unit": "days",
+        "as": "22–28 days",
+        "on": [
+         "wp:Breeding/p3/s11"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A nest may be nothing more than a scrape in bare sand or gravel. Often, though, the birds line it or edge it with whatever bits lie about.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the eggs laid on the bare sand or shingle of the seashore, or of large inland waters.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: pale brown, buff or cream, with streaks, blotches or spots of grey, brown or black that help to hide the eggs.",
+      "on": [
+       "wp:Breeding/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls them buff or pale brown, fully spotted with dark brown or blackish, and says they cannot be told with certainty from the eggs of several related species.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sit1",
+      "say": "Both parents sit on the eggs, the female more often. On a hot day the sitting bird may fly to water, wet the feathers of its belly and return to the eggs, which cools them a little.",
+      "on": [
+       "wp:Breeding/p3/s7",
+       "wp:Breeding/p3/s8"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "col1",
+      "say": "It breeds in colonies. A colony normally has no more than 2,000 pairs, though now and then one may have more than 20,000.",
+      "on": [
+       "wp:Territory/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "col1b",
+      "say": "Above all early in the breeding season, most of the terns, or all of them, will fly out to sea, fast and low and in silence. Nobody knows why. This is called a “dread”.",
+      "on": [
+       "wp:Territory/p1/s4",
+       "wp:Territory/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is very protective of its nest and its young, and will harass people, dogs, badgers and most birds that are active by day. Yet it rarely strikes an intruder: usually it swerves away at the last moment.",
+      "on": [
+       "wp:Breeding/p4/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p1/s2",
+      "from": "the alarm",
+      "to": "first syllable"
+     },
+     "lead_in": "Its most distinctive sound, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Chicks come out of hiding when they hear the call that a parent gives as it nears the nest with a fish.",
+      "on": [
+       "wp:Voice/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-europe",
+       "con-asia",
+       "con-africa",
+       "con-south-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest4",
+       "from": "wide-ranging in many parts of the world",
+       "to": "South America"
+      }
+     },
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest4",
+       "from": "in North America throughout",
+       "to": "both coastwise and inland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest4",
+       "from": "most numerous east of the Great Plains",
+       "to": "from the Southern States southward"
+      },
+      "why": "limits and directions (“east of”, “from … to”, “from … southward”): the book says where the bird is most numerous and how far its breeding and its wintering reach; the names in these words are edges of a range, not lands the book fills"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "on pasture sward at Penikese Island",
+       "to": "on pasture sward at Penikese Island"
+      },
+      "why": "an island; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe, Asia, Africa and South America are each filled whole: the book names the four after saying that the bird ranges widely in many parts of the world, and does not say where in them. North America is filled whole for the book’s “throughout”. The Great Plains, the Arctic regions, the Gulf of Mexico, the Southern States and Penikese Island, which the book also names, are not drawn.",
+    "on": [
+     "nest4",
+     "nest3"
+    ]
+   },
+   "map_note": {
+    "text": "The fills are from a book of 1903, which names five continents; each is filled whole. The lines below say less: breeding in the temperate and subarctic parts of North America, Europe and Asia, and wintering on coasts. Australia is left plain: a line below names its south as the far end of the journey of terns from Asia’s farther north and east. New Zealand, named in a fun fact for one ringed bird, is left plain too. The Pacific is a sea and is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands lie in the temperate and subarctic parts of North America, Europe and Asia. It is a strong migrant and spends the winter on coasts in the tropics and subtropics.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book calls it a very common species that ranges widely in many parts of the world, and finds it throughout North America, on the coast and inland.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The terns of the Americas spend the winter on the two coasts of South and Central America: down to Argentina in the east, and to northern Chile in the west.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Most of the terns that breed in Europe winter off the west or the south of Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Terns from farther north and farther east in Asia travel by way of Thailand, Japan and the west of the Pacific, and get as far as the south of Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs breeding in Europe",
+       "stat": {
+        "id": "pairs-eu",
+        "fig": "140,000",
+        "unit": "pairs",
+        "as": "About 140,000 pairs",
+        "on": [
+         "wp:Status/p1/s4"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "North America has fewer than",
+       "stat": {
+        "id": "pairs-na",
+        "fig": "80,000",
+        "unit": "pairs",
+        "as": "80,000 pairs",
+        "on": [
+         "wp:Status/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "More typical life span",
+        "stat": {
+         "id": "life",
+         "fig": "12",
+         "unit": "years",
+         "as": "twelve years",
+         "on": [
+          "wp:Breeding/p5/s9"
+         ]
+        }
+       },
+       {
+        "label": "Oldest wild bird on record, North America",
+        "other": true,
+        "stat": {
+         "id": "old-na",
+         "fig": "23",
+         "unit": "years",
+         "as": "23 years",
+         "on": [
+          "wp:Breeding/p5/s9"
+         ]
+        }
+       },
+       {
+        "label": "Oldest wild bird on record, Europe",
+        "other": true,
+        "stat": {
+         "id": "old-eu",
+         "fig": "33",
+         "unit": "years",
+         "as": "33 years",
+         "on": [
+          "wp:Breeding/p5/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the 1800s hat makers used tern feathers and wings. That trade was the chief reason why common terns became far fewer in Europe and in North America. Early in the 1900s their numbers largely came back, mainly because of laws and of what conservation groups did.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Over the past forty years North America has lost more than 70 per cent of its common terns, and the estimates for the whole world point downwards too. Some populations in Eurasia are stable.",
+      "on": [
+       "wp:Status/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Five months after it was ringed at a nest in Sweden, one tern turned up dead on Stewart Island in New Zealand. Its journey is estimated at 25,000 km.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s10"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A grown tern can tell one human from another. It attacks people it knows more fiercely than strangers.",
+      "on": [
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It will follow groups of hunting fish or of dolphins, and wait until they drive their prey up to the surface of the sea.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus was the first to describe it, in 1758, and the scientific name he gave it then, Sterna hirundo, is the one it has today.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book lists three English names for it: Common Tern, Wilson’s Tern and Sea Swallow. It gives hirundo as the Latin for a swallow.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Scots names such as picktarnie and tarrock are believed to imitate its call. The Arctic tern, which is hard to tell from it, goes by all of the same informal names.",
+      "on": [
+       "wp:Taxonomy/p3/s6",
+       "wp:Taxonomy/p3/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Seen far off or in flight, common and Arctic terns were often written down together as “commic terns”, until the marks that tell them apart were made clear.",
+      "on": [
+       "wp:Similar_species/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Migrating by night it averages 43–54 km/h, flying 1,000–3,000 m up. At other times it normally keeps below 100 m, and its average is 30 km/h when no wind pushes it from behind.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "the page stood at 60 statements; the lead keeps the agile flight in one line"
+  },
+  {
+   "say": "Its fishing trips typically reach 5–10 km from the colony, now and then 15 km.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "cut for length; Food shows the height of the dive and the length of the prey"
+  },
+  {
+   "say": "Nests in a colony may lie only 50 cm apart, though 150–350 cm is more usual.",
+   "on": [
+    "wp:Territory/p2/s2"
+   ],
+   "why": "cut for length; the size of a colony is told"
+  },
+  {
+   "say": "About nine in ten experienced birds take their old territory again, and one pair came back for 17 breeding seasons in a row.",
+   "on": [
+    "wp:Territory/p2/s3",
+    "wp:Territory/p2/s4"
+   ],
+   "why": "Behaviour and voice has four tiles"
+  },
+  {
+   "say": "In courtship a male may hold a fish back from the female until she has displayed enough to him.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "Behaviour and voice has four tiles; the three fun facts were judged the more surprising"
+  },
+  {
+   "say": "A shallow hollow is made by the male, and the female then scratches there too; a pair may try several spots before settling.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "Nesting has four tiles; the nest itself is told in one line"
+  },
+  {
+   "say": "A typical scrape: 4 cm deep, 10 cm across.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Terns find and dig out their eggs when these are buried, and find a nest again that was moved 5 m.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentences say it of terns and do not name this species; a fun fact must be said of the bird itself"
+  },
+  {
+   "say": "Unless a disaster strikes the colony, nine eggs in ten hatch.",
+   "on": [
+    "wp:Breeding/p3/s9"
+   ],
+   "why": "Nesting has four tiles"
+  },
+  {
+   "say": "Sitting on the eggs stretches to 25 days where a colony is often disturbed, and night predators may stretch it to as many as 34; chicks usually fledge at 25–26 days.",
+   "on": [
+    "wp:Breeding/p3/s7",
+    "wp:Breeding/p3/s11"
+   ],
+   "why": "the two figures show the usual spans; the longer times would need a line of their own"
+  },
+  {
+   "say": "Most first try to breed when four years old, some when three.",
+   "on": [
+    "wp:Breeding/p5/s4"
+   ],
+   "why": "cut for length; the life span stands on a ruler"
+  },
+  {
+   "say": "Outside the breeding season an adult’s forehead and underside turn white, and its legs dark red or black.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the page stood at 60 statements; the look keeps to the breeding adult"
+  },
+  {
+   "say": "The sexes do not differ significantly. A 1903 book has the female averaging a little less than the male.",
+   "on": [
+    "wp:Description/p1/s6",
+    "size5"
+   ],
+   "why": "the page stood at 60 statements; told in the doubts"
+  },
+  {
+   "say": "A 1903 book gives the extremes of its measures too: length 13.00–16.00, extent 29.00–32.00.",
+   "on": [
+    "size5"
+   ],
+   "why": "a passage of bare numbers that is no number of the data; the book’s two averages stand on the ruler"
+  },
+  {
+   "say": "A 1903 book measures the eggs at 1.55–1.65 by 1.20–1.25, and speaks of a variable olivaceous shade in their colour.",
+   "on": [
+    "nest3"
+   ],
+   "why": "bare numbers with no unit beside them; the book’s colours stand in the small line under the eggs"
+  },
+  {
+   "say": "A 1903 book adds that it often breeds in colonies together with some of those related species, and that at Penikese Island the eggs were laid on pasture.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page stands at 60 statements; the island is no area of the map’s set and is listed behind “About this map”"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 0.88 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span for the nominate subspecies, which stands on the ruler; the card prints 88 as well"
+  },
+  {
+   "say": "Outside the breeding season it needs only a place to fish and a place to land; boats, buoys and piers often serve as perches and as roosts for the night.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s9",
+    "wp:Distribution_and_habitat/p5/s10"
+   ],
+   "why": "the page stood at 60 statements; Habitat keeps the breeding places"
+  },
+  {
+   "say": "It stays away from places with too much rain or wind and from icy waters, and so breeds less far north than the Arctic tern.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The whole population is given as 1.6 to 3.3 million grown birds, and the breeding numbers as an estimated 250,000 to 500,000 pairs, most of them in Asia.",
+   "on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ],
+   "why": "the two figures of the article are hard to square, and Conservation has four tiles; told in the doubts"
+  },
+  {
+   "say": "Under 10,000 pairs breed in the region of the Great Lakes, and that population is falling.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "the ruler keeps to Europe and North America as wholes"
+  },
+  {
+   "say": "Its threats are habitat lost to building, to pollution or to plant growth, and breeding birds disturbed by people, vehicles, boats or dogs.",
+   "on": [
+    "wp:Status/p3/s1"
+   ],
+   "why": "Conservation has four tiles; the fall in North America is told"
+  },
+  {
+   "say": "Floating rafts for nests, man-made islands and keeping people away may help it breed.",
+   "on": [
+    "wp:Status/p3/s5"
+   ],
+   "why": "Conservation has four tiles; the rafts are named under Habitat"
+  },
+  {
+   "say": "In 1961 it became the first species of wild bird in which bird flu was identified, in an outbreak among birds of South Africa.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s7"
+   ],
+   "why": "a record of a disease, not a thing the bird does; the three fun facts are things it does"
+  },
+  {
+   "say": "Rats take its eggs and American mink its chicks; gulls, owls and night herons kill chicks too.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s4",
+    "wp:Predators_and_parasites/p1/s5"
+   ],
+   "why": "the page has no part for enemies, and Behaviour and voice is full"
+  },
+  {
+   "say": "Drinking is normally done on the wing, and seawater is usually chosen over fresh.",
+   "on": [
+    "wp:Food_and_feeding/p5/s1"
+   ],
+   "why": "the sentence says it of terns and does not name this species"
+  },
+  {
+   "say": "Fishing in a flock, terns typically succeed about a third more often than alone.",
+   "on": [
+    "wp:Food_and_feeding/p1/s7"
+   ],
+   "why": "the sentence says it of terns and does not name this species"
+  },
+  {
+   "say": "Sterna goes back to “stearn”, an Old English word found in a poem of about the year 1000, which Linnaeus took up for the genus.",
+   "on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "the page stood at 60 statements; Its names keeps the English names"
+  },
+  {
+   "say": "In 1913 Einar Lönnberg, a zoologist of Sweden, settled that the name Sterna hirundo belongs to this tern and not to the Arctic tern.",
+   "on": [
+    "wp:Taxonomy/p3/s8",
+    "wp:Taxonomy/p3/s9"
+   ],
+   "why": "a matter of the rules of naming; not for a child of ten"
+  },
+  {
+   "say": "Small colonies in the Bahamas, in Cuba and on two island groups off Venezuela migrate only in part.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "small colonies apart from the main range; Range has three lines"
+  },
+  {
+   "say": "Small numbers breed on North Africa’s coast, on the Azores, Madeira and the Canary Islands, on islands near Sri Lanka and in Ladakh; in West Africa, Guinea-Bissau and Nigeria have small colonies that come and go.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s5",
+    "wp:Distribution_and_habitat/p3/s8"
+   ],
+   "why": "a long list of outposts for a child of ten; none of them is marked on the map by itself"
+  },
+  {
+   "say": "Terns of western Asia winter in the north of the Indian Ocean.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s6"
+   ],
+   "why": "the page stood at 60 statements; Range keeps three journeys"
+  },
+  {
+   "say": "Its migration route past West Africa is shaped by where the great shoals of sardines lie off Ghana.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "the fun fact from the same sentence keeps to the dolphins"
+  },
+  {
+   "say": "The game card says that it sometimes tracks dolphins and waits for them to drive fish to the surface.",
+   "on": [
+    "card:fact_line"
+   ],
+   "why": "a page shows only the nest from the card; the article says the same and is cited among the fun facts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 31–35 cm for the nominate subspecies; the 1903 book’s average is 14.50 inches, which is 36.8 cm and lies above that span. Both stand on one ruler, and the line under it says so. The book’s extremes (13.00–16.00, in a passage that is no number of the data) would be 33 to 40.6 cm and overlap the article’s span; they are among the candidates.",
+  "The wingspan: the article gives 77–98 cm for the nominate subspecies; the book’s average extent of 31.00 inches is 78.7 cm and lies inside it. Wikidata’s 0.88 metre (its source is a paper on the flight speed of three terns) and the card’s 88 lie inside it too and are not shown.",
+  "The nominate subspecies: the article’s sentence gives length, tail fork and wingspan for that subspecies alone, and the rows’ names say so. No source in hand explains the term, so the page does not explain it. The weight’s sentence says only “it weighs”; read by itself it carries no subspecies, and the figure stands under a plain name, though in the article it follows the sentence on the nominate subspecies.",
+  "The clutch: the opening of the article says up to three eggs, its part on breeding says three is normal and that a larger clutch is probably the work of two females; the 1903 book has “Eggs 2–3, rarely 4”. The figure is the opening’s, with the book’s words under it.",
+  "Days on the eggs: the opening says around 21–22 days, the part on breeding 21–22 with longer times for disturbed colonies. The figure rests on the second; the longer times are among the candidates.",
+  "The eggs: the article’s ground colours are cream, buff and pale brown, its marks black, brown or grey; the 1903 book has buff or pale brown with a variable olivaceous shade, fully spotted with dark brown or blackish. Both are told, the book’s in the small line.",
+  "The nest: in the article a scrape, bare or with a lining or a rim of whatever lies about; in the 1903 book the eggs lie on bare sand or shingle; the card prints “ground”. All three are shown, each as its source’s.",
+  "The sexes: the article finds no significant difference, the 1903 book has the female averaging a little less. Neither is shown (cut at 60 statements); both are among the candidates.",
+  "The world’s numbers: the article gives 1.6 to 3.3 million grown birds and, two sentences on, an estimate of 250,000 to 500,000 breeding pairs (it writes the figure in words). The two are hard to square and the page shows neither; it draws the pairs of Europe and North America, which the article gives plainly. The article’s figure for the size of the breeding range carries a unit of length where an area is meant and is not used.",
+  "The life span: three figures of one sentence on one ruler. The label of the first keeps the sentence’s “more typical”.",
+  "The map, the book: Coues names Europe, Asia, Africa and South America in a row after “many parts of the world”, and North America with “throughout”. By the rule of names a continent is filled where the book names it, so five continents are filled as “Lives”, each whole: with Greenland and Central America inside North America, and the inland of Africa and of South America, where the lines put the bird on coasts. The article names every one of these continents for the bird, so the ruling on a far land that only an old book names was not used. The rows of the rulings on a region of North America named as a whole (“Eastern N. Am.” and the like, drawn as Canada and the United States) were weighed and not used: the book names the continent itself, which the map’s set has as an area. This is a case for the owner’s eye.",
+  "The map, the book’s edges: “most numerous east of the Great Plains”, “from Arctic regions to Gulf of Mexico” and “wintering from the Southern States southward” are read as edges of ranges and not drawn. The map’s set has a group of states called South (United States of America), which could be taken for the Southern States; the words give the north edge of the winter range (“from … southward”), and a limit is not filled. The ruling on a land that a book gives the bird as a visitor of a season was weighed and not used here, since the book does not name the Southern States as a land by itself. Penikese Island, where the book has eggs laid on pasture, is no area of the set.",
+  "The map, from the article: nothing is filled for a sentence. Australia was tried as “Lives” for the sentence that ends the journey of the Asian birds at its south: first with the clause “end” (only sea and the islands of the filled Asia lie between), then with the clause “part”, which the ruling of 7 Dec 2026 on a part that the map’s set does not have names for such words. The second reader doubted both: the sentence gives the limit of a passage, not plainly a land where the bird lives. The fill was taken out, and the line under the map says that Australia is left plain. Another sentence has stray birds of the nominate subspecies reach Australia; that one would not carry a fill either.",
+  "The map, not added: the article names many lands inside the five filled continents with a kind of their own (much of Canada and parts of the United States for breeding, Argentina and northern Chile as the ends of the winter range, Japan and Thailand for passage, small colonies in the Bahamas, Cuba, Nigeria and Guinea-Bissau, outposts in Iran, islands off Sri Lanka, Ladakh, Armenia for altitude). None is marked by itself: a single land marked “Breeds” inside continents marked “Lives” would look as if the bird bred only there, and Europe and Asia, where it also breeds, are continents the book fills and a sentence may not paint over. The line under the map says what the lines add.",
+  "The map, left plain: Australia (see above), New Zealand (a few records, and the one ringed bird of the fun fact), the Azores (small numbers on a far island group, which lies outside the set’s Europe and Africa), the Maldives (stray birds) and Polynesia (unclear). Madeira and the Canary Islands lie inside the set’s Africa and are filled with it; Zambia, Malawi and the Comoros, which the article names for stray birds, lie inside it too. The card counts Oceania among the bird’s continents; the map shows none of it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; two sentences of the article say the same and name no year.",
+  "The food pictures: a shrimp under “shrimp” is a new pair, still to be read by a reader of pictures; the scarab beetle under “beetles” was read as a stand-in. The build has no picture of a fish, the food the article names first, so fish stand in the first line of Food and in two figures.",
+  "Plainer words: “the terns of the Americas” for the article’s New World birds, “hat makers” for its millinery trade, “animals without a backbone” for invertebrate prey, “active by day” for diurnal.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); six statements “endemic to” that name places in West Bengal, each with a page of a bird-recording site as its only reference (a site this project links and never copies; and a bird of five continents is endemic to none of them).",
+  "The lead: the nickname and the swallow-like look are taken as what the bird is known for; the plunge-dive, which it shares with its relatives, stands under Food.",
+  "The ruler of pairs: a ruler that holds 140,000 takes an end the style sheet has no class for (the generator refused it), so the pairs of Europe and North America stand as two figures; a request for a ruler end is written.",
+  "Length: 60 statements and about 1,440 words on the face, above the guide’s aim; the Range takes over 330 of them, with the legend and the two lines under the map. The cuts made to stay at 60 statements are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

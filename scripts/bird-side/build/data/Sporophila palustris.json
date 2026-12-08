@@ -1,0 +1,420 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sporophila palustris",
+ "common": "Marsh Seedeater",
+ "card": {
+  "id": 649,
+  "common": "Marsh Seedeater",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 16,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This endangered species migrates from the Amazon Basin to breed in Argentina and Uruguay.",
+  "power": "For each bird on your player mat with a [bowl] nest, draw 1 new bonus card. Keep 1 and discard the rest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     1
+    ],
+    [
+     83,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "51. SPERMOPHILA PALUSTRIS, Barrows. (MARSH FINCH.)",
+     "text": "51. SPERMOPHILA PALUSTRIS, Barrows. (MARSH FINCH.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Spermophila palustris, Barrows, “Marsh Finch”: the card's bird under the genus name it was described with in 1883",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     5
+    ],
+    [
+     83,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "Description. — Above, from bill to rump, clear bluish ash; below, from bill to middle of breast, including lower eyelid, ear-coverts, and sides of neck, pure white; rest of underparts, rump, and upper tail-coverts bright chestnut-red; wings and tail blackish brown, edged with whitish; inner secondaries black, their tips and outer edges broadly white; a white patch across the base of all the primaries except the first two; bill and feet black, iris dark: total length 4-50 inches, wing 2-18, tail 1'70.",
+     "text": "Description.—Above, from bill to rump, clear bluish ash; below, from bill to middle of breast, including lower eyelid, ear-coverts, and sides of neck, pure white; rest of underparts, rump, and upper tail-coverts bright chestnut-red; wings and tail blackish brown, edged with whitish; inner secondaries black, their tips and outer edges broadly white; a white patch across the base of all the primaries except the first two; bill and feet black, iris dark: total length 4·50 inches, wing 2·18, tail 1·70.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "4-50",
+       "scan": "4·50"
+      },
+      {
+       "text_layer": "2-18",
+       "scan": "2·18"
+      },
+      {
+       "text_layer": "1'70",
+       "scan": "1·70"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     10
+    ],
+    [
+     83,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "total length 4-50 inches",
+     "text": "total length 4·50 inches",
+     "differences": [
+      {
+       "text_layer": "4-50",
+       "scan": "4·50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "4·50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     15
+    ],
+    [
+     83,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "It inhabits the marshes, where the males are frequently seen pursuing each other in the pairing-season, occasionally pausing on the top of some tall grass to pour out their delightful song.",
+     "text": "It inhabits the marshes, where the males are frequently seen pursuing each other in the pairing-season, occasionally pausing on the top of some tall grass to pour out their delightful song.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     21
+    ],
+    [
+     83,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "It is just possible that Mr. Barrows's Finch may be Azara's unidentified Chipiu par do y canela (Apuntamientos, vol. i. no. 143), which has the same habits, living in the dense reed-beds of the Paraguayan marshes, and is also a delightful singer, — superior to the Goldfinch or Canary, Azara says.",
+     "text": "It is just possible that Mr. Barrows’s Finch may be Azara’s unidentified Chipiu pardo y canela (Apuntamientos, vol. i. no. 143), which has the same habits, living in the dense reed-beds of the Paraguayan marshes, and is also a delightful singer,—superior to the Goldfinch or Canary, Azara says.",
+     "differences": [
+      {
+       "text_layer": "par do",
+       "scan": "pardo"
+      },
+      {
+       "text_layer": "singer, — superior",
+       "scan": "singer,—superior"
+      },
+      {
+       "text_layer": "Barrows's",
+       "scan": "Barrows’s"
+      },
+      {
+       "text_layer": "Azara's",
+       "scan": "Azara’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "disc1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     14
+    ],
+    [
+     83,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "This small and beautiful Finch was discovered by Mr. Barrows in February 1880, on the Lower Uruguay.",
+     "text": "This small and beautiful Finch was discovered by Mr. Barrows in February 1880, on the Lower Uruguay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "song1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     18
+    ],
+    [
+     83,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "In character this resembles that of the Black-headed Goldfinch; but has, Mr. Barrows says, a variety and sweetness far beyond the powers of that bird.",
+     "text": "In character this resembles that of the Black-headed Goldfinch; but has, Mr. Barrows says, a variety and sweetness far beyond the powers of that bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 83,
+   "page": "45",
+   "lines": [
+    [
+     83,
+     11
+    ],
+    [
+     83,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "45",
+     "text_layer": "Female above uniform greenish olive, obscurely streaked with dusky; below light yellowish buff; wings and tail nearly as in male, but duller.",
+     "text": "Female above uniform greenish olive, obscurely streaked with dusky; below light yellowish buff; wings and tail nearly as in male, but duller.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "voice1",
+     "voice2",
+     "disc1",
+     "song1",
+     "female1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "number1",
+  "voice1",
+  "voice2",
+  "disc1",
+  "song1",
+  "female1"
+ ]
+}

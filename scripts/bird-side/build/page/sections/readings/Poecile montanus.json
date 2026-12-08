@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poecile montanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird digs the hole for its nest by itself. Even hard bark does not stop it.",
+   "key_sha256": "18181d23c44e8ede1109f5c2d1a45a481614e05ae0e8063a855d0085e6632ea6",
+   "note": "Grounds: \"excavates its own […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11.5 cm",
+   "key_sha256": "0635a6c1a41f2564739d0ab24bfaa505c23a96a3ea92f6be40710ffd8daed4de",
+   "note": "Grounds: \"is 11.5 cm […]\". The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 11 g",
+   "key_sha256": "de7cf22e9d29532372d72cbbf95108e370489682efed9a478a1d93812b25cd5c",
+   "note": "Grounds: \"weighs around 11 g\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually digs in a stump that is rotten, or in a tree whose wood has decayed to some degree.",
+   "key_sha256": "fc4e171a313b8e4f0f5ee5581d61dc43d1656c0f84f16a91fcc6e89c19e6d903",
+   "note": "Grounds: \"usually in a […]\". The line keeps \"usually\", and \"to some degree\" renders \"more or less\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, tip to tip: 17–20.5 cm",
+   "key_sha256": "402ed6d052f7991c750240d664e7b8a0c15c0d909c3e1bc2829fa103579cf14e",
+   "note": "Grounds: \"has a wingspan […]\". Wings tip to tip means the wingspan, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are off-white and grey-brown, with a cap and a bib of black.",
+   "key_sha256": "cd180839faf8954ada31170b042db01c0cbff57e38c2250fe210adaf47ae4857",
+   "note": "Grounds: \"The plumage is […].\" The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face is white at the sides and its back grey-brown. Underneath, the bird is buff.",
+   "key_sha256": "e9733e5c6668d50d6f40d86c9123283a5f9d642ea821d5a3e44ba6f829858de0",
+   "note": "Grounds: \"The sides of […].\" The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head is large and its bill thin. The long cap is a dull black.",
+   "key_sha256": "baf8f0854650df4da9f6c4d63569f984997c442a231e3824b6088d5dc4832d31",
+   "note": "Grounds: \"a large head […]\". The line leaves some things out but adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females look much alike.",
+   "key_sha256": "a6ef0fb02c25e6f8d70179e17c2e726a3d1a7e1f6860d6289c45104cf6a47170",
+   "note": "Grounds: \"The sexes are […].\" \"Much alike\" says no more than \"similar\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "marsh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How to tell it from a marsh tit: its cap is sooty brown, while the marsh tit’s is a glossy blue-black.",
+   "key_sha256": "736f5269c6286046cbb79b66989c341c3d83aa5c18ac4082ec075c52a7726ccd",
+   "note": "Grounds: \"distinguished from the […] line matches.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "marsh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Otherwise the two are coloured much the same, but its underside is more buff and its flanks clearly more rufous. Pale buff feather edges make a light patch on its folded wing.",
+   "key_sha256": "80cf5a662e16aff9e5b7524576b8017997762b31503964a46ccd3b4a2e2656f1",
+   "note": "The line keeps the grounds' words: \"general colour is […].\"",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats much the same things as other tits do.",
+   "key_sha256": "a81ac347c595eab41f3a1fa0c989a82962687b7d62259f511da623c47eb1c546",
+   "note": "Grounds: \"Birds feed on […].\" The line only leaves out the list of foods.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 6–9 eggs",
+   "key_sha256": "d37eb044877a9aaa75ce3985cbed913fc6ad7d35c171beae107456e44f26d9d4",
+   "note": "\"The clutch is […]\": \"usually\" keeps the hedge \"typically\", and the span 6–9 matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–15 days",
+   "key_sha256": "5c9c5ad02e86031b61d34af386c277aed47beb869b95cf58bc36ba693c32c5b8",
+   "note": "\"The eggs are incubated ... and hatch after […]\": the figure, the unit and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most cases the nest is a cup of stuff matted like felt: hair, fur and chips of wood, for example. Feathers are used now and then.",
+   "key_sha256": "fefade694c4f91ee906762ccfa88e8007ab71fbcd05ede8ce0a18f198e4f95a5",
+   "note": "\"Most nests are […].\" The hedges \"most\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white with spots and speckles of red-brown, often thickest at the broader end.",
+   "key_sha256": "08e1d9afced8b81ae4168f963f059ffa9681a9904a7cd9202eb3a519f45faf61",
+   "note": "\"white background ... red-brown speckles […]\": the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg is laid each day. An egg measures about 15.8 mm by 12.3 mm and weighs 1.2 g.",
+   "key_sha256": "86948d211506877b882d21703279eea6fb069d5b0f4557f8cf65796deb0fec77",
+   "note": "\"The eggs are […]\" and \"They measure around […] ... and weigh 1.2 g\": the hedge \"around\" stays on the size, and the weight is not hedged in the source either.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. Both parents feed the chicks and care for them, but she alone broods them.",
+   "key_sha256": "274881b2429a1d53e3d0a42cd334a4bafc41eeaf4229420e4d72c6c526f560cb",
+   "note": "\"incubated by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "young2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After 17–20 days the young fledge. There is just one brood a season.",
+   "key_sha256": "243932bd3afa6ceba60f48719cb3a1c0a942605de5357f7f818d432921c8b04a",
+   "note": "\"The nestlings fledge […]\" and \"Only a single […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "call2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its notes clearly vary a good deal. Now and then it gives a two-part note, ipsee, ipsee, four or five times over.",
+   "key_sha256": "f39a2e2cc3f73e844ffa4c80fe566cdb169d9c1f7bfe0464566ca28a209f05bb",
+   "note": "\"the notes of […]\" and \"Occasionally a double […].\"",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typical life, once past year one: 3 years",
+   "key_sha256": "f1b68837f6a33a1b53d62700c5a0149855822e916ffbb1c13de981f9b63c45e1",
+   "note": "The ground says \"For birds that […]\", which matches the label and the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest on record: 11 years",
+   "key_sha256": "8d6d8c28c7d5bfb1a7cb82d017ef6bef8c5079a4e83a500facbe84e45e61aace",
+   "note": "The ground says \"The maximum recorded […]\", which gives the same figure as a recorded maximum.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "surv1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study in northern Finland used ringed birds that were found again. It put a young bird’s chance of living through its first year at 0.58, a little more than half; for adults the yearly rate was 0.64.",
+   "key_sha256": "6dd6250ec0a32c0b4f639bc4477a13d72ed228acdb57a230d822f66b09805d4f",
+   "note": "The ground has \"ring-recovery data\" in \"northern Finland\", \"survival rate for […]\". \"A little more than half\" is a fair plain reading of 0.58.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, islands and all. The sentence says less: it names temperate and subarctic Europe.",
+   "key_sha256": "d079435fa30c02cd1ec866d0c2f5718d7db73098aa9083d766c5116834def98a",
+   "note": "The legend and the map show \"All year: Europe\", filled over the whole Europe frame, while the sentence names only \"temperate and subarctic Europe\". The line rightly says the sentence says less; the grounds do not single out islands, but filling the whole area takes them in.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common and widespread. It breeds in the temperate and subarctic parts of Europe and right across the Palearctic, and stays there all year.",
+   "key_sha256": "3b4b4142e5d4579f67412c06e48abc0c09d642acff740a8eb1717b138c73c052",
+   "note": "The ground says \"widespread and common […]\" carries both breeding there and staying all year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of them do not migrate.",
+   "key_sha256": "339ee0906f421a332b51f31fad2d2f0bf893f42dcbafafc2159c5d9fb7f5d76c",
+   "note": "The ground says \"most birds do […]\", and the line keeps the hedge \"most\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Compared with its close relative the marsh tit, it is more a specialist of conifers. That explains why it breeds much farther north.",
+   "key_sha256": "414bd36bd9f018d025c365e413fc379325dfca1d1ad57e598a9614e440a3ded4",
+   "note": "The ground says \"more of a […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large.",
+   "key_sha256": "e01f7e66a65a4a159c7de2ec16b4737b2ec4ef33a95b00fec55523574fe49e68",
+   "note": "The ground says \"The willow tit […]\", word for word what the line says.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "uk83",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far the United Kingdom’s count fell, 1995 to 2017: 83%",
+   "key_sha256": "daa59ad9a337b700cf6e3c8fa76bbb32b1b18bdef4c5c0c713424147940ccbae",
+   "note": "The ground says \"the number in […]\"; the figure, the span and the place all match.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The world’s grown birds are estimated at 175 to 253 million.",
+   "key_sha256": "3923e81328b7d2ae4098479c3c04513f3ed0c5d62af5a5412b0c8485cabee30e",
+   "note": "The ground has \"an estimated population […]\". The line keeps \"estimated\", and \"grown birds\" is a plain word for mature individuals.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That great number seems to be falling slowly, but not fast enough to come near the level called vulnerable.",
+   "key_sha256": "c40992fa0f9b80447b078108fa4ad4d8a94f41f2382010e9810c7af941aef9d4",
+   "note": "\"appears to be […]\" carries the line, and the hedge is kept as \"seems\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United Kingdom the range shrank as well. Three things are believed to lie behind the fast fall there: lost habitat, other tits (blue tits above all) competing for nest holes, and great spotted woodpeckers robbing nests.",
+   "key_sha256": "c5fa35a2b4de9f8605989536e7c3f61e4ff272b2c389fc7b4a4001d316b7ca44",
+   "note": "\"There was also […]\" and \"The rapid decline […]\" match, and the hedge \"believed\" is kept.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over those years, great spotted woodpeckers became four times as many.",
+   "key_sha256": "abb9a958c0874059abaa2152cd61235fab4e305cb14c9f24807ba2290883990e",
+   "note": "\"Over the same […]\" refers to 1995–2017, which the line keeps as \"those years\".",
+   "rests_on": [
+    "wp:Status/p1/s7",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Toward the west of its range, its races look more and more like the marsh tit. In Great Britain the likeness went so far that nobody knew it as a breeding bird there until the 19th century was ending, although it was widespread.",
+   "key_sha256": "f0a5831bc6ab4766c9ebcaf4738abfa842f3987fb1555aee4936dc88853d8697",
+   "note": "\"as one goes […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastern birds are much paler than marsh tits.",
+   "key_sha256": "153a3ed79f3a81cb206c4e2ea8f8487126472ba611e3e3c0f1c382104be4fe7b",
+   "note": "\"In the east […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flea called the moorhen flea lives on this bird as a parasite.",
+   "key_sha256": "7f7cc17b503d2566d93f87d3d6e0cf2a1acf36ba9b216d9d7f1418804acfb5c0",
+   "note": "\"This species is […]\" matches; the line only leaves out the Latin name.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thomas Conrad von Baldenstein, a naturalist from Switzerland, described the bird in 1827. He gave it a name of three parts: Parus cinereus montanus.",
+   "key_sha256": "64cce08e06532169b484caa88b4c62c4fcc8c1b44f2be539c31e15a2dc17ebd6",
+   "note": "\"described in 1827 […]\" matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was described from the mountain forests of the Canton of Grisons, in Switzerland.",
+   "key_sha256": "1930b4bdd75b49402e2c4ee991760ee894eeeb870325413f8c274bf1ee5cd84b",
+   "note": "\"The type locality […]\" carries \"described from\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its species name, montanus, means “of the mountains” in Latin.",
+   "key_sha256": "ea0448d0dbe4342414b9a2b8873f157879fc8f98cf3c8d97c8d91cc933389c60",
+   "note": "\"the specific montanus […]'\" matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Poecile, the name of its genus, was what the Ancient Greeks called a small bird. Which bird, nobody can tell now.",
+   "key_sha256": "0e4fb6ae14078c45dafc17f1229f6a9aaae99cb81373397efcd175ebaaf9c3ac",
+   "note": "\"Poecile, is the […]\" carries both sentences of the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today its genus is Poecile, which Johann Jakob Kaup, a naturalist from Germany, set up in 1829.",
+   "key_sha256": "337b748e2e5189811125a94c98ef23610b120828240d0569f856e34d0632dd02",
+   "note": "The line matches \"now placed in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An analysis of genes has shown that the Caspian tit is its sister species.",
+   "key_sha256": "fb4ea864d39f151eb2f4881ad3f50b1d614dc787b8149b378abb172363ea79e3",
+   "note": "The grounds give a \"molecular taxonomic analysis […]\", and that analysis \"has shown […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fourteen subspecies are recognised. The Sichuan tit used to count as a subspecies of this bird as well; a study of 2002 that compared DNA made it a species of its own.",
+   "key_sha256": "56a83773d72a570a2fd8d7dcb0437c09e990beafa9617689c9e85811a364ee53",
+   "note": "The line matches \"14 recognised subspecies\", \"formerly treated as […]\" and \"promoted to species […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A larger study, published in 2017, confirmed that.",
+   "key_sha256": "4d25c7d4404f56565ecc4f3bd0507a111f08c4117302676ac1a02a7b687ad774",
+   "note": "The grounds say \"later confirmed by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p4/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "682e1769b0cf85b77aaeea8bdac3d9bf3b6cd519bfb541da0333778234c44e31",
+   "note": "The picture under \"insects\" is a scarab beetle, judged a \"stand-in\" for the word, so saying the beetle stands for insects is fair.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two birds reached that greatest age: one in Finland, one near Nottingham in England.",
+   "key_sha256": "a62c6b037f9e883e86eea3e91e8e2c57f9cc23ca36d0d6a7749a0cedc77dea41",
+   "note": "The grounds say the maximum of 11 years \"has been recorded […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled only for a sentence of Wikipedia’s. That sentence names the temperate and subarctic parts of Europe, and Europe is filled whole. It has the bird across the Palearctic as well; the map’s set has no area of that name, so only Europe is drawn.",
+   "key_sha256": "e8114d214a15da7997da023842721c1d9285cbb380cb876d0d1bf60e6830d512",
+   "note": "The sentence does name \"temperate and subarctic […]\", and the map shows Europe whole under All year. The grounds do not show the map's set of area names, so the claim that it has no area called Palearctic cannot be checked.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” is filled and listed under “All year”, for these words of Wikipedia’s: “temperate and subarctic Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f4e6cc1f56b0754c992df5eebe4ad9056d3956463f429bfd1e2360b8e75e7921",
+   "note": "The sentence says \"resident breeder throughout […]\", which is only part of Europe. Filling Europe whole under All year can be read to include parts the sentence does not name, and the part-fills-whole allowance is given for books, not Wikipedia sentences.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c3647c33d118c5cf74afd6ce432b32d7bcac8ba532a8c76cd0c95867a824baf4",
+   "note": "The sentence states \"classed as of […]\", the same status, with no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4f014afd8f1d74fb7d3bee7597010eea8fd89da6a68b1881f453af38f396334d",
+   "note": "The sentence speaks of a slowly decreasing population \"not sufficiently rapid […]\". It states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tit that digs its own hole",
+   "key_sha256": "5b7817a32a69c9df0378e9f7777194c9c704c010eec3d3474909d701acaa7775",
+   "note": "The grounds say 'The willow tit […]', which supports the title. The bird is a tit and 'digs its own hole' adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "8b990909cffaab036fcc629f594a1cf411f9352dafe1bf50eccc7a0a556b8579",
+   "note": "The figure under it is '11.5 cm […]', so 'Its length' names the figure correctly and not the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8ac58ba15df2eda2fd626d7a5800c8e26df0be5c51b58c950f13212bbed5eb85",
+   "note": "Everything under the title is size or plumage: the wingspan of '17 […]' and the colours of cap, bib, face, back and underparts. 'Size and look' claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its commonest call, in Wikipedia’s words",
+   "key_sha256": "9a74665c87f94139d0dec22de9192c07d58b7903e9ef6eec7b6360c0a1f45e95",
+   "note": "The words under it are Wikipedia's own: 'The commonest call […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and life span",
+   "key_sha256": "f23dc920baa7b9f82fc168c1914d1eb60c75fb0a758b39b39875988bcaacd75d",
+   "note": "The part holds the calls ('zee, zee, zee', 'ipsee, ipsee') and life-span figures ('typical lifespan is […]', survival rates 0.58 and 0.64). 'Voice and life span' covers exactly these.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f5c97b6b0dc3813c7b02aeffe8a1e43ac3677209fc12099f72b037a84f839288",
+   "note": "The part gives the range ('resident breeder throughout […]', 'extremely large range'), so 'Where it lives' claims nothing more. The map's whole-Europe fill goes beyond 'temperate and subarctic Europe', but the page's own note says so and the title itself does not carry that claim.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, islands and all. The sentence says less: it names temperate and subarctic Europe.",
+   "key_sha256": "ed4f61b49dc73ccbb990c14c8747cbabece328c9787cdaac3e1f85337bb9d81e",
+   "note": "The sentence names only \"temperate and subarctic […] the map shows \"Lives: Europe\" across the whole of Europe. The line states this gap correctly.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s. That sentence names the temperate and subarctic parts of Europe, and Europe is filled whole. It has the bird across the Palearctic as well; that is not drawn as such, and the map shows Europe alone.",
+   "key_sha256": "2574dc46a96e2e6dba795fa4ac8e53b94ca6e407faae953817d344dc20fee565",
+   "note": "The note matches its grounds. The sentence names \"temperate and subarctic […]\", and the map shows only \"Lives: Europe\"; the note says Europe is filled whole and the Palearctic is not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “temperate and subarctic Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "87661f165265762f080624129e15a1c2370e3b5c9571e45494bf29c5dcfd9a19",
+   "note": "\"resident breeder throughout […]\" carries \"Lives\" only for those parts, and the wording sets other parts apart. The rule that a part fills the whole land is granted for books, so filling all of Europe from these words of Wikipedia's may say more than the sentence does.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8e87c53b50c031edd14175b90a50955834ee7e09d52f6f7e0f0ca305f8f02e9f",
+   "note": "The title stands over the range sentence (\"resident breeder throughout […]\"), the map, residency and range size. \"Where it lives\" claims no more than these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Europe is filled whole, islands and all. The sentence says less: it names temperate and subarctic Europe.",
+   "key_sha256": "914e9b8d09cc40139373b835303ebccf9af24b6e6126da34b9136f0164fe7050",
+   "note": "The map fills Europe whole (\"Lives: Europe\"), while the sentence says \"throughout temperate and […]\", so the line rightly says the sentence names less.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s. That sentence names the temperate and subarctic parts of Europe, and Europe is filled whole. It has the bird across the Palearctic as well; that is not drawn as such, and the map shows Europe alone.",
+   "key_sha256": "64f28400ab9ba2dbefe013890bfd60c74e8fa5a510967add5aaec099aab80edf",
+   "note": "The sentence names \"temperate and subarctic […]\", and the map shows only \"Lives: Europe\". The note states both facts and says the Palearctic is not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Europe” is filled and listed under “Lives”, for these words of Wikipedia’s: “Europe”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f19e063601d898eb6c848885bb26d5ede67794fe567313ef41e087f0e668d290",
+   "note": "\"resident breeder throughout […]\" says the bird lives in Europe, though only in part of it. The line itself says it fills by the part-fills-whole clause, so a part filling the whole is disclosed and not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e67a67ced0fa958304b136ab02efebe0310db61b8e0d7781f2949ce4cde7bace",
+   "note": "The title stands over the map, the range sentence (\"resident breeder throughout […]\"), residency and range size. All of these concern where the bird lives, and the title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s4",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "life",
+   "kind": "fig",
+   "round": "604",
+   "verdict": "true",
+   "line": "Life span, once past year one: usually 3 years",
+   "key_sha256": "631d8ee3e17155a39fd3defd4109b86e16f4424b47dd7a52e4b9ce9e2c9950bf",
+   "note": "\"For birds that […]\": 'usually 3 years' keeps the figure, the unit and the condition, and 'usually' plainly renders 'typical'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Two birds reached that greatest age: one in Finland, one near Nottingham in England.",
+   "key_sha256": "8bb1c0b13afbf40fd30b393119decdb9df0ec047c97a9e20e9a8437d5c7bfff4",
+   "note": "\"The maximum recorded […]\": two birds, the places are as given, and the note adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Poecile montanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Voice and life span",
+   "key_sha256": "08ca92c63dd78afa6d69145da11ca5deb10b1658b2f78f2d81365a7c00ecfef4",
+   "note": "What stands under the title is the calls (\"nasal zee, zee, zee\", \"ipsee, ipsee\") and the lifespan and survival figures (typical three years, maximum 11 years, survival 0.58 and 0.64). 'Voice and life span' covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  }
+ ]
+}

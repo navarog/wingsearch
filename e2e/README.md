@@ -2019,7 +2019,9 @@ On every bird's page,
 at both sizes,
 every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
-the parts must come in their order with the row of their names above them and the sources at the end,
+the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight or seven),
+in their order,
+with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
 every button that opens a box must be what lies at its own middle and must open its own box and no other,
 whole inside the window and with words in it,
@@ -2042,9 +2044,10 @@ and are pinned by name** (`KNOWN_TO_SCROLL`):
 the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's,
 and on the pages of birds that came later.
 It holds the address that Wikidata names as its source, a word with no place to break, which is 3 or 2px wider than the box at 390px.
-The Eurasian Wryneck's box also holds the address of an archived copy of that source,
-which is 316px wider than the box at 390px and 124px wider in a window 1280px wide:
-it is the one box that is pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that source,
+which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
+they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
@@ -2134,16 +2137,16 @@ the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-Of the 193 maps of 8 December 2026 five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
-and of the tests the one that comes nearest has 1.34 times what its floor asks.
+Of the 392 maps of 8 December 2026 twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests the one that comes nearest has 1.28 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders those birds could stand in, about one in seventeen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
-More maps a test make that rarer and every such test longer: with seven or eight a test it is two orders in a thousand.
+Of the orders those birds could stand in, about one in nine has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
 With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
-Dealt evenly, no list with one of the 193 birds taken out has a test under a floor.
+Dealt evenly, no list with one of the 392 birds taken out has a test under a floor.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,

@@ -1,0 +1,654 @@
+{
+ "bird": "Myiarchus cinerascens",
+ "slug": "ash-throated-flycatcher",
+ "name": "Ash-Throated Flycatcher",
+ "sources": {
+  "wikipedia": "Ash-throated_flycatcher",
+  "wikidata": "Q650369"
+ },
+ "why": [
+  "The lead is the way this flycatcher hunts: the article has it leave a perch for prey on the ground or on low leaves, almost never for prey in the air, and go on to a new perch where many of its relatives return to the old one. For a bird called a flycatcher that is the thing a child will tell again.",
+  "The article is short (33 sentences), so nearly all of it is used and nothing is stretched: three figures of size with a ruler, the clutch with the book’s beside it, the calls in Wikipedia’s own words. Habitat is one sentence and stands with Range under “Where it lives”; Behaviour holds the voice alone and is titled for it. The nest boxes stand under Nesting, the study of noise under Conservation. The map is the 1903 book’s: the main part of the United States and Mexico. The page opens with the 1903 book’s own cut of the bird (Fig. 349, p. 520), which was set by eye in the second pass: the tool that looks for a figure finds only a band without text, and this cut stands beside the lines."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf576",
+  "alt": "An old black-and-white engraving: a bird with a slight crest, a long tail and pale bars on its dark wing, perched on a knotty twig among small leaves and seen from the side.",
+  "credit": "From Coues, 1903, vol. 1, p. 520. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Hunting from a perch",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is mainly an insect-eater, and it hunts from a perch: it flies out and takes its prey off the ground, or off leaves in the undergrowth.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Less often it picks prey from trunks and branches. It hardly ever catches prey in mid-air.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Many other tyrant flycatchers go back to the perch they left. This one often flies on to a different perch instead.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–22",
+        "unit": "cm",
+        "as": "19 to 22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "quote": "size1",
+          "from": "Size of crinitus, or rather less, 8.00–8.50",
+          "to": "Size of crinitus, or rather less, 8.00–8.50"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "30–32",
+        "unit": "cm",
+        "as": "30 to 32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "20–37",
+        "unit": "g",
+        "as": "20 to 37 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is slim, with a long tail and a rather large head that bears a short, slightly peaked crest. Above it is olive brown, and the head is darker. The breast is grey, the belly a very pale yellow.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book has the throat very pale ash, sometimes almost whitish, changing by degrees to very pale yellow or yellowish-white on the rest of the under parts.",
+      "on": [
+       "look1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The outer webs of its wings and of its brown tail feathers are rufous, and it has two dull wing bars. Male and female are much alike.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "sizeb",
+      "say": "A 1903 book measures it against a bird it calls crinitus: the size of that bird, or rather less, but with a slenderer bill.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects” and a cherry for “fruit”. Both are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food. It eats some fruit too, above all in winter if there are no insects to be had.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, normally",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "range2",
+         "from": "3–6, usually 4",
+         "to": "3–6, usually 4"
+        }
+       }
+      },
+      {
+       "kicker": "The months it lays in",
+       "stat": {
+        "id": "lay",
+        "word": "range2",
+        "from": "May and June",
+        "to": "May and June"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds its nest in a hole: a cavity in a tree, or a hole of that kind, whether natural or made by people.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "boxes1",
+      "say": "In the United States there are bluebird trails: networks of nest boxes that people set up for the three bluebird species of the continent. They may be good for this flycatcher too, since it will use the boxes as well.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book says it nests like the other birds of its genus. Their eggs cannot be told from its own, the book says, though its eggs are on average paler, and more finely marked, than those of the bird the book calls crinitus.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Other species of its genus, Myiarchus, are confusingly similar to it. Its calls are what separates it from them.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s1",
+      "from": "a burry kabrick",
+      "to": "heard year-round"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Western U. S.",
+       "to": "Western U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range2",
+       "from": "ordinarily comes over our border early in March",
+       "to": "lays in May and June"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "through Mexico",
+       "to": "through Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "N. to Oregon, Wyoming, Colorado, Utah, and Nevada",
+       "to": "N. to Oregon, Wyoming, Colorado, Utah, and Nevada"
+      },
+      "why": "a limit (“N. to”): the book says how far north the range goes; the five states lie inside the United States, which is filled already"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "to Guatemala",
+       "to": "to Guatemala"
+      },
+      "why": "a limit (“S. … to”): the book says how far south the range runs, and a name after such words is an end of the range, not a place of its own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "W. from western Texas",
+       "to": "to the Pacific"
+      },
+      "why": "a direction with its limits (“W. from … to”): the book says how the range runs westward to the ocean; Texas, New Mexico, Arizona and California lie inside the United States, which is filled already, and Lower California, an old name for the peninsula of Baja California, inside Mexico, which is filled too"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "said to winter in the Lower Colorado valley, U. S.",
+       "to": "said to winter in the Lower Colorado valley, U. S."
+      },
+      "why": "a hedge (“said to”) and a river valley: the book only passes the report on, and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States is filled whole, without Alaska and Hawaii, though the book says “Western” and gives Oregon, Wyoming, Colorado, Utah and Nevada as the northern ends of the range. Mexico is filled whole for “through Mexico”; Guatemala, the southern end the book names, is not filled. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a 1903 book: the United States, without Alaska and Hawaii, as a breeding land, and Mexico. Each is filled whole, also the east of the United States, though the book’s words are “Western U. S.” and the lines below have the bird breed in the west and reach the east coast only as a wanderer. Honduras, the far end of the winter range in the second line below, would stand apart from the filled lands and is not filled.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range begins in the western United States and reaches as far as central Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1",
+      "say": "The places it breeds in are open woodland, desert scrub, brushy pastures and forest along rivers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates only a short way. For winter it draws back from most of the United States and from northern and central Mexico, and stays between southern Mexico and Honduras.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book says it ordinarily comes over “our border”, into the United States, early in March, and passes on in that month and April.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is given to wandering. Single birds are often seen outside the usual breeding range, as far off as North America’s east coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book reports that it was said to winter in the Lower Colorado valley, in the United States.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is extensive and its population very large, and its numbers are generally going up.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A law called Migratory Bird Treaty Act protects it, as one species among others.",
+      "on": [
+       "wp:Conservation_and_threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Noise pollution has been found to affect it for the worse. That is noise at a harmful level, higher than is natural; cars, aeroplanes or factories can be the cause.",
+      "on": [
+       "wp:Conservation_and_threats/p2/s1",
+       "wp:Conservation_and_threats/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In one study, nestlings where the noise was at its highest also showed less feather growth and less body mass.",
+      "on": [
+       "wp:Conservation_and_threats/p2/s3",
+       "wp:Conservation_and_threats/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Abnormal noise may also shrink the area inside its territory in which it can listen, and so affect how well it finds prey or avoids predators.",
+      "on": [
+       "wp:Conservation_and_threats/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Small mammals and reptiles are on its menu too, but rarely. It kills such prey by beating it against something hard.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its genus is called Myiarchus. Two Greek words went into that name: one for “fly” (muia) and one for “ruler” or “chief” (arkos).",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A number of parasites use it as their host. Two of them are mites: a nasal mite and a quill mite.",
+      "on": [
+       "wp:Parasites_and_predators/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The second word of its scientific name, cinerascens, is Latin and means “ashen”.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book gives the Latin as “ashy” and calls the bird the Ash-throated Crested Flycatcher.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "George Newbold Lawrence was the first to describe it, in 1851. His specimen had been collected in the west of Texas, and at first the bird’s scientific name was Tyrannula cinerascens.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In that same year it was described once more by mistake, as Tyrannula mexicanus. Philip Lutley Sclater put the error right in 1859: studying Mexico’s tyrant flycatchers, he saw that the two names meant one species.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "During that same study of 1859 it was moved out of the genus Tyrannula and into Myiarchus, where it is today.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam4",
+      "say": "It is a passerine, one of the tyrant flycatcher family, and has two recognised subspecies.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam5",
+      "say": "At times in the past it was counted as one species with Nutting’s flycatcher. But the two differ in form and in voice.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam5b",
+      "say": "Whether those two species interbreed is not agreed.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives the eggs’ measure as 0.87 × 0.65 on an average.",
+   "on": [
+    "range2"
+   ],
+   "why": "the book names no unit there, and a bare pair of numbers tells a child nothing"
+  },
+  {
+   "say": "A 1903 book: wing and tail about 4.00; tarsus 0.80–0.90; bill 0.75–0.85, and only 0.27–0.33 broad at its base.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures without a unit, which the packet shows inside a quotation; the line under the look keeps what they amount to, a slender bill"
+  },
+  {
+   "say": "In one study noise changed the levels of a stress hormone, corticosterone, in grown females and in nestlings.",
+   "on": [
+    "wp:Conservation_and_threats/p2/s3"
+   ],
+   "why": "a hormone’s baseline and acute levels are not for a child of ten; the feathers and the body mass of the nestlings are shown"
+  },
+  {
+   "say": "For its nasal mite, named Tyranninyssus callinectoides, this flycatcher is the type host; the quill mite is Syringophilopsis tyranni.",
+   "on": [
+    "wp:Parasites_and_predators/p1/s1"
+   ],
+   "why": "“type host” would need explaining, and the page’s sources do not explain it; the fun fact keeps the two kinds of mite"
+  },
+  {
+   "say": "It is a medium-sized bird among the tyrant flycatchers.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the three figures of size say it better"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 19 to 22 cm. The 1903 book has “8.00–8.50” after the words on the size and names no unit; read as inches that is 20.3 to 21.6 cm, inside Wikipedia’s span. Wikipedia’s stands on the face, the book’s words behind the “i”.",
+  "The wingspan: Wikipedia’s 30 to 32 cm stands alone; the card prints 30, its lower end. The weight is Wikipedia’s; the item and the book give none.",
+  "The clutch: Wikipedia has three or four as the normal clutch; the 1903 book has 3–6, usually 4. Both are shown, the book’s words under the figure. The name over the figure ends with “normally”: a second reader answered “false” to the bare name, which had dropped the article’s word. Wikidata’s “litter size” is 4.5, by its look a mean: not shown.",
+  "The look: the article has a grey breast and a very pale yellow belly; the 1903 book has the throat very pale ash, at times almost whitish, passing into very pale yellow or yellowish-white below. Both stand, each as its source’s. The book’s first words (the signs for male and female) are left out of what is used.",
+  "The wings: the article’s sentence on the tail feathers and the wings can be read with “brown” said of both or of the tail feathers alone. A first wording called the wings brown and was doubted; the line now says brown of the tail feathers only.",
+  "The book’s “crinitus”: the book measures this bird, and its eggs, against another bird that it names only by that one word. The page says “a bird it calls crinitus” and no more; that it is another flycatcher of the same genus is not said in the kept passages in so many words.",
+  "The book’s “our border”: the book says the bird ordinarily comes over “our border” early in March, right after naming the Lower Colorado valley, U. S. The page keeps the two words in quotation marks and adds “into the United States”.",
+  "The calls: the article’s sentence can be read so that all the calls are heard the whole year, or only the last two it names. The page does not choose: the words stand as Wikipedia’s own, in a marked block.",
+  "The names: the article writes Sclater in one sentence and Slater in the next, for the man who moved the bird into Myiarchus. The page names Sclater for the first sentence and tells the move of genus without a name.",
+  "The map, the United States: the book’s “Western U. S.” fills the main part of the United States whole, as “Breeds”, for the book’s words that the bird comes over the border in March and lays in May and June. The words hold the land’s name, and the rule of names fills the whole area also where a book means a part; the rulings of 7 Dec 2026 draw these very words as the United States. So the map shows the east of the land as a breeding land, where the article has only wanderers; the line under the map says so.",
+  "The map, the states: Oregon, Wyoming, Colorado, Utah and Nevada stand after “N. to”, and Texas, New Mexico, Arizona and California inside “W. from … to the Pacific”. They are limits and a direction by the rule of names, and all lie inside the filled United States; none is marked by itself. Lower California is the old name of the peninsula of Baja California, which lies inside the filled Mexico.",
+  "The map, Mexico: “S. through Mexico to Guatemala” is read as saying that the bird is found through Mexico, so Mexico is filled whole as “Lives”. The article has it breed as far as the middle of Mexico and winter from the south of Mexico on; “Lives” holds both, and a place from the article of another kind would paint over the whole of the book’s fill, which the generator refuses.",
+  "The map, Guatemala and Honduras: the book names Guatemala after “to”, as the southern end of the range, and a limit is not filled for a book’s words. The article names Honduras as the far end of the winter range; Guatemala and Belize lie between it and Mexico, so it would stand apart from the other fills and is not filled (the rule of the named lands). Guatemala lies between what the book alone names and what the article’s region holds; it is drawn as the guide says, that is, not filled. The line under the map says that Honduras is not filled.",
+  "The map, the Lower Colorado valley: the book only passes on a report (“said to winter”), and a river valley is no area of the set. It stands as a small line under the map.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s sentence gives the same status and names no year.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and the litter size of 4.5.",
+  "The card: only its nest type is shown. Its wingspan, its food and its line of text are not cited.",
+  "The food pictures: a beetle under “insects” is a pair a reader of pictures has held (a stand-in). The cherry under “fruit” is a new pair for the reader of pictures; a cherry was held as a stand-in under “fruits” and “Fruit” on other pages. Until it is read, the checker is red on that one pair and on nothing else.",
+  "The second readers: 63 items in two rounds. Round 601 read 59 (57 true, one doubt on the line about the wings, one false on the name over the clutch); both were worded anew and read true in round 602 with the two names that stand over them.",
+  "Length: 54 statements and about 1,160 words on the face; the legend, the two lines of the map, the status and the ruler take a good part of them. Nothing was added to fill the page: the article has 33 sentences, and the candidates are what was left out."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_and_threats/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

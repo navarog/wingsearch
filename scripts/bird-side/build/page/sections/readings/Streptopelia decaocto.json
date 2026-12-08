@@ -1,0 +1,1061 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past hundred years this dove has gone far outside its first home and settled in colder countries, in several of them for good.",
+   "key_sha256": "bce51247d277cff4885d5907962a3fd21dd2105de48813db9505cfe6ac88b8d8",
+   "note": "Matches 'Over the last […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the 1900s it spread fast across Europe to the north-west: Germany had it in 1945 and Denmark in 1948.",
+   "key_sha256": "6973808c3eb2c4a7ae3c1fd77c9761321888e9e6f5574d2295b1bf90529f3a8a",
+   "note": "The source says 'not until the […]'. The line's 'In the 1900s' can be read as the decade 1900–1909, and the grounds do not carry that; read as the whole century, the line is right.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On 14 May 1952 it reached Great Britain. Then came Ireland (1959) and, early in the 1970s, the Faroe Islands.",
+   "key_sha256": "1c324d38208da17aed075d0c5a05705ba4af0269c35452596e2c96e94b0cdc5a",
+   "note": "Matches 'Great Britain on […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fewer than 50 doves got out of captivity at Nassau, in the Bahamas, in 1974. The species then reached Florida, and is now found in Mexico and nearly every state of the USA.",
+   "key_sha256": "1b83ff2696776c26470202aa8573fe143e41f3635ab6c996e8957b7127632bf1",
+   "note": "Matches 'In 1974, fewer […]' and 'spread to Florida […]'.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it spread 45 km a year; across Arkansas, a state of the USA, more than twice as fast: 100 km a year.",
+   "key_sha256": "517c52ac1eaa9e6a68aec6ed9321c1369875fb3f89f65513cfc61c629c4f251d",
+   "note": "Matches 'at a rate […]' across the state of Arkansas and 'more than double […]'. The hedge 'about' stands only on the 500 km distance, which the line leaves out.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p2/s1",
+    "wp:Invasive_status_in_North_America/p2/s2",
+    "wp:Invasive_status_in_North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 32 cm",
+   "key_sha256": "65b99689a20e7a0a7bd07c64b0e44d65ac196eef13c9f6fc4c1f00b5271b218a",
+   "note": "Matches 'an average length […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip: 47–55 cm",
+   "key_sha256": "8f45cd2c8e21935b703923f7eb65c65c2b80d34f2b92866cbfae4e1c3e029253",
+   "note": "Matches 'a wingspan of […])'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 125–240 g",
+   "key_sha256": "b0fc9a3197d69d6cda0fbcec466645a7e55d086d6fd32ee67f99fe14ecec9ea0",
+   "note": "Matches 'a weight of […])'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers run from grey-buff to a pinkish grey. On the back of its neck sits a black half-collar with a white edge.",
+   "key_sha256": "802093bab20ebeb8c4289f0c1ee36ae7a2c9afe97ce3dcf015d16171e25473d3",
+   "note": "Matches 'It is grey […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often feeds near people, at bird feeders too. The biggest populations are typically around farms, where grain is often spilt or farm animals are fed.",
+   "key_sha256": "0d7b5bf5366f2d4cfe04c7ab1344e04d34e503458ae897238ba9c9bf6f9ee219",
+   "note": "Keeps the hedges 'often' and 'typically' of 'often feeds close […]'. Leaving out the grain stores is not a fault.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks are fed “crop milk”, which the parent makes in its own gullet. After 10 days at most they get seeds brought back up.",
+   "key_sha256": "b50dfe5cd8bdced8dc108c492bde207b46986bda60ed8361f3220758097a6cdd",
+   "note": "The line matches \"a substance derived […]\". 'Gullet' is a plain word for esophagus.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "394b51616fc34e8cbb95d998b1402a0993fb68c1dd5eb27b965fe19f2f3d4153",
+   "note": "The ground says \"The female lays […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–18 days",
+   "key_sha256": "69ba345e0e1a70bc03b16091c625cb49bbf479e1af64e783aec76ac750f8aef0",
+   "note": "The ground says \"Incubation lasts between […]\", and the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically breeds near houses, where food is plentiful and trees stand ready for the nest. Nearly every nest is under 1 km from a building people live in.",
+   "key_sha256": "55fb1f3b70f035ed9418446d80904ac3643a4de313f82be2133a20dead5663d1",
+   "note": "The hedges \"typically breed close […]\" and \"almost all nests […] of inhabited buildings\" are kept as 'typically' and 'nearly every'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white eggs lie in a nest of sticks. The female keeps them warm through the night, the male through the day.",
+   "key_sha256": "05b0bccbf0fbfc6d91f255eb19828016ed28243dfe4715c2bede622c0f030f0a",
+   "note": "The line matches \"two white eggs […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Common in one year: 3–4 broods",
+   "key_sha256": "05e724276a02d7e120e0874b5de51e8219b1f442ccda3c3f260a4b34396f0a70",
+   "note": "The line matches \"Three to four […]\", and the hedge 'common' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "broods-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The most on record: up to 6 broods",
+   "key_sha256": "0758ebc302edf3b00f2b56dca0e46a18fbee313a6a1c7839207c2ef09a8932d7",
+   "note": "The line matches \"up to six […]\"; 'up to' is kept and 'on record' matches 'recorded'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call has three syllables, goo-GOO-goo, with the weight on the middle one.",
+   "key_sha256": "daad1467150edbed98334f58290052146abf9e0ce42c7f73f08f4972480033f5",
+   "note": "The line matches \"a three-syllable […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, flocks form where there is food. A flock is mostly 10 to 50 birds, though up to 10,000 have been seen together.",
+   "key_sha256": "6f4adabd201ac73c5fa3a72127197e4aee763a70f280a1a4631cc52a292008fb",
+   "note": "The line matches \"winter flocks form […]\" and \"most commonly number […]\". The hedge 'most commonly' is kept as 'mostly'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To court, the male climbs fast, almost straight up, then glides down in a long circle, wings held below his body like an upside-down V.",
+   "key_sha256": "cbf0aaaea37eef97df6910be8eacffbca2f39aed73d5690088509762e34e8b05",
+   "note": "The line matches \"a rapid, near […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and China are filled whole, though the sentences say “nearly every state” and most of China’s centre and north.",
+   "key_sha256": "3373c950caed8fd7c1915668fdb5873d9f0f537a27f1df269008ae0026e64092",
+   "note": "The map fills the United States of America and the People's Republic of China whole, while the sentences say \"nearly every state […]\". The line reports that gap correctly.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year in Europe, Scandinavia included, and eastwards as far as Central Asia.",
+   "key_sha256": "b169bd9594dcaed2ae149901121b065a4d3ad8d164fa181eabe0b5abf144fb9f",
+   "note": "\"resident in Europe […]\". \"Stays all year\" renders \"resident\", and the line only leaves things out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the 1800s ended, its range lay in Asia: from the east of Turkey as far as southern China, and down across India as far as Sri Lanka.",
+   "key_sha256": "bc7497523a538964d4bc50e62bbf78f489f90abc789dafd186955507e5880881",
+   "note": "\"original range at […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain its numbers began to fall in 2005. Something called finch trichomonosis may be the cause.",
+   "key_sha256": "7092a40340fc14adf9433f75af13dcae1486ba120c1733a154cad885c27ecf28",
+   "note": "\"a population decline […]\". The hedge \"possibly\" is kept as \"may be\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "drop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The drop in numbers by 2026: 40%",
+   "key_sha256": "4d8deeeceefdd3b87bcd8cc7c426ab3a7fd982da3ba64b3c2eea243e11a690dd",
+   "note": "\"By 2026, numbers […]%.\" The figure, year and name all match the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Decaocto, part of its scientific name, means eighteen in Greek. In a Greek myth a hard-working maid, paid only 18 silver coins each year, begged the gods to tell the world. Zeus made the collared dove, or turned her into one, and to this day it calls “decaocto”.",
+   "key_sha256": "a097d09e6c47e77b1e774829b072d0e951fb2f2dc14ee7fc04052019ca5fd468",
+   "note": "The line follows the grounds on every point: \"Greek for 'eighteen'\", \"only paid 18 […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s3",
+    "wp:Etymology/p1/s4",
+    "wp:Etymology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To drink, it can keep its head down: no need to scoop water up and then tip the head back.",
+   "key_sha256": "9589c4b703b38da6bf7f2dc1fe14fc50e505fbc1642f56cb263895bdbb3b85aa",
+   "note": "\"can drink with […]\". The line matches this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In early spring its cooing is sometimes wrongly reported as the call of a cuckoo that has come back early.",
+   "key_sha256": "b550a1471df7cacdc44341e479a8efb1752b71c5efb9ab9076a517cfdbe2f418",
+   "note": "\"cooing in early […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many European languages its name means “Turkish dove”: Tyrkerdue in Danish, Türkentaube in German.",
+   "key_sha256": "e9536d2b03d284a26d05626508b90ab686dd2d87152d1fcd8ae49bff6ba1fd96",
+   "note": "\"its name in […]\". The line matches this.",
+   "rests_on": [
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reason: in the 1800s most of its range in Europe was under Turkish rule.",
+   "key_sha256": "2995a951c07c39362981bfcb04fbe8aaf233b343eda184dee1748b8993f88612",
+   "note": "\"most of its […]\". \"Under Turkish rule\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Imre Frivaldszky, a naturalist from Hungary, described it first, in 1838, as a wild form of the tame barbary dove.",
+   "key_sha256": "99c398a6e24b13a806e12bada251b4b02011f3397d46fe5306e309dd29f9e426",
+   "note": "The source says the Hungarian naturalist […]\" it \"in 1838, considering […]\". The line keeps the who, the date and the reason.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Shoots are eaten too.",
+   "key_sha256": "74c57c2552732e9f8ea1aa566ab34c7b307ce0e97f7eb21a5b5655901fe419ee",
+   "note": "The beetle picture is marked a stand-in for \"insects\". \"Shoots\" stands with grain, seeds and insects among the \"food supplies\" the flocks form around.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled land by land, only for sentences of Wikipedia’s: not Europe or Asia whole. Turkey stays plain: only its east is named, as an end that would stand apart. So do the Bahamas, named for under 50 escaped birds.",
+   "key_sha256": "1e8c7a86a337c3e77bdc0ca487cc7ecbdc51c793126879be1dcc40e80c061481",
+   "note": "The map's Lives list holds only single lands named in sentences; it has neither Turkey nor the Bahamas. Turkey appears only as \"eastern Turkey\", an end of the original range, and the Bahamas only for the \"fewer than 50\" doves that \"escaped captivity in Nassau\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway (main part)” and “Sweden” are filled and listed under “Lives”, for these words of Wikipedia’s: “Scandinavia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "ce3782fbefdb1f85f97de9418ddce386eedd328d6aac853cfd156374d55cdf0b",
+   "note": "\"is resident in […] ... eastwards\" takes Scandinavia into the resident range. Norway and Sweden are lands of Scandinavia, and Denmark is filled for its own sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Lives”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eec27581bc1e9b186647189efa00539d56e3fab82ddfb63a37e07713213b5b13",
+   "note": "The sentence tells how it did \"expand across Europe ... spreading rapidly northwest […]\". That is a range spread into Germany, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Denmark”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e3b4b113e84046f116c4f89e19acd2ef7284aa6a79070f8a7e8aa58c2ed8876f",
+   "note": "The same spread across Europe was \"reaching ... Denmark in 1948\", with no hedge. The fill is limited to Denmark's main part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “England”, “Scotland” and “Wales” are filled and listed under “Lives”, for these words of Wikipedia’s: “Great Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1e2ab41a9cb890645399d9cac872db2c90aa2b65fdcc91a6e22d3358681e67e6",
+   "note": "\"Great Britain on […])\" names the land as part of the spread, with breeding. Great Britain covers England, Scotland and Wales.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ireland” and “Northern Ireland” are filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bdc66d9f90cc66a14a7dde54a5f0c14748712ded9487035fedd21f8c2f2fde61",
+   "note": "\"Ireland in 1959\" is part of the spread. By the ruling of 6 Dec 2026, a name holding two areas fills both, so Ireland and Northern Ireland are both filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Faroe Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "573367dfb69829b751865173489712d0fe6d2c75e27fbaad8ae468bf51a75646",
+   "note": "The spread was reaching \"the Faroe Islands […]\", which names the islands as a land of the spread, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Russia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "477230e4f7f4f24fca8694e5c0bd435fd8f6a1ebc104d8a9f56cc7284829a90f",
+   "note": "The spread reached \"east to the […]\", an eastern end of the range at the edge of European Russia. That carries a fill of \"Russia (in Europe)\" only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Asia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "1f70751a725ff706db2454dbafebc5ea2ef552a54c9dffb91e649b0b9db73e6f",
+   "note": "\"is resident in Europe ... and eastwards […]\": the sentence names Central Asia as the eastern end of the area where it is resident, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f6aa26223f3f68b6651a692307796d14efa14fd0f0d535efb2916276d2ffa77f",
+   "note": "\"it has also […]\": this names a part of China where the bird now is. Under the rule a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "139920f9235ef292738282040a777893304b76693cb4856f8b6abeda54ec80b5",
+   "note": "\"Its original range ... south through India […]\": India is named as part of the bird's native range. The sentence speaks of the end of […] but says nothing of the bird being lost from India.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "0c5da6b185ec056ced669d4935dfc7cc87898b302bdbd576561284e59c5e8019",
+   "note": "\"south through India […]\": Sri Lanka is named as the southern end of the original range, and nothing in the sentence says the bird has gone from it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States of America” is filled and listed under “Lives”, for these words of Wikipedia’s: “U.S.”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a88757054ec0c49a7c3c8ef65391df8ecc05cca4d217eb8d81bd1ff3b7e8eedc",
+   "note": "\"now occurs in […].\": this is a part, nearly all of the land, which under the rule fills the United States whole.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "845307dd450f5980bbdf69ee02a01ffbcfe79478e845e4f3ceefe804e769f959",
+   "note": "\"now occurs ... and in Mexico\": Mexico is named plainly as a place where the bird occurs, with no hedge.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The great spread",
+   "key_sha256": "c767904856f75abb81d35adb97f92ab69e9539ab322e72e9d2b3c3bef783a082",
+   "note": "Everything under the title is about the bird spreading \"far beyond its […]\": across Europe, then the Bahamas, the USA and Mexico, with the rates in Europe and Arkansas. \"The great spread\" claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p2/s1",
+    "wp:Invasive_status_in_North_America/p2/s2",
+    "wp:Invasive_status_in_North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f70658691f08cead9de96727da4f729484baa2f55c4ac562116923926b70ac69",
+   "note": "Under it stand the length (32 cm), wingspan (47–55 cm), weight (125–240 g) and the colours and collar, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and habitat",
+   "key_sha256": "e30f36c73079a5856cb5ff3a6df9d9b77d694285b3c87714adf2589803473dbc",
+   "note": "Under it stand the food (\"grain, seeds, shoots […]\", \"crop milk\") and where it feeds and lives in numbers (\"close to human habitation\", \"around farms\"). This carries \"Food and habitat\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label stands over just that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8677ac6bf253cbb584d7546a8d0cbe501d25042b803f38627a27e642ac41e661",
+   "note": "The title fits what stands under it: the call (\"goo-GOO-goo\") is voice, and the winter flocks and the male's \"mating display ... ritual flight\" are behaviour. It claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the 20th century it spread fast across Europe to the north-west: Germany had it in 1945 and Denmark in 1948.",
+   "key_sha256": "e444de1a42d9083e95edd2769606a2bf9dbf1e145b76b46081aa0869c5209aff",
+   "note": "The grounds say 'not until the […]'. The line keeps the century, the direction, the speed and both years.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled land by land, only for sentences of Wikipedia’s: not Europe or Asia whole. Turkey stays plain: only its east is named, as an end that would stand apart. So do the Bahamas, named for under 50 escaped birds.",
+   "key_sha256": "e19ef7362340c282e9a0316a738d3bdefc8ddbd1ac5bed3f0a0a8f8bb632df0f",
+   "note": "The map fills single lands, not 'Europe' or 'Asia' whole. Turkey is named only as an end of the range ('from eastern Turkey […]'). The Bahamas are named only for the escape of 'fewer than 50 […]' and as the place 'From the Bahamas […]', so neither is filled, as the note says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The great spread",
+   "key_sha256": "1efedcfa0979846d90036f012785c3cf41f3f22af473cc728878a7dbdf7834e3",
+   "note": "Every line under the title tells of the bird's spread: 'travelled far beyond […]', 'spreading rapidly northwest', the spread through the Bahamas to the U.S., and the rates in Arkansas and Europe. 'Great' is carried by 'far beyond its […]' and 'rapidly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p2/s1",
+    "wp:Invasive_status_in_North_America/p2/s2",
+    "wp:Invasive_status_in_North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The white eggs lie in a nest of sticks. The female sits on them by night, the male by day.",
+   "key_sha256": "6c7ee3b282e6b3412420e1949bb41a737b182f824095dfe3eaacc7db4c29deb3",
+   "note": "The ground says 'two white eggs […]'. The line drops the number, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "In early spring its cooing is sometimes wrongly reported as early cuckoos calling.",
+   "key_sha256": "3e6d2f15a2bcbb7703cf24681b0d35a33837da25235ed46a35bbb007c12cf114",
+   "note": "The ground says 'cooing in early […]'. The line keeps the hedge 'sometimes', and 'early cuckoos' is a plainer, less specific wording of 'early-arriving […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Fewer than 50 doves escaped at Nassau, in the Bahamas, in 1974. The species then reached Florida, and is now found in Mexico and nearly every state of the USA.",
+   "key_sha256": "540b51487284896b2ed6961aed8914fcbe9ae8f1422ecc962860084d36b04419",
+   "note": "The grounds say \"In 1974, fewer […]\". They also say it \"spread to Florida […]\", and the line keeps the hedge \"nearly\".",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "It crossed one of those states, Arkansas, more than twice as fast as it had spread in Europe.",
+   "key_sha256": "ec9c58a8e1a16e8c3066dfa5d1872fba0b013bd9318da22cb6a880cd6ea6bc31",
+   "note": "The grounds say \"It had migrated […]\" (Arkansas) at \"100 km (62 […]\". They add that this \"is more […]\", which the line renders faithfully.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p2/s1",
+    "wp:Invasive_status_in_North_America/p2/s2",
+    "wp:Invasive_status_in_North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "rate-eu",
+   "kind": "fig",
+   "round": "605",
+   "verdict": "true",
+   "line": "In Europe, each year: 45 km",
+   "key_sha256": "bbff87cd492cf8c9b4e022233ab8238951dcdc28440f8d27b35b0806471ca01d",
+   "note": "The sentence gives \"the rate of […]\". The number, unit and name all match.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p2/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "rate-us",
+   "kind": "fig",
+   "round": "605",
+   "verdict": "true",
+   "line": "Across that state, each year: 100 km",
+   "key_sha256": "e46f28c8f145eb94c53e3607bc04fe76fa9c6bdce4bd57cd96a86eb8198d3f0c",
+   "note": "The sentence gives \"a rate of […]\" across the state, with no hedge on the rate. The \"about\" in the sentence goes with the 500 km distance, not the rate.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled land by land, only for sentences of Wikipedia’s: not Europe or Asia whole. Turkey stays plain: only its east is named, as an end that would stand apart. So do the Bahamas, named for under 50 escaped birds.",
+   "key_sha256": "f23d34f5d15fbdd76a4e03f789a258a72ec4594c05a884eb6a5c5513c6f03328",
+   "note": "The map list fills named lands only, not Europe or Asia whole, and lists neither Turkey nor the Bahamas. Turkey is named only as \"from eastern Turkey\", an end of the range. The Bahamas are named for the \"fewer than 50\" birds that \"escaped captivity in Nassau\" and as the place the spread started from.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "The great spread",
+   "key_sha256": "5fda50f3cdc425b10c3ca0ffdd4573cc0b8705be2dcdcb4d83c596ab81568835",
+   "note": "Everything under the title is about the spread: \"travelled far beyond […]\", \"spreading rapidly northwest\", and \"spread across North America\". \"The great spread\" claims no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p2/s1",
+    "wp:Invasive_status_in_North_America/p2/s2",
+    "wp:Invasive_status_in_North_America/p2/s3",
+    "wp:Invasive_status_in_North_America/p2/s3",
+    "wp:Invasive_status_in_North_America/p2/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "The United States and China are filled whole, though the sentences say “nearly every state” and most of China’s centre and north.",
+   "key_sha256": "b6c430a656d87698b9330dffe85649c9f9f393b3e9ad9dd2dd00d5326c6ce5f7",
+   "note": "The map fills the United States of America and the People's Republic of China whole. The sentences say \"nearly every state […]\", so the line describes the gap correctly.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Before the 20th century was over, it had reached northern Africa too.",
+   "key_sha256": "0ba03b6b48a39fcc013d1a84047fb24c52f0c9bd8817c87b451c9e4ef07c21d9",
+   "note": "The source says it spread \"southwest to the […]\". \"Before the 20th century was over\" carries the same time limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "The reason: in the 1800s most of its range in Europe was under Turkish rule. Wikipedia’s part on the range tells it otherwise: there the range, as that century ended, was Asia.",
+   "key_sha256": "93a3c71f5b3c2b80cbe95067d910703fca2eeab167c9053e08e24a6e6313485f",
+   "note": "The first sentence says \"most of its […]\". The range sentence says \"Its original range […]\". The line gives both faithfully and sets them against each other.",
+   "rests_on": [
+    "wp:Etymology/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "Filled land by land, only for sentences of Wikipedia’s: not Europe or Asia whole; Northern Africa is filled as the map’s region of that name. Turkey stays plain: only its east is named, as an end that would stand apart. So do the Bahamas, named for under 50 escaped birds.",
+   "key_sha256": "dc6fe1f27fdeffd0a3ba6dd43637ab681bffd7e5074d6d9f8dd50c1d067309a1",
+   "note": "The map lists only single lands and Northern Africa, with no Europe or Asia whole. Turkey is named only as \"from eastern Turkey\" and is not filled. The Bahamas are named for \"fewer than 50 ... escaped captivity in Nassau\" and are not filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a99174b5889a313f2654e4edf76eb6e2aba9b5018b50b43fb067d9ca2b6d5c4c",
+   "note": "\"It is native […]\" names North Africa as the bird's own land, with no hedge, so the fill under Lives is carried.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "which",
+   "kind": "say",
+   "round": "644",
+   "verdict": "true",
+   "line": "The United States and China are filled whole, though the sentences say “nearly every state” and most of China’s centre and north.",
+   "key_sha256": "d7e5a70fe6ff9a627f3ff35e204e98738c6ac2f43c0ad48b053e6773d87c1bb2",
+   "note": "The map fills the United States of America and the People's Republic of China whole, while the sentences say \"nearly every state […]\". The line states this mismatch openly and claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "644",
+   "verdict": "true",
+   "line": "Filled land by land, only for sentences of Wikipedia’s: not Europe or Asia whole; Northern Africa is filled as the map’s region of that name. Turkey stays plain: only its east is named, as an end that would stand apart. So do the Bahamas, named for under 50 escaped birds.",
+   "key_sha256": "602182295bf72f883bfbaa15c6988b73e31a0cc63c9274c2a8c8b8a2df183437",
+   "note": "The legend fills only lands named in Wikipedia's sentences, and \"North Africa\" is filled as Northern Africa. Turkey and the Bahamas are not on the map: \"eastern Turkey\" is an end of the original range, and the Bahamas are named where \"fewer than 50 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:Invasive_status_in_North_America/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Invasive_status_in_North_America/p1/s1",
+    "wp:Invasive_status_in_North_America/p1/s2"
+   ]
+  },
+  {
+   "bird": "Streptopelia decaocto",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "644",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canary Islands”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "23d94ddf4cbfa6b55c7dec29de55e007b87681af7c799fbd84b8e32e9660b0ed",
+   "note": "The sentence says the spread reached \"southwest to the […], naming the islands as a place the bird reached. That carries a \"Lives\" fill under the page's end-of-range clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Turdus merula",
+ "files": {
+  "sections/wikipedia/Common_blackbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_blackbird",
+   "fetched": "2026-12-07T12:29:16Z",
+   "bytes": 489815,
+   "sha256": "35ca2964688d4868de06dbf6a5c95b7bf4f76ff41db615bbb20da6eb6f8f53ec",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25234.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25234.json",
+   "fetched": "2026-12-07T12:29:47Z",
+   "bytes": 219263,
+   "sha256": "34f9841dc30924b55e8c972eb4d9b4dcc68b497ba2cf6133bb573bdb7ba93538",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25234.html": {
+   "url": "https://www.wikidata.org/wiki/Q25234",
+   "fetched": "2026-12-07T12:29:31Z",
+   "bytes": 807778,
+   "sha256": "5f30ff2e99a900f9ebdf42d8469f26dc736766e8d89e7fdd4478ae93cd7d0dd4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

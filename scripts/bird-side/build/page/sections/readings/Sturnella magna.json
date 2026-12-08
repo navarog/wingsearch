@@ -1,0 +1,836 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sturnella magna",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Eastern Meadowlark looks very much like the Western Meadowlark, its sister species. Out in the field, often nothing tells the two apart as easily as their songs.",
+   "key_sha256": "c4a72364268e01bf6e5161e5f6f61632909d0b242884be481b3b125af7b2f0b3",
+   "note": "The grounds say 'very similar in […]' and 'In the field […]'. The line keeps 'often', and 'nothing tells them apart as easily' says the same as 'easiest'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is made of pure, sad whistles. That makes it simpler than the Western Meadowlark’s song, which is jumbled and flute-like.",
+   "key_sha256": "e15d2ea033608833a20ceab9571e6fbd6ec3ff85ae04839a405dc686e702ed5c",
+   "note": "The grounds say 'pure, melancholy whistles […]'. 'Sad' and 'flute-like' are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the bird “an agreeable vocalist”.",
+   "key_sha256": "1749171bba01731049e081f5567c89e5ce7e528699c87869df1b8d76a3def7c1",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which says 'an agreeable vocalist'. The kind of source and the year match the line.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two also differ in their feathers, in the pattern of the tail for one thing.",
+   "key_sha256": "d9b06cdfad7f17d3cee0a1dfb1add054f3765af748005d2839e5ffb872267361",
+   "note": "The grounds say 'plumage differences do […]'. The line names the tail pattern as one example, which they carry.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–28 cm",
+   "key_sha256": "36f5b184a554b96624d04c8d5c6865de420d5a386550ee23020e8e8f1313a722",
+   "note": "The grounds say 'measures from 19 […] ... in length'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 35–40 cm",
+   "key_sha256": "b907c83e299d7cdf6479d7e0b602f9f1fcd85e1c277a9df4f5c74ae847e06c03",
+   "note": "The grounds say 'spans 35–40 […]'. That is the wingspan, as the line's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 76–150 g",
+   "key_sha256": "cafc4cfeb831caf0fbadf8967784fe5b95f5ab72e6f43da440a243dcc3a2043a",
+   "note": "The grounds say 'Body mass ranges […]'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females are smaller than males in every measure of the body.",
+   "key_sha256": "1975125e2d363899c46ced18f5e2647fb65863f5de125320927b7938a9c3b92f",
+   "note": "The grounds say 'Females are smaller […].' The line's 'every measure of the body' says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "var1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the bird varies greatly in size: those bred in the south are much smaller than northern ones.",
+   "key_sha256": "c05e9faa574687b6c5c58a05260237a44d1883ca72e5347607a20b602f32e85a",
+   "note": "The grounds are Coues 1903, which says 'Varies greatly in size ... southern-bred birds much smaller than northern'. The line matches, including the source and year.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is yellow below and wears a black V on its breast; its white sides are streaked with black. Above it is mostly brown, with black streaks.",
+   "key_sha256": "f4f039dbfeb79132b866acd44732c9d13087243b495a21f0364e2244f78fc6c2",
+   "note": "The grounds say 'Adults have yellow […]' and 'upperparts are mainly […]'. The line keeps 'mainly' as 'mostly'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head has stripes of light brown and black, and the bill is long and pointed.",
+   "key_sha256": "64b1844558d8b7e52a82c4e26696758a72648f9cead04005d82cd1200f8ffece",
+   "note": "The ground says \"long pointed bill […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in grassland and prairie, and in pastures and hay fields too.",
+   "key_sha256": "11b4aa74bac4bb60b26909644e3ac240e9154c756560cb19f3c7a3e279563e10",
+   "note": "The ground gives \"breeding habitat is […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farmland suits it ideally, above all where tall grasses are left to grow.",
+   "key_sha256": "ccb3708d4cee79ae0f802ade4892e1d1abd91d51f6689ab7dc710b425569acf5",
+   "note": "The ground says \"ideally suited to […]\"; \"above all\" keeps the sense of \"especially\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it abundant everywhere in open country, and calls it “strictly terrestrial”: a bird of the ground.",
+   "key_sha256": "9e1b494a2425dcaf3e5ae8f3dbfe624490ae8abeecfac3da941c29b6d1bac418",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, so the year and kind of source are right. The book says \"everywhere abundant in open country\" and \"strictly terrestrial\"; \"a bird of the ground\" only glosses the second.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About three quarters of its food is animal: beetles, crickets and grasshoppers, for example.",
+   "key_sha256": "9611b2ec3cb7f99028e34673d2730e00f57a3250628760953e292200270c9c5b",
+   "note": "The ground says \"About three-quarters […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainly it eats arthropods. Seeds, berries and grain are on its menu as well.",
+   "key_sha256": "3365ff2449a4ef50ccd9330a35a3264c15a2e4537e480cbaa786c52e21217f10",
+   "note": "The grounds say \"mainly eat arthropods […]\" and \"They also eat […]\"; \"mainly\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the ground or among low plants, and sometimes probes with its bill.",
+   "key_sha256": "2e248a55dc9fb69f2008add6578405e07e8fb2d9ecea3f8c197450b20718ec2e",
+   "note": "The ground says \"forage on the […]\"; \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest lies on the ground, roofed over with woven grass. Plant stems and dried grass are what it is built of.",
+   "key_sha256": "862a8f1d59c4f3f935e00c4313a6774cbb1a08a59748c4eab727e28de1e956cc",
+   "note": "The grounds say \"on the ground […]\" and \"made of dried […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the nest is usually domed or covered in some way inside a clump of grass; its walls are thick, and it usually measures 6 or 7 inches across on the outside.",
+   "key_sha256": "aa97ee904a3a7d9924223c078c3b96a73a0118905602a4fee4422111d48611ce",
+   "note": "The 1903 Coues book says \"usually domed or covered in some way in the grass-clump\", \"thick-walled\" and \"measuring usually 6 or 7 inches across outside\"; the hedges are kept.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is set in a dip in the ground, one to three inches deep, in a pasture, a meadow or a hay field, or at the edge of a marsh.",
+   "key_sha256": "cf74ea8f4fda73d022282a4ba3712a1127bba6f8a5195f374ad9c4d822c3582e",
+   "note": "The ground says \"depressions 1 to […]\"; the line only leaves out the hoofprints.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs crystal white, speckled with reddish and purplish, and says the marks vary endlessly in size, number and shade.",
+   "key_sha256": "5fe8728db0d195f96e69f3691c289019cb599bed7d09164de9b997a90b9b056d",
+   "note": "Coues 1903: \"crystal white, rarely tinged, speckled with reddish and purplish, in endless variation of size, number, and shade of the markings\". The line only leaves out \"rarely tinged\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says two or three broods may be reared.",
+   "key_sha256": "c87eb4ac26e00f5701786ecdc7e463ee1266b7572dfb39cd4dd09b8a717e44ba",
+   "note": "Coues 1903: \"Two or three broods may be reared.\" The hedge \"may\" is kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the territory of one male, more than one female may nest. Nesting goes on all through the summer months.",
+   "key_sha256": "fa4e3f88ef4434f9675794a6364d6cdd827d7278f867f6430db8495b84e647d9",
+   "note": "\"There may be […]\" and \"Nesting occurs throughout […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it often feeds in flocks.",
+   "key_sha256": "4315c714b6428fbc6a6c5d6927d9d2b0dee05c9074c45a1a01d204535c04775e",
+   "note": "\"In winter, they […].\" The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “partially gregarious when not breeding”.",
+   "key_sha256": "8676cd631b377a69b85302579b9b59eca02f8bcb77c2dfec51a0751847e4cc1c",
+   "note": "Coues 1903: \"partially gregarious when not breeding\", quoted exactly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book says it “Breeds throughout its range”; a ruling of the map’s owner (7 Dec 2026) fills Canada and the main part of the United States, each whole, for a book’s “Eastern N. Am.” and for another region of North America named as a whole",
+   "key_sha256": "de2c377ecaf1d8c4ebdbe57f4c3c7d3a8211c04b267d1079ef79d35e44ff1c59",
+   "note": "The book says \"Breeds throughout its range\" of a range given as \"Eastern U. S. and British Provinces\", and \"British Provinces\" is an older name for Canada. I judged by the named ruling as the item asks; that the book means only part of each area (east, N. to about 54°) is no fault under the rule.",
+   "rests_on": [
+    "nest1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States and Canada are each filled whole, more land than the book means: it has the bird north only to about 54° and only as far as the edge of the Plains. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "a27f873b1f4fc593c5a464cff424c75cfffe043c714547b64c59785f05e4fb62",
+   "note": "The book gives \"N. to about 54°\" and \"extending to edge of the Plains\". The map's text lists these under \"Named in the book, not drawn\"; the grounds do not show the heading \"About this map\" itself, but they do show that list.",
+   "rests_on": [
+    "nest1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs from the east of North America to the north of South America, and there too the east is where it is most widespread. Across the middle of North America it overlaps the range of the Western Meadowlark.",
+   "key_sha256": "2243161abf0f2268f2593cd4313d1cd149e111f2e31068c2e34f74196053e0b2",
+   "note": "\"occurs from eastern […]\" and \"their ranges overlap […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of its range it stays all year round. Most of the birds of the north, though, fly south for the winter.",
+   "key_sha256": "a400cb267c6c6313c109ec23885fa0034a2df62e3800e1ebe46b59224f032778",
+   "note": "\"permanent resident throughout […]\". The hedges \"much\" and \"most\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it usually winters from the Middle States southward, and calls it “imperfectly migratory”.",
+   "key_sha256": "c470ed75e633e22fe3b5aa04930fcbfcafe669371668ab0eeae8c90f1d0631fa",
+   "note": "Coues 1903: \"winters usually from the Middle States southward; imperfectly migratory\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "El Salvador had its first record of the bird in 1993. In 2004 a pair was found breeding there, which confirmed that the bird is a resident of that country.",
+   "key_sha256": "83c25537d473c338b1bf831fdb3376abdff3aac46fa40b0cc5fc2070d1933f4e",
+   "note": "The grounds say \"In 1993 this […]\"; the line follows this exactly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts of Central America its range is growing: it spreads toward the Pacific side, the west, in farm-like areas.",
+   "key_sha256": "9419d225ce6b743b30c5de0a73718c9c332d821919c744703a0bd6f587aba2a2",
+   "note": "The grounds say \"its range is […] … in agricultural-type areas\"; \"farm-like\" is a plain rendering, and the line keeps \"some parts\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the forests in the east of North America were cleared, the number of these birds went up. Now it is shrinking, as there is less and less land that suits them.",
+   "key_sha256": "c3025e095f9e1f0c109de13d718d302381864a443f6ee73454fe18fa607a1a9d",
+   "note": "The grounds say \"numbers … increased as forests […]\" and \"are now shrinking […]\"; the line matches.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where marginal parts of farm fields are left to seed with grass, all grassland birds, meadowlarks among them, can find a place to nest. Cutting the hay later can also help them survive: it gives young meadowlarks a chance to fledge.",
+   "key_sha256": "63f5975d41753851712058b48e63a61c170009a26203f4c72fec45584dae23bf",
+   "note": "The grounds say seeding \"marginal areas of fields … can provide nesting […]\", and \"Delaying hay harvest […]\". The line keeps the \"can\" and adds nothing.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2",
+    "wp:Conservation_status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Nova Scotia it is a species at risk, and a conservation programme for farms aims to cut deaths by changing practices.",
+   "key_sha256": "2b6d208c59d91ef0dbb570139c85f9445bd9b8d33e2692ad7d3a56c4407c1a2b",
+   "note": "The grounds say \"species at risk […]\"; the line matches.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest may sit in a hoofprint that cattle have left in the ground.",
+   "key_sha256": "d626438eb02ed5f636b1b37a11f0c8a097b2e969ceca45c3dc7080a032df5cfc",
+   "note": "The grounds say nests are placed in ground depressions \"such as in […]\"; the line's \"may sit\" fits this as an example.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastern and Western Meadowlarks avoid sharing a territory, and will only breed with each other when mates are scarce. Such mixing is thought to be rare.",
+   "key_sha256": "9b16af5f97da1cb0c0c27360407cf4714bb7361a1626992696df6b08a8f1418e",
+   "note": "The grounds say \"Both species avoid […]\" and \"hybridization [is] thought to be rare\"; the line keeps the \"thought to be\" hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the nest is occasionally found at the end of a long archway.",
+   "key_sha256": "4e21fb45b6a9340b16f064ec82ddd9beddbaae862d208d4d2433e9b5fc5b863e",
+   "note": "The grounds quote Coues, Key to North American Birds, 1903: \"occasionally at the end of a long arch-way\". The kind of source, the year and the hedge are all right.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and named it Alauda magna: he placed it among the larks and pipits.",
+   "key_sha256": "a000f5716dfea4a9be82d100900ade88984d268c3ad15b43933dc7dc3a3bda00",
+   "note": "The grounds say Linnaeus described it in 1758 and \"placed it with […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He went by the large lark that Mark Catesby, an English naturalist, had described and pictured in 1729–1732.",
+   "key_sha256": "c6e612982b0865606a91fbc2f092a59b82cbd4f369fd17807440b274226b6769",
+   "note": "The grounds say Linnaeus based his […] was \"described and illustrated […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains magna as Latin for large, and gives the names Field Lark, Old-field Lark and Meadow Lark.",
+   "key_sha256": "5e6d3dc16498016589371b404c050c19900159438dfe61133333a7e6ea5dff2c",
+   "note": "The grounds give 'S. mag'na. (Lat. magna, large.) Field Lark. Old-field Lark. Meadow Lark.' from Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in the genus Sturnella, together with the Western and the Chihuahuan Meadowlark. Sturnella is a small form of sturnus, the Latin word for starling.",
+   "key_sha256": "4d108df29419c7dc17b9c6bd3cea9a5178178ff9fd41b55e6de6966125a47a9f",
+   "note": "The line matches 'now placed with […]' and 'a diminutive of […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Chihuahuan Meadowlark used to be counted as part of this species. A study of 2021 found significant differences in body form, voice and genes, and in 2022 the American Ornithological Society recognised it as a species of its own.",
+   "key_sha256": "c043448d08e76ef2151e3f1d3e39ae77364330c339a2bfddfb2a8b7f8781178a",
+   "note": "The line matches 'formerly considered to […]' and 'recognized as a […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”, and an insect that could as well be a grasshopper for “crickets”.",
+   "key_sha256": "62f38778d7e31ba4cf58a2db260c644e2209027cdb3dd0d618b24ad9bd4454dc",
+   "note": "'beetles' and 'crickets' are from the diet sentence. The reader saw an Egyptian scarab under 'beetles' and something 'like a grasshopper or a cricket' under 'crickets', both held as stand-ins.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to about 54°; mixing in the Upper Mississippi valley with neglecta, and extending to edge of the Plains”, and the map does not draw it: limits and a river valley: a line of latitude (“N. to”), the valley where it mixes with neglecta, and an edge that it reaches (“extending to”); no area of the map’s set has these names.",
+   "key_sha256": "9b113c54788e1c66ebf05c11514aa38745b2397c483dd5087346a6cbf1fde7f3",
+   "note": "'N. to about 54°' is a limit and 'extending to edge of the Plains' is an edge. 'the Upper Mississippi valley' is a river valley where it mixes with neglecta. None of these names an area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters usually from the Middle States southward”, and the map does not draw it: no area of the map’s set has the name “Middle States”, and “southward” is a direction.",
+   "key_sha256": "8eba7f1846878e0be16c55541eb0e02523933d1b5543dceea9249068415e4d2a",
+   "note": "'winters usually from the Middle States southward' joins a regional name, 'Middle States', to a direction, 'southward'. The map's set is not given here, so I took it that 'Middle States' is not one of its names.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903: for its “Eastern U. S. and British Provinces” a ruling of the map’s owner fills Canada and the main part of the United States, each whole. El Salvador is filled for a sentence of Wikipedia’s. The rest of Central America, of which a line below names only parts, and the north of South America, the range’s far end in the first line below, are not drawn.",
+   "key_sha256": "f4bbe425a6e568957316a1da835ced0ed0aae6c5adb0ae9c6195046696fddd91",
+   "note": "The map line gives 'Breeds: United States (main part), Canada. All year: El Salvador'. Wikipedia names 'northern South America' and 'parts of Central America', and neither is filled; the picture reaches only 4° N.",
+   "rests_on": [
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and British Provinces”. The legend’s word rests on: the book says it “Breeds throughout its range”; a ruling of the map’s owner (7 Dec 2026) fills Canada and the main part of the United States, each whole, for a book’s “Eastern N. Am.” and for another region of North America named as a whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d9d7a106a183c9440be022a90bdab9b9a70611075c40763ed8b4f2ff20c4affd",
+   "note": "'Eastern U. S.' names the United States, and under the rule a part may fill the whole. But the book's words as given never say it nests there; the quoted 'Breeds throughout its range' is not in the grounds. They speak only of 'winters usually from the Middle States southward' and 'when not breeding', so the Breeds word is not shown.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and British Provinces”. The legend’s word rests on: the book says it “Breeds throughout its range”; a ruling of the map’s owner (7 Dec 2026) fills Canada and the main part of the United States, each whole, for a book’s “Eastern N. Am.” and for another region of North America named as a whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f53e64b48a83b715c6ca024e015c3d74f0252206e5a5761cb3ea2c03243fa5c0",
+   "note": "'British Provinces' is an older name for Canada, and 'N. to about 54°' limits it to a part, which is no fault under the rule. But the given book words carry no statement that it breeds there; 'Breeds throughout its range' is not among the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” is filled and listed under “All year”, for these words of Wikipedia’s: “El Salvador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "db2486b4b15a1ecf1142775b41a1d81bcd9c2d66b69ab919e7aa7db47b514170",
+   "note": "'a breeding pair […]' names El Salvador as a place where the bird stays, with no hedge, which carries All year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "687a4e13560dd88289825cffb94509c9a646735661f109cd7b9224e48967fbf2",
+   "note": "The sentence says only that the bird is a 'species at risk […]', which is a provincial listing and not a Red List status. It gives no other IUCN status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Told apart by its song",
+   "key_sha256": "2be2639103741688c4c2e97097399641b6fff3b63cd8505f1f5ef88325728a02",
+   "note": "The grounds say 'the song is […]'. The title does not claim the song is the only way, and the plumage differences are noted beneath it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "nest1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length in a 1903 book",
+   "key_sha256": "90576c63103d7b3957c9db65eba346cc4727579d947cdd93a5550c765d9ec61d",
+   "note": "The 1903 book (Coues) gives 'Length of ♂ 10.00–11.00', which is 25.4–27.9 cm, and the row names it as the male's length.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length in a 1903 book",
+   "key_sha256": "83a39943da01fd3e1309629b4f6b814b68a983254f5c0f2209f3ef8b1ef37fcb",
+   "note": "The 1903 book gives '♀: Length 9.00–9.50', which is 22.9–24.1 cm, and the row names it as the female's length.",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread, in a 1903 book",
+   "key_sha256": "a9bca5f79f61130aed76fe5651e10a0e2e78079a2560627b2de834fcebab254c",
+   "note": "The 1903 book gives 'extent about 17.00' under the male (♂), which is about 43.2 cm. The extent is the spread wings, and the row keeps the hedge 'about'.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread, in a 1903 book",
+   "key_sha256": "68259aa045fc593fbf4de359f34573792aab8f10bf73971cf102daf614f075d5",
+   "note": "The 1903 book gives 'extent about 15.00' under the female (♀), which is about 38.1 cm, and the row keeps the hedge 'about'.",
+   "rests_on": [
+    "extf"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8d37585926a5331fad066c53aefaa7c055998f8fcf5866a1f10d59a77ca3e3a3",
+   "note": "Everything under the title is measurements (length, wingspan, mass, size differences) or plumage and bill descriptions. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "lenm",
+    "lenf",
+    "extm",
+    "extf",
+    "wp:Description/p1/s4",
+    "range1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7aeb413373d124993472b5d8c91de93992a3627b275704f06f93cd41750514c8",
+   "note": "Coues's 'Eggs 3–7, usually 4–6, oftenest 5' gives the number of eggs in a set, which is a clutch. The figure keeps the book's hedges.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and British Provinces”. The legend’s word rests on: “Breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "92cb33ae687984fd7f1cd266b17c4c7275a8fb98a82e9a25bed86f06adc98d95",
+   "note": "The book says the bird is found in “Eastern U. S.” and that it “Breeds throughout its range”, so Breeds holds. The book means only the eastern part of the main US area, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnella magna",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S. and British Provinces”. The legend’s word rests on: “Breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "703c545f507ffcd5ed888b553e51084448a1338ea05c9467e9ada0930c57662c",
+   "note": "“British Provinces” is the older name for the provinces of British North America, now Canada, and the bird “Breeds throughout its range”. The book means only the southern part, “N. to about 54°”, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  }
+ ]
+}

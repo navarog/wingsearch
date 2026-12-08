@@ -1,0 +1,26 @@
+{
+ "bird": "Garrulax leucolophus",
+ "files": {
+  "sections/wikipedia/White-crested_laughingthrush.html": {
+   "url": "https://en.wikipedia.org/wiki/White-crested_laughingthrush",
+   "fetched": "2026-12-07T12:37:02Z",
+   "bytes": 183807,
+   "sha256": "929fb9b03dbc53edaddabeb6b2f37617ae767665e7ea217c53faa61946056c5a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q862812.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q862812.json",
+   "fetched": "2026-12-05T00:44:10Z",
+   "bytes": 142385,
+   "sha256": "6230f92ef5e3c41153570ef6ca11ef9eecc1f370cbc464f4f5f85a7d38e47a3f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q862812.html": {
+   "url": "https://www.wikidata.org/wiki/Q862812",
+   "fetched": "2026-12-07T12:37:39Z",
+   "bytes": 516472,
+   "sha256": "50a8ec6cf60898a9fc069d7ff74394ec8563737ce6fadaad282736a08e7b1bfd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

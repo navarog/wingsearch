@@ -1,0 +1,954 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Vanellus miles",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nesting season this bird defends its ground by swooping at intruders. That is what it is known for.",
+   "key_sha256": "ef3e5a21231f31e7fad7df3f835622769c81fd2e635923a7071dbb33aef8caec",
+   "note": "The source says it \"is known for […]\" and that the pair \"defends their […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nesting pair first calls loudly and spreads its wings, then swoops, fast and low.",
+   "key_sha256": "d0f3d09f24462d75aae44da56f89dc4f6d1325aa139c12291b954a784345a090",
+   "note": "The source gives the same order: \"calling loudly, spreading […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It strikes with its feet if it must, and uses the yellow spur on its wing joint against animals on the ground.",
+   "key_sha256": "2c289e2226f220e23aeee4732dafdd189703e9dc8aec48836e2cc7f767938e63",
+   "note": "The source has \"striking at interlopers […]\". \"If it must\" keeps the hedge \"if necessary\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 30–37 cm",
+   "key_sha256": "4a12be8f9da3a3a4cbcb43ea1c238536f7fff66b99a31f63708aff03175e40ff",
+   "note": "The source has \"measures from 30 […] ... in length\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 75–85 cm",
+   "key_sha256": "66cad1f540ffd2b2211f9b4d01b38cdc20f1d384f81673321d9f98439398b371",
+   "note": "The source has \"has a wingspan […]\". \"Wings, spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No bird of its family, the Charadriidae, is larger.",
+   "key_sha256": "a9ba814149e3b6f96575aca4ae5320b9b32c44e067f2d4e9f51641f896d02725",
+   "note": "The source has \"the largest representative […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "forms1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two forms: miles, of New Guinea and northern Australia, and novaehollandiae, of Australia’s southern and eastern states and of New Zealand.",
+   "key_sha256": "bff2c075779e24c8855a352540fd6a23ee22e3b020d9fcd5f136da2af4b90fd9",
+   "note": "The source has \"two subspecies\": miles \"from northern Australia […]\", and novaehollandiae \"found in the […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "w-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, form miles: 191–300 g",
+   "key_sha256": "0f134b792283f483e67308ca763bc619b84d77920cf3d631b048150f43fc8135",
+   "note": "The source has \"The nominate subspecies […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "w-s",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, form novaehollandiae: 296–412 g",
+   "key_sha256": "f5a3d8d1817a948efb972e7d7d09843af5a55c543a043d239c294d1e3ea8be9b",
+   "note": "The source has \"the southern race […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Miles has a neck that is white all round and large yellow wattles; its male has a distinctive mask.",
+   "key_sha256": "24292f94aaee6392e30a11a88237bc0c1a2b4ebcf64c7b4e18e786d012a4f5df",
+   "note": "The source has \"an all […]\". The line leaves out the male's larger wattles, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Novaehollandiae has smaller wattles and a black stripe on its neck.",
+   "key_sha256": "53352fddcd556dcb559c142743c5155021fcccd74269429ae7982feabf21ba42",
+   "note": "The grounds say V. m. novaehollandiae \"has a black […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "booklook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives the form miles, its “Masked Plover”, longer legs and much bigger fleshy wattles round the eyes than its “Wattled Plover”.",
+   "key_sha256": "c5e8f7abe81c8c4c55fa8cfb5668047861db4d1fbdc986b9f7b4f811945ea723",
+   "note": "Gould 1865 says Masked Plover (miles) has \"more lengthened legs\" and wattles \"much more extensively developed\" than \"that species\", which he also calls \"the Wattled Plover\".",
+   "rests_on": [
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wetland edges and other open, moist places are where it is most common. It is adaptable, though, and can often be met in surprisingly dry country.",
+   "key_sha256": "b7a249afaed5a94b5af63fbe011d64d736be0ae75ff538476682f6376ec56053",
+   "note": "The grounds say \"most common around […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "habbook1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has the form miles very common on the Cobourg Peninsula: in swamps, by lakes and in open spots among the mangroves.",
+   "key_sha256": "bcbcedff7a5a1a498a2d499d1ef8af89db46482da6684e2106a833ba7c52de14",
+   "note": "Gould 1865 says \"a very common bird in the Cobourg Peninsula, inhabiting swamps, the borders of lakes, and open spots among the mangroves\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground, where it passes most of its time: worms and insects, for example.",
+   "key_sha256": "b42c10896c78a9623a6eeafcf574881c5081c446e416a0841ed93ebab6fd1ece",
+   "note": "The grounds say \"spends most of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "foodbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book, of the form miles: in marshes it eats water beetles and small crustaceans; on the plains of the interior, whatever insects it finds there.",
+   "key_sha256": "64b28afd9ab9c70e0c656f5a950ff4098cc4e584929470ee5c327a1c1b6617b5",
+   "note": "Gould 1865 says \"aquatic coleoptera and small crustaceous animals\" in the marshes, and on the interior plains \"the kind of insect-food it may find there\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "grow2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chick fully grown after: 4–5 months",
+   "key_sha256": "8573be8a74ca4dd031a9efe5b0fca682138b68d66d61be08433ee6d8f2ad3a44",
+   "note": "The grounds say \"reaches full growth […]\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s9"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will nest on nearly any open ground: a suburban park or garden, a school oval, even a supermarket car park or a flat roof.",
+   "key_sha256": "c271009d7406ab5358c006e845016b02d0bfcd359a506fd82e38307098cf9275",
+   "note": "The grounds say \"almost any stretch […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it breeds once the winter solstice (21 June) is past, sometimes earlier.",
+   "key_sha256": "aa726e45821651c51029b2299d8838e51c833c7a3d7e3a1939ff2b00564e727e",
+   "note": "The grounds say \"Breeding usually happens […]\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book, of the form miles: the eggs lie in a hollow on the bare ground. They are dull olive-yellow, with dark spots and markings all over.",
+   "key_sha256": "7ee20d607622472df6e9695608a8addf68f62b238d3fd5e68b70d706ffe82670",
+   "note": "Gould 1865 says the eggs are \"laid in a hollow on the bare ground\" and are \"dull olive-yellow, dashed all over with spots and markings of blackish brown and dark olive-brown\"; the line leaves out the salt-marsh setting, which is no fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has many calls, which may be heard at any hour of day or night: calls to its young, courtship calls, a warning call.",
+   "key_sha256": "2958dd11b4bed10c5ea32264e930458969bafc3ee2acb7687c690da4d66c47ae",
+   "note": "\"a wide range […]\" with warning, courtship and calls to its young listed. The line gives a fair subset.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the form miles rather noisy: its frequent note is not unlike “Al-ga-ra-ra”, its name among the Aborigines of Port Essington.",
+   "key_sha256": "e087ca25b02bc5bf3a9f4c5bf1cdb28b3f27c79a0c3bd14c15e7cef872cfecb2",
+   "note": "Gould 1865, of the form miles: \"rather a noisy species, frequently uttering a note, which is not unlike its native name\" and \"Al-ga-ra-ra, Aborigines of Port Essington\". Source kind and year match.",
+   "rests_on": [
+    "voice1",
+    "native1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most vicious attacks fall on other birds, ravens for one, and on dogs and cats. People are struck much more rarely.",
+   "key_sha256": "3d2c51e1b85607968aaa532ca1c92c97035a774fb87b360f3c6c4724116f7fc8",
+   "note": "\"Attacks are most […]\" and \"Strikes are much […]\". The line drops the reason, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer and autumn it is a shy, harmless bird.",
+   "key_sha256": "757ab47ebe4db203fcb648cee28fe095ef181970f65c94697e2fd965617fc36f",
+   "note": "\"Masked lapwings are […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mainland Australia is filled whole, for the book’s two species together: today’s two forms of the bird. The book has one in the northern parts and the other in the southern.",
+   "key_sha256": "8907554c281d1ea7f3cef148241d9d43822e71df00e47fd69613cca01abe8993",
+   "note": "Gould 1865: \"Two species of this beautiful form inhabit Australia, one the northern and the other the southern parts of the country\". The grounds tie them to the forms novaehollandiae (Wattled Plover) and miles (Masked Plover), so together they carry Lives for the main part of Australia.",
+   "rests_on": [
+    "two1",
+    "H:s",
+    "H:w"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to Australia, above all the continent’s north and east, to New Guinea and to New Zealand.",
+   "key_sha256": "3ebf5ddfb3f6fe5a94a94cd135fb89a8bf9915504644ed44e0e791af7727aafa",
+   "note": "\"native to Australia […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Novaehollandiae reached Southland, in New Zealand, by itself in the 1930s. It has since spread through the whole country, where it counts as a native that introduced itself.",
+   "key_sha256": "33119d4e5eb6b5fcf828eee99d4a24d47b283244aaf5ca4a5ed82a04933ec828",
+   "note": "\"spread naturally to […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a common bird and a conspicuous one.",
+   "key_sha256": "3eb497516e35489f1691381bb6abda58cb60f06930dc65ea31f530682601e044",
+   "note": "\"a large, common […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some, above all in suburbs where people live, may never breed with success: cars, pets and people on footpaths disturb them more there.",
+   "key_sha256": "19118b31eb6aa79ddfef6a7d505b9aebe12f69532760b1f86723ce3dce56a933",
+   "note": "\"Some masked lapwings […]\". The hedges \"some\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s6"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it lives: about 16 years",
+   "key_sha256": "9bffab851d286b20410cbf8b20a9d0889b6b69664482723b6192a26519711bc8",
+   "note": "\"Their lifespan is […]\". \"About\" keeps the hedge, and the name fits.",
+   "rests_on": [
+    "wp:Behaviour/p2/s10"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many people believe that its spur can inject venom. That is a myth, and false.",
+   "key_sha256": "d1da0bd9528561c38713f010165e9cd4e2103df19218d6afa3b108ebcd11e532",
+   "note": "\"widely believed myth […]\" is carried by \"Many people believe … That is a myth, and false.\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may trick a possible predator: it fiercely guards a nest that does not exist, or hops on a single leg, and so draws eyes away from the real nest.",
+   "key_sha256": "09fb6cc5c56ac848302c04706b698b475c65b8ecf01266c2fe0c90aa7b677ff4",
+   "note": "The hedge \"may\" is kept. \"potential predators\", \"fiercely protecting a […]\" are all carried; leaving out the chicks is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because its life is on the ground, it stays alert all the time; it rests, yet never sleeps properly.",
+   "key_sha256": "6fd20d7c16076b951acd4787e431b8daa15694b926d495fec81f44c1e233acc6",
+   "note": "\"Since the bird […]\" is matched closely.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is masked plover; where it is native it is often called just “plover”, or spur-winged plover. Yet lapwings are not classed with the plovers: they have a subfamily of their own.",
+   "key_sha256": "20a5a7377477613bf3fbfd8054e3c06c2e04cbbe19929cbd86445686043a1f78",
+   "note": "\"also known as […]\" and \"classified to their […] … plover subfamily\" are kept, with the hedge \"often\" intact.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Miles is Latin for “soldier”; Vanellus means “lapwing” in Modern Latin.",
+   "key_sha256": "f2d0a680b758edf6e84301c461b3abcc35956546ca63f709a5104e42029e1064",
+   "note": "\"miles is the […]'\" and \"Vanellus is the […]'\" are both stated as in the grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s10"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book counts the two forms as two species: the Masked Plover, today’s form miles, and the Wattled Plover, today’s novaehollandiae.",
+   "key_sha256": "1d0f875d6921aa2e2cbff11231d3c4bea65bde85321d8f7c19acd4b45e4479b9",
+   "note": "Gould 1865 lists \"Sp. 501 … Masked Plover\" (form miles) and \"Sp. 500 … Wattled Plover\" (form novaehollandiae), and says \"Two species of this beautiful form inhabit Australia\"; the year and kind of source are right.",
+   "rests_on": [
+    "H:s",
+    "H:w",
+    "two1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some parts of New South Wales, it says, the Wattled Plover was called the Alarm-bird, for it rises screaming when an intruder comes.",
+   "key_sha256": "c30a8db2983936d66d6e09ecf20351bf49d03405051f785132fa4cfc6c79ab45",
+   "note": "\"In some parts of New South Wales … the name of the Alarm-bird from its rising in the air, flying round and screaming at the approach of an intruder\" is said of the Wattled Plover (novaehollandiae), as the line says.",
+   "rests_on": [
+    "alarm1",
+    "H:w"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Novaehollandiae, the southern form, is the larger.",
+   "key_sha256": "f7c2e75c5c4dc5bc95fde6d793ad949bde270d2d8c89505485c24887e1591146",
+   "note": "\"the southern race […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”; a shrimp for the words of an 1865 book, on the form miles.",
+   "key_sha256": "d15ef41b5ead3b80a298fcdd5f0a3235206afaae5dfa5b57d9985e2cc17c298c",
+   "note": "The beetle picture stands under \"insects\" and the shrimp under \"small crustaceous animals\", which are the words of Gould 1865, p. 221, said of the form miles. The shrimp picture is unread, but the line claims only what it stands for.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “I did not observe it in Tasmania”, and the map does not draw it: the book says this of the form novaehollandiae, which its writer did not see there; he only thought it not improbable that it would be found there later.",
+   "key_sha256": "d5f0913c4eda8d2add5dd409c2cfc8d114fb7b87a1516b53da26bbe404e7326f",
+   "note": "\"I did not observe it in Tasmania, but it is not improbable that it will hereafter be found\" is said of the form novaehollandiae; the note gives both its scope and its hedge correctly.",
+   "rests_on": [
+    "tasmania1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some of the islands in Bass’s Straits, particularly on Green Island”, and the map does not draw it: the islands of a strait, one of them by name; no area of the map’s set has these names.",
+   "key_sha256": "6c077cc01545d1a7075a17de92d6213ac3bd74a0a796190ea3e29c3158ec88b1",
+   "note": "The book names \"some of the islands in Bass's Straits, particularly on Green Island\". That is a group of islands and one island, not the name of a land of a map set, so leaving it undrawn is right.",
+   "rests_on": [
+    "common5"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Cobourg Peninsula”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "b9b5c0088e53f6972bc62e32e7e1b4837bf9a95a0ad89509243d4e8043471ead",
+   "note": "The book says \"a very common bird in the Cobourg Peninsula\". A peninsula is not named as an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Breaker Inlet”, and the map does not draw it: an inlet; no area of the map’s set has that name.",
+   "key_sha256": "30a893aa6f5dcc61a6d4b7fd3421a980df7197a2d683482b186cc4cfa90c9dcd",
+   "note": "The book says \"found this beautiful little wader at Breaker Inlet\". An inlet is not an area of the map's set.",
+   "rests_on": [
+    "spur1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Mainland Australia is filled from a book of 1865, New Zealand for a sentence of Wikipedia’s. New Guinea, named in the first line below, is left plain: the map has no area of that name. Tasmania is plain too: the book’s writer did not observe the bird there.",
+   "key_sha256": "077f17a6561aa70bbaffb9c5bdee06e04d23383a2a0842003d607be67f130582",
+   "note": "These parts are carried: Australia is filled from Gould 1865 (\"inhabit Australia\"), New Zealand from the Wikipedia sentence, and Tasmania is left plain because of \"I did not observe it in Tasmania\". But the grounds do not give the map's set of names, so \"the map has no area of that name\" for New Guinea cannot be checked.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabit Australia, one the northern and the other the southern parts of the country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "edeef3933aeb602137e38a1e8741cd01b4a069548b7938db21883be1d007d78a",
+   "note": "Gould says the two forms \"inhabit Australia, one the northern and the other the southern parts of the country\". This names Australia as a place where the bird is found, so \"Lives\" fits. The book together covers north and south, and partial coverage is no fault under the rule.",
+   "rests_on": [
+    "two1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ff7ffad33c4c3a89c29cf0bdbc672cdc883a56996e67bb7ac42ff09802e5d5e7",
+   "note": "The sentence says the bird is \"native to Australia ..., New Zealand and […]\", with no hedge on New Zealand.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The swooping guard",
+   "key_sha256": "55f3769c04a1d9bcd3ab71f28417934cd38d67137233834a186485c3c0a87fef",
+   "note": "The article says the bird is \"known for […]\" and that \"the nesting pair […]\". This carries \"The swooping guard\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9c9e37d1312dd183910bb19dd123f6d65d95760eabb541e89199a51a32dfabb8",
+   "note": "What stands under the title is length, wingspan, weights, wattles, neck and mask, all of size and appearance. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "range1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "40bb0438d70e9d61a6d2a965ca294a1fd5ba85f95daa50eaf88b8f388544bc22",
+   "note": "Wikidata gives \"litter size: 4\", sourced to \"The worldwide variation in avian clutch size\". So the figure is a clutch size of eggs.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "793b853bfe29b79b1def2cb2e514930bf1e38984abaf818e0cbd4559fae07c51",
+   "note": "The figure 4 comes from Wikidata's item Q839366 (\"litter size: 4\").",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book, of the form miles:",
+   "key_sha256": "21c1f8c701e2604ba302fd3cfbc82dbf3e986844d2581b0c2af6642976a5524d",
+   "note": "The ground is John Gould's Handbook to the Birds of Australia, 1865, 'of the form miles', and it gives the eggs as 'two or three in number'. The label names that kind of source, its year and the form correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "03866a04f4d305134df7c9339c7b3c6a57d13ef738a7445ad49558d9704239e9",
+   "note": "Wikidata gives 'mass: 32 gram' with the role 'birth weight'. The name 'Weight at birth' says exactly that.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "18466a96b7ddbc26bfdb6d4299c7483959f77a38de876eb7d6efe192515a4821",
+   "note": "The 32 g figure comes from Wikidata's item Q839366, so 'Wikidata's figure' is accurate.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cf84a0a756156b37d2920213e6e12ac7bdc69382fce982f335565766240f4160",
+   "note": "The lines under this title speak of its calls ('wide range of calls', 'noisy species'), its attacks and its shyness in summer and autumn. 'Behaviour and voice' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "voice1",
+    "native1",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "ca45d41c9f916c40b065a412b7bbd8e8685c461e8c9d762baf42cb3195168e03",
+   "note": "Under this title stand the IUCN status 'least concern', the bird's commonness, breeding failure in suburbs and 'lifespan is approximately […]'. These fit 'Conservation and life span' without claiming more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p2/s6",
+    "wp:Behaviour/p2/s10"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Mainland Australia is filled from a book of 1865, New Zealand for a sentence of Wikipedia’s. New Guinea, named in the first line below, is left plain: no place of this map bears that name. Tasmania is plain too: the book’s writer did not observe the bird there.",
+   "key_sha256": "ebcebb18ce03c95f3c437b00ccd7676235dab3ce91552956fbdd91895cd35d52",
+   "note": "The map's rule supports \"Lives: Australia (main part), New Zealand\", and Gould's \"I did not observe it in Tasmania\" (1865, of novaehollandiae) supports the Tasmania clause. But the grounds do not give the map's set of place names, so \"no place of this map bears that name\" for New Guinea cannot be checked, and the picture's extent (to 8° S) may take in part of New Guinea.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Mainland Australia is filled from a book of 1865, New Zealand for a sentence of Wikipedia’s. New Guinea, which the first line below names too, is not filled: the legend has no place for it. Tasmania is not filled either: the book’s writer did not observe the bird there.",
+   "key_sha256": "8fab49c907d3674f630ccec491897298ea20ed99acf8981c0c67b66d5a8698d7",
+   "note": "Gould's 'inhabit Australia' carries mainland Australia, Wikipedia's 'native to ... New Zealand' carries New Zealand, and 'I did not observe it in Tasmania' (said of novaehollandiae, a subspecies of this bird) fits leaving Tasmania unfilled. But the reason given for New Guinea, 'the legend has no place for it', is not shown by any ground: no list of the map's areas is given, and the picture's span (8° S to 55° S) does not settle it.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Mainland Australia is filled from a book of 1865, New Zealand for a sentence of Wikipedia’s; the map lists these two places and no other. New Guinea, which the first line below names too, is not filled. Tasmania is not filled either: the book’s writer did not observe the bird there.",
+   "key_sha256": "0d6a628adc8a73cfc93bccb83be7958b8523acdeaeee8eadf3b7f6d8c3c8571e",
+   "note": "Most of the note matches its grounds. The map gives \"Lives: Australia (main part), New Zealand\"; Gould's book is of 1865; the Wikipedia sentence names New Zealand; New Guinea is not filled; and Gould writes \"I did not observe it in Tasmania\". But the claim \"the map lists these two places and no other\" is at odds with the map's own list \"Named in the book, not drawn: … Tasmania; … Bass's Straits … Cobourg Peninsula; … Breaker Inlet\", so it holds only if it means filled places.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Mainland Australia is filled from a book of 1865, New Zealand for a sentence of Wikipedia’s. New Guinea, which the first line below names too, is not filled. Tasmania is not filled either: the book’s writer did not observe the bird there.",
+   "key_sha256": "6a0091cc897203747280b5a72bfe18b6558d6db7be02a089e81e64fee9b22de0",
+   "note": "Gould (1865) says the genus's two species, the Wattled and Masked Plovers, 'inhabit Australia', and the map fills 'Australia (main part)' from that. New Zealand rests on the Wikipedia sentence 'native to Australia ..., New Zealand and […]'. The map leaves New Guinea unfilled even though the page's first line names it, and lists 'I did not observe it in Tasmania' as named but not drawn. Gould says that of the form novaehollandiae, which is a form of this bird, so 'did not observe the bird there' holds.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”; a shrimp for the words of an 1865 book, on the form miles.",
+   "key_sha256": "0663934f9937c97751a40e73c01c1f38c8656f365c0161a1dfce430d011cfcfe",
+   "note": "The beetle picture (a scarab) stands under \"insects\" from the article, and the shrimp stands under \"small crustaceous animals\". Those words come from Gould's Handbook to the Birds of Australia, 1865, p. 221, which the grounds mark \"of the form miles\", so the book's kind, year and form match.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Mainland Australia is filled whole, for the book’s two species together: today’s two forms of the bird. The book has one in the northern parts and the other in the southern.",
+   "key_sha256": "75c29b6f4d586bef572ddbea52d2a79beedb4826d019cdce67f8a7cc76ab892b",
+   "note": "Gould: \"Two species of this beautiful form inhabit Australia, one the northern and the other the southern parts of the country\". The grounds tie the Masked Plover to the form miles and the Wattled Plover to novaehollandiae, and the legend fills Australia (main part) for these words.",
+   "rests_on": [
+    "two1",
+    "H:s",
+    "H:w"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "Mainland Australia is filled from a book of 1865; Tasmania, New Guinea and New Zealand for a sentence of Wikipedia’s. New Guinea is filled as three areas: the main part of Papua New Guinea and the Indonesian provinces of Papua and Papua Barat. Tasmania is filled for Wikipedia’s “Australia”, though the book’s writer did not observe the bird there.",
+   "key_sha256": "66319ef03fce91d048fc772f07a970627ac8beec01e52ac0c0fc02574c130508",
+   "note": "The legend does fill Australia (main part) from the 1865 book and New Zealand, New Guinea (as Papua New Guinea main part, Papua, Papua Barat) and Tasmania from Wikipedia's \"Australia\". The book's \"I did not observe it in Tasmania\" is also there, though it is said of novaehollandiae. But \"Indonesian provinces\" is not named anywhere in the grounds.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6ce206facc524126d139799f0a28440e347e3dd5f2df3f17bfa5e9447ed47ef6",
+   "note": "\"native to Australia ..., New Zealand and […]\" names New Guinea plainly as a land of the bird, with no hedge. Under the 6 Dec 2026 ruling, a name holding several areas of the set fills all of them.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "02ba4b45c82f6a7a644b8f7025967702fd5016c6f47aa18ef7ca6796c7845074",
+   "note": "\"native to Australia […])\" names Australia without a hedge on presence; \"particularly\" only stresses where the bird is most found. Under the 6 Dec 2026 ruling, the name fills both of its areas, the main part and Tasmania.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "642",
+   "verdict": "doubt",
+   "line": "Mainland Australia is filled from a book of 1865; Tasmania, New Guinea and New Zealand for a sentence of Wikipedia’s. New Guinea is filled as three areas of the map: the main part of Papua New Guinea, Papua and Papua Barat. Tasmania is filled for Wikipedia’s “Australia”, though the book’s writer did not observe the bird there.",
+   "key_sha256": "2bc38e4d70ba6be12c8c10104f965344100715ff2c8ca5b7f085b834189cf51c",
+   "note": "Most of the note matches its grounds: Gould 1865 says the two species \"inhabit Australia\", Wikipedia's sentence names \"Australia … New Zealand and […]\", and the map lists Papua New Guinea (main part), Papua and Papua Barat. But Gould's \"I did not observe it in Tasmania\" is given as said \"of the form novaehollandiae\", so the line's \"did not observe the bird there\" may say more of the whole species than the book does.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Vanellus miles",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "643",
+   "verdict": "true",
+   "line": "Mainland Australia is filled from a book of 1865; Tasmania, New Guinea and New Zealand for a sentence of Wikipedia’s. New Guinea is filled as three areas of the map: the main part of Papua New Guinea, Papua and Papua Barat. Tasmania is filled for Wikipedia’s “Australia”, though the book’s writer did not observe the form novaehollandiae there.",
+   "key_sha256": "d547e58815a2423a13a65f0f4b1a888065a5c1103cd10b9915e36f7620c57a8e",
+   "note": "Gould 1865 says the genus's two species 'inhabit Australia', so the book carries mainland Australia. The Wikipedia sentence 'native to Australia ..., New Zealand and […]' carries New Zealand, New Guinea as its three map areas, and Tasmania within 'Australia' (by the two-area ruling). Gould's 'I did not observe it in Tasmania', said of novaehollandiae, matches the note's last clause.",
+   "rests_on": [
+    "two1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "tasmania1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

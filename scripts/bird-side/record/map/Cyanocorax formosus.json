@@ -1,0 +1,13 @@
+{
+ "bird": "Cyanocorax formosus",
+ "fills": [
+  {
+   "area": "MX-JAL",
+   "kind": "lives",
+   "words": "Jalisco",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

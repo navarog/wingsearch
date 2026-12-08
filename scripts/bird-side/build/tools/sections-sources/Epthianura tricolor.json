@@ -1,0 +1,26 @@
+{
+ "bird": "Epthianura tricolor",
+ "files": {
+  "sections/wikipedia/Crimson_chat.html": {
+   "url": "https://en.wikipedia.org/wiki/Crimson_chat",
+   "fetched": "2026-12-07T12:26:56Z",
+   "bytes": 119675,
+   "sha256": "bae24ce017cfb470d0e5d9c0c76d25d99cb05c24b101ac75bcefbaf1137153d8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1059525.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1059525.json",
+   "fetched": "2026-12-05T03:01:36Z",
+   "bytes": 117400,
+   "sha256": "1abba167c332a617da6bda1a9757427b4941f9d8f31fe5514626d56755d02fa9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1059525.html": {
+   "url": "https://www.wikidata.org/wiki/Q1059525",
+   "fetched": "2026-12-07T12:27:07Z",
+   "bytes": 426788,
+   "sha256": "7897c7473706d107a29f2c4d402df5565f568cbe7232c4a035546cab0fd9d35b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

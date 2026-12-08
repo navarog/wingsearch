@@ -1,0 +1,26 @@
+{
+ "bird": "Progne subis",
+ "files": {
+  "sections/wikipedia/Purple_martin.html": {
+   "url": "https://en.wikipedia.org/wiki/Purple_martin",
+   "fetched": "2026-12-07T12:36:52Z",
+   "bytes": 256912,
+   "sha256": "19bb4fd4280418ec3b67bbbbcb90cc97ba4cb7cdcc282706158d2158f29b849b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1062485.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1062485.json",
+   "fetched": "2026-12-05T02:45:05Z",
+   "bytes": 153858,
+   "sha256": "5cfdd6bec23632f95d891021b461e878bb875c42ea4614b4bda733511f871808",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1062485.html": {
+   "url": "https://www.wikidata.org/wiki/Q1062485",
+   "fetched": "2026-12-07T12:37:28Z",
+   "bytes": 571989,
+   "sha256": "b6c521fc8069b7d925e8910b76c729040f69eccd8fac737dc95dd73d3129f00a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

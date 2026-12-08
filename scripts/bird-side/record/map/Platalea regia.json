@@ -1,0 +1,56 @@
+{
+ "bird": "Platalea regia",
+ "fills": [
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "tolerably common on the eastern and northern coast of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "SLB",
+   "kind": "lives",
+   "words": "Solomon Islands",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Indonesia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "although a rare visitant there, it has been killed within the colony of New South Wales",
+   "why": "the state gets no fill of its own: the book has heard of the bird there only as a rare visitant, and the state lies inside Australia, which the map fills whole",
+   "fact": "nd1"
+  },
+  {
+   "words": "Moreton Bay",
+   "why": "a bay, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Port Essington",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

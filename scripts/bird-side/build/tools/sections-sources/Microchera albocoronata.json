@@ -1,0 +1,26 @@
+{
+ "bird": "Microchera albocoronata",
+ "files": {
+  "sections/wikipedia/Snowcap.html": {
+   "url": "https://en.wikipedia.org/wiki/Snowcap",
+   "fetched": "2026-12-07T13:57:32Z",
+   "bytes": 137304,
+   "sha256": "877809216e4d3b97829bbbfdb409f7d9f7adc83f8ba932a370d42c88e4656cd4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q524681.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q524681.json",
+   "fetched": "2026-12-05T05:40:31Z",
+   "bytes": 116184,
+   "sha256": "2a4a992a0e89ad80ebd9bb0bcc5230cc12513e0d4a9f2e5c735d862609e4803e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q524681.html": {
+   "url": "https://www.wikidata.org/wiki/Q524681",
+   "fetched": "2026-12-07T13:57:37Z",
+   "bytes": 422512,
+   "sha256": "da0bac343c8f116fbea4b044a91bf8d437c6f2237636487e460330002d8a9e5d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

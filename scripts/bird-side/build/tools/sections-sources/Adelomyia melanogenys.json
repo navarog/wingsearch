@@ -1,0 +1,26 @@
+{
+ "bird": "Adelomyia melanogenys",
+ "files": {
+  "sections/wikipedia/Speckled_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Speckled_hummingbird",
+   "fetched": "2026-12-07T13:56:19Z",
+   "bytes": 209156,
+   "sha256": "bae2ebe383fe9d67464cc78921052ba5738fe5c57277177bb93c988d62f12f55",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q503619.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q503619.json",
+   "fetched": "2026-12-05T05:40:41Z",
+   "bytes": 114684,
+   "sha256": "e84d93787c3797f3b22e6a39044bbc14d7530e13a1e38a943d45e411e7b569ca",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q503619.html": {
+   "url": "https://www.wikidata.org/wiki/Q503619",
+   "fetched": "2026-12-07T13:56:24Z",
+   "bytes": 419446,
+   "sha256": "cc79901cd1d984a5eaad103546e144ee9801ebe3a041fa830f21f975de3e58e7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,965 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Samoan this small dove is the manumā. The name is mostly understood as “shy bird”.",
+   "key_sha256": "226e575ac9f0c56aa22e275d685044d181f251f2b00f1c3eeb318c47354b75fb",
+   "note": "The grounds say 'also known as […]\"' and 'It is a […]'. 'Mostly' fairly renders 'generally'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Indigenous_names_and_traditional_uses/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Anthropologists think it went with high chiefs: a pet, special or sacred, and not food.",
+   "key_sha256": "f1e5848b2a0af01638ec902fd06c8c3fd319be1a981e88159176d51430f51df6",
+   "note": "The grounds say 'Anthropologists believe that […]'. The line keeps the hedge ('think').",
+   "rests_on": [
+    "wp:La_Pérouse_Expedition_(c._1787)/p6/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In December 1787 a French explorer, La Pérouse, reached the Samoan Islands. Samoans brought a tame, colourful little dove on board.",
+   "key_sha256": "d17b333dd274ce420c5a1c00a7ad4cb91835937d503d2f3480d874d7987c5037",
+   "note": "The grounds say 'In December 1787 […]' and 'the Samoans brought aboard ... a remarkably colourful […]'.",
+   "rests_on": [
+    "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His account calls it so tame that it would eat out of a hand, and even out of a mouth. Historians and anthropologists now take it to be the manumā.",
+   "key_sha256": "f5ed32dececc77f854dd122835b44662df2a166ee5e00aabe7856f673e279cc1",
+   "note": "The grounds say 'tame enough to […]'.",
+   "rests_on": [
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s2",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 23 cm",
+   "key_sha256": "e9fe59f0162bcb6ed05e973cbc6e4473af5d1ea583255060bc334b18502f65fd",
+   "note": "The grounds say '23 cm (9.1 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "w1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in one sentence: about 90 g",
+   "key_sha256": "f4392e98e5c016f5b640076af2f446a8a0a7880050cbe382087120df97e5bbf9",
+   "note": "The grounds say 'Adults weigh about […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "w2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight in another sentence: about 110 g",
+   "key_sha256": "d793e6f00bc9d64febbca2ce9abdedcb3496ef7c1a422aac6f4dbcafbf1e9349",
+   "note": "The grounds say 'weigh about 110 g'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is pale yellow-white. His crown is bright red, and a broad bar across his back is red too.",
+   "key_sha256": "d51634474a444cc4f10b009c5c98896330906ed1e49f33a6d1858e8ac255b20a",
+   "note": "The grounds say 'males have a […]', 'a bright red crown ... and a broad […]', and 'male featuring ... a rose-red […]'. Together these carry a red crown and a broad […] for him.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is green, darker on the back and greyer on the head and breast; her crown is red. Green helps her hide among thick leaves.",
+   "key_sha256": "48dafbdea8efd6deb9014009a08fce5e8a8e152fe942e9619a489654222045aa",
+   "note": "The grounds say 'The female is […]', 'The crown is red' and 'The green feathers […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the tail she is yellow in Fiji and Tonga, but red in Samoa.",
+   "key_sha256": "6f8e9f37ce47761e494996bdf03839c8c62147cf8704714375a36b5fb2bd32f1",
+   "note": "The grounds say 'the undertail-coverts […]'. This sits in the female's description, and the summary gives the female 'variable undertail coverts'.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be found in the treetops of broad-leaved lowland forest, tropical or subtropical.",
+   "key_sha256": "982ee8e4e8852e4bfff406978d8a79726969db2c95929e08ef12162cba89419e",
+   "note": "Grounds: \"lowland subtropical and […]\". The line keeps \"can be found\", and \"treetops\" is a plain word for canopies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Towns, parks, gardens and plantations can have it too.",
+   "key_sha256": "dfd999466ec39f42c6b30429d51b4d3ca80436e9a10dc22448ee25dd09941698",
+   "note": "Grounds: \"can also be […]\". \"Towns\" is a plain word for urban areas, and the \"can\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many live in one place depends on how much food there is.",
+   "key_sha256": "44d6c977d1ebc47f16643586994301f0de9e4bd18530cf5eb0cdb521054ff17a",
+   "note": "Grounds: \"its population density […]\". The line restates population density in plain words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats fruit, and looks for figs in the treetops. In American Samoa and Samoa these are mostly banyan figs.",
+   "key_sha256": "41b7eaf477dac691021e10399e741860fbff44a22244fcde7bc6013707ac8a17",
+   "note": "Grounds: \"is a frugivore\", \"forages the canopies […]\" and \"On Samoa and […]\". The \"mostly\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If figs grow fewer, that may spell disaster for the dove.",
+   "key_sha256": "71148855def273db1455bab825b2cac90d324015a912b10332cd2a35fcd72f8f",
+   "note": "Grounds: \"any decline in […]\". The \"may\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Fiji and Tonga it is known to eat fruit of māgele, bishop wood and ylang ylang.",
+   "key_sha256": "b206054623d5191ea43b257ef80dfc3134d9b21425c9d2400ef5f445b71d16cf",
+   "note": "Grounds: \"On Fiji and Tonga ... are known to […] ..., bishop wood ..., and māgele\". The places, the hedge \"known to\" and all three plants match.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 eggs",
+   "key_sha256": "ca6e80df5fc95dcc95f70a524961f8e15f7adb836a8a0b81dea7473ee371a945",
+   "note": "Grounds: \"Only one white […]\". This carries one egg per clutch; \"1 eggs\" is only a grammar slip.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks on the egg: about 2 weeks",
+   "key_sha256": "a212d7ae6ff27b95b1c5821eaf9010b9178bbe487084c607b8a6ed3cfdcb8621",
+   "note": "Grounds: incubation \"last approximately 2 weeks\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks in the nest: 2 weeks",
+   "key_sha256": "56fb1748b02fd9cc23a466cd1d0b7254d7f48a0179dba0d13322192321aa8953",
+   "note": "Grounds: \"After 2 weeks […]\". The sentence gives this figure with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small, flimsy platform of twigs in a fork of branches, high in the canopy.",
+   "key_sha256": "1b81fa2c66ed8a16660d6f983899081fe6114d7fb6d826bf0285a8d2920f455f",
+   "note": "Grounds: \"flimsy, small twig […]\" and \"tucked into the […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding depends on the weather and on fruit in season.",
+   "key_sha256": "b673cabf13abf31cfcd21889ea755b43031191a66a19eaec23a2f423c7312545",
+   "note": "The grounds say \"Breeding relies on […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays just one white egg at each try. Both parents share the sitting.",
+   "key_sha256": "f9161f180df47c08e5c24ec0d75d8c424003a58cec0fa6ede41508f506d47ba7",
+   "note": "The grounds say \"Only one white […]\" and \"The incubation are […]\". Leaving out the two-week span is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A newly hatched chick is blind, has no feathers and depends on its parents, who feed it crop-milk.",
+   "key_sha256": "664a06c60b712c481331e4701ad6df9050c52eafbfafc0e8bf9ae76bec373b2f",
+   "note": "The grounds say \"Upon hatching, The […]\" and \"Parents feed the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often goes about in small flocks, where males normally outnumber the females.",
+   "key_sha256": "34e3ced89efa669068508bc007fb56746022185051bc17dfbcf1afda589878fb",
+   "note": "The hedges are kept: \"often found in […]\".",
+   "rests_on": [
+    "wp:Social/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dove can also be alone, or in a pair.",
+   "key_sha256": "eb9dd94e56a8532c2b4e50a4728e23f1d0a59d67c2bbd09f995cc6b75ff1bc6d",
+   "note": "The grounds say \"These birds can […].\"",
+   "rests_on": [
+    "wp:Social/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls are soft and low in pitch, made of coos and whistles.",
+   "key_sha256": "f02db40af52036be5c8606a20f7fd845f789de2eaec5023c42ed50872172dbad",
+   "note": "The grounds say \"soft, low-pitched […]\". The line drops the purpose, which is allowed.",
+   "rests_on": [
+    "wp:Social/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole. “Samoan Islands” is drawn as Samoa and American Samoa.",
+   "key_sha256": "02f1066683703bf3fa466a211719400dbad8fc95c50dba84e9718ee237ec9d9c",
+   "note": "The legend draws \"Samoan Islands\" as Samoa and American Samoa, and the map's rule fills whole lands (\"Lives: Fiji, Tonga, Samoa, American Samoa\"). The ruling of 6 Dec 2026 lets a name that covers two areas fill both.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the south-west of the Pacific Ocean: the Samoan Islands, Tonga and Fiji.",
+   "key_sha256": "2440fc7bb7cf13abe2b784d8bb8ff411508a9876e06ce18d3aff73dfcc60bcc8",
+   "note": "The grounds say \"native to the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range measures 660,000 square kilometres.",
+   "key_sha256": "08792c8784ac076c076fb9a7ce2b39df2667d2d6dfed72c27d2e1a4a4d299caf",
+   "note": "The grounds say \"with a range […]\". The number and unit match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its two subspecies is found on Samoa (Tau, Ofu, Tutuila, Upolu and Savai’i), the other in Tonga and Fiji.",
+   "key_sha256": "c41ee4e86447141f586f18097680aed080891cd8d0a372ae548712beec18ef70",
+   "note": "The grounds say \"The two subspecies\" and \"P. p. perousii […]\". The line follows the source's own use of \"Samoa\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "t70",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1970s survey: about 80 birds",
+   "key_sha256": "3df8acbb4ec667fee71bd5e4f8a4c5359fdb59df764479b3c67bdd826d42bf9e",
+   "note": "\"In the 1970 […]\": the line gives the same decade and number, and keeps the hedge \"around\" as \"about\".",
+   "rests_on": [
+    "wp:Status/p1/s10"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "t90",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tutuila, the 1990s: 50 birds",
+   "key_sha256": "f46d1dde2980c140a9d04c12e9a6cd2b30747d61944b165dc365c0aa11b0dac9",
+   "note": "\"In the 1990 […]\": the place, decade and figure all match.",
+   "rests_on": [
+    "wp:Status/p1/s11"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dove is growing rarer in American Samoa. On Tutuila, people reported large numbers in the 19th century and early in the 20th.",
+   "key_sha256": "4e710329aea854255df9b96639d1c4672d394d015d40774ce62015b4afefa69f",
+   "note": "\"their population is […]\" and \"In the 19 […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Banyan fruit, its chief food, is in decline too: forest is cut down, and storms harm the trees. In the 1990s two cyclones killed, damaged or stripped bare a number of banyans.",
+   "key_sha256": "6081b3079d1bb78953f3ccf99dbb395f59a05031897a3eae49da95ba46a4ec37",
+   "note": "\"chief food source […]\" and \"Cyclone Val and […]\" match the line.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting adds to the decline on Tutuila. Hunters after other pigeons and doves may kill this one instead; over a quarter of those asked said they had shot one by accident.",
+   "key_sha256": "e79bce72af7e0c0456236f185a71579f22bfbe255f8de8ad0633112300cfd835",
+   "note": "\"Hunting is another […]\" (the hedge is kept) and \"more than a […]\" carry the line.",
+   "rests_on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p1/s7",
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four of the doves have been caught to begin a breeding project in captivity.",
+   "key_sha256": "5520fb76ab8cd8b7179c5beb15ce84c493e8aba3a553c8a80c9be40df01ab4f0",
+   "note": "\"captured four many […]\" matches the line.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Samoan myth explains the white on the bird: the dove helped Sina look for her missing husband, and she gave it part of her clothing.",
+   "key_sha256": "46be870718576034093c7b58fce01d874dbf2e8bc4de3d4d4f8b0c2a2b895bb1",
+   "note": "\"In repayment for […]\" carries the line.",
+   "rests_on": [
+    "wp:Cultural_significance/p4/s1",
+    "wp:Cultural_significance/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From about 1000 to 1500 CE, Samoan chiefdoms built big platforms of earth and stone, the tia seu lupe: “mounds for netting pigeons”.",
+   "key_sha256": "da932428c7f530f7acdbde08f862310c7fd1eb8364dc1b56f2b6ed2a4c439da5",
+   "note": "\"complex chiefdoms built […]\": the span and its hedge \"about\" are kept.",
+   "rests_on": [
+    "wp:\"Pigeon-netting\"_mounds/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Large pigeons were the main target; small fruit eaters like this dove were caught too.",
+   "key_sha256": "ee2d76146d5fdfa66b17be4880dbcfaeaaac6cd015adf542cf2d29d1b8d1afba",
+   "note": "The grounds say \"Smaller fruit-eating […]\", but they do not say that the manumā is this dove. So \"like this dove\" is not shown by the grounds.",
+   "rests_on": [
+    "wp:\"Pigeon-netting\"_mounds/p1/s6",
+    "wp:\"Pigeon-netting\"_mounds/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A copper plate engraved with its picture for a volume of 1858 is still kept by the Smithsonian.",
+   "key_sha256": "5f816d26c749ca94eb50b0e2afa199b15ff725e49064ed15af275bd616be5800",
+   "note": "Hinshelwood \"produced a […]\" in 1858, and it was \"published as […] ... in 1858\". \"The Smithsonian's National […]\" carries \"still kept by the Smithsonian\".",
+   "rests_on": [
+    "wp:Formal_description_(c._1849)/p5/s1",
+    "wp:Formal_description_(c._1849)/p5/s2",
+    "wp:Formal_description_(c._1849)/p5/s3",
+    "wp:Formal_description_(c._1849)/p5/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On it the name is spelled “Ptilonopus perousei”, as people wrote it then.",
+   "key_sha256": "b23a0e4d5ea0ff3ec18b30a64428ffc52fe5cd5238953e034eb64380fb80c94a",
+   "note": "The grounds say: \"In the plate […].\" The line gives the same spelling and the same point.",
+   "rests_on": [
+    "wp:Formal_description_(c._1849)/p5/s4"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two words of Samoan make up the name manumā: mā, for somebody bashful or easily ashamed, and manu, a bird.",
+   "key_sha256": "2d2a715107a851ad34ffdb4684a00fc4335c7fe2edf2d3f54bb3707d58dc2cfe",
+   "note": "The grounds give manu as \"bird\" and mā as \"bashful\" or \"to […]\". The line puts the same two words in plainer form.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tooth-billed pigeon has sometimes been called manumā as well.",
+   "key_sha256": "95ea5fde3e9a887896fc8d60cceacb4d7b046b53be164d347fbc835cab3a7df2",
+   "note": "The grounds say \"the term 'manumā […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Indigenous_names_and_traditional_uses/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Latin name perousii honours La Pérouse. No Westerner is believed to have met the bird before him.",
+   "key_sha256": "78626302f44ea21128e50db55ab5f98eaef75f371c56ad5273057a5a47126e10",
+   "note": "The grounds say the name \"was chosen in […]\" and that he \"is believed to […]\". The line keeps \"believed\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Formal_description_(c._1849)/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species was described about fifty years after his visit by Titian Ramsay Peale, a naturalist from America.",
+   "key_sha256": "4941dd5e5413190129a6879b4daa57b0d49870281cfb7f7eb62024a4e6cf01f5",
+   "note": "\"Roughly half a […]\" becomes \"about fifty years after\", which keeps the hedge. \"American naturalist Titian […]\" is matched; leaving out the expedition is an omission, not a fault.",
+   "rests_on": [
+    "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p7/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p7/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name appeared in his report of 1849; the volume itself is dated 1848.",
+   "key_sha256": "8933f6fe38474b10c753f90e1d11c4192aed249f76bf7b408435bf17f855e0b6",
+   "note": "The grounds say the name appeared in […]\" and that \"the volume itself […]\". The line says the same.",
+   "rests_on": [
+    "wp:Formal_description_(c._1849)/p1/s2",
+    "wp:Formal_description_(c._1849)/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Many-coloured fruit dove”, the revision of 18 November 2026: no sentence gives one; one says only that the wings are small. Wikidata, item Q540195, revision 2578061177: no wingspan among its statements.",
+   "key_sha256": "6ce7c858995abfea935fddea4c06f557870980ca446a206fff77c9ba579e4e91",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; Description s14 says only \"The wings of […].\" Wikidata has no P2050 statement, only P141, P7725 and P2067."
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives both, each in its own sentence.",
+   "key_sha256": "af0cffc9c9468a58927d02962c1e7a1260d642bf8ccf139a5cbfb293c391e289",
+   "note": "Description s2 gives \"about 90 g\" and Description s15 gives \"about 110 g\", each in its own sentence.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for soft fruit, which its bill is made to pluck.",
+   "key_sha256": "5d2fe6439d9a6b44de450ce6125b522626b9aacd3e27da1535f60b4291dde062",
+   "note": "\"They have a […]\" is matched. The line says only that the cherry picture stands for soft fruit and does not claim the bird eats cherries.",
+   "rests_on": [
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "After that the young bird learns to fly and find food, watched by its parents.",
+   "key_sha256": "b2251e258b6a22bd74a7a1653934d9e5f752e7e194cfdab6a581c3bed5c3895d",
+   "note": "The grounds say \"After 2 weeks […].\" The line follows them in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s. Its “Samoan Islands” are drawn as Samoa and American Samoa. The single islands named below are Samoan and get no fill of their own.",
+   "key_sha256": "31d9d6137c1110574e0b14a709aad25782f240bd427f4e29417c87b2d1e4ee53",
+   "note": "The map lists Fiji, Tonga, Samoa and American Samoa from the one sentence 'across Fiji, Tonga […]'. The single islands (Savai'i, Upolu, Tutuila, Ofu, Tau) are given under 'found on Samoa' and get no fill of their own.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The survey’s sentence names no place.",
+   "key_sha256": "37eab9d58e35db78bc83b872a9b08bcdafbae86b4f8391d9397b8681e4ba1e73",
+   "note": "'In the 1970 […]' names no place. Only the 1990s sentence names Tutuila.",
+   "rests_on": [
+    "wp:Status/p1/s10",
+    "wp:Status/p1/s11"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Fiji” is filled and listed under “Lives”, for these words of Wikipedia’s: “Fiji”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f5bb17a3ce848be533b92362d7a089149b36c93f5f42a3e2a98d914d8a7524ad",
+   "note": "The sentence says the bird 'inhabits the canopies of … forests across Fiji', with no hedge, which carries Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tonga” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tonga”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f90edd6031806ba93d6e4813797430cfe2d8600c7730ad2c886219abdc5c5b8a",
+   "note": "The sentence says the bird 'inhabits … forests across … Tonga', with no hedge, which carries Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Samoa” and “American Samoa” are filled and listed under “Lives”, for these words of Wikipedia’s: “Samoan Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e2db03e9a8b1fab0f5c8b294e6ee1fe7d9d7e20caade948b7649cc7f3bb5ee1c",
+   "note": "'Samoan Islands' is named plainly as a place the bird inhabits. By the ruling of 6 Dec 2026, a name holding two areas fills both Samoa and American Samoa.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b809c3d4dfed33027cc8cb90bafcdf6fffdecb229711cb882e80e5a5a950e654",
+   "note": "'currently evaluated as […]' states the same status and gives no year.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "05c604b6e2cc5af7872d132369cc6ca7b6ba635fca3e1256397d5fd02d916e11",
+   "note": "'not listed as […] … IUCN' states no other Red List status and no year; the decline in American Samoa is not a status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7967f0d129b8c963b4c7efa6dafc79f86ba42ca9ba032b157dfe31c8b0420058",
+   "note": "The sentence says the decline and area are not enough 'for the […]', so it does not give the bird that status. It states no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The chiefs’ shy bird",
+   "key_sha256": "1f64112bd68d03c052ffa8720f31d5cdeeafb88bd88fc318e8dde2b85d2cf768",
+   "note": "The title states as fact what the grounds hedge: the name is only 'generally understood as […]\"', and the link to chiefs is what 'Anthropologists believe'. 'The chiefs'' can be read to claim more than that belief.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Indigenous_names_and_traditional_uses/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p6/s3",
+    "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s2",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "86fedd68f1f1b193554a70a56567abfb49d4ce6834fb7c15895d0b6e95958e51",
+   "note": "The title stands over length ('23 cm'), weight ('about 90 g', 'about 110 g') and plumage of male and female, which is size and look. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s15",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s9",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints \"nest: platform\" and the page shows \"platform\" under the label, so \"On the game card, the nest is:\" claims nothing more than the card says.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Large pigeons were the main target, but the manumā and other small fruit eaters were caught too.",
+   "key_sha256": "165ec5da5b09ba96b4ce2c1bce890e16fec851efad0f765e2d033ae104343931",
+   "note": "The grounds say \"Large pigeons, such […]\". The line keeps this and adds nothing.",
+   "rests_on": [
+    "wp:\"Pigeon-netting\"_mounds/p1/s6",
+    "wp:\"Pigeon-netting\"_mounds/p1/s7",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The dove called manumā",
+   "key_sha256": "9e7b82391497591181c705edf142542f3455c3bf57699b6f4455db8a5e42bf79",
+   "note": "The title rests on \"also known as […]\" and \"It is a […]\". It claims nothing beyond the name and that the bird is a dove.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Indigenous_names_and_traditional_uses/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p6/s3",
+    "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s2",
+    "wp:La_Pérouse_Expedition_(c._1787)/p5/s3"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "In the past people hunted it with the help of traditional pigeon mounds made of stone.",
+   "key_sha256": "127d6f32df56bce42175512c5a6b8d78a3a90e842e19e40df88e24ee1e1aed7b",
+   "note": "The grounds say it \"was historically hunted […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "ff2c",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Beside bigger pigeons, though, such a small bird was not counted much of a prize.",
+   "key_sha256": "5aff4cbbdf0b33781a632a3d3084e09507589848844fb0f16a2590a7e8fcddad",
+   "note": "The grounds say it was \"considered too small […]\"; \"not counted much of a prize\" beside bigger pigeons says no more than that.",
+   "rests_on": [
+    "wp:Indigenous_names_and_traditional_uses/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A cherry stands for soft fruit, which its bill is made to pluck.",
+   "key_sha256": "3730735b5c6e0d003cccfb2995bfd9d31b7a0d10aab32163d0eae0ddc01f3f70",
+   "note": "The source says \"They have a […] the picture is recorded as a cherry held as a \"stand-in\" for the word \"soft fruit\", so the line claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s15"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "The species was described decades after his visit by Titian Ramsay Peale, a naturalist from America.",
+   "key_sha256": "e4bbcbd3925d56fdb5f2ba49521c487355f0bc202d6ca3e4397edb84182f7571",
+   "note": "The grounds say \"roughly half a […]\". \"Decades after his visit\" and \"a naturalist from America\" stay within those words.",
+   "rests_on": [
+    "wp:La_Pérouse_Expedition_(c._1787)/p1/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p7/s1",
+    "wp:La_Pérouse_Expedition_(c._1787)/p7/s2"
+   ]
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "641",
+   "verdict": "true",
+   "line": "Not shown: a figure for the eggs in a clutch. Wikipedia gives one egg, in two sentences; this page says so in a line of Nesting. Read for it: Wikipedia, “Many-coloured fruit dove”, the revision of 18 November 2026: one sentence of the opening and one of the section Breeding each give one white egg; the page tells it in its line on the egg and draws no figure for it. Wikidata, item Q540195, revision 2578061177: a “litter size” of 1.4, which is no whole number and is not shown.",
+   "key_sha256": "79bf2f648e8c77c1d69d7540b866833844afad60e2f7926148724009e8812ac1",
+   "note": "The article gives one white egg in lead/p2/s2 (\"females lay a […]\") and Breeding/p1/s4 (\"Only one white […]\"), and nowhere else in its lists, tables, box or captions. Wikidata P7725 gives litter size 1.4, as the line says."
+  },
+  {
+   "bird": "Ptilinopus perousii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "643",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "ea788cdb488a8b332563e9873ce513584c1442ff1ea4ba1d052b70640779ec26",
+   "note": "The sentence reads \"Only one white […].\" The eggs laid for one breeding attempt are a clutch, so the label \"Eggs in a clutch\" claims nothing beyond the grounds.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  }
+ ]
+}

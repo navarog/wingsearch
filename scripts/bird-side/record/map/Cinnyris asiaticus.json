@@ -1,0 +1,60 @@
+{
+ "bird": "Cinnyris asiaticus",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "In India verandahs seem to be frequently chosen",
+   "fact": "map1"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "only a summer visitant to Nepal",
+   "fact": "map2"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Iran",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Sri Lanka",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Myanmar",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

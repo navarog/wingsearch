@@ -1,0 +1,816 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No living bird is smaller. It is the smallest bird known.",
+   "key_sha256": "542c0d7b8fdf83e74ffaf6019ea76c09cd3f1932ab3c4165ef1a18deede8ee31",
+   "note": "The grounds say \"the smallest living bird\" and \"the smallest known bird\", which carry both sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 6.1 cm",
+   "key_sha256": "1f3c933a2c8065d5763ad96a110d3f6440643471643f6ddd86956a708c98ebd2",
+   "note": "The grounds say \"Females ... are 6.1 cm ... long\"; the number, the unit and the name match, and the sentence has no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 2.6 g",
+   "key_sha256": "08ffe4b693210e20cc51357bf782f829103f855e4d7316248761ab7270aa5fec",
+   "note": "The grounds say \"Females weigh 2.6 g\"; the number, the unit and the name match, and the sentence has no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is a little smaller than the female.",
+   "key_sha256": "ed75d696196ad441d0cab79f544988ec28ee6126b61d8efcb27b537cdbc7ad8a",
+   "note": "The grounds say females \"are slightly larger […]\", so \"a little smaller\" says the same of the male.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks round and plump; other small hummingbirds often look slender.",
+   "key_sha256": "022b03666018df744ed7d27037eba6bd90185378ee34a62fcec94800e6aa127f",
+   "note": "The grounds say \"other small hummingbirds […]\" and that it \"looks rounded and plump\"; the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length, on average: 5.5 cm",
+   "key_sha256": "47eae15c94311d476e000042fe9cb27068ec6ad5ce5624e0148a5e9e55aa9705",
+   "note": "The grounds say males \"have an average ... length of 5.5 cm\"; the line keeps \"on average\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 1.95 g",
+   "key_sha256": "b59c2e4e52e00c184418ddf2365f20167b9f548b792bb92004a8d837171ef5d6",
+   "note": "The grounds say males \"have an average […]\"; the line keeps \"on average\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male has a bright red throat, and the top of his head is green. His upper parts are bluish; the rest of his underside is mostly greyish white.",
+   "key_sha256": "2ef987c13471e3755da1af41443d272563575e5cec37e2a009ced5bbfdb85529",
+   "note": "The grounds say \"green pileum and […]\"; the line keeps \"mostly\" and only leaves out the gorget.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At mating time, a male’s throat, chin and head are reddish to pink.",
+   "key_sha256": "7d6533f9becaf454547566b806757e25b9d8d666ef5a6d004129040cf5965f98",
+   "note": "The grounds say \"During the mating […].\"",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is bluish green, and pale grey underneath. White spots mark the tips of her tail feathers.",
+   "key_sha256": "ad11f64c89c249cf062b956c4d37ade9f3fa220b9e5e67c8cdbe8331d9bce139",
+   "note": "The grounds say \"bluish green with […]\" and \"The tips of […].\"",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers shimmer, but the colours do not always show: it depends on the angle you look from.",
+   "key_sha256": "b0ad5150e973513ca936c91d9522c7807919ad83cff228bc9252126381c6bcc6",
+   "note": "Matches 'iridescent colors, which […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its main food. It drinks by flicking its tongue quickly in and out.",
+   "key_sha256": "8afca010a887d497e88c8416553d9544f80ae5c345d98079140b1e5142ef4463",
+   "note": "'feeds mainly on […]' carries both the 'main food' and the tongue-flicking.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is thin and pointed: a shape suited to reaching deep inside a flower.",
+   "key_sha256": "fda99e51e2768833c3a97d23d41e0a3c3d4f4fb4690fb522b10a4cb4b6ccf754",
+   "note": "'slender, pointed bill […]' is put in plainer words.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "plants",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Plants it is reported to visit: 10 species",
+   "key_sha256": "69be306d5c210b9219f093ba203e257767d2fde2b0603a9049f0194ccb9ec629",
+   "note": "'has been reported […]': the number and the hedge 'reported' are both kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flowers it often feeds at have no smell. They are brightly coloured, with a long, narrow tube, and their nectar is thin.",
+   "key_sha256": "d3c028d1e52e066e2d3619358343a183d10c0cd660690f8f56c494a090ee0115",
+   "note": "The line keeps 'often feed from' and matches 'odorless', 'long narrow tubular […] 'dilute nectar'.",
+   "rests_on": [
+    "wp:Coevolution_with_flowers/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "food4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it feeds, pollen gets onto its bill and head, and the bird carries it to the next flower. That makes it important for the plants’ reproduction.",
+   "key_sha256": "fd4f7590bd4ea18e9b51c55b606dc6c524f688cf8a83c96aeb1230a9c7527577",
+   "note": "The line follows 'picks up pollen […]', 'transfers the pollen' and 'plays an important […]'.",
+   "rests_on": [
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s5",
+    "wp:Description/p4/s6"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–2 eggs",
+   "key_sha256": "7ae16d72f3dc3311160b2101b96d2ed27c101393b54f09c5124e331f7cce4452",
+   "note": "'the female laying […]' gives 1–2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s width: about 2.5 cm",
+   "key_sha256": "86b3a58cb5cef1cd13b5cd37f0c6d4f8ab289fb638eb1ca5ae12f477283deb8c",
+   "note": "'about 2.5 cm […]': the width, the hedge and the unit all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 21 days",
+   "key_sha256": "1be64a691798bcd4101fd2d9a7317bac99b0badb2a4434e542e72f86e9fef74f",
+   "note": "'the eggs are […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching: 2 days",
+   "key_sha256": "30f4efbf6c885fc99bc4511a0da0804ba1611b7d6e430ab89595b5427ecc1d63",
+   "note": "'followed by 2 […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "care",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mother’s care: 18 days",
+   "key_sha256": "fa0d31e03d4c2107d8af94e2565da8e3d6fd70e2205d5a92cc890884f2794f66",
+   "note": "The grounds say \"18 days of […]\", and the figure and its name match that.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds a nest shaped like a cup out of cobweb strands, bark and lichen, and lines it with soft plant wool.",
+   "key_sha256": "797698b3722488e3028d372b39f36b540450b747b619818383d9273247591e83",
+   "note": "The line follows \"Using strands of […]\" and \"lined with a […]\". Leaving out the size is no fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits 3 to 5 m above the ground, often on a branch of a full-grown, leafy jucaro tree or a young ocuje. A nest is used only once.",
+   "key_sha256": "62faf9341a30f0614efcdae6b31cbdbdfe509f6b548dc000d2d0817696e84e07",
+   "note": "\"3–5 m ... off the ground\", \"commonly used\" (rendered as \"often\"), \"mature, leafy jucaro\" and \"juvenile ocuje\" all match, as does \"used only once\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is about as big as a coffee bean. Only the female sits on the eggs.",
+   "key_sha256": "338cbdd31fa54d2a79c545efa4e1bd3cccfa28756d3dbf7045c0ded7d0ae1ddf",
+   "note": "The grounds say \"each about the […]\" and \"incubated ... by only the female\", and the line keeps both.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While she cares for the chicks, the mother goes off to hunt small insects and leaves them alone in the nest. In the last 4 to 5 days of her care, the young practise flying.",
+   "key_sha256": "d4a92895de436bed6299ee729dbad652e4f80673a297f9c95d8a2b09f3980fed",
+   "note": "The line follows \"the mother will […]\" and \"Over the final […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it can fly: 40–48 km/h",
+   "key_sha256": "9ecebee53f37c093b2214861b3def47574ded6ffcdbca453dc72697d72cd26b1",
+   "note": "The grounds say \"can fly at […]\". The number, unit and span match, and the name keeps the \"can\".",
+   "rests_on": [
+    "wp:Description/p4/s8"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings beat 80 to 200 times every second. So it can stay in one spot in the air while it feeds at a flower.",
+   "key_sha256": "123825f0776206999ca1e751b3f268b9e087846abf2abb1d94c10385c72659f5",
+   "note": "The grounds say \"beats its wings […]\".",
+   "rests_on": [
+    "wp:Description/p4/s8"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day and, like all hummingbirds, a swift and strong flier.",
+   "key_sha256": "d8adbcf0e48a3ffea11396e409d262ed1195d0a3f7c8fb5580a57fe63f5c40dd",
+   "note": "The grounds say \"diurnal bird\" and \"Like all hummingbirds […]\".",
+   "rests_on": [
+    "wp:Description/p4/s8",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his territory, a male often sings from the top of the tallest tree.",
+   "key_sha256": "dc0ea1bcfe54b1bb921bcb942fc7367912848dbb3759569d32e0cb52b409fb0f",
+   "note": "The grounds say \"Within their territory […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People describe its call as a twitter, high-pitched and jumbled.",
+   "key_sha256": "ec3a33d1603a2bb23f7ff647d73918a2f2d5579e509ddb6528ed761f6bb5a375",
+   "note": "The grounds say \"The call is […]'\", and the line keeps \"described\".",
+   "rests_on": [
+    "wp:Description/p6/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can breed from the age of one year. A wild bird lives seven years at most, a captive one ten.",
+   "key_sha256": "a86380c506d9781dec941337dd77e0274e554045dc89b3517e232b54dde19ce9",
+   "note": "\"reach sexual maturity […]\" and \"lives up to […]\": \"at most\" keeps the hedge \"up to\", and the elided \"ten\" reads under it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Description/p4/s9"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cuba is filled whole, as the one area the map’s set has for it. The sentence names the island of Cuba; another says the bird belongs to the whole Cuban archipelago, Isla de la Juventud included.",
+   "key_sha256": "bfbcce275986d6a7594f3e9a5c2f4e253824340e5af0a2c4dc16651b42f3c4d5",
+   "note": "The first sentence names \"the island of Cuba […] second \"the entire Cuban […]\"; the legend fills the one area Cuba under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere in the world but the Cuban archipelago: both Cuba’s main island and Isla de la Juventud are its home.",
+   "key_sha256": "bb9074af6cddadefdcde5c149c0ccccdc0dba7ef2fd4d56ab4ec47171c081593",
+   "note": "\"endemic to the […]\" carries \"nowhere in the world but\" and both islands.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Zapata Swamp and the east of Cuba are where it is more commonly found; it also lives in the mogote areas of Pinar del Río.",
+   "key_sha256": "aeaa52f5c2b20c246f8d81b744a2c4957ca0b64d61bb1e08b4c6af1ff8a7ef45",
+   "note": "\"found in Cuba's […] ... and in eastern Cuba\"; the comparison is kept as the source gives it.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There it generally lives where plants grow thick, among lianas and epiphytes.",
+   "key_sha256": "1a257fdcf4f5a13f0763705ca3ec38e823e9af87067af9455774434dd5e55ca6",
+   "note": "\"In these regions […]\"; \"generally\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its population is broken up: the birds live in separate patches.",
+   "key_sha256": "c675e3276dff6d16f244fd674ed2d5b3509c5b369a9ab3ab7a1351657ffbea58",
+   "note": "\"Its population is fragmented\"; \"live in separate patches\" is a plain restatement of a fragmented population.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Places where it is known to live include the Baitiquirí Ecological Reserve and Alexander Humboldt National Park.",
+   "key_sha256": "5472d526e42d381dab904d73ded921c7dec3738ef48c4d0856d5f3f5bd16038d",
+   "note": "\"with reference localities […]\"; the line says \"include\", so it does not claim these are the only places.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have even described it as the smallest dinosaur known.",
+   "key_sha256": "ee8e6c59f73af65b80eaa027e1c2d7a94689cce7062e659b638c99ecb5dbb1f0",
+   "note": "\"has also been […]\".",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds count as living dinosaurs, and among fossils nobody has found a bird or any other dinosaur that was smaller.",
+   "key_sha256": "72e350e8a4e29be53c946e99b94f816ef96c36a5bcecf3cd5178dd4d09636d33",
+   "note": "\"birds are a […]\".",
+   "rests_on": [
+    "wp:Description/p5/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single bird may visit 1,500 flowers in a day.",
+   "key_sha256": "2cf41e24111f5520516a4b4244d26954da11ecdd6aec85e70d743e1412770229",
+   "note": "\"In one day […]\"; \"may\" is kept.",
+   "rests_on": [
+    "wp:Description/p4/s7"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a typical day it eats food weighing up to half as much as itself.",
+   "key_sha256": "0e5cbdfaaa147d6f5ee6d0e7bd6a35e210e5a650a75358a70700e924089b4e8f",
+   "note": "The source says \"In a typical day ... consume up to […]\". The line keeps both \"typical day\" and \"up to half\".",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the zunzuncito, or the Helena hummingbird.",
+   "key_sha256": "6af4eb389139b08926916437a38d04ff663e78d226b5f2080abe1b0762ef41c8",
+   "note": "The source gives \"The bee hummingbird […]\" as its names, which is what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The vervain hummingbird is its closest relative, and the only other bird in its genus.",
+   "key_sha256": "e86122e7de197c1b7c4b34d5ec91b444226504e28d8b0c45a18bfe6cf0bb01bc",
+   "note": "The source says \"The closest evolutionary relative ... is the vervain hummingbird ..., the only other […]\", so the \"only\" is carried.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The vervain hummingbird lives on Hispaniola and Jamaica, the islands next to Cuba.",
+   "key_sha256": "47d1065ae4c9804ed97659965f903a11cd483b066f5444d657e69b5f4ff18fe6",
+   "note": "The source says \"The habitats of […]\". \"The islands next to Cuba\" is a plainer wording of that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Bee hummingbird”, the revision of 7 December 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q213036, as it stood on 13 November 2026: no wingspan.",
+   "key_sha256": "3982009f6f6a9f174dedb6e2640f682e23ef0a9241e8b356c538f7880fbd6c68",
+   "note": "The article gives only lengths, weights, flight speed, wingbeats and nest size, and its box, captions and table hold no wingspan. The Wikidata statements include no P2050."
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Bee hummingbird”, the revision of 7 December 2026: no sentence speaks of either; one says only that the population is fragmented. Wikidata, item Q213036, as it stood on 13 November 2026: the status, and nothing on either.",
+   "key_sha256": "1138c2bc5bff74d31752d201c059eb59a2e13b69c4c4888f2e2599864bbdeed6",
+   "note": "No sentence names a threat or a trend; \"Its population is fragmented\" is the nearest. The box gives only \"Near Threatened (IUCN 3.1)\" and \"CITES Appendix II\", which are statuses, and Wikidata gives only P141."
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The bird eats insects and spiders only now and then.",
+   "key_sha256": "ad92a558f8b645b2271c1020f3cf582510a74dd4ce56abc05e69e9b3260fbec9",
+   "note": "The source says \"They occasionally eat […]\", which \"only now and then\" renders. The scarab picture is a beetle, and its ground marks it as a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three stages follow one another in this order.",
+   "key_sha256": "9ca1943d50adb7053c35f8f73c0052892d1c481267dd83c70d93161135357491",
+   "note": "The source says \"incubated for 21 days ..., followed by 2 […]\", which is the order the page shows.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s, which names Cuba. The whole of Cuba is filled, though the second line below names only some parts of it: Pinar del Río, the Zapata Swamp and the east are no areas of the map’s set.",
+   "key_sha256": "1febb50c034cb2fe48cff346677b0b487d5b91ba7859cb79e24a16de19332087",
+   "note": "The map fills Cuba for \"native to the […]\". The second line under it names Pinar del Río, Zapata Swamp and eastern Cuba, which are parts of Cuba and not separate map areas, as the map's own words (\"Lives: Cuba\") show.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” is filled and listed under “Lives”, for these words of Wikipedia’s: “Cuba”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ea17465979c38ed5613a1acd8cb0aeb228f92cd001f138282ab2e8ebf65f1634",
+   "note": "The sentence says the bird is \"native to the […]\", with no hedge. That carries a \"Lives\" fill for Cuba.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The smallest bird",
+   "key_sha256": "7d679f0970eae1c4c4bccabc3661c1bb5634781672c394b6971c7b30b1cb6659",
+   "note": "The grounds say \"the smallest living bird\" and \"the smallest known bird\". The title drops \"living\" and \"known\", so it can be read as the smallest bird that ever was.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length",
+   "key_sha256": "8d774f18c1cf44c4e859ee19c4062631ebcfe4dc554d5e08df569c191f7748da",
+   "note": "\"Females ... are 6.1 cm ... long\" carries the row name for the 6.1 cm figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight",
+   "key_sha256": "e218eb14f9eda1eefa01f0d91f8ab23cffbe759b0601eb6a00281252bf57d414",
+   "note": "\"Females weigh 2.6 g\" carries the row name for the 2.6 g figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1a1a9048bd8181b5344b776fd65ade4374d112ef167bce46b70acb0159eca461",
+   "note": "What stands under the title is the males' length and weight and the plumage of male and female, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nine of the ten are Cuban natives.",
+   "key_sha256": "30ba9babfaf71fa55f6875628e8f13c03ba78661187c947f6ae963fd6af77efe",
+   "note": "\"ten plant species […]\" carries the line.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season runs from March to June.",
+   "key_sha256": "59404d65d4977b9c08dfe805e2d49697691ce90281385482ff81f6b2ae26da52",
+   "note": "\"The bee hummingbird's […]\" carries the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "bca571da2a930d19dc1b802fedf9f2af7110c50d2b12b743071507d1a169ba27",
+   "note": "The figure 2 stands under it and is Wikidata's \"litter size: 2\", so the words name the right source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", which is what stands under the words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "bcb097455327ea26667592886fc2fd459c5e5abbe6c2da76afe9c29845df6a33",
+   "note": "What stands under the title is all about range and habitat: \"native to the […]\", and \"generally live in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mellisuga helenae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The smallest living bird",
+   "key_sha256": "15987cf1cf7d539d5044dafa9abd48fbdd549f6a265efd2942073c51aef30b5c",
+   "note": "The title matches \"The bee hummingbird […]\"; the size, weight and shape lines under it all follow their sentences.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2"
+   ]
+  }
+ ]
+}

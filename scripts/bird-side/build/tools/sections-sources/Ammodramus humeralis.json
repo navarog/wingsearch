@@ -1,0 +1,26 @@
+{
+ "bird": "Ammodramus humeralis",
+ "files": {
+  "sections/wikipedia/Grassland_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Grassland_sparrow",
+   "fetched": "2026-12-07T12:50:32Z",
+   "bytes": 115208,
+   "sha256": "469ceb8a994ce287173fcb7633236e97fb165d346c109dd1c32513772a333d9b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q3314713.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3314713.json",
+   "fetched": "2026-12-05T05:31:41Z",
+   "bytes": 118178,
+   "sha256": "07931150e7bb7805ab2e010af518fbfc8b316507aa8d0785741afbef18fa028e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q3314713.html": {
+   "url": "https://www.wikidata.org/wiki/Q3314713",
+   "fetched": "2026-12-07T12:50:58Z",
+   "bytes": 423388,
+   "sha256": "48cc80965cacc29b1b100eee2853c8015a69bd7f74cbb81a3c7938de379e4704",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,806 @@
+{
+ "bird": "Thryothorus ludovicianus",
+ "slug": "carolina-wren",
+ "name": "Carolina Wren",
+ "sources": {
+  "wikipedia": "Carolina_wren",
+  "wikidata": "Q1585636"
+ },
+ "why": [
+  "Both sources know this wren by its voice: the 1903 book gives it a loud ringing song from the shrubbery, and the article has it heard more than seen and writes the song out. So the lead is the song, and the one block of Wikipedia’s words is the song as people write it down.",
+  "The book and the article disagree on the bird’s measures, so the four figures stand on one ruler, each named for its source. The map is the book’s (the main part of the United States), with four states of Mexico from a sentence of the article; the book’s old northern limits stand beside today’s spread to the north."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A loud song from the shrubbery",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Carolina wrens are wary birds, heard more often than they are seen. They are generally hard to notice, and keep out of the open for long stretches.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book calls it a common and well-known bird of the shrubbery, shy and secretive, with a loud ringing song.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Only the male sings. He has twenty or more different patterns of song phrases, thirty-two on average.",
+      "on": [
+       "wp:Song_and_calls/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Carolina wrens sing the whole year through, at any time of day, except in the harshest weather.",
+      "on": [
+       "wp:Song_and_calls/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Song_and_calls/p1/s5",
+      "from": "transcribed as",
+      "to": "cheery-cheery-cheery"
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "12.5–14",
+         "unit": "cm",
+         "as": "12.5 to 14 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "How long, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "label": "Wings spread",
+        "stat": {
+         "id": "span",
+         "fig": "29",
+         "unit": "cm",
+         "as": "29 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "kind": "span"
+       },
+       {
+        "label": "Wings spread, in a 1903 book",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "The two sources do not agree: the book’s bird is longer, and its spread wings are much shorter."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "18–23",
+        "unit": "g",
+        "as": "about 18 to 23 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "For a wren it is fairly big. Among the wrens of the United States, only the cactus wren is larger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book describes it: reddish-brown above, brightest on the rump, with a long whitish line over the eye; below, a rusty or muddy whitish.",
+      "on": [
+       "look"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its favourite places are forest along rivers, swamps, brushy edges, overgrown farmland, parks, and suburban yards with plenty of thick shrubs and trees.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where people have built, it is drawn to run-down buildings and untidy yards.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s3",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats invertebrates, animals without a backbone, such as spiders, wasps, bees, ants, katydids, grasshoppers, true bugs and beetles.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also catches tree frogs and small lizards. Plant food, such as seeds and the pulp of fruit, is only a small share of its diet.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It spends most of its time looking for food on the ground or close to it, or among tangled plants and vines.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "generally three to six eggs",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–16",
+        "unit": "days",
+        "as": "12–16 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are a creamy white, with spots of reddish brown or brown that are heavier at the broad end. A pair may raise up to three broods in one breeding season.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "The nest is arched over, with its entrance in the side. It is built of strips of bark or dried plants, with wool, string, horsehair and cast-off snake skins as well.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "A 1903 book finds the nest in any nook about out-buildings, trees or stumps, or in shrubbery, where it is usually roofed over.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair usually stays together for life. The two hold a territory, and both defend it.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:lead/p2/s4",
+       "wp:Territorial_and_predator_defense/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On the ground it moves in jerky hops. It can also crawl like a creeper, and hang upside down as a nuthatch does.",
+      "on": [
+       "wp:Movement/p1/s2",
+       "wp:Movement/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its flights are generally short, fast, low and wavelike. It can also fly straight up a tree, from foot to top, in one wing-assisted bound.",
+      "on": [
+       "wp:Movement/p2/s1",
+       "wp:Movement/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Eastern U. S., southerly",
+       "to": "Eastern U. S., southerly"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "N. regularly to the Middle States",
+       "to": "N. regularly to the Middle States"
+      },
+      "why": "a limit (“N. … to”): the book says how far north the bird regularly goes; and no area of the map’s set is called the Middle States"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "rarely to Massachusetts and Ontario",
+       "to": "rarely to Massachusetts and Ontario"
+      },
+      "why": "a limit too (“N. … rarely to”): the book says how far north the bird rarely goes, and does not name the two as places of their own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "Michigan; Nebraska",
+       "to": "Michigan; Nebraska"
+      },
+      "why": "the two names close the book’s run of northern limits (“N. … rarely to”); the book does not say there that the bird lives in them"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Eastern U. S., southerly” the main part of the United States is filled whole, which is more land than the book means. “About this map” lists the book’s northern limits, which are not drawn as places of their own.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MX-TAM",
+      "MX-SLP",
+      "MX-NLE",
+      "MX-COA"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s4",
+      "from": "Coahuila",
+      "to": "Tamaulipas"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled whole from a book of 1903, though the book and the first line below have the bird in the east. Four states of Mexico are filled for a sentence of Wikipedia’s, and Mexico in those parts only: its south-east is not drawn. Ontario is not filled, though the first line below names its far south. Central America, whose north that line names, is not drawn either.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This wren is common in the east of the United States, in the far south of Ontario in Canada, in north-eastern and south-eastern Mexico, and on into the north of Central America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It largely stays where it lives, and spreads beyond its range only after mild winters. A 1903 book calls it resident in most of its range.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In the last few centuries its range has grown north and west in several regions. A 1903 book has it going north regularly to the Middle States, and rarely to Massachusetts and Ontario.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s1",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Severe winters hold back the northern edge of its range. In favourable weather the breeding range stretches farther north.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and dangers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across most of the northern part of its range, its numbers grew by more than 1.5% a year from 1966 to 2015.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Brown-headed cowbirds commonly lay their eggs in its nests. A female cowbird sometimes throws out wren eggs before she lays her own.",
+      "on": [
+       "wp:Predation_and_threats/p1/s1",
+       "wp:Predation_and_threats/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Domestic cats are among the main hunters of grown wrens, and so are snakes. Black rat snakes and raccoons eat eggs and nestlings.",
+      "on": [
+       "wp:Predation_and_threats/p3/s1",
+       "wp:Predation_and_threats/p3/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Nests hit by cowbirds, in certain regions",
+       "stat": {
+        "id": "cow1",
+        "fig": "25",
+        "unit": "%",
+        "as": "up to 25%",
+        "on": [
+         "wp:Predation_and_threats/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Nests turn up in tin cans and mailboxes, in the pockets of jackets hanging in sheds, even in a tractor in daily use.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A wren can tell from an intruder’s song how near the intruder is. If the song sounds degraded, it takes the threat to be far away and does not answer; if not, it attacks.",
+      "on": [
+       "wp:Territorial_and_predator_defense/p1/s4",
+       "wp:Territorial_and_predator_defense/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1939 South Carolina’s lawmakers named the northern mockingbird their state bird. In 1948 they took that back and made the wren the state’s official bird.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham first described it in 1790, as Sylvia ludoviciana. Louis Pierre Vieillot later moved it to Thryothorus, a genus he created in 1816.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Thryothorus comes from Greek and means “reed jumper”. Ludovicianus means “of Louisiana”: the specimen was collected near New Orleans.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2",
+       "wp:Etymology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book calls the bird the Great Carolina Wren, and gives Ludovicianus as Louisiana, from Ludovicus, Louis XIV of France.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Now and then it copies other kinds of birds. In Pennsylvania that has given it another name, “mocking wren”.",
+      "on": [
+       "wp:Song_and_calls/p5/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata gives an adult’s weight as 19.3 gram.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside the article’s span for the weight, which stands on the face"
+  },
+  {
+   "say": "Males are a little larger than their mates: in one study of 42 pairs the male was the bigger bird in all but one, and males weighed 11 percent more on average.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "a slight difference that needs a study explained; left out to keep the page near the guide’s length"
+  },
+  {
+   "say": "A 1903 book gives the eggs as 0.72 × 0.60, white, thickly speckled and blotched with shades of reddish, brown and purplish.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage names no unit for the two measures, and the article’s line on the egg colours says much the same"
+  },
+  {
+   "say": "A 1903 book says the nest is made of the most miscellaneous materials.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line names the materials one by one"
+  },
+  {
+   "say": "Nests sit in tree cavities, or in things people have made such as bird-boxes and buildings, 1 to 3 m above the ground and rarely higher.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the book’s line and the first fun fact both say where nests are found; left out to keep the page near the guide’s length"
+  },
+  {
+   "say": "In Texas a clutch can be as large as seven eggs, and laying there runs from the end of February to the end of August.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "one state’s figures; the clutch stands as a figure, with the book’s 4–7 under it"
+  },
+  {
+   "say": "Cowbird parasitism is highest in April (41%) and lowest in July (8%) and August (0%).",
+   "on": [
+    "wp:Predation_and_threats/p1/s2"
+   ],
+   "why": "the sentence does not say of what the figures are a share; one figure on cowbirds is enough for a child’s page"
+  },
+  {
+   "say": "Some wrens in Virginia carry much mercury in their blood, taken in with the spiders they eat all year.",
+   "on": [
+    "wp:Predation_and_threats/p2/s1"
+   ],
+   "why": "one state’s finding and hard to explain briefly; Conservation has four tiles"
+  },
+  {
+   "say": "The oldest male caught in Alabama was ten years old; the oldest female there was six.",
+   "on": [
+    "wp:Life_span/p1/s2"
+   ],
+   "why": "a record by itself; no part had room for it"
+  },
+  {
+   "say": "Near people it is skittish and slips slowly into cover; yet now and then it seeks out a person close by who keeps still.",
+   "on": [
+    "wp:Movement/p1/s6",
+    "wp:Movement/p1/s7"
+   ],
+   "why": "a good line, left out to keep the page near the guide’s length"
+  },
+  {
+   "say": "At the nest its usual answer to danger is an alarm call; it sizes up a blue jay or another threat before it attacks.",
+   "on": [
+    "wp:Territorial_and_predator_defense/p1/s9",
+    "wp:Territorial_and_predator_defense/p1/s10"
+   ],
+   "why": "left out to keep the page near the guide’s length"
+  },
+  {
+   "say": "It also pokes into cracks in bark low on trees, and lifts fallen leaves to look for prey.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "left out to keep the page near the guide’s length; the line before it says where the bird feeds"
+  },
+  {
+   "say": "A male repeats one pattern for several minutes, each song mostly three to five times over.",
+   "on": [
+    "wp:Song_and_calls/p1/s3"
+   ],
+   "why": "the lead has three lines on the song already"
+  },
+  {
+   "say": "Reasons offered for the spread: few winter storms in the 1900s, more forest, and towns with feeders.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s4"
+   ],
+   "why": "Range has its three tiles; the line on hard winters says the main thing"
+  },
+  {
+   "say": "Its southernmost birds are cut off from the rest, on Mexico’s Yucatán Peninsula and in Belize, Guatemala and Nicaragua; they are at times counted as a species of their own, though most authors keep them with this wren.",
+   "on": [
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p2/s2"
+   ],
+   "why": "the map draws nothing there, and the line would need a further line under the map; left out to keep Range short"
+  },
+  {
+   "say": "Today its genus holds no other species; DNA work suggests that Bewick’s wren is its nearest relative.",
+   "on": [
+    "wp:Species/p1/s2"
+   ],
+   "why": "needs “genus” explained; Its names keeps the meaning of the names and the mocking wren"
+  },
+  {
+   "say": "The male fetches the nesting material; the female stays at the site and builds.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "left out to keep the page near the guide’s length; the nest’s shape and stuff are told"
+  },
+  {
+   "say": "Ten subspecies are recognised; they differ a little in song and in looks.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "needs “subspecies” explained"
+  },
+  {
+   "say": "South Carolina’s coin among the 50 State Quarters showed the wren in 2000.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "about a coin more than about the bird; the state-bird story is the fun fact"
+  },
+  {
+   "say": "Its natural homes include woodland of several types: oak, oak with pine, ash and elm, hickory with oak.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s2"
+   ],
+   "why": "a list of trees; the sentence leaves open which of the woods has the tangled undergrowth"
+  },
+  {
+   "say": "In the north of its range it often comes to bird feeders.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "Food has four tiles"
+  },
+  {
+   "say": "It bathes in sun or in sand.",
+   "on": [
+    "wp:Movement/p1/s5"
+   ],
+   "why": "a bare fact with nothing told around it"
+  },
+  {
+   "say": "Only females give the paired dit-dit and the chatter; only males give the cheer call.",
+   "on": [
+    "wp:Territorial_and_predator_defense/p2/s2",
+    "wp:Territorial_and_predator_defense/p2/s4"
+   ],
+   "why": "call names that mean little without hearing them"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 12.5 to 14 cm, the 1903 book 6.00 inches (15.2 cm), which lies above Wikipedia’s span. Both stand on one ruler, each named for its source.",
+  "The spread of the wings: Wikipedia gives 29 cm, the 1903 book “extent nearly 7.50” inches (19.1 cm), and the game card prints 20. The two sources are far apart and the page cannot rank them: both stand on the ruler, and the note under it says that they do not agree. “Extent” is taken as the old books’ word for the spread of the wings, as the packet labels it.",
+  "The weight: Wikipedia’s span stands alone. Wikidata’s adult weight of 19.3 gram lies inside it and is not shown.",
+  "The clutch: Wikipedia has generally three to six (and up to seven in Texas), the 1903 book 4–7. Both are shown, the book’s under the article’s.",
+  "The eggs: the book’s two measures (0.72 × 0.60) come without a unit in the passage and are not shown. The book’s colours (white, speckled and blotched with reddish, brown and purplish) differ a little from the article’s creamy white with brown spots; the article’s stand on the face.",
+  "The book’s heading names a figure (“Fig. 155”), but the packet sets no figure for this bird: the page has no picture. The stress mark and the spelling “ludovicia'nus” are the book’s own; the page writes the name without the mark.",
+  "The map, the United States: the book’s “Eastern U. S., southerly” is drawn by the ruling of 7 Dec 2026 on words of the sources (the table’s row “Western U. S.”: the United States; a region of the United States that a book names as a whole follows that row), as the main part, whole. That fills the west too, where neither source places the bird; the line under the legend and the line under the map say so. No ground in our own words is given with the fill: the words name the land plainly.",
+  "The map, Michigan and Nebraska: the book sets the two names by themselves, after its northern limits and between semicolons. A first form of the map filled the two states as “Lives” by the rule of names (the smallest area that holds the name). The second reader of round 601 read both fills false: the names stand in the run of northern limits and rare points, and the book does not name them as places where the bird lives. The fills were taken out and the words are listed as not drawn. Both states lie inside the filled United States, so the picture is the same.",
+  "The map, Massachusetts and Ontario: the book’s “rarely to Massachusetts and Ontario” is both a limit (the rule of names: not filled) and a land the book calls rare for the bird (the ruling’s row “rare is not a straggler”: filled). The page does not widen the ruling: the words are drawn as the rule of names has them, as a limit, and listed as not drawn. Massachusetts lies inside the filled United States. This is a case for a decision.",
+  "The map, Ontario: the article’s opening names Ontario’s “extreme south”, and another sentence has permanent breeding places reaching to south-east Ontario. The map’s set has no area for a part of Ontario. By the answer of 7 Dec 2026 on a land of which only a small part is named, the province is left unfilled, and the line under the map says which part is named. Filling it whole would colour the land up to Hudson Bay for a bird of its southern edge.",
+  "The map, Mexico: the opening names the north-east and south-east of Mexico, and the sentence on permanent breeding places names four states (Coahuila and three more) as the southern end of that range. By the ruling on parts, the four states are filled (clause “end”: they join the filled United States) and Mexico is not filled whole. They are marked “Lives”, like the book’s fill, not “Breeds”: one colour for one range. The south-east is the Yucatán Peninsula, named for a cut-off population, and is not drawn.",
+  "The map, Central America: the opening has the bird reaching into northern Central America, and the sentence on the two southern subspecies names Belize, Guatemala and Nicaragua for a disjunct population. A cut-off population is not filled, and the set’s “Central America” would colour the land down to Panama for its north. Nothing is drawn there; the line under the map says so. The page has no line on the cut-off birds (it is among the candidates).",
+  "The map, lands named with a hedge and not filled: Maine and Quebec (sporadic breeding after mild winters), New Brunswick, South Dakota, Kansas, Colorado, Oklahoma and Texas as edges with infrequent or likely breeding, and the vagrants’ lands (New Mexico, Arizona, Wyoming, Manitoba, Nova Scotia). Those of them that are states of the United States lie inside the book’s fill.",
+  "The legend’s word: the book calls the bird “resident in most of its range”. The map says “Lives”, not “All year”, because the book does not say in which part of the range the bird is resident; the words stand in a line of Range.",
+  "The article says that the two southern subspecies are at times counted as a separate species, and that most authors keep them in this one. A hedge: nothing on the page is changed for it. The book names no land there, so nothing of the map hangs on it.",
+  "“The Middle States” is the book’s name for a group of states; no area of the map’s set has it, and the page does not say which states are meant.",
+  "The song in the block: the article’s sentence speaks of general vocalizations that have been written down so; the small line over the block says “voice”, not “song”.",
+  "Food pictures: “ants” (fits) and “beetles” (a stand-in) were read before. “grasshoppers” under the cricket picture is a new pair and waits for the reader of pictures; the same picture was read as fitting “grasshoppers and large crickets”.",
+  "The status: Wikidata’s Least Concern, from the Red List’s edition 2021.3. No sentence of the article was found that names a status.",
+  "Length: 53 statements and about 1,080 words on the face, above the guide’s aim of 800; the map with its legend and its two lines takes about 270 of them. The cuts made for length are among the candidates."
+ ]
+}

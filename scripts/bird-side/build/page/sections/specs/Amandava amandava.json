@@ -1,0 +1,766 @@
+{
+ "bird": "Amandava amandava",
+ "slug": "red-avadavat",
+ "name": "Red Avadavat",
+ "sources": {
+  "wikipedia": "Red_avadavat",
+  "wikidata": "Q73741"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for: the breeding male’s colours, which make it a cage bird, and a name that comes from the city that once exported it. So the lead is the strawberry finch, with the bird’s weight on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka, and it knew the bird on the island only as a flock that it took for escaped cage birds: the page tells that as the book’s, gives the book’s measures of its one male in the book’s own inches, fills India from the book’s words and the other lands from one sentence of the article, and leaves Sri Lanka and every land of an introduced population plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The strawberry finch",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "About as big as a sparrow, it is also called the strawberry finch or the red munia. In the breeding season the male wears red over most of his upper parts, and white spots dot his red body and the feathers of his wings.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Those colours of the males make it a popular cage bird.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s weight",
+        "stat": {
+         "id": "weight",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Wikidata’s figure. It names one work, on the body sizes of birds, as its source."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Once breeding is over the male turns duller, though he keeps the red rump. An 1880 book says that after the breeding season he takes on the plumage of the female.",
+      "on": [
+       "wp:Description/p1/s4",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Its names tell of the trade in cage birds. Both “amandava” and “avadavat” come from Ahmedabad, a city in Gujarat, India: in former times these birds were shipped out from there for the pet trade.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a small finch, easy to tell by two things: a rounded black tail, and a bill that is red for part of the year.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is duller as well, and less white spotting shows on her feathers.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives the measures of one adult male, marked “Colombo, June”, in inches:",
+      "on": [
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size8",
+      "from": "Length 4·1 inches",
+      "to": "bill at front 0·4."
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Flat plains are its main home: places where grass or crops stand tall, often with water near.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In India, an 1880 book reports, it is said to take to bushy ground, gardens and sugar-cane fields, as well as grass.",
+      "on": [
+       "habitat7"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The same book has it go up the Nilghiris to breed, to an elevation of 6000 feet.",
+      "on": [
+       "range14"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s6",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s6",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main food is the seed of grasses. Insects such as termites are eaten as well, at times when there are some to be had.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The writer of an 1880 book watched a little flock in his field: restless birds, always on the move, that clung to the stalks, reached out their heads and plucked out the seeds of the grass eagerly.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, usually",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "about five or six white eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest it builds is shaped like a globe and made from blades of grass.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book has the nest described as loosely but not untidily built of fine grass and lined with fine seed-down, with a round entrance at one side. An observer it cites found the birds fond of placing their nests at the roots of bushes.",
+      "on": [
+       "food3",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white. An 1880 book describes them as pointed ovals in shape, pure white and very small.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2",
+       "size7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1880 book gives it two broods in the year. In the plains, it says, the bird breeds from November till February and from June till August; in the Nilghiris, by a writer it cites, the season lasts from May till December.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It usually goes about in small flocks. The birds fly with fast wingbeats, then drop into clumps of grass, where it is hard to watch them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Flock mates preen one another; ruffled head feathers are the invitation.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its call is one low note, “pseep”, a sound of its own, often given on the wing. Its song is a row of low notes.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A pair stays together for as long as the breeding season lasts.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1880 book says it wanders about a good deal in India: it appears suddenly in a district, stays for some time and then leaves.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range5",
+       "from": "it wanders about a good deal in India",
+       "to": "it wanders about a good deal in India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range15",
+       "from": "do not give it a place in the Ceylonese avifauna",
+       "to": "straggler to the island"
+      },
+      "why": "the book holds that the birds it met there had escaped from confinement, and does not give the bird a place among the island’s birds as an ordinary straggler"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range14",
+       "from": "common in Sindh during the inundation",
+       "to": "common in Sindh during the inundation"
+      },
+      "why": "a province, named as where the bird is common while the floods last"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range13",
+       "from": "caught in great numbers in Bengal",
+       "to": "caught in great numbers in Bengal"
+      },
+      "why": "a province, named as where the birds are caught to be sent abroad"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is filled whole, though the book says the bird is not found in any part of Cutch, Kattiawar or Jodhpoor. Sri Lanka is not drawn: the book held that the birds it met there had escaped from cages. Sindh and Bengal, which the book names too, are no places of their own on the map: they lie in lands that are filled for other words (India for the book, Pakistan and Bangladesh for a sentence of Wikipedia’s).",
+    "on": [
+     "range5",
+     "range14",
+     "range15",
+     "range13"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "NPL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Nepal"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Burmese"
+     }
+    },
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "China"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Thailand"
+     }
+    },
+    {
+     "area": "VNM",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Vietnam"
+     }
+    },
+    {
+     "area": "KHM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Cambodia"
+     }
+    },
+    {
+     "area": [
+      "ID-BT",
+      "ID-JK",
+      "ID-JB",
+      "ID-JT",
+      "ID-YO",
+      "ID-JI"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Java"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "India is filled from a book of 1880, the places marked “Wikipedia” for one sentence of the article; Myanmar is filled for the form that sentence calls Burmese. China, Thailand and Vietnam are filled whole, though the sentence speaks only of parts of them; of Indonesia only Java is filled. Tropical Asia and the Indian subcontinent, named whole in the first line below, are not filled as regions; nor is Southeast Asia, where a line further down the page tells of a decline. Sri Lanka is not filled: the 1880 book took the birds it met there for escaped cage birds. Hawaii, Japan, Fiji, Singapore, Malaysia, Iran, Egypt, Italy, Portugal, Mexico and southern Spain are not filled either: people introduced the bird there.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "nd1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "con1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a bird of tropical Asia. In the Indian subcontinent it breeds during the monsoon.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "One form lives in Pakistan, India, Nepal and Bangladesh. The Burmese form lives in parts of Vietnam, Thailand, Indonesia and China too. Java, further east, has a form of its own, and so has Cambodia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have carried it far from home as well. Introduced populations exist in places around the world, among them Hawaii, Japan, Fiji, Singapore, Malaysia, Iran, Egypt, Italy, Portugal, Mexico and southern Spain.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka tells of a flock of about a dozen that its writer found near Colombo in January 1870. The birds came daily to a field of Guinea grass for about a fortnight, came again the next month, stayed a short time and disappeared.",
+      "on": [
+       "voice1",
+       "range5",
+       "habitat5"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "At first he thought they had been set free from ships calling at the port; later, that a north-west wind might possibly have driven them down to the island. The view he found most tenable was that they had escaped from confinement, so he gave the bird no place among the island’s birds as an ordinary straggler.",
+      "on": [
+       "voice1",
+       "range5",
+       "range15"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Part of Southeast Asia, at least, has seen it grow more and more uncommon. In Thailand it is described as a resident that is uncommon to rare.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Cambodia was already sending them to Vietnam by the thousands in the 1920s. By the early 1960s the bird was described there as uncommon and irregular, and today its numbers in Cambodia are thought low, and a worry. Even so, significant numbers still turned up in 2012 in the trade for merit release.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "An 1880 book says they were caught in great numbers in Bengal and sent abroad.",
+      "on": [
+       "range13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its beak keeps a calendar. From May it reddens; through November and December it darkens; in April it quickly turns black, and round it goes again. These cycles are linked to the changing length of the day through the seasons.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2",
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book tells how light it is: in June a male sang a low, sweet little song from the top of a grass stalk, and the stalk scarcely bent its head under the tiny weight.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1880 book has it from another writer, Jerdon, that the male fights with much spirit, and that people in India kept males for that purpose.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1758 Carl Linnaeus, a naturalist from Sweden, described it formally under the name Fringilla amandava.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His description rested on a cock and a hen of the “Amaduvads” that Eleazar Albin, an English naturalist, had described and pictured in 1738.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book heads its account “Estrelda amandava”, and calls the bird the Red Waxbill.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The same book lists names used in India: Amaduvad among Europeans; Lal for the male and Munia for the female, but usually Lal-munia (marked “Hind.”); and Yerra jinuwayi in Telugu.",
+      "on": [
+       "name4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a second mass, 0.96 gram, marked as the weight at birth.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the item does not say whether that is an egg’s weight or a hatched chick’s; the grown bird’s weight is enough for the ruler"
+  },
+  {
+   "say": "Wikidata has 12 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; no other source in hand gives the days"
+  },
+  {
+   "say": "The 1880 book gives the average size of the eggs in inches, in words that it sets in quotation marks of its own.",
+   "on": [
+    "size7"
+   ],
+   "why": "the two figures are joined by “to” with the larger first: they read like a span and are by their look a length and a breadth. A child would take them for a span, so the size is left off the page"
+  },
+  {
+   "say": "A black stripe at the eye, the lower belly and the wings are left out of the breeding male’s red; the rump is red.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the sentence leaves open whether belly and wings are black or only not red; left out for length"
+  },
+  {
+   "say": "Two kinds of bird lice are known to live on it, and a virus has been found in birds that were kept in Japan.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ],
+   "why": "no line for a child; Japan stands there for kept birds, not as a place of the wild bird"
+  },
+  {
+   "say": "Linnaeus gave East India as the place of his bird; in 1921 Stuart Baker narrowed that to Kolkata.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the place a name rests on is no line for a child"
+  },
+  {
+   "say": "Its family is the Estrildidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a family’s name without more is no line for a child"
+  },
+  {
+   "say": "How many subspecies there are: the article counts three in one place and four in another.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the article disagrees with itself; the page names the lands of the four forms that the range sentence gives, and no count"
+  },
+  {
+   "say": "The 1880 book has it rare near Mahabaleshwar, by one writer, and found at Mount Aboo as a case of local distribution.",
+   "on": [
+    "range14"
+   ],
+   "why": "single places inside India, which the map fills whole; left out for length"
+  },
+  {
+   "say": "The 1880 book says the caught birds were sent to Europe and to various parts in the East.",
+   "on": [
+    "range13"
+   ],
+   "why": "where cage birds were sent, not where the bird lives; the line of Conservation says only that they were sent abroad, so that no land of the trade stands on the page as if it were a place of the bird"
+  },
+  {
+   "say": "The open fields and the grassland of the article’s opening.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the line of Habitat says the same from a fuller sentence"
+  },
+  {
+   "say": "Today the bird is placed in a genus called Amandava, which Edward Blyth, an English zoologist, introduced in 1836. Jean Delacour had put it in the genus Estrilda, and for a while others followed; studies of form, behaviour, biochemistry and DNA now support setting it apart in Amandava.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ],
+   "why": "read true in round 601, then cut to keep the page under 60 statements: the history of a genus is no line for a child"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Red avadavat”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q73741, revision 2573755830: no wingspan. Legge, 1880, vol. 2, p. 662: the only measure of a wing is “wing 1·6”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (Wikidata’s weight of a grown bird).",
+  "Length: the article gives no length in figures, only that the bird is the size of a sparrow. The book’s 4·1 inches is of one male and stands in a line in the book’s own unit. The game card’s wingspan of 13 cm is not shown (only the nest is taken from the card), and no source in hand gives a wingspan (not_found).",
+  "Whose measures: the passage of measures (size8) is headed “Adult male (Colombo, June)”: one bird, from the island where the book held the species to be an escaped cage bird. The notes from the reading of the book say it was shot there; the kept passage does not, and the page does not either.",
+  "Weight: Wikidata gives 9.9 gram as the adult weight and 0.96 gram as the weight at birth, both from one work on the body sizes of birds. Only the adult’s is shown. The item does not say whether the second is an egg’s weight or a hatched chick’s; beside 9.9 g it looks like an egg’s. The article has no weight.",
+  "Clutch: the article gives five or six, with “about”, as the usual clutch; the name over the figure carries “usually”. The book gives no clutch. Wikidata’s 12 days on the eggs rest on a link-only work and are not shown, so the page has no days of sitting and none of the young in the nest.",
+  "Egg size: the book has “0·55 to 0·43 inch” inside quotation marks of its own. Read as a span it runs backwards; it is by its look a length and a breadth. It is left off the page (candidates) rather than shown with a doubt beside it.",
+  "After breeding: the article has the male duller but still red on the rump; the 1880 book has him put on the female’s plumage. The two do not quite agree; both stand in one line of the lead, each as its source’s.",
+  "The beak: by the article it starts to redden in May, darkens in the last two months before the year’s end and goes black quickly in April. The page says it as the article does; how long the beak then stays black the article does not say.",
+  "Breeding season: the article has the monsoon for the Indian subcontinent; the book has two broods, November to February and June to August in the plains, and May to December in the Nilghiris from Hume. Both stand, each as its source’s (Range and Nesting).",
+  "Subspecies: one place of the article counts three, another four, and the range sentence names four forms. The page tells where the forms live and gives no count.",
+  "Genus: the book’s heading has Estrelda, the article says that Delacour once put the bird in Estrilda. The page gives both as they stand and does not say that the two spellings are one genus: no source in hand says so.",
+  "An old writer’s word: the book says the fighting males were kept “by the natives”; the page says people in India.",
+  "“Hind.” in the book’s line of names is left as the book writes it; the page does not turn it into Hindi or Hindustani. What the names mean is not in the passage and not on the page.",
+  "The merit release trade: the article does not say what it is; the page uses the article’s term and explains nothing.",
+  "The map, the book’s fill (Legge, 1880): India for “it wanders about a good deal in India”, filled whole though the book says the bird is not found in Cutch, Kattiawar or Jodhpoor. Not drawn for the book: Sri Lanka (the book took its Colombo flock for escaped cage birds and gives the bird no place among the island’s birds; the article does not name the island at all); Sindh and Bengal (provinces that no area is named for; West Bengal is not filled for “Bengal”, because the book names India itself). The Nilghiris, Mahabaleshwar and Mount Aboo only say where inside India. Europe and “various parts in the East” are where caught birds were sent, not places of the bird, and are not on the page.",
+  "The map, the places from one sentence of the article (all “Lives”): Pakistan, Nepal, Bangladesh and Cambodia by the clause “named”; China, Thailand and Vietnam by “part” (the sentence speaks of parts of them and names none; each is filled whole, and the line under the map says so); Java by “named”. Thailand is also named alone in a sentence of Conservation, as a land where the bird is resident and uncommon or rare.",
+  "China: filled whole for a sentence that speaks only of parts of it and does not say which. Someone who knows the bird would expect the south; nothing in hand says it, so the land is filled by the clause “part” and not left out as a small part.",
+  "Between the rulings: Myanmar is filled for the adjective “Burmese” (the sentence calls one form Burmese and says where else that form is found; it does not write the land’s name). Java: the set has no area of that name; six provinces (Banten, Jakarta Raya, Jawa Barat, Jawa Tengah, Yogyakarta, Jawa Timur) are filled as one place, as the Black Drongo’s page does; that these six are the island is the writer’s own knowledge. Indonesia is filled in that part only, by the rule of parts, though the sentence also speaks of parts of Indonesia for the Burmese form and does not name them.",
+  "Regions named whole and not filled (ruling B): tropical Asia; the Indian subcontinent (it holds India, the book’s fill); Southeast Asia (named for a decline in at least a part of it; a fill of the whole region would paint Malaysia, Singapore and Brunei, which the article gives as lands of introduced birds, and all of Indonesia).",
+  "Introduced populations: the article lists nineteen places. None is filled: populations brought by people, cut off from the bird’s own range; that holds also for those that lie beside filled lands (Iran, Malaysia, Singapore, Brunei). The page names eleven of the nineteen after “among them”, and the line under the map names the same eleven with the reason.",
+  "S3: one sentence of the article speaks of a status (the first of Conservation: the same status as Wikidata’s, no year). It is named in status_read; a line of Conservation rests on its second half.",
+  "Food pictures: “seeds” under the ear of wheat and “insects” under the beetle (a stand-in, named under the pictures) were both read before; the page asks for no new pair.",
+  "Length of the page: 58 statements and about 1,420 words on the face, above the 900 to 1,000 that a page with a map usually has. A third of them stand in Range: the legend lists ten places, and the line under the map has to name three regions, Sri Lanka and eleven lands of introduced birds."
+ ]
+}

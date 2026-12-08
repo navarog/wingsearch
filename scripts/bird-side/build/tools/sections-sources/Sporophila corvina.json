@@ -1,0 +1,26 @@
+{
+ "bird": "Sporophila corvina",
+ "files": {
+  "sections/wikipedia/Variable_seedeater.html": {
+   "url": "https://en.wikipedia.org/wiki/Variable_seedeater",
+   "fetched": "2026-12-07T13:00:18Z",
+   "bytes": 135617,
+   "sha256": "0f3cc9b0d680e735fbf68b2a87487b7be7bc4bc316a60d3564764d141e78a84e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q3121257.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3121257.json",
+   "fetched": "2026-12-05T05:37:21Z",
+   "bytes": 104713,
+   "sha256": "f7d6713c49e444321f5c1035f9fc1bf2a31b30aaf5d6501a3f53a47380384a95",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q3121257.html": {
+   "url": "https://www.wikidata.org/wiki/Q3121257",
+   "fetched": "2026-12-07T13:00:23Z",
+   "bytes": 387162,
+   "sha256": "dedaa141cb5d7f9b90d971edc4f7a713a0f2b2e6f7130fe284d396660cb5fb5b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

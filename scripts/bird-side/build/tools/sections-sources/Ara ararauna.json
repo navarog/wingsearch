@@ -1,0 +1,26 @@
+{
+ "bird": "Ara ararauna",
+ "files": {
+  "sections/wikipedia/Blue-and-yellow_macaw.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue-and-yellow_macaw",
+   "fetched": "2026-12-07T12:48:32Z",
+   "bytes": 234423,
+   "sha256": "42c6c13239de7fb4cf38947ff636abc2ddb83619f0e1248beb39ac47deab02d2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q205477.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q205477.json",
+   "fetched": "2026-12-05T05:30:29Z",
+   "bytes": 158611,
+   "sha256": "a4ec30f52852fe646b71494915d8b2562cb2520ee4b74ce2adb9398fce6c96b2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q205477.html": {
+   "url": "https://www.wikidata.org/wiki/Q205477",
+   "fetched": "2026-12-07T12:48:58Z",
+   "bytes": 559247,
+   "sha256": "8ebb832bcaab6c41f34c120b8ee54a1f3b4b11d53f2fb3f4a52b292744ea36ee",
+   "licence": "CC0 1.0"
+  }
+ }
+}

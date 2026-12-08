@@ -1,0 +1,897 @@
+{
+ "bird": "Manorina melanocephala",
+ "slug": "noisy-miner",
+ "name": "Noisy Miner",
+ "sources": {
+  "wikipedia": "Noisy_miner",
+  "wikidata": "Q998616"
+ },
+ "why": [
+  "The lead is the noise that gives the bird its name, and the crowd it lives in: the article opens with both. The flocks inside a colony stand on one ruler, since the page has no picture and opens with its lead and a ruler.",
+  "Where the sources give numbers they are drawn: the weights of two sources that do not agree, and how far moved birds wandered or flew home. The page rests on the article, the item and the card: the bird’s book of 1865 could not be cited (told first among the doubts), so the map is filled for sentences alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Noisy by name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird earns its name: it calls almost without a stop, young birds above all.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1c",
+      "say": "Early notes record its habit of scaring the prey away at the moment hunters meant to shoot.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is rarely seen alone or in a pair: colonies can hold several dozen to several hundred birds.",
+      "on": [
+       "wp:Social_organisation/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A flock called a coalition",
+        "stat": {
+         "id": "coal",
+         "fig": "5–8",
+         "unit": "birds",
+         "as": "usually comprise five to eight birds",
+         "on": [
+          "wp:Social_organisation/p2/s5"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A coalition mobbing a possible predator",
+        "other": true,
+        "stat": {
+         "id": "mob",
+         "fig": "40",
+         "unit": "birds",
+         "as": "up to 40 birds",
+         "on": [
+          "wp:Social_organisation/p2/s5"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "24–28",
+        "unit": "cm",
+        "as": "24–28 centimetres",
+        "on": [
+         "wp:Appearance/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "36–45",
+        "unit": "cm",
+        "as": "36–45 centimetres",
+        "on": [
+         "wp:Appearance/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "70–80",
+        "unit": "g",
+        "as": "70–80 grams",
+        "on": [
+         "wp:Appearance/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Weight in Wikipedia’s article"
+       },
+       {
+        "label": "Adult male, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Adult female, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The two sources do not agree."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grey bird; its bill, legs and feet are orange-yellow. A black band crosses the crown, the tail is tipped with white, and behind the eye sits a yellow patch of skin.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Appearance/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1c",
+      "say": "Male, female and young look much alike, though a young bird is brownish-grey.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its main home is dry, open forest of eucalypts with no shrubs under the trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It regularly lives on lightly wooded farms and grazing land, in roadside reserves, and in suburban parks and gardens that lack thick shrubs.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Nectar, one of its main foods, has no picture here."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are nectar, fruit and insects. Now and then it eats a small reptile or amphibian.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "From eucalypt leaves it gathers manna, honeydew and lerp, which can cover most of what its body needs.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "For nectar it hangs upside down or straddles thin branches like an acrobat.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four eggs",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Nest-building takes",
+       "stat": {
+        "id": "build",
+        "fig": "5–6",
+        "unit": "days",
+        "as": "five or six days",
+        "on": [
+         "wp:Breeding/p2/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is the female’s work alone: a deep cup of twigs and grass, woven with spider webs and animal hair.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1c",
+      "say": "Now and then a nest holds things people made, such as tissue paper, twine or scraps of material.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs vary a great deal: white to cream, pinkish or buff, with freckles, spots or blotches of reddish brown to purplish red.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "help1",
+      "say": "Only the female sits on the eggs, around sixteen days. Up to twenty males may help raise the young of one nest.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p4/s1",
+       "wp:lead/p4/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The colony unites to mob predators and intruders. Five to fifteen birds fly round one; some dive at it, then pull away or strike it.",
+      "on": [
+       "wp:Agonistic_behaviour/p3/s1",
+       "wp:Agonistic_behaviour/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Most kinds of bird that enter the territory are chased at once. Mammals such as sheep, cattle, wallabies and bats are attacked too, though less fiercely.",
+      "on": [
+       "wp:Agonistic_behaviour/p3/s5",
+       "wp:Agonistic_behaviour/p3/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "One alarm is mainly for hunters in the air: a run of high, slurred whistles.",
+      "on": [
+       "wp:Vocalisations/p1/s4",
+       "wp:Vocalisations/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dawn1",
+      "say": "From May through January the birds sing a “dawn song” together, in chorus, early in the morning.",
+      "on": [
+       "wp:Vocalisations/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s1",
+      "from": "Far North Queensland"
+     }
+    },
+    {
+     "area": "AU-NSW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New South Wales"
+     }
+    },
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-SA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southeastern South Australia"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Tasmania"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Queensland, South Australia and Tasmania are filled whole, though the sentences name parts of them.",
+    "on": [
+     "wp:lead/p2/s1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Three states are filled whole for a part: Queensland’s far north and far north-west, South Australia’s south-east, Tasmania’s east. The rest of Australia stays plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only in the east and south-east of Australia. From Far North Queensland, with its scattered populations, the range curves through New South Wales, then Victoria, to South Australia’s south-east and Tasmania’s east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Everywhere it stays put all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In South Australia its range has kept growing. Wikipedia’s article dates the first record near Adelaide to the early 1890s.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is plentiful. In some areas its numbers are so extreme that other species are threatened.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A colony defends its territory so hard that smaller birds are shut out.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Moving them away is unlikely to help: in a study in Victoria, moved birds settled in no new territory.",
+      "on": [
+       "wp:Conservation_status/p2/s1",
+       "wp:Conservation_status/p2/s2",
+       "wp:Conservation_status/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "They are protected all over Australia; a cull needs a permit, yet one has been put forward.",
+      "on": [
+       "wp:Conservation_status/p2/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Moved birds wandered",
+        "stat": {
+         "id": "km1",
+         "fig": "4.2",
+         "unit": "km",
+         "as": "up to 4.2 kilometres",
+         "on": [
+          "wp:Conservation_status/p2/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Two radio-tracked birds flew back",
+        "other": true,
+        "stat": {
+         "id": "km2",
+         "fig": "18",
+         "unit": "km",
+         "as": "18 kilometres",
+         "on": [
+          "wp:Conservation_status/p2/s5"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is on record flipping dry droppings of emus and eastern grey kangaroos to search for insects.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It can show or hide the yellow patch of bare skin behind its eye: flat feathers bare it, fluffed feathers hide it.",
+      "on": [
+       "wp:Flock_behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Young miners quit the nest while they can only fly downwards and scramble back up. Many end up on the ground, still looked after, and people often “rescue” them by mistake.",
+      "on": [
+       "wp:Breeding/p3/s7",
+       "wp:Breeding/p3/s9",
+       "wp:Breeding/p3/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham described it four times in one work of 1801, seemingly unaware that all four were one bird.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2w",
+      "say": "In his book of 1865 John Gould listed it as Myzantha garrula, the garrulous honeyeater. He noted that miner was its name among Tasmania’s colonists, and cobaygin among Aboriginal people in New South Wales.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3w",
+      "say": "Melanocephala means black head: Ancient Greek melas, black, joined with kephale, head. The bird’s crown is black.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3x",
+      "say": "People also call it Mickey miner or soldierbird.",
+      "on": [
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1865 book tells of birds that follow a walker through the whole forest, babbling all the while.",
+   "on": [
+    "habits1"
+   ],
+   "why": "read true in round 601 and then taken off the page: the build’s checker refuses a page of this bird that cites the book (told first among the doubts)"
+  },
+  {
+   "say": "An 1865 book finds the female a trifle smaller than the male.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "read true in round 601 and then taken off the page: the build’s checker refuses a page of this bird that cites the book (told first among the doubts)"
+  },
+  {
+   "say": "An 1865 book finds it very neatly built, about the size of a European thrush’s nest.",
+   "on": [
+    "nest1"
+   ],
+   "why": "read true in round 601 and then taken off the page: the build’s checker refuses a page of this bird that cites the book (told first among the doubts)"
+  },
+  {
+   "say": "Yet an 1865 book already has it in all parts of South Australia.",
+   "on": [
+    "range2"
+   ],
+   "why": "read true in round 601 and then taken off the page: the build’s checker refuses a page of this bird that cites the book (told first among the doubts)"
+  },
+  {
+   "say": "An 1865 book calls it Myzantha garrula, the Garrulous Honey-eater. It notes two more names: Miner, among colonists of Van Diemen’s Land, and Cobaygin, among Aboriginal people in New South Wales.",
+   "on": [
+    "H:s",
+    "miner1",
+    "native1"
+   ],
+   "why": "read true in round 601 and then taken off the page: the build’s checker refuses a page of this bird that cites the book (told first among the doubts)"
+  },
+  {
+   "say": "Of its genus, Myzantha, the 1865 book says: (and under it the book’s one sentence on the genus, as a quotation: noisy and familiar birds, attractive in manners though not in plumage)",
+   "on": [
+    "H:g",
+    "H:s",
+    "genus1"
+   ],
+   "why": "read true in round 601 and then taken off the page: the build’s checker refuses a page of this bird that cites the book (told first among the doubts)"
+  },
+  {
+   "say": "An 1865 book has it moving about in small companies of four to ten.",
+   "on": [
+    "companies1"
+   ],
+   "why": "the lead’s ruler shows the article’s flocks of five to eight, which say much the same; and the book is not cited on this page"
+  },
+  {
+   "say": "An 1865 book calls it restless, inquisitive, bold and noisy, and its antics droll.",
+   "on": [
+    "habits1"
+   ],
+   "why": "left out for length before the book came off the page; the book is not cited on this page"
+  },
+  {
+   "say": "Males whose patches inside a colony overlap form coteries of 10 to 25 as a rule, the colony’s steadiest groups; coalitions are passing flocks for one task.",
+   "on": [
+    "wp:Social_organisation/p2/s2",
+    "wp:Social_organisation/p2/s3",
+    "wp:lead/p3/s3"
+   ],
+   "why": "the page ran long; the lead’s ruler keeps the flocks, which act where a visitor can see it"
+  },
+  {
+   "say": "An 1865 book finds it in thinly timbered forest on plains and low hills, rather than in dense brush.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "left out for length before the book came off the page; it says the same as the article’s line on the bird’s main home"
+  },
+  {
+   "say": "The dawn song is heard again at dusk.",
+   "on": [
+    "wp:Vocalisations/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Early notes, quoted in the article, describe it as forever at war with other birds.",
+   "on": [
+    "wp:Agonistic_behaviour/p1/s1"
+   ],
+   "why": "the words are a quotation inside the article and could stand only in a marked block; the lead has its early notes already"
+  },
+  {
+   "say": "Most of its calls are loud, piercing and harsh, each a note by itself.",
+   "on": [
+    "wp:Vocalisations/p1/s3"
+   ],
+   "why": "the page ran long; the lead says how much it calls"
+  },
+  {
+   "say": "Tasmania’s birds have a yellower wing panel and more white at the tail’s end; an 1865 book finds them larger and more robust than mainland birds.",
+   "on": [
+    "wp:lead/p1/s3",
+    "range3"
+   ],
+   "why": "needs “subspecies” explained, and the sources do not sit easily together on the size of Tasmania’s birds (told in the doubts)"
+  },
+  {
+   "say": "A young bird is browner on head and back, and the skin behind its eye is a duller, greyish yellow.",
+   "on": [
+    "wp:Appearance/p1/s3"
+   ],
+   "why": "the page ran long; Size and look keeps the grown bird"
+  },
+  {
+   "say": "An 1865 book gives the eggs as bluish white, marked all over with reddish brown, thirteen lines long and nine and a half broad.",
+   "on": [
+    "eggs1"
+   ],
+   "why": "the article’s line on the eggs says more; the book’s measure is in lines, a unit a child does not know; and the book is not cited on this page"
+  },
+  {
+   "say": "An 1865 book describes the plumage feather by feather, down to the wax-yellow base of the wing feathers.",
+   "on": [
+    "looks1"
+   ],
+   "why": "a long list of feather tracts; the article’s shorter description stands, and the book is not cited on this page"
+  },
+  {
+   "say": "The helpers at a nest are sons of the pair, or full brothers of the father, as behaviour and gene tests suggest.",
+   "on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the count of helpers"
+  },
+  {
+   "say": "Gene tests found that 96.5% of broods come from one pair alone, though mating looks like a free-for-all.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "A nest measures 15 to 17.8 cm across on average and 9 to 11.4 cm from top to bottom; the cup inside is about 5.5 cm deep.",
+   "on": [
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12"
+   ],
+   "why": "Nesting has its four tiles; a ruler of centimetres would add many words and little else"
+  },
+  {
+   "say": "It breeds in every month, mostly from July to November.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "They bathe together: a bird plunges in head first and flaps hard when nearly under; in dry weather they bathe in dust.",
+   "on": [
+    "wp:Social_organisation/p3/s7",
+    "wp:Social_organisation/p3/s9",
+    "wp:Social_organisation/p3/s10"
+   ],
+   "why": "the page ran long; Behaviour keeps the mobbing, the chasing and the dawn song"
+  },
+  {
+   "say": "Two to six usually roost pressed together near the tip of a hanging branch, as high as 20 m up, and they pick a new spot each evening.",
+   "on": [
+    "wp:Social_organisation/p3/s3",
+    "wp:Social_organisation/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Attacks can end in death: two miners were reported to kill a house sparrow in six minutes.",
+   "on": [
+    "wp:Agonistic_behaviour/p4/s1",
+    "wp:Agonistic_behaviour/p4/s2"
+   ],
+   "why": "grim for a child of ten; the mobbing and the chasing are told"
+  },
+  {
+   "say": "It hunts nectar by remembering places and insects by learned rules of how they move; the study was the first to show two ways of learning in one species.",
+   "on": [
+    "wp:Feeding/p4/s1",
+    "wp:Feeding/p4/s2",
+    "wp:Feeding/p4/s3"
+   ],
+   "why": "hard to say plainly and truly in one short line; three fun facts are the most a page holds"
+  },
+  {
+   "say": "Superb fairywrens that live beside miners in Canberra have learnt to flee at the miners’ alarm calls.",
+   "on": [
+    "wp:Response_to_threats/p1/s5"
+   ],
+   "why": "a fact about another bird"
+  },
+  {
+   "say": "In Victoria miners pushed 150 to 300 m into leftover woodland from its edges, so a wood needs around 36 hectares to keep a miner-free middle.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s5",
+    "wp:Distribution_and_habitat/p4/s6"
+   ],
+   "why": "the page ran long; Conservation keeps the study of the moved birds"
+  },
+  {
+   "say": "Replanting projects now set shrubs under their eucalypts, since open stands of eucalypts let the miners multiply.",
+   "on": [
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s6"
+   ],
+   "why": "the page ran long; Conservation has its four tiles"
+  },
+  {
+   "say": "It has gained from thinned woodland on farms, from heavy grazing and from town planting that makes open eucalypt ground.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the page ran long; Habitat names the places people have changed"
+  },
+  {
+   "say": "Its range has grown little, but the birds inside it live far more densely than before.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ],
+   "why": "sits uneasily beside the sentence on the growing range in South Australia, which Range shows"
+  },
+  {
+   "say": "Its genus holds four species, and the bird itself has four subspecies.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "needs “genus” and “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "As a rule five to eight feed together, yet hundreds may gather where trees such as banksias flower.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; the lead’s ruler has the flocks of five to eight"
+  },
+  {
+   "say": "Low, harsh churring alarms draw attention and can start a mobbing.",
+   "on": [
+    "wp:Vocalisations/p1/s6",
+    "wp:Vocalisations/p1/s7"
+   ],
+   "why": "the page ran long; Behaviour keeps the alarm for hunters in the air"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book: the bird has an account in a book of 1865 (John Gould’s, pp. 574–575, under the name Myzantha garrula). A first form of this page showed seven lines of it and filled the map from it: Tasmania, Victoria, New South Wales and South Australia, with Queensland from a sentence. Rounds 601 and 602 read every item of that page true. The build’s checker then refused the page in two tests. The article names the book by its title; the build’s own citation of the book, which stands in the box of every statement that rests on it and in the sources, repeats those six words (18 times on that page; 144 words in shared rows, where 80 are the most). No change of a spec mends that while one statement rests on the book. So this page rests on the article, the item and the card alone, and the book’s lines are kept among the candidates, word for word as they were read.",
+  "What the book would add or change: it has the bird in all parts of South Australia in 1865, where the article puts the first record near Adelaide in the 1890s; it names Tasmania without a part, where the article names the east; its eggs are bluish white, the article’s white to cream, pinkish or buff. None of this is on the page.",
+  "The map: five states, each for the sentence that names it. Queensland (the opening’s sentence: its far north as one end of the arc, its far north-west as another), South Australia (the south-east) and Tasmania (the east) are filled whole by the clause “part”; Victoria and New South Wales by the clause “named”. South Australia’s south-east is small beside the state: the ruling lets a writer leave such a land plain, and the guide fills it; it is filled, and the line under the map says which part. For Queensland the clause “end” would fit as well. Other sentences name the middle and the south of Queensland. Canberra and Melbourne are named for studies, not as places of the map.",
+  "The weight: Wikipedia’s article gives 70–80 g. Wikidata gives 57 g for an adult female and 63 g for an adult male, from the Handbook of Australian, New Zealand and Antarctic Birds: both lie below the article’s span. All three stand on one ruler, and the note under it says that the sources do not agree.",
+  "The wingspan: the article’s 36–45 cm stands; the card prints 41, which lies inside it.",
+  "The size of Tasmania’s birds: the 1865 book calls them more robust and larger in every respect; the article has birds larger in colder places but gives the Tasmanian race shorter wings than the birds of the south-eastern mainland. Neither is shown.",
+  "Wikidata’s “litter size” of 2.8 is no whole number and is not shown; its 16 days on the eggs cite a work this site links and never copies and are not shown. The clutch is the article’s; the article’s days on the eggs are a number word above twelve, which no figure can carry, so they stand in a line.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says the same and names no year.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The article’s two sentences on the range pull apart a little: one has the range in South Australia growing steadily, another has the range as a whole not much larger. The page shows the first.",
+  "The lead: the noise and the crowd are taken as what the bird is known for; its attacks on other birds stand under Behaviour and Conservation.",
+  "The food pictures: the build holds no picture of nectar, one of the three main foods; it is said in a line. Cherries under “fruit” are a new pair that a reader of pictures has yet to hold against the word. The note under the pictures names the beetle alone: a second reader in round 601 would not pass a line that said what the unread picture shows. If the cherries are held to be a stand-in, the note should name them too.",
+  "The names: the two sources do not agree on whose name Myzantha garrula is. The article has Gould rename the bird in 1865. The heading of his book gives the name to Vigors and Horsfield (“Vig. and Horsf.”): so the name is older than the book and is not Gould’s. The page says only that his book has the bird under that name, and tells it from the article’s own sentences. The name is no longer in use; the article tells how today’s name was kept in 2009."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "not a status of this bird: the status word is said of other species, which the miner harms; no year"
+  }
+ ]
+}

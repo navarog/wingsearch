@@ -1,0 +1,872 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No hummingbird of Mexico or Central America is larger than the violet sabrewing.",
+   "key_sha256": "28309b73bf81687a918f7746f10ebf6442716897cf1d0f2a901d50030c5f97be",
+   "note": "\"the largest hummingbird […]\" carries \"No hummingbird of Mexico or Central America is larger\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–15 cm",
+   "key_sha256": "1d50eca1b512665e174db58fc3a54fe6abdc3aa02acb927c4400974fd1b92f55",
+   "note": "\"It is 13 […] ... long\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 9–12 g",
+   "key_sha256": "f78a69408803e5b67d37fe620e176201caf4bf5d2e5b0a1d59c36c7b89c6e247",
+   "note": "\"weighs 9 to […]\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male of the subspecies hemileucurus is metallic violet-blue on his face, on his nape and upper back, and on his underparts.",
+   "key_sha256": "950e8a8b411085a9567a4fa745e8d12b2536596ac1b541eb9408242ed9da92d8",
+   "note": "\"Males of the […]\"; the nominate is C. h. hemileucurus.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On his belly the colour is a little bluer.",
+   "key_sha256": "2a8f3eb4bfcdf37cfd2ff0487a60f7ce17ca8b0bc6509f96548892af4f74c60d",
+   "note": "\"somewhat bluer on […]\" is rendered as \"a little bluer\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the other subspecies, mellitus, a male is almost wholly violet below, with no blue on his belly. Above he has more green than a male hemileucurus.",
+   "key_sha256": "6d7f9c05ba09a189f06e26b053971fafe18777453392b5e7589dea1216c081fe",
+   "note": "\"more green on […]\" matches both sentences.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a male hemileucurus the crown is dusky and has a bluish-green gloss; the lower back is metallic green.",
+   "key_sha256": "7e22928eb422011c2b3546bdffd2f0539e05ed4fdb6240250b7b648d9a22fee9",
+   "note": "\"dusky crown with […]\" and \"Their lower back […]\"; the line leaves out the coverts, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "look-m-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His tail feathers are blackish and end in wide white tips, all but the middle ones, whose colour lies between bluish green and bluish black.",
+   "key_sha256": "9dae0d9c5149eba41378215312bee2009cfe357112d3774da789434cba7846a0",
+   "note": "\"central tail feathers […]\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, a female is green, metallic to bronze, with a dusky crown; her rump is more bluish green.",
+   "key_sha256": "3bb75651f54abc0475b801d3901a6355ae45f46dd62c879e468b067182ef9ddc",
+   "note": "\"dusky crown and […]\"; \"green, metallic to bronze\" is a plainer rewording.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "look-f-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below she is mostly gray, and whiter on the belly, with a violet-blue throat; her sides have spots of metallic green.",
+   "key_sha256": "35493edff9f4f20ecb002ddc52a0b2f9578bc27da3559b6bf22570640c2f0f92",
+   "note": "\"violet blue throat\" and \"underparts are mostly […]\" match; the undertail coverts are left out, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "bill",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is black in males and females alike. In the subspecies mellitus it is longer than in hemileucurus.",
+   "key_sha256": "95c6ffdbd484d05e2689e61380813f8f67c921d4acff88851bf2b473924f58c8",
+   "note": "Matches \"Both sexes have […].\" The second ground names the nominate as C. h. hemileucurus.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in humid evergreen mountain forest and in mature secondary forest, at the edges and inside.",
+   "key_sha256": "6266febbd758b8a2eaa533fdd3c25d00d823596d7ab5dc1dd5285cd953d69a9d",
+   "note": "Matches \"inhabits the edges […]\". Leaving out the plantations and gardens is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Banana plantations and gardens are home to it too.",
+   "key_sha256": "a6403691e44c47cbdc46a8846efdd140381ae261fd4e951c0102259885b010bd",
+   "note": "The same sentence lists \"banana plantations, and gardens\" among the places it inhabits.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico its elevation is generally 500 m to 2,000 m, but it occurs higher too, up to 2,500 m.",
+   "key_sha256": "2d3ac415613d3d757202251a258d67d97474733d563ece41bacf37bd555683b9",
+   "note": "Matches \"In Mexico, it […]\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Costa Rica the span is 1,500 m to 2,400 m.",
+   "key_sha256": "af49cb963c1b067837f908d14b5d385cb02d9e100d3e3c0a54d941d024e25b2f",
+   "note": "Matches \"In Costa Rica […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its food, and besides nectar it eats arthropods.",
+   "key_sha256": "6a5d4e29456bde74e8d61f6a536d8cb56d849aa0d72cb3ba4719e78205817988",
+   "note": "Rests on \"feeds on nectar\" and \"In addition to […]\". \"Primarily\" qualifies the trap-lining method, not the diet, so nothing is lost.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it looks for food in the understory. It often feeds at Heliconia and at banana plants (Musa), and it visits other plants as well.",
+   "key_sha256": "ce94bd3f28c650b2ae3a9de2708fe3b673f9ee7e6e9749da2623319550fdd97d",
+   "note": "Matches \"forages mostly in […]\". The hedges \"mostly\" and \"often\" are kept, and leaving out two plants is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "8e41798e6ed16acdad7b16c564a9e3f71ccb2f4389a09cc610398652843e550a",
+   "note": "Matches \"the clutch of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 19–22 days",
+   "key_sha256": "093178992c95bc2da8d64b93b1cf801ab83bc86fd8a9306c8e95665dacbf9cf9",
+   "note": "Matches \"The female incubates […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 22–24 days",
+   "key_sha256": "7b0166cd50b8b768ac93029ecc0a4ce2386eae22457e964b9e688f187ee3818e",
+   "note": "Matches \"fledging occurs 22 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is cup-shaped and built of moss. Spiderwebs bind the moss, and the lining is of fine fibers.",
+   "key_sha256": "e8b3cb3aff1f3f3aab965976d52a68d187bacb4b2c3f2bddf20dad8ae6eccb57",
+   "note": "The grounds say \"a cup of […]\"; the line only restates this in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often, in Costa Rica, the nest sits on a level branch over a stream or a ravine, 1 to 6 m off the ground.",
+   "key_sha256": "a5942c60e01133f97e4c58f37a5e561e4a6cfb9ee4ccd8a3c8d74546b7fd6041",
+   "note": "The grounds say \"In Costa Rica […]\". The hedge \"often\", the place and the span are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds when the rains come: in Mexico that is June to September, in Costa Rica May to November.",
+   "key_sha256": "4159bd2fb835303cee80f2adcb4089d11afccc3ebe04cbc12706978aab94a541",
+   "note": "The grounds say it breeds \"during the […]\"; the months match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. In Costa Rica the birds may raise two broods.",
+   "key_sha256": "3c8c20f0df513e455a8c9276116da239d03fc4abc9d480597e2e880f1aac88fa",
+   "note": "The grounds say \"The female incubates […]\". The phrase \"In the latter […]\" refers to Costa Rica, the second land named in the season sentence, and the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over other hummingbirds, the males are dominant; now and then one defends a patch of flowers.",
+   "key_sha256": "bf657a3b63435c0f4f995a295d41e96cd8cff023dc877106830789a9a7708a9b",
+   "note": "The grounds say \"Males occasionally defend […]\". The line's \"now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To court the females, the males sing in leks. Typically they do so at the forest’s edge or in the understory.",
+   "key_sha256": "543c60102fef854260af24c781e4fa73ed769798dc8ca3041a31061dec335c99",
+   "note": "The grounds say \"Males court females […]\". The line keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Descriptions of its song call it piercing, high-pitched and ventriloquial, or loud and varied, with sharp chipping and warbles.",
+   "key_sha256": "ae0fb2fbd577f325a8781d7d33638a13243393a66785ca2b05b081b5b0ca89a2",
+   "note": "The song is described as \"high-pitched, piercing […]\". The line names both descriptions without adding anything.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it gives single sharp chips; other calls are a high, sharp chippering and a long, hard chipping.",
+   "key_sha256": "285adf0c7f24ed80e1b7b21ecafe4193419be6a1afeec4a6012f0cf114101211",
+   "note": "The grounds give the calls as \"high, sharp chippering […]\"; the line matches all three.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belize, Nicaragua, Costa Rica and Panama are each filled whole, though the sentences name the south of Belize, the north of Nicaragua, most of Costa Rica’s length and the west of Panama. Of Mexico, only the two states Guerrero and Veracruz are filled. Central America is not filled as a region: the sentence that names it is about the bird’s size.",
+   "key_sha256": "8cee48b0eb85671bb113cc0f16df69867d6b6fd3deabeeb88e4620c201b23ef0",
+   "note": "The legend fills the whole of Belize, Nicaragua, Costa Rica and Panama, while the sentences say \"southern Belize\", \"northern Nicaragua\", \"most of the […]\" and \"western Panama\". Of Mexico only Guerrero and Veracruz are filled. \"Mexico and Central America\" appears only in the sentence about the bird being the largest hummingbird, and the map does not fill it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico is one end of its range, Panama the other.",
+   "key_sha256": "b6aab2b5095d5aaf0b0238424dd05e1a0f2b5438138b073784ac3bbec7625eb7",
+   "note": "The grounds say \"It is found […]\", which names Mexico and Panama as the two ends of the range.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, hemileucurus, lives in two states of Mexico, Veracruz and Guerrero, and from there southwards, with gaps, through Guatemala, the south of Belize, El Salvador and Honduras, as far as the north of Nicaragua.",
+   "key_sha256": "a1dde96f4dc5ebfff368b46624d148cfa595316f92969e8d55e73ff668848682",
+   "note": "Matches 'found from the […]'. 'With gaps' renders 'intermittently', and the nominate is one of the two subspecies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other subspecies, mellitus, is found through most of Costa Rica’s length and on into the west of Panama.",
+   "key_sha256": "344b2e0d0ad60b9193bb66d13eeed31a11a4085e3079950858613278e5e55935",
+   "note": "Matches 'C. h. mellitus […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it stays put. But when the breeding season is over, birds frequently move down to lower elevations.",
+   "key_sha256": "40943b6b913ecf228a3d45bf714f0c50545d1afaa0afec9a87792d18bff6433f",
+   "note": "Matches 'mostly sedentary, but […]'.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. There are at least 50,000 mature birds, but their number is believed to be falling.",
+   "key_sha256": "7a4b269072fe5f2d5d1871394387c71f08a9cec5d8ba07b4b17e4d26303a0cdc",
+   "note": "Matches 'very large range […]'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No particular threat has been identified.",
+   "key_sha256": "0582d43f295c2077a51f76a38f9fc524bc76a6e8f5e46c102f4fa370a4259208",
+   "note": "Matches 'No specific threats […]'.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its habitat is disturbed it can cope, provided some forest cover remains, or tall second growth.",
+   "key_sha256": "96b62f77049339a9f99479b50170f206886e197f956e2ba1ef9a853f2c033f43",
+   "note": "Matches 'can tolerate habitat […]'.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it gets its nectar by trap-lining: it goes round a circuit of plants that are in flower.",
+   "key_sha256": "42678492dc2d591c57263c8e0d534e8b6c44319c214b2565edc5e40d81dbef28",
+   "note": "Matches 'feeds on nectar […]'. The hedge 'primarily' is kept as 'Mostly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often comes to feeders filled with sugar water, and it chases other hummingbirds away from them.",
+   "key_sha256": "f0a84e593731f8d2185d3c018fe75294d5f0af76e04ef19677642c51eb4d0e36",
+   "note": "Matches 'frequents nectar (sugar […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The arthropods it eats are picked off leaves, and out of spiderwebs too.",
+   "key_sha256": "7280d5a6ca3a93b55c45edb1179feb561b32a67c51bd100b20f627e69e5a7dc9",
+   "note": "Matches 'eat arthropods gleaned […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Campylopterus hemileucurus.",
+   "key_sha256": "ab29d1ba3654c704c4bd4e00551283fbca08bca85b7da845f177e016c55de745",
+   "note": "Matches 'The violet sabrewing […])'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the hummingbirds known as the “emeralds”.",
+   "key_sha256": "269a56df6a64d8771f13d9b3a4660023f21f15a2012fc332db2b02056a4a73e1",
+   "note": "The ground says it is \"a species […]\"\", which is what the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are counted: hemileucurus and mellitus.",
+   "key_sha256": "3c0e6d1069540fda9a5d757c268d77e90de8ecce2a200763d513c8d356ebb8d0",
+   "note": "The ground says \"two subspecies, the […]\", and the line names the same two.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Violet sabrewing”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q1130092, as it stood on 14 October 2026: no wingspan.",
+   "key_sha256": "b5e8d225f2746aeb1471c3d1aecbf35070ac3e8ab31723638a9cf7d21d5ff0f7",
+   "note": "I found no wingspan in any sentence, the box or the lists of the article. Wikidata gives only P141, P181 and P2067, and no P2050 (wingspan)."
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower row is Wikidata’s figure, which is marked there as a birth weight.",
+   "key_sha256": "fe787f01cdf694db6e0adb6075656f8c5fd4114c345578a4ddd0d98b0c4114ea",
+   "note": "The 1.23 g row is Wikidata's \"mass: 1.23 gram\", marked \"object of statement has role: birth weight\". The 9–12 g row above it is Wikipedia's \"weighs 9 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s. Mexico is filled in its parts only: Guerrero and Veracruz, the two states that the second line below names; the rest of Mexico stays plain. Belize, Nicaragua, Costa Rica and Panama are each filled whole, though the lines below have the bird in the south of Belize, the north of Nicaragua, most of Costa Rica’s length and the west of Panama.",
+   "key_sha256": "db900b55d6eb328b27bcec2e80ceceab5e50d22bbcb08fd145f1960bc804a27e",
+   "note": "The map's Lives list holds Guerrero, Veracruz and every land named in the two distribution sentences, and the hemileucurus line names Guerrero and Veracruz. The line rightly says that \"southern Belize\", \"northern Nicaragua\", \"most of the […]\" and \"western Panama\" are each filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guerrero” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guerrero”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "feb598a28a9cab91ef8dcfd716df79c2adf56feca4fbaa1a1d209c56719cd58a",
+   "note": "The sentence says the bird \"is found from […]\", naming Guerrero as a place where it lives. \"Intermittently\" speaks of gaps along the way south, not of doubt that the bird is in Guerrero.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Veracruz” is filled and listed under “Lives”, for these words of Wikipedia’s: “Veracruz”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1ca75368e54a98e2a8fa528ddbf19484ad8c71b4f0999ef885cdbf9604db63ad",
+   "note": "The sentence says the bird \"is found from […]\", naming Veracruz as a place where it lives, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f2846f0fe801350cd1e1e0b578c310855c0b97fbe267425ed6252df3ab5e5f1",
+   "note": "The sentence has the bird \"found ... intermittently south through Guatemala\". \"Intermittently\" means a patchy range, not doubt that the bird is present.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8b8eb7abd0130f212592a76e8cdcf4e27dafb6760a324f7c0d6d47c9ee9792bf",
+   "note": "The sentence says \"southern Belize\", only a part of the land. The page's rule fills the land whole for a part, as the line itself says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "77c48380b562faee3cd8f32e6ceae746183005243ed65fe83af88125ab967308",
+   "note": "The sentence has the bird \"found ... intermittently south through ... Honduras\", naming Honduras as a place where it lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” is filled and listed under “Lives”, for these words of Wikipedia’s: “El Salvador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dbfae1625f76364d2d19dd66af1451f958df5d4632c569d81834456ef9c5ed48",
+   "note": "The sentence says the nominate subspecies \"is found … intermittently south through … Honduras, and El Salvador\", so it names El Salvador as a place where the bird lives. \"Intermittently\" describes a patchy range, not doubt that the bird is there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6f87997a545286346e8ce25ca405274da44ffb0351cdfa2a5f4d3e0ae4556f14",
+   "note": "\"into northern Nicaragua\" names a part of Nicaragua as a place where the bird is found. Under the page's rule a part fills the whole land; the sentence itself covers only the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "187b6a0617f5a9b656fe61f14e9b3278a3f8ed06af744c50cd8ccb20e6e9b9bd",
+   "note": "\"C. h. mellitus […]\" says the bird lives in Costa Rica, though not in all of it, which the part rule allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4afd22ea58ebc803ee4f19702eea768e444a1b22940e88ee0af88ab2be62c093",
+   "note": "\"into western Panama\" names a part of Panama where the bird is found. The part rule fills the whole land; the sentence covers only the west.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "eba80edf55167e3ba5f8a3bcb5f7011e33225934187c90b25f44f8fb631ef37d",
+   "note": "\"The IUCN has […]\" states the same status and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The big violet hummingbird",
+   "key_sha256": "40a2d7323ed1d832f9ec5c07d61e845f53486270dbf58f685aa7aa29aed05c36",
+   "note": "\"the largest hummingbird […]\" carries \"big\", and the males' \"metallic violet blue\" underparts and face carry \"violet\" for this violet sabrewing.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "e967e82393c491d261ca8f8e92135f02edc89a9079379f31142c0b43cde84677",
+   "note": "\"weighs 9 to […]\" matches the row name \"Its weight\" over 9–12 g.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "60a3b623844968993afb742607bf4871652f2cbc0547f4b74fad550bc67507a4",
+   "note": "Wikidata gives \"mass: 1.23 gram\" with the role \"birth weight\", which is what the row name \"Its weight at birth\" says.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9dfbcf96d16d3ac5f4e6b28cbf51a9c4962b1285913c624302e7bb936c0591e5",
+   "note": "Everything under the title is a weight (birth weight, 1.23 g) or a description of plumage and bill, so \"Size and look\" claims nothing beyond the grounds.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "\"The game card: nest: none\" matches the words \"On the game card, the nest is:\" over \"none\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From its song, in Wikipedia’s letters",
+   "key_sha256": "a3d0a3472e4f2c0cd2ce89738efab363ff4b380c76ae485ee5b0e3f75bfefa94",
+   "note": "The sentence says the song \"has been […] ...'\". The words shown, \"cheep tsew cheep\", are taken from that song transcription as Wikipedia writes it, so the label claims nothing more.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Descriptions of its song call it piercing, high-pitched and ventriloquial, or loud and varied, made of warbles and sharp chipping.",
+   "key_sha256": "c4b4176cbb1798f3b99fe9d3b57aaf939b998cf96137f3749a8ba9fc11c1cd71",
+   "note": "The grounds describe the song as \"high-pitched, piercing […]\". Leaving out the shrill notes is an allowed omission.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Campylopterus hemileucurus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Where its habitat is disturbed it can cope, provided some forest cover remains, or second growth that is tall.",
+   "key_sha256": "277961871782c4c97817a299080fa6d4e17c687db375a64c25a2e6cd9146b3cb",
+   "note": "The grounds say \"can tolerate habitat […]\". \"Can cope\" and \"provided\" carry the same meaning and condition.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  }
+ ]
+}

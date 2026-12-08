@@ -1,0 +1,1026 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phodilus badius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face is shaped like a heart, and it has extensions that look like ears.",
+   "key_sha256": "032956ec06381822973951b22a71911824978b543204af52d7f92df8489def2b",
+   "note": "The grounds say \"a heart-shaped […]\", and the line says only that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its large black eyes are striking. The contrast with the colours of its face makes them stand out.",
+   "key_sha256": "adeb02a2e5cd87ea6b292e872abc7705d8bdc2456fc9533968d2b28594a2156c",
+   "note": "The grounds say \"large, striking black […]\", which the line follows faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a kind of bay owl, and it is active only at night.",
+   "key_sha256": "377cfbe5cd29c5c0d3d55b9e9e378b58d6829a4d89d6a11b07811d8c5916bf2c",
+   "note": "\"A species of […]\" and \"completely nocturnal\" carry \"a kind of bay owl\" and \"active only at night\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it a very nocturnal bird that lives in forest, and for that reason is very rarely seen.",
+   "key_sha256": "84afe921efe3f94aabc24d61c09ac9bf193f925b4d27f3d98cd80beba831e55a",
+   "note": "Blanford's Fauna of British India, 1895, says \"A very nocturnal bird, living in forest, and consequently very rarely seen\", which matches the kind of source, the year and the words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22.5–29 cm",
+   "key_sha256": "bebaac9471508d664d989432e11ca5fd776173e713d571420ea752dae3d612e5",
+   "note": "\"Total body length […]\" gives the same number, unit and span, and length is what the figure is.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing length: 172 […]",
+   "key_sha256": "0a9633b9603cba03ec7266df9c03a92a3a42c6cd5408471ca273303cef29ba0c",
+   "note": "\"wing length 172 […]\" gives the same figure, unit and name.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 255–308 g",
+   "key_sha256": "84f5754ebfaaaa5b62db978c4d1169e85bbf86d59c867faa1c1beb648da338a3",
+   "note": "\"The weight range […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The top of its body and the back half are deep chestnut. Underneath, belly included, it is cream and tannish in colour.",
+   "key_sha256": "2a27b023ccec6989587fc13bd81a334a37e2479c4fe18a338b495991d5a71a88",
+   "note": "The grounds say \"The top and […] ... deep chestnut ... bottom ... as well as […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small owl, and a very angular head is one of the things that mark it out.",
+   "key_sha256": "990c6646a66aad8175ab132369b505f04819a077cbe3a9d0e43234b4272b12b3",
+   "note": "The grounds say \"Individuals are small […]\", and the line adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often the female is the larger of the two.",
+   "key_sha256": "9529515a77390a625f78af5d55f5b5eb682766afacaa76a95e69dd91d3545866",
+   "note": "The grounds say \"Females are often […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is most at ease in mangrove swamps, plantations and woodland, at heights of up to 2,200 metres.",
+   "key_sha256": "0b6e468afb647a88570a5df29851e8ac5f1d01f770a04f405b8d7f006d91a022",
+   "note": "The source says \"most comfortable living […])\". The line keeps the hedge and the figure.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in the moist forests of the tropics.",
+   "key_sha256": "9c0b90d79e3608f9928d0a4e97e9c68ae88375e76697ee1778717c6b301c1502",
+   "note": "The source says \"It is prevalent […]\". \"Common\" is a fair plain word for \"prevalent\", and leaving out southeast Asia is not a fault.",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "foot",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual height in the foothills: 200–1,000 m",
+   "key_sha256": "10632be2fe5ce4f22bcfa633dd80f4fad5af90420f0c7caa6da0146dde7e8f78",
+   "note": "The source says \"At the foothills […]\". \"Usual\" carries \"tends to\", and the span and unit match.",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "peak",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The peak some owls reach, in mountain forests: 2,300 m",
+   "key_sha256": "181198b2628c6bdda9b7fbc066f3abd8d24c0ef4b10440a3898ab96bd26bbfdd",
+   "note": "The source says \"some of the […]\". The line keeps \"some\" and the figure.",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bats, birds and lizards are on its list too, and so are grasshoppers, spiders and other large arthropods.",
+   "key_sha256": "fd4c42f821cb329e8fa1459cc913bf55341d23313cb1ebec038fe3462508aefb",
+   "note": "The source says \"prey upon ... bats, birds, ... lizards ... and large arthropods […]\". The line names only items the source lists.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from a perch, flying through the trees after its prey.",
+   "key_sha256": "e698b3ab1989f1d94e4c4f77d0867005abb3167cb4b175c565d1cd191e491464",
+   "note": "The source says \"hunts from a […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are short and rounded. That makes hunting easier, above all near water.",
+   "key_sha256": "ce22b397090337c4209d8348d6da1fd4e8501ed22fa44502d472cc1d849343a9",
+   "note": "The source says \"short and rounded […]\". \"Above all near water\" matches \"especially by the water\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are fed a mix of rodents, frogs and lizards and, now and then, insects.",
+   "key_sha256": "05db41e60709a2e54e47bf75304d25f01f28ea494d06ecc488664b6988220fc7",
+   "note": "The source says \"an assortment of […]\". \"Now and then\" keeps \"on occasion\".",
+   "rests_on": [
+    "wp:Breeding_habits/p1/s5",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 3–5 eggs",
+   "key_sha256": "65847c47fc46c3d26179c24a88b1503512fec023febbd07faffac08bb7f56d12",
+   "note": "The source says \"Around 3 to […]\". \"About\" keeps \"Around\", and the span matches.",
+   "rests_on": [
+    "wp:Breeding_habits/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 36–42 days",
+   "key_sha256": "0ea6e8c0cdf304270b08fac86305272413fbf1a134391b46dc5ad841c626e382",
+   "note": "The source says \"Incubation lasts for […]\". \"About\" keeps \"approximately\", and \"days the eggs are sat on\" is a plain way of saying incubation.",
+   "rests_on": [
+    "wp:Breeding_habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to nest in a hollowed-out tree trunk, or in whatever other hole it finds.",
+   "key_sha256": "d3464ea5dd23caca2c3839c533c798b4fa47115246d1f929e2e0010e668cf658",
+   "note": "The source says \"tend to nest […]\", and the line keeps the hedge \"tends\".",
+   "rests_on": [
+    "wp:Breeding_habits/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Java it is sometimes found nesting in palms.",
+   "key_sha256": "7a9c2f63701831d5fa31e463920c5a8bf440f96362ec0668e3ed6a4759aa27bc",
+   "note": "The source says \"can sometimes be […]\", and the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding_habits/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are rather small and white. Laying tends to fall in the months from March to July.",
+   "key_sha256": "c9052481852d6e87cefb7a9759133ced312992be4205196b49a5f70006594027",
+   "note": "\"white and rather small\" and \"tend to be […]\" are kept with their hedge. Leaving out the egg count is no fault.",
+   "rests_on": [
+    "wp:Breeding_habits/p2/s5",
+    "wp:Breeding_habits/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the mother sits on the eggs. The father is the hunter, and brings back food for the young.",
+   "key_sha256": "d15e8406bbb84b55ce4c6d78e672c2d5fb3a9b8bdb475013fb0f4cecbca3f41a",
+   "note": "\"only the mother […]\" and \"The father is […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding_habits/p2/s7",
+    "wp:Breeding_habits/p2/s8"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "par1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both look after the young and protect them, the young nestlings more than the older chicks.",
+   "key_sha256": "e18f4ea4c7bc19a62680e13774bce6ef20258a9ac5a0b95858b069ce29cc562a",
+   "note": "\"both the male […]\", \"protected by both parents\" and \"more protective of […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding_habits/p1/s1",
+    "wp:Breeding_habits/p1/s3",
+    "wp:Breeding_habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to be active at night, and it keeps to itself.",
+   "key_sha256": "7d9ea5c227c720c7dcf24ceb7b0aa4949a2c7d5e3543371a5e6f40cd96b1018e",
+   "note": "\"tends to be […]\" is kept with its hedge.",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small, and typically standing upright, it is very hard to spot.",
+   "key_sha256": "44294e0ea13f6b36feb6dc559c51bcf876170665a3abcdb0807270984bf9dcaa",
+   "note": "\"small and typically […]\". The line drops the stated reason but adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not only hoot. It screams as well, and makes songs of high-pitched whistles.",
+   "key_sha256": "2cc15b056ffb98e7571cb61d15c333c056f807b977d4c4becbdd8ab08b6b048a",
+   "note": "\"not only hoot […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song typically has four to seven sad whistles and lasts anywhere from two to eight seconds. Near the end the pitch rises slightly.",
+   "key_sha256": "aa5f4197ba8b45220e82c7c03912781e895a7a95b2d7c1a94e2d918a9d327d93",
+   "note": "\"typically consist of […]\". \"Sad\" is a plain word for \"melancholic\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Assam, Manipur and Burma, today’s Myanmar, are each filled whole for an 1895 book, which calls the bird rare in Burma. Nepal is in the book only the western limit of the bird in the Eastern Himalayas; it is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what else the book names and the map does not draw.",
+   "key_sha256": "202dc00fd8895e929b4a57b5c2a0454ea1f24e2cdfea6d29d028061434b17df6",
+   "note": "The 1895 book (Blanford, Fauna of British India) lists \"Assam, Cachar, Manipur, Burma (where it is rare)\" as places where the bird is found. For Nepal it says only \"Eastern Himalayas as far west as Nepal\", and the legend fills Nepal from Wikipedia's words. The map's own list of \"Named in the book, not drawn\" matches the line's account of \"About this map\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual range takes in Thailand, Burma, Manipur, Nagaland, Assam, Sikkim and Nepal. It runs east as far as the south of China, and south by way of the Malay Peninsula as far as the Greater Sundas.",
+   "key_sha256": "8507606ab17b3893e7a4ad83091cce06fb4717d4c8a089ea0a1f34d4ea6ed7b2",
+   "note": "\"typically found and […]\". \"Usual range\" keeps the hedge \"typically\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India it has two separate homes. One is in the north, in the foothills of the Himalayas and thereabouts. The other is in the south; it takes in the southern part of the Western Ghats, in Kerala and Tamil Nadu, and some parts of Sri Lanka.",
+   "key_sha256": "fb0a3c471e5930f99555be80b838006c355018e98a3a7a2a4154a4865215500b",
+   "note": "\"two separate locations […]\". Leaving out \"specifically the wetlands\" is only an omission.",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is scattered over Thailand, India, Singapore and the Philippines, and over more of Southeast Asia besides.",
+   "key_sha256": "ecaf9d156065fb6191c3b51a6663de461bcd519fdf33577c9027595b1bd7c270",
+   "note": "\"scattered around India […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Samar, an island of the Philippines, a population of this owl apparently died out in the 20th century.",
+   "key_sha256": "69962616c74a0aa1c3852f28166c1b0774f436a99fd2b1fcfb0704587c6d374a",
+   "note": "\"A population of […]\". The line keeps \"apparently\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have destroyed many of the forests in the foothills. Because of that, some of the owls live higher up, in mountain forests.",
+   "key_sha256": "fca3d80b6136918b97786665c8978f77560fa5c5aa0a7cc7f2097e294da098fe",
+   "note": "\"due to destruction […] ... in montane forests\".",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population is not a big one, and so the owl is not very well known, even in the lands it comes from.",
+   "key_sha256": "15e3a61f3d9226f7599d0c75687b19eda89a2cad12f8fe37d42bde915627f3ec",
+   "note": "\"There are not […]\" and \"very scarcely known […]\".",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s6",
+    "wp:Habitat_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says that nothing is known of how this owl nests.",
+   "key_sha256": "591b606790ac4c8ec40bdcdcac631c941e6cb053b459ae90eb305e665feae7f9",
+   "note": "\"Nothing is known of the nidification\" (Blanford, Fauna of British India, 1895). Nidification means nesting, and the source and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The owls of Samar Island were only ever known from one specimen. It was lost in 1945, in a bombing raid.",
+   "key_sha256": "7e9f14334560f9905f28c2f3b1639a51cd0dff1dc2a05145f1b323083d013744",
+   "note": "\"was only ever […]\". Here \"It\" refers to the Samar population described as P. b. riverae.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book heads its account “The Bay Owl”. It also lists the name “The Bay Screech-Owl”, with the name Jerdon after it.",
+   "key_sha256": "b8125d0b1961b9b429f059c172505f79117476df8afb43e8e911f5c540c52b15",
+   "note": "\"1154. Photodilus badius. The Bay Owl.\" and \"The Bay Screech-Owl, Jerdon.\" (Blanford, 1895, p. 268).",
+   "rests_on": [
+    "H:s",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For want of knowledge, people once classed the Congo bay owl as a subspecies of this bird. It turned out later that the two might not even share a genus.",
+   "key_sha256": "d59dd0cfefe42dc3858b9744c23752fe725b16179c7908261544ffb6db838c89",
+   "note": "\"formerly classified as […]\". The line keeps the hedge \"might\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also considered the bay owl of Sri Lanka a subspecies of it.",
+   "key_sha256": "d8972cde911532a6fb09d280354cc3a9e0534a7070629de832a2f19d316a1d6c",
+   "note": "The ground says \"The Sri Lanka […]\", which follows the sentence on the Congo bay owl as a subspecies of the Oriental bay owl. The line says no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Oriental bay owl”, the revision of 13 January 2026: no sentence, list, table or caption gives one; one sentence gives the length of a wing, 172–237 mm, which is no span. Blanford, 1895, pp. 268–269: the only measure of a wing is “wing 8·75”; no spread of the wings is given. Wikidata, item Q770529, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "788047d0ec06cc7c3d75258892edcf373a2bfac9a9fad93c014e202803034e6d",
+   "note": "The article has only \"wing length 172 […] no span in any list, table, caption or the box. The book has only \"wing 8·75\", and Wikidata has only P141 and P7725, so no wingspan stands anywhere."
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a scarab beetle for “beetles”.",
+   "key_sha256": "6ad20539542d13f9ae85d99579bf7edb78bbfc4da88c9e297cd023f8772fe5cd",
+   "note": "\"rodents\" and \"beetles\" stand in the Diet sentence. The readers saw \"a mouse or a rat\" and a beetle that \"looks like an Egyptian scarab\", and both pictures are judged stand-ins.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “The Eastern Himalayas as far west as Nepal at low elevations (perhaps farther west, for Mr. R. Thompson told Mr. Hume he had shot this species in Dehra Dún)”, and the map does not draw it: a range of mountains, told with a limit (“as far west as Nepal”), and beyond it a place the book only supposes (“perhaps”) on one man’s word; the map fills nothing for these words.",
+   "key_sha256": "66cd05ab98689859999bbfb8d2ab485a0a33c0a272852682fbce39874d95532b",
+   "note": "The words name a range (\"The Eastern Himalayas\"), a limit (\"as far west as Nepal\") and a guess (\"perhaps farther west, for Mr. R. Thompson told Mr. Hume\"). The map lists them as \"Named in the book, not drawn\". Nepal is filled, but for Wikipedia's sentence, not these words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Cachar”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "90aa4d4f78a3108d1a71db83456c284c782e4be7ff306b8015ecf55a7fb5f8ec",
+   "note": "The map lists \"Cachar\" as named in the book and not drawn. The grounds do not give the map's set itself, so the claim that it has no area of that name cannot be checked beyond that listing.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Malay countries, including Java and Borneo”, and the map does not draw it: a group of lands that the book does not name one by one, and two islands; no area of the map’s set has any of these names.",
+   "key_sha256": "e496c78131b2198f3b84753c4935d4c9593ea2b6c86949dfcc76dc6ff0b2528c",
+   "note": "\"the Malay countries, including Java and Borneo\" is a group of lands not named one by one, plus two islands. The map lists the words as not drawn; the set itself is not given in the grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Assam, Manipur and Myanmar are filled from a book of 1895; Nepal, Sikkim, Nagaland, Thailand and Singapore for two sentences of Wikipedia’s. India, which the third line below names as a whole, is filled only in Assam, Manipur, Sikkim and Nagaland. Not drawn, though the lines below name them: China, of which only the south is meant; the Malay Peninsula and the Greater Sundas, for which the map’s set has no area; Kerala, Tamil Nadu and Sri Lanka, the separate home in the south; and the Philippines, where the one population told of has apparently died out.",
+   "key_sha256": "6e2ba536de0677267d2a1accc88bd09b32a7bfb8a847789f7af513d8892aaa2b",
+   "note": "The fills, the third line's \"India\" and \"south China\" match the grounds. But the note calls the Samar birds \"the one population told of\" in the Philippines, while the same third line says the bird is \"scattered around ... the Philippines\", so that claim goes beyond its grounds.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Habitat_and_ecology/p1/s7",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Assam” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Assam”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2848477f19df42f966f299b8628c633e16c6eb128df6d8aeda1f8b3195a5a150",
+   "note": "The book lists \"also Assam\" among the places the bird is found, and Assam is an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Manipur” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Manipur”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "384c8efb6bd4d17325226bd333a35f70071a49efb32a643d4b6253f1ac2ba707",
+   "note": "The book lists \"Manipur\" among the places the bird is found, and Manipur is an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Burma (where it is rare)”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4418634eb768d255dcce403fea7d035adc158d0b7feb1ca90e83fd6af0de4bab",
+   "note": "\"Burma\" is the older name of Myanmar, and \"Burma (where it is rare)\" says the bird is found there, if rarely, not that it is a straggler or missing. The book does not say whether it means all of the land, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1e4f7c986e6c7e4669e23e8cbc0fb201dd546c535bc41e1433c87b3238cc3e8f",
+   "note": "The sentence says the bird is \"typically found […]\". \"Typically\" can be read as a hedge, and the page's clause requires no hedge, so it is unclear the plain \"Lives\" fill is carried.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Sikkim” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sikkim”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b9c0f65521ece533a32d65264baa090febcd65b92b0d3789402b0bdf905bbd67",
+   "note": "Sikkim stands in the same \"typically found and […]\" list. That hedge-like \"typically\" leaves it unclear whether the unhedged \"Lives\" fill is carried.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Nagaland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nagaland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "720f7b23b78359914afdc9b0791370f05ef52a0ce79fc6fe6a1a8130ac2d98ab",
+   "note": "Nagaland is named in the list after \"typically found and […]\". The word \"typically\" may weaken the plain \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "af7402578402a6dbf5fb2b7816b2b8e9a3b4abbbb202ea6c75d1349a1f6404eb",
+   "note": "Thailand is named in the \"typically found and […]\" list. The hedge-like \"typically\" makes the unhedged \"Lives\" fill uncertain.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8eb7255bbf1759dd4305cd2762bc857becf466dd4b04024d1bb20fecb538b212",
+   "note": "The sentence says they live in woodland and swamps, \"leading to them […]\". That names Singapore as a place where the bird lives, without a hedge on it.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heart-shaped face",
+   "key_sha256": "874045d5a8e479eaf4975676f2822f57341ac937d45b895f3984606012112bf1",
+   "note": "The grounds say \"It has a […]\". The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "dcd27391ea34bd25fd3d3c85a594c5047045766fa2b0aab73d4eeae464321f84",
+   "note": "What stands under the title is body length, wing length, weight, colours, the angular head and the larger female (\"often\" kept). All of this is size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, when moving from place to place, it alternates with a shorter whistle:",
+   "key_sha256": "d0bae7a4b3910edfc7b6a9d9cb749c72cbbd7a2f48b9eeab9bcbaed7bb9d16c8",
+   "note": "The source says \"They sometimes alternate […] ... when moving between places\". \"Sometimes\" is kept and nothing is added.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "31d0588fcea623aa58a20f95da0729847ed66be225a195e692a47bed0503a37a",
+   "note": "What stands under the title is nocturnal, solitary and hard-to-spot behaviour, plus the hoots, screams and whistle songs. All of it is behaviour and voice.",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s8",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Assam, Manipur and Myanmar are filled from a book of 1895; Nepal, Sikkim, Nagaland, Thailand and Singapore for two sentences of Wikipedia’s. India, which the third line below names as a whole, is filled only in Assam, Manipur, Sikkim and Nagaland. Not drawn, though the lines below name them: China, of which only the south is meant; the Malay Peninsula and the Greater Sundas, for which the map’s set has no area; Kerala, Tamil Nadu and Sri Lanka, the separate home in the south; and the Philippines, of which the small line under the third tells that a population on Samar Island has apparently died out.",
+   "key_sha256": "c95547252f81849a80d2f4a46b9ec22cea7e3f1d1520fcc8eeec8e34a3c6265c",
+   "note": "The map's list (Lives: Assam, Manipur, Myanmar, Nepal, Sikkim, Nagaland, Thailand, Singapore), the 1895 book's 'Assam, Cachar, Manipur, Burma (where it is rare)' and the lines below bear out most of the note, including 'south China', Kerala/Tamil Nadu/Sri Lanka and the 'apparently' extinct Samar population. But the grounds do not give the map's set of areas, so 'for which the map's set has no area' (Malay Peninsula, Greater Sundas) cannot be checked.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Habitat_and_ecology/p1/s7",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”.",
+   "key_sha256": "23f5543e56e58ae5870b24052afef95fe70d3c719bcd32940bfee9d8e73e9555",
+   "note": "'typically found and […]' says the bird lives there.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Sikkim” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sikkim”.",
+   "key_sha256": "c4e0751ae1e135aba5919b34ca87749db562a3558789a653c7627485be870e4d",
+   "note": "'typically found and […] ... Sikkim' says the bird lives there.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Nagaland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nagaland”.",
+   "key_sha256": "dd1c4d7decbdae82bbd8494bf26e3084619295527283a4fa6a04465904dd0233",
+   "note": "'typically found and […] ... Nagaland' says the bird lives there.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”.",
+   "key_sha256": "307765931c70071dccb2d0289f6326bffa53479d35d6dad53c297172927cd214",
+   "note": "'typically found and […] ... Burma and Thailand' says the bird lives there.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Assam, Manipur and Myanmar are filled from a book of 1895; Nepal, Sikkim, Nagaland, Thailand and Singapore for two sentences of Wikipedia’s. India, which the third line below names as a whole, is filled only in Assam, Manipur, Sikkim and Nagaland. Not drawn, though the lines below name them: China, of which only the south is meant; the Malay Peninsula and the Greater Sundas, which the first line gives as the way south and the end of the range; Kerala, Tamil Nadu and Sri Lanka, the separate home in the south; and the Philippines, of which the small line under the third tells that a population on Samar Island has apparently died out.",
+   "key_sha256": "972f737c0be5b48397dae3d4d28eee3ecfa844157907a3f659228b0df0f34805",
+   "note": "The map's 'Lives' list (Assam, Manipur, Myanmar, Nepal, Sikkim, Nagaland, Thailand, Singapore) matches the note's sources: Blanford 1895 for 'Assam, … Manipur, Burma', the 'typically found … Nepal, Sikkim, … Nagaland, … Thailand' sentence, and the 'scattered around India […]' sentence. The not-drawn places are given as the page's lines name them: 'the south of China', 'by way of the Malay Peninsula as far as the Greater Sundas', 'Kerala and Tamil Nadu, and some parts of Sri Lanka', and the Samar line on the Philippines ('apparently died out'); none of these is in the map's Lives list.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Habitat_and_ecology/p1/s7",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "An 1895 book says that this owl’s nesting is not known at all.",
+   "key_sha256": "973d4280d3096d06becf922e3e2cdd33001d08a10c889c9763ca4d4f54dc65a3",
+   "note": "The 1895 book (Blanford, Fauna of British India: Birds, vol. III) says \"Nothing is known of the nidification\". \"Nesting is not known at all\" says the same in plainer words, and the kind of source and the year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a scarab beetle for “beetles”.",
+   "key_sha256": "e7c16b3bbf488109a4276dcf79d715f1b6564c1c4016453d502a732c58e5cbbb",
+   "note": "The words “rodents”, “frogs”, “snakes” and “beetles” all appear in the sentence “prey upon small […]…”. The two pictures the note names are the ones judged “stand-in”: the rodent picture (file “rat”, seen as a mouse or rat) and the beetle picture (seen as an Egyptian scarab), so the note says rightly which picture stands for which word.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "It is most at ease in mangrove swamps, plantations and woodland, at heights of up to 2,200 metres. Another sentence of the article has some owls higher still, at 2,300 metres: the ruler below shows that figure.",
+   "key_sha256": "21bd9c2a2ea955deea4d763379a4a4806adcc97e3dc5dcf73ab30d62e7429c52",
+   "note": "The grounds say \"most comfortable living […] … 2,200 meters\", and that \"some of the […]\". The line keeps \"some\" and both figures; leaving out the reason given (forest loss) is allowed.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Habitat_and_ecology/p1/s10"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "It is found widely in the moist forests of the tropics.",
+   "key_sha256": "da02fde4da8c2890667940808c5b2c17b9dda42e7512701809cc9d016786f87f",
+   "note": "\"It is prevalent […]\" carries \"found widely in the moist forests of the tropics\".",
+   "rests_on": [
+    "wp:Habitat_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "which",
+   "kind": "say",
+   "round": "702",
+   "verdict": "true",
+   "line": "Assam, Manipur and Burma, today’s Myanmar, are each filled whole for an 1895 book, which calls the bird rare in Burma. Nepal is in the book only the western limit of the bird in the Eastern Himalayas; it is filled for a sentence of Wikipedia’s, not for the book. “About this map” lists what else the book names and the map does not draw.",
+   "key_sha256": "e716b1d05d5507cee6d99cde456ae5b6b1d849b70da2bc852d400c57c4b0ce58",
+   "note": "The 1895 book names \"Assam\", \"Manipur\" and \"Burma (where it is rare)\", and only a part of an area being meant is no fault under the rule. It gives Nepal only as the limit (\"as far west as Nepal\"), and the legend credits Nepal to Wikipedia's words. The map's text lists the book's undrawn names: the Eastern Himalayas, Cachar and the Malay countries.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "702",
+   "verdict": "true",
+   "line": "Assam, Manipur and Myanmar are filled from a book of 1895; Nepal, Sikkim, Nagaland, Thailand, Singapore and the Philippines for two sentences of Wikipedia’s. India, which the third line below names as a whole, is filled only in Assam, Manipur, Sikkim and Nagaland. The Philippines are filled because the third line names them; the small line under it tells of a population on the island of Samar that has apparently died out, and no line says where else in that land the owl lives. Not drawn, though the lines below name them: China, of which only the south is meant; the Malay Peninsula and the Greater Sundas, which the first line gives as the way south and the end of the range; and Kerala, Tamil Nadu and Sri Lanka, the separate home in the south.",
+   "key_sha256": "d28bdba3f05f82318d0b811a16cd8d6896b07769a6853c8fa455a358748a3233",
+   "note": "The fills match the legend: three areas from the 1895 book, six from two Wikipedia sentences. India is filled only in Assam, Manipur, Sikkim and Nagaland. The Philippines rest on \"scattered around … the Philippines\", and the Samar line says \"apparently become extinct\". South China, the Malay Peninsula, the Greater Sundas, Kerala, Tamil Nadu and Sri Lanka are named in the lines but are not among the filled areas.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Habitat_and_ecology/p1/s7",
+    "wp:Distribution/p1/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phodilus badius",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "702",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "80e638b9d7a99e7bb74262376b593f45e8a4810a15482fa868c7d0960f7f9808",
+   "note": "The sentence names the Philippines without a hedge as a place the owls are \"scattered around\", which carries \"Lives\". The Samar extinction is in a different sentence and is not meant here.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  }
+ ]
+}

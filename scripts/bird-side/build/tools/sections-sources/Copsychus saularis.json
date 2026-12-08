@@ -1,0 +1,26 @@
+{
+ "bird": "Copsychus saularis",
+ "files": {
+  "sections/wikipedia/Oriental_magpie-robin.html": {
+   "url": "https://en.wikipedia.org/wiki/Oriental_magpie-robin",
+   "fetched": "2026-12-07T12:46:12Z",
+   "bytes": 263034,
+   "sha256": "8c72c470de1bdd5f5edd498e07e144cfab79247d9078e3c727d16631f4718698",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q266761.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q266761.json",
+   "fetched": "2026-12-05T05:26:22Z",
+   "bytes": 152283,
+   "sha256": "e5dc9fddab5f55c18a6addd5feb7993633c8c9eb956611e714b81e9e252d581a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q266761.html": {
+   "url": "https://www.wikidata.org/wiki/Q266761",
+   "fetched": "2026-12-07T12:46:33Z",
+   "bytes": 540739,
+   "sha256": "f7842523e8ec383b0cf55d37202edbb9a54166488c0fd8dfafc773d0292e3de3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

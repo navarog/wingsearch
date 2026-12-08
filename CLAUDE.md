@@ -3595,11 +3595,12 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Some birds' pages end with "The bird" (193 of the 707 on 8 December 2026; `src/assets/data/bird-side/index.json` says which):
+Some birds' pages end with "The bird",
+and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have nine sections, because their sources say nothing for one (33 of the 193).
+Some have fewer, because their sources say nothing for a section: most of those have nine, and a few have eight or seven.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
@@ -3693,11 +3694,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 193 birds it is 8.3 kB,
-  and the first load is 3.2 kB more than it was at 110 birds (1.3 kB gzipped),
+  at 392 birds it is 17.2 kB,
+  and the first load is 8.2 kB more than it was at 193 birds (2.9 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
+  A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
   as a `<link>`.
@@ -3768,9 +3769,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
   a word that is longer than a box is wide on any screen:
   it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
+  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px.
+  One box that scrolls is behind another statement:
+  on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
+  and its box scrolls sideways by 47px at 390px.
   That is the pages' own style,
   so it is not mended on the site:
-  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the one that scrolls there too),
+  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
   fails on a box that is not pinned,
   and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
@@ -3828,16 +3833,16 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 193 birds of 8 December 2026,
+  For all 392 birds of 8 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
-  15 to 26 kB;
+  13 to 26 kB;
   read to the end,
-  260 to 404 kB,
+  258 to 404 kB,
   with a book's picture of up to 134 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 193 birds as with 110: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 392 birds as with 193: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -3862,6 +3867,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives after the page is drawn (see "A bird's page").
   So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
+  A hummingbird's page that has the part holds the same room, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
@@ -5342,7 +5348,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
 Every bird's and every hummingbird's page has one part headed "Fan art",
 after the rulings and before the plate and,
-on the few birds that have it,
+on the birds that have it,
 the part about the bird itself:
 `app-fan-art`,
 in [src/app/fan-art/](src/app/fan-art/).

@@ -1,0 +1,157 @@
+{
+ "bird": "Microcarbo melanoleucos",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "dispersed over every part of Australia",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Tasmania",
+   "fact": "map2"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PNG",
+   "kind": "lives",
+   "words": "Papua New Guinea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PLW",
+   "kind": "lives",
+   "words": "Palau",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TLS",
+   "kind": "lives",
+   "words": "Timor-Leste",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLB",
+   "kind": "lives",
+   "words": "Solomon Islands",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NCL",
+   "kind": "lives",
+   "words": "New Caledonia",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VUT",
+   "kind": "lives",
+   "words": "Vanuatu",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SA",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-GO",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-ST",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SR",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SN",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SG",
+   "kind": "lives",
+   "words": "Sulawesi",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-NB",
+   "kind": "lives",
+   "words": "Lesser Sunda Islands",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-NT",
+   "kind": "lives",
+   "words": "Lesser Sunda Islands",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-MA",
+   "kind": "lives",
+   "words": "Maluku Islands",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-MU",
+   "kind": "lives",
+   "words": "Maluku Islands",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "Western New Guinea",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "Western New Guinea",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "At Port Essington",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  }
+ ]
+}

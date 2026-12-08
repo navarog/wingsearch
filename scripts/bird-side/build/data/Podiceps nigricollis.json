@@ -1,0 +1,718 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Podiceps nigricollis",
+ "common": "Black-Necked Grebe",
+ "card": {
+  "id": 499,
+  "common": "Black-Necked Grebe",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 58,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "After migrating, the black-necked grebe becomes flightless for more than a month.",
+  "power": "When another player plays a bird with a food cost of 3 food, draw 1 [card].",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 1085,
+   "page": "723",
+   "lines": [
+    [
+     1085,
+     2
+    ],
+    [
+     1085,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 1085,
+     "page": "723",
+     "text_layer": "THE BLACK-NECKED OR EARED GREBE. PoDiciPES NiGRicoLLis, C. L. Brehm.",
+     "text": "THE BLACK-NECKED OR EARED GREBE. Podicipes nigricóllis, C. L. Brehm.",
+     "differences": [
+      {
+       "text_layer": "PoDiciPES NiGRicoLLis, C. L. Brehm.",
+       "scan": "Podicipes nigricóllis, C. L. Brehm."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Black-necked or Eared Grebe”, Podicipes nigricollis, C. L. Brehm: the card's bird under an older spelling of the genus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1082/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1085,
+   "page": "723",
+   "lines": [
+    [
+     1085,
+     4
+    ],
+    [
+     1085,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1085,
+     "page": "723",
+     "text_layer": "This Grebe is rather smaller than the preceding species; and is chiefly a southern bird which at intervals pushes its migrations in spring and summer as far to the north-west as the British Islands; it also visits us — though more rarely — in autumn and winter, to escape the severe cold of the Continent.",
+     "text": "This Grebe is rather smaller than the preceding species; and is chiefly a southern bird which at intervals pushes its migrations in spring and summer as far to the north-west as the British Islands; it also visits us—though more rarely—in autumn and winter, to escape the severe cold of the Continent.",
+     "differences": [
+      {
+       "text_layer": "us — though more rarely — in",
+       "scan": "us—though more rarely—in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1082/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1082/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1085,
+   "page": "723",
+   "lines": [
+    [
+     1085,
+     14
+    ],
+    [
+     1085,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1085,
+     "page": "723",
+     "text_layer": "Northward, this Grebe is fairly common on the coast of Northumberland; beyond the Tweed, however, it becomes scarcer, though it can be traced to the Orkneys, but not to the Shetlands.",
+     "text": "Northward, this Grebe is fairly common on the coast of Northumberland; beyond the Tweed, however, it becomes scarcer, though it can be traced to the Orkneys, but not to the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1082/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1082/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     4
+    ],
+    [
+     1086,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "The Black-necked Grebe is merely a wanderer to the southern portions of Scandinavia; but Benzon assured Mr. Dresser that it bred regularly near Thy, in the north-west of Jutland, and Mr. Hartert says that it nests freely in East Prussia.",
+     "text": "The Black-necked Grebe is merely a wanderer to the southern portions of Scandinavia; but Benzon assured Mr. Dresser that it bred regularly near Thy, in the north-west of Jutland, and Mr. Hartert says that it nests freely in East Prussia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     7
+    ],
+    [
+     1086,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "Southward it breeds in suitable localities throughout the greater part of Europe, becoming abundant in the countries bordering the Mediterranean and Black Seas; while it is even more plentiful in North Africa, whence it ranges southward to the Cape.",
+     "text": "Southward it breeds in suitable localities throughout the greater part of Europe, becoming abundant in the countries bordering the Mediterranean and Black Seas; while it is even more plentiful in North Africa, whence it ranges southward to the Cape.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     11
+    ],
+    [
+     1086,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "In Asia it is widely distributed over the temperate regions, as far east as the Pacific and down to about 2 2\"\"' N. lat. in winter.",
+     "text": "In Asia it is widely distributed over the temperate regions, as far east as the Pacific and down to about 22° N. lat. in winter.",
+     "differences": [
+      {
+       "text_layer": "2 2\"\"' N.",
+       "scan": "22° N."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     13
+    ],
+    [
+     1086,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "In North America it is represented by the closely-allied /'. califoniicus, which has hardly any white on the innermost primaries or the outer secondaries.",
+     "text": "In North America it is represented by the closely-allied P. californicus, which has hardly any white on the innermost primaries or the outer secondaries.",
+     "differences": [
+      {
+       "text_layer": "/'. califoniicus",
+       "scan": "P. californicus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     21
+    ],
+    [
+     1086,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "Benzon states that in Denmark the nests he saw were not floating amongst the reeds, but were on tussocks at the edge of the lake, though in places where the water was deep and clear; they were made chiefly of \"moss,\" and with this the female covers up her eggs on leaving them.",
+     "text": "Benzon states that in Denmark the nests he saw were not floating amongst the reeds, but were on tussocks at the edge of the lake, though in places where the water was deep and clear; they were made chiefly of “moss,” and with this the female covers up her eggs on leaving them.",
+     "differences": [
+      {
+       "text_layer": "\"moss,\"",
+       "scan": "“moss,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     27
+    ],
+    [
+     1086,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "The note is described by Naumann as a soft beeb or — in the pairing season — • a reiterated bidder-, the food consists of fish, crustaceans, coleopterous insects &c.",
+     "text": "The note is described by Naumann as a soft beeb or—in the pairing season—a reiterated bidder; the food consists of fish, crustaceans, coleopterous insects &c.",
+     "differences": [
+      {
+       "text_layer": "or — in the pairing season — • a reiterated bidder-, the",
+       "scan": "or—in the pairing season—a reiterated bidder; the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     38
+    ],
+    [
+     1086,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "Length 1 2 in.; wing 5 in.",
+     "text": "Length 12 in.; wing 5 in.",
+     "differences": [
+      {
+       "text_layer": "1 2 in.",
+       "scan": "12 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     38
+    ],
+    [
+     1086,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "wing 5 in.",
+     "text": "wing 5 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     25
+    ],
+    [
+     1086,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "These, up to 5 in number, are yellowish-white when laid, but afterwards become brown, owing to stains: measurements i'65 by t\"i5 in.",
+     "text": "These, up to 5 in number, are yellowish-white when laid, but afterwards become brown, owing to stains: measurements 1·65 by 1·15 in.",
+     "differences": [
+      {
+       "text_layer": "i'65 by t\"i5",
+       "scan": "1·65 by 1·15"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 1086,
+   "page": "724",
+   "lines": [
+    [
+     1086,
+     38
+    ],
+    [
+     1086,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 1086,
+     "page": "724",
+     "text_layer": "Length 1 2 in.",
+     "text": "Length 12 in.",
+     "differences": [
+      {
+       "text_layer": "1 2 in.",
+       "scan": "12 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n1083/mode/1up"
+   ],
+   "label": "Length",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "nest2",
+     "range4",
+     "range5",
+     "range6",
+     "nest4",
+     "food1",
+     "size1",
+     "number1",
+     "nest9",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest1",
+   "leaf": 1085,
+   "parts": [
+    [
+     "Individuals in complete",
+     "marshman {cf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 1085,
+   "parts": [
+    "Soc. vol. iv. p. 416, footnote)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 1085,
+   "parts": [
+    [
+     "A few instances",
+     "in Pembrokeshire."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 1086,
+   "parts": [
+    "Neither species is found in Greenland."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 1086,
+   "parts": [
+    [
+     "Canon Tristram found",
+     "under water.\""
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 1086,
+   "parts": [
+    [
+     "The adult male",
+     "the angle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 1086,
+   "parts": [
+    [
+     "After the autumn",
+     "in winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "nest2",
+  "range4",
+  "range5",
+  "range6",
+  "nest4",
+  "food1",
+  "size1",
+  "number1",
+  "nest9",
+  "number2"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Topaza pella",
+ "files": {
+  "sections/wikipedia/Crimson_topaz.html": {
+   "url": "https://en.wikipedia.org/wiki/Crimson_topaz",
+   "fetched": "2026-12-07T13:59:16Z",
+   "bytes": 152728,
+   "sha256": "4d89219ff49ae9ad25953237f967992c2e83f2c937fc79482f5c1b063cce2660",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1074470.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1074470.json",
+   "fetched": "2026-12-05T05:38:38Z",
+   "bytes": 130898,
+   "sha256": "ab495a9f6401ce4fb9fe500c9462b229c7961eb5a0a11a59011c0428ba19a9d4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1074470.html": {
+   "url": "https://www.wikidata.org/wiki/Q1074470",
+   "fetched": "2026-12-07T13:59:21Z",
+   "bytes": 463264,
+   "sha256": "1371adf8a640fb87fb4efff70820e4ec9a0d2fa5f11809f1c391a4ebe8bf286b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

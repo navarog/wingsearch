@@ -1,0 +1,27 @@
+{
+ "bird": "Larosterna inca",
+ "fills": [
+  {
+   "area": "PER",
+   "kind": "breeds",
+   "words": "northern Perú",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHL",
+   "kind": "breeds",
+   "words": "Chile",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

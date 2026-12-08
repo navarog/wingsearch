@@ -1,0 +1,612 @@
+{
+ "bird": "Stephanoxis loddigesii",
+ "slug": "purple-crowned-plovercrest",
+ "name": "Purple-Crowned Plovercrest",
+ "sources": {
+  "wikipedia": "Purple-crowned_plovercrest",
+  "wikidata": "Q17630679"
+ },
+ "why": [
+  "The bird is named for its crown, and the one thing the article’s description sets apart is the grown male’s crest. So the lead is the crest, the male’s and the smaller one of females and young; length and weight stand under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article allows 25 of Wikipedia’s own words. They go to five figures (length, weight, clutch, days on the eggs, the highest ground) and to the three names in the map’s legend; the height of the nest, the song and the insects are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shaggy crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male has a crest that is shaggy and violet-blue.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Grown females and young birds have a crest too, but a much smaller one.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "They are yellowish green above and gray underneath.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "8.5–9.5",
+        "unit": "cm",
+        "as": "8.5 to 9.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "A male’s weight",
+       "stat": {
+        "id": "weight",
+        "fig": "3.7",
+        "unit": "g",
+        "as": "about 3.7 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown male has a brownish face, chin and throat. A white spot sits behind his eye.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Blackish violet-blue runs from his lower throat to his upper belly. The rest of his underside is gray.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "On his upper side he is yellowish green.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "His tail is green. Except for the two pairs in the middle, its feathers end in whitish tips, with a blackish band close to the end.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives low down in the forest, in the understory. Scrublands are home to it too, and so are the plants along watercourses.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Highest ground it lives on",
+       "stat": {
+        "id": "elev",
+        "fig": "900",
+        "unit": "m",
+        "as": "about 900 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The lowest ground it lives on is at sea level.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It takes readily to land that people have changed, such as farmland, provided that some scrub or forest is left in patches.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for nectar anywhere from close to the ground up to the canopy.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It feeds at native flowering plants and at introduced ones alike.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Besides nectar it eats insects. Some it catches in flight; others it picks off leaves.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The bill is black, straight and rather short, in males and females alike.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "14 to 16 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is the female that sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "How long the young take to fledge has not been recorded.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes the nest: a cup of soft fibers from plants and seeds.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It typically sits in the fork of a branch among plants, roughly 1 to 3 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "breed1",
+      "say": "In Brazil it breeds from October to March.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The males usually come together at places called leks, where they court the females.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Single birds display as well.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The males sing when they are at a lek, and when they chase other plovercrests too.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "What they sing is described as complex and modulated.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is mostly sedentary: for the most part it stays where it lives.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In the far south of its range, though, some birds go down to lower ground for the winter.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "During the breeding season, males defend territories for feeding.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Paraguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "far northeastern Argentina"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Brazil"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Paraguay, Argentina and Brazil are each filled whole, though the sentence has the bird only in the east of Paraguay, the far north-east of Argentina and the south of Brazil, north as far as the south of São Paulo state.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for one sentence of Wikipedia’s. Paraguay, Argentina and Brazil are each filled whole, though that sentence has the bird only in the east of Paraguay, the far north-east of Argentina and the south of Brazil, north as far as the south of São Paulo state. So the map shows more land than the second line below tells of.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in three countries: Paraguay, Argentina and Brazil.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home is the east of Paraguay, the far north-east of Argentina and the south of Brazil. In Brazil it reaches north as far as the south of São Paulo state.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is thought to be spread in patches. Here and there within parts of its range it is common; in Paraguay it is uncommon to rare.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are, nor whether their number is rising or falling.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threat to it has been found.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Private reserves have it, and so do several national parks.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The nest is bound together with spiderweb, and has lichens on its outer side.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "From the mid-1900s on, this bird and the green-crowned plovercrest were counted as one species, called simply the plovercrest. In 2014 a study was published with evidence that they are two after all.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Taxonomists around the world agreed, and each is a species of its own again.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and its kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another English name for it is violet-crowned plovercrest. Its scientific name is Stephanoxis loddigesii.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is a hummingbird, and belongs to the group called the “emeralds”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In science the emeralds are a tribe, the Trochilini, within the subfamily Trochilinae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Stephanoxis, has only two members: this bird and Stephanoxis lalandi, the green-crowned plovercrest.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Both are monotypic, which means that neither is split into subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The nest sits 1 to 3 m up, roughly, as a figure of its own.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "told in a line under the nest instead: the sentence’s hedge stands far before the numbers, and the page’s allowance of Wikipedia’s own words is spent on five other figures and the map’s legend"
+  },
+  {
+   "say": "The two plovercrests were first described as separate species, before they were joined.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ],
+   "why": "the second fun fact carries it with “after all” and “again”; a line of its own would tell the story twice"
+  },
+  {
+   "say": "A picture of a beetle under the word “insects”.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the pair is a stand-in a reader has held, but when the page was written its one word would have taken the page past its 25 words of Wikipedia’s; the insects are said in a line of Food. Since the map’s change of round 603 the page shows 23 and the word would fit; the page was left as it had been read"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Purple-crowned plovercrest”, the revision of 15 November 2026: nothing in the article gives one. Wikidata, item Q17630679, as it stood on 16 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Purple-Crowned Plovercrest); the article gives a second English name, which Its names tells.",
+  "Wikipedia’s own words: the article is short (33 sentences, 508 words), so the page may show 25 of them. It shows 23: the length (four words), the male’s weight (three), the clutch (two), the days on the eggs (four), the highest ground (three) and the three names in the map’s legend (two, three and two; until the map’s change of round 603 the third name had four words and the page showed 25). The height of the nest is said in a line and not as a figure, and the song’s quoted words are told in the page’s own words and not as a block: each would take the page past the 25. No picture stands under “insects”: when the page was written its one word would have been the 26th. Since the map’s change it would fit; the page was left as it had been read.",
+  "The weight is the male’s alone: the article gives none for the female, and the name over the figure says so.",
+  "The map rests on one sentence, which places the bird in a part of each of three lands. Filled: Paraguay whole (for its east, clause “part”), Argentina whole (for its far north-east, clause “part”) and Brazil whole (for its south, clause “part”), each as “lives”. The map’s set has no province of Argentina, no part of Paraguay and no area for the south of Brazil, so the three lands are filled whole, as the guide says of a part the set lacks. The far north-east is a small part of Argentina, and a ruling of 7 Dec 2026 would have let the land stay plain; it is filled, because the opening sentence names the land alone and every named land is drawn. The line under the map says which part the sentence names.",
+  "Brazil is filled whole, by the clause “part”, for the sentence’s southern Brazil: a part the map’s set lacks, which the ruling of 7 Dec 2026 fills as the whole land. São Paulo state is no place of its own; it lies inside Brazil’s fill. The other reading is São Paulo state alone, by the rule of 6 Dec 2026 on parts that the set has. The builder of this half chose the whole land, so that this kind of sentence is drawn one way on all its pages: the sentence names the state as a limit of the range, the point up to which it reaches northward, and not as its place.",
+  "Paraguay is filled although a sentence calls the bird uncommon to rare there: by the ruling of 7 Dec 2026 rare is not a straggler.",
+  "None of the three lands stands twice in the map’s set (whole and as a main part), so the ruling on such lands of the Americas decides nothing here.",
+  "The kind of the fills is “lives” and not “all year”: the article calls the bird sedentary only for the most part.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too and names no year.",
+  "Wikidata’s range map image has no source and is a file of someone else’s: not used.",
+  "The card’s nest reads “none” (the hummingbirds’ cards carry no nest type), while the article describes a cup nest. The page shows both, each as its source’s.",
+  "Plain words for terms of the article: “on his upper side” and “above” for the upperparts, “underside” and “underneath” for the underparts, “picks off leaves” for gleaning, “among plants” for vegetation, “lower ground” for lower elevations, “land that people have changed” for man-modified habitats. “Sedentary”, “monotypic” and “leks” keep their names, each beside a plain word.",
+  "The article’s description speaks of “their” face, upperparts, underparts and tail right after the sentence on grown males; the page reads these as the grown male’s and cites that sentence with each."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

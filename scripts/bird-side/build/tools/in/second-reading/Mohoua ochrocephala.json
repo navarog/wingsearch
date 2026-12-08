@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Heading in capitals: ORTHONYX OCHROCEPHALA. and (THE YELLOW-HEAD.).",
+   "words": "ORTHONYX OCHROCEPHALA. (THE YELLOW-HEAD.)"
+  },
+  "name5-1": {
+   "same": true,
+   "note": "'Native names.' stands alone as a centred italic line with its full stop; the sentence follows on the next line. Curly double marks round Canary.",
+   "words": "Native names. The same as those applied to the preceding species: “Canary” of the colonists."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after canary-yellow; beyond the words given, not compared.",
+   "words": "Adult male. Head and breast, sides of the body, and upper part of the abdomen bright canary-yellow"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in the print (3·25, 2·75, ·5, ·7, ·87, ·75), as in the words; the figures under one have no nought before the point.",
+   "words": "Total length 6 inches; wing, from flexure, 3·25; tail 2·75; bill, along the ridge ·5, along the edge of lower mandible ·7; tarsus 1; middle toe and claw ·87; hind toe and claw ·75."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 6 inches"
+  },
+  "look2-1": {
+   "same": true,
+   "note": "The print has the italic 'Obs.' before the first word given; not compared.",
+   "words": "The shafts of the tail-feathers are often found denuded at the tips."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set as a capital T with small capitals (THIS) as opening type style. 'bright coloured' is printed as two words with a narrow space and no hyphen, as in the words.",
+   "words": "This bright coloured bird is the southern representative of Orthonyx albicilla."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The words end in the middle of a word: the print has 'con-' with a hyphen at the end of the last line of the page; the rest of the word (fined) is on the next page. The hyphen is the line-end division only.",
+   "words": "Its range is con"
+  },
+  "range2-2": {
+   "same": true,
+   "note": "Begins with 'fined', the second half of the word divided over the page.",
+   "words": "fined to the South Island, where it is quite as common as the preceding species is in the North."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Comma followed by a long dash after 'habitat' (habitat,—a), as in the words.",
+   "words": "A narrow neck of sea completely divides their natural habitat,—a very curious and suggestive fact, inasmuch as this rule applies equally to several other representative species treated of in the present work."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The habits of this bird are precisely similar to those of its northern ally; but it is superior to the latter in size and in the richer colour of its plumage, while its notes are louder and its song more varied and musical."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "A flock of these Canary-like birds alarmed or excited, flitting about among the branches with much chirping clamour, and exhibiting the bright tints of their plumage, has a very pretty effect in the woods."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Curly apostrophes in sheep’s and shepherd’s.",
+   "words": "Mr. Potts, junior, found a nest of this species containing two young birds; it was built of moss, grass, and sheep’s wool, with a few feathers intermixed, and was placed in a cluster of young shoots on the side of a black birch, and in the vicinity of a shepherd’s homestead."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "On comparing the nest of this species with that of Orthonyx albicilla, it appears to exhibit more care and finish in its general construction, although composed of the same materials."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in ·95 and ·7, no nought before the point, as in the words.",
+   "words": "The eggs are of a regular oval form, measuring ·95 inch in length by ·7 in breadth, and are white, with obscure spots of reddish brown over the entire surface."
+  }
+ }
+}

@@ -1,0 +1,757 @@
+{
+ "bird": "Sayornis phoebe",
+ "slug": "eastern-phoebe",
+ "name": "Eastern Phoebe",
+ "sources": {
+  "wikipedia": "Eastern_phoebe",
+  "wikidata": "Q748192"
+ },
+ "why": [
+  "The lead is the voice: the article gives the song as “fee-bee” and says the name may come from it, and the 1903 book writes the usual note in its own signs and derives the name from it. The book’s signs stand large, as the book’s words.",
+  "The article has no size in a sentence, so the ruler shows the 1903 book’s two measures under the book’s own labels. The map is the book’s, with the winter lands of Central America added from one sentence of the article. Where the book and the article disagree (the eye ring, open ground, the clutch) both are shown."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bird that sings “fee-bee”",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its song is “fee-bee”, and the bird may get its name from that song. The call, though, is a sharp “chip”.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its usual note, as a 1903 book writes it",
+       "stat": {
+        "id": "call",
+        "word": "voice1",
+        "from": "pĕ-wĭt' phĕ'-bĕ",
+        "to": "pĕ-wĭt' phĕ'-bĕ"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls its ordinary note harsh and abrupt and says the name comes from it: probably a mere copy of a sound, like “pewit” and “pewee”.",
+      "on": [
+       "voice1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length",
+        "stat": {
+         "id": "len",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Extent",
+        "stat": {
+         "id": "ext",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "Both are a 1903 book’s measures. “Extent” is the book’s own word."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is grey-brown. The throat is white and the breast a dirty grey; the underparts are buffish, and turn whiter in the breeding season.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is all dark and it has no eye ring. These are among the marks that tell it from North America’s other tyrant flycatchers.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book makes it dull olive-brown, with a much darker, almost blackish head and a whitish ring round the eye.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A 1903 book says its shade varies greatly; fall birds, after the moult, are much brighter than spring ones.",
+      "on": [
+       "season"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found mainly in wooded places, by streams above all, and on farmland. It breeds in open woodland, on farms and in suburbs, often near water.",
+      "on": [
+       "wp:Habitat/p1/s2",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It tends to keep out of open areas and to pick spots under trees, in brush or beneath overhangs.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A 1903 book found it “very abundant in open places”, in fields and along streams.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It adapts very well to towns and cities.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A scarab holding a ball stands for “beetles”. The three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer, insects are by far the largest part of its food, among them flies, beetles, grasshoppers, true bugs, bees and many small wasps. Some millipedes, ticks and spiders are eaten as well.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the cooler months it often eats berries and small fruits too.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "two to six eggs",
+        "on": [
+         "wp:Description/p4/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "3–8, usually 4–5–6",
+         "to": "3–8, usually 4–5–6"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a year",
+       "stat": {
+        "id": "broods",
+        "fig": "2",
+        "unit": "broods",
+        "as": "usually raise two broods",
+        "on": [
+         "wp:Description/p4/s4"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds an open cup on a base of mud, lined with grass and moss, in a crevice of a rock or at a site made by people.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the typical nest is fixed to the side of an upright rock over water, and made of mud, grass and above all moss.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book calls the eggs normally pure white, and not seldom thinly dotted with reddish-brown.",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The young are fed by both parents.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It often nests on things people have built, such as buildings and bridges. Nesting may begin as early as April’s first days.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it perches on a branch its tail pumps down and up, as with other phoebes.",
+      "on": [
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The eastern wood pewee looks extremely like it, but has no habit of bobbing its tail.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It lives on insects, and often perches in plain view while it looks for food.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      }
+     },
+     {
+      "area": "CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "British Provinces",
+       "to": "British Provinces"
+      }
+     },
+     {
+      "area": "CUB",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "Cuba",
+       "to": "Cuba"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "S. into Mexico in winter",
+       "to": "S. into Mexico in winter"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "N. to the Fur Countries",
+       "to": "most of Texas"
+      },
+      "why": "limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes, and a limit gets no fill of its own"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat1",
+       "from": "casually to Colorado and British Columbia",
+       "to": "casually to Colorado and British Columbia"
+      },
+      "why": "the book says “casually”: a stray there, not a bird of the place; the two get no fill of their own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "name1",
+       "from": "winters abundantly in the Southern States",
+       "to": "winters abundantly in the Southern States"
+      },
+      "why": "a part of the United States told by a direction; the United States is filled whole under “Lives”, and no part of it is marked for the winter"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (main part) and Canada are filled whole for the book’s “Eastern U. S.” and “British Provinces”. The book takes the bird west only to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas, and only casually to Colorado and British Columbia.",
+    "on": [
+     "habitat1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "SLV",
+      "HND",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Migration/p1/s1",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are a 1903 book’s, but for the seven lands south of Mexico: they are filled for the winter because a sentence of Wikipedia’s names Central America. The far south of the United States, where the first line below also has the bird in winter, is not marked apart; nor is the south-eastern coast, where that line says it does not breed.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the east of North America, but not on the south-eastern coast of the United States. It winters in the far south of the United States and in Central America.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Migration/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Very rarely, one strays to western Europe.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In spring it is among the first birds back on the breeding grounds, and in fall among the last to go: it comes in mid to late March and leaves in September and in early October.",
+      "on": [
+       "wp:Migration/p1/s3",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over the past century more trees have grown across the Great Plains, because fires were kept down and trees planted. That helped the eastern phoebe spread its range westward, and many other kinds of birds spread theirs.",
+      "on": [
+       "wp:Migration/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Robert Frost put phoebes into a poem published in 1923: they nest in the barn of a farm given up after its farmhouse had burned to the ground.",
+      "on": [
+       "wp:In_literature/p1/s1",
+       "wp:In_literature/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book: it is so attached to particular spots that it returns year after year, and often keeps nesting “under the most discouraging circumstances”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has kept to the same times of migration for the last 100 years.",
+      "on": [
+       "wp:Migration/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Phoebe is also another name of Diana, the moon goddess of the Romans. But the name may have been picked to copy the bird’s call.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book gives the name’s form in Greek and in Latin: Phœbe, a Titaness, daughter of Uranus and Gæa, and also a title of Diana as the Moon goddess.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Sayornis, its genus name, joins “saya”, from Muscicapa saya, the name Charles Lucien Bonaparte gave to Say’s phoebe, with ornis, the Ancient Greek for “bird”.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book’s English names for it: Pewit Flycatcher, Water Pewee, Bridge Phœbe and Phœbe-bird.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book says that its very early arrival in spring is the reason for Wilson’s name nunciola, “little messenger”.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is often seen along woodland edges and in other places where water is plentiful.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the sentence ties this to migration, winter and the breeding season in words whose meaning is unsure; a line that guesses at them would say more than its ground"
+  },
+  {
+   "say": "Now and then it is host to a nest parasite, the brown-headed cowbird.",
+   "on": [
+    "wp:Description/p4/s5"
+   ],
+   "why": "the sentence does not say what a nest parasite does, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "Its head looks remarkably big, above all when the small crest is puffed up.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out to keep the page near the guide’s length; Size and look has four tiles"
+  },
+  {
+   "say": "Each wing has two faint buff bars.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the article’s next sentence tells the bird by having no wingbars; the two do not agree, and the page names neither (see the doubts)"
+  },
+  {
+   "say": "The pewee lacks the buff tinge of the phoebe’s paler parts, so its wing-bars are always clear; it comes to breed much later and leaves when the phoebe does.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ],
+   "why": "marks of another bird; the page keeps the one a child can watch for, the tail"
+  },
+  {
+   "say": "A 1903 book: as summer passes the feathers wear much duller and darker brown; fall birds are decidedly yellow below, at least on the belly.",
+   "on": [
+    "season"
+   ],
+   "why": "the line on the changing shade keeps the main thing; the rest was cut for length"
+  },
+  {
+   "say": "A 1903 book: the sexes are alike, and very young birds have rusty edges on some feathers, mostly of wing and tail.",
+   "on": [
+    "sexes",
+    "young"
+   ],
+   "why": "left out to keep the page near the guide’s length"
+  },
+  {
+   "say": "A 1903 book: the outer tail-feather, the inner secondaries and usually the wing-coverts are edged with whitish.",
+   "on": [
+    "size1"
+   ],
+   "why": "feather names a child of ten does not know"
+  },
+  {
+   "say": "A 1903 book measures the eggs: from 0.80 × 0.60 to 0.67 × 0.55, averaging 0.75 × 0.57.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the passage names no unit for these figures; a measure without its unit is not shown"
+  },
+  {
+   "say": "A 1903 book: the rock the nest is fixed to is often itself moist or dripping; the nest is lined with hay or feathers, and makes a pretty object.",
+   "on": [
+    "nest1"
+   ],
+   "why": "cut for length; the article’s line names another lining (grass and moss), told in the doubts"
+  },
+  {
+   "say": "A 1903 book calls it almost as domestic as two other birds it names, a swallow and a wren.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the comparison lives by the two birds’ names, and the packet does not say which birds of today they are; without the names the line says little"
+  },
+  {
+   "say": "A 1903 book: it now builds anywhere about houses, bridges and other buildings.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line says the same of today; said once"
+  },
+  {
+   "say": "A 1903 book has it spread generally over the United States in March, and a late loiterer in fall, through September or even October.",
+   "on": [
+    "name1"
+   ],
+   "why": "the same months as in the article’s line; said once"
+  },
+  {
+   "say": "A 1903 book: it winters abundantly in the Southern States and breeds from there northward through all its range.",
+   "on": [
+    "name1"
+   ],
+   "why": "the book’s words on the Southern States stand in “About this map”; Range is long already"
+  },
+  {
+   "say": "A 1903 book sets its harsh note against the drawling note of another flycatcher.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the book names that bird only by a scientific name, and the passage does not say which bird of today it is; the name is left to the book’s passage in the box"
+  },
+  {
+   "say": "Phoebes are also in a poem by Mary Oliver, “The Messenger”.",
+   "on": [
+    "wp:In_literature/p2/s1"
+   ],
+   "why": "a title and no more; the Frost poem tells what the birds do there"
+  },
+  {
+   "say": "Frost’s poem closes on the thought that only someone who knew country ways would not think the phoebes wept.",
+   "on": [
+    "wp:In_literature/p1/s3"
+   ],
+   "why": "the sentence is the poet’s own lines; a page shows no verse"
+  },
+  {
+   "say": "It goes back for the winter when the other songbirds that migrate go.",
+   "on": [
+    "wp:Migration/p1/s4"
+   ],
+   "why": "sits oddly beside the sentence before it, which counts the bird among the last to leave; told in the doubts"
+  },
+  {
+   "say": "A passerine, and a small one.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "says little to a child; the size stands as the book’s two measures"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia gives a weight only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Eastern phoebe”, the revision of 17 October 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 522–523: none. Wikidata, item Q748192, as it stood on 1 December 2026: no mass.",
+   "stands": true
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan under that name. Wikipedia gives one only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Eastern phoebe”, the revision of 17 October 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 522: “extent 10.75–11.75”, which the page shows under the book’s own word, Extent; the passage does not say what an extent is. Wikidata, item Q748192, as it stood on 1 December 2026: no wingspan.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The eye ring: the article tells the bird from other flycatchers by its having no ring round the eye; the 1903 book describes “a whitish ring round eye”. Both are on the page, one under the other (look2, look2b).",
+  "The wing bars: one sentence of the article gives each wing two indistinct buff bars, the next tells the bird by its lack of wingbars. The page names neither; the line look2 gives the bill and the eye ring as “among the marks” and leaves the third out.",
+  "Open ground: the article has the bird tending to avoid open areas; the 1903 book found it very abundant in open places. Both are on the page (hab2, hab2b).",
+  "The clutch: the article’s figure is two to six, the book’s “3–8, usually 4–5–6”. Both are shown.",
+  "The size: the article gives length, weight and wingspan only in a list of measurements, which a page cannot cite. The ruler shows the 1903 book’s two measures under the book’s labels. The book’s length (17.1–18.4 cm) lies above the article’s list (14–17 cm); the page cannot show that. “Extent” is, in old bird books, the spread of the wings, but no passage in hand says so: the row keeps the book’s word and the page claims no wingspan.",
+  "The name: the article hedges twice (the song “may” be where the name comes from; the name “may” have been chosen for the call). The book’s passage on the voice says outright “whence the name”; its heading says “probably a mere onomatopœia”. The lead keeps the hedge of each.",
+  "Song and call: the article has a sharp “chip” for the call and “fee-bee” for the song; the book’s “ordinary note” is written “pĕ-wĭt' phĕ'-bĕ”. The page does not say that the book’s note and the article’s song are one sound.",
+  "The nest’s lining: grass and moss in the article, hay or feathers in the book (among the candidates).",
+  "Leaving in fall: one sentence of the article counts the bird among the last to leave; the next has it go back at about the time other migrant songbirds do. The page tells the first and the months, and keeps the second among the candidates.",
+  "The poem: the article’s section says “phoebes”, not this species by name; the fun fact says “phoebes” too. The poem’s title cannot stand in a line of the page’s own (a row of eight words of the article), so the line gives the poet and the year.",
+  "Other birds in the book’s passages: the swallow and the wren that the book calls this bird almost as domestic as, and the flycatcher whose note it sets against this bird’s, stand in no line of the page; they stay in the book’s passages behind the “i”. The packet does not say which birds of today they are.",
+  "“Wilson” in the line on nunciola: the passage gives the surname alone.",
+  "The map, the United States: the book’s “Eastern U. S.” is drawn as the main part of the United States, whole. The rule of names does this already (a part of a land fills the land), and the ruling of 7 Dec 2026 on a region of the United States named as a whole (the table’s row “Western U. S.”) says the same; no ground stands beside the legend’s word. The line under the legend says how far west the book takes the bird.",
+  "The map, Canada: “British Provinces” is read as an older name of Canada (the provinces of British North America) and fills Canada whole, as “Lives”, by the rule of names. Not sure that these words are of the kind of the table’s row “Eastern N. Am.”, so the ruling is not named as the ground: a decision for the builder. Canada whole takes in British Columbia, where the book has the bird only casually; the line under the legend says so. No sentence of the article names Canada.",
+  "The map, Mexico: “S. into Mexico in winter” is read as the book placing the bird in Mexico in winter (it goes into the land), not as a limit, and fills Mexico as “Winters”. The article does not name Mexico by itself; it is a neighbour of the United States, which the article names.",
+  "The map, Cuba: the book names Cuba by itself, after a semicolon and with no season; filled as “Lives”. No sentence of the article names Cuba. It is not on another continent than the lands the article names, but it lies across a strait from them: the ruling on a far land that only an old book names (map question 2) leaves that case open, so it is filled as the guide says and put here for a decision.",
+  "The map, Central America: the article’s sentence on the winter names Central America, which the map’s set has as one area of eight lands, Mexico among them. Mexico is the book’s fill already and the generator lets no sentence paint over the whole of a book’s fill, so the place lists the other seven lands (Belize, Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, Panama), each whole, as “Winters”, clause “named”.",
+  "The map, not drawn: the book’s limits (“N. to the Fur Countries, W. to the Dakotas …”), its casual records (Colorado, British Columbia) and its “Southern States” for the winter. A fill of the United States as “Winters” for “the Southern States”, as the table’s row for a region of the United States would draw it, would paint the whole land as winter land over the “Lives” of “Eastern U. S.”; left undrawn, for a decision. The article’s “southernmost United States” (winter) and “eastern North America” without the south-eastern coast (breeding) are parts for which the set has no area; the line under the map says that neither is marked apart. Western Europe, where the article has a very rare vagrant, is not filled.",
+  "The status: no sentence of the article speaks of a status; the infobox alone does. Wikidata’s Least Concern (the Red List’s edition 2021.3) stands alone.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The egg sizes in the book have no unit in the passage and are not shown.",
+  "Food pictures: the three pairs (fly, flies; flying beetle, beetles; raspberry, berries) were read before for other pages; the beetle is a stand-in and the note says so.",
+  "The length: 54 statements and about 1,020 words on the face, a little above the guide’s 900 to 1,000 for a page with a map. The legend with its seven lands of Central America, the line under it and the line under the map take about 190 of them; what was cut for length is among the candidates."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,843 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus splendens",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through its range this crow goes with people’s settlements, small villages as well as large cities. No population is known that lives apart from people.",
+   "key_sha256": "cd89e1422c2ebbe115bc68fa95b7fb964c253d10fe108c8af932ab57c94bc2be",
+   "note": "The grounds say it is \"associated […]\" and that \"no populations are […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Invasive_species/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says it thrives to a marvellous degree in the towns of India, mainly through its utter boldness, its disregard of people, its thieving and its accurate powers of observation.",
+   "key_sha256": "16e581b2657d5909871ef74e48c5c0a791a9aebd587438946aa98dfb67ced740",
+   "note": "Legge's 1880 book says \"He thrives to a marvellous degree in all these [Indian towns]… depending mainly on his utter audacity, his entire disregard of man, his thieving propensities, and his accurate powers of observation\". The kind of source and the year match, and \"mainly\" is kept.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes from Asia. Now it lives in many other parts of the world too, and shipping helped it get there.",
+   "key_sha256": "346a37623d9acf829a85048240b12d498b52ccbc732dbcaa36af505e64c0d482",
+   "note": "The grounds read \"of Asian origin […]\"; the line matches them.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 40 cm",
+   "key_sha256": "7f6bb43b40640581417aed852b33d5790d511a4e8cae22112a163d5dd72596c6",
+   "note": "The sentence gives \"40 cm (16 […]\". The number, the unit and the name of the figure match.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rich, glossy black covers its crown and forehead, its throat and the upper breast. The neck and the breast are lighter, a grey-brown. Legs, tail and wings are black.",
+   "key_sha256": "3c9325635265cd1d1e59fff37a85d14e2d158527bf190f0b099722d733820577",
+   "note": "The grounds say \"forehead, crown, throat […]\" and \"wings, tail and […]\"; the line matches them.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female, the length in inches. Females, it adds, average smaller than males:",
+   "key_sha256": "4774482ec3b1987f7e2e9300babcbf24d9db1013257ae5ca073326b165194c6b",
+   "note": "Legge's 1880 book on the birds of Ceylon (Sri Lanka) gives \"Adult male and female. Length 15·75 to 17·0 inches\" and says \"females average smaller than males\"; the line matches.",
+   "rests_on": [
+    "size11"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives, the number of people has exploded, and the crows have multiplied in step with them.",
+   "key_sha256": "08b552368713ef1e659beed63fefcf42baf6a84452b5aa525d8bc9ac9dd79ff7",
+   "note": "The grounds say \"Due to a […]\"; the line is a faithful plain wording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, an 1880 book says, it is very abundant but keeps to the coast in a curious way: chiefly in towns and right around them. Inland it is found only as a straggler, and even then not many miles from the coast.",
+   "key_sha256": "8c3a892cd7d0389670d52484335fd4dde430fcd0ba7dba460c81488c53f0fb18",
+   "note": "Legge 1880 says it is \"very abundant in Ceylon within its limits, is localized in a curious manner round the coast\" and \"chiefly confined to towns and their immediate environs… in the interior only as a straggler… not met with many miles from the coast\". The line keeps \"chiefly\" and \"only\"; it drops \"within its limits\", which leaving out allows.",
+   "rests_on": [
+    "range1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Singapore a study looked at where they roost. The sites they preferred were well lit and busy with people, near sources of food, in tall trees whose dense crowns stood apart from other trees.",
+   "key_sha256": "c858ebf9547df47be198adb143152960897c68dbd73b28bceeebc2df335e1068",
+   "note": "The grounds say the \"preferred roost […]\"; the line matches them.",
+   "rests_on": [
+    "wp:Roosting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is largely this: refuse, the rubbish around people’s homes; small mammals and reptiles; small invertebrates, insects among them; fruits and grain; eggs and nestlings.",
+   "key_sha256": "be92da526be857b23f413cc44a7367edd51bbf2c5e71d30dd95861286c11c423",
+   "note": "The grounds say they \"feed largely on […]\". The line keeps \"largely\" and the same items.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been seen to swoop down out of the air and snatch baby squirrels.",
+   "key_sha256": "90ad505bfecd419a70292dd5180e18c452e77332d61028fc7f73ead0293f190f",
+   "note": "The grounds say it was \"observed swooping down […]\"; the line keeps \"also\" and adds nothing.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food it takes from the ground, and some from trees when a chance comes.",
+   "key_sha256": "7e5a88d51c4998fdb623ccfb11c403e1204a7345375642b358371b59a615e3eb",
+   "note": "The grounds say \"Most food is […]\"; the line keeps the hedge \"most\" and the condition.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "efca026cc8b74d16de5a580757878a305d9822098ccaa1225c9a6e18e0ce5b5c",
+   "note": "The grounds say \"It lays 3 […]\"; the figure, its span and the name \"eggs in a clutch\" match.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a typical nest of sticks, and now and then one tree holds several. It likes best to nest in a large tree whose crown is big.",
+   "key_sha256": "e7f8241ca737f6017c3eff3223aa5d5bbad553e97ebe95f55d1b5e8701bfde2b",
+   "note": "The grounds say \"typical stick nest\", \"occasionally there are […]\" and \"Large trees with […]\"; the line keeps each part and the hedge \"now and then\".",
+   "rests_on": [
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then house crows nest on telephone towers. But to breed with success they seem to need at least some trees around them.",
+   "key_sha256": "3d453653a0b5596c013cd8edfc161d954f96224ac37860e71c6deb9044ed22f1",
+   "note": "The grounds say \"occasionally nest on […]\" and that \"at least some trees ... seem to be […]\"; the line keeps both hedges.",
+   "rests_on": [
+    "wp:Nesting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has the nests in the fork of a tree, built of sticks and lined with coir fibre, small roots, wool, hair or anything else that will do.",
+   "key_sha256": "1baad865bc344e12628b9b4305794449d438dff67b9e2dd860cfc3fa7977f10f",
+   "note": "Legge's 1880 book says the nests are \"placed in the fork of a tree and made of sticks lined with coir-fibre, small roots, wool, hair, or any substance which will suit the purpose\"; the line names the right kind of source and year.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India and in Peninsular Malaysia breeding is at its height from April to July. An 1880 book counts three to four eggs, which vary much in shape, and gives their size in inches:",
+   "key_sha256": "46cc7f1c78facf795c05930f43f94bb547ea128f2beee4a023868b033eb6c0bf",
+   "note": "The grounds say \"Peak breeding in […]\". The 1880 book says \"from three to four in number and vary much in shape\" and gives sizes in inches; the line does not tie the book to a place.",
+   "rests_on": [
+    "wp:Nesting/p1/s4",
+    "nest4",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "roost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House crows roost together, near people’s homes and often above busy streets.",
+   "key_sha256": "6369136363c5dc49b9350922e04505673f3238fa5448ff3ccb79825613f345ac",
+   "note": "The grounds say they \"roost communally near […]\"; the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Roosting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "roost-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before they fly into the roost trees they gather on TV antennas, roofs, roadside trees and open fields, where they feed or preen.",
+   "key_sha256": "16f7be06f69401b4b231db4c8015c4604e5437fd421daef343a933cbae43e3d0",
+   "note": "The grounds say they gather \"before flying into […]\"; the line matches.",
+   "rests_on": [
+    "wp:Roosting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "tools",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the few species of the crow family whose use of tools has been well documented.",
+   "key_sha256": "8e75c80edc5a1badc5bce40d6f50db3855079ab5a3200af4204bc16e9ad540da",
+   "note": "The grounds say they are \"one of […]\"; \"crow family\" is a plain word for corvid.",
+   "rests_on": [
+    "wp:Tool_usage/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "grebes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells of this crow’s love of mischief: at Colombo it kept darting down at the little grebes on the lake, apparently just to see them disappear under the water.",
+   "key_sha256": "e2e4b18438c9292497e31c9afd886b6e976b01dd829f811b749de862fff431c6",
+   "note": "The 1880 book says that at Colombo the crow, \"apparently for the sake of seeing them disappear under the water,\" would \"dart down on them over and over again\" at the little Grebes which \"frequented the lake\"; the line keeps the hedge and the place.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "India is drawn as its main part and filled whole, though the book says the bird does not reach the interior of Sikkim; the Laccadive Islands are filled as the area Lakshadweep. Sri Lanka is filled whole, though the book finds the bird there round the coast, chiefly in and near towns. Sindh, which the book gives as the north-western end, and Malacca are not drawn, nor is any land east of the Bay of Bengal, where the book says a dark race, Corvus insolens, replaces this crow.",
+   "key_sha256": "b0efe0e958431a15eed87e293cf500d2e613e8ecfd3691e98110eedb5f5be94b",
+   "note": "The legend fills Myanmar, Thailand, Malaysia and Singapore, which lie east of the Bay of Bengal, from Wikipedia's words. So \"nor is any land east of the Bay of Bengal\" being drawn is against the map's own grounds; the rest (Sikkim, Lakshadweep, Ceylon coast and towns, Sindh and Malacca named but not drawn) matches.",
+   "rests_on": [
+    "range5",
+    "range11",
+    "range1",
+    "range4",
+    "range7",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread in southern Asia. Its native lands are India, Pakistan, Nepal, Bangladesh and Sri Lanka, the Maldives and the Laccadive Islands, the south of Myanmar and of Thailand, and the southern coast of Iran.",
+   "key_sha256": "47e489586c30b83f87d1563a025372faa77da8e456943120179648d87b8370a5",
+   "note": "The sentence says \"widespread distribution in […]\", which is the same list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "East Africa got it as an introduced bird: at Port Sudan, and around Zanzibar in about 1897. It reached Australia on a ship, but there it has so far been exterminated.",
+   "key_sha256": "ea3085c2b79486e3089dde99dd2aae252eb923db8324378227ae87f2682ef737",
+   "note": "The grounds say \"introduced to East […]\" and \"arrived in Australia […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it has bred since 1998 in Hook of Holland, a harbour town of the Netherlands. A small population has also settled in the New World, in the area of St. Petersburg in Florida.",
+   "key_sha256": "29a561f32f648818c2e1521bdd9d5d05e5d8b985cdf5b17020a88dfbe73d1ba1",
+   "note": "The grounds say \"breeding in the […]\" and \"a small population […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Invasive_species/p1/s5",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it all over India, from the south to the Himalayas, in Nepal, and across to the Laccadive Islands; north-west it reaches as far as Sindh, where the book calls it plentiful.",
+   "key_sha256": "f9930d41370059c073c727a5fbaf1adccee2deaba4b68dfa9992bf111ab8d013",
+   "note": "The 1880 book has \"inhabits the whole of India from the south to the Himalayas; it is found in Nepal\", \"extends across to the Laccadive Islands\" and \"as far to the north-west as Sindh, where it is plentiful.\"",
+   "rests_on": [
+    "range5",
+    "range11",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the whole of the tropics it has great potential as an invader.",
+   "key_sha256": "53aaf139e34663be53ef816f4e195b71561163723293acad84070413eace8390",
+   "note": "The sentence says \"The invasive potential […].\"",
+   "rests_on": [
+    "wp:Invasive_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By April 2009 the introduced house crows of Socotra, an island of Yemen, had been eradicated, to keep them from harming species found only on Socotra.",
+   "key_sha256": "1305e49bcf8c09f3d7f29bd93e3d4fdb6e64fbcff660905a361a36f94ff92efd",
+   "note": "The sentence says \"As of April […]\"; \"species found only on Socotra\" renders \"endemic\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book questions whether towns would not come to much harm in the end if the crow were gone: it calls the bird a most useful scavenger, which clears streets and back yards of everything thrown out of the houses.",
+   "key_sha256": "5ada1ff78a6523675ae69ed329e2cc96a53cdd285d96ba8023b48b2cde8bcef6",
+   "note": "The 1880 book says \"I question, however, whether his absence from the towns would not in the end lead to much harm, for he is a most useful scavenger, and clears the streets and back premises of every thing thrown out from the houses.\"",
+   "rests_on": [
+    "food6"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells how this crow would snatch the bread from children’s hands, or glide without a sound through the breakfast-room window, pick the most tempting cutlet from the table, and be off again before the servant could stop the thief.",
+   "key_sha256": "8ead5ee444f3e3a4b5c20a86a2f13a3a245c7dd7c5c25e435ddcd73e3b8edbc6",
+   "note": "The 1880 book has him \"snatch the bread from the children's hands\", \"glide noiselessly through the breakfast-room window\", take \"the most tempting-looking cutlet\" from \"the sideboard or table\", and be \"off again before the Appu ... can ... stop the thief\"; \"servant\" plainly renders Appu.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book repeats Blyth’s report of some nests made of nothing but wires off soda-water bottles, stolen from heaps that servants had set aside for sale.",
+   "key_sha256": "ac1880f311b1b4ee62ae3efa36b4f9219faa444b70b68a660ba833ac01d8a970",
+   "note": "Legge 1880 says Blyth \"speaks of some nests being exclusively composed of wires taken from soda-water bottles, which had been purloined from heaps set aside by native servants for sale\". Dropping \"native\" is plainer wording, not a fault.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a laboratory, house crows have passed the mirror-mark test, a test used to find out whether an animal recognises itself.",
+   "key_sha256": "bcd5c5f9883e81823bbee063a20671d57d8f9a4d669d62ce006a3f405a045f2a",
+   "note": "The source says the species can \"successfully perform the […]\". The line leaves out \"only known corvid\", which is allowed.",
+   "rests_on": [
+    "wp:Self-recognition/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes by other names too: Colombo crow, Ceylon crow, Indian crow and greynecked crow.",
+   "key_sha256": "a2ca8b85bcdc895684187c2e6d756082e561fac9e57330a99601320a8bb4a068",
+   "note": "The source says \"also known as […]\"; the line gives the same four names in another order.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Vieillot, a French ornithologist, gave it the name Corvus splendens in 1817, when he formally described it from a specimen that had been collected in Bengal. Splendens is Latin for “brilliant” or “glittering”.",
+   "key_sha256": "be5df8ff187005828dae35415c8000ed2ad191ecaafc25f11dfce773f53398fe",
+   "note": "The source says \"formally described in […]\" and \"Latin splendens ... meaning 'brilliant' or 'glittering'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Corone splendens” and calls the bird the Common Grey Crow. It lists two more English names, each with a writer’s name beside it: the Indian Hooded Crow (Kelaart) and the Common Indian Crow (Jerdon).",
+   "key_sha256": "56d2e7f7839e988fb0c089f7af5d5433f07eaca9ecf74487daf567ab2b15c367",
+   "note": "Legge 1880, p. 349, heads its account \"CORONE SPLENDENS. (THE COMMON GREY CROW.)\" and lists \"The Indian Hooded Crow, Kelaart; The Common Indian Crow, Jerdon.\"",
+   "rests_on": [
+    "H:s",
+    "name8"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the local names it lists: Kag or Kak in Bengali, Manchi-kaki in Telugu, Nalla-kaka in Tamil, and Kakum among the Tamils of Sri Lanka.",
+   "key_sha256": "8b95c62a143f2ae0f46f03d39b357a3db4b1e16dda2351b0f681b3b8bf49db31",
+   "note": "The book lists \"Kag or Kak, Beng.; Manchi-kaki, Telugu; Nalla-kaka, Tam.\" and \"Kakum, Ceylonese Tamils\"; the line matches each name and people, and \"among\" shows it gives only some.",
+   "rests_on": [
+    "name9",
+    "name10"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s. It names one work, on the body sizes of birds, as its source for each.",
+   "key_sha256": "2f3fd09b168eddedfcc5e24bf6752f412e980ed80a406973b85aa7e342805d9b",
+   "note": "Both the 317 g male and the 270 g female adult weights are Wikidata statements. Each is \"stated in: AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, ...\", one work on bird body sizes.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”.",
+   "key_sha256": "0af42504aac61f0f7fb4c0662fa1e6e6aefbec3021937f6c80e4ed5e12b08e94",
+   "note": "\"insects\", \"grain\" and \"fruits\" all stand in Wikipedia's food sentence. The beetle picture under \"insects\" and the cherry picture under \"fruits\" are both judged \"stand-in\", as the line says.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far to the north-west as Sindh”, and the map does not draw it: an end of the range: the book says how far to the north-west the bird extends.",
+   "key_sha256": "0ceda460857b98046e9a25792aea1652fcfc06149289eac277d415617eddb0d8",
+   "note": "The book says \"it extends as far to the north-west as Sindh\", which gives how far the range reaches to the north-west, as the note says.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it reappears, whether as a migrant or resident is still uncertain, in Malacca”, and the map does not draw it: a place beyond the lands of the dark race, cut off from the rest of the range, where the book cannot say whether the bird is a migrant or a resident.",
+   "key_sha256": "aa6b40518991a94b04d0ed95fd064fbe8c332ff3411d732463e29120aaaf76be",
+   "note": "The book says \"To the eastward of the Bay of Bengal the dark race ... replaces it, but it reappears, whether as a migrant or resident is still uncertain, in Malacca\". \"Reappears\" after the dark race replaces it carries \"beyond\" and \"cut off\".",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka, India’s main part, Nepal and Lakshadweep (the Laccadive Islands) are filled from a book of 1880, the places marked “Wikipedia” from the article. A land is filled whole where its source names a part: Sri Lanka (the coast), Myanmar and Thailand (the south), Iran (the southern coast), Malaysia (the peninsula). Southern Asia, named as a whole in the first line below, is filled only in the lands named one by one. Malaysia and Singapore are filled, though the first line below does not list them among the native lands. Not filled: East Africa with Zanzibar and Port Sudan, where the bird was introduced; the Netherlands and Florida, each named for one place only; Australia, and Socotra in Yemen, where it has been wiped out.",
+   "key_sha256": "85b0156bb4d4e4d1f9fe9dc29c68ab8bd2968172aa071ead179a1947bee40b7a",
+   "note": "Each claim matches its grounds. The 1880 book has the bird in Ceylon 'round the coast', in 'the whole of India', in Nepal and in the Laccadive Islands. Wikipedia gives 'southern Myanmar, south […]', 'Peninsular Malaysia' and Singapore outside the native list, introductions at Zanzibar and Port Sudan, one place each in the Netherlands and Florida, and Australia and Socotra 'exterminated'/'eradicated'.",
+   "rests_on": [
+    "range1",
+    "range5",
+    "range11",
+    "range7",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Nesting/p1/s4",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Invasive_species/p1/s5",
+    "wp:Distribution_and_habitat/p3/s3",
+    "range5",
+    "range11",
+    "range7",
+    "wp:Nesting/p1/s4",
+    "nest4",
+    "size8",
+    "wp:Roosting/p1/s2",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very abundant in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a11f7b51aef3210bd4dc85d888b7029b0c524a6cad22024d3b945ace5a5ded35",
+   "note": "'very abundant in Ceylon' names Sri Lanka by its older name and says the bird is found there. The book means only the coast ('localized … round the coast'), which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the whole of India from the south to the Himalayas; it is found in Nepal”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bc25d20291fc467f8e174b3cd54f473febc08e28b8ac9e13a467463d81896066",
+   "note": "'inhabits the whole of India from the south to the Himalayas' says the bird lives in India, which covers the area 'India (main part)'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the whole of India from the south to the Himalayas; it is found in Nepal”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "90d9e2ac810dd1b8fbd4f4d03be8d46d62c9c1a75f243caf0d3edd2c1be8bac2",
+   "note": "'it is found in Nepal' names the area and says the bird is found there. The book adds that it does not reach far into the range, so it means only part of Nepal.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Lakshadweep” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extends across to the Laccadive Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0706f4fc1339d24ca3b895988912cc4128a60db86bf1a7a5dca710717f3399ae",
+   "note": "'Laccadive Islands' is the older name of Lakshadweep, and 'Mr. Hume found it at Amini' shows the bird is found there, not merely a limit. Only part of the group is meant.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5a98bb3744477e26deea75b9a51b1bd4756f1db154dc5467fee831a426e080df",
+   "note": "'being native to … Pakistan' names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bangladesh” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "67b2da1f5ae8045ce434b3578dfafc9d2415f980033195e4581e16cccf528af3",
+   "note": "'being native to … Bangladesh' names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Maldives” is filled and listed under “Lives”, for these words of Wikipedia’s: “Maldives”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2c0937a7ea891b24d6f0b776b3b61185b7018b9fd42f7484b910294e9fd78e58",
+   "note": "'being native to … Maldives' names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Myanmar” and “Thailand” are filled and listed under “Lives”, for these words of Wikipedia’s: “southern Myanmar, south Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "30291d283a5ba7cd4008fcc8f76da809aa9f5f9de7d545c48ba5a35d780270d7",
+   "note": "'native to … southern Myanmar, south Thailand' names parts of both lands as native range. The part-fills-whole rule applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” is filled and listed under “Lives”, for these words of Wikipedia’s: “coastal southern Iran”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c52f416b7033d44a4e4a1a53da0a652403290af9e2c9b4969d162d043e2bcf44",
+   "note": "'native to … coastal southern Iran' names a part of Iran as native range. The part-fills-whole rule applies.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peninsular Malaysia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ae6583703378d5e331d8c38743002cae59f5a717b79213d43479aa4aa50c518f",
+   "note": "\"Peak breeding in […]\" says the bird breeds in part of Malaysia, so it is found there. Under the rule a part fills the whole land, and \"Lives\" is no more than the breeding the sentence states.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Lives”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "af5347164151c8b0bcbeacffbb5ac994d536273c7d3a82c146d115415c807c92",
+   "note": "\"In Singapore, there […]\" names Singapore as a place where the bird lives, with no hedge and no cut-off population.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crow that lives beside people",
+   "key_sha256": "3aad52f6fd877005ceb67b3d77d606ae557ae51b4e56961ae1d6e147609a3fba",
+   "note": "\"associated with human […]\" carry \"lives beside people\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Invasive_species/p1/s2",
+    "habits6",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "bcea46b7d61c9b62e7ef32b517af04abff6833592888da53bf8bc65dd3653be4",
+   "note": "Wikidata gives \"mass: 317 gram; sex or gender: male organism; role: adult weight\", which matches \"A grown male's weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "98304c38d4a83542c2acab1e6868806a90dc5a29c7d0119647a5ecf684304d3f",
+   "note": "Wikidata gives \"mass: 270 gram; sex or gender: female organism; role: adult weight\", which matches \"A grown female's weight\".",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8211987a6b8d569a5769038dda5c3f35b19a8d50f218968546cbea664ae89c68",
+   "note": "The part holds colours (\"richly glossed black\", \"grey-brown\"), adult weights and Legge's 1880 lengths and measures, which are size and look.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "size11",
+    "size11"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "051ea0dbae6e82813ea7f9885b7aa89a797efc5aeeb5b17695902c58ace9bf62",
+   "note": "The block quotes Wikipedia's \"The voice of […]...\", so it is its voice in Wikipedia's words.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is drawn as its main part and filled whole, though the book says the bird does not reach the interior of Sikkim; the Laccadive Islands are filled as the area Lakshadweep. Sri Lanka is filled whole, though the book finds the bird there round the coast, chiefly in and near towns. Sindh, which the book gives as the north-western end, and Malacca are not drawn for the book’s words, and no land east of the Bay of Bengal is filled for them: there, the book says, a dark race, Corvus insolens, replaces this crow, and the lands filled there are filled for sentences of Wikipedia’s.",
+   "key_sha256": "0b1c4feaefbbaa07f4ab1df97ba230cc546c081ee661a0ad550158ec2bc4510d",
+   "note": "The line matches the grounds. The book says the bird 'does not extend as far into the range as the interior of Sikhim', is 'localized … round the coast' and 'chiefly confined to towns and their immediate environs' in Ceylon, and 'extends across to the Laccadive Islands'; it 'extends as far to the north-west as Sindh', and east of the Bay of Bengal 'the dark race, Corvus insolens of Hume, replaces it'. The map lists Sindh and Malacca as 'Named in the book, not drawn' and fills Myanmar, Thailand, Malaysia and Singapore only for Wikipedia's words.",
+   "rests_on": [
+    "range5",
+    "range11",
+    "range1",
+    "range4",
+    "range7",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Corvus splendens",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "603",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “House crow”, the revision of 4 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q507383, as it stood on 3 November 2026: no wingspan. Legge, 1880, vol. 1, p. 349: the only measure of a wing is “wing 10·0 to 11·0”; no spread of the wings is given.",
+   "key_sha256": "de2f5544faf47d167cd967840563e41b5fe9a6f8d9b35f1c867cdfef588094dd",
+   "note": "The article gives only a length (\"40 cm (16 […]\"), and no sentence, box row, list or caption gives a wingspan. The Wikidata statements include no P2050 wingspan, and Legge 1880, vol. 1, p. 349 gives only \"wing 10·0 to 11·0\" with no spread of the wings; the dates and page named are the grounds'."
+  }
+ ]
+}

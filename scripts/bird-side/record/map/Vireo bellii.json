@@ -1,0 +1,91 @@
+{
+ "bird": "Vireo bellii",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Middle region of the U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCN",
+   "kind": "winters",
+   "words": "Baja California Peninsula",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-BCS",
+   "kind": "winters",
+   "words": "Baja California Peninsula",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "W. to the Rocky Mts.",
+   "why": "a limit (“W. to”), and the limit is a range of mountains",
+   "fact": "nd1"
+  },
+  {
+   "words": "E. to the valley of the Ohio",
+   "why": "a limit (“E. to”), told by the valley of a river",
+   "fact": "nd2"
+  },
+  {
+   "words": "N. to the valley of the Red River in Minnesota and Dakota",
+   "why": "a limit (“N. to”), told by the valley of a river; Minnesota and Dakota say where that valley lies and are not named as lands of their own",
+   "fact": "nd3"
+  }
+ ]
+}

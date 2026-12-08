@@ -1,0 +1,84 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "LANIUS CRISTATUS. (THE BROWN SHRIKE.)"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The word Bengal. is worn in the print: Ben is clear, the letters g, a, l are faint but still look like gal, and the full stop after it is there.",
+   "words": "Batti gadu, Telugu; Curcutea, Bengal. (on account of its harsh voice)."
+  },
+  "name9-1": {
+   "same": true,
+   "note": "Linnæus is set with the ligature in the print, as in the words.",
+   "words": "The present species was named cristatus by Linnæus on account of the erroneous delineation of a crest in the figure on Edwards’s plate."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Distribution.—This Shrike is a very abundant species in Ceylon during the cool season."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It arrives in the north in great numbers, the better part of which are immature birds, during the early part of September, and establishes itself in the islands off the Jaffna peninsula and on the adjacent mainland, considerably outnumbering the resident species, L. caniceps; thence it spreads over the whole island, inhabiting the east and west coasts in equal numbers; and ascending the hill-zone it takes up its quarters in many of the open valleys in the coffee-districts, and finds its way up to the Nuwara-Elliya plateau."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Its departure from the island takes place at the latter end of April."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "This species is spread throughout India during the cold season, leaving the country in the hot weather, although some are said to remain and breed in the north."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "Mr. Hume writes that it is a cold-weather visitant to the Province of Tenasserim, and thence it is a straggler to the Andamans as well, though not found in the Nicobars."
+  },
+  "range9-1": {
+   "same": true,
+   "note": "A small speck stands above the w of which; it is a blemish, not an accent.",
+   "words": "The influx here spoken of, which affects the whole of the peninsula of India, is caused, doubtless, by a migration over the ranges to the eastward of the Himalayas, from Thibet, Mongolia, and perhaps Eastern Siberia."
+  },
+  "habitat9-1": {
+   "same": true,
+   "note": "Père has the grave accent in the print, as in the words.",
+   "words": "Père David is of opinion that it migrates from India to the borders of Lake Baikal and into the eastern parts of Siberia, as also into Southern China."
+  },
+  "name10-1": {
+   "same": true,
+   "words": "It seems not unreasonable to doubt whether it performs such a stupendous journey as would be incurred in crossing the vast territory known as Mongolia, with its lonely deserts and lofty ranges of mountains, and thence through the scarcely less extensive region of Thibet, passing finally over the spurs of the Snowy ranges, and then spreading throughout the plains of India; and I would suggest that there is probably a double migratory stream—the one from Thibet and the Hoang-ho valley passing into India and Burmah, and the other from the Trans-Baikal region into China."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "Habits.—This “ Butcher-bird” frequents bushy land, uncultivated scrubby ground, hedge-rows, the borders of jungle, and all situations in which there are low trees and shrubs, on the tops of which it perches, flying from one to another, and repeatedly uttering its harsh cry."
+  },
+  "habitat12-1": {
+   "same": true,
+   "note": "pursuing is divided at a line end in the print (pur- / suing).",
+   "words": "I have often seen it on the ground pursuing grasshoppers by darting at them as they fly out of the grass, and have noticed it proceeding across a road with prodigious hops and very erect carriage."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "European is divided at a line end in the print (Euro- / pean).",
+   "words": "Although its food is almost entirely insectivorous, it is occasionally guilty of the crime which has acquired for its family the name of “ Butcher-birds,” as Mr. Bligh informs me that he has known it to impale a White-eye (Zosterops ceylonensis) after the manner of the European species."
+  },
+  "range20-1": {
+   "same": true,
+   "words": "That it does not breed in India is evident, although Tickell was led to suppose that it did so."
+  },
+  "name11-1": {
+   "same": true,
+   "words": "The Crested Red or Russet Butcher-bird, Edwards, Nat. Hist. Birds, pl. 54; The Crested Red Shrike, The Woodchat Shrike, Rufous-tailed Shrike, Supercilious Shrike (Latham); Butcher-bird in India."
+  },
+  "size13-1": {
+   "same": true,
+   "note": "All decimal points raised in the print.",
+   "words": "Adult male. Length 7·5 to 7·7 inches; wing 3·4 to 3·55; tail 3·0 to 3·2; tarsus 1·0; mid toe and claw 0·85; bill to gape 0·85. Female. Length 7·4 to 7·6 inches; wing 3·4 to 3·5."
+  },
+  "habits4-1": {
+   "same": true,
+   "words": "It is very querulous in its disposition; and there is no Ceylonese bird that I know of which gives one so much the impression of always being in a rage as this!"
+  }
+ }
+}

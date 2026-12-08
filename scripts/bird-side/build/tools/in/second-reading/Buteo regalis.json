@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Three lines of heading. Line 1 in full capitals with '(LICHTENSTEIN)' in capitals and small capitals; line 2 'THE FERRUGINOUS BUZZARD.' and the end of line 3 'ADULT AND YOUNG.' in capitals and small capitals (type style, large initials where the words have capitals). 'PLATE XXVI.' in full capitals. The print has no visible space after the dash in 'XXVI.—ADULT' where the words have one (space width, not counted).",
+   "words": "ARCHIBUTEO FERRUGINEUS. — (Lichtenstein). The Ferruginous Buzzard. PLATE XXVI.— Adult and Young."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "First word printed 'THIS' in capitals and small capitals (type style). The cut-out runs on after 'kingdom.' with words not compared.",
+   "words": "This is one of the largest and most handsomely plumaged of the Rapacious birds of North America, though belonging to a division characterized by heavy and comparatively slow flight, and not manifesting any considerable degree of that courage and cunning which are generally so remarkable in this great group of the ornithological kingdom."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Print has a thin space before the semicolon in 'case ;' (space width, not counted).",
+   "words": "Yet such is apparently the case; many of the birds of this group, though powerful in structure, and furnished with the usual apparatus of strong and sharp bills and claws, and other accompaniments of predatory habits, rarely attack any animal more formidable than a mouse or ground-squirrel, or in some cases a frog or other of the weaker species of reptiles."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "In the print an opening double quotation mark stands before 'As'; it lies before the first word given and the words do not carry it.",
+   "words": "As large tracts of that country inhabited by this bird are often entirely without trees, it alights on the ground or on some slightly elevated tuft of grass or a stone, where it sits patiently for hours watching for its prey."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Its food, on dissection, I found to consist almost entirely of small quadrupeds, principally various species of mice, and in one instance the crop was filled with the remains of a ground-squirrel."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Print has a thin space before the semicolon in 'grasses ;' (not counted).",
+   "words": "The nest was in the forks of an oak and was composed of coarse twigs and lined with grasses; the eggs, two in number, were white, marked with faint brown dashes."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'DIMENSIONS.' stands before the first word given. The half is printed as a small stacked fraction after 16; figures 22, 16 1/2, 17 and 9 read clearly.",
+   "words": "Total length (of skin), female, about 22 inches; wing, 16½ to 17; tail, 9 inches."
+  },
+  "range7-1": {
+   "same": true,
+   "note": "'California' is divided 'Cali-/fornia' at the line end. The final t of 'inhabit' is a damaged sort (short, hooked) but is readable as t. A stray speck stands after the closing full stop.",
+   "words": "It has, as yet, only been observed in California, but will, very probably, like many other species of Western birds, be found to inhabit also the northern regions of this continent."
+  },
+  "looks1-1": {
+   "same": true,
+   "note": "NOT CERTAIN: the mark after 'latter' (end of the second line, before 'Entire') is worn or smeared; it looks like a short horizontal stroke on the base line rather than a round point. It is followed by a wide space and a capital, as after a full stop, but I cannot read it for certain as a full stop. All else agrees: 'Tibiæ' has the ligature, 'brownish-black' and 'dark-brown' have hyphens, 'ferruginous' is divided 'ferru-/ginous' at the line end. 'COLOR.' stands before the first word given.",
+   "words": "Adult. — Tibiæ and tarsi bright ferruginous, with transverse stripes of brownish-black, irregular and indistinct on the latter. Entire upper parts with irregular longitudinal stripes of dark-brown and light ferruginous, the latter color predominating on the shoulders and rump."
+  },
+  "western1-1": {
+   "same": true,
+   "words": "The bird now before the reader is, so far as known, exclusively a Western species."
+  },
+  "abundant1-1": {
+   "same": true,
+   "note": "An opening double quotation mark stands before 'During' in the print, before the first word given. 'mountains' is divided 'moun-/tains' at the line end.",
+   "words": "During a previous visit to California, I had seen this species in the valley of the Sacramento river, and had considered it as rare in that section of the country, but during the recent survey in which I have been engaged in the southern part of the state, I found it very abundant, and on one occasion saw five or six individuals in view at the same moment, in the mountains, about sixty miles east of San Diego."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "An opening double quotation mark stands before 'The' in the print, before the first word given. 'Consumnes' and '1851' read clearly.",
+   "words": "The nest and eggs of the present bird I procured on the Consumnes river, in 1851."
+  },
+  "misletoe1-1": {
+   "same": true,
+   "words": "This nest was placed in the centre of a"
+  },
+  "misletoe1-2": {
+   "same": true,
+   "note": "'Misletoe' is printed in italics with this spelling and a capital M. The apostrophe in 'Magpie's' is the curved printer's apostrophe, as in the words.",
+   "words": "large bunch of Misletoe, and would not have been discovered, but having occasion to climb the tree to examine some Magpie’s nests, the Hawk in flying off betrayed her retreat."
+  }
+ }
+}

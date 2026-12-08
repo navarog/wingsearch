@@ -1,0 +1,1000 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To find food it typically climbs a tree trunk in a spiral: it starts near the foot of the tree and props itself on its stiff tail feathers.",
+   "key_sha256": "4e85243e18a17389c4d113c242c9abe4e617743a49cd26d245280f81d4364a96",
+   "note": "Grounds: 'typically seeks invertebrate […]'. The line keeps 'typically' and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not climb back down head first, the way a nuthatch does. It flies to the foot of another tree close by.",
+   "key_sha256": "8528240aefbc584e0fbf219ed61b0ad07c18396ad863e3239fd2fc9bb25a127d",
+   "note": "Grounds: 'Unlike a nuthatch […]'. The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes up in short hops, like a mouse, with its feet spread wide.",
+   "key_sha256": "cbf158efdcb7e512b6735e2e08c11b10e6ab4de97f0162a749287d6680bb070c",
+   "note": "Grounds: 'hops mouse-like […]'. Leaving out the tail is no fault.",
+   "rests_on": [
+    "wp:Habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small, quiet-voiced and hidden by its plumage, it is easy to overlook.",
+   "key_sha256": "bb85a4f8f3a1dae4ebdb0cefaad8d0f157107589b057a257382d52432723f72e",
+   "note": "Grounds: 'a small woodland […] ... is easily overlooked'. 'Hidden by its plumage' is a plain rendering of 'cryptic plumage'.",
+   "rests_on": [
+    "wp:Habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5 cm",
+   "key_sha256": "96d6d5914e1d554df95b3baa7916753b91ce9bf2ff6d73c082a999235aaefc8f",
+   "note": "Grounds: 'is 12.5 centimetres […]'. The number, unit and name match, and the source has no hedge.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 7.5–11 g",
+   "key_sha256": "f7392b7d5281c0d05e9a299d5a085db0c4076e5cf427f7864d8b447637e00530",
+   "note": "Grounds: 'weighs 7.5–11 g'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is a dull grey-brown with an intricate pattern in white, buff and black. Below it is dingy, but for a white throat.",
+   "key_sha256": "139f112f789dc5eb158e6da0f3b18bfb931555774458e5309db3efa4717b000e",
+   "note": "Grounds: 'dull grey-brown […]'. Leaving out the supercilium is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "twin1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where both live, it is easily mixed up with the common treecreeper. The other is whiter underneath, and its bill is slightly shorter.",
+   "key_sha256": "135f276b4abec2a75168a29402588e89c222330dddf6648ddcf36e16aec77a07",
+   "note": "Grounds: 'easily confused where […]' and 'that bird is […]'. 'The other' correctly means the common treecreeper.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "hand5",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that cannot be safely named in the hand: 5%",
+   "key_sha256": "681fd27c412c9a1f5dbe701cc90618a5def17bc71d0d63db99ed02fb07c5d281",
+   "note": "Grounds: 'Even in the hand ... 5% of birds […]'. The figure and what it measures match.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes well-grown trees best, oak above all, and avoids woods of conifers alone.",
+   "key_sha256": "8639fad27eb170a3865777e7ae2a769ae68a170027033b89f1d9b418ba902494",
+   "note": "Grounds: 'prefers well-grown […]'. 'Oak above all' renders 'especially oak', and 'conifers alone' renders 'pure stands'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives beside the common treecreeper, it tends to choose deciduous trees and lower ground.",
+   "key_sha256": "866df15e0b1829a40e1a87bde156f7665806d394b204002b8aec819958d5af2d",
+   "note": "The ground says it 'tends to prefer […]'. The line keeps 'tends' and fairly renders 'lower altitudes' as 'lower ground'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "h-de",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Germany: up to 900 m",
+   "key_sha256": "3bdbb7785e86891060f33bfbfe64c998e259856a3f2461870fb97d54e833a245",
+   "note": "The ground says it 'breeds locally at […] ... in Germany'. The figure, the unit and the 'up to' are all kept, and 'Highest' fits that limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "h-fr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in France: 1,800 m",
+   "key_sha256": "b94d387f841543864dc4f7f051c7fc0a6e59d844da800c1fc8501fd8a9678c12",
+   "note": "The ground's 'up to ... 1,800 metres (5,900 […]' matches the figure and unit. 'Highest' carries the 'up to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "h-ch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest in Switzerland: 1,400 m",
+   "key_sha256": "6803bbc3db98cf8ea9809af7df3372678a09203c0819dba4b938ae72400baa8d",
+   "note": "The ground's 'up to ... 1,400 metres (4,600 […]' matches the figure and unit. 'Highest' carries the 'up to'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a mountain bird in North Africa and in Turkey.",
+   "key_sha256": "d746970dd758ea2a953716c62c47ddcc9c79fe79a683347cddd112139c509511",
+   "note": "The ground says 'In Turkey and […]', which the line says plainly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is insects, picked off the trunk as it climbs.",
+   "key_sha256": "12ae9dc3470d10a889dbee8c5352f25cb167097cbd693c36add92b9de08c2f2d",
+   "note": "The ground says it 'feeds mainly on […]'. The line keeps 'mainly' as 'main food'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, thin bill pulls spiders and insects out of cracks in bark.",
+   "key_sha256": "0dc71cbfeec544d58b2d66f0ba899148dc673be2a975e02d409da8dd28c583c9",
+   "note": "The ground says 'uses its long […]', which the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–7 eggs",
+   "key_sha256": "65e70310279389fdb36fc00cf0bcc9a77381d9cc769a6aa40d84d040d5f2f0a6",
+   "note": "The ground gives 'typical clutch 5 […]'. The line renders 'typical' as 'usually' and keeps the same span.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs: 13–15 days",
+   "key_sha256": "d61c196142e12c529a18595c9e8e5fb3b2ceee01574e2d1421de00dc0066fa8c",
+   "note": "The ground says 'incubated by the […]', so the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 15–18 days",
+   "key_sha256": "644390ec6e3ccc2aae30cc2a28e5708688eb8e93469d6b97da6bf94001a6ffe4",
+   "note": "The ground says that after the chicks hatch they are fed and brooded 'for a further […]'. That matches 'From hatching to fledging: 15–18 days'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a crack of a tree or behind a flake of bark. Old woodpecker nests, cracks in walls or buildings, and nest boxes are used too.",
+   "key_sha256": "a90f90b67cc4242f884d1ddf4dddc64462d6f4066345ad572330572b579fae78",
+   "note": "The line matches \"nests in tree […]\" and \"Old woodpecker nests […]\". Leaving out the flaps is only an omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Twigs, grass, bark or pine needles make the nest’s base, which is often bulky; finer stuff lines it.",
+   "key_sha256": "0945a739d4460e32ab98fad25b83c112c75f0a79adb9a3bf67a40d5d51400abf",
+   "note": "The line keeps the hedge of \"an often bulky […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, blotched with purple-red, and are laid from April to the middle of June.",
+   "key_sha256": "7a72d5c50aa0998255816b3900ff5fcee9d4f1680e2794f43b262eefbad20e42",
+   "note": "The line matches \"laid between April […]\" and \"white with purple […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is no wary bird: for the most part it takes no notice of people.",
+   "key_sha256": "3f4ee5d77d077be1c4317de62ae4a0a7e4f0a365f7ec30557a72500e062a7cb7",
+   "note": "\"it is not […]\" is rendered with its hedge kept as \"for the most part\".",
+   "rests_on": [
+    "wp:Habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its flight is erratic and wavy, with butterfly-like fluttering, side-slips and tumbles.",
+   "key_sha256": "6ff0b6262e5dcd800dd19b20993befbb1b50e80987e57afe3f7d63c916b8324f",
+   "note": "This is a plain rewording of \"erratic and undulating […]\".",
+   "rests_on": [
+    "wp:Habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song changes from place to place: Danish birds sing a shorter one, and in North Africa it is lower in pitch.",
+   "key_sha256": "a74463111bb7058a4cf7217b8bce64c6d2172b15da3e01b2c06349000bcad315",
+   "note": "\"some geographical variation […]\" carries the line. The line claims no great degree of variation, and leaving out Cyprus is only an omission.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for “North Africa”; another sentence says north-west Africa. Guernsey and Jersey are filled for “Channel Islands”; the sentence speaks of the smaller islands.",
+   "key_sha256": "5eaff8d767dfdc3b08892612fff5a8697d603d2ebbb6793f5965196d1b2c714b",
+   "note": "The legend shows Lives \"North Africa\" filled as Northern Africa, and another sentence says \"north west Africa\". It shows Lives \"Channel Islands\" filled as Guernsey and Jersey, while the sentence speaks of \"the smaller Channel Islands\". The note describes this correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Europe’s temperate woods, between Portugal at one end and Greece and Turkey at the other, and in the north-west of Africa.",
+   "key_sha256": "032ee72034c37552f68d18c04e63138f6a248c30900f34f86c0958fa59c2a2d6",
+   "note": "This is a plain rewording of \"breeds in temperate […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in much of Europe’s warmer regions, further south on the whole than the common treecreeper.",
+   "key_sha256": "3b1896c5279f4bcf9ab5db98b4d967a8c3e771caf0bfe7cb62c91a8c572150a7",
+   "note": "The line rests on \"found in woodlands […] common treecreeper\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays in its woods all year and hardly migrates. After breeding, though, some may stray beyond the usual range.",
+   "key_sha256": "6b8e486faedc21a7f975fad39746de54d827fc25af4b0b28675cb17ff94504f3",
+   "note": "The line rests on \"a resident in […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Strays have reached Sweden, and the bird now breeds there.",
+   "key_sha256": "f1c2de2dd02b59bb1ae0a8f79607f8731c6eec9fe1c624a11c044def2725b705",
+   "note": "The grounds say \"It has occurred […])\", which carries both halves of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is moving north in the west: Denmark had its first breeding in 1946.",
+   "key_sha256": "3d9d67d3546a9b41cf4f1843a2e4b576750444d0ff679e4c39611afe1b2ea9f1",
+   "note": "The grounds say \"In the west […]\", and the line matches the place and the year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are a great many: between 4.1 and 14 million birds, by an estimate.",
+   "key_sha256": "ae18d19945b62c0d248b3a36ca461ac0a47aceec4c1d9597fcce34968692b182",
+   "note": "The grounds give \"a large population […]\". The line keeps the span and the hedge \"by an estimate\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In much of its range this is a common bird. On the Channel Islands’ smaller islands and in the Caucasus, though, it is rare.",
+   "key_sha256": "3f7f42a796f851c7c56dc62e34b769abe44bda86e4de471212c24cf1f52e16f4",
+   "note": "The grounds say \"common through much […]\". The line keeps the hedge \"much of\" and both places.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One study suggests that where forest is cut up into small pieces, fewer of these treecreepers are found.",
+   "key_sha256": "376c92af43b51c30a16eb838a4875ee125968e3723b4f8db7c1697992283e173",
+   "note": "The grounds say \"A Spanish study […]\". The line keeps \"suggests\" and only leaves out \"Spanish\", which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it keeps to itself. But when it is cold, up to twenty birds or more will sleep together in one sheltered crack, or in a star shape under the eaves of a building.",
+   "key_sha256": "58a427afcd01ba98e84f0ea499bdde51668a47cc32a165c82d4e7246fec2cf3e",
+   "note": "The grounds say \"solitary in winter […]\". The line keeps \"up to\" and \"or more\".",
+   "rests_on": [
+    "wp:Habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "This bird and the common treecreeper each have their own song, yet both are known to have sung each other’s.",
+   "key_sha256": "6865f1550e39745e600eae0bc03e0873954f75e909f6f9bd4ea8a24188284734",
+   "note": "The grounds say only that \"Common has a […]\" and that vocal birds are […]\". \"Each have their own song\" drops the hedge \"usually\" and claims a distinct song for the short-toed that the grounds do not state outright. The last part matches \"have been known […]\".",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A second brood often follows the first. The male gets a new nest under way while the first chicks are still being fed by the female.",
+   "key_sha256": "1f6134c377a3b632c917843c2c6c43d62de8a599ea992413599a8f678b407a28",
+   "note": "The grounds say \"often raises a […]\" and \"The male starts […]\". The line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its English name and its scientific name say the same thing: its toes are shorter than the common treecreeper’s.",
+   "key_sha256": "d7b10e8a41f8a7c9c1920681e320d84489c34e0a4b40d26beca83dfdbe86ed13",
+   "note": "The grounds say brachydactyla \"refers, like the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word joins two Greek ones: dactulos, “finger”, and brakhus, “short”.",
+   "key_sha256": "82329cd039144c754cbdf4cd61069b2f5ea8f5c09962b29a32253f61d78769e4",
+   "note": "The grounds say \"brachydactyla comes from […]\\\"\". The line only changes the order of the two words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Christian Ludwig Brehm was the first to describe it, in 1820.",
+   "key_sha256": "610da141e5eead9fb21a7128da0680472f9b47a2bd7c9b192aeaa6392b257188",
+   "note": "The grounds say \"first described by […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Short-toed treecreeper”, the revision of 8 June 2026: no sentence gives one. Wikidata, item Q125895, revision 2569066186: no wingspan.",
+   "key_sha256": "cbba75ac013484bbfee7eec1ac271a09685ba7b373bdfd7b9977598431cdf0da",
+   "note": "No sentence, table, caption or box row of the article gives a wingspan. The Wikidata statements hold no P2050, though the tool reads it. The article revision was last edited on 8 June 2026, as the line says."
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The short-toed’s bill is usually longer and its toes shorter, but that does not settle every bird.",
+   "key_sha256": "516d01b5f245a16d8bfba223d516eab09d9e191a639d1b1f17db65026446afab",
+   "note": "The grounds say \"the short-toed […]\". The line keeps \"usually\" and does not overstate.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far up it breeds, here and there. Usually it is a bird of the lowlands.",
+   "key_sha256": "1dab41e4e3d97a55b2f0ea09639d54b390a91ecc101341b8700808f6c218ad55",
+   "note": "The grounds say \"usually found in […]…\". \"Here and there\" renders \"locally\", and \"usually\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Seeds it may add in the colder months.",
+   "key_sha256": "4d178b2e1ad126fad7e88966bc99197e40987ff5acef65d34d8e79d762265190",
+   "note": "The beetle picture is judged a stand-in for \"insects\", which the line admits. \"It may add […]\" is rendered with \"may\" kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs and broods the chicks. Both parents feed them.",
+   "key_sha256": "f64dee53e77515084d493345118591114be8245163d7b5465f9beb518fcd28d8",
+   "note": "The grounds say \"incubated by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled land by land, only for sentences of Wikipedia’s, and not Europe whole. Portugal, an end of the range, stays plain: it would stand apart from the other fills. The Caucasus is no area of the map.",
+   "key_sha256": "8cb728aca2f020264f4936f3399f43b7823f01b42bc5e0b33ffc3d40e03c0814",
+   "note": "The map words agree with the fills: Germany, France, Switzerland, Denmark, Sweden, Greece, Turkey and N Africa, with Portugal unfilled. But the grounds do not give the map's set of areas, so \"The Caucasus is no area of the map\" cannot be checked. The reason given for leaving Portugal plain is the page's own and is not carried by the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Germany”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "197b79eefdd4b826bf8f471281492909d3595caec99868478c89b2bcecf81a3f",
+   "note": "The sentence states the bird \"breeds locally at […]… in Germany\". \"Locally\" qualifies the altitude, not whether it breeds in Germany.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “France”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "530dcd4a07ba7343024f8c9cfa032f54c858abb8aa9df4bb39aa51421977273d",
+   "note": "The sentence states the bird breeds \"at up to… 1,800 metres… in France\". This carries a Breeds fill for France.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Switzerland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "18daf63f11cff5b5a4ae780b5d46f9d4c5c29c09f04f6fb1098c0236c3f24d7f",
+   "note": "The sentence states the bird breeds \"at up to… 1,400 metres… in Switzerland\". This carries a Breeds fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Denmark”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f6d7945faff6e7bcce86473c91278a70012e722abd60c1f2703fbf70fa0c5a0b",
+   "note": "The words \"spreading north through […]\" say that it breeds in Denmark, with no hedge.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ecb5c39e43dfd9f14fbe6e2eed36ca41087ec3c8a7a2f093b2c6d4b5e76c9fde",
+   "note": "The words \"Sweden (where it […])\" say that it breeds there now, beyond its first coming as a vagrant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” is filled and listed under “Lives”, for these words of Wikipedia’s: “Turkey”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c6676ccaad4aa14447c6645e1e45afcccbcf64a772691c948fbe7c8aa73124e5",
+   "note": "The words \"In Turkey ... it is a […]\" say that it lives in Turkey, if only in its mountains, which is no fault under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Greece”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "30f47ff05d107302d3c33cb70979dcb67e8bdf2d0b09e1165dc154515f6c09dd",
+   "note": "The words \"breeds in temperate […]\" name Greece as an end of the breeding range, which carries the Breeds fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” is filled and listed under “Lives”, for these words of Wikipedia’s: “North Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3e0ee52de73759b13fe3e26bacf78e3679862ca710581bf88fa8e282ad0e79ab",
+   "note": "The words \"In ... North Africa it […]\" name the same land as the area \"Northern Africa\" as a place where it lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Guernsey” and “Jersey” are filled and listed under “Lives”, for these words of Wikipedia’s: “Channel Islands”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "404fd3404093b76f08c00418a8bf1c7bf763858f8c060eaa549893ccdc1eb793",
+   "note": "The sentence says only that it \"is rare ... on the smaller […]\". It names neither Jersey nor Guernsey, and the larger islands are not the smaller ones it speaks of, so it does not say the bird lives there.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1f7367857d315855130f3e6895b4b30ce5ccb562540fd8fe608f01d577092cce",
+   "note": "The sentence speaks only of \"the thresholds for […]\" and states no status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5a0f0a311b7723d2e21c1b4edef80ca80bbbb0809c5134530877d2718a3d8f18",
+   "note": "\"evaluated as Least Concern\" is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up the trunk in a spiral",
+   "key_sha256": "c16e548bd5cead506e28cce6267920e27388fff556c233607018b7687299613b",
+   "note": "The grounds say the bird is \"spiralling its way up\" the trunk from the base, which carries the title.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Habits/p1/s1",
+    "wp:Habits/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c77fdf9a02ca76620f0abf046394fb2a9721e349c535c018a5c78e9fc2ac1b68",
+   "note": "What stands under the title is its length, its weight, its plumage and the marks that set it apart from the common treecreeper, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The card prints \"nest: cavity\" and the page shows \"cavity\" under \"On the game card, the nest is:\", so the label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call and a song, in Wikipedia’s words",
+   "key_sha256": "ca239084e01f38e1863a04075eeac8804e7024be37fa19c262fb7a1dceaa03e0",
+   "note": "The block is Wikipedia's own sentence: \"The call of […]...\". \"Its call and a song\" fits it, and \"a song\" rightly does not claim the song of every subspecies.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "30220a5efa07065b6f7c4e6147c3a2981e9f8ea2cb4daa42751543783aebbfb6",
+   "note": "Under the title stand behaviour (\"not wary... largely indifferent to […]\", the \"erratic and undulating flight\") and voice (the call, the song and its \"geographical variation\"). \"Behaviour and voice\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Habits/p1/s2",
+    "wp:Habits/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Northern Africa is filled whole for “North Africa”; another sentence says north-west Africa.",
+   "key_sha256": "3ede1ca3d9286c68b33343201226c24e5be7543a2bacb6e3490b31a59d51feae",
+   "note": "The legend gives Lives: “North Africa” → Northern Africa, with no “(main part)”, so it is filled whole. Another sentence does say “in north west Africa”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In much of its range this is a common bird.",
+   "key_sha256": "3071566925cfb9c79bd9bd5d22e2ce131a8aa28859c9ddeb58c8cdd5d1912b29",
+   "note": "The ground says “It is common […]”; the line keeps “much of”.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "By voice, this bird and the common treecreeper can usually be told apart. Yet both are known to have sung each other’s song.",
+   "key_sha256": "79cb080202e5358fac4a63d7a02ccc26df23d40f9074d3c6cf7608501e5c0da5",
+   "note": "“Vocal birds are […]” keeps its hedge as “usually”, and “both species have […]” is carried.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled land by land, only for sentences of Wikipedia’s, and not Europe whole. Portugal stays plain: it is named only as one end of the range, and it would stand apart, since Spain between it and France is not filled.",
+   "key_sha256": "063c53c85e825bd5326d2462287372ac77108e3cb4dc818b1f72c03059cb8e83",
+   "note": "Portugal is named only as one end in “from Portugal to […] Spain is indeed not on the map. But Greece is named the same way in that same sentence and is filled as Breeds, so the reason given for leaving Portugal plain does not hold as stated.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Filled land by land, only for sentences of Wikipedia’s, and not Europe whole. Portugal and Greece are named only as ends of the range. Greece is filled, since it touches Turkey, which is filled. Portugal stays plain, since it would stand apart: Spain, between it and France, is not filled.",
+   "key_sha256": "0b74fd2d7e933c6a858ae414eb7cceda94c94f522fbe7997e8a37e5b8b03b361",
+   "note": "The map gives 'Breeds: … Greece' and leaves out Portugal and Spain, and the sentence 'from Portugal to […]' does name both only as ends of the range. But the reasons the note gives, that Greece touches Turkey and that Spain lies between Portugal and France, are not stated in any ground, so whether the page's rule works that way cannot be checked here.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Filled land by land, only for sentences of Wikipedia’s, and not Europe whole. The sentence behind the first line below names Portugal, Greece and Turkey only as ends of the range. Greece is filled, as Turkey is for a sentence of its own; Portugal is left plain, as Spain is.",
+   "key_sha256": "9d640bae818f9d16a0c605c83c93696377efe04bfb8f693638fd945047808534",
+   "note": "The note matches the map: Greece is filled under Breeds, Turkey under Lives from \"In Turkey and […]\", and Portugal and Spain are unfilled. But \"breeds in temperate […]\" treats Portugal and Greece alike, so filling Greece while leaving Portugal plain can be read as the sources saying more of Greece than of Portugal, which they do not.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "It breeds in Europe’s temperate woods, as far as Greece and Turkey, and in the north-west of Africa.",
+   "key_sha256": "150898dc04218fbb8fc0e2cf0f655992f6fc47fce165c1f5751c08edaa0ae5d6",
+   "note": "The source says it 'breeds in temperate […]'. The line keeps the breeding, the temperate woods, the eastern limit and north-west Africa; leaving out Portugal is an allowed omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Certhia brachydactyla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled land by land, only for sentences of Wikipedia’s, and not Europe whole. Northern Africa is filled whole, though the first line below says the north-west of Africa.",
+   "key_sha256": "ce367fa06d55e123251564cbf01e2aa85aff65016abb8b9b06ca410122654f96",
+   "note": "Every filled land (Germany, France, Switzerland, Denmark, Sweden, Turkey, Greece, Northern Africa) rests on a Wikipedia sentence, and Europe is not filled whole. The note openly says Northern Africa is filled whole while the line says 'north west Africa', which matches 'In Turkey and […]' and the map's 'Lives: ... Northern Africa'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

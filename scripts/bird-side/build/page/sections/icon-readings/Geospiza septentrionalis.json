@@ -1,0 +1,14 @@
+{
+ "bird": "Geospiza septentrionalis",
+ "readings": [
+  {
+   "icon": "lorc/egg-clutch",
+   "word": "eggs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a heap of six egg-shaped things piled together, seen from the side, two of them with small crack marks; no nest, no bird (could also be: a pile of pebbles, nuts or large seeds; eggs is likelier because of the egg outline and the crack marks)",
+   "verdict": "fits",
+   "note": "The picture shows a heap of egg-shaped things with small crack marks that read as eggs at a glance, which is the thing the word names.",
+   "round": "13b-1"
+  }
+ ]
+}

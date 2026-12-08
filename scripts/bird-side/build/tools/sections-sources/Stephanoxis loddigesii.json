@@ -1,0 +1,26 @@
+{
+ "bird": "Stephanoxis loddigesii",
+ "files": {
+  "sections/wikipedia/Purple-crowned_plovercrest.html": {
+   "url": "https://en.wikipedia.org/wiki/Purple-crowned_plovercrest",
+   "fetched": "2026-12-07T13:57:21Z",
+   "bytes": 130477,
+   "sha256": "c7a95f33fb1fd36b8b02b4c184407b9acae12ac637732131890dea2ccf94c44a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q17630679.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q17630679.json",
+   "fetched": "2026-12-05T05:39:40Z",
+   "bytes": 84376,
+   "sha256": "d74cfbafde8c251e698aca4e210388567d9c9c078208846ea2bcab3d60dbd757",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q17630679.html": {
+   "url": "https://www.wikidata.org/wiki/Q17630679",
+   "fetched": "2026-12-07T13:57:26Z",
+   "bytes": 324649,
+   "sha256": "7cb8a09bd5334b0416309061bcf5f3247fe2155d7c6f48f2da877464dc878add",
+   "licence": "CC0 1.0"
+  }
+ }
+}

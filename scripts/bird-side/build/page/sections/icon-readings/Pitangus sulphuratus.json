@@ -1,0 +1,14 @@
+{
+ "bird": "Pitangus sulphuratus",
+ "readings": [
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two round bulging eyes on top, a wide body, bent hind legs at the sides and webbed feet with toes below (could also be: a toad (the two cannot be told apart in such a shape); frog is likelier)",
+   "verdict": "fits",
+   "note": "The picture plainly shows a sitting frog seen from the front, with bulging eyes and webbed feet, which is the thing the word names.",
+   "round": "608"
+  }
+ ]
+}

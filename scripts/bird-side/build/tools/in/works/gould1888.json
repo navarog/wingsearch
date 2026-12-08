@@ -1,0 +1,18 @@
+{
+ "cite": "Gould & Sharpe",
+ "author": "John Gould and R. Bowdler Sharpe",
+ "title": "The Birds of New Guinea and the adjacent Papuan Islands",
+ "year": "1875–88",
+ "imprint": "London: Henry Sotheran & Co., 1875–1888",
+ "year_from": "the title page as the scan’s text layer has it (vol. 1, leaf 6: “COMPLETED AFTER THE AUTHOR’S DEATH BY R. BOWDLER SHARPE … LONDON: HENRY SOTHERAN & CO., 36 PICCADILLY. 1875-1888.”)",
+ "scan_by": "Smithsonian Libraries (sponsor: Biodiversity Heritage Library)",
+ "author_id": "gould",
+ "author_ids": [
+  "gould",
+  "sharpe"
+ ],
+ "published": 1888,
+ "place": "London",
+ "record_says": "possible-copyright-status: Public domain. The BHL considers that this work is no longer under copyright protection.",
+ "others": "the record also names W. M. Hart (1830-1908) for plates that are not used here"
+}

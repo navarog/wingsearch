@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus splendens",
+ "files": {
+  "sections/wikipedia/House_crow.html": {
+   "url": "https://en.wikipedia.org/wiki/House_crow",
+   "fetched": "2026-12-07T12:45:20Z",
+   "bytes": 271445,
+   "sha256": "dc301a2cde6a40a5d4d4d282bc80c97d77d173a2beecf671618d3b479c221933",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q507383.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q507383.json",
+   "fetched": "2026-12-05T05:25:30Z",
+   "bytes": 179739,
+   "sha256": "7329950bd24db40449c48dfc8460a67ed1279257d7818340faafdc4f1fe1bdda",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q507383.html": {
+   "url": "https://www.wikidata.org/wiki/Q507383",
+   "fetched": "2026-12-07T12:45:57Z",
+   "bytes": 630109,
+   "sha256": "2e04ea85bbb8bb2001e770043a7fb7e34bfce9adbe849198abde76eb03c7f88b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

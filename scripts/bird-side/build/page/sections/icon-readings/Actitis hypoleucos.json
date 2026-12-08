@@ -1,0 +1,14 @@
+{
+ "bird": "Actitis hypoleucos",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled; round eye, long feelers swept back, pointed head spike, banded segments of the body, small legs underneath, tail fan (could also be: a prawn or small crayfish/lobster without big claws (shrimp is likelier))",
+   "verdict": "fits",
+   "note": "The picture is plainly a shrimp or prawn, a plain example of the group the word names.",
+   "round": "620"
+  }
+ ]
+}

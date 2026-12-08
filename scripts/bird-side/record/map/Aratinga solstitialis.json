@@ -1,0 +1,34 @@
+{
+ "bird": "Aratinga solstitialis",
+ "fills": [
+  {
+   "area": "BR-RR",
+   "kind": "lives",
+   "words": "Roraima",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "southern Guyana",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "extreme southern Suriname",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "southern French Guiana",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

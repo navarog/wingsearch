@@ -1,0 +1,26 @@
+{
+ "bird": "Sturnia pagodarum",
+ "files": {
+  "sections/wikipedia/Brahminy_starling.html": {
+   "url": "https://en.wikipedia.org/wiki/Brahminy_starling",
+   "fetched": "2026-12-07T12:58:19Z",
+   "bytes": 157863,
+   "sha256": "dd08c54f7115076eaf286029d52557826a2483bacd0ea5c35e64a8418002c647",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1076571.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1076571.json",
+   "fetched": "2026-12-05T05:43:01Z",
+   "bytes": 128492,
+   "sha256": "4abe1692e8e58b6cec1ff4006c00ea4931c090d67bc53b86d478833390ea0d94",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1076571.html": {
+   "url": "https://www.wikidata.org/wiki/Q1076571",
+   "fetched": "2026-12-07T12:58:34Z",
+   "bytes": 453711,
+   "sha256": "7e1c5b16a9b7ab43ffee05c09daa9d45659a86a7e2b1f707c84bf6fbd73d99e7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

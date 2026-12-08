@@ -1,0 +1,655 @@
+{
+ "bird": "Epthianura tricolor",
+ "slug": "crimson-chat",
+ "name": "Crimson Chat",
+ "sources": {
+  "wikipedia": "Crimson_chat",
+  "wikidata": "Q1059525"
+ },
+ "why": [
+  "The bird is named for its colour, and both sources begin there: the article gives the male a red crown and red underparts, and the writer of the 1865 book first noticed one by the beauty of its colouring. So the lead is the red male, in the article’s words and the book’s, with the bird’s length beside it; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (34 sentences) and the book’s account holds six passages, so nearly every sentence of both is used and little is left over: one ruler (the weights), the clutch and the days on the eggs as figures, and the 1865 book where its writer saw the bird himself. The map is filled from the one state the book names and from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s red crown and breast",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small bird is found in Australia. A grown male wears brown feathers, with a red crown and red underparts, a white throat and a black mask round his eyes.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–13",
+        "unit": "cm",
+        "as": "usually 10–13 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "len-book",
+         "quote": "size2",
+         "from": "Total length 3¼ inches",
+         "to": "Total length 3¼ inches"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The writer of an 1865 book met a fine male soon after sunrise on 11 December 1839. He tells what made him notice it:",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "food1",
+      "from": "the beauty of its colouring",
+      "to": "capturing small insects"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A male is usually more brightly coloured than a female, in particular during the breeding season, so as to attract a mate. Females and young birds have much the same colours, with paler markings.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "An 1865 book calls the male’s crown, breast and abdomen bright scarlet. The female, it says, has only a slight wash of scarlet, except on the upper tail-coverts, where it is as brilliant as the male’s.",
+      "on": [
+       "size1",
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its usual weight",
+        "stat": {
+         "id": "w",
+         "fig": "10–11",
+         "unit": "g",
+         "as": "10–11 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "At birth, on Wikidata",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "The first row is Wikipedia’s range. The second is Wikidata’s figure, which it marks as a birth weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its legs are long and thin. Its bill is pointed and curves downward.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1865 book gives the male a dark brown back and tail, with a large white spot at the tip of each tail feather, and eyes with straw-white irises.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Wikipedia’s article calls the male’s eye yellow.",
+      "on": [
+       "wp:Similar_species/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "robin",
+      "say": "It is often confused with a similar bird: the male of the Red-capped Robin. The robin’s body is black, with crimson on the chest and cap; it has white marks on the wings and a dark eye.",
+      "on": [
+       "wp:Similar_species/p1/s1",
+       "wp:Similar_species/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "robin-b",
+      "say": "Of the two bills, the chat’s is the longer and the thinner.",
+      "on": [
+       "wp:Similar_species/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in deserts and semi-arid country, in woodland and grassland, and in shrubland by the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Samphire, acacia, bluebush and saltbush: it lives in shrubland of all these kinds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Saltbush, mulga and Spinifex are plants often linked with it. One of them can usually be found near where the bird is seen.",
+      "on": [
+       "wp:Similar_species/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "As a rule it tends to live at the edges of wet regions, where the land is drier.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "When too little rain falls, it moves to wetter places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats spiders and insects, in shrubs or on the ground.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It can also get nectar, or seeds, out of flowers near the ground.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s3",
+        "from": "2 to 4"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12–13 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pink and white, with spots of brown-red. An egg measures 17 mm by 13 mm.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female both help to build the nest: a cup set in a low shrub or in grass, close to the ground.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It is usually built of twigs, grass, feathers, hair and rootlets.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Both parents help to sit on the eggs. After hatching, the young are fed by their parents for two weeks; by then they are able to fly and to find their own food.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "August to October is the breeding time in the south. Further north, where it is drier, the birds breed after rain, at nearly any time.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It lives in small flocks, and the birds keep in pairs all year: in the breeding season and out of it.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "A flock builds its nests in clusters. Male and female both defend them.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To keep up with the rain, flocks may roam widely round their range. Such roaming is a help in finding the best nectar and flowers.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "But they make no regular journeys with the seasons.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is usually seen on the ground or close to it, and it walks more often than it hops.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "High whistles, such as “see” and “seet”, and soft twangs with a metallic ring, “dik-it-dik-it”: these make up most of its calls.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "a small collection procured in South Australia",
+       "to": "two other specimens occurred"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "food1",
+       "from": "the forest lands near Peel’s River",
+       "to": "Liverpool Plains"
+      },
+      "why": "forest lands by a river, to the east of some plains; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "about latitude 27° and 28°",
+       "to": "about latitude 27° and 28°"
+      },
+      "why": "a latitude, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s words, South Australia is filled whole: a small collection made there held two of these birds. The forest lands near Peel’s River, the Liverpool Plains and the latitude that the book also names are not drawn.",
+    "on": [
+     "range2",
+     "food1",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AUS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South Australia is filled from a book of 1865. Australia is filled whole for a sentence of Wikipedia’s, though that sentence gives only its middle part: from the coast in the west as far as the Great Dividing Range in the east, and from the tropics in the north to the coast in the south. The river, the plains and the latitude that the lines below it name from the book are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the middle part of Australia. Westward it reaches the coast and eastward the Great Dividing Range; northward it reaches the tropics and southward the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The writer of an 1865 book met a male in the forest lands near Peel’s River, east of the Liverpool Plains. Two more birds, he says, were in a small collection made in South Australia.",
+      "on": [
+       "food1",
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A note in the same book tells of this species and another, E. aurifrons, seen in considerable numbers about latitude 27° and 28°.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The federal bodies concerned, and those of New South Wales, hold the bird’s conservation to be secure.",
+      "on": [
+       "wp:Similar_species/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The one threat of any weight is that predators kill it.",
+      "on": [
+       "wp:Similar_species/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Cats, foxes and snakes prey on it, and so do larger birds such as ravens.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The writer of an 1865 book called it “this rare bird”.",
+      "on": [
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Either of the parents will pretend to be hurt when a predator comes close to the nest, to lead it away.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The tip of its tongue is like a brush. The bird can use it to draw nectar out of flowers.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Diet/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Other names for it are the tricoloured chat, the crimson-breasted nun and the saltbush canary.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "When agitated it chatters: a quick “check-check”. Wikipedia’s article says its name comes from that sound.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book heads its account “Tri-coloured Ephthianura”. It writes the scientific name Ephthianura tricolor, where Wikipedia’s article writes Epthianura.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a weight of 10.7 g, marked as an adult weight.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside the article’s span of 10–11 g, which stands on the ruler"
+  },
+  {
+   "say": "Wikidata has the bird active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of most small birds and nothing a child would repeat"
+  },
+  {
+   "say": "An 1865 book gives one bird’s bill, wing, tail and tarsi in inches and parts of an inch.",
+   "on": [
+    "size2"
+   ],
+   "why": "old measures a child cannot read, and the passage gives no metric figure; the book’s total length stands under the article’s"
+  },
+  {
+   "say": "An 1865 book gives the male a white chin, throat and under tail-coverts, wings of brown with paler edges, and a blackish brown bill and feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "the look is told from the article’s sentences; the book adds the tail spots and the eye, and more would crowd the part"
+  },
+  {
+   "say": "The writer of the 1865 book had short notes on the bird from two other men.",
+   "on": [
+    "range2"
+   ],
+   "why": "about the book’s making, not about the bird"
+  },
+  {
+   "say": "The article counts three main differences between this bird and the Red-capped Robin.",
+   "on": [
+    "wp:Similar_species/p1/s2"
+   ],
+   "why": "the differences themselves stand under Size and look; their number adds nothing"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Crimson chat”, the revision of 11 October 2026: none. Gould, 1865, vol. 1, pp. 380–382: the length of one wing, no wingspan. Wikidata, item Q1059525, as it stood on 21 August 2026: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and the bird’s length as a figure.",
+  "The length: the article has the bird usually at 10–13 cm; the 1865 book gives a total length of 3¼ inches, which is less than the article’s span. Both are shown: the article’s as the figure, the book’s own words under it. The book’s passage is held as read twice against the page’s picture; the difference is not explained by any source in hand.",
+  "The weights: the article gives 10–11 g for the bird, in a sentence that begins with “usually” for the length; the name of the ruler’s first row keeps that hedge. Wikidata has 1.4 g, marked as a birth weight, which stands on the ruler as Wikidata’s, named by its mark, and 10.7 g, marked as an adult weight, which lies inside the article’s span and stands under candidates.",
+  "The clutch: the article’s sentence gives it as a span in words between the number and the word for eggs that are more than a figure may hold, so the span stands as Wikipedia’s own words. Wikidata’s clutch is a number with a fraction, by its look a mean, and may not be shown as a count.",
+  "Days on the eggs: the article’s 12–13 days are shown. Wikidata has a period of 12 days whose source is a handbook that this site may link to and may not copy; it is not shown.",
+  "The eye: the 1865 book calls the male’s irides straw-white, the article calls the eye yellow. Both are on the page, each named.",
+  "The map, the book’s part (Gould, 1865): the one area of the map’s set that a passage names is South Australia, where a small collection held two of these birds; the state is filled whole. The forest lands near Peel’s River, the Liverpool Plains and the latitude of 27° and 28° are no areas of the set and are not drawn; a line of Range tells them.",
+  "The map, the article’s part: one sentence has the bird in the middle part of Australia and gives its four edges; the map’s set has no area for that part. By the ruling of 7 Dec 2026 on a part that the set lacks, the land is filled whole by the clause for a part, and the line under the map says which part the sentence names. The area is “Australia” (the whole land, not its main part): no source in hand names Tasmania for the bird, so nothing is filled for the island by itself, and the picture of the map is cut for the mainland. A reader may rule that the main part alone should be filled; the generator would then refuse the place, because the main part holds the state that the book fills.",
+  "The lead’s title first read as of the bird as a whole; a second reader held that both sources give the red crown and breast to the male alone, and the title now names him.",
+  "S3: the generator’s words find no sentence of the article that speaks of a status. One sentence does so in other words: it has federal and New South Wales bodies hold the bird secure. It is shown beside Wikidata’s status as what the article says; it names no year and no Red List category. The sentence writes the state’s name as three letters; the page writes it out.",
+  "The 1865 book calls the bird rare, and in another passage reports it seen in considerable numbers; the article’s sentences say nothing of how many there are. The book’s word stands under Conservation as the book’s, and the numbers in a line of Range.",
+  "The name: the article says that the chattering call is where the bird’s name comes from, without saying which name; the page says no more than that.",
+  "The 1865 book’s second passage of range speaks of “this gentleman”, one of two men named in the passage before it; the page says only that a note in the book tells it.",
+  "The food pictures carry the article’s words “insects” and “seeds”; both pairs were read before (the flying beetle as a stand-in). Spiders and nectar have no picture in the build and are said in lines.",
+  "Length: 56 statements, among them the two places of the map, the two places not drawn and the note of the wingspan; nearly every sentence of the short article is used. Six further facts were weighed and stand under candidates."
+ ]
+}

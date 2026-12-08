@@ -1,0 +1,610 @@
+{
+ "bird": "Vireo bellii",
+ "slug": "bells-vireo",
+ "name": "Bell's Vireo",
+ "sources": {
+  "wikipedia": "Bell%27s_vireo",
+  "wikidata": "Q1303897"
+ },
+ "why": [
+  "More than half of the short article is about one subspecies, the least Bell’s vireo of southern California: lost from most of its range, listed in 1986, and growing in number since. So the lead is that comeback, and the article’s three counts of pairs stand on one ruler.",
+  "The book’s account is a few clipped lines and the article is thin, so thin parts stand together: the 1903 book’s words on the song stand with Habitat, and there is no Food part, since no source in hand names a food. The book’s measures name no unit and stand in its own words. The map is the book’s “Middle region of the U. S.”, with two winter places from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The California comeback",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Bell’s vireo is a migrating songbird. One of its subspecies, the least Bell’s vireo of southern California, was gone from most of its old range by 1986.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p3/s1",
+       "wp:California_subspecies/p1/s1",
+       "wp:California_subspecies/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "What was left lived in eight counties, all south of Santa Barbara, and San Diego County had most of the birds.",
+      "on": [
+       "wp:California_subspecies/p1/s5",
+       "wp:California_subspecies/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "The least Bell’s vireo used to be common, in places abundant, by lowland rivers, from the coast of southern California through the San Joaquin and Sacramento valleys north to Red Bluff.",
+      "on": [
+       "wp:California_subspecies/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "old1b",
+      "say": "Foothill streams had it too, in the Coast Ranges and the Sierra Nevada, and so did Death Valley, Owens Valley and scattered spots of the Mojave Desert.",
+      "on": [
+       "wp:California_subspecies/p1/s1",
+       "wp:California_subspecies/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Pairs in the whole state, 1986",
+        "stat": {
+         "id": "pairs86",
+         "fig": "300",
+         "unit": "pairs",
+         "as": "300 pairs",
+         "on": [
+          "wp:California_subspecies/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "Pairs estimated in 1998",
+        "stat": {
+         "id": "pairs98",
+         "fig": "2,000",
+         "unit": "pairs",
+         "as": "2,000 pairs",
+         "on": [
+          "wp:California_subspecies/p1/s8"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "Pairs that nested on the Santa Clara River, 1998",
+        "stat": {
+         "id": "pairs-sc",
+         "fig": "67",
+         "unit": "pairs",
+         "as": "67 pairs",
+         "on": [
+          "wp:California_subspecies/p1/s9"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Least Bell’s vireos were listed as an endangered species in 1986. In the ten years after, their numbers grew six-fold, and they are spreading back into their old range.",
+      "on": [
+       "wp:California_subspecies/p1/s5",
+       "wp:California_subspecies/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Two rivers have nesting birds again: the Mojave, in San Bernardino County, and the Santa Clara, in Ventura County.",
+      "on": [
+       "wp:California_subspecies/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adult weight",
+        "stat": {
+         "id": "wt-adult",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "Birth weight",
+        "stat": {
+         "id": "wt-birth",
+         "wd": "P2067:1"
+        },
+        "other": true
+       }
+      ],
+      "note": "Both weights are Wikidata’s, under the names Wikidata gives them."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a dull olive-grey on top and whitish underneath. A white ring round the eye and the bars on its wings are both faint.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book has it olive-green, brighter on the rump and ashier on the head; below sulphury-yellowish, whitish only on the chin and the middle of the belly.",
+      "on": [
+       "look"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "like1",
+      "say": "A 1903 book calls it a pretty little species, like a miniature of another species, but easy to tell from that one by its small size, decided wing-bars and more yellowish under-parts.",
+      "on": [
+       "like"
+      ]
+     },
+     "more": {
+      "id": "bands",
+      "say": "The book counts two whitish wing-bands, one easier to see than the other.",
+      "on": [
+       "look"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-b",
+      "say": "A 1903 book measures the bird’s length, its wing and its tail, and names no unit:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "size-bq",
+      "quote": "size1"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and song",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Where it breeds, Bell’s vireo often uses thick shrubbery along rivers, or otherwise close to water.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book calls it an abundant species that lives in copses and shrubbery in open country.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In winter least Bell’s vireos are not limited to willow-grown riversides, as they are when breeding. They use a variety of habitats, among them palm groves, hedgerows beside farmland and housing, and mesquite scrub in arroyos.",
+      "on": [
+       "wp:California_subspecies/p1/s3",
+       "wp:California_subspecies/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "A 1903 book gives it sprightly ways and a loud song, much the same as those of another bird it names.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds a hanging nest, slung between the tips of low branches of a tree.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book puts the nest in bushes.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tree1",
+      "say": "For all four subspecies, willows are a favourite tree to nest in. In western areas, seep-willow and mesquite are often used.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book gives the eggs two measures and names no unit:",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "eggs1q",
+      "word": "nest1",
+      "from": "eggs 0.67 × 0.48",
+      "to": "eggs 0.67 × 0.48"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "Middle region of the U. S.",
+       "to": "Middle region of the U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "W. to the Rocky Mts.",
+       "to": "W. to the Rocky Mts."
+      },
+      "why": "a limit (“W. to”), and the limit is a range of mountains"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "E. to the valley of the Ohio",
+       "to": "E. to the valley of the Ohio"
+      },
+      "why": "a limit (“E. to”), told by the valley of a river"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "voice1",
+       "from": "N. to the valley of the Red River in Minnesota and Dakota",
+       "to": "N. to the valley of the Red River in Minnesota and Dakota"
+      },
+      "why": "a limit (“N. to”), told by the valley of a river; Minnesota and Dakota say where that valley lies and are not named as lands of their own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “Middle region of the U. S.” the map fills the main part of the United States whole: more land than the book means. “About this map” lists the limits the book names, which are not drawn.",
+    "on": [
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": [
+      "MX-BCN",
+      "MX-BCS"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:California_subspecies/p1/s3",
+      "from": "Baja California Peninsula"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The main part of the United States is filled from a book of 1903. Seven lands of Central America and both states of the Baja California peninsula are winter lands from sentences of Wikipedia’s; the second speaks of a subspecies, the least Bell’s vireo. The rest of Mexico is left plain, and “Western North America”, where the first line below has the bird breed, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its winter range is in Central America; its breeding range lies in western North America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The Baja California peninsula is where least Bell’s vireos spend the winter.",
+      "on": [
+       "wp:California_subspecies/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "A 1903 book put it in the middle region of the United States: west to the Rocky Mountains, east to the valley of the Ohio, and north to the valley of the Red River in Minnesota and Dakota.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng5",
+      "say": "In recent years the most northerly sightings reported are of a pair of nesting least Bell’s vireos: in 1997 close to Gilroy (Santa Clara County), and in 2001 in the north of Monterey County.",
+      "on": [
+       "wp:California_subspecies/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The least Bell’s vireo, a subspecies of southern California, is endangered; the United States’ Fish and Wildlife Service listed it in 1986.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:California_subspecies/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The least Bell’s vireo declined mostly because riverside habitat was lost.",
+      "on": [
+       "wp:lead/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cow1",
+      "say": "Brown-headed cowbirds often parasitize its nests, and so fewer nests succeed overall.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "cow1b",
+      "say": "In one California study, upland nests were parasitized less than nests in habitat right by the river.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Roughly half of today’s least Bell’s vireos live inside one military base, on its drainages: Camp Pendleton, a Marine Corps base in San Diego County.",
+      "on": [
+       "wp:California_subspecies/p1/s11"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Thought for Bell’s vireo has played a part in several projects to develop land, to protect the least Bell’s vireo’s habitat.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Audubon named this bird after John Graham Bell. In the 1840s Bell went with him on a journey up the Missouri River.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book notes under the name: “To J. G. Bell, of New York.”",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book heads its account “V. bel'li” and calls the bird Bell’s Greenlet.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The least Bell’s vireo has the scientific name Vireo bellii pusillus. It is one of four subspecies.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata gives a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count of eggs"
+  },
+  {
+   "say": "A 1903 book also tells the bird from its look-alike by a different wing-formula.",
+   "on": [
+    "like"
+   ],
+   "why": "a term the book does not explain; the line keeps the three marks a child can see"
+  },
+  {
+   "say": "A 1903 book says the marks on the head are almost exactly those of the bird it calls gilvus.",
+   "on": [
+    "look"
+   ],
+   "why": "an older name of another bird; the packet does not say which bird of today it is, so the name stays in the book’s passage behind the “i”"
+  },
+  {
+   "say": "The article names the creek in whose upper watershed the second sighting was.",
+   "on": [
+    "wp:California_subspecies/p1/s10"
+   ],
+   "why": "a detail of place a child does not need; the county is named"
+  },
+  {
+   "say": "On the base the birds are above all on the Santa Margarita River, in its lower part.",
+   "on": [
+    "wp:California_subspecies/p1/s11"
+   ],
+   "why": "a detail of place under a fun fact; the fact is the base, and the page ran long"
+  },
+  {
+   "say": "A 1903 book adds whitish edges on the inner quills.",
+   "on": [
+    "look"
+   ],
+   "why": "a mark too fine for a child’s page; the line keeps the two wing-bands"
+  },
+  {
+   "say": "The article gives the scientific names of the willows and of the seep-willow.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "Latin names of plants; the line names the plants in English"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Bell’s vireo”, the revision of 17 October 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 368: the folded wing only (“wing scarcely over 2.00”). Wikidata, item Q1303897, as it stood on 21 August 2026: no wingspan.",
+   "stands": true
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs are in a clutch.",
+   "looked": "Wikipedia, “Bell’s vireo”, the revision of 17 October 2026: no sentence, list, table or caption gives a number of eggs. Coues, 1903, vol. 1, p. 368: the size of the eggs only (“eggs 0.67 × 0.48”). Wikidata, item Q1303897, as it stood on 21 August 2026: a “litter size” of 3.9, which is no whole number and by its look a mean; the item does not say so, and this page does not show it as a count."
+  }
+ ],
+ "doubts": [
+  "Where the bird lives: the 1903 book has it in the “Middle region of the U. S.”, the article has it breed in the west of North America. Both are on the page, each named as its source; the map is the book’s, and its line says so.",
+  "The look: the article has it dull olive-grey above and whitish below, with faint wing bars; the 1903 book olive-green and sulphury-yellowish below, with “decided wing-bars”. Both are on the page, each named as its source.",
+  "The book’s measures (“Hardly or not 5.00 long; wing scarcely over 2.00; tail under 2.00”, “eggs 0.67 × 0.48”) name no unit in the passages of the packet, and the packet gives them inside quotations, not as numbers. They stand in the book’s own words, the lines say that no unit is named, and nothing is reckoned from them.",
+  "Two older names of other birds stand in the book’s passages (“gilvus”, “noveboracensis”). The packet does not say which birds of today they are; the lines say “another species” and “another bird it names”, and the names stay in the passages behind the “i”.",
+  "The weights are Wikidata’s two statements of mass, marked “adult weight” (9.8 gram) and “birth weight” (1.48 gram); the rows keep Wikidata’s names. The article gives a length, a weight and a wingspan only in a list of measurements, which a page does not cite; the upper end of its weights is Wikidata’s adult weight.",
+  "Several sentences of the article’s part on the California subspecies name no bird (“it”, “populations”, “the population size”). The names of the ruler’s rows keep to what each sentence says by itself; the lines beside them name the least Bell’s vireo and cite the neighbouring sentence that names it.",
+  "The sentence on the most northerly sightings can be read two ways: a nesting pair at both places, or a nesting pair at the first and a sighting at the second. The line keeps the sentence’s own build and does not decide.",
+  "The status: Wikidata’s Least Concern (the Red List’s edition 2021.3) is the species’. The article calls the least Bell’s vireo an endangered subspecies and names its listing by a body of the United States in 1986; that stands under the status as the article’s, and says it is a subspecies.",
+  "The map, the book’s fill: “Middle region of the U. S.” is a region of the United States named as a whole. By the table of the map rulings of 7 Dec 2026 (row “Western U. S.”: the United States; words of the same kind follow their row) and by the rule of names (a part fills the land) the main part of the United States is filled whole, as “Lives”. The three limits (Rocky Mts., valley of the Ohio, valley of the Red River in Minnesota and Dakota) are not drawn; Minnesota and the Dakotas lie inside the fill.",
+  "The map, Central America: the article’s winter range is drawn as the seven lands from Belize to Panama, clause “named”, as “Winters”. The map’s set has an area called Central America that holds Mexico too; it was not taken, since the plain meaning of the words leaves Mexico out, and a map that shows less is no fault (ruling B).",
+  "The map, Baja California: both states of the peninsula are filled as “Winters” for the sentence on the least Bell’s vireo, clause “named”. The sentence speaks of a subspecies, not of every Bell’s vireo; the line under the map says so.",
+  "The map, not drawn from the article: “Western North America” names no land of the map’s set, and a fill that rests on a sentence can carry no ruling as its ground, so nothing is filled for it. California, named for the subspecies, lies inside the book’s fill and is not named again.",
+  "No source in the packet names a food, so the page has no Food part; the card’s food is not a source of the page. No source gives a clutch: Wikidata’s “litter size” of 3.9 is no whole number.",
+  "The book’s heading names a figure (“Fig. 229”); the packet sets no figure, and the page has no picture.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Length: 51 statements and 983 words on the face, with a map, its legend of nine lands and two rulers. Two details went to the candidates for length (the river on the base, the edges of the inner quills)."
+ ]
+}

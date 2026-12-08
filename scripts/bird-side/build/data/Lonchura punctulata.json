@@ -1,0 +1,1460 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lonchura punctulata",
+ "common": "Scaly-Breasted Munia",
+ "card": {
+  "id": 429,
+  "common": "Scaly-Breasted Munia",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 22,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These social finches gain time to forage by sharing the work of looking out for predators.",
+  "power": "Gain 1 [seed] from the supply or tuck 1 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 28,
+   "page": "656",
+   "lines": [
+    [
+     28,
+     0
+    ],
+    [
+     28,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "656",
+     "text_layer": "MUNIA PUNCTULATA., (THE SPOTTED MUNIA,)",
+     "text": "MUNIA PUNCTULATA. (THE SPOTTED MUNIA.)",
+     "differences": [
+      {
+       "text_layer": "PUNCTULATA., (THE SPOTTED MUNIA,)",
+       "scan": "PUNCTULATA. (THE SPOTTED MUNIA.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Spotted Munia”, Munia punctulata: the card’s bird under an older genus name; “Lonchura punctulata (L.)” stands among the names the book lists under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 28,
+   "page": "656",
+   "lines": [
+    [
+     28,
+     18
+    ],
+    [
+     28,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "656",
+     "text_layer": "Adult male and female, Length 5:1 inches; wing 2°1 to 2°25; tail 1°75; tarsus 0°6; middle toe and claw 0°75; bill at front 0°45.",
+     "text": "Adult male and female. Length 5·1 inches; wing 2·1 to 2·25; tail 1·75; tarsus 0·6; middle toe and claw 0·75; bill at front 0·45.",
+     "differences": [
+      {
+       "text_layer": "female, Length 5:1",
+       "scan": "female. Length 5·1"
+      },
+      {
+       "text_layer": "2°1 to 2°25",
+       "scan": "2·1 to 2·25"
+      },
+      {
+       "text_layer": "tail 1°75",
+       "scan": "tail 1·75"
+      },
+      {
+       "text_layer": "tarsus 0°6",
+       "scan": "tarsus 0·6"
+      },
+      {
+       "text_layer": "claw 0°75",
+       "scan": "claw 0·75"
+      },
+      {
+       "text_layer": "front 0°45",
+       "scan": "front 0·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     7
+    ],
+    [
+     29,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "Distribution.—The Spotted “ Finch ” is the most numerous of the family of Munias inhabiting Ceylon.",
+     "text": "Distribution.—The Spotted “ Finch ” is the most numerous of the family of Munias inhabiting Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     8
+    ],
+    [
+     29,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "It is abundant both in the north and south of the island and on the east and west coasts, frequenting the sea-board as much as the interior.",
+     "text": "It is abundant both in the north and south of the island and on the east and west coasts, frequenting the sea-board as much as the interior.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     17
+    ],
+    [
+     29,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "In India it is very abundant, inhabiting the peninsula throughout in suitable localities, and ranging more towards the east of the continental portion of the empire than the west.",
+     "text": "In India it is very abundant, inhabiting the peninsula throughout in suitable localities, and ranging more towards the east of the continental portion of the empire than the west.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     21
+    ],
+    [
+     29,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "It is singular that this species should be so common in Ceylon when it is not abundant on the adjoining mainland.",
+     "text": "It is singular that this species should be so common in Ceylon when it is not abundant on the adjoining mainland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     41
+    ],
+    [
+     29,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "From Lower Bengal it extends to the sub-Himalayan district, and appears to be found throughout it from Darjiling to the North-west Himalayas, whence there are specimens in the British Museum.",
+     "text": "From Lower Bengal it extends to the sub-Himalayan district, and appears to be found throughout it from Darjiling to the North-west Himalayas, whence there are specimens in the British Museum.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     43
+    ],
+    [
+     29,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "Habits—This sociable little Munia chiefly frequents open land, grass- and pasture-fields, gardens and compounds around native villages, paddy-fields, and patna-hills in the Central Province.",
+     "text": "Habits.—This sociable little Munia chiefly frequents open land, grass- and pasture-fields, gardens and compounds around native villages, paddy-fields, and patna-hills in the Central Province.",
+     "differences": [
+      {
+       "text_layer": "Habits—This",
+       "scan": "Habits.—This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     44
+    ],
+    [
+     29,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "It consorts in large flocks and is almost entirely terrestrial in its habits, feeding in close contact on the ground, and tripping nimbly about among the grass.",
+     "text": "It consorts in large flocks and is almost entirely terrestrial in its habits, feeding in close contact on the ground, and tripping nimbly about among the grass.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     46
+    ],
+    [
+     29,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "It is very destructive to the paddy, alighting on the stalk and picking out the grain, in spite of the shouts of watch-boys, the outstretched arms of the many uncouth scarecrows, and loud knockings of the ingenious bamboo “ clappers,’’ devised by the natives for the protection of their crops.",
+     "text": "It is very destructive to the paddy, alighting on the stalk and picking out the grain, in spite of the shouts of watch-boys, the outstretched arms of the many uncouth scarecrows, and loud knockings of the ingenious bamboo “ clappers,” devised by the natives for the protection of their crops.",
+     "differences": [
+      {
+       "text_layer": "clappers,’’",
+       "scan": "clappers,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     49
+    ],
+    [
+     29,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "It is at all times very tame, showing no fear of man, and when raised from the ground by his approach flies for a short distance and settles down again.",
+     "text": "It is at all times very tame, showing no fear of man, and when raised from the ground by his approach flies for a short distance and settles down again.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     1
+    ],
+    [
+     30,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "It roosts in companies among the branches of shrubs and low trees, the lime and orange being favourite resorts.",
+     "text": "It roosts in companies among the branches of shrubs and low trees, the lime and orange being favourite resorts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     8
+    ],
+    [
+     30,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "The nest is built in any umbrageous shrub or tree, at a height varying from 5 to 30 feet from the ground, but for the most part at about 10 feet, and is a massive untidy structure of any shape that its situation may require to give it due support; some are globular, others oval, with the longer axis horizontal or vertical, as the case may be, while many are without any shape whatever; the materials used are grassstalks and blades, straw, or strips of cane or palm-leaves; the egg-cavity is very large and sometimes lined with feathers, but oftener with fine grass.",
+     "text": "The nest is built in any umbrageous shrub or tree, at a height varying from 5 to 30 feet from the ground, but for the most part at about 10 feet, and is a massive untidy structure of any shape that its situation may require to give it due support; some are globular, others oval, with the longer axis horizontal or vertical, as the case may be, while many are without any shape whatever; the materials used are grass-stalks and blades, straw, or strips of cane or palm-leaves; the egg-cavity is very large and sometimes lined with feathers, but oftener with fine grass.",
+     "differences": [
+      {
+       "text_layer": "grassstalks",
+       "scan": "grass-stalks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     13
+    ],
+    [
+     30,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "Several nests are often placed in the same tree, and frequently there are two compartments in the same structure; but, to my knowledge, they are never both oecupied, the second being merely the new nest added to an old one, instead of the latter being repaired, which is very often the case, Some large nests frequently measure more than a foot in diameter, the diligent little architects constructing them in a few days, working without cessation, and flying about with immense straws or grass-stalks in their bills streaming after them in the air.",
+     "text": "Several nests are often placed in the same tree, and frequently there are two compartments in the same structure; but, to my knowledge, they are never both occupied, the second being merely the new nest added to an old one, instead of the latter being repaired, which is very often the case. Some large nests frequently measure more than a foot in diameter, the diligent little architects constructing them in a few days, working without cessation, and flying about with immense straws or grass-stalks in their bills streaming after them in the air.",
+     "differences": [
+      {
+       "text_layer": "oecupied",
+       "scan": "occupied"
+      },
+      {
+       "text_layer": "the case, Some",
+       "scan": "the case. Some"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     19
+    ],
+    [
+     30,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "The eggs are from four to six in number, ovals in shape, and pure white, with a considerable gloss on the shell.",
+     "text": "The eggs are from four to six in number, ovals in shape, and pure white, with a considerable gloss on the shell.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     20
+    ],
+    [
+     30,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "They measure on the average about 0°66 by 0°46 inch.",
+     "text": "They measure on the average about 0·66 by 0·46 inch.",
+     "differences": [
+      {
+       "text_layer": "0°66 by 0°46",
+       "scan": "0·66 by 0·46"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     22
+    ],
+    [
+     30,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "Layard speaks of thirty or forty nests being placed in one tree.",
+     "text": "Layard speaks of thirty or forty nests being placed in one tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 28,
+   "page": "656",
+   "lines": [
+    [
+     28,
+     14
+    ],
+    [
+     28,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "656",
+     "text_layer": "Cowry Grosbeak, Edwards, Birds, pl. 40; The Reddish Indian Finch, Kelaart; The Barred Munia of some. Telia Munia, Hind. in North; Sing-bay, Hind., Deccan and Mussoori; Shubz Munia, Bengal.; Kakkara jinuwayi, Telugu (Jerdon).",
+     "text": "Cowry Grosbeak, Edwards, Birds, pl. 40; The Reddish Indian Finch, Kelaart; The Barred Munia of some. Telia Munia, Hind. in North; Sing-bay, Hind., Deccan and Mussoori; Shubz Munia, Bengal.; Kakkara jinuwayi, Telugu (Jerdon).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 28,
+   "page": "656",
+   "lines": [
+    [
+     28,
+     17
+    ],
+    [
+     28,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 28,
+     "page": "656",
+     "text_layer": "Wé-kurulla, Sinhalese; Tinna kuruvi, Tamils; Pastro de Neli, Portuguese in Ceylon.",
+     "text": "Wé-kurulla, Sinhalese; Tinna kuruvi, Tamils; Pastro de Neli, Portuguese in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n27/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 29,
+   "page": "657",
+   "lines": [
+    [
+     29,
+     50
+    ],
+    [
+     29,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 29,
+     "page": "657",
+     "text_layer": "Its ordinary note is a plaintive whistle",
+     "text": "Its ordinary note is a plaintive whistle",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n28/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest19",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 30,
+   "page": "658",
+   "lines": [
+    [
+     30,
+     7
+    ],
+    [
+     30,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 30,
+     "page": "658",
+     "text_layer": "Nidification—These birds breed pretty well all the year round, but the*favourite season is perhaps from April to July.",
+     "text": "Nidification.—These birds breed pretty well all the year round, but the favourite season is perhaps from April to July.",
+     "differences": [
+      {
+       "text_layer": "Nidification—These",
+       "scan": "Nidification.—These"
+      },
+      {
+       "text_layer": "the*favourite",
+       "scan": "the favourite"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n29/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "range2",
+     "range5",
+     "voice2",
+     "range9",
+     "habitat3",
+     "food1",
+     "food2",
+     "habits1",
+     "habits2",
+     "size6",
+     "nest4",
+     "nest5",
+     "size7",
+     "nest6",
+     "name5",
+     "name6",
+     "voice9",
+     "nest19"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 28,
+   "parts": [
+    [
+     "E. I. Co. ii.",
+     "1875, p. 275."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 28,
+   "parts": [
+    "Hist. 1854, xiii. p. 258."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 28,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "1875, p. 495."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 28,
+   "parts": [
+    [
+     "Munia punctulata, Hume,",
+     "Fairbank, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 28,
+   "parts": [
+    [
+     "Feath. 1876, p-",
+     "¢.c. p. 293."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 28,
+   "parts": [
+    [
+     "Telia Munia, Hind.",
+     "Telugu (Jerdon)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 28,
+   "parts": [
+    [
+     "Iris light red;",
+     "or plumbeous."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 28,
+   "parts": [
+    [
+     "Five examples from",
+     "Ceylonese examples."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 29,
+   "parts": [
+    [
+     "It is slightly",
+     "JZ. punctulata."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 29,
+   "parts": [
+    [
+     "In the Kandyan",
+     "4000 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 29,
+   "parts": [
+    [
+     "I have met with",
+     "N.E. monsoon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 29,
+   "parts": [
+    [
+     "In the west and",
+     "next species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 29,
+   "parts": [
+    [
+     "Jerdon says that",
+     "Palam hills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 29,
+   "parts": [
+    [
+     "Mr. Hume, generalizing,",
+     "Central India."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 29,
+   "parts": [
+    [
+     "From the extended",
+     "Godaveri valley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 29,
+   "parts": [
+    [
+     "Mr. Cripps states",
+     "to August."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 29,
+   "parts": [
+    "Further to the north-east it becomes scarce."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 29,
+   "parts": [
+    [
+     "Mr. Inglis did",
+     "of Godwin-Austen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 29,
+   "parts": [
+    [
+     "Mr. Hume, in",
+     "superstriata, Hume."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 29,
+   "parts": [
+    [
+     "Returning towards the",
+     "Sambhur Lake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice5",
+   "leaf": 29,
+   "parts": [
+    [
+     "Its ordinary note",
+     "often 4p"
+    ],
+    {
+     "leaf": 30,
+     "p": "accompanied by a little dissyllabic chirp.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 30,
+   "parts": [
+    [
+     "The males are",
+     "antagonistic bills."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 30,
+   "parts": [
+    "Layard, in his notes on Ceylon birds (Ann. & Mag."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 30,
+   "parts": [
+    [
+     "From perusing Mr.",
+     "to September."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 30,
+   "parts": [
+    [
+     "The nests are",
+     "of eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 30,
+   "parts": [
+    [
+     "A notice of this",
+     "the Nilghiris."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 30,
+   "parts": [
+    [
+     "She remarks:—“ TI",
+     "and habits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 30,
+   "parts": [
+    [
+     "In selecting a",
+     "of space."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 30,
+   "parts": [
+    [
+     "When perfectly satisfied",
+     "process alone."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 30,
+   "parts": [
+    [
+     "They begin early",
+     "kitty, kitty?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 30,
+   "parts": [
+    [
+     "“The nest is",
+     "be inserted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 30,
+   "parts": [
+    [
+     "They build in",
+     "the shell."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 30,
+   "parts": [
+    [
+     "When the young",
+     "the day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 30,
+   "parts": [
+    [
+     "The nest appears",
+     "after entering."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 30,
+   "parts": [
+    [
+     "In the morning",
+     "close by."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 30,
+   "parts": [
+    [
+     "When all are",
+     "the day."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 30,
+   "parts": [
+    [
+     "At one time I",
+     "Munia’s nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 30,
+   "parts": [
+    [
+     "They wait till",
+     "own use."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 30,
+   "parts": [
+    [
+     "When their nest",
+     "should not."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 31,
+   "parts": [
+    [
+     "They appeared to",
+     "was decided."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 31,
+   "parts": [
+    [
+     "They required no",
+     "to be off."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 31,
+   "parts": [
+    [
+     "A few articles",
+     "were removed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 31,
+   "parts": [
+    [
+     "Of course the",
+     "died.” 4p 2"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "range2",
+  "range5",
+  "voice2",
+  "range9",
+  "habitat3",
+  "food1",
+  "food2",
+  "habits1",
+  "habits2",
+  "size6",
+  "nest4",
+  "nest5",
+  "size7",
+  "nest6",
+  "name5",
+  "name6",
+  "voice9",
+  "nest19"
+ ]
+}

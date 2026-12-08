@@ -1,0 +1,795 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cygnus cygnus",
+ "common": "Whooper Swan",
+ "card": {
+  "id": 571,
+  "common": "Whooper Swan",
+  "set": "promoUK",
+  "points": 4.0,
+  "wingspan_cm": 220,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This bird’s common name refers to its loud, distinctive “whooping” call.",
+  "power": "Choose 1–3 birds in this column. Tuck 1 [card] from your hand behind each. If you tuck at least 1 card, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 661,
+   "page": "413",
+   "lines": [
+    [
+     661,
+     3
+    ],
+    [
+     661,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 661,
+     "page": "413",
+     "text_layer": "THE WHOOPER SWAN. CvGNUs jNiusicus, Bcchstein.",
+     "text": "THE WHOOPER SWAN. Cýgnus músicus, Bechstein.",
+     "differences": [
+      {
+       "text_layer": "CvGNUs jNiusicus, Bcchstein.",
+       "scan": "Cýgnus músicus, Bechstein."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Whooper Swan”, Cygnus musicus, Bechstein: the card's bird under an older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 661,
+   "page": "413",
+   "lines": [
+    [
+     661,
+     5
+    ],
+    [
+     661,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 661,
+     "page": "413",
+     "text_layer": "This species is also called the Whistling Swan, both names referring to the peculiarity of its note; while by way of distinguishing it from its larger domesticated congener the prefix ' Wild ' is frequently employed.",
+     "text": "This species is also called the Whistling Swan, both names referring to the peculiarity of its note; while by way of distinguishing it from its larger domesticated congener the prefix ‘Wild’ is frequently employed.",
+     "differences": [
+      {
+       "text_layer": "' Wild '",
+       "scan": "‘Wild’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 661,
+   "page": "413",
+   "lines": [
+    [
+     661,
+     8
+    ],
+    [
+     661,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 661,
+     "page": "413",
+     "text_layer": "Not much more than a century ago this fine bird used to nest in the Orkneys, but at the present day it is only a migrant or winter-visitor to the British Islands.",
+     "text": "Not much more than a century ago this fine bird used to nest in the Orkneys, but at the present day it is only a migrant or winter-visitor to the British Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 661,
+   "page": "413",
+   "lines": [
+    [
+     661,
+     21
+    ],
+    [
+     661,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 661,
+     "page": "413",
+     "text_layer": "On the coasts of Ireland the Whooper is an irregular winter-visitor, but far less common than the smaller Bewick's Swan.",
+     "text": "On the coasts of Ireland the Whooper is an irregular winter-visitor, but far less common than the smaller Bewick’s Swan.",
+     "differences": [
+      {
+       "text_layer": "Bewick's",
+       "scan": "Bewick’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 661,
+   "page": "413",
+   "lines": [
+    [
+     661,
+     23
+    ],
+    [
+     662,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 661,
+     "page": "413",
+     "text_layer": "The Whooper is now only a visitor to the Faeroes, but is generally distributed during the breeding-season in Iceland; and it occa-",
+     "text": "The Whooper is now only a visitor to the Færoes, but is generally distributed during the breeding-season in Iceland; and it occa-",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "sionally wanders to South Greenland, where it used to nest up to Godthaab, 64- N., until exterminated by the natives.",
+     "text": "sionally wanders to South Greenland, where it used to nest up to Godthaab, 64° N., until exterminated by the natives.",
+     "differences": [
+      {
+       "text_layer": "64- N.",
+       "scan": "64° N."
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n660/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     2
+    ],
+    [
+     662,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer down to lat. 62° N., while, up to 67°, at which Dr. Theel found it on the Yenesei, it can be traced across Siberia to Kamchatka and the Commander Islands.",
+     "text": "In Norway it is seldom known to breed below the Arctic circle, but in Sweden, Finland, and Northern Russia it is found in summer down to lat. 62° N., while, up to 67°, at which Dr. Theel found it on the Yenesei, it can be traced across Siberia to Kamchatka and the Commander Islands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     7
+    ],
+    [
+     662,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "On migration it visits the estuaries and inland waters of Europe, as far south as the Mediterranean, Black and Caspian Seas, while in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine; it has once been obtained in Nepal, and occurs in Japan, Corea and China during the cold season.",
+     "text": "On migration it visits the estuaries and inland waters of Europe, as far south as the Mediterranean, Black and Caspian Seas, while in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine; it has once been obtained in Nepal, and occurs in Japan, Corea and China during the cold season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     13
+    ],
+    [
+     662,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "The nest is a large structure of coarse herbage, and is generally placed on an island in a lake, concealed in willow- or other scrub where such covert is available.",
+     "text": "The nest is a large structure of coarse herbage, and is generally placed on an island in a lake, concealed in willow- or other scrub where such covert is available.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     15
+    ],
+    [
+     662,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "The eggs, up to 7 in number, are pale yellowish-white: measurements 4*5 by 2*9 in.",
+     "text": "The eggs, up to 7 in number, are pale yellowish-white: measurements 4·5 by 2·9 in.",
+     "differences": [
+      {
+       "text_layer": "4*5 by 2*9",
+       "scan": "4·5 by 2·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     16
+    ],
+    [
+     662,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "Incubation often begins in the latter part of May; and Dr. Palmen states that the young grow so slowly as to be unable to fly until the end of August, or even later.",
+     "text": "Incubation often begins in the latter part of May; and Dr. Palmén states that the young grow so slowly as to be unable to fly until the end of August, or even later.",
+     "differences": [
+      {
+       "text_layer": "Palmen",
+       "scan": "Palmén"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     19
+    ],
+    [
+     662,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "The food consists of the roots and stems of aquatic weeds, and of grass.",
+     "text": "The food consists of the roots and stems of aquatic weeds, and of grass.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     20
+    ],
+    [
+     662,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "The note is a loud and trumpetlike whoop, 7vhoop-whoop, whoop, and, when uttered during flight, often forms a rhythmical accompaniment to the strokes of the pinions.",
+     "text": "The note is a loud and trumpet-like whoop, whoop-whoop, whoop, and, when uttered during flight, often forms a rhythmical accompaniment to the strokes of the pinions.",
+     "differences": [
+      {
+       "text_layer": "trumpetlike",
+       "scan": "trumpet-like"
+      },
+      {
+       "text_layer": "7vhoop-whoop",
+       "scan": "whoop-whoop"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     28
+    ],
+    [
+     662,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "Whole length of a male 60 in. (bill 4\"2); wing 25*5 in.; weight 22 lbs.",
+     "text": "Whole length of a male 60 in. (bill 4·2); wing 25·5 in.; weight 22 lbs.",
+     "differences": [
+      {
+       "text_layer": "4\"2",
+       "scan": "4·2"
+      },
+      {
+       "text_layer": "25*5",
+       "scan": "25·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     28
+    ],
+    [
+     662,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "wing 25*5 in.",
+     "text": "wing 25·5 in.",
+     "differences": [
+      {
+       "text_layer": "25*5",
+       "scan": "25·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "25·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "64.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 662,
+   "page": "414",
+   "lines": [
+    [
+     662,
+     35
+    ],
+    [
+     662,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 662,
+     "page": "414",
+     "text_layer": "The Whooper (like all the other species of the genus found in the northern hemisphere — except the Mute or Tame Swan), has a remarkable cavity in the keel of the sternum into which the tube of the trachea passes and forms a parallel loop.",
+     "text": "The Whooper (like all the other species of the genus found in the northern hemisphere—except the Mute or Tame Swan), has a remarkable cavity in the keel of the sternum into which the tube of the trachea passes and forms a parallel loop.",
+     "differences": [
+      {
+       "text_layer": "hemisphere — except",
+       "scan": "hemisphere—except"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n661/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "nest1",
+     "range1",
+     "nest3",
+     "range2",
+     "habitat1",
+     "nest4",
+     "nest5",
+     "range3",
+     "food1",
+     "voice2",
+     "size1",
+     "number1",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 661,
+   "parts": [
+    [
+     "In numbers which",
+     "old breeding-haunts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 661,
+   "parts": [
+    [
+     "In hard frosts",
+     "or Swan-lake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 662,
+   "parts": [
+    [
+     "Fairly adult plumage",
+     "next moult."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 662,
+   "parts": [
+    [
+     "In the Mute Swan",
+     "a cavity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "nest1",
+  "range1",
+  "nest3",
+  "range2",
+  "habitat1",
+  "nest4",
+  "nest5",
+  "range3",
+  "food1",
+  "voice2",
+  "size1",
+  "number1",
+  "habits1"
+ ]
+}

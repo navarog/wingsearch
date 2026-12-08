@@ -275,9 +275,11 @@ async function picturesLost(page: Page) {
  * the wingspan, which holds the address Wikidata names as its source (https://app.bto.org/birdfacts/results/…),
  * a word with no place to break that is wider than the box's line. On other pages it runs through the box's
  * padding to the box's edge; on these it is 2 or 3px wider than the box, which then scrolls sideways.
- * The Eurasian Wryneck's box also holds the address of an archived copy of that page, a longer word than any
- * box is wide: it scrolls sideways by 316px on the phone, and by 124px in a window 1280px wide, where it is the
- * one box that does (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that page, a
+ * longer word than any box is wide: they scroll sideways by 316 and 327px on the phone, and by 124 and 135px in
+ * a window 1280px wide, where they are the boxes that do (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+ * One box is behind another statement: the Pheasant Coucal's behind a habitat of Wikidata's, whose source is an
+ * address of the IUCN Red List with a comma after it; it scrolls sideways by 47px on the phone.
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
@@ -288,9 +290,12 @@ const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'dartford-warbler': ['p-dartford-warbler-span'],
   'garden-warbler': ['p-garden-warbler-span'],
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+  'willow-tit': ['p-willow-tit-span'],
+  'pheasant-coucal': ['p-pheasant-coucal-hab4'],
 }
 const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
   'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+  'willow-tit': ['p-willow-tit-span'],
 }
 
 /**
@@ -1130,13 +1135,13 @@ const mapLines = (page: Page) => side(page).locator('svg.rangemap').evaluate(svg
 // last one, two or three maps of the index, and the last of the index is the Silvereye's, which has a
 // third of a floor alone at the desktop's size: with 193 birds that test had 1.10 times what its floor
 // asks, and with any one bird but the Silvereye taken out it was two maps, the Silvereye's and the
-// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 193 maps of that day five are
-// under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to
-// compare), and of the tests the one that comes nearest has 1.34 times what its floor asks; with any
-// one bird taken out no test is under a floor. The tests follow the index, so a bird that gets the
-// part moves the birds after it from test to test: of the orders those birds could stand in, about
-// one in seventeen has a test under a floor at the desktop's size, and none at the phone's, where a
-// map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
+// one before it, under a floor with no pixel wrong (8 Dec 2026). Of the 392 maps the list has since,
+// twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has
+// next to nothing to compare), and of the tests the one that comes nearest has 1.28 times what its
+// floor asks; with any one bird taken out no test is under a floor. The tests follow the index, so a
+// bird that gets the part moves the birds after it from test to test: of the orders those birds could
+// stand in, about one in nine has a test under a floor at the desktop's size, and none at the phone's,
+// where a map has five times the pixels. A test that falls under a floor with no pixel wrong has small maps
 // that came to stand together; it says nothing against a map.
 //
 // A test loads its first bird from the card's address, and the page then goes on to each next bird

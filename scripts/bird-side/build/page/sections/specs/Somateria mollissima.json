@@ -1,0 +1,778 @@
+{
+ "bird": "Somateria mollissima",
+ "slug": "common-eider",
+ "name": "Common Eider",
+ "sources": {
+  "wikipedia": "Common_eider",
+  "wikidata": "Q26696"
+ },
+ "why": [
+  "The lead is the eiderdown. The article gives its second paragraph to the down that lines the nest and that people gather for pillows and quilts, both halves of the scientific name speak of it, and the 1899 book calls it celebrated.",
+  "Numbers are shown where the sources give them: three large figures of size, the clutch and the days on the eggs with the book’s figures under the article’s, and the two measures of an egg on one ruler. Habitat was thin and stands with Range under “Where it lives”. The map is the 1899 book’s alone (Britain, Iceland, the Faroes, Norway); the book’s account of plumage, nest and food stands beside the article’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The eiderdown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The eider lines its nest with eiderdown: down that the female plucks from her own breast. The nest stands close to the sea.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "This lining is soft and warm. People have long gathered it to fill pillows and quilts, though in recent years goose down from farms and man-made fillings have largely taken its place.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The down is still gathered today. Once the ducklings are out of the nest, it can be taken without harming the birds.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1899 book calls the down “celebrated”: it is added to the nest little by little while the eggs are sat on.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50–71",
+        "unit": "cm",
+        "as": "50 to 71 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "80–110",
+        "unit": "cm",
+        "as": "80–110 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "0.81–3.04",
+        "unit": "kg",
+        "as": "0.81 to 3.04 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The eider has a bulky shape and a large bill shaped like a wedge. The male stands out: black and white, with a green nape.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1899 book: in summer the male sheds his white feathers, and his back turns nearly black.",
+      "on": [
+       "size3",
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is brown. Even so, her size and the shape of her head tell her apart from all ducks but the other eiders.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "crustaceans",
+        "to": "crustaceans"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p1/s3",
+        "from": "crab"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “crustaceans”, an 1899 book’s word; “crab” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food by diving: molluscs and crustaceans. Mussels are a favourite.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A mussel is swallowed whole. The gizzard then crushes the shell, and what is left passes out of the bird.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "With a crab, the eider first takes off every claw and leg. Then it eats the body, much as it eats a mussel.",
+      "on": [
+       "wp:Ecology/p1/s3",
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1899 book lists sea-weed among its food too. Some of the mussels it swallows entire, the book says, are 2½ inches long.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–8",
+        "unit": "eggs",
+        "as": "3 to 8 eggs",
+        "on": [
+         "wp:Ecology/p7/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "5–8 in number",
+         "to": "5–8 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "24–26",
+        "unit": "days",
+        "as": "24–26 days",
+        "on": [
+         "wp:Ecology/p7/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "incub-book",
+         "word": "habitat2",
+         "from": "about 28 days",
+         "to": "about 28 days"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg, end to end",
+        "stat": {
+         "id": "egg-len",
+         "fig": "7.55–7.84",
+         "unit": "cm",
+         "as": "7.55–7.84 cm",
+         "on": [
+          "wp:Ecology/p7/s1"
+         ]
+        }
+       },
+       {
+        "label": "An egg, across",
+        "other": true,
+        "stat": {
+         "id": "egg-wid",
+         "fig": "4.92–5.28",
+         "unit": "cm",
+         "as": "4.92–5.28 cm",
+         "on": [
+          "wp:Ecology/p7/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book: the eggs vary from greenish-grey to bright green, and measure 3 inches by 2.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The book finds the nest usually among coarse herbage on low islands, not far from water. It is made of grasses, fine sea-weed and sometimes heather.",
+      "on": [
+       "size1",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Flying speed",
+       "stat": {
+        "id": "speed",
+        "fig": "113",
+        "unit": "km/h",
+        "as": "up to 113 km/h",
+        "on": [
+         "wp:lead/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Eiders breed in colonies, on islands by the coast. A colony may hold fewer than 100 birds, or more than 15,000.",
+      "on": [
+       "wp:Social_behaviour/p1/s1",
+       "wp:Social_behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Females team up and bring up the ducklings together; this is called crèching. A female may also lay eggs in the nest of a relative.",
+      "on": [
+       "wp:Social_behaviour/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1899 book: towards the end of May, when the ducks start to sit, the drakes leave them and gather in small parties.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "When he displays, the drake calls “ah-ooo”: a strange sound, almost like a human voice. The duck gives hoarse quacks.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-WLS",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "only a winter-visitor in somewhat small numbers to Wales",
+       "to": "only a winter-visitor in somewhat small numbers to Wales"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "the western and southern coasts of England",
+       "to": "more abundant northward"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "In Scotland it nests in suitable localities",
+       "to": "In Scotland it nests in suitable localities"
+      }
+     },
+     {
+      "area": [
+       "ISL",
+       "FRO",
+       "su-NOR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "abundant in Iceland, the Færoes, and Norway",
+       "to": "abundant in Iceland, the Færoes, and Norway"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "On the Irish coast",
+       "to": "have been obtained"
+      },
+      "why": "the book only counts the examples obtained there: about thirty-six, chiefly in cold weather"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "thence northward it can be traced",
+       "to": "Franz Josef Land"
+      },
+      "why": "ends of the range, told with a direction (“thence northward … to”); and no area of the map’s set is named Franz Josef Land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "both islands of Novaya Zemlya",
+       "to": "the mouth of the Yenesei"
+      },
+      "why": "no area of the map’s set has the name of these islands, and the mouth of a river is no land of the set"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "eastward it is not known",
+       "to": "or in Kamchatka"
+      },
+      "why": "a limit (“not known to extend beyond”), and two places where the book says the bird has not been found"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "occurs irregularly on the coasts of Europe",
+       "to": "other portions of the Mediterranean"
+      },
+      "why": "coasts and seas, not lands of the map’s set, where the book has the bird in winter only irregularly or exceptionally; “as far south as” is a limit"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s words fill Wales, England, Scotland, Iceland, the Faroe Islands and Norway (its main part), each whole; in England and Scotland the book has the bird only in places. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest1",
+     "nest2",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "Every fill is from a book of 1899. Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya, which the book names too, are not drawn. Eastern Siberia and North America, where the bird is found in large numbers too, are not filled; nor is Canada, though eiders were seen dying in its Hudson Bay in the 1990s.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "nd2",
+     "nd3",
+     "con1",
+     "con2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1b",
+      "say": "Its breeding grounds are in the Arctic and in some temperate regions of the north. In winter it is found somewhat farther south, where large flocks can form on coastal waters.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book knew it only as a winter visitor, in rather small numbers, in Wales and on England’s west and south coasts. On the Farne Islands of Northumberland it had been known for centuries as a breeding bird.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "rng3",
+      "say": "The Farne colony is especially famous, and roughly 1,000 pairs go on nesting there each year.",
+      "on": [
+       "wp:Ecology/p3/s1",
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "This is an abundant bird. North America and Europe alike have about 1.5 to 2 million of them, and eastern Siberia has large numbers too, though how large is not known.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some of its populations, though, are small and falling. The isolated one of Crimea, in the Black Sea, has only around 700 to 1,100 pairs.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the 1990s local people saw many eiders die in Hudson Bay, in Canada, when the ice changed its patterns quickly. First results of work by the Canadian Wildlife Service seem to point to a recovery.",
+      "on": [
+       "wp:Ecology/p5/s1",
+       "wp:Ecology/p5/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Switzerland has no sea coast. Yet since 1988 this duck of the sea has made a home on some of its bigger lakes: a small population, of around five pairs.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The zebra mussel, an invasive mussel of fresh water found there in large numbers, is enough like their natural food to let them breed so far inland.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book says that the duck, when she is disturbed, squirts a stinking liquid over her eggs.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Somateria, its genus today, is a name made from Ancient Greek words for “body” and “wool”; mollissima comes from the Latin mollissimus, “very soft”. Both point to its down feathers.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Northumberland people still often call the birds Cuddy’s ducks or St Cuthbert’s ducks; “Cuddy” is Cuthbert in its familiar form. The saint is the county’s patron, and the county chose the eider for its emblem bird.",
+      "on": [
+       "wp:Ecology/p3/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book calls the female chiefly buff with dark bars, and says a male does not reach full plumage until his third spring.",
+   "on": [
+    "size5",
+    "size6"
+   ],
+   "why": "the page ran long; the look keeps one line for each sex and the book’s summer change"
+  },
+  {
+   "say": "An 1899 book gives the adult male in very early spring white cheeks and back, a rosy-buff breast and a black belly.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page ran long; the article’s line names his colours in fewer words"
+  },
+  {
+   "say": "An 1899 book heads its account “The Eider Duck”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the same name as today’s, but for one word; Its names has three tiles"
+  },
+  {
+   "say": "In the North Atlantic 22 males averaged 2.21 kg and 32 females 1.92 kg.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the span of weights is shown as a figure, and the two means lie close together"
+  },
+  {
+   "say": "An 1899 book measures the wing at 11 inches.",
+   "on": [
+    "number2"
+   ],
+   "why": "a measure of one wing says little to a child; the spread wings are shown"
+  },
+  {
+   "say": "An 1899 book: now and then a nest has been found a mile or more inland, or upwards of 1,000 feet above the sea.",
+   "on": [
+    "size1"
+   ],
+   "why": "the page ran long; the line on the nest keeps the usual place"
+  },
+  {
+   "say": "An 1899 book: kept birds freely ate worms, slugs and the raw flesh of other birds.",
+   "on": [
+    "food1"
+   ],
+   "why": "about birds kept by people, not about the wild bird’s food"
+  },
+  {
+   "say": "An 1899 book: several broods had been hatched in the Zoological Gardens.",
+   "on": [
+    "nest4"
+   ],
+   "why": "about birds kept by people"
+  },
+  {
+   "say": "An 1899 book: in Scotland it nested up to the Orkneys and Shetlands, and was decidedly increasing in the Outer Hebrides.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a list of islands; Range has three tiles under the map, and Scotland is filled on it"
+  },
+  {
+   "say": "An 1899 book: in winter it turns up irregularly on the coasts of Europe, exceptionally as far south as the Adriatic, and occasionally on inland waters.",
+   "on": [
+    "range3"
+   ],
+   "why": "irregular and exceptional visits; they are listed among the places the map does not draw"
+  },
+  {
+   "say": "A claim has Saint Cuthbert founding a first wildlife reserve for the Farne eiders in 676; the article holds it unlikely, since no document ties the hermit to birds until a tale some 500 years after he died.",
+   "on": [
+    "wp:Ecology/p3/s3",
+    "wp:Ecology/p3/s4"
+   ],
+   "why": "a story the article itself doubts is no fun fact; the saint’s name stands under Its names"
+  },
+  {
+   "say": "Carl Linnaeus gave it its formal name in 1758: Anas mollissima. For him all ducks belonged in one genus, Anas.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean and the name from the saint"
+  },
+  {
+   "say": "The island a female hatched on is frequently the one she comes back to when she breeds, so birds that nest on one island can be closely related.",
+   "on": [
+    "wp:Social_behaviour/p1/s3",
+    "wp:Social_behaviour/p1/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps the colonies and the shared care of the ducklings"
+  },
+  {
+   "say": "An 1899 book found the bird abundant in Iceland, the Faroes and Norway, and says the law protected it there.",
+   "on": [
+    "range2"
+   ],
+   "why": "the page ran long; the three lands stand on the map in the book’s words, and it is not clear whether the law is said of Norway alone"
+  },
+  {
+   "say": "William Leach, an English zoologist, set up the genus Somateria in 1819; it holds two species besides this one.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "Of the four kinds of eider this one is the biggest. It has six recognised subspecies, whose drakes differ a little in plumage and in bill colour.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Subspecies/p1/s1",
+    "wp:Description/p2/s1"
+   ],
+   "why": "needs “species” and “subspecies” explained; the page ran long"
+  },
+  {
+   "say": "People can often come quite near to it.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a single short sentence of the article with nothing to carry it; Behaviour has four tiles"
+  },
+  {
+   "say": "The closeness of kin on one island has probably helped the birds’ shared ways of breeding to evolve.",
+   "on": [
+    "wp:Social_behaviour/p1/s5"
+   ],
+   "why": "hard for a child of ten; the line on the crèche says what the birds do"
+  },
+  {
+   "say": "It is among the birds that an agreement on the migratory waterbirds of Africa and Eurasia (AEWA) covers.",
+   "on": [
+    "wp:Ecology/p6/s1"
+   ],
+   "why": "a treaty’s name, with nothing said of what it does for the bird"
+  },
+  {
+   "say": "A film of 2011, People of a Feather, is about the eiders and the people of Sanikiluaq.",
+   "on": [
+    "wp:Ecology/p5/s3"
+   ],
+   "why": "about a film more than about the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 50 to 71 cm; the 1899 book’s 23 inches (58.4 cm) lies inside that span and stands behind the “i”.",
+  "The wingspan: Wikipedia’s 80–110 cm stands alone. Wikidata’s 0.98 m (from a paper on flight speeds) lies inside it and is not shown; the card prints 94.",
+  "The weight: Wikipedia’s span is shown (0.81 kg at the least, 3.04 kg at the most). Its means for 22 males and 32 females (2.21 and 1.92 kg) are among the candidates; Wikidata’s two masses (2.218 kg male, 1.915 kg female, from a paper on body sizes) are the same two means and are not shown.",
+  "The clutch: Wikipedia has 3 to 8 eggs, the 1899 book 5–8. Both are shown.",
+  "Days on the eggs: Wikipedia has 24–26 days, the 1899 book about 28. Both are shown; the page does not say which is right.",
+  "The egg’s size: Wikipedia’s two spans stand on a ruler; the book’s “3 in. by 2 in.” is a measure inside a sentence and is told in a line in the book’s own unit. The two agree.",
+  "The numbers of birds: the article’s sentence can be read as 1.5 to 2 million in each of North America and Europe, or in the two together. The line keeps that open (“in North America and in Europe alike”).",
+  "The book says of Iceland, the Faroes and Norway “where it is protected by law”; it is not clear whether Norway alone is meant. The line that told it is among the candidates.",
+  "Length: 54 statements and about 1,040 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 190 of them and the status tile about 45. The cuts made for length are among the candidates.",
+  "The map, Wales: filled as “Winters” for the book’s “only a winter-visitor in somewhat small numbers to Wales”, by the ruling of 7 Dec 2026 on a land that a book gives the bird as a visitor of one season (the table’s row), and because rare is not a straggler.",
+  "The map, England: filled whole as “Lives”. The book has the bird as a winter visitor on the west and south coasts and as a breeding bird on the coast of Northumberland, so neither “Winters” nor “Breeds” would be true of the whole land. The line under the legend says so.",
+  "The map, Norway: drawn as its main part (map question 1 of 7 Dec 2026). The book names Jan Mayen and Spitsbergen by themselves, after “thence northward it can be traced to”: the page reads that as ends of the range told with a direction, which the rule of names does not fill, and lists them as not drawn. They could also be read as places of the bird (the next sentence says “It also breeds on …”): a case for a decision. Franz Josef Land and Novaya Zemlya have no area in the map’s set.",
+  "The map, Ireland: left plain. The book knows only about thirty-six birds got on the Irish coast, and the island is shared by two lands of the set. The ruling “rare is not a straggler” was not applied: the book counts the birds on record. The reason shown in “About this map” says only what the book counts: a reader doubted the shared island (round 601) and the words “too few” (round 602).",
+  "The map, the coasts of Europe in winter: not drawn. The book has the bird there “irregularly” and names coasts. The table’s row for “Throughout Europe” was not widened to these words; by the bare rule of names “Europe” could be filled as “Winters”, which would colour the whole continent for irregular visits to its coasts. A case for a decision.",
+  "The map, Canada: a fill as “Lives” (clause “part”) for the article’s sentence on the die-offs in Hudson Bay was read false in round 601: the reader held that the sentence names Canada only in passing and does not say the bird lives there. The fill was taken out, not argued for; the line under the map says that Canada is not filled and names Hudson Bay (note 5 of the rulings of 7 Dec 2026). No passage of the book in the packet names a land of America, and none is filled for the book.",
+  "The map, not filled from the article: Switzerland (around five pairs on lakes, a cut-off population), Crimea (an isolated population), and England for the Farne Islands (the book’s fill already shows England as “Lives”). The continents and eastern Siberia are named only by their northern coasts or as wholes with counts; no land of the set is filled for them.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. No sentence of the article states a status; one says that the Crimean population is of concern, which the line con1b tells without naming a status. The article calls the bird abundant, and the page shows both.",
+  "The card prints the nest as “wild” and the food as fish; the sources in hand name no fish as food, and the page says nothing of it.",
+  "The book’s sentence on its wood-cut (an old male in front, a young male behind) is not used: this build has no figure for the bird.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: “crustaceans” under the shrimp and “crab” under the crab are new pairs, not yet read by a reader of pictures. The build has no picture of a mussel, the favourite food, which is told in a line.",
+  "The article’s first sentence (lead, p1 s1) cannot be a ground: the build’s reader of the article leaves the pronunciation out of it, so the sentence as read does not stand in the pinned bytes, and the checker refuses a line that rests on it. The line that told where the bird is distributed, after that sentence alone, was taken off; the line on its names in Northumberland now rests on the Ecology sentence alone; the line under the map speaks of the bird’s numbers in Siberia and America instead."
+ ]
+}

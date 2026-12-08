@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after ludovicia is printed as a short straight slanting stroke (a prime), not a curly apostrophe; the words set it as a straight mark. GREAT CAROLINA WREN is in small capitals with capital G, C and W.",
+   "words": "T. ludovicia'nus. (Lat. Ludovicianus, Louisiana; of Ludovicus, Louis XIV., of France. Fig. 155.) Great Carolina Wren."
+  },
+  "look-1": {
+   "same": true,
+   "note": "blackish is divided at a line end (black- / ish).",
+   "words": "Upper parts uniform reddish-brown, brightest on rump, where are concealed whitish spots; a long whitish superciliary line, usually bordered with dusky streaks; upper surfaces of wings and tail like back, barred with dusky; outer edges of primaries and lateral tail-feathers showing whitish spots. Below, rusty or muddy whitish, clearest anteriorly, deepening behind, the under tail-coverts reddish-brown barred with blackish. Wing-coverts usually with dusky and whitish tips. Feet livid flesh-colored."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Length ends one line and 6.00 begins the next.",
+   "words": "Length 6.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent nearly 7.50"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "southerly and Nebraska are divided at line ends (south- / erly, Ne- / braska).",
+   "words": "Eastern U. S., southerly; N. regularly to the Middle States, rarely to Massachusetts and Ontario; Michigan; Nebraska; resident in most of its range."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "common is divided at a line end (com- / mon).",
+   "words": "A common and well-known inhabitant of shrubbery, with a loud ringing song; shy and secretive."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "profusely is divided at a line end (pro- / fusely). A small stray dot stands at mid-height directly after the word the before latter; it looks like a speck, not a printed mark.",
+   "words": "Nest in any nook about out-buildings, trees or stumps, or in shrubbery, when in the latter usually roofed over, of the most miscellaneous materials; eggs 4–7, 0.72 × 0.60, white, profusely speckled and blotched with shades of reddish, brown, and purplish."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 4–7"
+  }
+ }
+}

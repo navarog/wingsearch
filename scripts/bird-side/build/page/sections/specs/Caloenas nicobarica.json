@@ -1,0 +1,697 @@
+{
+ "bird": "Caloenas nicobarica",
+ "slug": "nicobar-pigeon",
+ "name": "Nicobar Pigeon",
+ "sources": {
+  "wikipedia": "Nicobar_pigeon",
+  "wikidata": "Q605804"
+ },
+ "why": [
+  "The article opens with the bird’s kin: it is called the nearest living relative of the dodo, and it is the last of its genus. So the lead is the dodo, told with the caution the article’s part on taxonomy has; the hackles and the white tail stand under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and its two habitats, and the card’s nest. The map is filled only for sentences that name a land of the map’s set, each with its clause. Where the article gives numbers the page draws them: the two sexes on one ruler, the height of a sea crossing, the count on Palau."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dodo’s nearest living kin, perhaps",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all birds alive today, this one is sometimes called the nearest relative of two extinct birds: the dodo and the Rodrigues solitaire.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p4/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "The claim rests on a study of DNA. By its results this is one possibility, and a weak one; the sample it used was limited.",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Taxonomy/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is the only member of its genus, Caloenas, that is still alive. Beside it the genus holds two extinct birds, the Kanaka pigeon and the spotted green pigeon.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The little evidence there is suggests that this pigeon has been distinct from every other living thing since some time between 56 and 34 million years ago, most likely.",
+      "on": [
+       "wp:Taxonomy/p8/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32–35",
+        "unit": "cm",
+        "as": "32–35 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "490–600",
+         "unit": "g",
+         "as": "490–600 g",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "460–525",
+         "unit": "g",
+         "as": "460–525 g",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "On average the females are a little bigger, though the two sexes overlap a good deal."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Head and upper neck are grey. The neck feathers then pass into long hackles of green and copper. The short tail is pure white; all its other feathers are metallic green, and look black in dull light.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its dark bill has a small blackish knob. Feet and legs are strong, and dull red.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female’s underparts are browner, her hackles shorter and the knob on her bill smaller. A young bird has a black tail and almost none of the metallic shine.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is on small islands and near coasts.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Wikidata names two habitats for it: forest and shrubland.",
+      "on": [
+       "wd:P2974:1",
+       "wd:P2974:2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It usually sleeps on islets off the shore where no predators live, and spends the day where there is more to eat. It does not shy away from places where people live.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p2/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p2/s2",
+        "from": "fruit"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruit”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds, fruit and buds are what it eats. Places that have grain attract it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It has a stone in its gizzard that helps to grind hard food.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one elliptical faintly blue-tinged white egg",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes its nest on islets off the shore, in dense forest, and often in a large colony.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest is a loose one of sticks, built in a tree.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is white with a faint tinge of blue, and elliptical in shape.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "Batti Malv is a remote sanctuary for wildlife. In modern times the most important colony of the Nicobar Islands was found there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It roams in flocks, moving from one island to the next.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A group does not fly as a loose flock, the way other pigeons do. It tends to travel in a column or in single file.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height over the water between islands, at least",
+       "stat": {
+        "id": "high",
+        "fig": "60",
+        "unit": "m",
+        "as": "typically flies high, at least 60 metres",
+        "on": [
+         "wp:Behaviour_and_ecology/p2/s8"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "This bird is very vocal. Its call is low in pitch and is repeated again and again.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "IN-AN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Behaviour_and_ecology/p1/s1",
+      "from": "Andaman and Nicobar Islands"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Behaviour_and_ecology/p1/s1",
+      "from": "Peninsular Malaysia"
+     }
+    },
+    {
+     "area": [
+      "KHM",
+      "VNM"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Behaviour_and_ecology/p1/s1",
+      "from": "southern Cambodia and Vietnam"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s1",
+      "from": "the Indonesian Archipelago"
+     }
+    },
+    {
+     "area": "PLW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Behaviour_and_ecology/p1/s2",
+      "from": "Palau"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Malaysia, Cambodia and Vietnam are filled whole, though the sentence names Peninsular Malaysia and southern Cambodia and Vietnam. Indonesia is filled whole for “the Indonesian Archipelago”.",
+    "on": [
+     "wp:Behaviour_and_ecology/p1/s1",
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. India is filled only in its Andaman and Nicobar Islands. Myanmar and Thailand stay plain: the second line below names only the Mergui Archipelago of the one and islands off the south-west of the other. The Solomon Islands and the Philippines stay plain as edges of a stretch of small islands; the Solomons, the range’s far end, would also stand apart from the other fills. Australia, on whose mainland the bird was first sighted in 2017, is not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "ff3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins at India’s Andaman and Nicobar Islands and runs eastward through the islands of Indonesia, as far as Palau and the Solomons.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds in Peninsular Malaysia and in southern Cambodia and Vietnam, on islands off south-western Thailand, in Myanmar’s Mergui Archipelago and on India’s Andaman and Nicobar Islands.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "It also breeds on many small islands that lie between the Solomon Islands, the Philippines and Sumatra.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Across this wide range the birds hardly differ. Only those of Palau are a subspecies of their own, C. n. pelewensis, and even they are almost the same.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Adult birds on Palau, an estimate",
+       "stat": {
+        "id": "palau",
+        "fig": "1,000",
+        "unit": "birds",
+        "as": "an estimated 1,000 adult birds",
+        "on": [
+         "wp:Conservation/p1/s7"
+        ]
+       },
+       "whose": "It is widespread and very common in some places, but in the long run its future is more and more in danger."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is hunted for food, in considerable numbers, and for its gizzard stones too.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It is also trapped to be sold locally as a pet. It stands on CITES Appendix I, so trading it between countries for profit is forbidden.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunting and trapping alone might be bearable. But the bird is losing nesting habitat: the islets it needs are often logged to make plantations, wrecked by building work, or polluted by industry or harbours close by.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s4",
+       "wp:Conservation/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "More travel also brings predators to a growing number of breeding sites. Colonies may be driven away from such places, or wiped out.",
+      "on": [
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its white tail stands out. Seen from behind in flight, it may work like a tail light and help a flock to stay together as it crosses the sea at dusk or dawn.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A young bird’s tail is not white. So a grown bird sees at a glance which flock members are too young to be a mate or a rival, or to guide a flock safely between islands.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The stones from its gizzard have sometimes been made into jewellery.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2017 several of these pigeons were seen in the Kimberley, in Western Australia, and a young one was caught. Nobody had sighted the bird on mainland Australia before.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the Nicobar dove. Both its common name and its scientific name point to the Nicobar Islands.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, named it Columba nicobarica in 1758. He placed it in the genus Columba, alongside every other pigeon.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it is in the genus Caloenas. George Robert Gray, an English zoologist, set that genus up in 1840 and made this pigeon its type species.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The Kanaka pigeon, an extinct bird of the same genus known from old bones, was about a quarter larger; the first people on its islands most likely hunted it out.",
+   "on": [
+    "wp:Taxonomy/p9/s1",
+    "wp:Taxonomy/p9/s2",
+    "wp:Taxonomy/p9/s3"
+   ],
+   "why": "a fact about another species, and it would bring two more lands onto a page whose map cannot draw them"
+  },
+  {
+   "say": "The opening sentence gives one more name, marked “Car”: ma-kūö-kö.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the article does not say what “Car” is, so the page cannot tell a child whose word it is"
+  },
+  {
+   "say": "Zoos, where the bird is often seen, can get their birds from captive breeding.",
+   "on": [
+    "wp:Conservation/p1/s3"
+   ],
+   "why": "Conservation has its four tiles; the threats matter more"
+  },
+  {
+   "say": "It may well be a subfamily of pigeons all by itself.",
+   "on": [
+    "wp:Taxonomy/p7/s2"
+   ],
+   "why": "a thought about ranks of classification, hard for a child; the lead already tells how far apart the bird stands"
+  },
+  {
+   "say": "In April 2007 a coast guard ship found the lighthouse of Batti Malv wholly overgrown with vines, which may mean that the island’s forest was badly hurt.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "about a lighthouse and a forest; what became of the colony the article does not say"
+  },
+  {
+   "say": "Rangers found one in May 2017 on the Dampier Peninsula; quarantine was told and officials took it away. In 2023 another turned up on Green Island, near Cairns.",
+   "on": [
+    "wp:Found_in_Australia/p1/s1",
+    "wp:Found_in_Australia/p1/s2",
+    "wp:Found_in_Australia/p1/s3"
+   ],
+   "why": "one fun fact on Australia is enough, and the two accounts of 2017 do not quite agree (see doubts)"
+  },
+  {
+   "say": "Eleazar Albin, an English naturalist, had already described it in 1738, with two pictures, in his book on the natural history of birds. Linnaeus cited that work.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length; a date and a name more, of little worth to a child beside Linnaeus and Gray"
+  },
+  {
+   "say": "In 2004 the Indian Ocean tsunami hit the Nicobar Islands very hard. How much Batti Malv suffered is still unclear.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "left out for length; the sentence leaves open what happened to the colony"
+  },
+  {
+   "say": "It flies fast, with regular wingbeats and, now and then, a sharp flick of the wings.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ],
+   "why": "the sentence says this is how pigeons in general fly, so it is nothing of this bird’s own"
+  },
+  {
+   "say": "The Palau birds are very slightly smaller, with shorter hackles on the neck.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length; the Range says that they are almost the same"
+  },
+  {
+   "say": "Two subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the Range already tells of the one subspecies that stands apart, on Palau"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Nicobar pigeon”, the revision of 4 December 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q605804, as it stood on 15 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The dodo: the article’s opening says outright that no living bird is closer kin to the dodo and the Rodrigues solitaire. Its part on taxonomy says the bird is sometimes called so, that the study showed it as a weak possibility, its sample being limited, and that other half-terrestrial pigeons of the region cannot be ruled out. The page takes the hedged form and tells of the study under the first line. A first title, “The dodo’s living relative”, was doubted by a second reader in round 601 for dropping the hedge, and a second in round 602 for dropping “living”; the title now has the word and ends in “perhaps”.",
+  "The genus: the opening counts the spotted green pigeon in Caloenas; a later sentence says it stands there for want of a better place and may be a genus of its own. The page follows the opening and does not tell the doubt.",
+  "The age of the bird’s line: the sentence hedges twice (little evidence; most likely) and names the Paleogene and the Eocene. The page keeps both hedges and the span of years, and leaves the two names of ages out.",
+  "The card prints a wingspan of 56 cm; no sentence of the article gives one and the item has none, so the page shows none (a note in the sources). The card’s habitats (forest, grassland, wetland) differ from Wikidata’s two (forest, shrubland; its source is the Red List 2023.1); the page shows Wikidata’s, named as Wikidata’s, and the article’s small islands and coasts. The card’s foods include invertebrates; the article names seeds, fruit and buds only.",
+  "The clutch: the article says the bird lays one egg and does not use the word clutch; the figure “Eggs in a clutch” rests on that sentence.",
+  "Grain: the sentence says the bird is drawn to places with grain, not that it eats grain; the page says the same and puts no picture of grain under the foods.",
+  "The height of 60 m: the sentence hedges twice (typically; at least). The figure carries “usually”, and “at least” stands in its name.",
+  "Australia: the article tells of 2017 twice. One section has a single bird that rangers found in May on the Dampier Peninsula, and that was taken away; a later paragraph has several birds sighted in the Kimberley and a juvenile caught near Broome, as the first sighting on the mainland. The fun fact rests on the later paragraph alone. A second bird, of 2023 on Green Island, is among the candidates.",
+  "The status: Wikidata’s near threatened is of the Red List’s edition 2021.3; the article says the same and names no year. The article also says the bird is on Appendix I of CITES, a list for trade and no Red List status; the page tells it in a line of Conservation.",
+  "The map rests on sentences alone: five places, six areas. Filled as “Breeds” for the sentence on the breeding range: India’s Andaman and Nicobar Islands (the state of that name; named), Malaysia (for Peninsular Malaysia; a part), Cambodia and Vietnam (one place for the words that name the south of both; a part). Filled as “Lives”: Indonesia (for the words “the Indonesian Archipelago” of the opening, through which the range runs; named) and Palau (named in a sentence of its own, for its subspecies).",
+  "The map, what is left out. India’s main part: the sentences name the islands, a part the set has, so only they are filled. Myanmar and Thailand: the sentence names only the Mergui Archipelago and islands off the south-west of Thailand, parts the set does not have and small beside the lands; by the ruling of 7 Dec 2026 such a land may stay plain, and the line under the map says which part is named. The Solomon Islands and the Philippines: named as the edges of the stretch of small islands (“between”), a limit; the Solomons are also the end of the range in the opening, and would stand apart from the other fills, Papua New Guinea lying between. Sumatra is no area of the set and lies inside the filled Indonesia. Australia: sightings of strays, not filled. New Caledonia and Tonga are named for another, extinct species.",
+  "Open on the map: whether “the Indonesian Archipelago” is the land Indonesia (the page takes it so: an older and longer name of the same land); whether Cambodia and Vietnam, whose south the sentence names, should stay plain like Myanmar and Thailand (the page fills them, as a part of a land fills the land; only islands off a land were taken as small beside it); whether Palau, far from the other fills, is a place of its own (its sentence names it outright).",
+  "The food pictures: a cherry stands under “fruit”. A reader of pictures has yet to hold the pair against the word; the pair under “seeds” was held before.",
+  "Length: 51 statements and about 1,100 words on the face, above the guide’s aim; the map with its legend, its two lines and the three lines of the Range takes about 250 of them, the fixed lines of the status some 45 more. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s8",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  }
+ ]
+}

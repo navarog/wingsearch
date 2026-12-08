@@ -1,0 +1,726 @@
+{
+ "bird": "Platalea regia",
+ "slug": "royal-spoonbill",
+ "name": "Royal Spoonbill",
+ "sources": {
+  "wikipedia": "Royal_spoonbill",
+  "wikidata": "Q722981"
+ },
+ "why": [
+  "The lead is the bill and what the bird does with it: the article gives most of its sentences to the sweeping, and the 1865 book praises the bill too. The gap of the bill tip stands large under the first line; the arc of the sweep is told in a small line, since the article is short and a page may show only 27 of its own words.",
+  "The article is short (26 sentences), so the 1865 book carries the colours, the crest, the old range and a second list of foods, and Wikidata gives the weight at birth. The height of the article and the total length of the book share one ruler. The page has no picture: the leaves of the book’s account hold no figure. The map fills Australia for the book’s words and four more lands for one sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sweeping spoon",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This large white bird has a black bill shaped like a spoon. It catches small animals by swinging the bill from one side to the other in shallow water.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Feeding/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "One slow sweep takes the bill through about 100 degrees of arc, ahead of the bird.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far the tip opens in a slow sweep",
+       "stat": {
+        "id": "gap",
+        "fig": "2–4",
+        "unit": "cm",
+        "as": "about 2 to 4 cm",
+        "on": [
+         "wp:Feeding/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Walking slowly, it kicks the bottom of the water so that small animals and debris come up. With its bill it senses them and catches them.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Once it senses an item, it switches to sweeping one small area intensively.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Unlike the yellow-billed spoonbill, whose narrower bill acts like forceps, the royal spoonbill has a broader bill end that works more like tongs.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead4",
+      "say": "An 1865 book says its food is readily taken by its “beautifully organized bill”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall",
+       "stat": {
+        "id": "tall",
+        "fig": "80",
+        "unit": "cm",
+        "as": "approximately 80 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "1.4–2.07",
+        "unit": "kg",
+        "as": "1.4–2.07 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Total length in an 1865 book",
+       "stat": {
+        "id": "len-book",
+        "number": "number1"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "tall",
+        "label": "Its height"
+       },
+       {
+        "of": "len-book",
+        "label": "Its total length, 1865 book",
+        "other": true
+       }
+      ],
+      "note": "Two sources, two measures: Wikipedia’s article says how tall the bird is, the 1865 book how long."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1865 book describes it: the whole plumage white; bill, face, legs and feet black; the eye red. On the crown of the head and over each eye it notes a triangular mark of orange.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In the same book the bird is 29 inches long in all, and its bill 8½.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look much alike, an 1865 book says. Both have an ornamental crest that the bird can spread out on all sides at will; it droops over the back of the neck.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "At breeding time the face gets patches of colour, and long plumes, white ones, grow at the back of the head.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wetlands, fresh water and salt water alike: in their shallows and on flats between the tides.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book places it on the margins of marshy inlets of the sea that run a long way inland, and on the banks of rivers and lakes.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Being a wading bird, it walks through water on long legs.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Description/p1/s4",
+        "from": "crabs"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "shrimp"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "frogs",
+        "to": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Frogs” and “insects” are an 1865 book’s words; “crabs” and “shrimp” are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a meat-eater. Amphibians, crabs, shellfish and fish are all food for it.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "At Lake Cowal its recorded prey included mosquitofish and goldfish, insects (above all bugs that live in water), and freshwater crustaceans such as shrimp and the common yabby.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Now and then it also took freshwater snails there, and plant matter such as medic burr.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1865 book has it feed on small-shelled mollusks, frogs, insects and the fry of fish.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "clutch-wd",
+          "wd": "P7725"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days until hatching",
+       "stat": {
+        "id": "hatch",
+        "fig": "21",
+        "unit": "days",
+        "as": "21 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "w-birth",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is in a tree: an open platform made of sticks.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In Australia, entire colonies are known to have abandoned their eggs when something small upset them.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In flight its head is always stretched out.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It also probes straight into underwater plants for prey, and above ground it seizes prey such as spiders.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "These birds have also been seen walking along with their bills trailing in shallow water beside them.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "tolerably common on the eastern and northern coast of Australia",
+       "to": "tolerably common on the eastern and northern coast of Australia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "although a rare visitant there",
+       "to": "the colony of New South Wales"
+      },
+      "why": "the state gets no fill of its own: the book has heard of the bird there only as a rare visitant, and the state lies inside Australia, which the map fills whole"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "Moreton Bay",
+       "to": "Moreton Bay"
+      },
+      "why": "a bay, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "Port Essington",
+       "to": "Port Essington"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia is filled whole, though the book speaks of its eastern and northern coast. New South Wales, where the book knows the bird as a rare visitant, has no fill of its own: it lies inside the filled Australia. Moreton Bay and Port Essington, which the book also names, are not drawn.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SLB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Solomon Islands"
+     }
+    },
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Papua New Guinea"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia is filled from a book of 1865, whole, though that book speaks of its eastern and northern coast. Indonesia, New Zealand, the Solomon Islands and Papua New Guinea are filled for one sentence of Wikipedia’s, which the first line below rests on too. New Caledonia, where the bird is a vagrant, is left plain.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Australia and New Zealand, on the Solomon Islands, in Papua New Guinea and in Indonesia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "New Caledonia has records of it too, as a vagrant: a stray visitor.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1865 book calls it tolerably common on the eastern and northern coast of Australia. Its writer got all his specimens at Moreton Bay and had seen others from Port Essington.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "He had been informed that it had been killed within the colony of New South Wales, although it was a rare visitant there.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is found widely, all across a large range.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Disturbance at breeding time upsets these birds very easily.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The world has six species of spoonbill, and this is one of them.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A study of spoonbill DNA, made in 2010, found that this bird and the black-faced spoonbill are each other’s nearest relatives.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 writer had no doubt that the fine crest is worn only in the pairing and breeding season: he had seen grown birds both with these feathers and without.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It is precisely the same with the European bird, he adds.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the black-billed spoonbill.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Its Māori name, used in New Zealand, is kōtuku ngutupapa.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Gould was the first to describe it, in 1838. He named it Platalea regia.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He noted how like the Eurasian spoonbill it is. A book of his from 1865 says it matches its European prototype in habits and disposition as closely as in general appearance.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "food1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Between the height and the weight the article gives a third measure, 74–81 cm, and does not say of what.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "a figure without a name cannot stand under a name; the book’s total length, which is close to its lower end, is shown as the book’s"
+  },
+  {
+   "say": "In a slow sweep the bill is held upright in the water.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the sentence’s two figures are shown; a third detail of the same sweep made the lead too long"
+  },
+  {
+   "say": "The 1865 book also measures the wing at 15, the tail at 5½ and the tarsi at 5½.",
+   "on": [
+    "size2"
+   ],
+   "why": "measures of a specimen that say little to a child; the length and the bill are told"
+  },
+  {
+   "say": "The prey at Lake Cowal is listed with scientific names: a genus and a family of shrimp, two families of water bugs.",
+   "on": [
+    "wp:Feeding/p2/s1"
+   ],
+   "why": "Latin names of prey are not for a child of ten; the plain names are told"
+  },
+  {
+   "say": "The 2010 study was of mitochondrial DNA, by Chesser and colleagues.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the fun fact keeps the year and the finding"
+  },
+  {
+   "say": "It swallows its prey once the bill has detected it.",
+   "on": [
+    "wp:Feeding/p1/s1"
+   ],
+   "why": "the lead already says that the bill senses and catches"
+  },
+  {
+   "say": "The 1865 book heads its account “Platalea regia, Gould”, with the English name Royal Spoonbill.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page ran past 60 statements; the line on who described the bird names Gould and the name already"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan in the article or in the 1865 book.",
+   "looked": "Wikipedia, “Royal spoonbill”, the revision of 11 October 2026: no sentence, list, table or caption names one; its one sentence of measures gives a height, a weight and, between the two, 74–81 cm without saying of what. Gould, 1865, vol. 2, pp. 287–288: a measure “wing 15”, no wingspan. Wikidata, item Q722981, as it stood on 22 November 2026, does give a wingspan: 120 centimetre, stated in a handbook. This page does not show that figure."
+  }
+ ],
+ "doubts": [
+  "The measures: the article’s sentence gives a height (about 80 cm), then 74–81 cm without a name, then a weight. The unnamed figure is not shown. The 1865 book’s total length, 29 inches or 73.7 cm, lies just under its lower end and is shown as the book’s, on one ruler with the height. Height and total length are two different measures, and the note under the ruler says so.",
+  "The book’s other measures (bill 8½, wing 15, tail 5½, tarsi 5½) carry a fraction sign or are a specimen’s details; the bill is told in a line in the book’s own way of writing it, the rest stays among the candidates.",
+  "The clutch: the article has two or three eggs. Wikidata’s “litter size” is 3, from a paper on clutch sizes; it lies at the upper end and stands in the box behind the figure.",
+  "Days until hatching: the article has 21. Wikidata has 22 days and names a handbook as its source that this site links and never copies; the figure is not shown.",
+  "The wingspan: the article names none. Wikidata’s 120 centimetre has the same handbook as its source and is not shown; the game card prints 120 as well, and a page shows only the card’s nest.",
+  "Wikidata’s one mass, 69 gram, is marked “birth weight”. It is shown as the weight at birth and named as Wikidata’s; the grown bird’s weight is the article’s.",
+  "Food: the article calls the bird carnivorous, and its list from Lake Cowal ends with plant matter taken now and then. Both are told, each where its sentence stands.",
+  "The crest: the 1865 writer supposed that it is worn only for pairing and breeding; the article has the long white plumes grow when the birds breed. The two agree; the writer’s is told as his own conviction among the fun facts.",
+  "New South Wales: the 1865 writer had been informed that the bird had been killed there, and calls it a rare visitant there. The article names Australia without parts. The page tells the book’s report in the book’s own order, as a report of 1865; a first wording, which had him informed that the bird was a rare visitant, was doubted by a second reader, since what he was told is the killing.",
+  "The map, Australia: filled whole (the area AUS, which takes in Tasmania) for the book’s words on the eastern and northern coast, since the book names no far part of the land by itself. The line under the legend says that the book speaks of that coast.",
+  "The map, New South Wales: not filled by itself. The state lies inside the filled Australia with the same legend word, so a fill of its own would change nothing on the map; and whether a “rare visitant” counts as rare or as a straggler was not clear to the writer. It stands among the places not drawn, with that reason.",
+  "The map, the lands of the article: Indonesia, New Zealand, the Solomon Islands and Papua New Guinea are each filled whole for the one sentence that names them as places where the bird lives (clause “named”). New Caledonia is not filled: the article has the bird there as a vagrant.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Who described it: the article has Gould describe it in 1838; the 1865 book is Gould’s own handbook and sets “Gould” after the name. The page says both, each with its source.",
+  "Length: 60 statements and about 1,000 words on the face; the map with its legend and its two lines takes many of them. The line on the book’s heading was taken out when the page stood at 61 and is among the candidates. Nothing was added to fill the page.",
+  "Wikipedia’s own words: the page may show 27 (5% of a short article) and shows 27: four figures as written, four lands in the map’s legend, two words under food pictures. The arc of the sweep, a fifth figure, is told in a line for that reason.",
+  "The checker’s own test of the map’s words: with the four lands in the article’s order, the map said in words ran seven words along the sentence that names them. They are listed in another order (Solomon Islands, Papua New Guinea, Indonesia, New Zealand); the map is the same.",
+  "Food pictures: the crab under “crabs”, the shrimp under “shrimp” and the frog under “frogs” are new pairs that no reader of pictures has held yet; the beetle under “insects” was read as a stand-in before."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s7",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

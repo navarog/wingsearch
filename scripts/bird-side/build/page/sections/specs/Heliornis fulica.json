@@ -1,0 +1,811 @@
+{
+ "bird": "Heliornis fulica",
+ "slug": "sungrebe",
+ "name": "Sungrebe",
+ "sources": {
+  "wikipedia": "Sungrebe",
+  "wikidata": "Q1086846"
+ },
+ "why": [
+  "The article calls the bird unique among birds for one thing: the male has pouches of skin under his wings and carries the chicks in them. So the lead is the pouch, with the count of chicks one pouch holds; what comes before it stands under Nesting, what comes after it under Behaviour.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and adult weight, and on the card’s nest. The article measures the two sexes apart, so they stand side by side on two rulers. The map is filled only for sentences that name a land of the map’s set, each with its clause."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The father’s pouches",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The male has pouches under his wings, made of folds of skin, and carries his chicks in them. Among birds, only sungrebes have such pouches.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:Pouch/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Chicks a pouch has room for",
+       "stat": {
+        "id": "pouch-n",
+        "fig": "1–2",
+        "unit": "young",
+        "as": "one or two chicks",
+        "on": [
+         "wp:Pouch/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Soon after the chicks hatch, he moves them into his pouches. There he feeds them and cleans away their droppings, until they can swim and find food on their own.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "That is why people have called sungrebes marsupial birds.",
+      "on": [
+       "wp:lead/p4/s1",
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Long, curved feathers form a wall that keeps the chicks in place while he moves. He can even dive and fly with them on board.",
+      "on": [
+       "wp:Pouch/p1/s1",
+       "wp:Pouch/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s length, typically",
+        "stat": {
+         "id": "len-f",
+         "fig": "27",
+         "unit": "cm",
+         "as": "27 cm",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male’s length, on average",
+        "other": true,
+        "stat": {
+         "id": "len-m",
+         "fig": "30",
+         "unit": "cm",
+         "as": "30 cm",
+         "on": [
+          "wp:Description/p5/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight, on average",
+        "stat": {
+         "id": "w-f",
+         "fig": "130–140",
+         "unit": "g",
+         "as": "130–140 g",
+         "on": [
+          "wp:Description/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "A male’s weight, on average",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "110–140",
+         "unit": "g",
+         "as": "110-140g",
+         "on": [
+          "wp:Description/p5/s1"
+         ]
+        }
+       },
+       {
+        "label": "An adult’s weight on Wikidata",
+        "stat": {
+         "id": "w-wd",
+         "wd": "P2067"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is mostly reddish brown, in several shades. The crown and the back of the neck are black, the chin and throat white, with white stripes down the sides of the neck.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On land or on a perch it shows legs and lobed feet with bold bands of black and yellow.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female is the more brightly coloured. She is, on average, a little smaller than the male but more strongly built.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Her face has a rufous patch at the side. In the breeding season it brightens to cinnamon-orange, and the lower half of her bill turns bright scarlet.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers quiet rivers and streams in forest, freshwater ponds, and lakes where thick plants hang over the water.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is usually a bird of the lowlands, between sea level and about 500 m, though now and then it has been recorded higher up.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It hunts snails and various arthropods, of the land and of the water, and also lizards, frogs and small fish.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "Frogs are among the animals it hunts. Seeds, like fruit, are plant food, of which it also eats some."
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It finds most of its food on the water’s surface or just above it. It may also make short dives after frogs and fish, or hunt from a low perch above the water.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "usually two to four eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "10–11",
+        "unit": "days",
+        "as": "10 to 11 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       },
+       "whose": "An unusually short time."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "The mating season begins in mid-April, early in the wet season. Breeding goes with rain and with the high water that floods its habitat.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female build the nest together, typically out of twigs, reeds and dry leaves. It is a flimsy platform, set about a metre above the water.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "Both parents sit on the eggs. The female is on the nest all night and for most of the hours of daylight; the male takes his turn in the middle of the day.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "chick1",
+      "say": "The chicks hatch blind and helpless. They have only a thin coat of down, and their feet and bills are poorly developed.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It drives itself through the water with its feet, which have broad lobes like those of grebes or coots.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Sometimes it swims with part of its body under water, like an anhinga. As it swims, its long tail lies spread like a fan on the water or just under it.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Sungrebes are shy birds that generally live alone or in pairs.",
+      "on": [
+       "wp:lead/p3/s2",
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Before and after a meeting over territory it gives its advertising call: a run of 4 to 7 hoots that descend.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "After they leave the pouch, the chicks still follow the father, and perhaps the mother too, for some time. Often they ride on a parent’s back.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-TAM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s3",
+      "from": "Tamaulipas"
+     }
+    },
+    {
+     "area": "MX-VER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "Veracruz"
+     }
+    },
+    {
+     "area": "MX-SLP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "San Luis Potosí"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "Trinidad and Tobago"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Brazilian Atlantic Rainforests"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each land in the list is filled whole. Brazil is filled for a sentence that names only the Atlantic rainforests of that land.",
+    "on": [
+     "wp:Distribution_and_habitat/p2/s3",
+     "wp:Distribution_and_habitat/p2/s2",
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s3",
+     "wp:Distribution_and_habitat/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Of Mexico, only Veracruz, San Luis Potosí and Tamaulipas are filled, the three states that the lines below name. Brazil is filled whole for its Atlantic rainforests. Ecuador is left plain: the lines below name it only as an end of the range. The coasts, the Orinoco and the Amazon in those lines have no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is the Americas, in their tropical and subtropical parts: from north-eastern Mexico to the middle of Ecuador and the south of Brazil.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "From north-eastern Mexico the range follows the coasts of the Gulf and the Caribbean south through Panama, then the Pacific coast to the middle of Ecuador. It also takes in all of the Orinoco and Amazon watersheds, the Pantanal and the Atlantic rainforests of Brazil.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Of the Caribbean islands it lives only on Trinidad and Tobago. It seems to find long stretches of salt water hard to cross.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In north-eastern Mexico it seems to be pushing its northern limit further. In the past it reached no further north than central Veracruz; by the 1940s it had settled all over Veracruz and reached into San Luis Potosí, and now it is spreading north in Tamaulipas.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It stays in its range all year and does not seem to migrate. It only leaves places that are drying out for places that are flooding.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It has a very large range, and people do not target it directly for their own use.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Yet people know very little about any of its populations, or about what puts them at risk.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Tropical wetlands also attract farming and hydroelectric projects.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con5",
+      "say": "The bird prefers heavy cover and tends to avoid people. That may limit how well it copes with the fast growth of cities in Latin America.",
+      "on": [
+       "wp:Conservation_status/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con4",
+      "say": "Still, it seems to be doing much better than its relatives. They live in parts of the world with far more people and much less protection.",
+      "on": [
+       "wp:Conservation_status/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The female is brighter and heavier, and the male does most of the caring for the young. This suggests that it is the females who court the males; nobody has seen it yet.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "New Mexico had a visitor on 13 November 2008: one sungrebe, seen at the Bosque del Apache refuge. No sungrebe had been recorded in the United States before.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A fossil bone 14 million years old, a humerus found in North Carolina, has been put down to the sungrebe’s genus, Heliornis. No finfoot fossil known is older.",
+      "on": [
+       "wp:Fossil_record/p1/s1",
+       "wp:Fossil_record/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the American finfoot.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is the only living species of its genus, Heliornis. Besides it, the family has only two species: the masked (or Asian) finfoot and the African finfoot.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The genus name Heliornis is put together from Ancient Greek: hēlios means sun and ornis means bird. The second word, fulica, means coot in Latin.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p2/s2",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Buffon, a French polymath, described the bird in 1781 from a specimen collected at Cayenne in French Guiana. He gave it no scientific name; in 1783 Pieter Boddaert, a Dutch naturalist, coined one: Colymbus fulica.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "By its DNA, the sungrebe’s nearest relative in its family is the Asian finfoot, not the African finfoot, though that one lives nearer.",
+      "on": [
+       "wp:Taxonomy/p4/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The male seems to have some control over the folds of his pouches, and can make them stiffer or softer by letting more or less fluid into them.",
+   "on": [
+    "wp:Pouch/p1/s3"
+   ],
+   "why": "the lead has its four tiles; cut for length"
+  },
+  {
+   "say": "A female’s wing tends to be 13.77 cm long, a male’s 14.1 cm on average.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p5/s1"
+   ],
+   "why": "the length of one wing, to a hundredth of a centimetre, means little to a child; the two rulers show body and weight"
+  },
+  {
+   "say": "The male is a little drabber: he has no bright ring round the eye and no orange-rufous patches on the cheeks, and his lower bill never gets as bright as hers.",
+   "on": [
+    "wp:Description/p4/s1"
+   ],
+   "why": "the page tells what the female has; said twice it would crowd the part"
+  },
+  {
+   "say": "Young birds look much like the male, a little smaller and greyer, with more white on cheeks and neck. Chicks out of the pouch wear fuzzy down, slate-grey above and white on belly and throat.",
+   "on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p7/s1"
+   ],
+   "why": "cut for length; the sentence that follows, on a bill that is slate-grey and tipped with pale yellow, does not say whose bill it is"
+  },
+  {
+   "say": "The wetlands it lives in are thick with plants, and most are freshwater.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "Habitat says as much in its first line"
+  },
+  {
+   "say": "It also eats some plant food, such as seeds and fruit.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "the picture of seeds and the line under the pictures say it"
+  },
+  {
+   "say": "The eggs are round, between buffy white and pale cinnamon, with marks of irregular shape in pale purple, ruddy brown and dark cinnamon.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "cut for length; the sentence’s word for the marks is a slip of the pen, and the line on who sits on the eggs is the part’s line on the eggs"
+  },
+  {
+   "say": "Sungrebes like to build in plants that hang low over the water, which the high water brings.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "cut for length; the nest’s place above the water is told"
+  },
+  {
+   "say": "The chicks of the African and the Asian finfoot are said to hatch far more ready for life.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the sentence’s word for such chicks is a term of science, and a plainer wording would say more than a second reader can hold against it"
+  },
+  {
+   "say": "When it moves away from a threat it gives barks and clicks that are shorter and sharper; birds that court or change places on the eggs cluck to each other quietly. In meetings it gives a yodelling quack, like grebes and like some of the ducks that dive.",
+   "on": [
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s3",
+    "wp:Vocalizations/p1/s4"
+   ],
+   "why": "Behaviour has its four tiles; the advertising call, the one with a number, stands"
+  },
+  {
+   "say": "How much mothers do for the young after they hatch is not known.",
+   "on": [
+    "wp:Breeding/p3/s3"
+   ],
+   "why": "cut for length; the line on the chicks after the pouch keeps its perhaps"
+  },
+  {
+   "say": "Its spread to the north seems to bear out its status.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "a judgement on the status, which is Wikidata’s on this page; the spread itself is told under Range"
+  },
+  {
+   "say": "Long before the land bridge at Panama arose, the forebears of sungrebes seem to have lived in North America; fossils from the Sahel suggest that finfoots began in Africa.",
+   "on": [
+    "wp:Fossil_record/p1/s2",
+    "wp:Fossil_record/p2/s1"
+   ],
+   "why": "a chain of guesses about ancestors, not about this bird; the fossil itself is a fun fact"
+  },
+  {
+   "say": "Strays met outside the known range were, as a tendency, females.",
+   "on": [
+    "wp:Food_and_feeding/p2/s4"
+   ],
+   "why": "the sentence itself only says it might be notable; three fun facts are the most a page holds"
+  },
+  {
+   "say": "The genus Heliornis was set up in 1791 by Pierre Bonnaterre, a French naturalist. No subspecies are recognised.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "cut for length; Its names has four tiles"
+  },
+  {
+   "say": "Where the finfoots belong among the cranes and rails has long been argued; newer studies put them beside the rails.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s3"
+   ],
+   "why": "a history of classification, not worth a child’s while"
+  },
+  {
+   "say": "Nothing is known of how long it lives, at what age it first breeds, or how many young die.",
+   "on": [
+    "wp:Food_and_feeding/p3/s1"
+   ],
+   "why": "a list of things not known; Conservation already says how little is known"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sungrebe”, the revision of 15 November 2026: no sentence, list, caption or box gives one; two sentences give the length of a wing, for each sex. Wikidata, item Q1086846, as it stood on 21 August 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The two sexes: one sentence has the female slightly smaller on average but more strongly built, another speaks of the females’ greater mass. The figures give a female 27 cm and 130 to 140 g, a male 30 cm and 110 to 140 g; each weight is called an average and yet written as a span. The page shows the figures as they stand, each with its sentence. The male’s weight stands in brackets after the words for an average mass, written without a space before the unit.",
+  "Wikidata’s adult mass of 135 g (its source is a paper on avian body sizes) lies inside both spans and is shown as a third row of the weight ruler. Wikidata’s litter size of 2.4 is no whole number and is not shown; its 10 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown. The clutch and the days are the article’s.",
+  "The wingspan: the article has only the length of one wing for each sex (13.77 cm and 14.1 cm), which is not shown. The card prints a wingspan of 48 cm; that is the game’s and is not shown either.",
+  "The article’s slips: it writes sports where spots of colour on the eggs are meant (the eggs’ colours are among the candidates, not on the page), subgrebes once for sungrebes, and IUNC for the IUCN. Two sentences on breeding are run together in the pinned text without a space, so the reader tool gives them one place (the first sentence of Breeding); the fun fact on courting and the line on the season both rest on it.",
+  "The sentence on a bill that is slate-grey and tipped with pale yellow stands in the paragraph on chicks and does not say whose bill it is; not shown. The opening calls the birds waterfowl; the page does not.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article states the same status and names BirdLife International with the year 2009, which is older than Wikidata’s edition: no second line beside the status.",
+  "The map rests on sentences alone. Filled, six areas, all as Lives: Tamaulipas (named: the range is growing there), Veracruz and San Luis Potosí (named: populations established there by the 1940s), Panama (named: the range runs through it, and the birds live in two of its districts), Trinidad and Tobago (named: the one exception among the Caribbean islands, from which the bird is otherwise missing), Brazil (part: the sentence has the bird all through that land’s Atlantic rainforests, named by the adjective Brazilian).",
+  "The map, Mexico: two sentences name its north-east as the end the range starts from, and three states are named as places of the bird. By the ruling of 6 Dec 2026 a land of which sentences name parts that the set has is filled in those parts and not whole; so the three states alone are filled, and the line under the map says so. The Gulf coast of Mexico south of Veracruz, which the range must follow, stays plain.",
+  "The map, Brazil: the opening names its south as an end of the range, and such an end would stand apart from the other fills. The fill rests on the other sentence, which names a part of the land outright as a place of the bird; by the answer of 7 Dec 2026 on a part that the set lacks the land is filled whole by the clause for a part, and the line under the map says which part. The same sentence names the Amazon’s watershed and the Pantanal without naming a land for them. Put to the builder as a decision.",
+  "The map, Ecuador: both sentences name its middle as the end of the range (to, through). No filled land touches it: by the rule an end that would stand apart is not filled. The answer of 7 Dec 2026 would fill a land for a part the set lacks; where the two meet the narrower holds, and Ecuador stays plain, with the line under the map. Put to the builder as a decision.",
+  "The map, not filled: the Americas as a whole (the opening names their tropical and subtropical part; the set’s area would paint both continents). New Mexico and the United States (one stray bird in 2008). French Guiana (named as the place where the specimen was collected that the bird was described from in 1781, in a sentence about its description: in passing). North Carolina (a fossil 14 million years old, of the genus). The Caribbean (the sentence means the coast of the mainland; of the islands it says the bird is missing but for Trinidad and Tobago). Costa Rica and Belize stand only in captions of pictures, which a page cannot cite. The Orinoco, the Amazon’s watershed and the Pantanal are no areas of the set.",
+  "The food pictures: the build holds no picture of a snail, an arthropod, a fish or a lizard; they are said in the first line of Food. The frog under its word has yet to be read by a reader of pictures.",
+  "The local names (Spanish, Portuguese, Guarani and others) stand in a list of the article, not in its sentences; a page cites sentences alone, so Its names has only the second English name.",
+  "Length: 59 statements and about 1,290 words on the face, more than the guide aims at. The map with its legend of six places and its two lines takes about 130 of them, the status about 40, the two rulers about 50. No statement was added to fill the page; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the one year it names, 2009, is older than the Red List edition Wikidata cites (2021.3)"
+  }
+ ]
+}

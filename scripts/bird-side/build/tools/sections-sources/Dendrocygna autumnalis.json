@@ -1,0 +1,26 @@
+{
+ "bird": "Dendrocygna autumnalis",
+ "files": {
+  "sections/wikipedia/Black-bellied_whistling_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-bellied_whistling_duck",
+   "fetched": "2026-12-07T12:42:14Z",
+   "bytes": 211679,
+   "sha256": "6ea850fc039271b1ec9e39d36446a3805fd8e591adca4691ebd433cc71e5b04b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q752461.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q752461.json",
+   "fetched": "2026-12-07T12:43:31Z",
+   "bytes": 154672,
+   "sha256": "a283939b7f8e625bf01035a313b67cb81ad705e3345bf4af81e0717e74062597",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q752461.html": {
+   "url": "https://www.wikidata.org/wiki/Q752461",
+   "fetched": "2026-12-07T12:42:50Z",
+   "bytes": 548508,
+   "sha256": "e5d04f20d94639ca59380df2ef758a8a408b46b3e918a82cf023a9cc5acd78c5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

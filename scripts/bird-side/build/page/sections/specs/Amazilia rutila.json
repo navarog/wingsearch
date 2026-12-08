@@ -1,0 +1,698 @@
+{
+ "bird": "Amazilia rutila",
+ "slug": "cinnamon-hummingbird",
+ "name": "Cinnamon Hummingbird",
+ "sources": {
+  "wikipedia": "Cinnamon_hummingbird",
+  "wikidata": "Q204066"
+ },
+ "why": [
+  "The article’s first sentence says what the bird is named for: its colour. So the lead is the colour, part by part: the cinnamon underside, the bronze green back, the tail and the wings, as the article gives them for the subspecies that carries the species’ own name.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and clutch, and the card’s nest. The article allows 38 of Wikipedia’s own words; they go to the figures (length, weight, height above the sea, clutch, the count of grown birds, the subspecies), to the lands in the map’s legend and to one food word. The song and the call are told in the page’s own words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The colour in its name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its colour gave this hummingbird its name: a brilliant brown gold.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Cinnamon to cinnamon rufous is the colour of the underside in adults of the subspecies rutila; chin and upper throat are paler.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Their upper side is a metallic bronze green.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The colour of the tail lies between rufous chestnut and a deep cinnamon rufous. Its feathers have tips of a dark metallic bronze.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Its wings are slate-coloured, brownish and dark.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9.5–11.5",
+        "unit": "cm",
+        "as": "9.5 to 11.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "5–5.5",
+        "unit": "g",
+        "as": "about 5 to 5.5 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male’s bill is red, tipped with black. A female’s is black for the most part, and red at its base.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young bird looks much like an adult. But its bill is black all over, and the feathers of its face, crown and rump are edged with rufous.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Next to rutila, the subspecies graysoni is significantly darker and larger; otherwise the two are similar.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Two more subspecies resemble rutila. In diluta the green above is slightly less intense, and the underside paler and pinker; in corallirostris the colours are richer and deeper overall.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its forests are deciduous or semi-deciduous, primary as well as secondary. It lives in thorn forest too.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "From sea level it ranges up to",
+       "stat": {
+        "id": "elev",
+        "fig": "1,600",
+        "unit": "m",
+        "as": "about 1,600 m",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "elev",
+        "label": "The highest ground it lives on"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Typically it lives at sea level or only a little higher, often near the coast and in lowlands.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In the south of its range it is also found in warmer places further inland.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar, which it takes from flowering plants of a great many kinds.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which the bird eats as well."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Usually it looks for food from the understory up to the mid-story. It will go to taller trees that are in flower as well.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is cup-shaped, made of spider web and plant material, and sits on a horizontal branch.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Under the cup of three nests from western Mexico was a small platform, made of pieces of wood.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "Kapok seed fibres made the cup; outside it had lichens, grass and bits of wood. All three nests stood in semi-deciduous forest.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is two eggs. Of its breeding phenology (the timing of its breeding), not much more is known.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is territorial: it defends the places where it feeds against other hummingbirds that intrude, and against bees and butterflies too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its song is made of chips: varied, thin and high, and slightly squeaky.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "People describe its call in two ways: as buzzy and scratchy, and as hard to sharp.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-YUC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Yucatán"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Guatemala"
+     }
+    },
+    {
+     "area": "MX-ROO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Quintana Roo"
+     }
+    },
+    {
+     "area": "SLV",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p2/s2",
+      "from": "El Salvador"
+     }
+    },
+    {
+     "area": "MX-CAM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Campeche"
+     }
+    },
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Honduras"
+     }
+    },
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:lead/p2/s3",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "NIC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Nicaragua"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Costa Rica"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Every land in the list is filled whole. Mexico as a whole is not filled. Guerrero is not filled either: its sentence is about the naming of the bird, and tells only of one specimen, collected near Acapulco.",
+    "on": [
+     "wp:lead/p2/s2",
+     "wp:lead/p2/s3",
+     "wp:Taxonomy/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for sentences of Wikipedia’s. Mexico is filled in its parts only: the three states that the legend lists. The Pacific coast of Mexico, which the first line below names, is no area of the map and has no fill of its own; the Islas Marías have none either. So in Mexico the map shows less land than the lines below tell of.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "rng1",
+     "rng2",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Mostly it is found along Mexico’s Pacific coast, on the west, and from there southwards through Guatemala and El Salvador, then Honduras, then Nicaragua and Costa Rica.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is found in Belize as well, and in three states in the south of Mexico: Yucatán, Quintana Roo and Campeche.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Everywhere in its range it is a resident: it stays the year round.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On the Islas Marías the subspecies graysoni has a restricted range that is cut off. That is why the idea has been put forward of treating it as a species of its own.",
+      "on": [
+       "wp:Taxonomy/p4/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Mature birds, by an estimate: at least",
+       "stat": {
+        "id": "pop",
+        "fig": "500,000",
+        "unit": "birds",
+        "as": "at least 500,000 mature individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large, and its numbers are thought to be stable.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its only threat seems to be that habitat is destroyed in some places.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its breeding season differs from one part of its range to another. In every month of the year, it is breeding season somewhere.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its genus name, Amazilia, goes back to an Inca heroine in a novel: “Les Incas”, by Jean-François Marmontel.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "René Lesson, a French naturalist, described it formally in 1842. He went by a specimen that he had collected in south-western Mexico, near Acapulco in Guerrero.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Lesson’s genus for the new species was Ornismya, and the name he coined Ornismya cinnamomea. But that second word was already in use: Paul Gervais had used O. cinnamomeus before, for another hummingbird, described in 1835.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1843 Adolphe Delattre, a French ornithologist, gave Lesson’s hummingbird a new name: O. rutila.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Auburn, red or golden: that is what rutilus means in Latin, and the name rutila is taken from that word.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Today the bird stands in the genus Amazilia. Lesson first introduced that genus in 1843.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Subspecies recognised",
+       "stat": {
+        "id": "subsp",
+        "fig": "4",
+        "unit": "subspecies",
+        "as": "Four subspecies",
+        "on": [
+         "wp:Taxonomy/p3/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Whether diluta belongs with rutila has been debated, since the two subspecies grade into each other.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "a question of naming that a child would not repeat; the page tells how the subspecies look and how many there are"
+  },
+  {
+   "say": "The birds of Costa Rica, Nicaragua, north-eastern Honduras and the Yucatán Peninsula are often counted with the subspecies rutila, and sometimes with corallirostris.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "which subspecies a population belongs to is told with a hedge on both sides; the Range names the lands"
+  },
+  {
+   "say": "It belongs to the tribe called the emeralds.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a name of a group with nothing told of the group; the lead keeps the sentence’s other half, the colour"
+  },
+  {
+   "say": "The outermost tail feathers have dark bronze outer edges as well.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the lead has the tail’s colour and its dark tips; a third detail of the tail is one too many"
+  },
+  {
+   "say": "The article writes the song out in syllables.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the syllables would stand only as a block of Wikipedia’s own words, and the page’s share of such words goes to the figures and the lands"
+  },
+  {
+   "say": "Wikidata’s clutch of 2 could stand as the figure of its own.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the article’s clutch stands on the face, as the newest source with a unit; Wikidata’s agrees and stands right under it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Cinnamon hummingbird”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q204066, as it stood on 27 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Cinnamon Hummingbird).",
+  "Whose colours: the article gives the plumage for the nominate subspecies (rutila) and tells the other three by how they differ from it. The page says “the subspecies rutila” where the article says nominate, and cites the sentence that names it wherever a line does so.",
+  "“Brown gold” is the article’s own word for the colour the bird is named for; the name on the card says cinnamon, which is the article’s word for the underside.",
+  "The heights: the opening says the bird is typically found at sea level or just above it, the part on habitat that it ranges up to about 1,600 m. Both are shown, each with its hedge; they do not contradict each other. The name over the figure says that the span begins at sea level: in round 601 a reader doubted a name that gave the upper end alone.",
+  "The weight is an average in the article (“on average … about”): the name over the figure says so, and the figure keeps its “about”.",
+  "The count of grown birds is an estimate with “at least” in the article; the generator knows no such hedge, so the name over the figure carries both words. “Mature individuals” is said as mature birds; the figure’s unit is the build’s “birds”.",
+  "Wikidata’s “litter size” of 2 is a whole number with a reference of its own and agrees with the article’s clutch; it stands under the article’s figure. Wikidata’s range map image has no source of its own and is a file of someone else’s: not used.",
+  "“The timing of its breeding” is the page’s gloss of the article’s “breeding phenology”, which the line keeps beside it. The article also says that the season differs across the range and that every month is breeding time somewhere; the page tells that as a fun fact.",
+  "The song: the article gives it in a quotation with syllables, and the call in two quoted descriptions, all of them another work’s words. The page tells both in its own words, keeps the adjectives and shows none of the written syllables.",
+  "The map rests on two sentences. Filled as “lives”, each whole: Costa Rica, Nicaragua, Honduras, El Salvador and Guatemala (the second sentence of the opening’s second paragraph has the bird found southwards through them; clause “named”), Belize, Yucatán, Quintana Roo and Campeche (the third sentence names Belize and the three states outright; clause “named”). Nine areas: more than the guide’s “about six”, by the ruling that every named land is drawn.",
+  "Mexico is filled in its parts only, by the ruling on parts and whole lands: sentences name states that the set has. The Pacific coast of Mexico, where the article says the bird is mostly found, is a part that the set does not have and is not drawn as such; “western Mexico” (three nests) and “southwestern Mexico” (the first specimen) are parts of the same kind. So the map shows much less of Mexico than the Range’s first line tells of; the line under the map says so.",
+  "The article’s two lists of subspecies name more states of Mexico’s Pacific side (Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Oaxaca, Chiapas, and Guerrero again). A list is no sentence: the page cannot cite it, and a map without a book is filled from sentences alone. Those states stay plain.",
+  "Guerrero is named and not filled. Its one sentence is about the naming of the bird and says that the first specimen was collected near Acapulco. The first build drew it as a place of the bird (clause “part”), since every named land is to be drawn; in round 601 a second reader answered false: the state is named only in passing, and the sentence does not say that the bird lives there. The fill was taken out, and the line under the legend says why.",
+  "Honduras is filled whole for the sentence that names the land alone; another sentence names its north-east for one population (a part the set does not have). The Yucatán Peninsula of that same sentence is no area of the set; the state Yucatán is filled for the sentence that lists the three states.",
+  "Not drawn: the Islas Marías (a cut-off population, and no area of the set).",
+  "The kind of every fill is “lives”, not “all year”: that the bird is resident stands in another sentence than those which name the lands, and a place’s reader is given only its own sentence. The Range says it in a line.",
+  "Food pictures: the build holds no picture of nectar, the main food, which is said in a line. The one picture is a beetle for “insects”, a pair a reader of pictures has already held as a stand-in.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup on a branch.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in one sentence and names no year.",
+  "Wikipedia’s own words: the page may show 38. It shows the six figures as written, the nine names in the map’s legend and one food word."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

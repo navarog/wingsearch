@@ -1,0 +1,33 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters and capitals agree. The cut-out is small: the mark after HAASTI is a small mark on the line that looks like a full stop, but at this size I cannot read it for certain (a comma cannot be wholly excluded).",
+   "words": "APTERYX HAASTI. (LARGE GREY KIWI.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Small, soft cut-out, but every word and mark could be read.",
+   "words": "Irides black; bill white horn-colour; legs and feet dark brown, changing to brownish black on the posterior aspect of the metatarsi and on the soles; claws dark horn-colour."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures agree (25.5, 4.75, 5.4, 2.75, 3.1, .75 with the point raised); the decimal points are raised points in the print as in the words.",
+   "words": "Total length 25·5 inches; bill, along the ridge 4·75, along the edge of lower mandible 5·4; tarsus 2·75; middle toe and claw 3·1; hallux or hind tarsal claw ·75."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The first letter of 'species' is a damaged letter (it shows as a blot with only part of the s); the rest of the word is clear.",
+   "words": "This species resembles Apteryx oweni in general appearance, but is distinguished by its much larger size (equalling that of A. australis), by its darker plumage, which has a strong tinge of chestnut, and by the more robust form and darker colour of the legs and feet."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "These were obtained on the high ranges above Okarita, on the west coast of the South Island, where, according to the resident natives, this large Grey Kiwi is tolerably common."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "The resident Maoris, on seeing the first examples that were brought in, said that this was the young of the Roaroa, a Kiwi said to exceed considerably in size the Tokoeka (Apteryx australis)."
+  }
+ }
+}

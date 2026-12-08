@@ -1,0 +1,26 @@
+{
+ "bird": "Lonchura punctulata",
+ "files": {
+  "sections/wikipedia/Scaly-breasted_munia.html": {
+   "url": "https://en.wikipedia.org/wiki/Scaly-breasted_munia",
+   "fetched": "2026-12-07T12:57:38Z",
+   "bytes": 356506,
+   "sha256": "7629f790f0e77bba23adde9be2768231e1b56d8e315bc3343e3b0e9d1a4ddf6a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q36197.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q36197.json",
+   "fetched": "2026-12-05T05:27:49Z",
+   "bytes": 158952,
+   "sha256": "b2cc0bcdbc76d866d3f632082390f2ccfc12d26a1901f7661b7ea1e9c5da322a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q36197.html": {
+   "url": "https://www.wikidata.org/wiki/Q36197",
+   "fetched": "2026-12-07T12:58:04Z",
+   "bytes": 563165,
+   "sha256": "4de50860e6f72a2fd3c2f28584498c12dab45eacbbaba3e1d72eb33655b68557",
+   "licence": "CC0 1.0"
+  }
+ }
+}

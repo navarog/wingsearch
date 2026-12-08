@@ -1,0 +1,1126 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male chaffinch has a strong voice. He sings from perches out in the open, and his song brings a female into his territory.",
+   "key_sha256": "0ec17129989afe1d3ffec6343b384813ad323d830c77d12db6486595d3acfcb7",
+   "note": "Grounds say \"has a strong […]\" and \"attracts a female […]\"; the line adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young chaffinch has to learn its song. If it does not hear a grown male sing in a certain period after it hatches, it never learns the song properly.",
+   "key_sha256": "c4a0f1da6ff3a40c05e09c0e7a556a12cf69f4a3f8d1ddd25f1ff3225c223d5a",
+   "note": "Matches \"if the young […].\"",
+   "rests_on": [
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male usually has two or three types of song. The song also differs from region to region, like a dialect.",
+   "key_sha256": "1ac3b954d03147fcfccd94ec775678028188462199f97f6138ce94370b01dfd1",
+   "note": "\"Males typically sing […]\" keeps its hedge as \"usually\", and \"there are […]\" carries the dialect line.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the song varies much from place to place; one of the commonest forms, it says, goes “toll-toll, pretty-little dé-ár”.",
+   "key_sha256": "bd191670ff283dadc65bf85f1c1aea773d49a5835aed55130a0d3e2086d5d493",
+   "note": "The 1899 Saunders manual says \"the song varies much in different localities, one of the commonest renderings being toll-toll, pretty-little dé-ár\". \"Forms\" for \"renderings\" is a plain-word change.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 14.5 cm",
+   "key_sha256": "d0ad5b9bdb2d2960fcd783c70e85be45a7db43169e9c874491051e702aa18c04",
+   "note": "\"about 14.5 cm […]\" gives the same number, unit and hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 24.5–28.5 cm",
+   "key_sha256": "923b0a0e269b56769a5bb2a45e0091ed24129591a90509f79c07e8404e5c9564",
+   "note": "\"a wingspan of […]\" is the wingspan, and the span is the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 18–29 g",
+   "key_sha256": "f86675cca483ba6155984a3d30603116bfc7e55195abc42701dd34a1e8dfbe6c",
+   "note": "\"a weight of […]\" gives the same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is the colourful one: his cap is blue-grey and his underparts are rust-red.",
+   "key_sha256": "c65ccb38026255b6367460fb0eeab26951e1982923546fcd663097c0b9af1c64",
+   "note": "\"The male is […]\", against \"The female is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the male in spring: forehead black, crown and nape bluish-grey, back reddish-brown, rump yellowish-green.",
+   "key_sha256": "e5294622da1b89ee6628048058491969057e12f933f9f7e905fed8f736d1e6b6",
+   "note": "The 1899 Saunders text says \"Adult male in spring: forehead black; crown and nape bluish-grey; back reddish-brown; rump yellowish-green\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is much duller, mostly grey-brown above. Both sexes have two white wing bars that stand out, and white at the sides of the tail.",
+   "key_sha256": "d2fefb90133a339417cba44bafd6803f3849211beb5c4a407e18e95acb780f1f",
+   "note": "\"The adult female […]\" is followed by \"most of the […]\", read as the female in context. \"Both sexes have […]\" carries the rest.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in wooded places, in regions whose July isotherm (a measure of how warm July is) runs from 12 to 30 °C.",
+   "key_sha256": "d848740687f8024be84b54446bef9f0bd0cc30837609ca4616748c9b2119e935",
+   "note": "The ground says it 'breeds in wooded […]'. The line gives the same span and unit, and its gloss adds no claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it common all through the farmed or wooded parts of the British Islands; it may even nest in low bushes on some of the treeless Outer Hebrides.",
+   "key_sha256": "129bb385410e82ec1af172db4fda42f8ba12f5eb9365b2ef3c88f64defe121d9",
+   "note": "Saunders 1899 says 'common and generally distributed... throughout the cultivated or wooded portions of the British Islands' and 'may even be found nesting in low bushes in some of the treeless Outer Hebrides'. The line keeps 'may' and 'some', and the book and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it eats mainly seeds and other plant matter, picked up from the ground, often in large flocks in open country.",
+   "key_sha256": "5bcb761cbfe417330b7927a8a853995d5b5da9deb5275b648e9ee5a1b9dc68d6",
+   "note": "The grounds say 'mainly eat seeds […]' and 'often forage in […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it turns to invertebrates, above all caterpillars that strip leaves. It hunts in trees and now and then catches an insect in the air. Its young get invertebrates only.",
+   "key_sha256": "7bcd402acb3720afc6098193421cc33e8e5cf9708208b60d3396d4c02c251b9c",
+   "note": "The grounds say 'especially defoliating caterpillars', 'occasionally make short […]' and 'young are entirely […]'. The line's plainer words match these.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it may be considered one of the gardener’s best friends: it pilfers fruit, vegetables and newly sown seeds, but young and old feed largely on insects and the seeds of weeds.",
+   "key_sha256": "18e3fcbff3c83d861fff7e5ed2e576fc21ec4fcef81db52cf9c61cccf6e8ffb3",
+   "note": "Saunders 1899 says 'feed largely on insects and the seeds of weeds' and 'may be considered as one of the gardener’s best friends' despite 'pilfering of fruit, vegetables and newly-sown seeds'. The line keeps 'may' and 'largely'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "128eab26dc5ff90833c3de2691f78d9d5e30f91060ce788d44337b6336c13e69",
+   "note": "The ground says 'The clutch is […]'. 'Usually' matches the hedge 'typically'.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 10–16 days",
+   "key_sha256": "74cc52cbc0df9240e4c11d31c6179665f6e68a8e263b6c38577e628e35c02b1c",
+   "note": "The ground says 'incubated for 10 […]'. The span, unit and figure name all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: 11–18 days",
+   "key_sha256": "a557ca2627034194793bfcc604007e5cd87a30ffd7cb7de8ab5a70e0b4b665fa",
+   "note": "The ground says 'fledge 11–18 […]'. Fledging marks leaving the nest, so 'days in the nest after hatching' is what the figure is.",
+   "rests_on": [
+    "wp:Breeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work alone: a deep cup of moss and grass, usually several metres up where a tree or a bush forks, with spider silk and lichen over the outside.",
+   "key_sha256": "63ec14c8440c28697d8f14bb14e3328a6f48bb242b5f07997f1098644b60dd50",
+   "note": "The grounds say 'built entirely by […]', 'deep cup', and 'lichen and spider […]'. The line's 'cup of moss and grass' simplifies the layers but says nothing against them.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest almost too well known to need describing: wool, green moss, lichens and other things felted together, lined with hair and feathers.",
+   "key_sha256": "f058ad65735bc07aa1a0d7ba24314bf4302751b5d310b79783db5744807cb41e",
+   "note": "Saunders 1899 says 'almost too well known to need description', 'wool, green moss, lichens and other substances felted together, with a lining of hair and feathers'. The line matches these words.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs: usually pale greenish-blue, clouded with reddish-brown and spotted with purplish-brown; now and then blue with no spots.",
+   "key_sha256": "6572520e1fa0743e5030672804c1ddea8d3031dedd6157b7bc36e5f9a817af41",
+   "note": "Matches the 1899 Saunders words \"usually of a pale greenish-blue, clouded with reddish- and spotted with purplish-brown, but occasionally they are unspotted blue\". \"Now and then\" keeps the hedge \"occasionally\".",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "brood1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A second brood in one year is very rare, and the pair always uses a new nest for it.",
+   "key_sha256": "5fd3cdf40f2de144b6860d729905376641c650fa79e73f35d82bd90daa028c7a",
+   "note": "Matches \"only very rarely […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s13"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "brood1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says otherwise: two broods are generally reared in the season.",
+   "key_sha256": "055117bc96b6abadd5337eee4ee1dc11139d0e56cfcdff0242186dd5f2516e0f",
+   "note": "The 1899 Saunders book says \"Two broods are generally reared in the season\", and \"generally\" is kept. \"Otherwise\" fairly marks the contrast with the line before.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Besides the song, chaffinches use from two to eight calls. Some are heard from both sexes all year, others only in the breeding season.",
+   "key_sha256": "6efbf6083605f33be857778e98355c2834da74f7cad390385b8f1e8485977f30",
+   "note": "\"Between two and […]\" and \"solely in the […]\" are carried. \"Besides the song\" brings in a song that these grounds do not name.",
+   "rests_on": [
+    "wp:Voice/p3/s1",
+    "wp:Voice/p3/s3",
+    "wp:Voice/p3/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the call-note “chissick” and the alarm-note “spink, spink, spink”, to which, it says, the bird owes one of its many local names.",
+   "key_sha256": "d1bb39b3346f4a20ad64bee9bfbcf74f2e2f0a8b58ea8bb6a598ec0c3d4fa8f0",
+   "note": "Matches \"The call-note is chissick\" and \"the familiar spink, spink, spink, to which the bird owes one of its many local names\" in the 1899 Saunders book.",
+   "rests_on": [
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch nearly naked, eyes closed. Both parents feed them, the mother most. After the young leave the nest, both go on helping to feed them for three more weeks.",
+   "key_sha256": "b2a8051f57a33e1f0fe7ba3273e12beed91b0af58683af646de4097326ca04ea",
+   "note": "Matches \"hatching nearly naked […]\", \"fledge … and disperse\" and \"assisted with feeding […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout … Europe” Europe is filled whole, with the Faroe Islands named under the map",
+   "key_sha256": "f433f35b2e541c563216593ad069b5ff40315d10b1de54d0dcef0b20ead8b530",
+   "note": "The ruling's phrase fits the book's \"throughout the temperate regions of Europe\", and the Færoes stand in the book as a wanderer's record. The ruling itself is the map owner's and is not contradicted by the grounds.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book speaks of its temperate regions. Spain, as its main part, is filled whole for its south, Iran for the forest region of Persia, and Morocco, Algeria and Tunisia for their coast; the United Kingdom and Ireland stand for the British Islands. Gibraltar and Hermon, named in the legend, have no area of their own; “About this map” lists what else is not drawn.",
+   "key_sha256": "ec36f5ef04807def7060be1779348af6a7a06b7d24d6a8587b2eb6fe4eeb7b21",
+   "note": "The fills described agree with the legend (south of Spain, forest region of Persia, coast of Morocco, Algeria and Tunisia, British Islands), and Gibraltar and Hermon do appear in the legend's words. But the grounds show only a list headed \"Named in the book, not drawn\", not an \"About this map\" section, so that part of the line is not shown to be carried.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over most of Europe, and eastward through temperate Asia into Siberia, as far as the river Angara and Lake Baikal’s south end.",
+   "key_sha256": "cf71da471afde63dd4bde4a4911042b39c461e0bf0865f93914efe0f3116a18d",
+   "note": "Matches \"most of Europe […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chaffinches of milder regions stay put all year. Those of the colder north leave for the winter and spend it further south; large numbers from northern Europe winter in Great Britain.",
+   "key_sha256": "117ce173321190c225deb7d7e5d4e53ba155cc6b2d4e6713f80eb094e878952e",
+   "note": "Matches \"birds breeding in […]\", \"winter further south\" and \"large numbers of […]\".",
+   "rests_on": [
+    "wp:lead/p2/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Predators_and_parasites/p2/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book on British birds tells of large flocks arriving from the Continent on “our east coast”.",
+   "key_sha256": "403eb526faa03372503a74c86b4bad4f3c4801de703f6f52a830d5cb78677940",
+   "note": "The grounds say \"large flocks arrive from the Continent on our east coast\" and cite Saunders' Illustrated Manual of British Birds, 1899. The line leaves out \"At that season\", which is an omission, not an addition.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the latter half of the 1800s people took chaffinches from Great Britain to several of its territories overseas. By 1900 they had settled New Zealand’s North Island and South Island, and today they are among its most common and widespread passerine birds.",
+   "key_sha256": "fea57bf16e1f9a00889b597f72d6fc9be8e1165d138994c5c08529dd52e1e582",
+   "note": "The grounds say \"introduced from Great […]\". The line keeps all of these faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is estimated to hold 130 to 240 million breeding pairs. With the birds that breed in Asia there are from 530 to 1,400 million chaffinches, and no evidence points to a serious overall fall in numbers.",
+   "key_sha256": "e3ce4d61e5f02e85d9dcc7934ec189f0a7529361984058ac34c12e023716a7fe",
+   "note": "The grounds give \"an estimated 130 […]\" and \"no evidence of […]\". The figures and the hedge are kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Going by ringed birds in a British study, a chaffinch typically lives only 3 years. The oldest on record, a bird in Switzerland, reached 15 years, 6 months.",
+   "key_sha256": "886040118ff15358ffeaebd2a66be3c05d8ec5b558058631dec48d26de13fdfe",
+   "note": "The grounds say the figures come from a British ring-recovery study and that \"the typical lifespan […]\". They also give \"the maximum age […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "trap1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chaffinch was once a popular cage bird, and wild ones were trapped and sold in large numbers. In Great Britain fewer were kept as pets after laws of 1880 to 1896 banned trapping wild birds.",
+   "key_sha256": "340f84e65b166b672de4ff7c806f0f171993b0786ba5c127d7222d2a1b9b4639",
+   "note": "The grounds say \"once popular as […]\". They also say keeping chaffinches as pets […]\".",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s7"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chaffinch gets brighter as its feathers wear. When it has moulted in autumn, the new feathers have buff tips that give the colours a brown cast; over the winter the tips wear off, and by spring the brighter colours underneath show.",
+   "key_sha256": "b7349f30fd6175e44385a3fe30c4fee8fc48a33c8c8b13be90882d02ed1b9ab3",
+   "note": "The grounds say that after the autumn moult a \"buff fringe […]\" appears and the \"ends of […]\". By spring \"the underlying brighter […]\", so brightening through wear is carried.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belgium has a traditional sport called vinkenzetting: male chaffinches compete, and the one that gives the most calls in an hour wins.",
+   "key_sha256": "eb71a23a650b0602dd64b7634a77cfcac25ea22492c21ef985867807ff1dc237",
+   "note": "The grounds say \"In Belgium, the […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One call, written “uh-weet”, is sometimes called the rain call. Recent research challenges the link with rainy weather: the call fits better with a predator being near.",
+   "key_sha256": "6f8d931b8fc7abd459de767ddfa897b912fc7d4e0c59713f2e88948ee335d24b",
+   "note": "The grounds give \"sometimes labeled rain call\" and \"correlation of this […]\". They also say it \"correlates better with […]\". The line keeps the hedge \"sometimes\" and only omits detail.",
+   "rests_on": [
+    "wp:Voice/p3/s7",
+    "wp:Voice/p3/s8",
+    "wp:Voice/p3/s9"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus named it Fringilla coelebs in 1758. Fringilla is Latin for finch; coelebs means unmarried or single. He remarked that in winter, in Sweden, only the female birds went south.",
+   "key_sha256": "f6ac75886d7906ee8b1c2578d631420c041c435b4f346e833b0b2076243aa63f",
+   "note": "The grounds give \"described by ... Linnaeus in 1758\" and \"Fringilla is the […]\", with coelebs meaning \"unmarried or single\". They also say \"during the Swedish […]\". The line omits the route through Belgium to Italy, which is an omission only.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that because the sexes partly separate for a while, Linnæus used the name cœlebs, or bachelor, in reference to the deserted males.",
+   "key_sha256": "fe4dd69086f72650f79e738023af898e4da6fd88bc0f7b4c3b32e61558f194dc",
+   "note": "The grounds say \"Owing to a partial and temporary separation of the sexes at this time, the name cœlebs, or bachelor, was used by Linnæus in reference to the deserted males\". The source is Saunders' 1899 book, so the line names the right kind of source and year.",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Chaffinch” comes from Old English ceaffinc: chaff plus finch. The likely reason: once a crop was threshed, chaffinches would sometimes pick over the heaps of waste chaff for weeks, looking for grain.",
+   "key_sha256": "b9328365e6a784c91f4a46512fcfcf7dc3dce494ba613f33df124564f8c97b63",
+   "note": "Matches \"ceaf is 'chaff […]'\" and \"were likely given […]\". The words \"likely\" and \"sometimes\" are both kept.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1899 book; “seeds” and “caterpillars” are Wikipedia’s words.",
+   "key_sha256": "4bebd2bd43acd3856dc394c58aead296dbec3c01429c49a806721d1474f6c06c",
+   "note": "\"insects\" is the 1899 Saunders word, and the beetle picture is marked as a stand-in. \"seeds\" and \"caterpillars\" come from the Wikipedia sentences.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s6",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in some of the treeless Outer Hebrides, as well as the Orkneys”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "ab6f7944ae3b227b424ca7b9f67fcca55b862aa6cc74cbd08eb2064011d6897c",
+   "note": "The book's words are \"in some of the treeless Outer Hebrides, as well as the Orkneys\". Neither name appears among the areas shown for the map's set.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “As a wanderer the Chaffinch has been obtained in the Færoes”, and the map does not draw it: a wanderer is a straggler, and a straggler’s land is not filled for itself; the islands lie inside the map’s Europe and take its colour.",
+   "key_sha256": "d97043866dc17fa47dc246f11411471e98b8c01e5d70b0b57121d7a2dae108df",
+   "note": "The book has \"As a wanderer the Chaffinch has been obtained in the Færoes\", so the islands are a straggler's land. The Faroe Islands are listed inside the map's Europe, which is filled.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “nearly up to the North Cape”, and the map does not draw it: a limit (“up to”): the book says how far north the bird occurs in summer, and a cape is no area of the map’s set.",
+   "key_sha256": "e063a4fe4831de7f8a7c94151207c2ec28c24780124c4668a29d0b2bab62f945",
+   "note": "\"in summer it occurs ... nearly up to the North Cape\" is a northern limit, and a cape is not an area of the set.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has been found as far east as Omsk in Siberia”, and the map does not draw it: a limit (“as far east as”): the book says how far east the bird has been found.",
+   "key_sha256": "fafe9dae9c866879c7a0881159a6e32c1175bfeedfb29615cd73cf9ad8d0ba33",
+   "note": "\"has been found as far east as Omsk in Siberia\" is a limit of how far east the bird has been found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; sentences of Wikipedia’s add Russia in Asia and the North and South Island of New Zealand. Europe is filled whole, and Russia in Asia whole for “Siberia”, though the first line below says most of Europe and ends the range at Lake Baikal. The Faroe Islands lie in the filled Europe, but the book knows the bird there only as a wanderer. No line below names the book’s winter lands in Africa, Lebanon or Iran.",
+   "key_sha256": "12731292f55739dd9390c8f9c5ba552286a9de65dea78ead6900274cb1bb94e0",
+   "note": "\"the book's winter lands in Africa, Lebanon or Iran\" can be read as making Lebanon and Iran winter lands. The book says \"breeds on Hermon, Lebanon, and in the forest region of Persia\", and only Africa (\"At that season it visits Egypt ... Morocco, Algeria and Tunisia\") is a winter land. The rest fits the grounds: Siberia, the North and […], \"most of Europe\" to Lake Baikal, and the Faroes as a wanderer.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "nest4",
+    "range1",
+    "habitat1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "nest3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Predators_and_parasites/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “during the breeding-season throughout the temperate regions of Europe”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout … Europe” Europe is filled whole, with the Faroe Islands named under the map. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f44a8973b5052c20b4bc3b7b2afcc8bde44a227941aa931af6bd755244a6ccf1",
+   "note": "The book says \"during the breeding-season throughout the temperate regions of Europe\". Filling Europe whole under Breeds, with the Faroes named under the map, follows the owner's ruling of 7 Dec 2026.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5a7d7f924d920dd7a2a7b5c4d0f13ddfd6786375b537c472ca19f1b84205bf62",
+   "note": "The book says the bird is \"common and generally distributed ... throughout the cultivated or wooded portions of the British Islands\", which include the United Kingdom. \"Portions\" means only a part, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "47cbfd5fac9f7234168f289225a0eedb569ed15eaccf568dad6113b3d44bda59",
+   "note": "Ireland is part of \"the British Islands\", where the book calls the bird \"common and generally distributed\". The book does not name Ireland separately, and the fill rests on the British Islands covering it.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aaebe7950bfd729997f937491bceb253a9407cdfc81bb5a4a8307333a1993582",
+   "note": "The book says that in the south of Spain the bird \"must be very local in summer, though common in winter\". That is a hedged inference about one region and does not plainly say it stays the whole year. The breeding record is near Gibraltar, which is not Spain.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia”. The legend’s word rests on: “though common in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a6f53169ce86ba2bd8fa39f9862ca9177ef2e310f7efd26700f375125413e35",
+   "note": "\"At that season it visits Egypt\" follows \"though common in winter\", so the season is winter. The book names Egypt as a place it visits then, which carries \"Winters\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia”. The legend’s word rests on: “though common in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "295c729b02fd85af492dbbee8c1e8e9cc1572881cabfe856fbf44fd9d8afd7cd",
+   "note": "\"At that season [winter] it visits ... the coast of Morocco\" names Morocco as a winter place. The book means only the coast, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia”. The legend’s word rests on: “though common in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0241623d6ca1da71b7fd871d402520ba6b6b18f310f37b0e400c05f8e6db6b9",
+   "note": "\"At that season [winter] it visits ... the coast of ... Algeria\" names Algeria as a winter place. Only the coast is meant, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tunisia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia”. The legend’s word rests on: “though common in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da49b5ab89153aafd8cb627078d3c46d41e36c31aa10f0d5d65e98daa695d3ad",
+   "note": "\"At that season [winter] it visits ... the coast of ... Tunisia\" names Tunisia as a winter place. Only the coast is meant, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Lebanon” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Our Chaffinch breeds on Hermon, Lebanon, and in the forest region of Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4f42b9e30a54558c774d022734160d146940ead0e1f43a31571e69259c211a01",
+   "note": "\"Breeds on Hermon, Lebanon\" pairs Lebanon with Mount Hermon, so it names the Lebanon mountains rather than the country. The page's rule does not fill a range of mountains.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Our Chaffinch breeds on Hermon, Lebanon, and in the forest region of Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a6304255acda9d7645dd915fa5ea6759dab35f2786d51a648f92f90f0cec56b6",
+   "note": "\"Breeds ... in the forest region of Persia\": Persia is the older name of Iran, and the book says it nests there. That the book means only a part of Iran is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Russia (in Asia)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Siberia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "dc6cf35ae40f4c9f1becc10da397b75ca3a5f2cc61304c2a778290787587583f",
+   "note": "\"Breeds ... across the Palearctic […]\" gives Siberia as a limit (\"to\"). It is unclear whether the sentence says the bird breeds in Siberia itself or only up to it.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “North Island (New Zealand)” and “South Island (New Zealand)” are filled and listed under “Lives”, for these words of Wikipedia’s: “North and South Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6580fa9f168d5f9fcfc717e387c391854cca5c8d9597ad3e97c66d22e44a3019",
+   "note": "\"had colonised both […]\" says the bird lives on both islands, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "49ac772e5d3d2bd2e3c10e4bc8658da403d5724a3ccc5d52c5b583241aeea414",
+   "note": "The sentence states only \"least concern\" by the IUCN, with no year, so it gives no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "593d3ebb6a21c99a7755ca33b6bd4bd88f507da79701b35c950473917ce8f124",
+   "note": "The sentence gives only \"classified by the […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song it has to learn",
+   "key_sha256": "b9fb823cc07a94ff91912d10060fa1eeb5b49787735fe22fab4a50dbcd81204b",
+   "note": "Thorpe's finding that the young bird \"will never properly […]\" unless it hears the adult male's song carries \"has to learn\". The other lines under the title are also about the song.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s2",
+    "wp:Voice/p1/s1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "59984cbee31daeeda46032783af67f8119e4ac85f918e78486ff0a8399701a94",
+   "note": "\"about 14.5 cm […]\" is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "c1b87368795b7cfb27628e667eb0e1e7520febbde8383d78ce48b8feec0da775",
+   "note": "\"a wingspan of […]\" is what the row names, the wings spread, not the wing alone.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "66e37729281a1f8628a3b6b44d06c46be111cb2f2897ccac9ae3856c6bf6e92b",
+   "note": "Under the title stand the length, wingspan and weight, and the colouring of male and female from the article and the 1899 book: size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "habits2",
+    "wp:lead/p1/s3",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "a466cbb4c4f96d7deb8195ffb2c4f51f04e4027fe47c82489375a077cce06dcb",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of that year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3c3ae1b7fff76a319fafa275a83625ac304cffa1ec6f3f7f9829795e710beda4",
+   "note": "Under the title stand the calls (\"between two and […]\", the 1899 call-notes) and the care of chicks by the parents, which is behaviour and voice.",
+   "rests_on": [
+    "wp:Voice/p3/s1",
+    "wp:Voice/p3/s3",
+    "wp:Voice/p3/s4",
+    "voice1",
+    "voice2",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "55720cfe54c6962ed0aa35de96e462a5b7d59582757d64e251b9d20216c42020",
+   "note": "Under the title stand the Least Concern status, the population figures, the trapping and protection Acts, and the lifespan (\"typical lifespan is […]\", maximum 15 years 6 months).",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2",
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s7"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "call1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Chaffinches use from two to eight calls. Some are heard from both sexes all year, others only in the breeding season.",
+   "key_sha256": "c93e1b66db0aab2c8229518d31d9a769936f649d9f3facf6d1dddb3a96a7fc5d",
+   "note": "The grounds say \"between two and […]\", that some are \"used […]\", and that \"others are used […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Voice/p3/s1",
+    "wp:Voice/p3/s3",
+    "wp:Voice/p3/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book speaks of its temperate regions. Iran is filled whole for the forest region of Persia, and Morocco, Algeria and Tunisia for their coast; the United Kingdom and Ireland stand for the British Islands. Hermon and Lebanon, which the legend’s words name beside Persia, are read as mountains and are not drawn. Spain, where the book has the bird in summer and in winter, is not drawn apart from Europe.",
+   "key_sha256": "e7bc7e86324479aea9358b3d9a659bc6e726a4513c0d46652bb35561b047fa6b",
+   "note": "The account of Europe, Iran, the coast of Morocco, Algeria and Tunisia, the British Islands and Hermon and Lebanon matches the legend and map. But \"Spain, where the book has the bird in summer and in winter\" drops the book's limit \"in the south of Spain\" and its hedge \"very local in summer\".",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter”, and the map does not draw it: Gibraltar is no area of the map’s set. Spain is not filled for itself: the book has the bird in its south in summer and in winter, but does not say plainly that it stays the whole year; Spain lies in the map’s Europe and keeps its colour.",
+   "key_sha256": "9d0b8e783a58bbc50b4d76033f4a9b15d103d66d734c10d58ac97f930fde2fa2",
+   "note": "What it says of Spain matches \"in the south of Spain it must be very local in summer, though common in winter\". Nothing given shows the map's set of areas, so \"Gibraltar is no area of the map's set\" cannot be checked.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “on Hermon, Lebanon”, and the map does not draw it: read as two mountains, for the book says “on”; a range of mountains is not filled.",
+   "key_sha256": "c6f0822e3634419dcacfee27b802917e3ba374e2df022759118daf44678610c2",
+   "note": "The book says \"breeds on Hermon, Lebanon\", and the map lists \"on Hermon, Lebanon\" as named but not drawn. The note gives the reading (\"on\" taken as mountains) as the page's choice.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; a sentence of Wikipedia’s adds the North and South Island of New Zealand. Europe is filled whole, though the first line below says most of Europe; the Faroe Islands lie in it, where the book knows the bird only as a wanderer. Russia in Asia is not filled, though that line takes the range into Siberia, as far as Lake Baikal. No line below names Iran, or the lands in Africa that the book has the bird visit in winter.",
+   "key_sha256": "526b002179999f655bc46001dc5c08636b74e46d286a5a6f699e9bd8c27cffbd",
+   "note": "Each point is in the grounds: the first line's \"most of Europe\", the book's \"As a wanderer … in the Færoes\", and Wikipedia's \"to the Angara […]\". None of the lines below names Iran, Egypt, Morocco, Algeria or Tunisia.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "range1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "nest3",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p2/s7",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Predators_and_parasites/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "91326fe461bee0de026c082ee8305e1cfbece2c0610bc2dc8be1271ec7585fdc",
+   "note": "Under the title stand the calls, the 1899 book's call-notes \"chissick\" and \"spink, spink, spink\", and the parents' feeding of the young. All of these are behaviour or voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Voice/p3/s1",
+    "wp:Voice/p3/s3",
+    "wp:Voice/p3/s4",
+    "voice1",
+    "voice2",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s11",
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book speaks of its temperate regions. Iran is filled whole for the forest region of Persia, and Morocco, Algeria and Tunisia for their coast; the United Kingdom and Ireland stand for the British Islands. Hermon and Lebanon, which the legend’s words name beside Persia, are read as mountains and are not drawn. The south of Spain, where the book has the bird very local in summer and common in winter, is not drawn apart from Europe.",
+   "key_sha256": "499836312557e237a06a6ada1e144a99d8f7acfea304b04464f2d456e5f5e804",
+   "note": "Most of the line matches the legend and the map: temperate regions of Europe → Europe, forest region of Persia → Iran, the coast of Morocco, Algeria and Tunisia, British Islands → United Kingdom and Ireland, and Hermon and Lebanon listed as not drawn. But the line states flatly that the bird is very local in summer in the south of Spain, where the book hedges with \"it must be very local\". Also, that Hermon and Lebanon are \"read as mountains\" is a reason the grounds do not state.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range1",
+    "habitat1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter”, and the map does not draw it: not filled for itself: the book has the bird there in summer and in winter, but does not say plainly that it stays the whole year; Spain lies in the map’s Europe and keeps its colour.",
+   "key_sha256": "deef051efb1e8c34fc09b4c49d4d17250224517a09d71324ef631da674971eb4",
+   "note": "The book says \"very local in summer, though common in winter\" and does not say the bird stays the whole year. The map shows Europe filled (Breeds) and lists the Spain words as not drawn, so the note matches its grounds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fringilla coelebs",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book speaks of its temperate regions. Iran is filled whole for the forest region of Persia, and Morocco, Algeria and Tunisia for their coast; the United Kingdom and Ireland stand for the British Islands. Hermon and Lebanon, which the legend’s words name beside Persia, are not drawn, and the south of Spain is not drawn apart from Europe.",
+   "key_sha256": "6aa8b1950acc2faf027bf90b19199a63c2043f1af692de5c715923b6327dbc05",
+   "note": "The map statement gives Breeds: Europe, Iran; Lives: United Kingdom, Ireland; Winters: Morocco, Algeria, Tunisia (and Egypt), and lists 'on Hermon, Lebanon' and the south of Spain sentence as 'Named in the book, not drawn'. The legend's own words ('temperate regions of Europe', 'forest region of Persia', 'coast of Morocco, Algeria and Tunisia', 'British Islands') match the line, and leaving out Egypt and New Zealand is no fault.",
+   "rests_on": [
+    "nest3",
+    "nest4",
+    "range1",
+    "habitat1",
+    "nest1"
+   ]
+  }
+ ]
+}

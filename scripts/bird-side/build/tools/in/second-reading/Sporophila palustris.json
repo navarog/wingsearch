@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines: '51. SPERMOPHILA PALUSTRIS, Barrows.' and '(MARSH FINCH.)'; 'Barrows.' is in capital and small letters as in the words.",
+   "words": "51. SPERMOPHILA PALUSTRIS, Barrows. (MARSH FINCH.)"
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 4·50, 2·18 and 1·70 as in the words; 'underparts' is one word in the print. A stray speck stands after 'lower' and is not a mark of punctuation.",
+   "words": "Description.—Above, from bill to rump, clear bluish ash; below, from bill to middle of breast, including lower eyelid, ear-coverts, and sides of neck, pure white; rest of underparts, rump, and upper tail-coverts bright chestnut-red; wings and tail blackish brown, edged with whitish; inner secondaries black, their tips and outer edges broadly white; a white patch across the base of all the primaries except the first two; bill and feet black, iris dark: total length 4·50 inches, wing 2·18, tail 1·70."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "'total length' ends one line and '4·50 inches' begins the next; raised point.",
+   "words": "total length 4·50 inches"
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It inhabits the marshes, where the males are frequently seen pursuing each other in the pairing-season, occasionally pausing on the top of some tall grass to pour out their delightful song."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Curly apostrophes in 'Barrows's' and 'Azara's' as in the words; 'unidentified' is divided at a line end as 'uniden-' / 'tified'; comma and dash together after 'singer'; no accent on 'Chipiu'.",
+   "words": "It is just possible that Mr. Barrows’s Finch may be Azara’s unidentified Chipiu pardo y canela (Apuntamientos, vol. i. no. 143), which has the same habits, living in the dense reed-beds of the Paraguayan marshes, and is also a delightful singer,—superior to the Goldfinch or Canary, Azara says."
+  },
+  "disc1-1": {
+   "same": true,
+   "words": "This small and beautiful Finch was discovered by Mr. Barrows in February 1880, on the Lower Uruguay."
+  },
+  "song1-1": {
+   "same": true,
+   "words": "In character this resembles that of the Black-headed Goldfinch; but has, Mr. Barrows says, a variety and sweetness far beyond the powers of that bird."
+  },
+  "female1-1": {
+   "same": true,
+   "words": "Female above uniform greenish olive, obscurely streaked with dusky; below light yellowish buff; wings and tail nearly as in male, but duller."
+  }
+ }
+}

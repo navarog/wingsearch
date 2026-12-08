@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Heliornis fulica",
+ "common": "Sungrebe",
+ "card": {
+  "id": 690,
+  "common": "Sungrebe",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 48,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Before their chicks can swim, male sungrebes carry them in folds of skin under their wings.",
+  "power": "Discard 1 [egg] to draw 1 [card]. You may discard 1 additional [egg] to draw 2 additional [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Heliornis fulica.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 16,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. In the volumes of the build none is an account of this bird: Sclater and Hudson’s book has no entry for it, and Gray’s Genera of Birds, vol. 3, leaf 363, gives the characters of the genus “Heliornis Bonn.” with two sentences on where such birds are seen and what they search for, and one line for the species. “1. Heliornis fulica.” in the British Museum’s Catalogue of Birds, vol. 23, leaves 251 to 253 (printed pages 233 to 235), is a catalogue’s entry (older names, plumage, a line of where it is found). “1. Heliornis fulica.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3 (item cu31924000110498), leaf 340 (printed page 331), has older names, a Latin diagnosis, a list of places and one paragraph with two or three sentences on how it lives (flooded swamps, swimming sunk to the head; it says that nothing was recorded of nest and eggs); that text is held as a catalogue and is no volume of the build. The other headings are other birds’ (an Indian robin, two divers, a heading of a group). The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

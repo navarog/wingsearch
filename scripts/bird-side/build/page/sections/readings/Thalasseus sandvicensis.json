@@ -1,0 +1,1064 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On coasts and islands, the colonies this tern breeds in are very dense.",
+   "key_sha256": "3e6ccfc6b9461fe7ab5a61469a82c066eb3d4fec5c0f1de15701f7ad938da1d6",
+   "note": "The source says \"breeds in very […]\". The line says just that.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only as an exception does it breed inland, and then on a large freshwater lake near the coast.",
+   "key_sha256": "14d2dbdb0aa1b208a3b1abaebde9bbceb9d17148ad789e3ef3f706430ff27939",
+   "note": "\"exceptionally inland on […]\" carries \"only as an exception\" and \"a large freshwater lake near the coast\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "gap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From nest to nest, often only: 20 […]",
+   "key_sha256": "1bd2d1a5d6eb87416bb0b573eb8faff171a667778737c4018e9dc439b1b11b7a",
+   "note": "\"often only 20 […]\": the name, the hedge \"often\", the number and the unit all match.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long one tern is: 36–41 cm",
+   "key_sha256": "b7b89651740340849122c565bc22343b4ded7f05a054de2473a33918783e57ae",
+   "note": "\"36–41 cm […]\" is the bird's length, as the name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Toward a possible predator this tern is not very aggressive. It relies on how densely the nests are packed, and on fiercer neighbours: it nests close to more aggressive birds, black-headed gulls and Arctic terns among them.",
+   "key_sha256": "9773a4c3487cb339718edadce87f003ac3f345a38ab7051b29bddd319f3e1404",
+   "note": "\"not very aggressive […]\". \"Among them\" keeps the \"such as\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 95–105 cm",
+   "key_sha256": "d08e3f97f5646c8318b3b7842aee96fd43fb334ff8ac29ef438418493f9b6d5c",
+   "note": "\"95–105 cm […]\". It is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 200–300 g",
+   "key_sha256": "0947c7712f91fe101aee32d677340110b9c32a23670b28d56d7935b920115211",
+   "note": "\"The weight ranges […]\". The line has the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is black and ends in a yellow tip; it is thin and sharp. The legs are short and black.",
+   "key_sha256": "eee9121604c94ba3c4386bbc99add250e8a7223386ab220d7340b89835e145a2",
+   "note": "\"The thin, sharp […]\" and \"Its short legs […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s bill has no yellow tip: it is blackish all through, at times yellowish at the base. Its back and wings look scaly, and its tail has dark tips.",
+   "key_sha256": "e71573fb022956828a803b9caf701afe57697a6de805d4b2c3bd12ebb7af40b3",
+   "note": "\"dark tips to […]\". \"At times\" keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings are pale grey above and the underparts are white: in flight it looks very pale. It has a shaggy black crest.",
+   "key_sha256": "d6a5759fc729120296c62bf75b7f84d0faf5930092f7ab7e36aafe7ded451d35",
+   "note": "\"upper wings are […]\". Leaving out the winter change of the crest and the darkening primaries is only an omission.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on fish and gets them by plunge-diving, almost always in the sea.",
+   "key_sha256": "acbcf97884324274ae5bf34d2f6f89be380a24d666b0243936bed305d496af82",
+   "note": "The grounds say \"feeds by plunge […]\". \"Almost always in the sea\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually dives directly. The “stepped-hover” that Arctic terns favour is not its way.",
+   "key_sha256": "f0912283c3b958c778cc5df84f3a1662b12660309c82184944a9b7942b2d2e79",
+   "note": "The grounds say \"usually dives directly […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it lives chiefly on fish, especially the sand-lance and young gar-fish.",
+   "key_sha256": "eec75e6613441ab9cf808ff4aa856e3485b93644e15a56b0890c56533e403660",
+   "note": "Saunders 1899 says \"subsists chiefly upon fish, especially the sand-lance and young gar-fish\". The year and kind of source match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "7bb543c12a0f9940ffa7d3a37b9f8a93d4de615f4259d90703ecf16b5db5adff",
+   "note": "The sentence says \"lays one to […]\", which matches 1–3 eggs and is named as the clutch.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a scrape in the ground.",
+   "key_sha256": "f8236ca8a70cf685fd50e661a6fb0aa6aafd1774e3cb737fff74e651f8fc388c",
+   "note": "The sentence says \"It nests in […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nests are often mere shallow holes scratched in the sand among sea-campion or other plants; in some places fairly solid structures of bents had been noticed.",
+   "key_sha256": "ffc08a4feb5e1b9ad457d07bca283e0d229a8b836c46d083eb65aaa840f44e40",
+   "note": "The book says \"frequently mere shallow holes ... but on Walney Island and elsewhere tolerably solid structures of bents have been noticed\". \"Often\" keeps the hedge, and \"in some places\" leaves the place unnamed without adding anything.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: many eggs are a warm stone colour, thickly scrolled and spotted with ash-grey, black or deep reddish-brown; in others the ground colour is creamy white.",
+   "key_sha256": "c8fafc697f89ca4f1071dd92d5674ec1ab8d1d8c9d07dce1da526a6788aa97db",
+   "note": "The book says \"many are of a warm stone-colour, thickly scrolled and spotted with ash-grey, black or deep reddish-brown, in others the ground-colour is creamy-white\". The line keeps \"many\".",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "eggs2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book gives the eggs’ measurements as 2 in. by 1·5 in.",
+   "key_sha256": "385d1c3305c17cb5428e4b5b2e8a87802ec788ec2ed97ec3905a38b5d90f10bd",
+   "note": "The book says \"measurements 2 in. by 1·5 in.\", which is the same number and unit.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "vocal1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a very vocal tern, and its call is loud and grating.",
+   "key_sha256": "6f644b0b2d85c2e3bb76b7fe56ceb13212cb09a5f588cd430699074787ee18a7",
+   "note": "The sentence says \"very vocal; its […]\".",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "cry1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the cry as “kirhitt, kirhitt”: hoarse and grating, and heard a long way off.",
+   "key_sha256": "effa39b988d7f580f2857f0fcf35b29ae88ab8f45e862287f7123abe69874e34",
+   "note": "Saunders 1899 says \"a hoarse and grating cry, kirhitt, kirhitt, audible at a long distance\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "flight1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls its flight strong and rapid: every stroke of the wings carries the bird a long way forward. Except when sitting on its eggs, it is usually on the wing.",
+   "key_sha256": "0044ccdca534563798b84c5fa68e92a72c0be2a756be2df34bc875d198870faf",
+   "note": "The 1899 Saunders book says 'Its flight is strong and rapid, the bird making a great advance at each stroke of the pinions; and, except when engaged in incubation, it is usually on the wing.' The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom and Ireland are filled whole for the book’s “British Islands”. France and Spain are drawn as their main parts and filled whole, though the book speaks only of France’s shores and, in Spain, of birds on passage of which some stay to nest. Not drawn: the islet near Guernsey, Sicily, the northern waters of Africa, Cape Colony, Natal and Walney Island.",
+   "key_sha256": "1dd8580c0d951b360538d8cd1ae547589532aa4a22eed1ad68162c7f4ddb5b4e",
+   "note": "The legend fills United Kingdom and Ireland for 'British Islands', and France (main part) and Spain (main part) for the book's words. The line itself says the book speaks only of 'the shores of France' and of Spain 'common on passage ... where some remain to nest'. Its not-drawn list matches the map's list: islet near Guernsey, Sicily, northern waters of Africa, Cape Colony, Natal and Walney Island.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "nest4",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This tern is a migrant that travels far. Its breeding range reaches from Europe as far as the Caspian Sea.",
+   "key_sha256": "0276604fa5639a6a64f9174d01a89392b792bf084d5e767a9b316de629932820",
+   "note": "'Sandwich tern is […]' and 'It breeds in […]' carry both sentences.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it is found in the Mediterranean and along the coasts of Sri Lanka, India and Africa.",
+   "key_sha256": "8e87e42515c44821d527d398c1189af1278b0905fea94808147ece6bf37c1a24",
+   "note": "'winters in the […]'; only the order of the lands differs.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "dist",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far Great Britain’s breeding terns migrate: over 10,000 km",
+   "key_sha256": "b439b28145905497667ba97f20aa5703fe9a7aed3bbf5ca47a3dd1e0fdaf1467",
+   "note": "'those breeding in […])'. The figure, the unit and the hedge 'over' are kept, and it is said of the British breeders' migration.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Different breeding groups have different winter homes. Terns that breed in Great Britain go to Africa’s west coast, between Senegal and South Africa; those of the Caspian Sea’s coasts go to the Indian Subcontinent, as far south as Sri Lanka.",
+   "key_sha256": "37318f8b9691ddf43a36c71bb28144a0e05e826141042e1b2ef3add75caf6333",
+   "note": "'Different breeding populations […].'",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a regular visitor to the British Islands: it comes to some places towards the end of March, to the east coast usually about the middle of April, and leaves for the south early in autumn.",
+   "key_sha256": "5e905e1ee0344fc7b343a1e056a451c5fa78662193c2e79b57fb308ccf2f93c1",
+   "note": "The 1899 book says 'a regular visitor to the British Islands; arriving in some localities towards the end of March, though on the east coast usually about the middle of April, and leaving for the south early in autumn'. The hedges 'some', 'usually' and 'about' are kept.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sandwich Terns in the world, an estimate: 460,000–500,000 birds",
+   "key_sha256": "d53f6e0b666a7443284eb713ae0b9421be852aed13808a87698d8459958d7c31",
+   "note": "'a population estimated […]'. The span is the same and the hedge is kept as 'an estimate'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "flu1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding so close together made these terns highly vulnerable to the bird flu outbreaks of 2021–2023. In 2022 great numbers died in many colonies of north-western Europe.",
+   "key_sha256": "060cceb9cea0e576b48aa2705c40beb0a33d539c7a5452d09c16cbc833b05514",
+   "note": "'habit of breeding […]'. Calling HPAI 'bird flu' is only plainer wording.",
+   "rests_on": [
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "flu1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Death was more likely for older birds. With these more experienced birds lost, breeding is likely to go less well in the future.",
+   "key_sha256": "c5d88af323e898a6e76d79b5dcb5be6d2c4b0cf57f828518d72254c371ce5f72",
+   "note": "'Older birds were […]'. The hedge 'likely' is kept, and leaving out the last clause is allowed.",
+   "rests_on": [
+    "wp:Status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "aewa1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An agreement to conserve the migratory waterbirds of Africa and Eurasia, known as AEWA, applies to the Sandwich Tern.",
+   "key_sha256": "2541d008b97d2563d3fc2a73e1371ef7c63cf4bc7dbb586aad3804d062efac96",
+   "note": "The grounds say the Sandwich tern […] AEWA applies. The line gives the agreement's name in plainer words.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As part of courtship, a male offers a fish to a female.",
+   "key_sha256": "e3985b661cbfdf9f44e744730f7edeb755b6c56db905b958214abc1edd1ffaca",
+   "note": "The grounds say \"The offering of […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s black forehead does not last the year. After the moult of July and August it is largely white through autumn and winter; the black returns with the moult of spring, in February to March.",
+   "key_sha256": "ab96d239770786ad7e7b9bce9d3929e98ac0e9ef19cd586754c280fc5251cc7b",
+   "note": "The grounds say the forehead becomes \"extensively […])\" and the black is \"regained in […]\". \"Largely white\" keeps the sense of \"extensively\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in June the black on the forehead begins to shrink, and by the end of August much of it is gone; the nape stays mottled all winter.",
+   "key_sha256": "5b1d14909d95f7f6bfe4cfcbf2955b2243144ac36f44dce751b1e87e06c1b941",
+   "note": "Saunders 1899 says that in June the black \"begins to diminish, and much of it has disappeared by the end of August, but the nape remains mottled throughout the winter.\" The kind of source and the year match.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says fishermen knew this bird simply as “the Tern”; other kinds went under the general name “Sea-Swallows”.",
+   "key_sha256": "b7a4d1eb59b12a9ba460ae735be6bcf27f2093b9f275179dda095667c31fdaec",
+   "note": "Saunders 1899 says \"By fishermen this species is distinguished as 'the Tern,' and other species pass under the general name of 'Sea-Swallows.'\"",
+   "rests_on": [
+    "name2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ornithologist John Latham first described it, in 1787, under the name Sterna sandvicensis.",
+   "key_sha256": "a04d73ec270d84351f993729d7088744c4f76a807aadd9acaa4d6d30e981ebed",
+   "note": "The grounds say it was \"originally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sandwich in Kent is behind both names: the English one and “sandvicensis”.",
+   "key_sha256": "5c3d958c58cff5ee0c4cb89471ef1f3c1d18268b6679fa001edb38828d307afe",
+   "note": "The grounds say \"sandvicensis, like the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in the genus Thalasseus, a name made from thalassa, the Greek for “sea”.",
+   "key_sha256": "12d6fec2e4d406427fb2f94bf53cad7c74c86630569b99ad69a337a264ae5806",
+   "note": "The grounds say the bird was \"moved to […]\" and that \"The current genus […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Sandwich Tern. Sterna cantíaca”. It says the bird takes its name from the place where it was first observed, in 1784.",
+   "key_sha256": "a7d687d0cf7243a6f46492404e312f8511be79393301528cf49fa1c41c5e942a",
+   "note": "The 1899 book's heading reads \"THE SANDWICH TERN. Sterna cantíaca\". The book says the bird \"derives its name from the place where it was first observed in 1784\".",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that breed on North America’s Atlantic coasts and in the north and east of South America were once counted as Sandwich Terns. Today they are treated as a species of their own, Cabot’s tern.",
+   "key_sha256": "bb1294383312039e5b82853776367bb04083af91e97b02a6848bf727682cfb48",
+   "note": "The grounds say \"Two former subspecies […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is often nearer to the next one than the bird is long.",
+   "key_sha256": "287d8aa14c3c0e492234787e03fa5492007678b1f2416b53e2a994155f19f156",
+   "note": "The nests are \"often only 20 […]\" apart and the tern is \"36–41 cm\" long, so they are nearer than its length. The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s three measures are in inches: 16 for the length, 12 for the wing and 2·5 for the bill.",
+   "key_sha256": "74c5f0fcebe76bfe7fcaa7f24fd658c9e9ce43783bf150f067363cc1e9d75f6e",
+   "note": "The 1899 book gives \"Length 16 in.\", \"wing 12 in.\" and \"bill 2·5 in.\", all in inches.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "number3",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in 1898 several pairs bred on an islet near Guernsey”, and the map does not draw it: an islet near the island, not the island itself, and a few pairs in one year: a small flock apart from the rest is not filled.",
+   "key_sha256": "49eb0115ab1703c25b775882344ec151476222548d807d50c13dae20ab189221",
+   "note": "The book says \"in 1898 several pairs bred on an islet near Guernsey\": an islet near the island, in one year. \"A few pairs\" is a fair plain word for \"several pairs\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “perhaps in Sicily”, and the map does not draw it: a hedge (“perhaps”): the book is not sure that any nest there.",
+   "key_sha256": "41ef41133e099592db0929be87f27e4fd8a64ecb814ccda230e9d2453e2b305e",
+   "note": "The book says \"and perhaps in Sicily\", so the hedge \"perhaps\" is rightly read as uncertainty about nesting there.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “frequents the northern waters of Africa”, and the map does not draw it: waters off a part of a continent, told by a direction; the book names no land of the map’s set there.",
+   "key_sha256": "bc20b5af2675e8bd44d582c4f3dd2410232b7103022fb92d09d9686c87059442",
+   "note": "The book says \"frequents the northern waters of Africa\": waters, told by a direction, with no country named.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “going down the west coast in winter as far as Cape Colony, and reaching Natal on the east”, and the map does not draw it: a direction and two limits (“as far as”, “reaching”): the book says how far along Africa’s two coasts the bird goes in winter, and the two names are the ends of that reach.",
+   "key_sha256": "74579812671b8ce87adab3fe0d5190fe114c653e98fb51bdc97476940c2d1d3e",
+   "note": "The book says \"going down the west coast in winter as far as Cape Colony, and reaching Natal on the east\". The two names are limits of the winter reach.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on Walney Island”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "146aa81709369d875d3ff36b92f210e4b1f2ba61d6d2f6b90270202ced02134e",
+   "note": "The book names \"on Walney Island\" as a place where nests were noticed. That is an island name, not a country or area of the map's set as far as the grounds show.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from two sentences of Wikipedia’s. The book’s lands are the United Kingdom and Ireland (its “British Islands”), France and Spain as their main parts, Sardinia and the Canaries; each is filled whole, though the book says less of France (its shores) and of Spain (birds on passage, of which some nest). England, Scotland and Wales are marked “Breeds” for Wikipedia’s “Great Britain”. India and Sri Lanka are filled whole as winter lands, though the sentence names only their coasts. Africa is left plain: the sentence names only its coasts, a small part of so large a land, and Senegal and South Africa, the two ends of the winter coast in a line below, would stand apart from the other fills. Europe as a whole, north-western Europe and the Indian Subcontinent are not filled as such; the Caspian Sea and the Mediterranean are seas. North America and South America, named under “Its names” for another bird, Cabot’s tern, are left plain.",
+   "key_sha256": "11ee8f343bee54b246c39c77c55122ab85154baf86436150c1b2c1a937e38d27",
+   "note": "The fills match the map's own words: Lives UK, Ireland, France (main part); Breeds Spain (main part), Sardinia, Canary Islands, England, Scotland, Wales; Winters India, Sri Lanka. The reasons agree with the book and the sentences (\"shores of France\", \"some remain to nest\", \"breeding in Great Britain\", \"coasts of Africa […]\"). That the Cabot's tern line stands under \"Its names\" is not shown by the grounds but does not change the substance.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "nest3",
+    "nest4",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s2",
+    "range1",
+    "wp:Status/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a regular visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0b7416fef0fc961a3bdce2f392c0bb9f822efda66bb212f23204ff374607c799",
+   "note": "The book says the bird \"is a regular visitor to the British Islands\". The United Kingdom lies wholly within the British Islands, and \"regular visitor\" says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a regular visitor to the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2bc7a0f0137bf481db998400bd01b29e7048fcf0f57c84dbde2a34a8f6a74869",
+   "note": "Ireland lies within \"the British Islands\", of which the book says the bird \"is a regular visitor\". That says it is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “On migration it visits the shores of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a8a7f2eca4707f3aa0fab651f9f0ae535d95d93914317d73b250ea93fd1e6813",
+   "note": "The book says \"On migration it visits the shores of France\", so the bird is found in France, which fits \"Lives\". It means only the shores, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Spain, where some remain to nest, as they do in Sardinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5ea27edbb8fbfdeeab39dd53d283babcf2f280ac7af4041c59839b7424b9417",
+   "note": "The book says of Spain \"some remain to nest\", which is breeding there. It means only some birds and a part of the land, which the rule allows.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sardinia” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Spain, where some remain to nest, as they do in Sardinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9cfc097796cb4e626f293f09200340288bc58ee749baa04cccdbd8272b4d4f30",
+   "note": "The words \"as they do in Sardinia\" refer back to \"remain to nest\", so the book says the bird nests in Sardinia.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “It nests in the Canaries”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4cab6d4268731c7c5ba4e9de92928b59aded0abc0a71f3721d9ca9eae469307d",
+   "note": "The book says \"It nests in the Canaries\". \"Canaries\" is a shorter name for the Canary Islands.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “England”, “Scotland” and “Wales” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Great Britain”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3e6af99023d8efabb1e258db603be031748dbbb919f8a7b322dc830aba3c0476",
+   "note": "The sentence speaks of \"those breeding in […]\", naming the land as a breeding place with no hedge. Great Britain holds England, Scotland and Wales, so all three fill by the ruling of 6 Dec 2026.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Winters”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0b756229e89f26e08fbbfaf5792678e7871dc55e2bfe7642b3af58360f0d1af2",
+   "note": "The sentence says it \"winters ... on the coasts of ... India\". The coasts are a part of India, and the page's rule fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Winters”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c5609b52e8ed1c8ca2cb479878040bbe5d3fab767735c1648015a3ad5fd3bca7",
+   "note": "The sentence says it \"winters ... on the coasts of ... Sri Lanka\". The coasts are a part, and the page's rule fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "77b8b5a27f4e9e909d2492c2d64813cecbab7c4db56d72fc1f12a119a68d8bc8",
+   "note": "The sentence names only a decline criterion (\"not believed to […]\"). It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f769d49e466a9ea7db2c1a71383cbb11ca30047ccbc4cb8781a9e55538d4b24e",
+   "note": "The sentence says \"evaluated as least concern\", the same status as Wikidata's, and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crowded colony",
+   "key_sha256": "a9cc653ee394a5c18d1b0b4d1a89b84d609689ba8811364699035e9f38e169d4",
+   "note": "\"breeds in very […]\" and \"the sheer density […]\" carry the title \"The crowded colony\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a8e2caf9728b9687000615c6339eb32790577569a23215e989c6a394ea584a98",
+   "note": "The figure 36–41 cm is the bird's length: '36–41 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "96d241b2f4f629008954f7f61a252a3305f90f98f43c6874ce9f18e1a36b2a7b",
+   "note": "The figure 95–105 cm is the wingspan: 'with an 95 […] the name 'Its wings, spread' fits.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1899 book",
+   "key_sha256": "2aa0fb6903887ec1c56483988008b3256d5269feac45a2f85622510f8ebed1ea",
+   "note": "'Length 16 in.' is cited to Saunders, An Illustrated Manual of British Birds, 1899, and 16 in is about 40.6 cm.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing in an 1899 book",
+   "key_sha256": "bb50c613ed4eb811eba7b177c01eb4ed0b1082e4f13b4ba2236c0dc779c50828",
+   "note": "'wing 12 in.' is cited to the 1899 Saunders manual, and 30.5 cm is the wing, not the wingspan, as the name says.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill in an 1899 book",
+   "key_sha256": "b6c85e92cc319fc758ec9fb49c6897be7dad4178714442b0fcd443791280d468",
+   "note": "'bill 2·5 in.' is cited to the 1899 Saunders manual; 6.3 cm is a close rendering of 2.5 in (6.35 cm).",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2a4b0f58a728c923c855449e3c029c0de233424e52d197903d31e92e0d0b848e",
+   "note": "Everything under the title is size (wingspan, weight, the 1899 length, wing and bill) or look (bill, legs, juvenile, plumage, crest), all from the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "number1",
+    "number3",
+    "number2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "965ee6040da30a23766c6b54178b7d2dfa6627cb91c012a94198df5f3e52b9d4",
+   "note": "The quotation 'usually 2 and rarely 3' is from Saunders' 1899 Illustrated Manual of British Birds, a book of that year.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "'The game card: nest: ground.'",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How Wikipedia writes the call",
+   "key_sha256": "269610989caa00aac60fd28184c99cb0eef8a61d7dde3af275f6e83adaec5f67",
+   "note": "The block is Wikipedia's own sentence: 'its call is […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9f6aef974416197b778c6e76f09188ffff299fa3d2b3a43d33eeb1e54765a726",
+   "note": "What stands under the title is the voice (Wikipedia's 'very vocal ... loud grating' and the 1899 'kirhitt') and behaviour (the 1899 account of flight and of being usually on the wing).",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "voice1",
+    "wp:Description/p4/s1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and from two sentences of Wikipedia’s. The book’s lands are the United Kingdom and Ireland (its “British Islands”), France and Spain as their main parts, Sardinia and the Canaries; each is filled whole, though the book says less of France (its shores) and of Spain (birds on passage, of which some nest). England, Scotland and Wales are marked “Breeds” for Wikipedia’s “Great Britain”. India and Sri Lanka are filled whole as winter lands, though the sentence names only their coasts. Africa is left plain: the sentence names only its coasts, a small part of so large a land, and Senegal and South Africa, the two ends of the winter coast in a line below, would stand apart from the other fills. Of Europe, where the first line below has the breeding range begin, only the book’s lands are filled. North-western Europe and the Indian Subcontinent are not filled as such; the Caspian Sea and the Mediterranean are seas. North America and South America, named under “Its names” for another bird, Cabot’s tern, are left plain.",
+   "key_sha256": "e499d33ed2b07ab416771d88965ef40eac954a3ccaf4238dfa1a80dc9d9c387e",
+   "note": "Most of the note matches the map's own words: Lives for UK, Ireland and France (main part); Breeds for Spain (main part), Sardinia, the Canary Islands, England, Scotland and Wales; Winters for India and Sri Lanka. It also matches the book's \"shores of France\" and \"common on passage in Spain, where some remain to nest\", and the Wikipedia sentences on Great Britain and on \"the […] ... India, and Sri Lanka\". But nothing in the grounds shows that the Cabot's tern line stands under a heading \"Its names\", so that placement cannot be checked.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "nest3",
+    "nest4",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s2",
+    "range1",
+    "wp:Status/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from two sentences of Wikipedia’s. The book’s lands are the United Kingdom and Ireland (its “British Islands”), France and Spain as their main parts, Sardinia and the Canaries; each is filled whole, though the book says less of France (its shores) and of Spain (birds on passage, of which some nest). England, Scotland and Wales are marked “Breeds” for Wikipedia’s “Great Britain”. India and Sri Lanka are filled whole as winter lands, though the sentence names only their coasts. Africa is left plain: the sentence names only its coasts, a small part of so large a land, and Senegal and South Africa, the two ends of the winter coast in a line below, would stand apart from the other fills. Of Europe, where a line below has the breeding range begin, only the book’s lands are filled. North-western Europe and the Indian Subcontinent are not filled as such; the Caspian Sea and the Mediterranean are seas. North America and South America, which this page names only for another bird, Cabot’s tern, are left plain.",
+   "key_sha256": "576c0b7f266789ec84b405138d0fe340916e5bee67708e6bbfda12f557e11284",
+   "note": "The note matches the map's rule text: Lives for United Kingdom, Ireland and France (main part); Breeds for Spain (main part), Sardinia, the Canaries, England, Scotland and Wales; Winters for India and Sri Lanka. It also matches the grounds: the book's 'British Islands', 'shores of France', 'common on passage in Spain, where some remain to nest', and Wikipedia's 'Great Britain' and 'coasts of … India, and Sri Lanka'. Its remarks on Africa, Europe and the Americas (named only for Cabot's tern) agree with the sentences given.",
+   "rests_on": [
+    "range1",
+    "nest3",
+    "nest3",
+    "nest4",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s2",
+    "range1",
+    "wp:Status/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "An 1899 book gives the bill as 2·5 inches long.",
+   "key_sha256": "6d412cbda8aa8a0a750b7659e1ab7b44b90882fadcb1dd60a363b03abf025ba1",
+   "note": "The 1899 book (Saunders, An Illustrated Manual of British Birds) prints \"(bill 2·5 in.)\", which matches the line's source, year and figure.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The book’s two measures are in inches: 16 for the length and 12 for the wing.",
+   "key_sha256": "5809d46baa04e0a2fddd1c127ef903c30255b74252740bf4ecb5da0b1af06922",
+   "note": "The book gives \"Length 16 in.\" and \"wing 12 in.\", and these are the two book figures beside the note (40.6 cm and 30.5 cm). The book's bill figure is shown elsewhere.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "number3"
+   ]
+  },
+  {
+   "bird": "Thalasseus sandvicensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ff6a077659aa99ec4f70235b8b2b0168cf4c9d7571bedb2fb8927e58b2650d47",
+   "note": "Under the title stand wingspan, weight, the book's length, wing and bill, and sentences on bill, legs, plumage, crest and the juvenile. All of these are size and look, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "number1",
+    "number3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "size2",
+    "wp:Description/p2/s3",
+    "wp:lead/p2/s1",
+    "wp:Description/p2/s5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Callaeas wilsoni",
+ "files": {
+  "sections/wikipedia/North_Island_k%C5%8Dkako.html": {
+   "url": "https://en.wikipedia.org/wiki/North_Island_k%C5%8Dkako",
+   "fetched": "2026-12-07T14:24:55Z",
+   "bytes": 193964,
+   "sha256": "6f4a985c78da147aee8e2039afb12a9aca55fdb6345395e5335e28f18b4eef1a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q12255595.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q12255595.json",
+   "fetched": "2026-12-05T05:49:22Z",
+   "bytes": 100161,
+   "sha256": "d0e781905c4d89100af8f16f2407f80cf3c21270de9312a2b9350e65884f060f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q12255595.html": {
+   "url": "https://www.wikidata.org/wiki/Q12255595",
+   "fetched": "2026-12-07T14:25:00Z",
+   "bytes": 379773,
+   "sha256": "12bbe62ea95ec7926f5602ef68173868233d2718e9d251e0d5a97c7fb442bdc4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

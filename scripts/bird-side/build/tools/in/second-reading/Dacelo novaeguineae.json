@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The second line is set in small capitals with larger initials (GREAT BROWN KINGFISHER.), taken as type style; the first line is in full capitals as in the words.",
+   "words": "Sp. 60. DACELO GIGAS. Great Brown Kingfisher."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "A small speck stands under the s of 'Aborigines'; taken as dirt, not print.",
+   "words": "Gogo-bera, Aborigines of New South Wales."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The Dacelo gigas is a bird with which every resident and traveller in New South Wales is more or less familiar, for, independently of its large size, its voice is so extraordinary as to be unlike that of any other bird."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'dis-persed' is divided at a line end.",
+   "words": "It frequents every variety of situation; the luxuriant brushes stretching along the coast, the more thinly-timbered forest, the belts of trees studding the parched plains, and the brushes of the higher ranges being alike favoured with its presence; over all these localities it is rather thinly dispersed, being nowhere very numerous."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'mam-malia' is divided at a line end. The mark after 'diet' is a colon and the marks after 'substances' and 'leisure' are semicolons, as in the words.",
+   "words": "Its food, which is of a mixed character, consists exclusively of animal substances; reptiles, insects, and crabs, however, appear to be its favourite diet: it devours lizards with avidity, and it is not an unfrequent sight to see it bearing off a snake in its bill to be eaten at leisure; it also preys on small mammalia."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The last e of 'tree' is slightly broken but readable.",
+   "words": "When the young are hatched, it defends its breeding-place with great courage and daring, darting down upon any intruder who may attempt to ascend the tree."
+  },
+  "name7-1": {
+   "same": true,
+   "words": "Laughing Jackass of the Colonists."
+  },
+  "eggs1-1": {
+   "same": true,
+   "words": "The Dacelo gigas breeds during the months of August and September, generally selects a hole in a large gum-tree for the purpose, and deposits its beautiful pearl-white eggs, which are one inch and nine lines long by one inch and five lines broad, on the decomposed wood at the bottom."
+  },
+  "sexes1-1": {
+   "same": true,
+   "note": "'gene-rally' is divided at a line end.",
+   "words": "The sexes present so little difference in the colouring of their plumage, that they are scarcely distinguishable from each other; neither do the young at a month old exhibit any great variation from the adult, the only difference being that the markings are somewhat darker and the brown more generally diffused."
+  },
+  "captive1-1": {
+   "same": true,
+   "words": "It bears confinement remarkably well, and is one of the most amusing birds for the aviary with which I am acquainted: many examples have been brought alive to England; and several are now living in the Gardens of the Zoological Society of London."
+  }
+ }
+}

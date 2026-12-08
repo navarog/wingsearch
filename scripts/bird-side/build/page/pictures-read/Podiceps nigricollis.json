@@ -1,0 +1,25 @@
+{
+ "bird": "Podiceps nigricollis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf1085",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one bird standing upright on a grassy bank beside water, with reeds and a bush behind it. Its neck and back are dark and its underside is white; the head, turned to the right, has a thin pointed bill and a pale patch of feathers behind the eye.",
+   "agrees": true,
+   "remark": "The figure shows one grebe standing upright on a grassy bank at the edge of water, with reeds at the left and a leafy bush behind it at the right; crown, neck and back are dark, a white strip of the underside runs down its right edge, and the head is in profile to the right with a thin pointed bill and a pale fan of feathers behind the eye. Everything the line says can be seen, and it says nothing that is not there. It leaves out that the bird is seen from behind and a little from the side, that the eye is pale with a dark pupil, that one lobed foot is stretched out to the right at the water's edge, and that the cut is an unframed vignette with no lettering in it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf1085",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 723, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The number printed at the top right of the page is 723, beside the running head PODICIPEDIDAE, and the figure fills the upper part of the page, above the heading THE BLACK-NECKED OR EARED GREBE. I searched all four quarters and read no name, initials or monogram: the only small marks are zigzag grass strokes at the lower left and loose scrawls on the bank below the foot and among the plants at the bottom edge, none of which form letters. The author Saunders and the year 1899 cannot be seen on these pictures, so they are not judged; the rest agrees.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

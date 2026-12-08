@@ -1,0 +1,25 @@
+{
+ "bird": "Tachybaptus ruficollis",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf1089",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of two small water birds. The nearer one swims on the water, dark and seen from the side, with a short pointed bill; the other stands upright behind it among reeds and leafy plants, with a pale front, a darker cap and back, and its bill pointing down.",
+   "agrees": true,
+   "remark": "The figure is an unframed black-and-white wood-engraved vignette of two grebes: a dark one swimming in the foreground, seen from the side with a short straight pointed bill, and a paler one standing upright on the bank behind it among grass tufts, fern-like leaves and bushes, with pale throat, breast and belly, a darker cap and back, its head bowed and its bill pointing down toward the swimmer. Everything the line says can be seen and it says nothing that is not there. It leaves out that the swimming bird faces right, has a pale spot at the corner of its bill and trails one lobed foot on the water behind its tail, that a dark stone or clod lies in the water at the left, and that a bare twig rises beside the standing bird.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf1089",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 725, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PODICIPEDIDÆ. and the printed page number 725, and the figure sits in the upper part of the page, directly under that head and above the heading THE LITTLE GREBE., so the page number and the place are right. I searched all four quarters and read no name, initials, monogram or title on the figure; the only letter-like thing is one tiny N-shaped zigzag stroke with a tick at the far right edge of the plants (upper right of quarter 4), which I take for a loose grass stroke like the zigzags under the swimming bird's chin and not for lettering. The author Saunders and the year 1899 are printed nowhere on these pictures and cannot be judged from them.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

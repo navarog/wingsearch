@@ -1,0 +1,32 @@
+{
+ "bird": "Platalea regia",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a domed shell on top, two round eyes, two big claws held in front; no walking legs drawn (could also be: a clam or a face peeping from under a hat; crab is much likelier)",
+   "verdict": "fits",
+   "note": "I read it unprompted as a crab seen from the front, with domed shell, two eyes and two big claws.",
+   "round": "icons-06b"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top, wide body, bent hind legs at the sides, webbed feet (could also be: a toad)",
+   "verdict": "fits",
+   "note": "It is plainly a sitting frog seen from the front, with bulging eyes and webbed feet.",
+   "round": "icons-06b"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "shrimp",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side: curled body in segments, pointed head with a round eye, long feelers, small legs, tail fan below (could also be: a crayfish or small lobster; shrimp is likelier (no big claws))",
+   "verdict": "fits",
+   "note": "I read it unprompted as a shrimp or prawn: curled segmented body, feelers, tail fan and no big claws.",
+   "round": "icons-06b"
+  }
+ ]
+}

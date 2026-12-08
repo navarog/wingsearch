@@ -1,0 +1,52 @@
+{
+ "bird": "Sturnia pagodarum",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "not very well known in Ceylon, being confined to the dry parts of the island",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "nests, I am informed, in holes of trees; the same is the case in Northern India",
+   "fact": "map2"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "In the lower regions of Nepal",
+   "fact": "map3"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Cashmere, and also in the lesser ranges of the latter province",
+   "why": "the book calls it a province, and has the bird there on another writer’s word",
+   "fact": "nd1"
+  },
+  {
+   "words": "has lately been procured at Trainhee in Sindh",
+   "why": "named for one record: the book says only that the bird has lately been procured at one place there",
+   "fact": "nd2"
+  },
+  {
+   "words": "In Burmah it is replaced by S. burmanica and S. nemoricola; but Jerdon states that it is found in Assam and Arrakan, whether correctly or not I am unable to say",
+   "why": "in Burmah, the book says, two other birds take its place; Assam and Arrakan it has from another writer and cannot say whether he is right",
+   "fact": "nd3"
+  },
+  {
+   "words": "to Lower Bengal it is a casual visitor at the end of the hot season",
+   "why": "the book calls the bird a casual visitor there",
+   "fact": "nd4"
+  }
+ ]
+}
