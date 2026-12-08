@@ -3713,8 +3713,15 @@ The pages come in batches, and nothing here is written for a number of them: a t
   And a press beside an open box that lands on the page's ground closes the box and not the page (`boxOpen()` in `BirdCardDetailComponent`).
   A browser that does not know the popover (Firefox before 125) gets the part without the boxes and their "i"; every source is still named in the list at the end.
   **On a phone the box behind a wingspan can be narrower than a word in it**: the address that Wikidata names as its source, which has no place to break.
-  On two pages the box then scrolls sideways by 2 and 3px (the Red Crossbill's and the Bearded Reedling's, at 390px).
-  That is the pages' own style, so it is not mended on the site: `e2e/bird-side.spec.ts` pins the two boxes by name (`KNOWN_TO_SCROLL`), fails on a third, and fails on a pin whose box no longer scrolls.
+  On some pages the box then scrolls sideways by 2 or 3px (the Red Crossbill's and the Bearded Reedling's first, at 390px).
+  On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
+  a word that is longer than a box is wide on any screen:
+  it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
+  That is the pages' own style,
+  so it is not mended on the site:
+  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the one that scrolls there too),
+  fails on a box that is not pinned,
+  and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
 - **A page with the part has three `navigation` landmarks.**
   A passed page ends, before its sources, with its own row of links to eBird, All About Birds and Wikipedia, under the name the species links under the card have.

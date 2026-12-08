@@ -266,14 +266,24 @@ async function picturesLost(page: Page) {
 /**
  * The boxes that are known to scroll sideways on a phone 390px wide, as their pages were passed: the box behind
  * the wingspan, which holds the address Wikidata names as its source (https://app.bto.org/birdfacts/results/…),
- * a word with no place to break that is wider than the box's line. On five pages it runs through the box's
- * padding to the box's edge; on these two it is 2 and 3px wider than the box, which then scrolls sideways.
+ * a word with no place to break that is wider than the box's line. On other pages it runs through the box's
+ * padding to the box's edge; on these it is 2 or 3px wider than the box, which then scrolls sideways.
+ * The Eurasian Wryneck's box also holds the address of an archived copy of that page, a longer word than any
+ * box is wide: it scrolls sideways by 316px on the phone, and by 124px in a window 1280px wide, where it is the
+ * one box that does (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
  * The pages' own browser tests look at the width of a page and not of a box. Pinned and not mended here: a page
  * is changed where it is made. A pin whose box no longer scrolls fails, so it goes with the correction.
  */
 const KNOWN_TO_SCROLL: Record<string, string[]> = {
   'red-crossbill': ['p-red-crossbill-span'],
   'bearded-reedling': ['p-bearded-reedling-span'],
+  'eurasian-treecreeper': ['p-eurasian-treecreeper-span'],
+  'dartford-warbler': ['p-dartford-warbler-span'],
+  'garden-warbler': ['p-garden-warbler-span'],
+  'eurasian-wryneck': ['p-eurasian-wryneck-span'],
+}
+const KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW: Record<string, string[]> = {
+  'eurasian-wryneck': ['p-eurasian-wryneck-span'],
 }
 
 /**
@@ -460,7 +470,7 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     // Every "i", and the map's own button, opens its box, whole inside the window, and "Close" closes it.
     const pressed = await boxFaults(page)
     expect(pressed.wrong, `${where}: the boxes, each opened by its button`).toEqual([])
-    expect(pressed.sideways, `${where}: boxes that scroll sideways`).toEqual(isMobile ? KNOWN_TO_SCROLL[slug] ?? [] : [])
+    expect(pressed.sideways, `${where}: boxes that scroll sideways`).toEqual((isMobile ? KNOWN_TO_SCROLL : KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW)[slug] ?? [])
     expect(pressed.openers, `${where}: buttons that open a box`).toBeGreaterThanOrEqual(on.boxes)
 
     expect(await layoutFaults(page), `${where}: the part inside the site’s page`).toEqual([])
@@ -1172,7 +1182,9 @@ test('the measure of the map’s seams says so when the land of a map is a shade
   test.setTimeout(60_000)
   await visitor(context, baseURL)
   await tallWindow(page)
-  const { id, slug } = BIRDS.at(-1)
+  // A bird that is named, and not the last of the index: a batch gives the index another last bird, and on a map
+  // that is mostly sea a land a shade off is fewer pixels than this test asks for (the Silvereye's: 676).
+  const { id, slug } = THREE[0]
   await open(page, id)
   await allArrives(page)
   await side(page).locator('svg.rangemap').evaluate((svg: SVGElement) => svg.style.setProperty('--map-land', '#e4e1d4'))

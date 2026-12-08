@@ -2034,8 +2034,14 @@ the bar's cross or a click beside the sheet,
 each bird by one of them in turn (on a phone the sheet is as wide as the screen, so there are two),
 and two birds that follow each other in the list by the same one,
 one from each of the two roads to a page.
-**Two boxes are known to scroll sideways on a phone, and are pinned by name** (`KNOWN_TO_SCROLL`): the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's.
-It holds the address that Wikidata names as its source, a word with no place to break, which is 3 and 2px wider than the box at 390px.
+**Some boxes are known to scroll sideways on a phone,
+and are pinned by name** (`KNOWN_TO_SCROLL`):
+the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's,
+and on the pages of birds that came later.
+It holds the address that Wikidata names as its source, a word with no place to break, which is 3 or 2px wider than the box at 390px.
+The Eurasian Wryneck's box also holds the address of an archived copy of that source,
+which is 316px wider than the box at 390px and 124px wider in a window 1280px wide:
+it is the one box that is pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
