@@ -100,6 +100,21 @@ test('nothing the site serves of the sightings says that it is made up, and the 
   assert.deepEqual(files(SERVED).filter(file => !/\/[a-z0-9-]+\.json$/.test(file)), [])
 })
 
+// The counts are a download that the site's owner makes. No program of the repository asks GBIF, the DOI's
+// host or any other host for anything: not the tool, not the way in, not the check, not a test of theirs.
+const ASKS_A_HOST = /^\s*(?:import|from)\s+(?:urllib|http|socket|ssl|ftplib|smtplib|telnetlib|xmlrpc|asyncio|requests|httpx|aiohttp)\b|\burlopen\b|\burlretrieve\b|\bcurl\b|\bwget\b/m
+test('no program of the sightings asks a host for anything', () => {
+  const programs = files(HERE).filter(file => /\.(?:py|cjs|mjs|js|sh)$/.test(file))
+  assert.ok(programs.length >= 15, `${programs.length} programs`)
+  for (const file of programs) assert.doesNotMatch(read(file), ASKS_A_HOST, file)
+  // The look is alive: it finds each way a Python program asks.
+  for (const asks of ['import urllib.request', '    from http.client import HTTPSConnection', 'import socket', 'urllib.request.urlopen(address)', 'subprocess.run(["curl", address])'])
+    assert.match(asks, ASKS_A_HOST)
+  // And the app asks for the sightings at the site's own two addresses (a test below), never at GBIF's.
+  for (const file of ['src/app/bird-sightings/map-frame.ts', 'src/app/bird-sightings/bird-sightings.service.ts'])
+    assert.doesNotMatch(read(file), /gbif\.org|doi\.org|https?:\/\//, file)
+})
+
 // The sightings' files are their own way in's, in folders that the way in of the bird pages does not own:
 // that one takes out of its folders whatever a hand-over does not give.
 test('the sightings lie in folders that the way in of the bird pages does not own', needsPython, () => {

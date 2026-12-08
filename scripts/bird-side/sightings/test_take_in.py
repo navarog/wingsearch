@@ -682,6 +682,8 @@ class TheMadeUpSite(unittest.TestCase):
             self.assertRegex(piece, r'<title[^>]*>Map of recorded sightings since 2000, drawn from made-up counts, not data\.', name)
             for part in ('<rect', '<text', 'class="stamp"', 'Made-up counts, not data'):
                 self.assertNotIn(part, piece, name)
+            for tag in ('g', 'svg', 'figure', 'div'):                                   # the band went whole: what is opened is closed
+                self.assertEqual(len(re.findall(r'<%s[ >]' % tag, piece)), piece.count('</%s>' % tag), (name, tag))
             self.assertEqual(checker.markup_problems(piece, ''), [], name)          # what the site lets in, as it is
             self.assertEqual(doc['labels'], sightings_site.labels_of(piece), name)
             # and it is the tool's own piece but for the band: the run beside it has the piece whole
@@ -691,6 +693,21 @@ class TheMadeUpSite(unittest.TestCase):
             self.assertEqual(made_up_site.STAMP.sub('', whole), piece, name)
             with open(os.path.join(folder, 'run', name + '.json'), encoding='utf-8') as f:
                 self.assertIs(json.load(f)['made_up'], True, name)
+
+    def test_a_piece_that_keeps_its_band_is_not_written(self):
+        # the band is a rectangle and a line of text inside the picture, which no page of the site can hold
+        folder = os.path.join(T.scratch(), 'made-up')
+        cut, made_up_site.STAMP = made_up_site.STAMP, re.compile(r'<g class="no-such-band">')
+        try:
+            said, wrong = io.StringIO(), io.StringIO()
+            with contextlib.redirect_stdout(said), contextlib.redirect_stderr(wrong):
+                code = made_up_site.main([folder])
+        finally:
+            made_up_site.STAMP = cut
+        self.assertEqual(code, 1, said.getvalue())
+        self.assertIn('is not one a page can hold without its band', wrong.getvalue())
+        self.assertEqual(os.listdir(os.path.join(folder, 'site')), [])
+        self.assertFalse(os.path.exists(os.path.join(folder, 'birds.json')))
 
     def test_its_eight_birds_are_the_ones_the_frame_is_tried_on(self):
         folder, _ = a_made_up_site()
