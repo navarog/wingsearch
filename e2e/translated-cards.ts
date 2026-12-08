@@ -47,6 +47,8 @@ export const TEXTS = {
 /** The German words of the note, of its button and of the footer's sentence: the tests' own. */
 export const WORDS = {
   'About this translation': 'Über diese Übersetzung',
+  // The page's own heading over an appendix entry, which is the note's label for that text.
+  'Appendix entry': 'Anhang-Eintrag',
   Name: 'Name',
   'Power text': 'Fähigkeitstext',
   'Flavor text': 'Flavourtext',
