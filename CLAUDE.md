@@ -502,6 +502,7 @@ a painted scene whose cut waits is not in the pack and a record of its leaf is h
 what was kept of the first import is unchanged,
 no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
 the cutter asks no server for anything and mirrors nothing,
+a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
 what the two say of the Emu's page is what the held list quotes of it,
 and the feature's strings are in every language file.
