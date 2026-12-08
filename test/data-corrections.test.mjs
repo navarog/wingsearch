@@ -243,7 +243,7 @@ test('a translation that keeps the English bird counts keeps the English points'
 //   looked at, that wiki's points and wingspan were this data's;
 // - this repository itself, which said 3 once before. The row came with 2 points in October 2020.
 //   Commit f5c20d0c (12 January 2025) made it 3, and its message says of the card: "in the game it
-//   scores 3 when played instead of 2". Commit f2399b48 (14 October 2025) brought the fan-designed
+//   scores 3 when played instead of 2". Commit f2399b4862 (14 October 2025) brought the fan-designed
 //   promo packs and a spreadsheet that was changed in many places, and with it the 2 came back.
 //   The commit's message has no word on it, and of the 441 birds the data had before and after
 //   that commit this is the one whose points changed. The data said 2 from then until December
