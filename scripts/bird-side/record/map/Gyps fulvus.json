@@ -1,0 +1,59 @@
+{
+ "bird": "Gyps fulvus",
+ "fills": [
+  {
+   "area": "sub-southern-europe",
+   "kind": "lives",
+   "words": "Southern and South-western Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana",
+   "fact": "map3"
+  },
+  {
+   "area": "IN-PB",
+   "kind": "lives",
+   "words": "common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana",
+   "fact": "map3"
+  },
+  {
+   "area": "IN-RJ",
+   "kind": "lives",
+   "words": "common in Afghanistan, Baluchistan, the Punjab, Sind, and Rajputana",
+   "fact": "map3"
+  },
+  {
+   "area": "ARM",
+   "kind": "lives",
+   "words": "Armenia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "South-western Asia",
+   "why": "a part of a continent, told by a direction; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the range in India extending east as far as Nepal and Sikhim, and south to Khandesh and the Deccan",
+   "why": "the book gives the range in India only by its limits (“as far as”, “south to”), and a limit is not filled",
+   "fact": "nd4"
+  },
+  {
+   "words": "I once saw a large Vulture, that must, I think, have been this species, on the banks of the Godávari near Dumagudem",
+   "why": "the banks of a river, and the writer only thinks the bird he saw there was this species",
+   "fact": "nd5"
+  }
+ ]
+}

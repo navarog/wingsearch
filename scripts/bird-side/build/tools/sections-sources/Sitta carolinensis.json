@@ -1,0 +1,26 @@
+{
+ "bird": "Sitta carolinensis",
+ "files": {
+  "sections/wikipedia/White-breasted_nuthatch.html": {
+   "url": "https://en.wikipedia.org/wiki/White-breasted_nuthatch",
+   "fetched": "2026-12-06T15:17:13Z",
+   "bytes": 352023,
+   "sha256": "0005f70f684ab21c3ed1466a4e2b70c491ac068e09c732de6c2011af3d969196",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q379240.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q379240.json",
+   "fetched": "2026-12-05T02:48:21Z",
+   "bytes": 137813,
+   "sha256": "78e394991b024b59f08b3c24202dde88a63e4c9a1e9e75422a73ce36cc989ae9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q379240.html": {
+   "url": "https://www.wikidata.org/wiki/Q379240",
+   "fetched": "2026-12-06T15:17:24Z",
+   "bytes": 511229,
+   "sha256": "74ee2218710b38b10c2ee9b93011e641184a00aa1b367bf2c38d43b3f0cc7f53",
+   "licence": "CC0 1.0"
+  }
+ }
+}

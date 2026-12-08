@@ -1,0 +1,621 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardea herodias",
+ "common": "Great Blue Heron",
+ "card": {
+  "id": 132,
+  "common": "Great Blue Heron",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 183,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Great blue herons form rookeries with egrets, cormorants, and other herons.",
+  "power": "Play an additional bird in your [wetland]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     8
+    ],
+    [
+     355,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "A. hero'dias. (Gr. tpcoSioj, erodios, Lat. herodiiis, more properly erodius, a heron, probably Ardea cinerea of Europe. The form herodias seems to have been affected from the Biblical proper name of a notorious woman, 'HpcoSt'ay, Lat. Herodias, 9 patronymic from 'HpSrjcos-. This is probably tlie Linntean sense of the word. Fig. 611.) Great Blue Heron. Kedshouldered Heron. Blue Crane of the people.",
+     "text": "A. hero'dias. (Gr. ἐρωδιός, erodios, Lat. herodius, more properly erodius, a heron, probably Ardea cinerea of Europe. The form herodias seems to have been affected from the Biblical proper name of a notorious woman, Ἡρωδίας, Lat. Herodias, ♀ patronymic from Ἡρδηως. This is probably the Linnæan sense of the word. Fig. 611.) Great Blue Heron. Red-shouldered Heron. Blue Crane of the people.",
+     "differences": [
+      {
+       "text_layer": "tpcoSioj",
+       "scan": "ἐρωδιός"
+      },
+      {
+       "text_layer": "herodiiis",
+       "scan": "herodius"
+      },
+      {
+       "text_layer": "'HpcoSt'ay",
+       "scan": "Ἡρωδίας"
+      },
+      {
+       "text_layer": "9 patronymic",
+       "scan": "♀ patronymic"
+      },
+      {
+       "text_layer": "'HpSrjcos-.",
+       "scan": "Ἡρδηως."
+      },
+      {
+       "text_layer": "tlie Linntean",
+       "scan": "the Linnæan"
+      },
+      {
+       "text_layer": "Kedshouldered",
+       "scan": "Red-shouldered"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. herodias, “Great Blue Heron”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     12
+    ],
+    [
+     355,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "Of large size, and varied dark colors; not dicliromatic; never white.",
+     "text": "Of large size, and varied dark colors; not dichromatic; never white.",
+     "differences": [
+      {
+       "text_layer": "dicliromatic",
+       "scan": "dichromatic"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     13
+    ],
+    [
+     355,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "In breeding season sca{)ulars lengthened and lanceolate, but not decomposed; an occipital crest, two deciduous feathers of which are long and filamentous; long loose feathers on lower neck.",
+     "text": "In breeding season scapulars lengthened and lanceolate, but not decomposed; an occipital crest, two deciduous feathers of which are long and filamentous; long loose feathers on lower neck.",
+     "differences": [
+      {
+       "text_layer": "sca{)ulars",
+       "scan": "scapulars"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     15
+    ],
+    [
+     355,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "Length 42.00-50.00; extent about 70.00; wing 18.00- 20.00; tail 7.00-8.00; bill 4.50-6.25, usually 5.00-6.00; tibite bare 3.00-4.00; tarsus 6.00- 8.00; usually 6.50-7.00; middle toe and claw about 5.00. 9 average smaller than $.",
+     "text": "Length 42.00–50.00; extent about 70.00; wing 18.00–20.00; tail 7.00–8.00; bill 4.50–6.25, usually 5.00–6.00; tibiæ bare 3.00–4.00; tarsus 6.00–8.00; usually 6.50–7.00; middle toe and claw about 5.00. ♀ average smaller than ♂.",
+     "differences": [
+      {
+       "text_layer": "18.00- 20.00",
+       "scan": "18.00–20.00"
+      },
+      {
+       "text_layer": "tibite",
+       "scan": "tibiæ"
+      },
+      {
+       "text_layer": "6.00- 8.00",
+       "scan": "6.00–8.00"
+      },
+      {
+       "text_layer": "9 average smaller than $.",
+       "scan": "♀ average smaller than ♂."
+      },
+      {
+       "text_layer": "42.00-50.00",
+       "scan": "42.00–50.00"
+      },
+      {
+       "text_layer": "7.00-8.00",
+       "scan": "7.00–8.00"
+      },
+      {
+       "text_layer": "4.50-6.25",
+       "scan": "4.50–6.25"
+      },
+      {
+       "text_layer": "5.00-6.00",
+       "scan": "5.00–6.00"
+      },
+      {
+       "text_layer": "3.00-4.00",
+       "scan": "3.00–4.00"
+      },
+      {
+       "text_layer": "6.50-7.00",
+       "scan": "6.50–7.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     15
+    ],
+    [
+     355,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "Length 42.00-50.00",
+     "text": "Length 42.00–50.00",
+     "differences": [
+      {
+       "text_layer": "42.00-50.00",
+       "scan": "42.00–50.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "label": "Length",
+   "value": "42.00–50.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "106.7–127.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     15
+    ],
+    [
+     355,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "extent about 70.00",
+     "text": "extent about 70.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "70.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "177.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     17
+    ],
+    [
+     355,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "Weight (5 or 8 lbs.",
+     "text": "Weight 6 or 8 lbs.",
+     "differences": [
+      {
+       "text_layer": "Weight (5 or 8 lbs.",
+       "scan": "Weight 6 or 8 lbs."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     31
+    ],
+    [
+     355,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "North America at large, and much of Central and northern Soutli America, and West Indies; N. to Labrador, Hudson's Bay, and Sitka in Alaska; northerly migratory; elsewhere resident.",
+     "text": "North America at large, and much of Central and northern South America, and West Indies; N. to Labrador, Hudson’s Bay, and Sitka in Alaska; northerly migratory; elsewhere resident.",
+     "differences": [
+      {
+       "text_layer": "Soutli",
+       "scan": "South"
+      },
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     33
+    ],
+    [
+     355,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "Breeds in suitable places throughout its range, sometimes singly, oftener in heronries to which the birds resort year after year, shared usually with other species of its tribe.",
+     "text": "Breeds in suitable places throughout its range, sometimes singly, oftener in heronries to which the birds resort year after year, shared usually with other species of its tribe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 355,
+   "page": "875",
+   "lines": [
+    [
+     355,
+     35
+    ],
+    [
+     355,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "Nest usually in trees or bushes, sometimes on the ground; in the We.it sometimes on difls; eggs",
+     "text": "Nest usually in trees or bushes, sometimes on the ground; in the West sometimes on cliffs; eggs",
+     "differences": [
+      {
+       "text_layer": "We.it",
+       "scan": "West"
+      },
+      {
+       "text_layer": "difls",
+       "scan": "cliffs"
+      }
+     ]
+    },
+    {
+     "leaf": 355,
+     "page": "875",
+     "text_layer": "oftenest 3-4, pale dull greenish-blue, ellipsoidal, about 2.50 X 1-50.",
+     "text": "oftenest 3–4, pale dull greenish-blue, ellipsoidal, about 2.50 × 1.50.",
+     "differences": [
+      {
+       "text_layer": "2.50 X 1-50",
+       "scan": "2.50 × 1.50"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n354/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "nest1",
+     "size1",
+     "len",
+     "ext",
+     "weight",
+     "range1",
+     "voice1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 355,
+   "parts": [
+    [
+     "The form herodias",
+     "'HpcoSt'ay, Lat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 355,
+   "parts": [
+    [
+     "Adult $ ^ , m",
+     "soles yellowish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look",
+  "nest1",
+  "size1",
+  "len",
+  "ext",
+  "weight",
+  "range1",
+  "voice1",
+  "nest2"
+ ]
+}

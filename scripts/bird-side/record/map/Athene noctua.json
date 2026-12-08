@@ -1,0 +1,34 @@
+{
+ "bird": "Athene noctua",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "Asia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "North Africa",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MRT",
+   "kind": "lives",
+   "words": "Mauritania",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

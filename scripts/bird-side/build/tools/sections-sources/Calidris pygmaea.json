@@ -1,0 +1,26 @@
+{
+ "bird": "Calidris pygmaea",
+ "files": {
+  "sections/wikipedia/Spoon-billed_sandpiper.html": {
+   "url": "https://en.wikipedia.org/wiki/Spoon-billed_sandpiper",
+   "fetched": "2026-12-06T17:06:46Z",
+   "bytes": 234760,
+   "sha256": "3f69a19e95a998db9abb6f2aca59ef3a828b76f3bc725e6de8b0c877e9921d8b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28065684.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28065684.json",
+   "fetched": "2026-12-05T05:28:05Z",
+   "bytes": 102910,
+   "sha256": "2ec40b9569f7b4c33f6aac13e62e6b5c3c261959aff24fcc40db39cdca2c3a07",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28065684.html": {
+   "url": "https://www.wikidata.org/wiki/Q28065684",
+   "fetched": "2026-12-06T17:07:12Z",
+   "bytes": 398000,
+   "sha256": "9e0021185144d9dde53f35e77f44edfc27c750af32edf50313945029de078694",
+   "licence": "CC0 1.0"
+  }
+ }
+}

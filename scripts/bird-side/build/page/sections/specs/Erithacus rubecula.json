@@ -1,0 +1,882 @@
+{
+ "bird": "Erithacus rubecula",
+ "slug": "european-robin",
+ "name": "European Robin",
+ "sources": {
+  "wikipedia": "European_robin",
+  "wikidata": "Q25334"
+ },
+ "why": [
+  "The lead is the robin’s trust in people: Wikipedia has it coming to anyone who digs and counted as the friend of gardeners in Britain and Ireland, and the 1899 book calls it probably the most characteristic British bird. A child can see that for itself in a garden.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, and the short average life against the one robin recorded at 19 years. The life span stands under Conservation, which is titled for it. Habitat was thin (two sentences of the article) and stands with Range under “Where it lives”. The map is the 1899 book’s, with two places from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf155",
+  "alt": "An old black-and-white engraving of two small birds among grass and leafy plants. The nearer one stands on a rough log or bank and is seen from the side, with a thin bill, a dark eye and a pale belly; the one behind it has fine scale-like marks on its head and breast.",
+  "credit": "From Saunders, 1899, p. 37, at the head of the bird’s account. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The gardener’s friend",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The robin is fairly unafraid of people. Where someone is digging, in a garden for example, it comes looking for earthworms and whatever else to eat has just been turned up.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In Britain and Ireland people counted the robin a friend of the gardener and would never hurt it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On the mainland of Europe robins were hunted like most other small birds, and so they are more wary there.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book calls it probably the most characteristic of Britain’s birds, and a favourite.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5–14",
+        "unit": "cm",
+        "as": "12.5–14.0 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "20–22",
+        "unit": "cm",
+        "as": "20–22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "16–22",
+        "unit": "g",
+        "as": "16–22 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look alike: face and breast orange, edged with bluish grey at the sides of neck and chest; brownish above, whitish on the belly.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A young robin leaving the nest is mottled brown all over. Two to three months later some orange feathers grow under its chin.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p2/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “seeds” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its usual food is small creatures of the ground, such as insects, worms and spiders. In autumn and winter it adds seeds, fruit and berries.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Robins have even been found to eat small animals with backbones, fish and lizards among them, and carrion: animals found dead.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "five or six eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "5–6, often 7 eggs",
+         "to": "5–6, often 7 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A nest is generally made of grass, leaves and moss, and lined with feathers, hair and fine grass.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book finds the nest in banks, in holes of walls, among ivy and in hollow trees.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: white, buff or cream, with reddish-brown speckles or blotches that are often heavier at the big end.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male robin is highly territorial. He will fiercely attack another male, or any rival, that comes into his territory.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Some robins have been recorded attacking their own reflection.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Adult robin deaths that come from fights over territory, in some areas",
+       "stat": {
+        "id": "fights",
+        "fig": "10",
+        "unit": "%",
+        "as": "up to 10%",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Male and female both sing all through the year, winter included, when each holds a territory of its own.",
+      "on": [
+       "wp:Vocalisation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sing1",
+      "say": "In the breeding season a male usually starts singing one hour ahead of civil sunrise, and usually stops about half an hour after sunset.",
+      "on": [
+       "wp:Vocalisation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "it breeds throughout Europe",
+       "to": "it breeds throughout Europe"
+      }
+     },
+     {
+      "area": [
+       "su-ESC",
+       "su-PMD",
+       "su-PAZ"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "the Canaries, Madeira and the Azores",
+       "to": "the Canaries, Madeira and the Azores"
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "Generally distributed throughout the British Islands",
+       "to": "Generally distributed throughout the British Islands"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "name1",
+       "from": "it is also a resident species",
+       "to": "it is also a resident species"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "in some of the Hebrides",
+       "to": "in some of the Hebrides"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest1",
+       "from": "sparingly in the Orkneys",
+       "to": "sparingly in the Orkneys"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "only a migrant in the Shetlands",
+       "to": "only a migrant in the Shetlands"
+      },
+      "why": "the book says it is only a migrant there, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "down to the South of Spain",
+       "to": "down to the South of Spain"
+      },
+      "why": "a limit (“down to”): the book says how far south in Europe it breeds"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "North-western Africa",
+       "to": "North-western Africa"
+      },
+      "why": "a part of a continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "eastward, across Russia",
+       "to": "to the Ural Mountains"
+      },
+      "why": "a direction and a limit (“eastward … to”), and the limit is a range of mountains"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole but for Iceland. For the British Islands the United Kingdom is drawn as “All year”; Ireland keeps the fill of Europe. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "habitat1",
+     "nest1",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "DZA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Algeria"
+     }
+    },
+    {
+     "area": "ISL",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Iceland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Algeria, which a sentence of Wikipedia’s adds; another leaves Iceland plain, where the bird is a vagrant. Western Siberia, the Caucasus and Iran, named in the first line below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The robin lives across Europe, eastward to Western Siberia and southward to Algeria, in North Africa. In the south-east its range runs to the Caucasus mountains and Iran.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Robins of the south and west of the range stay where they are all year. Those of the east and north, where winter is harsher, migrate.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Robins of mainland Europe that migrate in winter like spruce woods best, in the north of Europe. In Great Britain the preference is for parks and gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are hundreds of millions of robins, spread over a very wide range.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Their numbers appear to be going up.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A robin’s life expectancy, on average",
+        "stat": {
+         "id": "life",
+         "fig": "1.1",
+         "unit": "years",
+         "as": "1.1 years",
+         "on": [
+          "wp:Behaviour_and_ecology/p4/s1"
+         ]
+        }
+       },
+       {
+        "label": "The age one robin on record reached",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "19",
+         "unit": "years",
+         "as": "19 years",
+         "on": [
+          "wp:Behaviour_and_ecology/p4/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Many robins die in their first year. One that gets past it can expect to live longer."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A robin may nest in a kettle someone threw away, a watering can, a flower pot or a hat, or on the handlebars of a bicycle.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "An 1899 book says pages could be filled with the extraordinary sites it sometimes chooses.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The robin has a magnetic compass: it finds its way by sensing the Earth’s magnetic field, and the light that enters its eye affects that sense.",
+      "on": [
+       "wp:Magnetoreception/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Robins may sing at night too, above all in towns lit up after dark. Some town robins do it to get away from the noise people make by day.",
+      "on": [
+       "wp:Vocalisation/p1/s7",
+       "wp:Vocalisation/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its original name was “redbreast”. In the 1400s it became popular to call well-known creatures by human names, and this one became “robin redbreast”, later just “robin”.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Robin began as a pet form of the name Robert.",
+      "on": [
+       "wp:Etymology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The breast behind the name “redbreast” is orange. “Orange” became an accepted colour name in English only in the 16th century.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book heads its account “The Redbreast” and says the bird is familiarly known as the Robin.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The American robin, a much bigger bird, is named for colouring like the European robin’s; the two are not close relatives.",
+      "on": [
+       "wp:Other_robins/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book says that in the north of the British Islands it had undoubtedly increased as plantations spread.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a note on Britain in the 1890s; Habitat keeps to what the article says of today"
+  },
+  {
+   "say": "An 1899 book: in winter bread-crumbs and meat are welcome.",
+   "on": [
+    "food2"
+   ],
+   "why": "the line on the bird table says the same of today; the book’s words stand under two food pictures"
+  },
+  {
+   "say": "An 1899 book calls the song musical but of little compass, and says it is taken up again after the moult.",
+   "on": [
+    "voice1"
+   ],
+   "why": "against the article, which has both sexes singing all through the year; told in the doubts"
+  },
+  {
+   "say": "An 1899 book: the eggs are usually white with light reddish blotches, sometimes pure white.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the article’s line on the egg colour says as much, and Nesting is full"
+  },
+  {
+   "say": "An 1899 book: nesting begins in March, with two or even three broods in the year.",
+   "on": [
+    "nest4"
+   ],
+   "why": "agrees with the article’s sentence, which the small line under the eggs rests on"
+  },
+  {
+   "say": "It is a bird of the day, yet it has been reported hunting insects by moonlight or near lamps.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ],
+   "why": "the page ran long; the night song among the fun facts is the better night fact"
+  },
+  {
+   "say": "Most robins of Ireland and Britain stay at home; a small share, usually females, winter in southern Europe, some as far away as Spain.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; Range keeps two lines under the map"
+  },
+  {
+   "say": "People tried to settle it in Australia, New Zealand and North America in the 1800s and early 1900s; nowhere did it take hold.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a list of places and years; Range is full"
+  },
+  {
+   "say": "Since the middle of the 1800s it has starred on many a Christmas card, and a poll of 2015 chose it once more as Britain’s national bird.",
+   "on": [
+    "wp:In_European_culture/p3/s2",
+    "wp:In_European_culture/p3/s5"
+   ],
+   "why": "about people more than about the bird; the three fun facts are things the bird does"
+  },
+  {
+   "say": "In older English it was also called a ruddock or a robinet.",
+   "on": [
+    "wp:Etymology/p3/s1"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "The robins of Gran Canaria and Tenerife are so distinct that they may be counted as two species of their own.",
+   "on": [
+    "wp:Canary_Islands_robins/p1/s1"
+   ],
+   "why": "needs “subspecies” and “species” explained; not for a child of ten"
+  },
+  {
+   "say": "A Welsh tale has the robin scorch its breast while carrying water to souls in the fire.",
+   "on": [
+    "wp:In_European_culture/p2/s1",
+    "wp:In_European_culture/p2/s2"
+   ],
+   "why": "a legend about people’s beliefs, not a fact about the bird"
+  },
+  {
+   "say": "British robins are more strongly coloured on the breast and olive-tinged above.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "a detail of one subspecies; the look has two lines already"
+  },
+  {
+   "say": "It goes up to large wild animals that disturb the ground, wild boar for example, and watches for food that might come up.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "the page ran long; the lead keeps to people and their gardens"
+  },
+  {
+   "say": "At a bird table it will also take left-overs, suet and mixed seed.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1899 book: the nest is of dead leaves and moss, lined with hair and a few feathers.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the article’s line names the same stuff and more; the book’s places for the nest are shown"
+  },
+  {
+   "say": "Breeding starts in March in the two British islands, with two or three clutches in a season.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; the clutch itself is shown as a figure"
+  },
+  {
+   "say": "The male stays in one territory all year; the female goes a short way to a place close by that suits winter feeding better.",
+   "on": [
+    "wp:Vocalisation/p1/s4",
+    "wp:Vocalisation/p1/s5"
+   ],
+   "why": "the page ran long; the song line says that each holds its own territory in winter"
+  },
+  {
+   "say": "Males are known to set on other small birds with no reason that anyone can see.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ],
+   "why": "the page ran long; the reflection is the more telling case"
+  },
+  {
+   "say": "Among the islands of the Atlantic it reaches west to Madeira and to the middle group of the Azores.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the map shows Madeira and the Azores for the 1899 book’s words"
+  },
+  {
+   "say": "Linnaeus described it in 1758 as Motacilla rubecula; rubecula is made from the Latin word for red.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "The orange patch then takes about as long again to spread over the whole breast.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long; the line on the young bird stops at the first orange feathers"
+  },
+  {
+   "say": "In southern Iberia resident robins and migrant robins keep to separate habitats: the residents stay on in the woodlands they bred in.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "hard for a child of ten; Habitat was thin and stands with Range under one title"
+  },
+  {
+   "say": "It will nest in a box with an open front, set in a sheltered place no more than 2 metres above the ground.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; the figure says little without the kind of box"
+  },
+  {
+   "say": "In winter the song turns more plaintive than it is in summer.",
+   "on": [
+    "wp:Vocalisation/p1/s3"
+   ],
+   "why": "the page ran long, and “plaintive” is a hard word"
+  },
+  {
+   "say": "When winter brings a run of very cold days, more robins can die.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s3"
+   ],
+   "why": "the page ran long; the ruler of the life span says how short most lives are"
+  },
+  {
+   "say": "Western Europe and Britain take in robins from Russia and Scandinavia, which come away from harsher winters.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the page ran long; the line before it says which robins migrate"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 12.5–14.0 cm, the 1899 book 5·75 inches, which is 14.6 cm and lies above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: Wikipedia’s 20–22 cm stands alone. Wikidata’s 21 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside it and is not shown; the card prints 22.",
+  "The clutch: Wikipedia has five or six, the 1899 book “5–6, often 7”. Both are shown. Wikidata’s “litter size” is 2, from a paper on clutch sizes: it agrees with neither and is not shown.",
+  "Days on the eggs: the article gives no figure. Wikidata’s 15 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "Wikidata’s only mass is 2.4 gram, marked “birth weight”; it is not shown. The adult’s weight is Wikipedia’s.",
+  "The song: the 1899 book says the song is resumed after the moult, which means a pause; the article has both sexes singing all through the year. The article’s stands on the face, the book’s among the candidates.",
+  "The breast: the article calls it orange, the 1899 book reddish-orange, and the old name says red. The page says orange and tells the story of the word under Its names.",
+  "The morning song: the article’s sentence names civil sunrise. A first wording said plain sunrise; a second reader doubted that the two are the same moment, so the page keeps the article’s term, which it cannot explain from its sources.",
+  "The map, Europe: the book’s “throughout Europe” fills the continent, which in the map’s set ends at the Urals and holds Iceland. Iceland is left plain (“not here”) for the article’s sentence that calls the bird a vagrant there; the second reader took a vagrant for a bird that is missing. The Faroes and the other northern islands of the set’s Europe stay filled: no sentence names them.",
+  "The map, the British Islands: the book’s “resident species” is said of the bird as a British species. “All year” is drawn for the United Kingdom alone; a second reader would not take it for Ireland, which the book does not name by itself. Ireland keeps the “Breeds” of the filled Europe, of which it is a part in the map’s set. The Shetlands, where the book knew the bird only as a migrant in 1899, lie inside the filled United Kingdom; the map’s set has no area for them.",
+  "The map, the Atlantic islands: the book’s list after “down to” can be read as a limit. The page reads it as a list of lands where the bird breeds (the book adds of the first, the south of Spain, that the bird is very local there), and the second reader passed the three fills. The Canaries are filled whole, though the article says the bird does not breed on Fuerteventura or Lanzarote.",
+  "The map, Algeria: filled as “Lives” for the article’s sentence that names it as the southern end of the range (clause “end”); only the sea lies between it and the filled Europe. North-western Africa, the book’s words, is not drawn: no area has that name. Not added: Iran and the Caucasus (an end that would stand apart), Western Siberia (a part of Russia in Asia that no area of the set names), Spain as a winter land (inside the filled Europe).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The lead: tameness is taken as what the bird is known for; the red breast, which gave it its name, stands under Size and look and under Its names.",
+  "The article’s sentence on the thresholds for “vulnerable” (Conservation status, the second sentence) is not among the status sentences the generator finds; the page takes from it only that the numbers appear to rise.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 57 statements and about 980 words on the face, above the guide’s aim of 800; the map with its legend and two lines takes over 220 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

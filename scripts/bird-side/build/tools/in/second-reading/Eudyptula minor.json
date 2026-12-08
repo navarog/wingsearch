@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines are in capitals in the print, as in the words; the second line stands in round brackets with the full stop inside.",
+   "words": "EUDYPTULA MINOR. (BLUE PENGUIN.)"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Decimal points in 1·75 and 2·5 are raised points in the print, as in the words. The cut-out is small in scale but every figure can be read.",
+   "words": "Total length 19 inches; extent of flippers 14; length of flipper 5; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 1; middle toe and claw 2·5."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The cut-out is very small in scale (one thin strip); 'Total length 19 inches' can be read.",
+   "words": "Total length 19 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The first word is set 'THIS' with a capital T and small capitals HIS (opening word of the paragraph); taken as type style. Apostrophe of 'Cook’s' is curly in the print.",
+   "words": "This species occurs all round our coasts, and resorts in large numbers to the Island of Kapiti, in Cook’s Strait, and probably to other islands of similar character, to breed and rear its young."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Apostrophe of 'Bass’s' is curly in the print.",
+   "words": "It is abundant also in the seas surrounding Tasmania, in Bass’s Strait, and on the south coast of Australia generally."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'tur-/bulent' and 'crusta-/ceans' are divided at line ends in the print; read as one word each. 'swimming-powers' and 'sea-weed' have their hyphens in mid-line. In the print a closing double quotation mark follows the last full stop (dissected.”), after the last word given, so it is not compared.",
+   "words": "Its powers of progression in the deep are truly astonishing; its swimming-powers are in fact so great that it stems the waves of the most turbulent seas with the utmost facility, and during the severest gale descends to the bottom, where, among beautiful beds of coral and forests of sea-weed, it paddles about in search of crustaceans, small fish, and marine vegetables, all of which kinds of food were found in the stomachs of those I dissected."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "It produces a loud croaking noise; and where large companies are breeding together they appear to keep up a constant angry altercation."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The eggs, which are usually two in number, are deposited in a shallow artificial burrow, or in a natural crevice among the rocks."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Decimal points in 2·2 and 1·7 are raised points in the print, as in the words.",
+   "words": "The eggs are of a very rounded form, measuring 2·2 inches in length by 1·7 in breadth, greenish white originally, but always much soiled or stained by the bird, and often smeared with a white chalky substance."
+  }
+ }
+}

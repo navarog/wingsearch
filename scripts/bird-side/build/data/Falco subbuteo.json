@@ -1,0 +1,542 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco subbuteo",
+ "common": "Eurasian Hobby",
+ "card": {
+  "id": 111,
+  "common": "Eurasian Hobby",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 75,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This falcon catches insects and birds in flight.",
+  "power": "Instead of paying any costs, you may play this bird on top of another bird on your player mat. Discard any eggs and food from that bird. It becomes a tucked card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 433,
+   "page": "422",
+   "lines": [
+    [
+     433,
+     18
+    ],
+    [
+     433,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "422",
+     "text_layer": "1260. Palco subbuteo. The Hobby .",
+     "text": "1260. Falco subbuteo. The Hobby.",
+     "differences": [
+      {
+       "text_layer": "Palco",
+       "scan": "Falco"
+      },
+      {
+       "text_layer": "Hobby .",
+       "scan": "Hobby."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Hobby”, Falco subbuteo",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 433,
+   "page": "422",
+   "lines": [
+    [
+     433,
+     47
+    ],
+    [
+     433,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "422",
+     "text_layer": "Length of female about 13; tail 6; wing 11; tarsus 1*4; mid¬ toe without claw 1*25; bill from gape * 8: wing of male 10*25 y tail 5*5.",
+     "text": "Length of female about 13; tail 6; wing 11; tarsus 1·4; mid-toe without claw 1·25; bill from gape ·8: wing of male 10·25, tail 5·5.",
+     "differences": [
+      {
+       "text_layer": "1*4",
+       "scan": "1·4"
+      },
+      {
+       "text_layer": "mid¬ toe",
+       "scan": "mid-toe"
+      },
+      {
+       "text_layer": "1*25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "* 8",
+       "scan": "·8"
+      },
+      {
+       "text_layer": "10*25 y",
+       "scan": "10·25,"
+      },
+      {
+       "text_layer": "5*5",
+       "scan": "5·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 433,
+   "page": "422",
+   "lines": [
+    [
+     433,
+     50
+    ],
+    [
+     433,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "422",
+     "text_layer": "All Europe and Northern and Central Asia,",
+     "text": "All Europe and Northern and Central Asia,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 434,
+   "page": "423",
+   "lines": [
+    [
+     434,
+     2
+    ],
+    [
+     434,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "423",
+     "text_layer": "The Hobby probably breeds in the Himalayas, where it is commonly found, and it is a summer visitor to Q-ilgit; in the plains of India it has only been met with occasionally, chiefly to the northward, the most southern reported localities being Jalna ( Jerdon ), Belgaum (Butler), and Baipur.",
+     "text": "The Hobby probably breeds in the Himalayas, where it is commonly found, and it is a summer visitor to Gilgit; in the plains of India it has only been met with occasionally, chiefly to the northward, the most southern reported localities being Jálna (Jerdon), Belgaum (Butler), and Raipur.",
+     "differences": [
+      {
+       "text_layer": "Q-ilgit",
+       "scan": "Gilgit"
+      },
+      {
+       "text_layer": "Jalna ( Jerdon )",
+       "scan": "Jálna (Jerdon)"
+      },
+      {
+       "text_layer": "Baipur",
+       "scan": "Raipur"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 434,
+   "page": "423",
+   "lines": [
+    [
+     434,
+     9
+    ],
+    [
+     434,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "423",
+     "text_layer": "The Hobby feeds much on insects, especially dragon¬ flies, and is often crepuscular m its movements; it is very swift, and was formerly a favourite with Falconers for hawking small birds, such as quails, larks, &c., and, in India, hoopoes and king-crows.",
+     "text": "The Hobby feeds much on insects, especially dragonflies, and is often crepuscular in its movements; it is very swift, and was formerly a favourite with Falconers for hawking small birds, such as quails, larks, &c., and, in India, hoopoes and king-crows.",
+     "differences": [
+      {
+       "text_layer": "dragon¬ flies",
+       "scan": "dragonflies"
+      },
+      {
+       "text_layer": "crepuscular m its",
+       "scan": "crepuscular in its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 434,
+   "page": "423",
+   "lines": [
+    [
+     434,
+     13
+    ],
+    [
+     434,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "423",
+     "text_layer": "The nest has not been taken in India; it is placed on a tree, and the eggs are of the usual Falcon type, reddish, speckled darker; they are usually 3 or 4 in number, and measure about 1*7 by 1*3.",
+     "text": "The nest has not been taken in India; it is placed on a tree, and the eggs are of the usual Falcon type, reddish, speckled darker; they are usually 3 or 4 in number, and measure about 1·7 by 1·3.",
+     "differences": [
+      {
+       "text_layer": "1*7",
+       "scan": "1·7"
+      },
+      {
+       "text_layer": "1*3",
+       "scan": "1·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1b",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 434,
+   "page": "423",
+   "lines": [
+    [
+     434,
+     2
+    ],
+    [
+     434,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "423",
+     "text_layer": "migrating to Africa and India in the winter.",
+     "text": "migrating to Africa and India in the winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 434,
+   "page": "423",
+   "lines": [
+    [
+     434,
+     7
+    ],
+    [
+     434,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 434,
+     "page": "423",
+     "text_layer": "It has been obtained in Cachar (Inglis) and Manipur (Hume), but not in Burma nor in Ceylon.",
+     "text": "It has been obtained in Cachar (Inglis) and Manipur (Hume), but not in Burma nor in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n434/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 433,
+   "page": "422",
+   "lines": [
+    [
+     433,
+     30
+    ],
+    [
+     433,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 433,
+     "page": "422",
+     "text_layer": "Upper parts dark slaty grey, shafts of feathers darker, head very dark and blackish; lores, forehead, and superciJxa whitish; cheek-stripe and sides of head beneath and behind the eye blackish; some buff on the hind-neck, forming a partial collar; quills blackish, barred on the basal portion of the inner webs with rufous; tail slaty grey, the outer feathers barred with rufous on the inner webs; chin, throat, and sides of neck buff or white; breast and upper abdomen the same, with a large blackish-brown streak down each feather; lower abdomen, thigh-coverts, and under tail-coverts varying from pale rufous to rich ferruginous.",
+     "text": "Upper parts dark slaty grey, shafts of feathers darker, head very dark and blackish; lores, forehead, and supercilia whitish; cheek-stripe and sides of head beneath and behind the eye blackish; some buff on the hind-neck, forming a partial collar; quills blackish, barred on the basal portion of the inner webs with rufous; tail slaty grey, the outer feathers barred with rufous on the inner webs; chin, throat, and sides of neck buff or white; breast and upper abdomen the same, with a large blackish-brown streak down each feather; lower abdomen, thigh-coverts, and under tail-coverts varying from pale rufous to rich ferruginous.",
+     "differences": [
+      {
+       "text_layer": "superciJxa",
+       "scan": "supercilia"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n433/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "habitat1",
+     "food1",
+     "nest1",
+     "range1b",
+     "range2",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 433,
+   "parts": [
+    "Nat. i, p. 127 (1766); Sharpe, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 433,
+   "parts": [
+    [
+     "B. M. i, p. 395;",
+     "xi, p. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 433,
+   "parts": [
+    [
+     "Hypotnorchis subbuteo, Boie,",
+     "15; Horsf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 433,
+   "parts": [
+    [
+     "Sr M. Cat i,",
+     "v, p. 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "habitat1",
+  "food1",
+  "nest1",
+  "range1b",
+  "range2",
+  "look1"
+ ]
+}

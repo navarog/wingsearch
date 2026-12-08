@@ -1,0 +1,93 @@
+{
+ "bird": "Zapornia tabuensis",
+ "fills": [
+  {
+   "area": "su-AUS",
+   "kind": "lives",
+   "words": "the whole of Australia, Tasmania",
+   "fact": "map1"
+  },
+  {
+   "area": "su-AUA",
+   "kind": "lives",
+   "words": "the whole of Australia, Tasmania",
+   "fact": "map1"
+  },
+  {
+   "area": "TON",
+   "kind": "lives",
+   "words": "Tonga, and Fiji groups",
+   "fact": "map2"
+  },
+  {
+   "area": "FJI",
+   "kind": "lives",
+   "words": "Tonga, and Fiji groups",
+   "fact": "map2"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "Philippines",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-PNX",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PA",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-PB",
+   "kind": "lives",
+   "words": "New Guinea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NFK",
+   "kind": "lives",
+   "words": "Norfolk Island",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the islands in Bass’s Strait",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Society",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "probably over the whole extent of the Polynesian archipelago",
+   "why": "the book says only “probably”: a guess, not a place where it reports the bird",
+   "fact": "nd3"
+  },
+  {
+   "words": "over both Islands",
+   "why": "the words hold no name of a land; the book, a history of New Zealand’s birds, means that country’s two main islands",
+   "fact": "nd4"
+  }
+ ]
+}

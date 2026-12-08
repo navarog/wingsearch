@@ -1,0 +1,954 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aquila heliaca",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in eastern Europe and nearby parts of Russia once admired this eagle and even revered it as a “sacred bird”.",
+   "key_sha256": "a5a28cc6115592603833837f8ba0f9f25f7dc185553803e0f0422e1a88299337",
+   "note": "The source says \"At one time […]'\"; the line keeps this faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings carry white spots, and for their shape it was widely called the “cross-bearing eagle”.",
+   "key_sha256": "e123b3dc62265664e4082d233fff900be25da1df1045a144cb6dbc2b1c468035",
+   "note": "The source says it was \"widely […])\"; the line keeps both the spots and the reason.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Folklore said it could turn hailstorm clouds away from where it lived, and so save farmers’ crops.",
+   "key_sha256": "2fff3412174f126d183f441f358622ea70fccd872b9a3251dfe25cc5a26360a0",
+   "note": "The source says \"According to folklore […]… save farmers' crops\"; the line keeps the folklore hedge.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is why Austria-Hungary’s monarchy once picked it as its heraldic animal: the animal of its coat of arms.",
+   "key_sha256": "93565fa862654a10a59ac293630830a4ced5efdc065bfb4bc9329fad866fb8b9",
+   "note": "The source says \"Therefore, the monarchy […]\"; \"That is why\" matches \"Therefore\", and the gloss \"the animal of its coat of arms\" only explains \"heraldic animal\".",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mostly blackish-brown, like tar, but creamy to golden buff on the crown and the back and sides of the neck, with bold white “epaulettes” at the shoulders.",
+   "key_sha256": "9f67b046202c85016f05ebcfc1cd3037b26ecd1cb7355d691e296aafc0ee2071",
+   "note": "The source says \"largely a tar […]\", with \"creamy to golden […]\" and \"bold white 'epaulettes […]\". The line's \"mostly\" and \"back and sides of the neck\" match.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is mostly sandy yellow to pale tawny-buff, with fairly heavy streaks of dark brown. It needs 5–6 years to reach full adult plumage.",
+   "key_sha256": "970954d04c631ff9a7076ba218da0ce737d4cedb04a26a4e2555b65eb0f69643",
+   "note": "The source says \"mostly pale tawny […]\" and \"full adult plumage […]\". The line leaves out where the streaks lie, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s18"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a grown bird: 68–90 cm",
+   "key_sha256": "59ef27cef77199a67e5c43dd3cd50d61a50ef637cd1e218b81ad9685b306564e",
+   "note": "The source says \"Adult total length […]\"; the number, unit, span and the adult are all the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: usually 1.76–2.2 m",
+   "key_sha256": "03f3dbeacc0fa4dc978c1c575ae8422cb5000b282388ef743382490df40a6b11",
+   "note": "The source says \"a typical wingspan […]\"; \"usually\" keeps the hedge \"typical\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five males weighed: 2.45–2.72 kg",
+   "key_sha256": "1714c2e67e9c9e2917751f7c5d0f7e86cfb87849548bc422ed97eb0949ed27fc",
+   "note": "The source says \"one survey found […]\"; the figure and the count match.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five females weighed: 3.26–4.54 kg",
+   "key_sha256": "20aae6ae7c3dfbd89aa742481d6d30588ca1c0979995b72109dd49c5a0fd9aef",
+   "note": "The source says \"five females to […]\"; the figure and the count match.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As in most birds of prey, the female is usually the bigger. An 1895 book’s measures agree: its female is longer in body, tail and wing.",
+   "key_sha256": "fa8b11cc658d09f1c84f17d1a44c89d08bbb2d5b302e8b811a4d9da2fe13285d",
+   "note": "The article says 'males are usually […]'. The 1895 Blanford book gives a female length of about 31 against about 29, a tail of 13 against 11·5 and a wing of 24 against 22.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More than other eagles of its genus, it strongly prefers places where tall woods meet plains or other open, fairly flat land. It often looks for food mainly in open country.",
+   "key_sha256": "95f348598d365c0d7588d7d3da7136baceb19b74feeb089fcb350bf82ecdfd7d",
+   "note": "This follows 'Compared to other […]' and 'often forages mainly […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe at least, pressure from people drove it from open lowlands into steep, wooded uplands. Since the 1990s a slow return to the lowlands has been reported from Slovakia and Hungary.",
+   "key_sha256": "f1cede1ea08d644948c3d7d1658a882e5bd0c768b0b6262b3d4b9fc016d8c22d",
+   "note": "This follows 'In Europe at least... human pressures... abandon open lowlands... for forested, precipitous uplands' and 'A slow repopulation […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s10",
+    "wp:Habitat/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "eat-hare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "European hare, share of prey: 27.4%",
+   "key_sha256": "65c13b8378a4cf723a3a3dd9ec3d3a30798c87cbb2d7d1c60bae5fd696f1d508",
+   "note": "The source says European hare were 'making up 27.4 […]' in the Hungarian study. The number, the unit and the name of the figure match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "eat-ham",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "European hamster, share of prey: 12.71%",
+   "key_sha256": "66e47233a3baa2001655d8af93945ad751cc3063b0ea460394e1b40e9f4154c5",
+   "note": "The source says the European hamster stood 'at 12.71% of […]' in Hungary.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "eat-phe",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pheasants, share of prey: 12%",
+   "key_sha256": "bd8dfa22923ede138629d6e476541d6b8fdf94eb1e09a0dcdcd9d7edc1250872",
+   "note": "The source says pheasants were 'making up 12 […] Hungarian study.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes any prey it can overpower: most often small to middle-sized mammals, with hares and rodents preferred. At times it takes as many birds as mammals, or more.",
+   "key_sha256": "7d0ed3da84c213cbd6c9fbb1959ef4041c08ac2d19a69734407178e94c4ec291",
+   "note": "This follows 'exploits any prey […]' and birds 'at times as […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8",
+    "wp:Behaviour_and_ecology/p1/s11",
+    "wp:Behaviour_and_ecology/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats carrion, animals found dead, all through the year, but most of all in winter.",
+   "key_sha256": "ee4dee7991610a9ce9ac6d8c6cdd4892155ad8a4b17cafa4bb4adb826967445d",
+   "note": "This follows 'Carrion is eaten […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p5/s7"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says it feeds much on carrion, though it also kills small mammals, birds and lizards for food.",
+   "key_sha256": "43e79f67be6f3923697b1eef5b17bdd3a5f226f37acb2923469ba283494c1ff2",
+   "note": "The line matches the 1895 Blanford book word for word: 'It feeds much on carrion, though it also kills small mammals, birds, and lizards for food.'",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "9366bc58bd868b6a00c6b28575d1928fa3ef8e7e90375f8ea585e2c631bf3f28",
+   "note": "The source says 'lays 2 to […]', which matches 2–3 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 43 days",
+   "key_sha256": "21f3c2c7b566e7addba3d5ab02cca23f4cef3bc42ad5520757a70c47591918fe",
+   "note": "\"The incubation stage […]\": the figure and unit match.",
+   "rests_on": [
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge at: 63–77 days",
+   "key_sha256": "4a1080ad0dec674f984f2bf093d1ca9072c2df35ec32b4d1c96abe36d56873ad",
+   "note": "\"may variously occur […]\": the span 63–77 days is kept, and the hedge only expresses that range.",
+   "rests_on": [
+    "wp:Breeding/p2/s23"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair builds a very big nest of sticks, usually in a tall tree. It may be up to 1.2–1.5 m across on average.",
+   "key_sha256": "52644568e1a0fc962354cbc9982675cd8b254dfcfe0c3866b542d8629ac67239",
+   "note": "\"very large nest […] … across\" and \"Usually … build their nest […]\": the hedges \"may\", \"up to\", \"average\" and \"usually\" are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book describes a large nest of sticks, lined with a few green leaves, generally on a tree.",
+   "key_sha256": "2db36cf3e4bac54e743d2e791858eb9cbb57e1918b497568312c7f8140561c40",
+   "note": "Blanford 1895: \"the usual large nest of sticks lined with a few green leaves, and generally placed on a tree\". The source kind and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are dull buff-white on the whole, thinly marked with spots of grey, purplish or, now and then, brown.",
+   "key_sha256": "18b6ddaedf33bce3ca5cef3a65feb91da6237b821fdd8b276838159c3bf6a1c1",
+   "note": "\"dull buffish white […]\": plainer words, same content.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book has them from unspotted greyish white to white much blotched with rufous, but generally white or faintly coloured.",
+   "key_sha256": "4475e17ed5a8a4fce27cb03a69aa8c8a0964d9d60ef4fadc843e5c81793fc805",
+   "note": "Blanford 1895: \"vary from unspotted greyish white to white greatly blotched with rufous, but are generally either white or but faintly coloured\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Almost all its prey is caught on the ground. Typically it watches at length from a fairly low perch, then often makes a short dive.",
+   "key_sha256": "df86defceff93da893520614f78260bdab29920a6318f94803339bb11c2b4347",
+   "note": "\"almost exclusively takes […]\" and \"typically still hunt […]\": the hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some prey it is known to catch on foot; it reportedly waits for ground squirrels at the mouth of the burrow.",
+   "key_sha256": "8abf985cae82be797a38bb239305f42ab1450f029c381632284399bb8f438550",
+   "note": "\"Some prey are […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "beh-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book calls it a sluggish, heavy bird, often seen sitting on trees and sometimes on the ground in open country.",
+   "key_sha256": "a93e50f369481eb20e181cefde59b762b02b1bf04a5640ed58291f2b93a16d2b",
+   "note": "Blanford 1895: \"A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it breeds it calls a good deal; elsewhere it tends to keep silent, or almost. A drawn-out call is sometimes likened to a big frog’s croak.",
+   "key_sha256": "9c943dcb2e7a75b5c0b61f66c9741e2fdc1467675a2c9eb76dda3b4c3527de33",
+   "note": "\"quite vocal on […]\" and \"its call is […]\" for the prolonged version.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "India is filled whole for the book’s “winter visitor to India”. The other places the book names have no fill of their own; “About this map” lists them.",
+   "key_sha256": "28e4fba51378c1bde7af50a653109761f1ddce2cf7502cc1c0d212c6e79dbcd0",
+   "note": "The book says \"chiefly a winter visitor to India\". The line quotes it as \"winter visitor to India\" and drops the hedge \"chiefly\", which the legend keeps. Filling India as Winters is otherwise carried, though the book's India of 1895 is wider than the area filled; the unfilled places do stand under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in south-eastern Europe and widely across West and Central Asia. Most populations migrate, and winter in South and East Asia, the Middle East and north-eastern Africa.",
+   "key_sha256": "04c20772f032bc2d69077b1c569629ab279a2c1e73c97a109880e95bdba73ac1",
+   "note": "The line matches \"breeds in southeastern […]\" and \"Most populations are […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Indian subcontinent its winter range is fairly wide, from eastern Pakistan across the south of Nepal to Bangladesh. In India it reaches south to Bihar, Madhya Pradesh, Gujarat and north-western Jharkhand.",
+   "key_sha256": "06b83d18f31bcbce159f7ffda0b7ca42aec6803d317fe6db5ef6b7128c4e80fb",
+   "note": "The line matches \"winters fairly broadly […] the four states named, given in a different order.",
+   "rests_on": [
+    "wp:Migration_and_wintering_range/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book knew it in India chiefly as a winter visitor, most common on the Indo-Gangetic plain, and breeding in the extreme North-west.",
+   "key_sha256": "ecc555813f58e188a0bacb5b7c883f641c115cd470ec321c11f6ba2296716a5d",
+   "note": "The 1895 Blanford volume says \"chiefly a winter visitor to India, but breeds in the extreme North-west\" and \"most common on the Indo-Gangetic plain\"; the kind of source and the year are right.",
+   "rests_on": [
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1994 it was moved up to Vulnerable, and it has been on the Red List as such ever since.",
+   "key_sha256": "a0780bb4d29a5bdbbda2eb9b6243eba8d702e1a15a1884c91c9790a8b3de9def",
+   "note": "The line matches \"uplisted to Vulnerable […]\".",
+   "rests_on": [
+    "wp:Status/p2/s2",
+    "wp:lead/p1/s10"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "pairs-then",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hungary, late 1970s: 10–15 pairs",
+   "key_sha256": "c45e77abccac3f0d2c1af2f4e8cb02166ff0385a38e5822c0c11ecd02dc35045",
+   "note": "The figure matches \"from 10–15 […]\" in Hungary.",
+   "rests_on": [
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "pairs-now",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hungary, late 2000s, an estimate: 105 pairs",
+   "key_sha256": "e46e63078d172e995e79b7582407d1dd042178297343b16cd65b904692a3bc37",
+   "note": "The figure matches \"an estimated total […]\", and the hedge is kept as \"an estimate\".",
+   "rests_on": [
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Through history its numbers have fallen greatly. The leading cause, almost certainly, was the felling of old trees on field edges, the trees it nested in.",
+   "key_sha256": "ddde4781e6c2fe78ad688d6607b146ccc150632019b686739fcfa7dc4038924d",
+   "note": "The line matches \"declined greatly through history\" and \"almost certainly the […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Electric shock at power lines is likely a major cause of death almost all over its range. Of young eagles radio-tagged in Bulgaria that died, 59% were killed this way.",
+   "key_sha256": "50e9e2055afe8db430fb3fe5aba489043f546368d883eec571dee4c339eb8125",
+   "note": "The source gives the 59% as \"Post-dispersal\" juvenile mortality. The line drops that limit and applies the figure to all radio-tagged young that died. The first sentence keeps \"likely\" and \"almost throughout the range\".",
+   "rests_on": [
+    "wp:Breeding_success_and_survivorship/p1/s15",
+    "wp:Breeding_success_and_survivorship/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If an intruder stays on after an aerial display has begun, the quarrel may turn physical. Sometimes it leads to cartwheeling with locked talons, the birds falling until they almost hit the ground.",
+   "key_sha256": "4e4bb5b9bfd0ff987f94ca21a69efc489505f2f64cca196d3da8142d38384e25",
+   "note": "The line matches \"If an interloper […]\"; the hedges \"may\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one region of India these eagles were seen hunting coots and diving ducks by circling over the water: the birds were forced to dive, and were caught as they came up to breathe.",
+   "key_sha256": "9643bdb03205975b7538889d542cc2c28972bf99b924de81c3600d1d8274b137",
+   "note": "The grounds say that in the Saurashtra […] they were \"observed to […] ... and diving ducks\", \"forcing them to […]\". The line only leaves things out.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s17"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Russia and Kazakhstan it has been recorded nesting on electricity poles and towers. In several cases it took over, by force, the nests of steppe eagles on such towers.",
+   "key_sha256": "677457afdf5009abec9c597712c2e61cd02ce2e6f31185be312b5b6aaf168e33",
+   "note": "The grounds say they were \"recorded as nesting […]\" and that \"in several cases […]\" on the towers. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s20",
+    "wp:Breeding/p1/s21"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was formerly counted as one species with the Spanish imperial eagle of Spain and Portugal, and both were called the imperial eagle. Now the two are regarded as separate species.",
+   "key_sha256": "c4297aa4f1faf033a2ed33bf8765ed31612b5cd8e37e997b65460eac30bb8d51",
+   "note": "The grounds say the Spanish imperial eagle, \"found in Spain […]\", that the name imperial eagle was \"used in both circumstances\", and that \"the two are […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book on the birds of British India calls it “The Imperial Eagle”; there it is bird number 1201.",
+   "key_sha256": "f67586865e620dc0c50b9dbbe6264338d350ab244d04c2638952e51630e4d7e0",
+   "note": "The grounds show \"1201. Aquila heliaca. The Imperial Eagle.\" in Blanford, The Fauna of British India: Birds, 1895. The kind of book, the year, the name and the number all match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "One survey weighed five birds of each sex.",
+   "key_sha256": "5f4e906cae1c73885febbc184e287c6607e06a31a0a39e09ddcaf6271262a8df",
+   "note": "The grounds say \"one survey found […] ... and five females\" with their weights.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, which are an 1895 book’s words. “Waterfowl” is Wikipedia’s word.",
+   "key_sha256": "02ccae9fe1c46e72ea078446fcb5e0b021799c517f3063c32d1db5a99377b2f9",
+   "note": "\"small mammals\" is the 1895 book's phrase, and the rat picture is marked as a stand-in for it. \"waterfowl\" is in the Wikipedia sentence.",
+   "rests_on": [
+    "food1",
+    "wp:Behaviour_and_ecology/p4/s19"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Shares in the largest study of its food made in Europe to date: 8,543 prey items from Hungary.",
+   "key_sha256": "f15969f331f2d57999bec2a8fa10f4be5acdb8e01d8fd3b6a866f92c3f57d60e",
+   "note": "The hare share (27.4% of 8,543 items) and the pheasant share (\"the aforementioned large […]\") are tied to the largest study. The hamster share is only \"the second best […]\", so it is unclear that it comes from the same study.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Central and South-eastern Europe to China, ranging north to Southern Siberia”, and the map does not draw it: the two ends of a stretch (“from … to …”) and a limit (“north to”); between them the book names no land.",
+   "key_sha256": "ad6b6e878e6dfbcc79d5b4e373da441d1800378d70cef8c38081991aa736d8d8",
+   "note": "The book's words, \"From Central and South-eastern Europe to China, ranging north to Southern Siberia\", are the ends of a stretch and a northern limit. They name no land in between.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds in the extreme North-west and perhaps occasionally in the North-west Provinces, or even, according to Jerdon, in the Deccan”, and the map does not draw it: parts of India told by a direction, by an old province and by a tableland, two of them under a “perhaps”; no area of the map’s set has these names.",
+   "key_sha256": "872f955d1ab2f0e8570c7456148be91538bdb13bb4213f3dcde7038d095be9a9",
+   "note": "The book says \"breeds in the extreme North-west and perhaps occasionally in the North-west Provinces, or even, according to Jerdon, in the Deccan\": a direction, an old province and the Deccan, the last two under \"perhaps\". The map's set of areas is not among the grounds, so the claim that none has these names cannot be checked, though it is plausible.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indo-Gangetic plain”, and the map does not draw it: a plain; no area of the map’s set has that name.",
+   "key_sha256": "f5262085560fe91f55fd31c2602c81b68783bf5eda49b6a084f7fcf30fb4dacc",
+   "note": "The book says \"most common on the Indo-Gangetic plain\", which is a plain and not a named area. The map's set is not given, but the claim is plausible.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled from a book of 1895, the other lands for sentences of Wikipedia’s; Kazakhstan and the three regions of Russia are filled whole, though those sentences say “much of” or “most of”. The lines below name much more land than the map fills, and in India the second line takes the bird only as far south as four states.",
+   "key_sha256": "6a8458468b8b1c429d9147e35178a71fd7b32a9a3dba181cf994e8a43ca63938",
+   "note": "The map lists India under Winters from Blanford 1895, Slovakia, Hungary and Kazakhstan under Breeds, and Central, Volga and Urals under Lives. Those sentences say \"most of\" and \"much of Kazakhstan\", and the winter sentence names four states (Gujarat, Madhya Pradesh, Bihar, northwestern Jharkhand) as the southern limit in India.",
+   "rests_on": [
+    "range2",
+    "wp:Breeding_range/p1/s1",
+    "wp:Breeding_range/p1/s2",
+    "wp:Breeding_range/p1/s2",
+    "wp:Breeding_range/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Migration_and_wintering_range/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nowhere were the increases stronger than in Hungary.",
+   "key_sha256": "b72ea74fbf33116f119ea9c179b0fe94549ccb5a7dee7ca17a368f5b86970b9d",
+   "note": "\"The strongest increases […]\" carries \"Nowhere were the increases stronger than in Hungary.\"",
+   "rests_on": [
+    "wp:Status/p2/s6",
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “chiefly a winter visitor to India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a2981bf5bc659e3e43f06286d0c6cfff88d292c803563cc397411ed52a9d26b4",
+   "note": "The 1895 book says the bird is \"chiefly a winter visitor to India\", which fits Winters. The hedge \"chiefly\" and the breeding in the extreme North-west do not undo the winter stay; the book's India is wider than the map's area, so it covers the whole of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Slovakia” and “Hungary” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Slovakia, Hungary”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4ce78d8783a709b1edb66a2d881238c4b402e7cc50a94fb0b465b8ee32efa262",
+   "note": "The words \"its breeding range including ... Slovakia, Hungary\" name both lands without a hedge, which carries Breeds.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central (Russia)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Federal District”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "98631b461feddc9f12788aefa7bfb2621f864aa3b0f0dc22d80ec9cb3d48b5fe",
+   "note": "\"It lives through […]\" carries Lives. By the page's rule a part fills the whole, so \"most of\" is no fault, though it is a hedge.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Volga (Russia)” and “Urals (Russia)” are filled and listed under “Lives”, for these words of Wikipedia’s: “Volga and Ural Federal Districts”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "49c58ae39aebd98ec763164bf679ba5e5ed7a6714b0bd249a726030c39b7b1a7",
+   "note": "\"most of the […]\" stands in the same \"where it lives\" clause, which carries Lives for both. Under the rule the part fills the whole land.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Kazakhstan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “much of Kazakhstan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "57cc4fb85483df6db9ba1578c12444d34f6f53d6d962d057e6eb1528843057fc",
+   "note": "\"its breeding range extends ... much of Kazakhstan\" carries Breeds. The page's rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Breeding_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e0278d95b205ab64173a5c0f9d86d80b1f88efcb44cdca6f9ae010215b7eb8b6",
+   "note": "The sentence speaks of the breeding season and of extirpation in Pakistan as a breeder. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "52814da82857181628d0dca1a0be731f7bb0a91f1f818e1c005e4f5258c24ac2",
+   "note": "\"extirpated altogether as […]\" in Greece is a local fact, not a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5b548bed255d0df57832e6d21d146e9327ce34b8087e4fe4c20305d838b221fe",
+   "note": "\"extirpated as a […]\" states no Red List status or year.",
+   "rests_on": [
+    "wp:Status/p1/s15"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cross-bearing eagle",
+   "key_sha256": "570c6c47b2efa6c580e58e9f5531ac9e9af80994e5ef59e1457421de5b19dcd5",
+   "note": "The source says it \"was widely […]'\", and the part beneath tells what it was known for (folklore, heraldry, plumage). The title claims no more than that.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s5",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s18"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1895 book says:",
+   "key_sha256": "5e6b943f60b5866cb35152b6af786905a8f0928010b71fbb0769712ff8604975",
+   "note": "The quoted words \"It lays, as a rule, two eggs\" come from W. T. Blanford, The Fauna of British India: Birds, vol. III, 1895, so the book and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "c2b017652b06bfcf1798de084db92fb67940d5777af5e045b78d3c17b94f211a",
+   "note": "\"The incubation stage […]\"; incubation is sitting on the eggs, so the row name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p2/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, in Wikipedia’s words",
+   "key_sha256": "55c005b7bf3ccfcab91bcb2f0091561dfa4661a13d1479c2adcea1574fd97923",
+   "note": "The block is Wikipedia's sentence \"The main call […]\", so \"main call\" and \"in Wikipedia's words\" are both carried.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ab8336952ed3780bf206f358d795e7d8334406bf94baa2a9fbf16308456a1898",
+   "note": "The part covers hunting habits (\"almost exclusively takes […]\", \"still hunt\", the 1895 \"sluggish heavy bird\") and its calls (\"quite vocal on […]\", \"main call\"). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s6",
+    "habits1",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s “chiefly a winter visitor to India”. The other places the book names have no fill of their own; “About this map” lists them.",
+   "key_sha256": "63afe4b06b378466c4741dd37457415a666437290509a38a7f4eb7ead4ea652d",
+   "note": "The legend gives Winters: “chiefly a winter visitor to India” on the map as India. The book's other places (Europe to China, Southern Siberia, the North-west breeding places, the Deccan, the Indo-Gangetic plain) stand only under “Named in the book, not drawn”.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Electric shock at power lines is likely a major cause of death almost all over its range. In Bulgaria, radio tags showed it to be the main killer of young eagles once they had dispersed: 59% of the deaths.",
+   "key_sha256": "e83a3c2050ffdeaaa8aa0d88e1c99cb91ae403804519fc59fbccb82723892361",
+   "note": "The hedge holds: “likely major causes […]”. For Bulgaria the grounds say post-dispersal radio-tagging showed electrocution as “the most significant […] (59% of the mortalities)”.",
+   "rests_on": [
+    "wp:Breeding_success_and_survivorship/p1/s15",
+    "wp:Breeding_success_and_survivorship/p1/s12"
+   ]
+  },
+  {
+   "bird": "Aquila heliaca",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "All three are shares of its food in Hungary. The hare’s is of 8,543 prey items: no study of its diet in Europe to date has been larger.",
+   "key_sha256": "efbbbe72e995adf6fa22b15a073658d424bc85ed73f1ab0246a04bd0316fb7ed",
+   "note": "Each figure is said of Hungary: hare 27.4% of 8,543 prey items in “the largest European […]”, hamster 12.71% “in Hungary”, and pheasants 12% “in the aforementioned […]”.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ]
+  }
+ ]
+}

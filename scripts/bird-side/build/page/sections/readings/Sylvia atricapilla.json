@@ -1,0 +1,1096 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male blackcap’s song is rich and musical: a warble that often swells into a loud, high-pitched ending.",
+   "key_sha256": "253bb0ebead69e8526824dad36c99a638943e585a103ee2b9c949acef76245fb",
+   "note": "The source says \"a rich musical […]\". The line keeps the \"often\", and \"swells into\" is a fair plain word for crescendo.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He sings in bursts that last 30 seconds at the most.",
+   "key_sha256": "6fd96f43d48b504a59334754982a0a90c918cf2486f99c11ff8342ff8ebb779a",
+   "note": "The source says \"given in bursts […]\", which \"30 seconds at the most\" restates exactly.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For this song the bird has been described as a “mock nightingale”; “country nightingale” is another such name.",
+   "key_sha256": "9ae80b970a3e461fca6af2f760d392ae12352744a8e8c47f4c4c705585be10cd",
+   "note": "The source says the song \"has led […] the line gives both names with the cause.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a songster hardly inferior to the Nightingale.",
+   "key_sha256": "2f910865ce1424122b0b5ad60cc03dff2c5691286b30f75b693a8d542c3111eb",
+   "note": "The ground is Saunders, An Illustrated Manual of British Birds, 1899: \"this songster, hardly inferior to the Nightingale\". The kind of source and the year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it mimics another bird’s song. Among the birds copied most often are the common nightingale and the garden warbler.",
+   "key_sha256": "222833862efc2b74dffcd1af6b761fc7d0fb53efcf955b3c3c38b273f2388ef2",
+   "note": "\"Occasionally mimics\" becomes \"now and then\", and \"the most frequently […]\" is kept, with the \"among\" preserving \"including\".",
+   "rests_on": [
+    "wp:Voice/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, nominate subspecies: about 13 cm",
+   "key_sha256": "a1f639c659c06cbadf1961e30ac9978b94c8fae11e9ba06101596905547bcf47",
+   "note": "The source says \"The nominate subspecies […] ... long\". The figure, the hedge and the subspecies all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 16–25 g",
+   "key_sha256": "db09dc4041dc9567727f0b8f8d0d77aef45fcf1283ddf8a97398f10a337a06c3",
+   "note": "The source says \"The weight is […]\", and \"usually\" keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "wmax",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it migrates: up to 31 g",
+   "key_sha256": "b06abb789f3296e262342dffaaac7c183ed2b94400b7d8dca5507b7fce69322d",
+   "note": "The source says \"can be up […]\", and the label and the \"up to\" match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male wears a neat black cap, the female a reddish-brown one. Otherwise the bird is mainly grey.",
+   "key_sha256": "5833b884044879bbc09cc5c65b200f7f58e7c303ac4e023cad8bd7d8e5a68a71",
+   "note": "The sources say \"black in the […]\" and \"a mainly grey warbler\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds mainly in mature deciduous woodland where scrub grows well beneath the trees.",
+   "key_sha256": "8b15f5c561574293dae4bf2b9c2270482c87a397a77860ac0d339ed720a75ee2",
+   "note": "The source says \"main breeding habitat […]\". The line \"breeds mainly in\" keeps the hedge and adds nothing.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Overgrown hedges, parks and large gardens are used too, provided they offer tall trees to sing from and an established layer of undergrowth.",
+   "key_sha256": "e232818ec69084bde6c313a0ba23cf8a2ffa85c97b16da5c9739cb928b856a44",
+   "note": "The grounds say 'parks, large gardens […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "high-eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it breeds in Europe: up to 2,200 m",
+   "key_sha256": "4ae2b94adaa0e32e7142a08a7ba3fa7521ed0a3440ead05d7bbdf5f894f62de0",
+   "note": "The grounds say 'Breeding occurs in […]'. The figure, the unit and the 'up to' all match.",
+   "rests_on": [
+    "wp:Habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "high-af",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it is found in eastern Africa: up to 3,600 m",
+   "key_sha256": "bcc58e79ebc27442ef82426055aa6c9616218099e5d87a6dc88fbeb505ac1bb2",
+   "note": "The grounds say 'found at altitudes […]' of Africa. The figure, the hedge and the place match.",
+   "rests_on": [
+    "wp:Habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it breeds it eats mainly insects; in late summer it changes over to fruit. An inner rhythm of the bird’s body sets off the change.",
+   "key_sha256": "1ccade115c3b158e93467c5efce3424309ba0212a1b06865c3001b5650d1f34c",
+   "note": "The grounds say 'feeds mainly on […]'. The line keeps 'mainly' and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In British gardens the wintering birds from mainland Europe rely on food that people provide. Fat and bread are the main items; each is around 20% of what they eat.",
+   "key_sha256": "60851b1b4c844d41adbab983bf0342b0e566eb9eac964c0e0588e85a836fbf99",
+   "note": "The grounds say 'continental birds wintering […]'. The line keeps 'around'.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: of fruit it eats especially raspberries and redcurrants, and for their sake often nests in or near orchards and gardens.",
+   "key_sha256": "ba56c842196226073bd0c3b492f6ac0f3a9b3858ae9cb7a74f36a297a82ec8f0",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, says 'fruit, especially raspberries and redcurrants, for the sake of which the nest is often placed in or near orchards and gardens'. The source kind, the year and the 'often' are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "8637bde39007635df4f3866b111a57cfac2a6d4e577320d9cbe6f403d5e1670c",
+   "note": "The grounds say 'The clutch is […])'. 'Usually' matches 'typically', and leaving out the range is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, on average: 11 days",
+   "key_sha256": "5b5d37c8f3adcb4cc62eb34db2198ed8c496adbca1413113e173f72d291295c3",
+   "note": "The grounds say 'incubated for an […])'. The line keeps 'on average'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: about 11–12 days",
+   "key_sha256": "24b450339e19290d53d965f12c16bc6c2d38d8665983d83a49abd46210b132ca",
+   "note": "The grounds say 'They fledge about […]'. The line keeps 'about' and the span.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grasses, stems and roots make up the nest, a neat cup with a lining of fine stuff such as hair. Bramble, scrub or trees give it cover.",
+   "key_sha256": "6a5d38291e7c0e3dcce3d03b030d0901692583cbfdfab46ea767c7efb1f4bb89",
+   "note": "The grounds say 'a neat cup […]' and 'built in the […]'. The line adds nothing to these.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds it generally a few feet from the ground among bushes, a privet hedge being rather a favourite site.",
+   "key_sha256": "6179330df9d5430e7dd9361354711c48c0ad605b8824d429da857c512c789aae",
+   "note": "The book (Saunders, 1899) says the nest is \"generally placed a few feet from the ground among bushes; a privet hedge being rather a favourite site\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are usually buff. They have blotches of grey and brown, and dark brown spots, though only a few.",
+   "key_sha256": "0daf0ce81165f09c34e5743dd98f353a4ea2c0a8eafc91846efaf36ac7b63ed9",
+   "note": "The source says the eggs are \"usually buff […]\". The line keeps \"usually\" and \"a few\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both sit on the eggs; through the night it is the female alone.",
+   "key_sha256": "8d668be828f902c0e6399242ddf38ed61ef2104cf621a7e3414b947271c628c5",
+   "note": "The source says \"Both adults incubate […]\", which the line restates.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male coming back to his breeding area sets up a territory. He marks its borders at first by singing loudly, while he raises his crown, fans his tail and beats his wings slowly.",
+   "key_sha256": "185fd69d592d0ef13eb22449054a2e0c37bb807e3f2e6349db8e69e3971109e3",
+   "note": "The line follows \"When male blackcaps […]\" and \"established initially by […]\".",
+   "rests_on": [
+    "wp:Territory/p1/s1",
+    "wp:Territory/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He defends it against garden warblers too, not only against other blackcaps.",
+   "key_sha256": "9bfb556e1cb0f2d15aa3022290669fc15d044e8c9a500db1e8565afc9f774983",
+   "note": "The source says the territory is \"defended against […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its chief call sounds like stones knocked together: a hard “tac-tac”.",
+   "key_sha256": "b831c4632b5ec17455ef126ec4d50551cfa25c829f32a77c4513a107d449af73",
+   "note": "The source says \"The main call […]\". \"Chief\" is a plain rendering of \"main\".",
+   "rests_on": [
+    "wp:Voice/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, though the book sets a northern limit in Scandinavia, at 66° N. Scotland is not drawn by itself and keeps the fill of Europe. Abyssinia is drawn as Ethiopia, and Palestine as the area that has that name today.",
+   "key_sha256": "84ce184502cfb72d85cdbfe121426e3b74408b4bd3d97e82b7b45af90d075685",
+   "note": "The legend fills Europe and State of Palestine, lists Iceland under \"Not here\", lists England and Wales but not Scotland, and draws Abyssinia as Ethiopia. \"Scandinavia below 66° N. lat.\" is listed as named in the book but not drawn. The line describes all of this as it stands.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range takes in north-western Africa, western Asia and much of Europe.",
+   "key_sha256": "b53674d46a738d4d6bf46db63e46183eb66fb4eba732751eebc226eba83c72e6",
+   "note": "The source says it \"breeds in much […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only some blackcaps migrate. Those of the colder parts of the range spend the winter in north-western Europe, round the Mediterranean or in tropical Africa.",
+   "key_sha256": "035c4098c7cc694d7550ed2fa64f24de880105692f8c573358eb786de719c4ec",
+   "note": "The source calls it \"a partial migrant\" and says \"birds from the […]\". Leaving out \"in scrub or trees\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blackcap used to be only a summer visitor to Great Britain and Ireland. In recent decades large numbers of birds from mainland Europe have begun to winter in gardens there, fewer in Ireland than in Britain.",
+   "key_sha256": "84cf8b9e1bbfa4c21d88141586f6711855ac1dbe3e06b5429ab5775d4264e16e",
+   "note": "The source says \"substantial numbers of […]\". \"In recent decades\" is kept.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that most left for the south in September, though occasionally some remained through the winter.",
+   "key_sha256": "2afd5ae0011dbc4b055a7bcabe0469950fcd32b44f07b633cb4d8c49667b9ba4",
+   "note": "The 1899 Saunders manual says \"The majority depart for the south in September\" and \"occasionally some Blackcaps remain with us through the winter\". The line keeps the hedge, and the year and kind of source match.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. Europe alone is estimated to hold 41 to 65 million breeding pairs.",
+   "key_sha256": "bee14c930c9e15398954d3c4404895709e615479fa16de74712822fab0c2baa9",
+   "note": "\"very large range\" and \"population in Europe […]\". The figure, the unit and the hedge are kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counting the birds that breed in Asia and Africa too, the whole population is put at 101 to 161 million birds.",
+   "key_sha256": "a888a7edac9dfbf21866671d881bad0b1c7b31a92fdd27ec9585c8997d7b0aac",
+   "note": "\"Allowing for birds […]\". \"Put at\" keeps the sense of an estimate.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In countries round the Mediterranean, large numbers of small birds, blackcaps among them, are trapped and hunted against the law. People there count them a delicacy.",
+   "key_sha256": "69b92ca3ed8bd71c88d60ca212ced08afaf726a07a2260d55cd8610640a19d8f",
+   "note": "\"illegally trapped and […]\". The line leaves out the list of particular countries, which is allowed.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, Europe’s blackcaps have been growing in number for several decades, while the range spreads north, to Scotland and Denmark for example.",
+   "key_sha256": "8e1e2871ad409edefa5ac8b4d2166b34c9cd467dfe7c36eab99a9ee0696b37ed",
+   "note": "\"Despite hunting ... the European population ... has been rising […]\".",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the blackcaps wintering in British gardens, one lived through the whole winter on nothing but Christmas cake.",
+   "key_sha256": "3a29812f955f32194de2c044da4b9b1fdf247919287fc71e17448a82892e2035",
+   "note": "\"The continental birds […]\".",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It squeezes any seeds out of a small fruit onto a branch, and only then eats the pulp. So it is an important spreader of mistletoe, a plant whose seeds need exactly that spot.",
+   "key_sha256": "47ed20d2df62206122e66394a7d558dfa7128f6efc880570ae5976ad835b1e72",
+   "note": "\"squeeze out any […]\" and \"an important propagator […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A garden warbler in time turns into a blackcap: so Aristotle believed, and wrote it in the History of Animals.",
+   "key_sha256": "223f7eee421e69a83adb383d0953b68756e0c580a9fd41b022c5291f4347768d",
+   "note": "\"Aristotle, in his […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is called just the blackcap. That name and the scientific one, atricapilla, both refer to the black cap of the male.",
+   "key_sha256": "d3ed0c5683584bc39e725483e1e91ea08b4d0aed569ab5662d866c7c11e4dadf",
+   "note": "\"usually known simply […]\" and \"The species name […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Folk names often go by the plainest mark of its plumage: coal hoodie, King Harry black cap, black-headed peggy. Further old names go by what its nest is made of: hay Jack, hay chat, hay bird, Jack Straw.",
+   "key_sha256": "4fddc7df7587675a2694f00b87a5455a5b0a1568f80aac6e65604f3980e8952d",
+   "note": "\"often refer to […])\" and \"Other old names […])\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:In_culture/p4/s1",
+    "wp:In_culture/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length is Wikipedia’s figure, the spread of the wings Wikidata’s.",
+   "key_sha256": "d77f5c692e9b016e066cfe6ebbe95ccdca7127d939677540d8a4990bf8967e6e",
+   "note": "Wikipedia gives \"about 13 cm […]\" for the nominate subspecies. Wikidata gives \"wingspan: 23 centimetre\". The line credits each figure to the right source.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “caterpillars” is Wikipedia’s word.",
+   "key_sha256": "9e4df0ec02a316197ea4ffcd3f1937235de5e6d64c92c09ec56dc71ab4c81cc7",
+   "note": "Saunders 1899 has \"The food consists of insects ... berries of the rowan, elder\", and Wikipedia has \"flies, beetles and […]\". The insects picture is a scarab beetle, held as a stand-in, so \"a beetle stands for insects\" is right.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From Scandinavia below 66° N. lat.”, and the map does not draw it: a limit: a line of latitude tells how far north in Scandinavia the bird breeds; the map draws whole areas and no such line.",
+   "key_sha256": "c3346ae253e3f0ee96669238cfe1f018f696896defe4cf085fd985c51cf2b328",
+   "note": "The book has \"From Scandinavia below 66° N. lat., the Blackcap is found breeding\". This is a latitude limit on the breeding range, which the map cannot draw as an area.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North Africa”, and the map does not draw it: a part of a continent, told by a direction; the map’s set has no area of just that name.",
+   "key_sha256": "615e980847b5404e5d76acdbbea5b7e48cde4847c3420451942be7d1f481d65c",
+   "note": "The book has \"as well as in North Africa\". That is a direction-named part of a continent, and no area of the set has that name.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a resident species in the basin of the Mediterranean […] map does not draw it: the lands round a sea, not one land; no area of the map’s set has that name.",
+   "key_sha256": "4490a909d13054c0eff9eda9ceac4e94d0909b1759b98e686c2e0e913b267d4c",
+   "note": "The book has \"appears to be a resident species in the basin of the Mediterranean\". That names the lands round a sea, not one area of the set.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Scotland it becomes scarce as a breeder beyond the Firths of Clyde and Forth, but its nest has been found as far north as Ross shire; while a pair attempted to establish themselves in a garden in Unst, in the Shetlands, to which group, as well as to the Orkneys, Caithness, Sutherland, and the Outer Hebrides the bird is a visitor”, and the map does not draw it: the book calls the bird a visitor to the Shetlands, the Orkneys, Caithness, Sutherland and the Outer Hebrides, which the area Scotland, filled whole, would hold; Scotland keeps the fill of Europe.",
+   "key_sha256": "5e33ed98fd040a7f1ed086e5526597700091165787c85a017d0c16811847ebff",
+   "note": "The book says the Shetlands, Orkneys, Caithness, Sutherland and Outer Hebrides are places where \"the bird is a visitor, chiefly on the autumn migration\". These lie within Scotland, which takes Europe's breeding fill. The note's account is correct.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Red Sea; Omsk in Siberia being its somewhat doubtful eastern limit”, and the map does not draw it: a sea, and a limit in the east that the book itself calls somewhat doubtful.",
+   "key_sha256": "0e5386a610c9eb8b422828c7845cf636cf375791a2757d17c2cd1511738277ef",
+   "note": "The book has \"traced to ... the Red Sea; Omsk in Siberia being its somewhat doubtful eastern limit\". That is a sea and a limit the book itself calls doubtful.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not only in the mild south-west, but even as far north as Berwick”, and the map does not draw it: a direction and a limit (“as far north as”): the book says where some stay through the winter; no area of the map’s set has the name Berwick.",
+   "key_sha256": "3a55ac94a1495b616cd17b1f902ee6f4b97c535d3edf7a78e148430b84ead863",
+   "note": "The book has \"occasionally some Blackcaps remain with us through the winter, not only in the mild south-west, but even as far north as Berwick\". That is a direction and a limit. The note keeps \"some\" but drops \"occasionally\"; this is minor in a note explaining why the place is not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for South Sudan and Eritrea, which a sentence of Wikipedia’s adds as winter lands; another sentence leaves Iceland plain. Europe is filled whole, where the first line below says much of it. Not drawn are that line’s north-western Africa and, but for Palestine, its western Asia; nor the winter birds of Great Britain and Ireland in the last line.",
+   "key_sha256": "83151daa3e4e9a0b064a86458654386414c9c6ff4cb3ab82da16005ee9293d04",
+   "note": "The map lists Breeds: Europe, Palestine, England, Wales; All year: Madeira, Azores; Winters: Gambia, Ethiopia from the book, plus South Sudan and Eritrea from Wikipedia's sentence; Not here: Iceland. Wikipedia's \"much of Europe […]\" line and its line on wintering in Britain […] are not drawn, except Palestine. The note says exactly this.",
+   "rests_on": [
+    "nest3",
+    "range2",
+    "range5",
+    "range6",
+    "wp:Distribution/p1/s4",
+    "wp:Status/p2/s3",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “found breeding in every country of Europe, as well as in North Africa and Palestine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b89e205690076ec15dabfb73ea165ca77be8f49fcaac49aaa80527b881ba3b16",
+   "note": "The book says \"found breeding in every country of Europe\", which names Europe and says the bird breeds there. The book means only part of it, since it sets apart Scandinavia above 66° N; under the rule this partial cover is no fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “State of Palestine” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “found breeding in every country of Europe, as well as in North Africa and Palestine”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9e57437855f1d900568a954174fe3558a11d526ae014660ef3bb35cb504bc1fb",
+   "note": "The book says 'found breeding … in North Africa and Palestine', but in 1899 'Palestine' meant the historic region, which also holds what is now Israel and part of Jordan. It is unclear that the name means the same land as the map's 'State of Palestine'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “of tolerably general distribution throughout England and Wales”. The legend’s word rests on: “found breeding in every country of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "006afc76c1a0f76c81a96fb921214ddd928c56ac0b4309f32111fc3b66ecf6f4",
+   "note": "The book says the bird is 'of tolerably general distribution throughout England and Wales' and 'found breeding in every country of Europe'. That carries both presence and breeding for England.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “of tolerably general distribution throughout England and Wales”. The legend’s word rests on: “found breeding in every country of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c75b8e5fed2e1a066cd6df741bd0f7e268c50cc2dc6468cf301df00e25688653",
+   "note": "The same words, 'throughout England and Wales' and 'found breeding in every country of Europe', carry presence and breeding for Wales.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Madeira and the Azores, where it appears to be resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "10794c45dc4ab301cbd1588e4fabaa0ada0e92f4b41d7e7d7407d85751c2b2e5",
+   "note": "'In Madeira and the Azores, where it appears to be resident' names Madeira and says the bird stays there the whole year. The book hedges this with 'appears'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “In Madeira and the Azores, where it appears to be resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "13802a4b6639947bcbdef08ceef3c12311d1c2832ebb786de53d7ab8b7a706f9",
+   "note": "'In Madeira and the Azores, where it appears to be resident' names the Azores as a place where the bird is resident, again hedged with 'appears'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “The Gambia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Its winter migrations have been traced to the Gambia, Abyssinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "42af7f67702aeb9ce446bf0305430243b9ae7a1817cbff0aae6715f72d76697c",
+   "note": "'Its winter migrations have been traced to the Gambia' names the Gambia as a wintering place. The book may mean only the Gambia river region, which is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ethiopia” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Its winter migrations have been traced to the Gambia, Abyssinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5c7947e81e275891a9fec1d9bcf623622dce74dbcd3499f3846d1113063f57f1",
+   "note": "'traced to the Gambia, Abyssinia' uses Abyssinia, an older name for Ethiopia, as a wintering place. The book may mean only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “South Sudan” and “Eritrea” are filled and listed under “Winters”, for these words of Wikipedia’s: “South Sudan and Eritrea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "902bd47924a91c94f20b728714e3d979c371ac4a52493618d63c72b17d930032",
+   "note": "'The wintering areas … include … further north in […]' names both lands as wintering areas, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Iceland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Iceland”.",
+   "key_sha256": "4358eb98591a6597bbd344181b34209d9c66516f65516a148236a79cd2b7bebb",
+   "note": "The sentence says 'wandering birds may […]'. That makes Iceland a place of strays, not a place where the sentence says the bird is missing, so it is unclear the words carry 'Not here'.",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "42f0d745c9e7d3eb9ce4a7b657e26957c38d826cdac885df63635ca84127714c",
+   "note": "The sentence states only 'classified by the […]', with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0e709fe4a8be15f9f96ed1223aca08f3e4690df53afa209786ed7849ec3650d2",
+   "note": "The sentence says only \"classified by the […]\". It names no other status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mock nightingale",
+   "key_sha256": "d19ef1c34096d7012a2b523219ff2d8047a82e0997d5143d4127f7d491e58648",
+   "note": "\"The blackcap's song […]\\\"\" carries the title over this part about its song.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s1",
+    "wp:In_culture/p1/s2",
+    "voice1",
+    "wp:Voice/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "365b549c345545831af4462b3246f433bff2e03447d107974fb34da416d74594",
+   "note": "Wikidata gives \"wingspan: 23 centimetre\", and \"Wings spread\" names that figure plainly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d0a14c0194fadf19f6b4faa96a81fc8565aea05fba6129f0e5bb865e53854939",
+   "note": "The 23 cm figure comes from Wikidata's item Q188446 (\"wingspan: 23 centimetre\"), so \"Wikidata's figure\" is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0ac0d6da94ed457b175be66f8e3b829e74205ea281df018fa8cf18790078f2fd",
+   "note": "\"about 13 cm […]\" is a length. The row name claims nothing more, though the sentence speaks of the nominate subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "cba17bc4883090036611259df980976764cf68455b3ebec70bbfef732f5b41cb",
+   "note": "\"wingspan: 23 centimetre\" is the figure under \"Its wings, spread\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual weight",
+   "key_sha256": "2f747ff8fbd9969e2adfb5b0bc395c818a858f9002fecac4f685a7b202e29708",
+   "note": "\"The weight is […]\" carries \"usual weight\", and the hedge \"typically\" is kept as \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3184bee88b2af0de5c141eb7e25715f6fb79202fae9290c4bf6bd718398fd4a5",
+   "note": "Under the title stand the length, wingspan and weight, and the plumage lines (\"neat coloured cap\", \"mainly grey warbler\"). These are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2050",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the words before it claim only that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book sets a northern limit in Scandinavia, at 66° N. Scotland is not drawn by itself and keeps the fill of Europe. Abyssinia is drawn as Ethiopia; North Africa and Palestine are not drawn.",
+   "key_sha256": "c6c637298e1629d47e5de664f2061fc3e97ec807b18657ea1df34659152d0480",
+   "note": "The book says \"From Scandinavia below 66° N. lat., ... every country of Europe, as well as in North Africa and Palestine\". The map lists Breeds: Europe (which holds the United Kingdom, so Scotland), Winters: Ethiopia for \"Abyssinia\", and puts North Africa, Palestine and Scotland under \"not drawn\".",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The range’s northern breeders fly farthest south; Mediterranean ones go much less far.",
+   "key_sha256": "117666f1473025797be0ea3ce050cd90fb69ef36faad3eb31e98d390e63e3c74",
+   "note": "This matches \"birds from the […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “North Africa and Palestine”, and the map does not draw it: North Africa is a part of a continent, told by a direction; the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set.",
+   "key_sha256": "2cb98b362c253afd2c65c4cc919cffb6691bce82c2bf3d1627d87638016432c5",
+   "note": "The book's \"North Africa and Palestine\" stands under \"Named in the book, not drawn\". The note's reasons are an account of why the map leaves them out, hedged with \"may\", and claim nothing of the bird beyond the book.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for South Sudan and Eritrea, which a sentence of Wikipedia’s adds as winter lands. Europe is filled whole, where the first line below says much of it. Not drawn are that line’s north-western Africa and western Asia, nor the winter birds of Great Britain and Ireland in the last line.",
+   "key_sha256": "f47a5c554d7fa1e80d8b706f0442d390bf58f7d7bcbbbe645fbf10ce266f6040",
+   "note": "All fills come from the 1899 book except South Sudan and Eritrea, which come from Wikipedia's \"Ethiopia, South Sudan […]\". The Wikipedia line says \"much of Europe […] the map's Winters list holds neither Great Britain nor Ireland. The order of the lines below the map is not shown in the grounds.",
+   "rests_on": [
+    "nest3",
+    "range2",
+    "range5",
+    "range6",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “found breeding in every country of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f1b697993267ffec5cd7ad106fdefe522a9261a1f9383d9b5f106d16f23c3305",
+   "note": "The book says \"found breeding in every country of Europe\", which names the area and says the bird breeds there. The limit \"From Scandinavia below 66° N. lat.\" cuts off only parts of Norway, Sweden and Finland, and under the rule a part-area meaning is no fault.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book sets a northern limit in Scandinavia, at 66° N. Scotland is not drawn by itself and keeps the fill of Europe. Abyssinia is drawn as Ethiopia; North Africa and Palestine are not drawn.",
+   "key_sha256": "a7112d4e7f9f90071876d25a7a64495ca79256bf969c240f1fa8ea156e8a4651",
+   "note": "The book says \"From Scandinavia below 66° N. lat., the Blackcap is found breeding in every country of Europe\", and the map lists Europe whole with no separate Scotland. Abyssinia appears as Ethiopia under Winters, and \"North Africa and Palestine\" stand among the lands named but not drawn.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The book names “the Mediterranean”, and the map does not draw it: the book speaks of the basin of this sea: the lands round a sea, not one land; no area of the map’s set has that name.",
+   "key_sha256": "1b0d500ccc72dd0265ad9938fccfd42aff5f3014e18464ad0ff627677ca05732",
+   "note": "The book's words are \"a resident species in the basin of the Mediterranean\", which is a sea's basin and not one land. The map lists \"the Mediterranean\" as named but not drawn; the map's set of areas is not among the grounds, but nothing shows it has such a name.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "631",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for South Sudan and Eritrea, which a sentence of Wikipedia’s adds as winter lands. Europe is filled whole, where the first line below says much of it. Not drawn are that line’s north-western Africa and western Asia, nor the winter birds of Great Britain and Ireland in the last line.",
+   "key_sha256": "169f110257005ebcfff801fc9cbdf1712355581155fa704056c8dc00edc803e8",
+   "note": "Every fill rests on the 1899 book except South Sudan and Eritrea, which come from the Wikipedia sentence \"further north in […]\". Wikipedia's \"much of Europe […] wintering in \"Great Britain […]\" are indeed not drawn, while Europe is filled whole.",
+   "rests_on": [
+    "nest3",
+    "range2",
+    "range5",
+    "range6",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book sets a northern limit in Scandinavia, at 66° N. Scotland is not drawn by itself and keeps the fill of Europe. The Gambia and Abyssinia, to which the book traces the winter journeys, are not drawn; nor are North Africa and Palestine.",
+   "key_sha256": "458451fa9d603eec90f62d7189d7a5abbf3d20ecdb9ce5f90da3a5dbf61f90cb",
+   "note": "The book says \"From Scandinavia below 66° N. lat., ... found breeding in every country of Europe\", and \"Its winter migrations have been traced to the Gambia, Abyssinia\". The map lists Breeds: Europe, England, Wales, with no Scotland of its own, and names Gambia, Abyssinia, North Africa and Palestine among the places not drawn.",
+   "rests_on": [
+    "nest3",
+    "nest1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “Its winter migrations have been traced to the Gambia, Abyssinia”, and the map does not draw it: the book says how far its winter journeys have been traced: ends of them (“traced to”), not lands of their own.",
+   "key_sha256": "4cbd9e7e5d7f2361243feeb2326ad9291c70134ad52e9bbdaa81d5cba0d388fe",
+   "note": "The book's words are \"Its winter migrations have been traced to the Gambia, Abyssinia\", which give the ends of the journeys, and the map lists them as not drawn.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Sylvia atricapilla",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for South Sudan and Eritrea, which a sentence of Wikipedia’s adds as winter lands. Europe is filled whole, where the first line below says much of it. Not drawn are that line’s north-western Africa and western Asia, nor the winter birds of Great Britain and Ireland in the last line.",
+   "key_sha256": "3a89f9aa0d956a00df7511cc2546cb94d68f64d7d121b082ac97a2d440c8d82f",
+   "note": "The map's Breeds, All year and Winters fills come from the 1899 book, except South Sudan and Eritrea, which come from Wikipedia's wintering sentence. Wikipedia's \"much of Europe […]\" stands beside a whole-Europe fill, and neither those two regions nor any winter fill for Great Britain and Ireland is drawn.",
+   "rests_on": [
+    "nest3",
+    "range2",
+    "range5",
+    "wp:Distribution/p1/s4",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p3/s1"
+   ]
+  }
+ ]
+}

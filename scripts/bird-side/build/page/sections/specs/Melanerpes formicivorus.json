@@ -547,6 +547,7 @@
     {
      "area": "COL",
      "kind": "lives",
+     "rule": "part",
      "word": {
       "id": "mapw2",
       "wpw": "wp:lead/p1/s2",

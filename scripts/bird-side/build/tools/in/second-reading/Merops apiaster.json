@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 is in capitals, 'THE BEE-EATER.' with the hyphen; line 2 has the Latin name in capitals and small capitals with an acute accent on the E of MÉROPS and on the second A of APIÁSTER, a comma, then 'Linnæus.' with the æ ligature.",
+   "words": "THE BEE-EATER. Mérops apiáster, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'Nor-folk' is divided at a line end; 'June 1793'; brackets round 'while many others have been noticed'; colon after 'Wales'.",
+   "words": "The first British-killed Bee-eater on record was obtained in Norfolk in June 1793, and since that time over thirty examples have been obtained (while many others have been noticed) south of Derbyshire in England and Pembrokeshire in Wales: chiefly on the spring migration."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'lat. 55°' with full stop and degree sign; semicolon after 'Provence'.",
+   "words": "It is said to have bred in Central and Southern Germany, as well as near Abbeville in the north of France, while it nests not infrequently in Languedoc and Provence; but north of the Alps and Carpathians, and of about lat. 55° in Russia, it only does so exceptionally."
+  },
+  "range6-1": {
+   "same": true,
+   "note": "The words end with the comma after 'Greece', which is the end of the printed line.",
+   "words": "In Southern Russia, Turkey, Greece,"
+  },
+  "range6-2": {
+   "same": true,
+   "words": "along the valley of the Danube, and in Southern Italy, the Bee-eater is abundant; and in the Spanish Peninsula it swarms from the beginning of April until the latter part of August."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "It visits the Canaries and Madeira, and is common throughout the basin of the Mediterranean and in North Africa, while in winter it is found as far south as Cape Colony."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastward, it reaches the Altai Mountains in summer, and North-western India in winter."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'Sand-Martin' with capital M; 'dried-up' hyphened; 'watercourses' one word; semicolon after 'arrival'.",
+   "words": "The Bee-eater generally breeds in colonies, like the Sand-Martin, and banks by the side of rivers or dried-up watercourses may be seen honeycombed with its excavations, commenced soon after arrival; the bill of the bird being sometimes worn down by the operation."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In the great plains below Seville holes are often bored diagonally or even vertically in the ground; and as the shafts vary from three or four to eight or nine feet in depth, the eggs, placed in a smaller chamber at the end, are not reached without labour."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'5–6' with a dash; 'after-wards' and 'coleop-terous' are divided at line ends; '&c.' with full stop; colon after 'shape'; '1 in. by ·9 in.' with a raised point before the 9.",
+   "words": "These, generally 5–6 in number, are laid upon the bare earth, though afterwards surrounded by castings and the wing-cases &c. of coleopterous insects; they are pure glossy white, nearly globular in shape: measurements 1 in. by ·9 in."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "The print has 'Sacksfull' as one word with double l, as the words give it.",
+   "words": "Sacksfull of birds are taken in Spain by spreading a net over the face of an occupied bank and pouring water into a parallel trench cut at some distance back; for the Bee-eater is hated by the peasants, owing to the ravages inflicted upon their numerous hives, though it also destroys large numbers of wasps, locusts, grasshoppers, beetles and other insects."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'quilp' is in italics.",
+   "words": "The flight is light and undulating; the note is a sharp quilp."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "'reddish-brown' has its hyphen at a line end (reddish- / brown.); the words keep the hyphen, as in the other colour compounds of this passage. All semicolons and commas stand as in the words.",
+   "words": "The adult male has the lores and ear-coverts black; forehead white below, pale green above; head, neck, upper back and a broad bar on the secondaries, chestnut-brown; remaining quills chiefly bluish-green; lower back tawny-yellow; tail green, the two elongated central feathers tipped with black; throat bright yellow, with a black band; under parts greenish-blue; bill black; feet reddish-brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised point in '11·25'; semicolon after the first 'in.'.",
+   "words": "Length 11·25 in.; wing 6 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 6 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '11·25'.",
+   "words": "Length 11·25 in."
+  }
+ }
+}

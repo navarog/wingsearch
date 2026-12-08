@@ -1,0 +1,866 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lophophanes cristatus",
+ "common": "Crested Tit",
+ "card": {
+  "id": 507,
+  "common": "Crested Tit",
+  "set": "promoEurope",
+  "points": 5.0,
+  "wingspan_cm": 19,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The crested tit favors nesting in rotten tree stumps.",
+  "power": "If you have exactly 5 different food types in your personal supply, cache 4 [wild] from the general supply on this bird.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 251,
+   "page": "111",
+   "lines": [
+    [
+     251,
+     2
+    ],
+    [
+     251,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "111",
+     "text_layer": "THE CRESTED TITMOUSE. Parus cristatus, Linnaeus.",
+     "text": "THE CRESTED TITMOUSE. Parus cristátus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Parus cristatus, Linnaeus",
+       "scan": "Parus cristátus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Crested Titmouse”, Parus cristatus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n250/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 251,
+   "page": "111",
+   "lines": [
+    [
+     251,
+     4
+    ],
+    [
+     251,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "111",
+     "text_layer": "It seems probable that the Crested Titmouse has been for ages a resident species in the old forests of Scotland, which now survive principally in the valley of the Spey.",
+     "text": "It seems probable that the Crested Titmouse has been for ages a resident species in the old forests of Scotland, which now survive principally in the valley of the Spey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n250/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 251,
+   "page": "111",
+   "lines": [
+    [
+     251,
+     19
+    ],
+    [
+     252,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 251,
+     "page": "111",
+     "text_layer": "For details, a careful paper by Mr. J. H. Gurney (Zool. 1890, p. 210) may be consulted. It is not remarkable that the Crested Titmouse should occasionally visit England, for it is resident in Normandy; while it breeds",
+     "text": "For details, a careful paper by Mr. J. H. Gurney (Zool. 1890, p. 210) may be consulted. It is not remarkable that the Crested Titmouse should occasionally visit England, for it is resident in Normandy; while it breeds",
+     "differences": []
+    },
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "sparingly in several districts of Holland, principally in oak-trees, for abroad it is by no means restricted to conifers.",
+     "text": "sparingly in several districts of Holland, principally in oak-trees, for abroad it is by no means restricted to conifers.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n250/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n250/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     2
+    ],
+    [
+     252,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "It inhabits the pineforests of Scandinavia and Russia up to about 64° N. lat.; and eastward it can be traced as far as the valleys of the Don and the Volga.",
+     "text": "It inhabits the pine-forests of Scandinavia and Russia up to about 64° N. lat.; and eastward it can be traced as far as the valleys of the Don and the Volga.",
+     "differences": [
+      {
+       "text_layer": "pineforests",
+       "scan": "pine-forests"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     5
+    ],
+    [
+     252,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "In Germany and in the higher districts of France it is tolerably abundant wherever firs are plentiful; while in the Jura, Alps, Carpathians, and other ranges down to the Balkans it is generally distributed, though it does not go far into Italy.",
+     "text": "In Germany and in the higher districts of France it is tolerably abundant wherever firs are plentiful; while in the Jura, Alps, Carpathians, and other ranges down to the Balkans it is generally distributed, though it does not go far into Italy.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     8
+    ],
+    [
+     252,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "In some parts of the Lower Pyrenees I found it common; and in the south of France, as well as in Spain, it may often be observed among trees close by the sea.",
+     "text": "In some parts of the Lower Pyrenees I found it common; and in the south of France, as well as in Spain, it may often be observed among trees close by the sea.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     11
+    ],
+    [
+     252,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "In the latter country it breeds in the corkwoods in the vicinity of Gibraltar, as well as on higher ground; it is also frequent in Portugal.",
+     "text": "In the latter country it breeds in the cork-woods in the vicinity of Gibraltar, as well as on higher ground; it is also frequent in Portugal.",
+     "differences": [
+      {
+       "text_layer": "corkwoods",
+       "scan": "cork-woods"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     15
+    ],
+    [
+     252,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "In Scotland, the nest of the Crested Titmouse is often placed in the rotten stump of a fir, a hole being bored in the tree, from two to eight feet above the ground; it may be in old stumps of large trees within six inches of the soil, sometimes in gate-posts, iron supports of fences, and fissures in living firs.",
+     "text": "In Scotland, the nest of the Crested Titmouse is often placed in the rotten stump of a fir, a hole being bored in the tree, from two to eight feet above the ground; it may be in old stumps of large trees within six inches of the soil, sometimes in gate-posts, iron supports of fences, and fissures in living firs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     19
+    ],
+    [
+     252,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "In Germany, the deserted nests of Magpies, Crows, and squirrels are also utilized; and the bird has been seen by an excellent observer to occupy nests built in bushes, apparently those of the Wren and the Long tailed Titmouse.",
+     "text": "In Germany, the deserted nests of Magpies, Crows, and squirrels are also utilized; and the bird has been seen by an excellent observer to occupy nests built in bushes, apparently those of the Wren and the Long-tailed Titmouse.",
+     "differences": [
+      {
+       "text_layer": "Long tailed",
+       "scan": "Long-tailed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     23
+    ],
+    [
+     252,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "The materials are moss, deer's hair, wool and fur, felted together; the eggs (usually laid in Scotland at the end of April or early in May), are from 5-8 in number, and are white, boldly spotted or zoned with light red: measurements \"62 by '48 in.",
+     "text": "The materials are moss, deer’s hair, wool and fur, felted together; the eggs (usually laid in Scotland at the end of April or early in May), are from 5–8 in number, and are white, boldly spotted or zoned with light red: measurements ·62 by ·48 in.",
+     "differences": [
+      {
+       "text_layer": "\"62 by '48",
+       "scan": "·62 by ·48"
+      },
+      {
+       "text_layer": "deer's",
+       "scan": "deer’s"
+      },
+      {
+       "text_layer": "5-8",
+       "scan": "5–8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     26
+    ],
+    [
+     252,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "Two broods are sometimes produced in the season.",
+     "text": "Two broods are sometimes produced in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     27
+    ],
+    [
+     252,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "The food of this bird consists of insects and their larvae, small seeds, and berries.",
+     "text": "The food of this bird consists of insects and their larvæ, small seeds, and berries.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     29
+    ],
+    [
+     252,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "The bird is very lively in its habits, flitting rapidly from one pine to another, and it may often be seen during winter in company with Tree-Creepers, Golden-crested Wrens and Tits.",
+     "text": "The bird is very lively in its habits, flitting rapidly from one pine to another, and it may often be seen during winter in company with Tree-Creepers, Golden-crested Wrens and Tits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     32
+    ],
+    [
+     252,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "In the adult male the feathers of the head are dull black, broadly edged with greyish-white, and prolonged into a conspicuous crest; on either side a black streak runs from the eye to the back of the head; these join, and descend behind the cheeks (which are mottled with black and white) till they meet the black throat and upper breast; back and wings olive-brown; quills and tail hair-brown; abdomen dull white, turning to buff on the flanks; bill black; feet and legs lead-colour.",
+     "text": "In the adult male the feathers of the head are dull black, broadly edged with greyish-white, and prolonged into a conspicuous crest; on either side a black streak runs from the eye to the back of the head; these join, and descend behind the cheeks (which are mottled with black and white) till they meet the black throat and upper breast; back and wings olive-brown; quills and tail hair-brown; abdomen dull white, turning to buff on the flanks; bill black; feet and legs lead-colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     39
+    ],
+    [
+     252,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "Length 4^5 in.; wing to the tip of the 4th and longest primary, 2-5 in.",
+     "text": "Length 4·5 in.; wing to the tip of the 4th and longest primary, 2·5 in.",
+     "differences": [
+      {
+       "text_layer": "4^5",
+       "scan": "4·5"
+      },
+      {
+       "text_layer": "2-5",
+       "scan": "2·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     39
+    ],
+    [
+     252,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "Length 4^5 in.",
+     "text": "Length 4·5 in.",
+     "differences": [
+      {
+       "text_layer": "4^5",
+       "scan": "4·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 252,
+   "page": "112",
+   "lines": [
+    [
+     252,
+     39
+    ],
+    [
+     252,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 252,
+     "page": "112",
+     "text_layer": "wing to the tip of the 4th and longest primary, 2-5 in.",
+     "text": "wing to the tip of the 4th and longest primary, 2·5 in.",
+     "differences": [
+      {
+       "text_layer": "2-5",
+       "scan": "2·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n251/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat2",
+     "habitat3",
+     "range2",
+     "range3",
+     "range4",
+     "size1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food1",
+     "habitat4",
+     "size2",
+     "size3",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 251,
+   "parts": [
+    [
+     "It has occurred",
+     "Southern Scotland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 251,
+   "parts": [
+    [
+     "For details, a",
+     "be consulted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 252,
+   "parts": [
+    [
+     "It has not yet",
+     "Asia Minor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat2",
+  "habitat3",
+  "range2",
+  "range3",
+  "range4",
+  "size1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food1",
+  "habitat4",
+  "size2",
+  "size3",
+  "number1",
+  "number2"
+ ]
+}

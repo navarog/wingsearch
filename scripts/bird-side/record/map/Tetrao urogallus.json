@@ -1,0 +1,92 @@
+{
+ "bird": "Tetrao urogallus",
+ "fills": [
+  {
+   "area": "RUS",
+   "kind": "lives",
+   "words": "still abundant among the conifers of Russia",
+   "fact": "map1"
+  },
+  {
+   "area": "POL",
+   "kind": "lives",
+   "words": "decreasing in those of Poland, Northern and Central Germany",
+   "fact": "map2"
+  },
+  {
+   "area": "DEU",
+   "kind": "lives",
+   "words": "decreasing in those of Poland, Northern and Central Germany",
+   "fact": "map2"
+  },
+  {
+   "area": "NOR",
+   "kind": "lives",
+   "words": "Norway, Sweden, Finland, Russia and Romania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "lives",
+   "words": "Norway, Sweden, Finland, Russia and Romania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "lives",
+   "words": "Norway, Sweden, Finland, Russia and Romania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ROU",
+   "kind": "lives",
+   "words": "Norway, Sweden, Finland, Russia and Romania",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHE",
+   "kind": "lives",
+   "words": "Switzerland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FRA",
+   "kind": "lives",
+   "words": "France",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "formerly an inhabitant of the pine-forests of the British Islands",
+   "why": "the book speaks of the past here: it goes on to say that the bird became extinct in England and Wales, and that the same appears to have happened in Scotland and Ireland",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Perthshire, and from that county, Forfarshire, and some other centres of distribution, it has now spread over the central districts as far as Loch Lomond, East Stirlingshire and Fife",
+   "why": "places named for the bird’s return in 1837 and its spread since, the last three after “as far as”, a limit; no area of the map’s set has one of these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "the pine-forests of Scandinavia up to lat. 70°",
+   "why": "the book writes only “Scandinavia” here and names no country of it; “up to lat. 70°” is a limit",
+   "fact": "nd3"
+  },
+  {
+   "words": "in Denmark its remains are found in the kitchen-middens of the prehistoric races",
+   "why": "the book tells only of the bird’s remains from prehistoric times there, not of living birds",
+   "fact": "nd4"
+  },
+  {
+   "words": "the various branches of the Alps and Carpathians, the Balkans, the Pyrenees, and the Cantabrian range",
+   "why": "ranges of mountains; no area of the map’s set has one of these names",
+   "fact": "nd5"
+  }
+ ]
+}

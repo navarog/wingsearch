@@ -1,0 +1,545 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eudyptula minor",
+ "common": "Little Penguin",
+ "card": {
+  "id": 306,
+  "common": "Little Penguin",
+  "set": "oceania",
+  "points": 7.0,
+  "wingspan_cm": "*",
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These penguins dive to catch fish, sometimes as deep as 50 meters.",
+  "power": "Draw and discard 5 [card] from the deck. For each [fish] in their food costs, cache 1 [fish] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 411,
+   "page": "347",
+   "lines": [
+    [
+     411,
+     1
+    ],
+    [
+     411,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "347",
+     "text_layer": "EUDYPTULA MINOR. (BLUE PENGUIN.)",
+     "text": "EUDYPTULA MINOR. (BLUE PENGUIN.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Eudyptula minor, “Blue Penguin”",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 411,
+   "page": "347",
+   "lines": [
+    [
+     411,
+     20
+    ],
+    [
+     411,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "347",
+     "text_layer": "Total length 19 inches; extent of flippers 14; length of flipper 5; bill, along the ridge 1:75, along the edge of lower mandible 2; tarsus 1; middle toe and claw 2:5.",
+     "text": "Total length 19 inches; extent of flippers 14; length of flipper 5; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 1; middle toe and claw 2·5.",
+     "differences": [
+      {
+       "text_layer": "1:75",
+       "scan": "1·75"
+      },
+      {
+       "text_layer": "2:5.",
+       "scan": "2·5."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 411,
+   "page": "347",
+   "lines": [
+    [
+     411,
+     20
+    ],
+    [
+     411,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "347",
+     "text_layer": "Total length 19 inches",
+     "text": "Total length 19 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "19",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 411,
+   "page": "347",
+   "lines": [
+    [
+     411,
+     23
+    ],
+    [
+     411,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "347",
+     "text_layer": "Tals species occurs all round our coasts, and resorts in large numbers to the Island of Kapiti, in Cook’s Strait, and probably to other islands of similar character, to breed and rear its young.",
+     "text": "This species occurs all round our coasts, and resorts in large numbers to the Island of Kapiti, in Cook’s Strait, and probably to other islands of similar character, to breed and rear its young.",
+     "differences": [
+      {
+       "text_layer": "Tals species",
+       "scan": "This species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 411,
+   "page": "347",
+   "lines": [
+    [
+     411,
+     25
+    ],
+    [
+     411,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "347",
+     "text_layer": "It is abundant also in the seas surrounding Tasmania, in Bass’s Strait, and on the south coast of Australia generally.",
+     "text": "It is abundant also in the seas surrounding Tasmania, in Bass’s Strait, and on the south coast of Australia generally.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n410/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 412,
+   "page": "348",
+   "lines": [
+    [
+     412,
+     6
+    ],
+    [
+     412,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "348",
+     "text_layer": "Its powers of progression in the deep are truly astonishing; its swimming-powers are in fact so great that it stems the waves of the most turbulent seas with the utmost facility, and during the severest gale descends to the bottom, where, among beautiful beds of coral and forests of sea-weed, it paddles about in search of crustaceans, small fish, and marine vegetables, all of which kinds of food were found in the stomachs of those I dissected.",
+     "text": "Its powers of progression in the deep are truly astonishing; its swimming-powers are in fact so great that it stems the waves of the most turbulent seas with the utmost facility, and during the severest gale descends to the bottom, where, among beautiful beds of coral and forests of sea-weed, it paddles about in search of crustaceans, small fish, and marine vegetables, all of which kinds of food were found in the stomachs of those I dissected.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up"
+   ],
+   "by": "John Gould, as Buller transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 412,
+   "page": "348",
+   "lines": [
+    [
+     412,
+     28
+    ],
+    [
+     412,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "348",
+     "text_layer": "It produces a loud croaking noise; and where large companies are breeding together they appear to keep up a constant angry altercation.",
+     "text": "It produces a loud croaking noise; and where large companies are breeding together they appear to keep up a constant angry altercation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 412,
+   "page": "348",
+   "lines": [
+    [
+     412,
+     29
+    ],
+    [
+     412,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "348",
+     "text_layer": "The eggs, which are usually two in number, are deposited in a shallow artificial burrow, or in a natural crevice among the rocks.",
+     "text": "The eggs, which are usually two in number, are deposited in a shallow artificial burrow, or in a natural crevice among the rocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 412,
+   "page": "348",
+   "lines": [
+    [
+     412,
+     32
+    ],
+    [
+     412,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "348",
+     "text_layer": "The eggs are of a very rounded form, measuring 2°2 inches in length by 1-7 in breadth, greenish white originally, but always much soiled or stained by the bird, and often smeared with a white chalky substance.",
+     "text": "The eggs are of a very rounded form, measuring 2·2 inches in length by 1·7 in breadth, greenish white originally, but always much soiled or stained by the bird, and often smeared with a white chalky substance.",
+     "differences": [
+      {
+       "text_layer": "2°2",
+       "scan": "2·2"
+      },
+      {
+       "text_layer": "1-7",
+       "scan": "1·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "number1",
+     "range1",
+     "range2",
+     "food1",
+     "nest4",
+     "nest5",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 411,
+   "parts": [
+    "Syn. iii. pt. 2, p. 572, pl. citi. (1785)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 411,
+   "parts": [
+    "Nat. i. p. 558 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 411,
+   "parts": [
+    "Zool. xiii. p. 61 (1825)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 411,
+   "parts": [
+    [
+     "Irides yellowish grey,",
+     "brownish black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 411,
+   "parts": [
+    [
+     "Mr. Gould found",
+     "animals. ....."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 411,
+   "parts": [
+    [
+     "A considerable portion",
+     "the 222 a"
+    ],
+    {
+     "leaf": 412,
+     "p": [
+      "impulse of nature,",
+      "of reproduction."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 412,
+   "parts": [
+    [
+     "Notwithstanding this care",
+     "all surprising......"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 412,
+   "parts": [
+    [
+     "I once had a",
+     "of intelligence."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 412,
+   "parts": [
+    [
+     "Whether it is",
+     "blind manner."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "number1",
+  "range1",
+  "range2",
+  "food1",
+  "nest4",
+  "nest5",
+  "size3"
+ ]
+}

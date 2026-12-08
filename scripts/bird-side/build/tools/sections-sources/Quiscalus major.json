@@ -1,0 +1,26 @@
+{
+ "bird": "Quiscalus major",
+ "files": {
+  "sections/wikipedia/Boat-tailed_grackle.html": {
+   "url": "https://en.wikipedia.org/wiki/Boat-tailed_grackle",
+   "fetched": "2026-12-06T15:19:28Z",
+   "bytes": 164130,
+   "sha256": "58067861a3a73d72cfb074e0075f58fc2ee9afbc345c9555c2e60360fcd895c8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1589368.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1589368.json",
+   "fetched": "2026-12-05T05:42:55Z",
+   "bytes": 134772,
+   "sha256": "0fb567a5bf07de94036327d6a2b70f0a6cdf2da42fb28060835138c9cd54e0e0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1589368.html": {
+   "url": "https://www.wikidata.org/wiki/Q1589368",
+   "fetched": "2026-12-06T15:19:34Z",
+   "bytes": 488765,
+   "sha256": "945687412f5451a253c8d67d836c2ec09eaa90189fac3800b03b5f19b35d3b67",
+   "licence": "CC0 1.0"
+  }
+ }
+}

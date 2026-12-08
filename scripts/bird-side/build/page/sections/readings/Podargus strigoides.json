@@ -1,0 +1,867 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Podargus strigoides",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day it perches on a low branch. Its silvery-grey feathers, streaked and mottled with white, black and brown, let it pass for a broken branch, nearly invisible in bright daylight.",
+   "key_sha256": "adfdb51e59898c31c2da1dbe54f17cbc314de329ae60c176e5bdba0d4a36da95",
+   "note": "The grounds say it perches 'on low tree […]'. Its 'silvery-grey plumage' with 'white, black, and […]' blends it into 'a fractured tree […]'.",
+   "rests_on": [
+    "wp:Camouflage/p1/s2",
+    "wp:Camouflage/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically picks a spot where the branch shows signs of a break, and perches there with its head tilted upwards.",
+   "key_sha256": "402610b452a50c69943a2f799ad9f2fbce6acefb8e3d37408dbd0ade9d1f58aa",
+   "note": "The grounds say it 'typically selects a […]' and perches 'with its head […]'. The hedge 'typically' is kept.",
+   "rests_on": [
+    "wp:Camouflage/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often a pair sits side by side, both heads tilted up at the same time.",
+   "key_sha256": "e6004b17e8a15e11dfe6f157072d53586102680e67cd778ae99e826ab702571f",
+   "note": "The grounds say 'Frequently, a pair ... will position themselves […]'. 'Often' keeps the hedge 'Frequently'.",
+   "rests_on": [
+    "wp:Camouflage/p2/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it sleeps all day upright across a dead branch, never along it, and can scarcely be told from the branch.",
+   "key_sha256": "ed75e9a8c9d74677850daed90a93a5f99bca5398c28544884ad23b6cec5fd129",
+   "note": "The source is Gould's Handbook to the Birds of Australia, 1865, a book. It says the bird sleeps 'throughout the day on the dead branch of a tree, in an upright position across, and never parallel to, the branch' and is 'scarcely to be distinguishable from it'.",
+   "rests_on": [
+    "sleep1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34–53 cm",
+   "key_sha256": "f3451d5d6205e07f3d52ea2e34f4130178b52efb15a95c8ff6bd5b569ed25060",
+   "note": "The grounds say they 'can measure from […] ... long'. The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "55 males of one race, on average: 354 g",
+   "key_sha256": "f3c3284eeae48c502a846baceb721fc4426898a9938fdcb501f4f5430dbcc030",
+   "note": "The grounds say 'In the nominate […]'. 'One race' is a plainer way of saying the nominate race.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "39 females of that race, on average: 297 g",
+   "key_sha256": "2d80b3b2660ac9d97329e69bdfc1c42a58fd29c7690a4cdb21f6baba5710b599",
+   "note": "The grounds say '39 females weighed […]' in the nominate race, the same race as the males.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a stocky, compact bird with a big head, short legs and rounded wings. Large yellow eyes are a trait it shares with owls.",
+   "key_sha256": "981c6def9a757b8387e90caaba626bdc1b134898ce77571eb70a499a8ab70b2b",
+   "note": "The grounds give 'stocky and compact […]' and 'big-headed'. They also say 'Their eyes are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is broad and heavy, hooked at the tip, with tufts of bristles on top.",
+   "key_sha256": "ee52bbdcb22cf25f4fba61e80bcebffdca7d94758505d5f6b1ca79820e72d144",
+   "note": "The grounds say the bills are 'wide, heavy ... hooked at the […]'. Leaving out the colour is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "owl1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often take it for an owl: it is active at night and similarly coloured. But an owl’s eyes face fully forward, while the frogmouth’s sit at the sides of its face.",
+   "key_sha256": "d8ddab18ff98f6b64d44faa7ea98cfe9d785ecdb7d28af8a60fd07758b08ba1d",
+   "note": "The grounds say it is 'often mistaken for […]'. They also say its eyes 'are to the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Differences_from_owls/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "owl1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An owl has powerful talons, strong legs and special toes for catching prey. The frogmouth has fairly weak feet and prefers to catch prey with its bill.",
+   "key_sha256": "f0fb4f689e72ef9422e937cf3100a32d690b5ff1d9ec7d29a8dfdc7218bc769f",
+   "note": "The grounds say owls have 'strong legs, powerful […]', and frogmouths 'prefer to catch […]'. 'Special toes' is a plainer wording of that.",
+   "rests_on": [
+    "wp:Differences_from_owls/p1/s2",
+    "wp:Differences_from_owls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be met in nearly any kind of country, woodland, forest, scrub, heath and savannah among them. In heavy rainforest and treeless desert it is rarely seen.",
+   "key_sha256": "429aba39e8e668167ed4a9ea8bbcab3554cb60fdb577f7e7e9c4d844b8de95c5",
+   "note": "The line follows 'almost any habitat […]', and keeps the hedges 'almost' and 'rarely'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says that in New South Wales it lives alike in thick brush near the coast, in hilly districts and on the thinly wooded plains of the interior.",
+   "key_sha256": "65d4e5e0e8c2688169a7818d200c873421316eaeaf6393af3c019836b2913b42",
+   "note": "Gould's 1865 Handbook says it 'inhabits alike the thick brushes near the coast, the hilly districts, and the thinly wooded plains of the interior' of New South Wales. The source kind and year match.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has adapted to people and is a common night animal of towns, residential suburbs above all.",
+   "key_sha256": "817209317a19bd3dfcc9905aa417e410a65fafcb63fbfb25b014de0eb6dd7d9f",
+   "note": "The grounds say it is 'a common nocturnal […]'. 'Above all' renders 'especially'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is big insects of the night, such as moths, along with snails, slugs, worms and spiders.",
+   "key_sha256": "785284a80145021ad10b61bfe2dcdfecc11d7e2f4c7026fa65bc55b6c9c9786b",
+   "note": "The grounds say 'The bulk of […]'. The line leaves out the other prey but adds nothing.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats frogs, birds, reptiles and small mammals.",
+   "key_sha256": "b4b8a75bda1c1694fb044ab87fa28a74787a0334861dc2ccc343bbb643786609",
+   "note": "The grounds say 'Small mammals, reptiles […].'",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The writer of an 1865 book shot one in the middle of the night: its stomach was full of freshly caught mantis and locusts.",
+   "key_sha256": "f6d95c49f39a504c4019c1a790cd1ce62c533aa5c7ca704876a3072e1c62f5ff",
+   "note": "The passage 'A bird I shot at Yarrundi, in the middle of the night, had the stomach filled with fresh-captured mantis and locusts' stands in Gould's 1865 Handbook. The grounds do not show whether the 'I' is the book's writer or a correspondent he quotes, so 'the writer of an 1865 book' may claim more than they carry.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds mainly by a pounce from a tree or another high perch, taking prey from the ground with its bill.",
+   "key_sha256": "f1ad7aec7a67ae801ec75f54d0c74497676380c5bd7bc4ce9bf7635cb557ff9a",
+   "note": "The grounds say 'They feed mainly […]'. The line keeps 'mainly'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "6ced55871859d223bdd1a669da247f7b775d05e2091ff626e6b24074e3a16044",
+   "note": "The grounds say 'The clutch size […].'",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Width of a nest: up to 30 cm",
+   "key_sha256": "3172da2a0fc39536d94d35925587000c65a5c8e08edfc8e8a7faa766300fc2e9",
+   "note": "The grounds say nests 'can reach up […]'. Diameter is the width, and 'up to' is kept.",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest usually sits on a level, forked branch: loose sticks heaped together, with grass stems and leaf litter to soften the middle. It is very fragile and can easily fall apart.",
+   "key_sha256": "057c9e5c59dbd64071d801612a812793daa95eec54650a2cb7f24765f2264894",
+   "note": "The line keeps 'usually placed on […] matches 'Loose sticks are […]' and 'very fragile and […]'.",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p2/s3",
+    "wp:Bonding_and_breeding/p2/s4",
+    "wp:Bonding_and_breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes a slight, flat nest of sticks carelessly woven together, most often in a eucalyptus.",
+   "key_sha256": "78996f14d2dcc09b216a0c2c3e33ad4d8aded90d4dfbaefc27e7a30641138ca2",
+   "note": "Gould 1865 says 'slightly-constructed flat nest of sticks carelessly interwoven together' and 'the trees most frequently chosen are the Eucalypti'. The source kind and year match the grounds.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the eggs a beautiful spotless white, and long ovals. Their size, in its words:",
+   "key_sha256": "9644b78cc68ef6b885918bc3bd32f773b3867021381321cc082c65fa0c70de5e",
+   "note": "Gould 1865 says 'of a beautiful immaculate white, and of a long oval form'; 'spotless' is a plain word for 'immaculate'. The size is left to the quotation that follows.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "incub",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night both parents share the sitting on the eggs; by day the male sits.",
+   "key_sha256": "f4dc695035942bcf65ad0befb95348369a3e54346edd924c3674804b052dd179",
+   "note": "The grounds say 'Both sexes share […].'",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "incub-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book always found one bird on the eggs and the other perched on a bough close by, both asleep.",
+   "key_sha256": "270b7ad6f3cfb38ad4da23c3414c0349b0237b6d9723385234533d72e7f1d06a",
+   "note": "Gould 1865 says 'In every instance one of the birds was sitting on the eggs and the other perched on a neighbour-ing bough, both invariably asleep', which carries 'always found'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair bonds for life and, once settled, usually keeps to one territory for ten years or more.",
+   "key_sha256": "9c3ad33ac259449d6df92fa0ae36d0e020e3143f100ac24088bf7fd5a0d70f37",
+   "note": "The grounds say 'form partnerships for […]'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the two roost close together on one branch, and often they touch.",
+   "key_sha256": "48de394b3a52c571cab54aa36b1fd1cca9f272412747400877e11c7e3a96e71c",
+   "note": "The grounds say 'During breeding season […]'. The line keeps 'often'.",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At night it grunts a deep, unbroken “oom-oom-oom”, about eight calls every 5 seconds, and often repeats the grunts a number of times in a night.",
+   "key_sha256": "1530b387d9a1a1dbd825a5bcccbdd061bedbd638b2e324f62e85853981211e05",
+   "note": "The grounds say 'deep and continuous […]' and 'often repeated a […]'. The line keeps both 'about' and 'often'.",
+   "rests_on": [
+    "wp:Vocalisations/p2/s1",
+    "wp:Vocalisations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls its night-call a loud hoarse noise of two distinct sounds, which cannot be correctly described.",
+   "key_sha256": "c29f60080fb285b6d6c27fdcf1ce4d7c2a7f60944996120112afe32ce1b51fa3",
+   "note": "Gould 1865 says 'a loud hoarse noise, consisting of two distinct sounds, which cannot be correctly described'. The source kind and year match the grounds.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturbed at rest, it can buzz softly in warning, sounding like a bee. Threatened, it can hiss loudly and clack its bill.",
+   "key_sha256": "6e548b3a3279ad537541dd06859d3ea64f9cc03aa4a6048503d030cd2e8b6167",
+   "note": "The grounds say 'can emit a […]'. The line keeps 'can'.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It cannot survive the winter, when food runs very short, without passing much of each day and night in torpor: heart and metabolism slow right down, the body cools, and energy is saved.",
+   "key_sha256": "4723a96345c6844ead06d8aa31bdac1b4aaf88d844a629f7ad9d75a13bd4ef80",
+   "note": "The grounds say the food supply […]', that the birds are 'unable to […]', and that torpor slows heart rate and […].",
+   "rests_on": [
+    "wp:Torpor/p1/s1",
+    "wp:Torpor/p1/s2",
+    "wp:Torpor/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled whole for the 1865 book’s words. The places where its writer found the bird breeding (islands at a river’s mouth, and flats near a range of mountains) are not drawn. Six more lands of the mainland, and Tasmania, are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "d079d6a3e0cbd98e4eeffaffd560bc05c69607a6ae1c40b90c26cf1d2ba83c90",
+   "note": "The legend fills New South Wales for 'plentifully dispersed over New South Wales'. The breeding places at the Hunter mouth and Yarrundi are listed as 'not drawn'. Six mainland lands (Qld, NT, WA, SA, Vic, ACT) and Tasmania are filled for 'native to the […]'.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives across most of mainland Australia, but not in the far west of Queensland, the middle of the Northern Territory or the greater part of the Nullarbor Plain.",
+   "key_sha256": "c5480729914284069b7162e686203223e1229a76b37c16bb088ae8c798d501fe",
+   "note": "The line matches 'throughout most of […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tasmania it is common all through the north and the east.",
+   "key_sha256": "44275b49fc60ad91f07e7db307bb99f56b292d9afbfafc459dca8bd8ceaaf7a8",
+   "note": "The line matches 'common throughout the […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two serious threats are fierce bushfires and the clearing of eucalypt trees over large areas, because the birds tend not to move away when their homes are destroyed.",
+   "key_sha256": "2d56b2464aac074f91791cb01dcdf27397f559ec84d997a8e208f3344b7261e0",
+   "note": "The line matches 'Large-scale land […]'.",
+   "rests_on": [
+    "wp:Human_impact/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On country roads cars often kill or hurt them as they feed: chasing insects lit up by headlights, the birds fly out in front.",
+   "key_sha256": "4249de4ad014e237e22b09642e07ae34c59c3f27a8c16593995aa9bba868edb1",
+   "note": "The line keeps the hedge of 'often killed or […]'.",
+   "rests_on": [
+    "wp:Human_impact/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the predators that people brought in, house cats matter most to the frogmouth. Foxes and dogs are also known to kill it now and then.",
+   "key_sha256": "e325c85e33b8ffb69f30a96520f378aeeda3b61926f1bcad2d44ea2a80c196a8",
+   "note": "'Matter most' renders 'House cats are […]', and 'now and then' keeps the hedge of 'dogs and foxes […]'.",
+   "rests_on": [
+    "wp:Human_impact/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The continued wide use of poisons against insects and rodents is a hazard too: the poison stays in the animal it was meant for, and can kill a frogmouth that eats that animal.",
+   "key_sha256": "6721406bb1817eeb05f79e9c66999aadbe7b5dc124efbe65b7ee7e3af46f3e51",
+   "note": "The line matches 'Continued widespread use […]'.",
+   "rests_on": [
+    "wp:Human_impact/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life expectancy is given as up to 14 years, on average, for wild birds, and as much as 30 years or more in captivity.",
+   "key_sha256": "5540ae84742c207f2fea83a141a5f0582dd0898a2d59c5b32a4ad5fee16a4607",
+   "note": "The line keeps 'On average', 'up to 14 […]' in captivity.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day a healthy frogmouth generally does not go looking for food. But it may sit with its mouth open and snap it shut when an insect comes in.",
+   "key_sha256": "d7ea81ed0339ae8cfe02ce1a6c540e1bc9f651f664fc59dbb2324da55863cfc5",
+   "note": "The line keeps the hedges 'generally do not […]' and 'they may sit […]'.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sometimes sunbathes on the ground in the daytime, keeping still for up to 5 minutes.",
+   "key_sha256": "21730ca2eaf52aed5a92d09757116194cd23d5922b979c07ac744e58c7112da6",
+   "note": "Grounds: \"During daylight, tawny […].\" The line keeps both \"sometimes\" and \"up to\".",
+   "rests_on": [
+    "wp:Thermoregulation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It opens its bill wide, shuts its eyes and turns its head sideways, so the sun’s rays get in under its thick feathers.",
+   "key_sha256": "bd91885883a43f7938c185f7d871a2d5073aece60da51891fe0618feb370a5e9",
+   "note": "Grounds: \"open their beaks […].\" The line is a faithful plain rewording.",
+   "rests_on": [
+    "wp:Thermoregulation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it sleeps so heavily by day that it is almost impossible to wake, and is sometimes even taken with the hand.",
+   "key_sha256": "6878e14a9922f350c59169932e4e08c49805082fc399eb8b01ad9056808845fb",
+   "note": "Gould's 1865 Handbook says \"almost impossible to arouse it\" and \"sometimes is even taken with the hand\". \"By day\" is carried by its \"resumes its slumbers until the approach of evening\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in the past sometimes called it a mopoke or mopawk by mistake. That name is the Australian boobook’s; the calls of the two birds are often confused.",
+   "key_sha256": "6fdc1a4002a4a81457a7ac8e2b18f60d099f59a7586ec9bfd55f5e266ca5eb6e",
+   "note": "Grounds: \"sometimes mistakenly called […].\" The hedges \"sometimes\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Names/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English naturalist, was the first to describe it, in 1801.",
+   "key_sha256": "80d0989c9fa71137f6d815bbf2a656970ddba2017d3c0c18254237fb369e998f",
+   "note": "Grounds: \"first described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, strigoides, is built from strix, a Latin word for “owl”, and oides, “form”.",
+   "key_sha256": "9d7daf96024222e0c87638142547797e33a6cd328fd8d7f9ad932f3688c923e8",
+   "note": "Grounds: \"specific epithet is […]\\\"\". The binomial Podargus strigoides shows that strigoides is the second word.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account with the English name “Tawny-shouldered Podargus”.",
+   "key_sha256": "ad0fc4789b047193e7bd2bb2993475e904641e000683c485699dee430e5c81ba",
+   "note": "Gould, Handbook, 1865, p. 84 heads the account \"Sp. 40. PODARGUS STRIGOIDES. Tawny-shouldered Podargus.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Tawny frogmouth”, the revision of 9 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q788512, as it stood on 15 November 2026: no wingspan among the statements read. Gould, 1865, vol. 1, pp. 84–86: the passages held give no measure of the bird.",
+   "key_sha256": "a55b6d164b82ad97d01c86aa3a117293745cae2acf22baabbf47231f8e29c158",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; only length and weights appear. Wikidata has no P2050 statement, and Gould's passages measure only the eggs, not the bird."
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Together these birds weighed from 157 to 555 g.",
+   "key_sha256": "64fda2718d71cbac57d83ed6e61e4cb4c3f05662d067a8af9b8a4133fdf4bceb",
+   "note": "Grounds: the 55 males and 39 females weighed \"with a range […]\". \"Together\" matches \"between both\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects” and a snake for “reptiles”.",
+   "key_sha256": "477f6787950e66a536b6bf7e0ff80fcf1ce6053e2f2929b1a5b7502a4ca36975",
+   "note": "The beetle picture is held as a stand-in for \"large insects\" and the snake as a stand-in for \"reptiles\". \"Stands for\" claims no more than that, and beetles are named in the diet.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p2/s3",
+    "wp:Diet_and_feeding/p1/s2",
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the low swampy islands studding the mouth of the Hunter, and on the Apple-tree (Angophora) flats of Yarrundi, near the Liverpool Range”, and the map does not draw it: islands in the mouth of a river, flats named for a place, and a range of mountains; no area of the map’s set has any of these names.",
+   "key_sha256": "71ceb08897fdd095f0fb729d7b366ee1f7f0a5fa2acb31441c8d7dc16f42c79f",
+   "note": "The book's words name only islands at the mouth of the Hunter (a river), the flats of Yarrundi and the Liverpool Range (mountains). None of these is an area name of the map's set, so leaving them undrawn is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and from a sentence of Wikipedia’s. Every land is filled whole: the parts of Queensland, of the Northern Territory and of the Nullarbor Plain that the first line below takes out are not left plain.",
+   "key_sha256": "bec71e30d167c78cb71acf4d20a9431be0869fbbb04a947681dd49eca0c91889",
+   "note": "The map's own words list Queensland and Northern Territory under Lives, so they are filled whole. The Wikipedia line above excepts far western Queensland […], and the book (1865) and the Wikipedia sentence are the sources named.",
+   "rests_on": [
+    "habitat2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “plentifully dispersed over New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d6780c58aa1c288e40285252ea0579a65dd7aa3eb47d5b4cd0133eec82bbd91b",
+   "note": "Gould (1865) says the bird is \"plentifully dispersed over New South Wales\" and inhabits it, which names the area and carries \"Lives\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Queensland”, “Northern Territory”, “Western Australia”, “South Australia”, “Victoria” and “Australian Capital Territory” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Australian mainland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b59c1e7997bc7012d423322cc6789d4e7ff754f0da0e68afbb446a10328f984e",
+   "note": "The sentence says the bird is \"native to the […] found throughout\", with no hedge. That covers each mainland state and territory listed as a place where it lives.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a63ae7f3364bd0709b0d0868cce75f02d5fb524c501121f95e5cdbe31d115dd9",
+   "note": "The sentence names Tasmania as a land the bird is native to and \"found throughout\", with no hedge, which carries \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "299d430cf322ab818315b7d6c8600be60a3355c3c57e620be97faebdfec9d2c2",
+   "note": "The sentence states only \"least concern\" and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_and_threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like a broken branch",
+   "key_sha256": "c1aedf59cead5348088c70f8e349f5a1990422e59808671f9f15a3d6a73c6507",
+   "note": "The grounds say its plumage lets it \"blend into the […]\", and Gould says it \"so nearly resembles\" the branch. The title claims no more than this.",
+   "rests_on": [
+    "wp:Camouflage/p1/s2",
+    "wp:Camouflage/p1/s3",
+    "wp:Camouflage/p2/s1",
+    "wp:Camouflage/p2/s3",
+    "sleep1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bd9f23a05186d5811105386166692b2d97e1501b7b0f54bbaca9a96fcb90ed2a",
+   "note": "What stands under the title is length, weights, build, bill, eyes and feet, all of which are size and appearance. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s9",
+    "wp:lead/p1/s2",
+    "wp:Differences_from_owls/p1/s6",
+    "wp:Differences_from_owls/p1/s2",
+    "wp:Differences_from_owls/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "b4e23f68c23697b12907ced72ce2e848ba29dbf5419b6464ad3d1b3dcc799cda",
+   "note": "The quoted words \"generally two in number\" come from Gould's Handbook to the Birds of Australia, 1865, so the line names the right kind of source and year.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "1b66d85a86031905ab7f121eae66a783f1264efaf9421656d9961b251e4106ab",
+   "note": "The title covers what stands under it: pair bonds and territory, roosting together, the night calls, the buzz, hiss and bill-clacking, and winter torpor as part of its behaviour. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Bonding_and_breeding/p1/s1",
+    "wp:Bonding_and_breeding/p1/s3",
+    "wp:Vocalisations/p2/s1",
+    "wp:Vocalisations/p2/s2",
+    "voice1",
+    "wp:Vocalisations/p1/s6",
+    "wp:Torpor/p1/s1",
+    "wp:Torpor/p1/s2",
+    "wp:Torpor/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "63190c753ff3b96d096f98ceb773679367e21b7ae4fa9e016bf9fc6e8c1f8570",
+   "note": "The title covers what stands under it: the Least Concern status, threats from land clearing, bushfires, roads, introduced predators and poisons, and life expectancy (up to 14 years wild, 30+ captive). It claims nothing beyond these.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Human_impact/p1/s3",
+    "wp:Human_impact/p1/s2",
+    "wp:Human_impact/p1/s4",
+    "wp:Human_impact/p2/s2",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Podargus strigoides",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book tells of a bird shot in the middle of the night: its stomach was full of freshly caught mantis and locusts.",
+   "key_sha256": "df8ea6409e2e0046138421a57855239b871a053a51e48a36fd0f2442f6db8afb",
+   "note": "The grounds say 'A bird I shot at Yarrundi, in the middle of the night, had the stomach filled with fresh-captured mantis and locusts', in Gould's Handbook to the Birds of Australia, 1865. The line keeps the year, the kind of source and the content, and adds nothing.",
+   "rests_on": [
+    "food2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,727 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Zapornia tabuensis",
+ "common": "Spotless Crake",
+ "card": {
+  "id": 345,
+  "common": "Spotless Crake",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "The crake’s eyes turn bright red as it matures.",
+  "power": "Lay 1 [egg] on each bird in your [wetland], including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 221,
+   "page": "181",
+   "lines": [
+    [
+     221,
+     1
+    ],
+    [
+     221,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 221,
+     "page": "181",
+     "text_layer": "ORTYGOMETRA TABUENSIS. (SWAMP-CRAKE.)",
+     "text": "ORTYGOMETRA TABUENSIS. (SWAMP-CRAKE.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ortygometra tabuensis, “Swamp-Crake”: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 221,
+   "page": "181",
+   "lines": [
+    [
+     221,
+     31
+    ],
+    [
+     221,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 221,
+     "page": "181",
+     "text_layer": "Total length 7°25 inches; wing, from flexure, 3°3; tail 2; bill, along the ridge °7, along the edge of lower mandible ‘8; bare tibia 4; tarsus 1; middle toe and claw 1:4; hind toe and claw 1°55.",
+     "text": "Total length 7·25 inches; wing, from flexure, 3·3; tail 2; bill, along the ridge ·7, along the edge of lower mandible ·8; bare tibia ·4; tarsus 1; middle toe and claw 1·4; hind toe and claw 1·55.",
+     "differences": [
+      {
+       "text_layer": "7°25",
+       "scan": "7·25"
+      },
+      {
+       "text_layer": "3°3",
+       "scan": "3·3"
+      },
+      {
+       "text_layer": "ridge °7",
+       "scan": "ridge ·7"
+      },
+      {
+       "text_layer": "mandible ‘8",
+       "scan": "mandible ·8"
+      },
+      {
+       "text_layer": "tibia 4",
+       "scan": "tibia ·4"
+      },
+      {
+       "text_layer": "1:4",
+       "scan": "1·4"
+      },
+      {
+       "text_layer": "1°55",
+       "scan": "1·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     4
+    ],
+    [
+     222,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "Tuts elegant little Rail has a wide geographical distribution.",
+     "text": "This elegant little Rail has a wide geographical distribution.",
+     "differences": [
+      {
+       "text_layer": "Tuts",
+       "scan": "This"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     4
+    ],
+    [
+     222,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "According to Mr. Gould it is universally spread over the whole of Australia, Tasmania, and the islands in Bass’s Strait.",
+     "text": "According to Mr. Gould it is universally spread over the whole of Australia, Tasmania, and the islands in Bass’s Strait.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     7
+    ],
+    [
+     222,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "It is sparingly dispersed with us over both Islands, frequenting wet and swampy localities, and especially the dense beds of raupo (Zypha angustifolia), which afford it abundant shelter.",
+     "text": "It is sparingly dispersed with us over both Islands, frequenting wet and swampy localities, and especially the dense beds of raupo (Typha angustifolia), which afford it abundant shelter.",
+     "differences": [
+      {
+       "text_layer": "Zypha",
+       "scan": "Typha"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     9
+    ],
+    [
+     222,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "Its compressed form enables it to thread its way among the close-growing reed-stems with wonderful celerity; and although its low purring note (resembling that of a brood hen) may sometimes be heard on every side, it is extremely difficult to obtain a glimpse of the bird.",
+     "text": "Its compressed form enables it to thread its way among the close-growing reed-stems with wonderful celerity; and although its low purring note (resembling that of a brood hen) may sometimes be heard on every side, it is extremely difficult to obtain a glimpse of the bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     12
+    ],
+    [
+     222,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "Its body weighs only two ounces; and its attenuated toes are well adapted for traversing the oozy marsh in search of its food, which consists of small freshwater mollusks, insects, seeds of aquatic plants, and the tender blades of various grasses.",
+     "text": "Its body weighs only two ounces; and its attenuated toes are well adapted for traversing the oozy marsh in search of its food, which consists of small freshwater mollusks, insects, seeds of aquatic plants, and the tender blades of various grasses.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     17
+    ],
+    [
+     222,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "Mr. Gould was never able to find the nest or eggs in Australia, nor have I been more successful in New Zealand; but on one occasion I was fortunate enough to secure a brood of four newly hatched chicks.",
+     "text": "Mr. Gould was never able to find the nest or eggs in Australia, nor have I been more successful in New Zealand; but on one occasion I was fortunate enough to secure a brood of four newly hatched chicks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     23
+    ],
+    [
+     222,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "For specimens of this bird I have been chiefly indebted to a good-natured household cat, who was accustomed to bring them in killed, but otherwise undamaged, and allow herself to be robbed of her prey.",
+     "text": "For specimens of this bird I have been chiefly indebted to a good-natured household cat, who was accustomed to bring them in killed, but otherwise undamaged, and allow herself to be robbed of her prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 221,
+   "page": "181",
+   "lines": [
+    [
+     221,
+     18
+    ],
+    [
+     221,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 221,
+     "page": "181",
+     "text_layer": "Native names.—Pueto and Putoto.",
+     "text": "Native names.—Pueto and Putoto.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 221,
+   "page": "181",
+   "lines": [
+    [
+     221,
+     31
+    ],
+    [
+     221,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 221,
+     "page": "181",
+     "text_layer": "Total length 7°25 inches",
+     "text": "Total length 7·25 inches",
+     "differences": [
+      {
+       "text_layer": "7°25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n220/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "7·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2b",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     5
+    ],
+    [
+     222,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "It also occurs in the Society, Tonga, and Fiji groups, and probably over the whole extent of the Polynesian archipelago.",
+     "text": "It also occurs in the Society, Tonga, and Fiji groups, and probably over the whole extent of the Polynesian archipelago.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flight1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     14
+    ],
+    [
+     222,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "It seldom takes wing, and then only for a very short distance; but it runs with rapidity, swims very gracefully, and often dives to escape its enemies.",
+     "text": "It seldom takes wing, and then only for a very short distance; but it runs with rapidity, swims very gracefully, and often dives to escape its enemies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "chicks1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 222,
+   "page": "182",
+   "lines": [
+    [
+     222,
+     21
+    ],
+    [
+     222,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 222,
+     "page": "182",
+     "text_layer": "The young birds, before they were caught, ran briskly, and, taking immediately to a ditch of water, endeavoured to elude further pursuit by diving.",
+     "text": "The young birds, before they were caught, ran briskly, and, taking immediately to a ditch of water, endeavoured to elude further pursuit by diving.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n221/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "range2",
+     "habitat1",
+     "nest1",
+     "size3",
+     "nest2",
+     "food1",
+     "names1",
+     "len1",
+     "range2b",
+     "flight1",
+     "chicks1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 221,
+   "parts": [
+    "Nat. i. p. 717 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 221,
+   "parts": [
+    "Corethrura tabuensis, Gray, Gen. of B. iii. p. 595 (1846)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 221,
+   "parts": [
+    "Rallus minor, Ellman, Zool. 1861, p. 7470."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 221,
+   "parts": [
+    "Irides, bill, and feet black. 2B",
+    {
+     "leaf": 222,
+     "p": "Chick.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 222,
+   "parts": [
+    [
+     "The old birds",
+     "them both."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "range1",
+  "range2",
+  "habitat1",
+  "nest1",
+  "size3",
+  "nest2",
+  "food1",
+  "names1",
+  "len1",
+  "range2b",
+  "flight1",
+  "chicks1"
+ ]
+}

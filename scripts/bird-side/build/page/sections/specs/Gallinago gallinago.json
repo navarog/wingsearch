@@ -1,0 +1,826 @@
+{
+ "bird": "Gallinago gallinago",
+ "slug": "common-snipe",
+ "name": "Common Snipe",
+ "sources": {
+  "wikipedia": "Common_snipe",
+  "wikidata": "Q25692"
+ },
+ "why": [
+  "The lead is the drumming dive: the game card’s own line, Wikipedia and the 1899 book all tell of it, and Wikipedia has the story of the man who explained the sound. The book’s older explanation (chiefly the wings, and both sexes) stands beside Wikipedia’s as the book’s.",
+  "Where the sources give numbers they are drawn: the bird against its long bill and its spread wings on one ruler, its usual weight against its weight before migration on another. The map is the 1899 book’s (Europe and Siberia as breeding lands), with three winter lands from one sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf873",
+  "alt": "An old black-and-white engraving of a bird standing on pale ground, seen from the side, with a very long, straight bill that points to the right. Its head is striped and its back and wings are covered with dark, pale-edged feathers; behind it are a bare, gnarled branch, water and tufts of grass.",
+  "credit": "From Saunders, 1899, p. 573, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The drumming dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In courtship the male flies high in circles, then drops in shallow dives. As he dives his tail feathers vibrate and make a sound called “drumming”.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Some have compared the sound to a goat or a sheep that bleats.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Philip Manson-Bahr is given the credit for solving the puzzle of this sound: two tail feathers are held out at 90 degrees across the line of flight, and in a dive these feathers make the sound.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s2",
+       "wp:Behaviour/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1899 book has both sexes making the sound, on the wing and especially towards evening. To the book it appeared to come chiefly from the wings, with the spread tail feathers helping slightly.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "25–27",
+        "unit": "cm",
+        "as": "25–27 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "length"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "44–47",
+        "unit": "cm",
+        "as": "44–47 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-wd",
+          "wd": "P2050"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "80–140",
+        "unit": "g",
+        "as": "80–140 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "5.5–7",
+         "unit": "cm",
+         "as": "5.5–7 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Its weight"
+       },
+       {
+        "label": "Before it migrates",
+        "other": true,
+        "stat": {
+         "id": "w-max",
+         "fig": "180",
+         "unit": "g",
+         "as": "up to 180 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is mottled brown above, with straw-yellow stripes, and pale underneath. A dark stripe runs through the eye, between two light ones. The legs are short and greenish-grey; the bill is dark, straight and very long.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in bogs and marshes, in wet meadows and on tundra.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book says it was comparatively plentiful in the marshes of Suffolk, Norfolk and Lincolnshire, and went up to a considerable height in Scotland and Ireland.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1899 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for food in soft mud: it probes, or it picks up what it sees.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Mostly it eats insects and earthworms, with some plant matter too.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book names worms, insects and small molluscs as its food, and says a snipe often grows very thin when frost goes on for long.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "usually 4 in number",
+         "to": "usually 4 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18–21",
+        "unit": "days",
+        "as": "18–21 days",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "10–20",
+        "unit": "days",
+        "as": "10–20 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests on the ground, in a spot that is well hidden.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book: a slight nest is made in April, exceptionally in March, in a tuft of grass, heather or a bunch of rushes, or on the open moor.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dark olive, with blotches and spots of rich brown; the female sits on them.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book calls them yellowish- or greenish-white with brown blotches, and very large for the size of the bird.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A snipe is usually shy. Well camouflaged, it hides close to the plants on the ground and flies up only when something comes very near.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Flushed, it gives a sharp call and flies off in zig-zags, to confuse a predator.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2q",
+      "quote": "food1",
+      "from": "The alarm-note",
+      "to": "chip, chip"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "ISL",
+       "FRO",
+       "con-europe"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "in Iceland, the Færoes",
+       "to": "throughout northern and temperate Europe"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "south of 70° N. in Siberia, it breeds",
+       "to": "south of 70° N. in Siberia, it breeds"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "is said to have occurred in South Greenland",
+       "to": "is said to have occurred in South Greenland"
+      },
+      "why": "the book only passes on that the bird is said to have occurred there, and it names only the south of that land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "down to the marshes of Northern Italy",
+       "to": "down to the marshes of Northern Italy"
+      },
+      "why": "a limit (“down to”): the book says how far south in Europe it breeds"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "in the Atlantic Islands",
+       "to": "the African side of the Mediterranean basin"
+      },
+      "why": "islands named only by their ocean, and a shore named only by its sea; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "it ascends the Nile valley to Abyssinia, and reaches Aden",
+       "to": "it ascends the Nile valley to Abyssinia, and reaches Aden"
+      },
+      "why": "a river valley followed up to a limit (“to Abyssinia”) and a place the bird reaches (“reaches Aden”): the ends of a journey, not lands the book fills"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range1",
+       "from": "it occurs in Senegambia",
+       "to": "it occurs in Senegambia"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range2",
+       "from": "down to the lofty table-lands of Yarkand",
+       "to": "as far as the Moluccas"
+      },
+      "why": "two limits (“down to”, “as far as”): the book says how far south it breeds and how far it goes in winter; between them it names ranges of mountains that the bird crosses"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s words fill Europe whole, though it says northern and temperate Europe, down to Northern Italy. For its Siberia the map fills the part of Russia that lies in Asia. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest1",
+     "range2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-southern-europe",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "southern and western Europe"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "Africa"
+     }
+    },
+    {
+     "area": "sub-southern-asia",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s6",
+      "from": "tropical southern Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899, but for the three winter lands (Wikipedia’s), each filled whole: all Africa, though the second line below says only as far south as the Equator. Western Europe, where that line has birds wintering too, keeps the book’s “Breeds”.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The northern limit of its range runs from Iceland to northern Fennoscandia and on across Siberia. Eastward the range reaches Kamchatka and the Kuril Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant. Europe’s birds winter in the south and west of Europe and in Africa, as far south as the Equator; Asia’s migrants move to the tropical south of Asia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "At the southern edge of its European breeding range its numbers are falling, and in some areas it has died out locally, notably in parts of Germany and England.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The main causes are the draining of fields and more intensive farming.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "An 1899 book says it still bred in England and Wales wherever drainage had not done away with the places that suit it.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Philip Manson-Bahr showed how the sound is made before the British Ornithologists Union: he stuck two feathers of a snipe into a cork and swung it on a string round his head.",
+      "on": [
+       "wp:Behaviour/p3/s1",
+       "wp:Behaviour/p3/s2",
+       "wp:Behaviour/p3/s3",
+       "wp:Behaviour/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Both parents care for the young, and each takes charge of half of the brood.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says many of the snipe that came to the British Islands in October and November were killed by striking the lanterns of lighthouses.",
+      "on": [
+       "visitors"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Many languages call the snipe by a name that means “flying goat” or “heaven’s ram”, because of the bleating sound. In Finnish it is taivaanvuohi, “sky goat”, and in Scotland “heather-bleater”.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Among its old folk names are “heather bleat”, “horse gowk” and “mire snipe”; “snite” is a variant spelling.",
+      "on": [
+       "wp:History/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758 under the name Scolopax gallinago.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Wilson’s snipe of North America was once counted as the same species. One difference: the common snipe has seven pairs of tail feathers (an 1899 book says normally 14), Wilson’s snipe eight.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3",
+       "size1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown male at 111 g and a grown female at 128 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "both lie inside Wikipedia’s span, which stands on the ruler; Wikidata does not say whether they are averages"
+  },
+  {
+   "say": "An 1899 book gives its average weight as 4 ounces.",
+   "on": [
+    "food2"
+   ],
+   "why": "about 113 g, inside Wikipedia’s span; the book’s measure could stand only as a line in its own unit, and Size and look has its four tiles"
+  },
+  {
+   "say": "An 1899 book measures the wing at 5 inches (12.7 cm).",
+   "on": [
+    "number1"
+   ],
+   "why": "the folded wing, easily taken for the spread of both wings; the ruler keeps to length, bill and spread wings"
+  },
+  {
+   "say": "Newly hatched young wear dark maroon down with marks of buff, white and black.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the clutch, the nest and the eggs"
+  },
+  {
+   "say": "Snipe that migrate and snipe that stay have wings of one shape, which hints that the courtship flights, not the journeys, shape the wing.",
+   "on": [
+    "wp:Behaviour/p4/s1"
+   ],
+   "why": "hard for a child of ten, and the article gives it as a suggestion"
+  },
+  {
+   "say": "An 1899 book writes of a so-called Sabine’s Snipe, by then generally admitted to be merely a dark form, of which more than 60 had been obtained in the British Islands.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the passage does not itself say of which bird it is a dark form; without that the line says little"
+  },
+  {
+   "say": "Birds of the subspecies faeroeensis are normally richer in tone on breast, head and upperparts.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "a detail of one subspecies"
+  },
+  {
+   "say": "The genus Gallinago, which Brisson set up in 1760, holds 17 more snipe beside it.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps Linnaeus and what the word means"
+  },
+  {
+   "say": "In eastern Asia two more snipe, the pin-tailed and Swinhoe’s, look very like it and are hard to tell from it.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "about other birds; the line on Wilson’s snipe is the one a player of the game may meet"
+  },
+  {
+   "say": "It mostly reaches 71°N, where the taiga ends in the north, and 74°N on the Taymyr Peninsula’s east coast.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "latitudes mean little to a child of ten"
+  },
+  {
+   "say": "In Asia the range goes to northern Turkestan in the south, in places to the Middle East and Afghanistan, and by the Altai on to Ussuri and Manchuria.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a list of places, none of them filled on the map; Range has its three lines"
+  },
+  {
+   "say": "An 1899 book gives the egg as 1·6 by 1·1 inches.",
+   "on": [
+    "nest3"
+   ],
+   "why": "a measure in inches that could stand only as a line; the book’s “very large for the size of the bird” tells a child more"
+  },
+  {
+   "say": "The courtship flight is called “winnowing”.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "one more hard word; the lead says what the bird does"
+  },
+  {
+   "say": "An 1899 book heads its account “The Common Snipe” and uses the scientific name Gallinago cœléstis.",
+   "on": [
+    "H:s"
+   ],
+   "why": "Wikipedia gives nearly that name as a former one (it writes cælestis); Its names has its four tiles"
+  },
+  {
+   "say": "In Neo-Latin, gallinago means a snipe or a woodcock. The word comes from the Latin gallina, “hen”, and an ending that means “resembling”.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps who named it and what people call it"
+  },
+  {
+   "say": "The snipe comes under AEWA, an agreement on conserving the migratory waterbirds of Africa and Eurasia.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "the page ran long, and an agreement’s name tells a child little"
+  },
+  {
+   "say": "An 1899 book says the birds bred in the British Islands are few beside those that arrive each year in October and November; these visitors often stay until March.",
+   "on": [
+    "visitors"
+   ],
+   "why": "the page ran long; the fun fact on the lighthouses tells of the same autumn visitors"
+  },
+  {
+   "say": "In Europe its southern edge runs through Ukraine, Bulgaria, northern Italy, central France and northern Portugal; in the west the birds are only very scattered.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the page ran long; a list of five lands, all inside the filled Europe"
+  },
+  {
+   "say": "An 1899 book says the autumn visitors often shift their ground with the weather.",
+   "on": [
+    "visitors"
+   ],
+   "why": "a detail of the same visitors; the fun fact on the lighthouses is the one kept"
+  },
+  {
+   "say": "An 1899 book says a feeding snipe may sometimes be approached unawares, and will then try to escape notice by squatting.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran past 1,000 words on its face; the first line of Behaviour already tells how it hides"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The sound: Wikipedia has the male making it, with tail feathers that vibrate in a dive, and credits Manson-Bahr with the explanation (it gives no year). The 1899 book has both sexes making it, chiefly with the wings, the spread tail feathers only helping. Both stand in the lead, each as its source’s; the title speaks of the dive, not of the tail.",
+  "The length: Wikipedia gives 25–27 cm, the 1899 book 10·75 inches, which is 27.3 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia gives 44–47 cm; Wikidata 0.52 m, from a paper on flight speeds; the card prints 46. They do not agree. Wikipedia’s stands on the face and Wikidata’s behind the “i”; the two cannot share a ruler (one is in cm, the other in m).",
+  "The weight: Wikipedia gives 80–140 g and up to 180 g before migration. Wikidata’s 111 g (male) and 128 g (female) and the book’s average of 4 ounces all lie inside the span and stand among the candidates.",
+  "The bill: Wikipedia’s 5.5–7 cm is drawn. The 1899 book’s 2·5 inches (about 6.4 cm) agrees; it stands inside a quotation of the data, is no number there, and is not shown.",
+  "The clutch: Wikipedia says four eggs, the 1899 book usually 4. Both are shown; they differ only by the book’s hedge.",
+  "The eggs’ colour: Wikipedia has dark olive with rich brown marks, the 1899 book yellowish- or greenish-white with brown blotches. Both are shown, each as its source’s.",
+  "The call: both sources write it “scape, scape”; the book adds “chip, chip”. The page quotes the book, which is in the public domain, and spends none of Wikipedia’s words on it.",
+  "The tail feathers: Wikipedia has seven pairs, the 1899 book normally 14. They agree; one line tells both.",
+  "The map, Europe: the book’s “throughout northern and temperate Europe” fills the continent whole by the rule of names (the book names the continent, and a part fills the whole), as on the Tree Sparrow’s page from the same book. That takes the breeding fill too far south; Wikipedia’s sentence on wintering then marks the set’s Southern Europe as a winter land, which mends Spain, Italy and Greece and takes the north of Italy and of Portugal, where both sources have it breeding, out of “Breeds”. The line under the map says each is filled whole.",
+  "The map, the British Islands: England, Wales, Scotland and Ireland are named by the book and lie inside the filled Europe. They have no fill of their own: of England and Wales the book says “breeds”, of Scotland and Ireland only that the bird is generally spread there, and a separate “Lives” over Scotland and Ireland would have said less than the book’s account as a whole.",
+  "The map, Siberia: drawn as the part of Russia that lies in Asia, as on the Snow Bunting’s page; the book says south of 70° N., and the area is filled whole.",
+  "The map, Africa: the book names no African land of the set but Senegambia, an old name that no area carries; Senegal and The Gambia lie inside the Africa that Wikipedia’s sentence fills, and the generator refuses a fill of Wikipedia’s over the whole of a fill of the book’s, so the two could not both stand. Africa is filled whole for the sentence (clause “part”: it says south to the Equator), which is too far in the south of the continent; the line under the map says so.",
+  "The map, Asia: “tropical southern Asia” is drawn as the set’s Southern Asia (clause “part”). The sentence may mean the whole tropical south of the continent, South-Eastern Asia included; only the area that carries the name is filled. The book’s “as far as the Moluccas” is a limit and is not drawn.",
+  "The map, not added: Western Europe as a winter land (it would paint over lands where both sources have the bird breeding); the Middle East and Afghanistan (the sentence says locally, a hedge); Kamchatka (inside the filled Russia in Asia); Portugal, France, Italy, Bulgaria and Ukraine as ends of the range (inside the filled Europe); the Aleutian Islands, where one sentence says this bird and Wilson’s snipe both breed (no area of the set has that name, and the page has no line on it).",
+  "The range lines: the article’s sentences on limits speak of the distribution; its section opens with the breeding habitats, so they are most likely the breeding range. The lines say “range” and leave it at that.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the species as a whole is not threatened and names no year; the generator’s list of words does not find that sentence, and it is named in status_read all the same.",
+  "Food pictures: the build has no picture for worms, earthworms or molluscs, so one picture stands (a beetle for the book’s “insects”, a pair read before) and the rest is said in lines.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Manson-Bahr: the article does not say who he was or when he showed his cork; the page says no more than the article.",
+  "Length: 55 statements and just under 1,000 words on the face. Cut for length and kept among the candidates: the book’s line on the autumn visitors, the southern edge of the range in Europe, the agreement AEWA, the meaning of the word gallinago, and the book’s line on a feeding snipe that squats."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "says only that the species as a whole is not threatened: no category of the Red List by name and no year; it agrees with Wikidata’s Least Concern"
+  }
+ ]
+}

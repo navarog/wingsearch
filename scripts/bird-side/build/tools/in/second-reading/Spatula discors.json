@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "dis'cors",
+     "picture_has": "dis′cors",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is in the words and at the right place (after dis), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters and punctuation agree. The names are printed in capitals and small capitals, taken as type style. A small mark stands at the right edge after WHITE-FACED at the end of the first line; taken as a speck at the margin, not type.",
+   "words": "Q. dis'cors. (Lat. discors, discordant.) Blue-winged Teal. Blue-wing. White-faced Teal. Summer Teal.",
+   "then": "kept: the mark after “dis” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "bare-1": {
+   "same": true,
+   "words": "Adult ♂: Bill grayish-black; feet dingy yellow, with dusky webs and claws; iris brown."
+  },
+  "head-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "head-2": {
+   "same": true,
+   "note": "A small dot stands at the right edge after the a that ends the first line ('top; a'); taken as a speck at the margin, not type. black-edged breaks at the line end at its hyphen (black-/edged); the words keep the hyphen. The picture also shows parts of a drawing, no part of the text.",
+   "words": "Head deep leaden-gray, with purplish gloss, blackening on top; a large, white, black-edged crescent in front of eye."
+  },
+  "wing-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "wing-2": {
+   "same": true,
+   "words": "Wing-coverts and outer webs of some of the scapulars sky-blue; speculum rich green, set between white tips of greater coverts and secondaries,"
+  },
+  "female-1": {
+   "same": true,
+   "words": "♀ retaining sky-blue on wing-coverts and much of the other wing-markings, hence easily distinguished among our Ducks (excepting ♀ cyanoptera)."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The scan is soft on this line; the figures read 15.00–16.00.",
+   "words": "Length 15.00–16.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "The scan is soft on this line; the figures read 26.00–30.00, the last 0 a little blurred but round and closed.",
+   "words": "extent 26.00–30.00"
+  },
+  "range-1": {
+   "same": true,
+   "words": "North America, chiefly E. of the Rocky Mts.; scarce on the Pacific coast; winters S. and to West Indies and northern South America; in summer N. to high latitudes, but also breeds indefinitely in its U. S. range; like Pintail and Shoveller nests"
+  },
+  "range-2": {
+   "same": true,
+   "words": "abundantly in N. Dakota; abundant in the U. S. southerly in winter and at large during the migrations; casual in Europe."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 8–10 or more"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest on the ground, of weeds, grass, and down; eggs 8–10 or more, 1.75–1.90 × 1.30–1.40, pale buff or creamy."
+  },
+  "garganey-1": {
+   "same": true,
+   "words": "They are indistinguishable from those of the European Garganey, of which our bird is the American representative, and probably not to be told apart with certainty from those of the Green-wing; but it is said that the down lining the Garganey nest has white tips, lacking in the case of N. crecca, and very likely there is the same difference in our Blue-wing and Green-wing down."
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "bird": "Falco mexicanus",
+ "readings": [
+  {
+   "icon": "delapouite/squirrel",
+   "word": "ground squirrels",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a squirrel seen from the side, sitting upright and facing right, with a big bushy tail curled up behind its back, a small ear, an eye and its front paws held up to its mouth (could also be: a chipmunk (less likely; the big bushy tail says squirrel))",
+   "verdict": "stand-in",
+   "note": "The picture is a tree squirrel with a big bushy tail curled over its back, which is a squirrel but not the thin-tailed ground squirrel the word names.",
+   "round": "icons-701"
+  },
+  {
+   "icon": "delapouite/rabbit",
+   "word": "rabbits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a rabbit seen from the side, crouching and facing right, with two long ears laid back, a round eye, a rounded back, a big hind leg and a short stub tail (could also be: a hare (same shape; rabbit is likelier because of the compact, rounded body))",
+   "verdict": "fits",
+   "note": "The picture is a crouching rabbit with long ears and a stub tail.",
+   "round": "icons-701"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "bird": "Calidris pugnax",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "On migration it is found over the rest of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "It breeds far north in Scandinavia, and in Russia",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "In Siberia the Ruff nests",
+   "fact": "map6"
+  },
+  {
+   "area": "POL",
+   "kind": "breeds",
+   "words": "it nests in Poland, Germany, Holland, Belgium, and the north of France",
+   "fact": "map3"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "it nests in Poland, Germany, Holland, Belgium, and the north of France",
+   "fact": "map3"
+  },
+  {
+   "area": "NLD",
+   "kind": "breeds",
+   "words": "it nests in Poland, Germany, Holland, Belgium, and the north of France",
+   "fact": "map3"
+  },
+  {
+   "area": "BEL",
+   "kind": "breeds",
+   "words": "it nests in Poland, Germany, Holland, Belgium, and the north of France",
+   "fact": "map3"
+  },
+  {
+   "area": "FRA",
+   "kind": "breeds",
+   "words": "it nests in Poland, Germany, Holland, Belgium, and the north of France",
+   "fact": "map3"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "its winter-range commencing on the southern side of the Mediterranean, touching the Canaries and Madeira, and extending down both sides of Africa",
+   "fact": "map4"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "during the cold season it visits Turkestan, India, Burma",
+   "fact": "map5"
+  },
+  {
+   "area": "MMR",
+   "kind": "winters",
+   "words": "during the cold season it visits Turkestan, India, Burma",
+   "fact": "map5"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Sweden (61,000 pairs), Finland (39,000 pairs) and Norway",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "FIN",
+   "kind": "breeds",
+   "words": "Sweden (61,000 pairs), Finland (39,000 pairs) and Norway",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "Sweden (61,000 pairs), Finland (39,000 pairs) and Norway",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "far north in Scandinavia",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "up to Waigats Island",
+   "why": "a limit (“up to”): the book says how far north in Russia it breeds, and no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "to Cape Colony",
+   "why": "a limit (“to”): the book says how far down Africa the winter range runs, and no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "Turkestan",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "occasionally Borneo, China and Japan",
+   "why": "the book says the bird visits these only occasionally",
+   "fact": "nd6"
+  }
+ ]
+}

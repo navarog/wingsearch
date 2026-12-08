@@ -1,0 +1,127 @@
+{
+ "bird": "Limosa limosa",
+ "fills": [
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "does so annually in the south-east of Iceland",
+   "fact": "map1"
+  },
+  {
+   "area": "POL",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
+   "fact": "map2"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
+   "fact": "map2"
+  },
+  {
+   "area": "DNK",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NLD",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
+   "fact": "map2"
+  },
+  {
+   "area": "BEL",
+   "kind": "breeds",
+   "words": "on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium",
+   "fact": "map2"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "lives",
+   "words": "it visits the Canaries and Madeira",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "lives",
+   "words": "it visits the Canaries and Madeira",
+   "fact": "map3"
+  },
+  {
+   "area": "GBR",
+   "kind": "winters",
+   "words": "United Kingdom, Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "United Kingdom, Ireland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SEN",
+   "kind": "lives",
+   "words": "Senegal and Guinea-Bissau",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GNB",
+   "kind": "lives",
+   "words": "Senegal and Guinea-Bissau",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AUS",
+   "kind": "winters",
+   "words": "Australia",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RUS",
+   "kind": "breeds",
+   "words": "Russia",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "used to breed in the south of Yorkshire until the opening of the present century, and down to 1829 in the fens of Lincolnshire and Cambridgeshire, while eggs were taken in Norfolk as recently as 1847",
+   "why": "the book says the bird used to breed in these places and did so no longer",
+   "fact": "nd1"
+  },
+  {
+   "words": "has been known to nest in the Færoes",
+   "why": "the book says only that the bird has been known to nest there; of Iceland alone it says that it does so every year",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far north as lat. 64°–65° in Scandinavia and Russia",
+   "why": "a limit (“as far north as”): the book says how far north it breeds in these lands; and no area of the map’s set is called Scandinavia",
+   "fact": "nd3"
+  },
+  {
+   "words": "sparingly in Silesia",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "its winter-quarters commencing in the basin of the Mediterranean and extending to Abyssinia",
+   "why": "the two ends of a stretch (“commencing in … extending to”); the basin of a sea is no area of the map’s set",
+   "fact": "nd5"
+  },
+  {
+   "words": "In Asia it is found in Western Siberia south of lat. 60° as far east as the valley of the Ob, and through Turkestan to the Altai, ranging over the Indian region to Ceylon in winter",
+   "why": "the book names Asia only to head the regions that follow, and tells those by their limits (“south of”, “as far east as”, “to the Altai”, “to Ceylon”); no area of the map’s set is called Western Siberia, Turkestan or the Indian region",
+   "fact": "nd6"
+  }
+ ]
+}

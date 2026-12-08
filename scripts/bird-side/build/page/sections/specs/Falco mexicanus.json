@@ -1,0 +1,906 @@
+{
+ "bird": "Falco mexicanus",
+ "slug": "prairie-falcon",
+ "name": "Prairie Falcon",
+ "sources": {
+  "wikipedia": "Prairie_falcon",
+  "wikidata": "Q844234"
+ },
+ "why": [
+  "The lead is where the bird belongs: Wikipedia has it as the one large falcon that is North America’s alone, a branch of the peregrine’s line that took to dry land, and the 1903 book found it abundant in the western United States, above all on the Plains.",
+  "Where the sources give numbers they are drawn: the lengths of male and female against the 1903 book’s male, and the weight of most prey against the weights of the two sexes. The book has no figure of this bird, so the page opens with its lead. The map is the book’s, with three provinces of Canada from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The falcon of the dry West",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among the large falcons, this is the only one whose home is North America and nowhere else.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is now considered an early branch of the peregrine falcon’s line that took to arid land. So it can thrive in dry country, and it is generally lighter than a peregrine with wings of a similar span.",
+      "on": [
+       "wp:Current_classification_and_convergent_evolution/p1/s1",
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it “a noble species”, abundant in the western United States and especially on the Plains. Its writer found it very numerous in Wyoming.",
+      "on": [
+       "range",
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Falconers often use this species. Of the falcons caught wild for falconry in the United States, none is more popular: it is plentiful and fairly easy to get.",
+      "on": [
+       "wp:Use_in_falconry/p1/s1",
+       "wp:Use_in_falconry/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A male’s length",
+       "stat": {
+        "id": "len-m",
+        "fig": "37–38",
+        "unit": "cm",
+        "as": "usually 37 to 38 cm",
+        "on": [
+         "wp:Adults/p1/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "A female’s length",
+       "stat": {
+        "id": "len-f",
+        "fig": "45",
+        "unit": "cm",
+        "as": "about 45 cm",
+        "on": [
+         "wp:Adults/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread, up to",
+       "stat": {
+        "id": "span",
+        "fig": "1.1",
+        "unit": "m",
+        "as": "wingspan reaching to 1.1 meters",
+        "on": [
+         "wp:Adults/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "Male, in Wikipedia’s article"
+       },
+       {
+        "of": "len-f",
+        "label": "Female, in Wikipedia’s article"
+       },
+       {
+        "label": "Male’s size, in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "lenm"
+        },
+        "other": true
+       },
+       {
+        "label": "Male’s wing extent, 1903 book",
+        "stat": {
+         "id": "ext-book",
+         "number": "extm"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "The 1903 book calls the bird’s size “very variable”. Before its male’s first number it prints no word such as “length”; the second number it calls “extent”."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book describes grown birds of both sexes: brownish drab above, each feather with a paler border; white below, marked with firm spots of dark brown everywhere except on the throat.",
+      "on": [
+       "look",
+       "below"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Wikipedia’s article points to a mark that stands out: the “wingpits” and the feathers lining the underside of the wing are very dark brown, but not along the wing’s front edge. The effect is of “struts” running out along both wings from the body.",
+      "on": [
+       "wp:Adults/p2/s3",
+       "wp:Adults/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and territory",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open country, above all dry country. Its summer homes include high desert, shortgrass prairie and alpine tundra.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "When winter comes it is found more widely: in low deserts, and at times in towns.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the nesting season a mated pair holds a territory. The smallest territories are under 30 square kilometres, the largest over 400.",
+      "on": [
+       "wp:Territory/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For space and food it has to compete with other birds of prey, often larger than itself, such as the golden eagle and the great horned owl. It defends its territory aggressively against any of them, and male and female often attack as a team.",
+      "on": [
+       "wp:Competition/p1/s1",
+       "wp:Competition/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/squirrel",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s6",
+        "from": "ground squirrels"
+       }
+      },
+      {
+       "icon": "delapouite/rabbit",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s6",
+        "from": "rabbits"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals” and a bushy-tailed squirrel for “ground squirrels”. All three words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mostly small mammals, in summer above all, and birds of small to middling size, which it catches in the air.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Mammals it commonly takes include rabbits, gophers, chipmunks, voles, prairie dogs and ground squirrels.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Among birds, its common prey includes mallards, teal, coots, pigeons, quail, doves, grackles, starlings, sparrows, meadowlarks and horned larks. Sometimes it takes reptiles too.",
+      "on": [
+       "wp:Diet/p1/s7",
+       "wp:Diet/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Most prey, at the most",
+        "stat": {
+         "id": "prey",
+         "fig": "150",
+         "unit": "g",
+         "as": "150g or less",
+         "on": [
+          "wp:Diet/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A male falcon’s usual weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "500–635",
+         "unit": "g",
+         "as": "500 to 635g",
+         "on": [
+          "wp:Adults/p1/s1"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "A female falcon’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "762–970",
+         "unit": "g",
+         "as": "762 to 970g",
+         "on": [
+          "wp:Adults/p1/s2"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Most prey is light enough for even a male, the smaller sex, to carry a long way back to the nest."
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Eggs/p1/s1",
+        "from": "averages five eggs"
+       },
+       "also": {
+        "label": "A 1903 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "3–5",
+         "to": "3–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "29–39",
+        "unit": "days",
+        "as": "29-39 days",
+        "on": [
+         "wp:Incubation/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days from hatching to first flight",
+       "stat": {
+        "id": "fledge",
+        "fig": "36–41",
+        "unit": "days",
+        "as": "36 to 41 days",
+        "on": [
+         "wp:Chicks/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds no nest of its own. It nests on cliff ledges: in a hollow of the bare rock, or in an empty nest that ravens, ferruginous hawks, golden eagles or red-tailed hawks built.",
+      "on": [
+       "wp:Nest/p1/s1",
+       "wp:Nest/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says that in one region it was nesting on cliffs, “and such is its wont everywhere, in the woodless regions it inhabits”. The book adds: “in forested country, however, the Lanner will sometimes take to a tree.”",
+      "on": [
+       "cliffs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pinkish, with dots of purplish, reddish-brown and brown.",
+      "on": [
+       "wp:Eggs/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls them white or creamy-whitish, usually thickly clouded, mottled and blotched with reddish-brown. It puts the breeding season mostly in April and May, though it runs from March to June.",
+      "on": [
+       "egglook",
+       "season"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Most of the sitting on the eggs and the brooding is the female’s work, while most of the food is brought by the male. Once the young have reached 12 to 14 days of age, she hunts too.",
+      "on": [
+       "wp:Splitting_of_work/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "How it hunts, and its call",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Often it hunts as the merlin does: flying fast and low, only a few metres or so above the ground, in the hope of surprising prey as it sweeps over the land or round bushes.",
+      "on": [
+       "wp:Flying_methods/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It may even copy the way other birds fly, on purpose, to fool its prey and get the chance of a surprise attack.",
+      "on": [
+       "wp:Flying_methods/p1/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Cruising speed, an estimate",
+       "stat": {
+        "id": "speed",
+        "fig": "72",
+        "unit": "km/h",
+        "as": "estimated at 72 km/h",
+        "on": [
+         "wp:Flying_methods/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The high-speed dive from a great height, the peregrine’s way of hunting, comes naturally to it too. It hits its prey with a foot closed, or swipes at it with a foot open; high-speed films show the open-foot swipe to be the commoner of the two.",
+      "on": [
+       "wp:Flying_methods/p1/s9",
+       "wp:Flying_methods/p1/s10",
+       "wp:Flying_methods/p1/s11"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Call/p1/s1",
+      "from": "kree kree kree",
+      "to": "kik kik kik"
+     },
+     "lead_in": "The adults’ calls: like a peregrine’s, but higher-pitched"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "abundant in western U. S.",
+       "to": "abundant in western U. S."
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "S. into Mexico",
+       "to": "S. into Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "especially on the Plains",
+       "to": "especially on the Plains"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "E. occasionally to Illinois",
+       "to": "E. occasionally to Illinois"
+      },
+      "why": "a limit (“E. … to”), and the book has the bird come so far only occasionally; Illinois lies inside the main part of the United States, which is filled whole"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "from Montana at lat. 49° to Arizona and S. California",
+       "to": "from Montana at lat. 49° to Arizona and S. California"
+      },
+      "why": "the ends of a stretch (“from … to”), which are limits; the three states lie inside the main part of the United States, which is already filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States is filled whole, though the book says the western United States; so the east is filled too, where the book has the bird reach Illinois only occasionally. Mexico is filled whole for “S. into Mexico”. Wyoming, where the book found it very numerous, lies inside the filled land.",
+    "on": [
+     "range",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "CA-AB",
+      "CA-BC",
+      "CA-SK"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p2/s2",
+      "from": "Alberta, British Columbia and Saskatchewan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States without Alaska and Hawaii, and Mexico, are filled from a book of 1903, each whole. Three provinces of Canada are filled for a sentence of Wikipedia’s. By Wikipedia’s article, in a line below, the bird belongs to the west of the United States and the north of Mexico; the map fills more land than that.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The writer of a 1903 book traced it from Montana, at latitude 49°, to Arizona and southern California. Eastward it came occasionally as far as Illinois; southward its range ran into Mexico.",
+      "on": [
+       "range2",
+       "range"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "By Wikipedia’s article it is a resident bird from Canada, through the west of the United States, down into northern Mexico; “west” here means west of the Mississippi. In Canada it lives mainly in British Columbia, Alberta and Saskatchewan.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its breeding range begins in Saskatchewan’s south, in Alberta and in south-central British Columbia. It runs south across the west of the United States and reaches three states of Mexico: Durango, Baja California and the north of San Luis Potosí.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It migrates far less than North America’s other falcons. Still, in winter it pulls back somewhat from the highest and the northernmost parts of the range it breeds in, and spreads out. Westward it then reaches California’s deserts and its Pacific coast; eastward, roughly the 100th meridian; southward, Hidalgo, Jalisco and Baja California Sur.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An estimate as of 2006 had the numbers of this falcon steady or rising. Perhaps 200 pairs were breeding at a single conservation area in the state of Idaho.",
+      "on": [
+       "wp:Population_size/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Some local declines have been seen in Alberta, British Columbia, California and Texas, as grassland there is turned over to farming, suburbs, highways and other uses by cars.",
+      "on": [
+       "wp:Conservation_and_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It is thought to have mostly escaped the losses that the pesticide DDT brought on the peregrine by thinning its eggshells, because its more remote home partly kept pesticides away from it.",
+      "on": [
+       "wp:Population_size/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Accounts of prairie falcons taking prey as big as geese can be verified. A goose may weigh over five times as much as a large female falcon.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its eggs are less porous than a peregrine falcon’s and hold their water better. That is part of how the bird fits hot, dry desert air: more of its eggs hatch there.",
+      "on": [
+       "wp:Eggs/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Other falcons have large eyes already. This one’s have evolved to be larger still for the size of its head.",
+      "on": [
+       "wp:Relationship_to_Peregrine_falcon/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book gives the bird two English names in its heading: American Lanner Falcon and Prairie Falcon. Of the scientific name it says: Latin mexicanus, Mexican.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2",
+      "say": "The book’s Fig. 459 is lettered “Lanner Falcon”. The lettering goes on: “not distinguishable in the cut from the Prairie Falcon.”",
+      "on": [
+       "cap459"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The bird looks like the peregrine and like the “hierofalcons” of the Old World, the saker falcon above all. It was often counted as the one member of the hierofalcon group in the New World; DNA studies from the 1980s onwards have shown that its closer kin is the peregrine, not the hierofalcons.",
+      "on": [
+       "wp:Outward_resemblance/p1/s1",
+       "wp:Previous_categorisation/p1/s1",
+       "wp:Previous_categorisation/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The other large falcons are spread over the Americas and farther; the peregrine falcon lives all around the world.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the lead’s first line keeps to what matters here: this one is North America’s alone"
+  },
+  {
+   "say": "Two researchers estimated from molecular evidence that its line split from an ancient peregrine ancestor some three to five million years back.",
+   "on": [
+    "wp:Relationship_to_Peregrine_falcon/p1/s2"
+   ],
+   "why": "the estimate rests on an assumed rate of change, which a child of ten cannot weigh; the page stood at 60 statements"
+  },
+  {
+   "say": "A 1903 book: young birds are more heavily spotted below, and the white there is tinged with buff.",
+   "on": [
+    "young"
+   ],
+   "why": "the page stood at 60 statements; the look has its two lines"
+  },
+  {
+   "say": "A 1903 book tells it from the “Duck Hawk” by its much lighter colour, dull brownish above and not dark slate.",
+   "on": [
+    "like"
+   ],
+   "why": "the passage does not say which bird the Duck Hawk is, and the page may not add it"
+  },
+  {
+   "say": "A 1903 book sees “a broad firm moustache”; Wikipedia’s article calls the moustache mark thin and adds a white line above the eye.",
+   "on": [
+    "below",
+    "wp:Adults/p2/s2"
+   ],
+   "why": "the two sources do not agree on the mark (broad, thin); told in the doubts, and Size and look is full"
+  },
+  {
+   "say": "A 1903 book on the female: “♀ larger: wing 13.00–14.00; tail 8.00–9.00”.",
+   "on": [
+    "female"
+   ],
+   "why": "numbers of wing and tail alone, without a unit; the article’s lengths of both sexes are shown"
+  },
+  {
+   "say": "A 1903 book gives the eggs’ size as “from 2.05 to 2.25 × 1.55 to 1.65”.",
+   "on": [
+    "egglook"
+   ],
+   "why": "the book states no unit there"
+  },
+  {
+   "say": "A big female may be nearly double a small male in size, and tends to go after considerably larger prey.",
+   "on": [
+    "wp:Adults/p1/s3"
+   ],
+   "why": "the ruler of weights under Food shows how far the sexes differ; cut for length"
+  },
+  {
+   "say": "Over short stretches, biologists have recorded it carrying loads of up to about 60 to 70 per cent of its own weight.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "cut for length; the ruler shows what most prey weighs"
+  },
+  {
+   "say": "Breeding may go better in a smaller territory, where prey has a shorter way to be carried.",
+   "on": [
+    "wp:Territory/p1/s2"
+   ],
+   "why": "cut for length; the line on the territory gives its two sizes"
+  },
+  {
+   "say": "When food is plentiful it has been known to nest a few hundred metres from golden eagles, great horned owls and other raptors, each pair raising its young.",
+   "on": [
+    "wp:Competition/p1/s9"
+   ],
+   "why": "cut for length; a good second line for Habitat and territory"
+  },
+  {
+   "say": "Biologists report many cases of prairie falcons driving off raptors bigger than themselves, and sometimes killing them.",
+   "on": [
+    "wp:Competition/p1/s5"
+   ],
+   "why": "the Habitat line already says how it defends its territory"
+  },
+  {
+   "say": "It may also dive, level out a metre or two above the ground and glide on, sometimes for over a kilometre.",
+   "on": [
+    "wp:Flying_methods/p1/s4"
+   ],
+   "why": "the sentence gives the speed of that flight in miles per hour alone, and the page shows metric figures"
+  },
+  {
+   "say": "A strike often comes with a burst of feathers and a thump that may be heard on the ground far off.",
+   "on": [
+    "wp:Flying_methods/p1/s14"
+   ],
+   "why": "the distance stands in feet alone; and the line on the strike says enough"
+  },
+  {
+   "say": "The young are fed on while they learn to fly and hunt; at about 65 days old they can fend for themselves and move away.",
+   "on": [
+    "wp:Chicks/p1/s2",
+    "wp:Chicks/p1/s3"
+   ],
+   "why": "cut for length: Nesting has four tiles, and the days to first flight are shown"
+  },
+  {
+   "say": "The male takes a share of the sitting, up to about 30% of the time.",
+   "on": [
+    "wp:Incubation/p1/s2"
+   ],
+   "why": "the line on care says that most of it is the female’s"
+  },
+  {
+   "say": "A major cause of death has been mammals such as foxes and coyotes, and big raptors such as the golden eagle.",
+   "on": [
+    "wp:Mortality_and_causes/p1/s1"
+   ],
+   "why": "cut for length; Conservation has four tiles"
+  },
+  {
+   "say": "Where peregrines vanished, prairie falcons took over some cliff sites; peregrines brought back since then often push them out again.",
+   "on": [
+    "wp:Population_size/p1/s3",
+    "wp:Population_size/p1/s7"
+   ],
+   "why": "a long story of two birds, told over six sentences; too much for one line"
+  },
+  {
+   "say": "Now and then, wild prairie falcons and peregrines still breed with each other.",
+   "on": [
+    "wp:Relationship_to_Peregrine_falcon/p2/s1"
+   ],
+   "why": "needs “species” and “hybrid” explained; cut for length"
+  },
+  {
+   "say": "It has no subspecies, and seldom strays far from its home range.",
+   "on": [
+    "wp:Relationship_to_Peregrine_falcon/p1/s12"
+   ],
+   "why": "cut for length; Range says how little it migrates"
+  },
+  {
+   "say": "Wikidata: diel cycle, diurnality.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given on the item only as an item number; true of nearly every falcon, and nothing a reader would repeat"
+  },
+  {
+   "say": "A 1903 book has it “representing the Old World Lanner and Jugger”.",
+   "on": [
+    "range"
+   ],
+   "why": "needs two more birds explained; Its names shows the book’s heading and the lettering under its figure"
+  },
+  {
+   "say": "By the article, the saker and the lanner are not its nearest relatives but its ecological equivalents.",
+   "on": [
+    "wp:Current_classification_and_convergent_evolution/p1/s2"
+   ],
+   "why": "“ecological equivalents” is a hard term; the line in Its names says that its closer kin is the peregrine"
+  },
+  {
+   "say": "In falconry the smaller males are flown at small game birds, the stronger females at game as big as large ducks.",
+   "on": [
+    "wp:Use_in_falconry/p2/s1"
+   ],
+   "why": "about falconry more than about the bird; the lead has one line on it"
+  },
+  {
+   "say": "Bare skin about the eyes, bill and legs tends to be grey in young birds and yellower in grown ones.",
+   "on": [
+    "wp:Juveniles/p1/s8",
+    "wp:Juveniles/p1/s9"
+   ],
+   "why": "the article hedges each of these signs and says they vary from bird to bird"
+  },
+  {
+   "say": "Against a peregrine it shows a longer tail for its size and stiffer wingbeats.",
+   "on": [
+    "wp:Similar_birds/p1/s2",
+    "wp:Similar_birds/p1/s3"
+   ],
+   "why": "signs for experts watching a distant bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The male’s length: Wikipedia has 37 to 38 cm, with “usually”; the 1903 book has “♂ about 18.00” under the words “Size very variable”, which the build’s data names “Size, male” (the book’s own word) and reads as a length in inches (45.7 cm). That is about the article’s female. Both stand on one ruler; the row is named “Male’s size, in a 1903 book”, and the note under the ruler says that the book prints no word such as “length” before the number. The book states no unit.",
+  "The wingspan: Wikipedia gives it as reaching 1.1 m, in a sentence about a large female; the name over the figure says “up to”, a hedge the generator does not know. The book’s “extent 40.00” of the male is 101.6 cm by the build’s reading and stands on the ruler. The card prints 107 cm, which the page does not show.",
+  "The weights (500 to 635 g, 762 to 970 g) stand in sentences that say “usually” and “about” of the lengths before them. A second reader took “usually” to cover the male’s weight too, so his row is named “usual weight”; the female’s “about” is read as her length’s alone, and her row passed so.",
+  "The clutch: Wikipedia gives an average of five, shown in its own three words because a bare figure would lose the word “averages”; the 1903 book has 3–5, shown under it.",
+  "The eggs’ colour: pinkish with dots by the article, white or creamy-whitish with reddish-brown clouds and blotches by the book. Both are shown, each as its source’s.",
+  "The moustache mark: broad and firm by the book, thin by the article. Neither is on the face; both are among the candidates.",
+  "The nest: the article says it builds none and uses ledges, hollows of the rock or another bird’s old nest; the card says “platform”; the book has cliffs and sometimes a tree. All three are shown as what they are.",
+  "The book calls this bird “American Lanner Falcon” in its heading and “the Lanner” in the passage on nesting, and prints a figure of the Lanner Falcon whose lettering says it cannot be told from the Prairie Falcon in the cut. The page shows these words as the book’s and does not say that the two birds are one. The article counts the lanner among Old World falcons that are not this bird’s nearest relatives.",
+  "The territory’s sizes are said in a line, not drawn: the generator’s unit km² does not know the article’s way of writing it out in words. No request was written, since the page’s writer writes only the spec and the page.",
+  "A speed of more than 100 miles per hour, in the sentence on the low glide after a dive, is not shown: the article gives it in miles alone.",
+  "The map: “western U. S.” fills the main part of the United States whole (not Alaska or Hawaii, which the whole country would bring with it), as other pages do for the book’s “Eastern U. S.”. So Illinois, where the book has the bird only occasionally, is filled too; the line under the legend says so. “S. into Mexico” fills Mexico whole. Montana, Arizona and California stand in a “from … to” and are not drawn as places of their own; Wyoming is named in the line under the legend.",
+  "The map, Canada: British Columbia, Alberta and Saskatchewan are filled as “Lives” for the article’s opening, which names them as where in Canada the bird mainly is (clause “named”; the word “from” before them belongs to Canada). The article’s Mexican states (Baja California, Durango, San Luis Potosí for breeding; Baja California Sur, Jalisco, Hidalgo in winter) are not added: Mexico is filled whole by the book, and they are ends of a range.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The conservation area in Idaho is not named on the page: its name is longer than a line of the page’s own may share with the article.",
+  "Length: 60 statements, the most a page should have; the cuts made for it are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_and_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern), named as the IUCN’s; the sentence gives no year"
+  }
+ ]
+}

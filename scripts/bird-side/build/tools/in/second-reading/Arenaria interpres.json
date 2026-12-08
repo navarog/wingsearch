@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals, THE TURNSTONE. Second line in capitals and small capitals with acute accents on the E of STREPSILAS and the first E of INTERPRES, then (Linnaeus) with the ligature ae; accents and ligature agree with the words.",
+   "words": "THE TURNSTONE. Strépsilas intérpres (Linnæus)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This species, conspicuous by the variety of its plumage, is a regular visitor to our sea-coasts, and at times to the margins of lakes and large rivers."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Some birds make their appearance by the latter part of July, but the bulk of the migrants from the north do not arrive till August; while in sheltered situations on the east side of Scotland, as well as in the south and west of England, many stay throughout the winter."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Degree sign after 77 and the ligature in Faeroes are as in the words; nesting-places stands within a line with its hyphen.",
+   "words": "It breeds in West Greenland up to lat. 77°, Iceland, and perhaps in the Færoes; but its most accessible nesting-places are on the coasts and islands of Scandinavia, Denmark, and the Baltic."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The comma after May sits close under the tail of the y but reads as a comma.",
+   "words": "It also breeds on Kolguev and on the South Island of Novaya Zemlya, while it was obtained on Franz Josef Land in May, and is found in summer"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "along the northern coast of Siberia as far as Bering Strait."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "During the cold season it ranges over Asia, and down to Australia, Tasmania, New Zealand, Polynesia, South America and the African region."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "'coast line' is printed as two words, as given. A faint speck stands after Europe; it is not a mark of punctuation.",
+   "words": "On migration the Turnstone is found along the entire coast line of Europe and on many inland waters, and it is generally distributed in North America, breeding in the Arctic regions."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Raised points in 1·6 and 1·1, as in the words.",
+   "words": "The eggs, 4 in number, are very distinct from those of any other species, being of a greenish-grey colour, spotted and streaked somewhat spirally with bluish-ash and brown: measurements 1·6 by 1·1 in."
+  },
+  "nest7-1": {
+   "same": true,
+   "words": "Incubation, shared by both sexes, takes place about the middle of June, only one brood being reared in the season."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Long dashes on both sides of 'sometimes in parties' and curly double quotation marks round Tangle-picker, the full stop inside the closing mark, as in the words.",
+   "words": "The Turnstone feeds chiefly on small crustaceans and molluscs, in search of which it may be seen—sometimes in parties—turning over stones or examining sea-weed, whence its Norfolk name of “Tangle-picker.”"
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "The note is a clear whistle, but a loud twittering is often uttered by the bird when on the wing."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The hyphen of orange-red is short and faint but is there.",
+   "words": "In spring, as shown in the illustration, the adult male has the head, neck, upper breast and shoulders variegated with black and white; mantle streaked with chestnut and black; rump conspicuously white, followed by a dark brown patch on the coverts, most of the tail-feathers being of the same colour; under parts white; legs and feet orange-red, hind-toe turning inwards and not backwards."
+  },
+  "place1-1": {
+   "same": true,
+   "words": "The nest, close to high-water mark, is often a shallow depression lined with a few dry leaves and bents, under the shelter of bushes or scanty herbage on the coasts of the Northern seas or upon ledges of rock on their islets; but in Iceland, Kolguev and Novaya Zemlya the Rev. H. H. Slater found that fells at some distance from the sea were preferred."
+  },
+  "length1-1": {
+   "same": true,
+   "words": "Length 9 in."
+  },
+  "wing1-1": {
+   "same": true,
+   "words": "wing 6 in."
+  },
+  "female1-1": {
+   "same": true,
+   "words": "The female is a trifle larger, but slightly duller in colour, and in autumn the chestnut tint is much reduced in both sexes."
+  }
+ }
+}

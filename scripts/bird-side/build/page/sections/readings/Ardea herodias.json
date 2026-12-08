@@ -1,0 +1,830 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardea herodias",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America no native heron is larger. This large wading bird is common near open water and wetlands.",
+   "key_sha256": "e1511681d9a489973817266821192c70205531ed774bc3584e82fe9abc1e4e24",
+   "note": "The grounds say it is \"the largest […]\" and \"common near shores […]\". Leaving out the range and the word \"shores\" adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its height: 115–138 cm",
+   "key_sha256": "c80e1a91fea2ba50cd4169e65210c8d68a50261de18c9aa87be34b09855d7bcc",
+   "note": "The grounds give \"a height of […]\", and the line has the same number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 91–137 cm",
+   "key_sha256": "b744eaec1ceafff637dda6dc14fe067a25e6596b12ba76bae9b78c0331ef694b",
+   "note": "The grounds give \"a head-to […]\", and the line has the same figure.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 167–201 cm",
+   "key_sha256": "9c0c04f2a34fb9fea8b384e75ad6b5fdf30b45897546dd033d86d4e02f9acb75",
+   "note": "The grounds give \"a wingspan of […]\". \"Wings, spread\" names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all herons alive today only two kinds are bigger: the white-bellied heron and the Goliath heron.",
+   "key_sha256": "2ed1d18910e870cd13e33c3f9b219a9bfb52d777cd9f2c23b434d9757e457b5e",
+   "note": "The grounds say \"Among all extant […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight: 1.82–3.6 kg",
+   "key_sha256": "8f1038dba4fc49fb9a0ac3ffd6962174b6eb3d53c9c299b96ce8ac8288893882",
+   "note": "The grounds give \"a weight of […]\", and the line has the same figure.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "British Columbia: grown males, on average: 2.48 kg",
+   "key_sha256": "8423bbc09f9d8f36f615f296e3ee58403103eaf947213766aaa7df9ad05acd22",
+   "note": "The grounds say \"In British Columbia […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "British Columbia: grown females, on average: 2.11 kg",
+   "key_sha256": "66b30f9b96eb0f8e175fb07691be9e2323b1bb4e414b29a38b4a868d94459351",
+   "note": "The grounds say \"adult females 2.11 kg\" in British Columbia, as an average.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is a little larger than the female; otherwise the two are not easy to tell apart by eye.",
+   "key_sha256": "be9f3adfad54d869392b6da144be9f0667b6deed0051c48d7a6f8403e2f09923",
+   "note": "The grounds say \"males are slightly […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face is nearly white, its neck a rusty gray streaked black and white, its thighs red-brown. The flight feathers are slaty: gray with a little azure blue.",
+   "key_sha256": "a68a9e4030e21bca228c5fa870d841578efed70c0953087eda5a0c31f8836fd0",
+   "note": "The grounds give \"nearly white face\", \"neck is rusty […]\", \"red-brown thighs\" and \"slaty (gray with […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Almost any wetland in its range will do: it can adapt. It may be seen in numbers on shorelines and lake edges, in flooded meadows, mangrove swamps and marshes of fresh or salt water.",
+   "key_sha256": "49bf02b28b6b71814ff756cd08fe9159392a3d2000ea8138004a31d00968267c",
+   "note": "Matches 'can adapt to […]' and 'may be found […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may even be seen where people have built heavily, so long as there is water with fish in it.",
+   "key_sha256": "969c956265a5afd2dacf536210cf2cd5198a527e05a5896cee83b381a92c9fbb",
+   "note": "Matches 'may be seen […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish are its main food. It can catch them small or large, but usually prefers small to medium-sized ones.",
+   "key_sha256": "c5164568db66390584db78eb66242cd09c8742a29d6c34bed59f082ed2533eaf",
+   "note": "Matches 'The primary food ... is fish', 'can prey on […]' and 'small to medium […] ... are usually preferred'.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "fish-usual",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish it usually prefers: about 10–20 cm",
+   "key_sha256": "e578cba6a88cbdd4db71bb7493c15d84b023093a68beafe77c55fefd86503feb",
+   "note": "Matches 'small to medium […] ... are usually preferred'. The figure, the unit, 'around' and 'usually' are all kept.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "fish-big",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large fish it can take: 60 cm",
+   "key_sha256": "334c88aacce433cd8dd6e68baff20371a716e2126242827ce7d27c613261daac",
+   "note": "Matches 'large adult fish […]'. The figure has no hedge in the source.",
+   "rests_on": [
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "snake",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A water snake it can take: 105 cm",
+   "key_sha256": "3fccf65fe91e6a9f07d5d52d206daf98b0e3a5a9b2997b2f29ac96603f8f442a",
+   "note": "Matches 'water snakes 105 […]'.",
+   "rests_on": [
+    "wp:Diet/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides fish it is known to take many kinds of prey when the chance comes: frogs, lizards, snakes and small turtles, crabs and crayfish, grasshoppers, and small mammals such as shrews and rats.",
+   "key_sha256": "5faa6437663c5e29621fdd4e5a9135196e4c0594e71066d6761dbdcda7139b7c",
+   "note": "Matches 'feed on a […]'. Frogs, small turtles, snakes, lizards, crayfish, crabs, grasshoppers, shrews and rats are each named in the grounds.",
+   "rests_on": [
+    "wp:Diet/p3/s1",
+    "wp:Diet/p3/s2",
+    "wp:Diet/p3/s4",
+    "wp:Diet/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "665f62324767530719829ec7403545d7388e9ae9a54ada6c4e68936ffff11461",
+   "note": "Matches 'The female lays […]'.",
+   "rests_on": [
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 27 days",
+   "key_sha256": "012b9bdba60fc705266ab0726f2480da549d84c83c90ab1f554d5e9cd69064ef",
+   "note": "Matches 'incubated around 27 days'. The hedge 'around' is kept as 'about'.",
+   "rests_on": [
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nest-new",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A new nest is usually this wide: about 50 cm",
+   "key_sha256": "a8ce1c3c48c523427a4a5ecee5aa629b953c65f5f8aa849979d0e03f1f2a320d",
+   "note": "Matches 'Nests are usually […]'. Both 'usually' and 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nest-old",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A much-used nest can grow this wide: over 120 cm",
+   "key_sha256": "8d8bef0609d4f3a1749d4478e622b5da916b50b6bc7c859b14c4de9f99cf4676",
+   "note": "The source says nests 'can grow to […] … with repeated use'. The line's 'over 120 cm' for a much-used nest matches.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds a bulky nest of sticks, usually in a tree or a bush by the water’s edge, often on an island.",
+   "key_sha256": "1dbdcb221698573a2f7ebc963a3e00cf9f0ce02fdbea3f5061c0d7a38df89e84",
+   "note": "The source has 'bulky stick nest' and 'usually nest in […]'. The hedges are kept; leaving out 'partially isolated spots' is no fault.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue and usually laid two days apart; the chicks hatch over several days.",
+   "key_sha256": "3a28c687cdfd8202628d8a71bb83190090e58ae2103362db1a664ff60a8529f2",
+   "note": "The source has 'pale-blue eggs', 'usually laid at […]'. The line keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p6/s1",
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often it hunts like this: slow steps on long legs in shallow water, then a quick stab of its long, sharp bill at a fish or a frog.",
+   "key_sha256": "1767299cd265acfdc58c22435fb7640484a178232e6ed42092cbe3288f4ce51b",
+   "note": "The source says 'most commonly employed […]'. The line matches.",
+   "rests_on": [
+    "wp:Diet/p5/s3"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "hunt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds by day and by night, most of all around dawn and dusk, and generally alone.",
+   "key_sha256": "14247fd3bdda765f391eaa47ee4ccee6391945edd871cc510dc1871f715c4d70",
+   "note": "The source has 'during both the […]' and 'generally solitary feeders'. The line carries no more than this.",
+   "rests_on": [
+    "wp:Diet/p5/s2",
+    "wp:Diet/p4/s3"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "col-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests in one colony: usually 5–500 nests",
+   "key_sha256": "54a6f2eae007affdcee2ead7dffaeb6a473fc66185bc452de144f92fc801b3b3",
+   "note": "The source says 'typically contain between […]'. 'Usually 5–500' keeps the hedge and the span.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "col-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An average colony: about 160 nests",
+   "key_sha256": "9a2738d41285c3557fe1549ee2831c3ad1e0c90a46ffce1ac8ebfa0e351abd3f",
+   "note": "The source has 'an average around […]'. 'About 160' keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colonies are its usual way to breed; they are called heronries and stand in trees near lakes or other wetlands. Usually only great blue herons nest there, sometimes other herons too.",
+   "key_sha256": "7ba9fb87a242151c714d101bf0e1bb8d64ed1b7ea19bfa32ea0abfd4a27a4a38",
+   "note": "The source has 'usually breeds in […]', '(called heronries)' and 'Usually, colonies include […] … other species of herons'. All of this is matched.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "col1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the heronries, used year after year, were usually shared with other species of its tribe.",
+   "key_sha256": "e6bc4bfec287f796fd828e80ab22a35aae58c58ba15ca6f88e0920b328822c91",
+   "note": "The 1903 Coues Key says 'heronries to which the birds resort year after year, shared usually with other species of its tribe'. The source kind and year are right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole but for Greenland, though the book has the bird north to Labrador, Hudson’s Bay and Sitka. Its northern South America is not drawn.",
+   "key_sha256": "eeb40dc0084c12c90050d922afce3ce0f03c2860f4502456825c44b23088a2e2",
+   "note": "The map shows 'Lives: North America … Not here: Greenland' and 'Named in the book, not drawn: northern South America'. The book says 'N. to Labrador, Hudson's Bay, and Sitka in Alaska', so the line describes the map and the book correctly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of North America has it. In summer it is found north to the southern provinces of Canada and to Alaska.",
+   "key_sha256": "48bc9994f89e9ab491c9d3fac6e447c496700d9f6b71ef17493c41fac538c565",
+   "note": "The grounds say \"throughout most of […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the range reaches on south to the far north-west of South America, where Venezuela and Colombia see it regularly.",
+   "key_sha256": "1eb3b945a2c16314e7f1fd9cac5b73607c9a5d764d28a025da9a1b26032db292",
+   "note": "The grounds say the winter range reaches \"to far northwestern […]...)\". Leaving out Florida, Mexico and […] is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern birds on the eastern side of the Rocky Mountains migrate. Along the lower Pacific coast, and in the southern United States and south of it, herons stay all year.",
+   "key_sha256": "d13b34c25488e220300b540011695e5119f8bf7de55526fb43c81dcaeae0d3af",
+   "note": "The grounds say \"Birds east of […]\". The line keeps both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown heron has few natural enemies and is rarely preyed on: it is big, and its bill is like a dagger.",
+   "key_sha256": "9aa3ec5e8d9a58ca2612eb2af6aade8a15f13173e0e1188cc415a925c8725c69",
+   "note": "The grounds say \"few natural predators […]\". The line keeps this and its reason.",
+   "rests_on": [
+    "wp:Predation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At heronries the main cause of disturbance and of failed breeding is what people do: mostly recreation or the destruction of habitat.",
+   "key_sha256": "320b092e2b6dca54975d9f09fad95bba6df3d5a33108bd27d2cf7180f8a1ed02",
+   "note": "The grounds say \"primary source ... is human activities […]\". The line leaves out egg collectors and hunters, which is an omission, not a fault.",
+   "rests_on": [
+    "wp:Predation/p5/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its ways of feeding have included hovering above the water to pick up prey, diving in headfirst, jumping feet first from a perch, and swimming.",
+   "key_sha256": "6aba263e06fcc45a687b9e37bae7e06de43162dfbe1d5bb1389d63744b6e3567",
+   "note": "The grounds list \"hovering over the […]\". \"Have included\" matches \"variably have consisted of\".",
+   "rests_on": [
+    "wp:Diet/p5/s5"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Right by the main entrance and the tennis courts of Stanley Park, in Vancouver, a healthy colony has stood for some years, with up to 183 nests.",
+   "key_sha256": "25b913d629467400e9b92c5ad373920920f2d4a119e033af9d324819c6cb1fa0",
+   "note": "The grounds say \"healthy colony for […]\" and \"as many as […]\". \"Up to 183\" keeps that hedge.",
+   "rests_on": [
+    "wp:Breeding/p5/s4",
+    "wp:Breeding/p5/s5"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name comes from two words that both mean “heron”: the Latin ardea and the Ancient Greek erōdios.",
+   "key_sha256": "03ea2e36a5748687b7e69ed94ea1ce1ae1cdea6767860553e94403f3d2c7c1be",
+   "note": "The grounds say \"Latin ardea, and […]'\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes called a “crane”, which is a mistake. In flight the two are easiest to tell apart: a crane holds its neck straight, a heron bends its neck into an S.",
+   "key_sha256": "f2a6c3f4b4dce341d8f52e925f2b47f7af2f82b0d640b77515a92ec04bc78512",
+   "note": "The grounds say \"Erroneously ... sometimes referred to […]'\" and \"easiest to differentiate […]\". The line matches.",
+   "rests_on": [
+    "wp:Similar_species/p1/s7",
+    "wp:Similar_species/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All-white birds of the Florida Keys, South Florida and islands of the Caribbean are called great white herons. Whether they are a species of their own, a subspecies of this heron or a colour form of it is debated.",
+   "key_sha256": "f5c646d3c7ac1126e91a57263c06f0f73fe541277df489c369b564c7b1e8094c",
+   "note": "The grounds say \"all-white population […]\" and \"Debate exists about whether ... color morph ... subspecies ... separate species\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the great blue heron as never white.",
+   "key_sha256": "af5741be84b323860c83fc509fe576848d31d25ec9fcd3871bc33a5c1e48f0e9",
+   "note": "Coues, Key to North American Birds, 1903, p. 875 says \"never white\". The line gives the right kind of source and year.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A frog stands for “amphibians”, a snake for “reptiles” and a rat for “small mammals”. Fish have no picture here.",
+   "key_sha256": "f812c55e824771ab13d8674e9f91e668a2633addc94f5953a224cbe57210a972",
+   "note": "The pictures for amphibians, reptiles and small mammals are a frog, a snake and a rat, each held to be a stand-in. The page grounds list no picture for fish, though the sentence names fish.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northern South America”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "b62e2ce833ae056da79be8a807cc67f88a172fbe09b8a3433044aba7f4e2a257",
+   "note": "\"much of Central and northern South America\" names a part of a continent by a direction, not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Labrador, Hudson’s Bay, and Sitka in Alaska”, and the map does not draw it: limits (“N. to”): the book says how far north the bird goes, not that it fills those places.",
+   "key_sha256": "d5d2149710db76f01565fc143fbe6d30eee8b3dc638d0b8e8fa21a2225c5cc4f",
+   "note": "\"N. to Labrador, Hudson's Bay, and Sitka in Alaska\" is a northern limit, so leaving it undrawn fits the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1903, but for the places marked “Wikipedia”. The first line below says most of North America, not all.",
+   "key_sha256": "4d8bdee65e7b2578cef406eef3ccf97e68b9e4c8a65f389e45296d2837bfd5be",
+   "note": "The map takes North America from the 1903 book and Colombia, Venezuela, Galápagos and Greenland from Wikipedia. The line under it rests on \"found throughout most […]\", which says most, not all.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large, and much of Central and northern South America, and West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "341f81a1a4d10cdc00222a594c2d3cc5ccaf6339c829a160ea122696bb6855ed",
+   "note": "\"North America at large\" names the area and says the bird is found there, which carries Lives. The limit \"N. to Labrador, Hudson's Bay\" shows the book means only part of it (likely not Greenland), and the rule allows that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Colombia” and “Venezuela” are filled and listed under “Winters”, for these words of Wikipedia’s: “Colombia and Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a95fdc5d9aae3f2ad1883cdf4547cec42adc10088059461d887a81f0b28b2255",
+   "note": "\"In winter, the […] ...)\" names both lands as places where the bird winters, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Galapagos Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Galápagos Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3cb64905c712b5034fbdb65de7709de239e3ca98302b8a7b9c729b086cb48b98",
+   "note": "\"common near shores […] ... the Galápagos Islands\" names the land as a place where the bird lives.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Greenland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Greenland”.",
+   "key_sha256": "38f3956da131f2a9dc6ba847051363a40f9f9ccdd527be37da90a51186f7af9f",
+   "note": "\"It has been […] ... Greenland\" says the bird was recorded there as a straggler, not that it is missing. Leaving the land unfilled fits the rule, but listing it under \"Not here (the bird is missing there)\" goes against the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "North America’s largest heron",
+   "key_sha256": "a7f16f121073f168b16db96473ab0fa2c503fa4543557af44e9016510fd534f0",
+   "note": "The grounds say \"the largest heron […]\" and \"no native heron is larger\". The label drops \"native\" and can be read as a claim about all herons in North America.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3906b87f0df06118c8076bf531be7d4f853d47454a8da92d59ec66beab970463",
+   "note": "The title fits what stands under it: weights of 1.82–3.6 kg and the British Columbia averages (size), the male 'slightly larger than females' (size), and the slaty flight feathers, red […], rusty gray neck and nearly white face (look). It claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "599932a64c5ccd3c657c82332575579164cb58c9d0ce28566d134c04c160e4f1",
+   "note": "The ground cites 'Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 875', so 'A 1903 book' names the right kind of source and the right year for 'oftenest 3–4'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The label stands over what the card prints, 'nest: platform', and claims no more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book has the bird north to Labrador, Hudson’s Bay and Sitka. Its northern South America is not drawn.",
+   "key_sha256": "0ef9757c4158e4ee5314783cbdd6df863cb8ff3049c054ede5bbb96f9e5ed156",
+   "note": "The map's legend fills \"North America\" under Lives and lists \"northern South America; N. to Labrador, Hudson’s Bay, and Sitka in Alaska\" as named in the book but not drawn. The line says only this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "vag",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On record it has strayed to Hawaii, Greenland, the Azores and England.",
+   "key_sha256": "fcd1102e193a374e7766cadc6b8d433869fc45044747d79f52991b31a0c88361",
+   "note": "\"It has been […].\" The line has the same four places, in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is sometimes wrongly called a “crane”. In flight the two are easiest to tell apart: a crane holds its neck straight, a heron bends it into an S.",
+   "key_sha256": "954d7d51f9ced4cc6159622848c9e8a502c9b6f9c5250b0f60c254fc7f0c0f24",
+   "note": "\"Erroneously ... sometimes referred to […]'\" and \"easiest to differentiate […].\" The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Similar_species/p1/s7",
+    "wp:Similar_species/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "All-white birds of the Florida Keys, South Florida and islands of the Caribbean are called great white herons. Whether they are a separate species, a subspecies or a colour form of this heron is debated.",
+   "key_sha256": "8c891a1ee2bab6419e93ca13dddbed29e046bebbd170e8a07361a0b6040dc994",
+   "note": "\"An all-white […]\" and \"Debate exists about whether ... a color morph ... a subspecies ... or an entirely […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1903, but for the places marked “Wikipedia”. The first line below says most of North America, not all; the small line has the bird in Greenland only as a stray.",
+   "key_sha256": "ef6a0476fce33b9961ad726b79fee551a94a47420638ed12193b181e3234e59b",
+   "note": "The first line below gives the book's words \"North America at large\". \"At large\" can mean \"as a whole\" or \"in general\", so it is unclear that it says \"most of North America, not all\". The 1903 source and Greenland as a vagrant (\"recorded as a […] ... Greenland\") are carried.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America’s largest native heron",
+   "key_sha256": "322c74415e4fca45d14169e7e9ac2762adf35ff42d76af28a895b126ce748882",
+   "note": "\"The great blue […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea herodias",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1903, but for the places marked “Wikipedia”. All of North America is filled, though a line below has the bird in most of it, and another has it in Greenland only as a stray.",
+   "key_sha256": "bb6bd5013241d809490c943cfb154bf348229137d2fee3bd4c8c9e1b50c98d75",
+   "note": "The map fills 'North America' as Lives from Coues's 1903 'Key to North American Birds' ('North America at large'). The Galápagos and Colombia/Venezuela fills come from the Wikipedia sentences. The note's caveats match the grounds: 'throughout most of […]' and 'recorded as a […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  }
+ ]
+}

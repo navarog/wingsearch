@@ -1,0 +1,26 @@
+{
+ "bird": "Calidris pugnax",
+ "files": {
+  "sections/wikipedia/Ruff_(bird).html": {
+   "url": "https://en.wikipedia.org/wiki/Ruff_(bird)",
+   "fetched": "2026-12-06T17:04:15Z",
+   "bytes": 539228,
+   "sha256": "ed43c45f78893fc70c30a8be29aba3f32e93feded7e4181e2c5643c83335e370",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28122714.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28122714.json",
+   "fetched": "2026-12-05T02:56:34Z",
+   "bytes": 161747,
+   "sha256": "3cad1a3d2aeb0534e97c5f8980a2c69f472b814c6e0f044ae88cfb7493f5ceda",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28122714.html": {
+   "url": "https://www.wikidata.org/wiki/Q28122714",
+   "fetched": "2026-12-06T17:04:31Z",
+   "bytes": 613080,
+   "sha256": "18631bc115812db3c15b1069fc46d9ae2de097b489d1861a4c91670754184cb0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

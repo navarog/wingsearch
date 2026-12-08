@@ -1,0 +1,1000 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardea alba",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage a great egret carries fine, showy feathers along its back.",
+   "key_sha256": "d6d49bcf1205dbe867b6c6f7d1000277d10a129e520dd0b86a591db133090fa2",
+   "note": "The line matches \"In breeding plumage […]\" in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a train of feathers on the adult’s back: very long and thread-like in spring, absent in autumn.",
+   "key_sha256": "f46f22b5fe7ecb63340565fc38577a46c7918f641009179942d34bd900ade3bc",
+   "note": "The book is Saunders's 1899 manual, which says \"The adult… dorsal train very long and filamentous in spring, but absent in autumn\"; the line has the right kind of source and year.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About the end of the 1800s, people in North America killed great egrets in large numbers. Their plumes, called “aigrettes”, were wanted for decorating hats.",
+   "key_sha256": "985f801c10f3ee752dbd72a9419034451a6a7c1d5f25f9d003cbe1cea9e0a691",
+   "note": "\"In North America […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: over much of the Danube’s basin it was once plentiful in summer, but persecution for its plumes had lately made it much scarcer.",
+   "key_sha256": "9b5d3afa4c5dee6fc0db61ab9b1e6146b2a6d1b881fdc11f599f83fd9d346f34",
+   "note": "The 1899 book says \"Over a great part of the area drained by the Danube… formerly plentiful in summer, but owing to persecution for the sake of its plumes, its numbers have been much reduced of late years\". Leaving out the Black Sea remark is allowed.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thanks to conservation measures, its numbers have recovered since then. Its range has also grown northward, as far as southern Canada.",
+   "key_sha256": "bca6555217cf3c1d1730efde48e315ae99ab3993ea7ddb019377d136bbe9260e",
+   "note": "The grounds say \"Numbers have since […]\" and \"range has expanded […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s2",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it stands: up to 1 m",
+   "key_sha256": "d749cb9aee7eb54f34d9798a20ef182ec7dfeb2377e0cca55c32cd74c3d26ee7",
+   "note": "The sentence says \"Standing up to […]\", and the line keeps the hedge \"up to\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 80–104 cm",
+   "key_sha256": "2c364637241c1007129f51fd9ef3ca6bf18220a72e66bb271980544a6220c18d",
+   "note": "The sentence says \"can measure 80 […]… in length\", the same span and unit as the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 131–170 cm",
+   "key_sha256": "de5ed1e8f71320ad5a75304ff2498415051655c3f4ab9335c4804eaece1496e1",
+   "note": "The sentence gives \"a wingspan of […]\", which is the wingspan and not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 700–1,500 g",
+   "key_sha256": "e608a0c7e588a6b75a42da346655f70049b016c83314f94269b53135f9650b7e",
+   "note": "The sentence says \"Body mass can […]\", the same span and unit as the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is white all over. Its yellow bill and its black legs and feet tell it from other white egrets, as its size does.",
+   "key_sha256": "fff7434241a10ba14483e6cdf54a5d07ab9a5971c3cb7e3bc379f986447b73b2",
+   "note": "The line loses the source's hedge \"though the bill […]\". Its flat statement of a yellow bill […] can be read as holding all year.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colonies stand in trees near big lakes that have reed beds, or near other wide wetlands.",
+   "key_sha256": "ab28bdaef5cb1c83c9391af836a488db5a8773f63cceddffbea7d1e420bbed8f",
+   "note": "Grounds: 'breeds in colonies […]'. The line leaves out the preferred height, which is allowed.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The height it prefers for breeding: 3.0–12.2 m",
+   "key_sha256": "5ef48c2684aedfc2572116fb1d4f24f1327753aea0b77996a2b10908ca7c2d60",
+   "note": "Grounds: 'preferably at height […]'. The number, the unit and the preference hedge all match.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food in shallow water, and in drier places too. Mainly it eats fish, snakes, mice, crayfish, frogs and other amphibians, and insects: grasshoppers, water insects and others.",
+   "key_sha256": "4b3818322827e330e75a3942293d0ff4f052abe5cc6f491e3972bf96752c1f6b",
+   "note": "Grounds: 'forages in shallow […]'. The line keeps 'mainly' and changes only the order.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists small fish, reptiles, molluscs and water insects.",
+   "key_sha256": "68879c0ae7a32026c020cff8152a864e6a8a6e49cd58f81108374b595876ae97",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899: 'small fish, reptiles, molluscs and aquatic insects'. The kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: up to 6 eggs",
+   "key_sha256": "07e7fd830aada74d1979b1919837c9c9f888b879df7ab3585d4829646da48f8a",
+   "note": "Grounds: 'Up to six […]'. The hedge 'up to' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 23–26 days",
+   "key_sha256": "ffffbc2c330a1b571eb155c7db0aaedd607441dbb01efe455cfb70dd54a8c5f0",
+   "note": "Grounds: 'the incubation period […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young can fly within: 6 […]",
+   "key_sha256": "35f07e87d8cd4bc48ced662a5d7779eec2661f28693471a727ada2b31b3b2801",
+   "note": "Grounds: 'able to fly […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male picks the place and begins a nest; then he attracts a female. The nest is of sticks, with a lining of plant material, and can be as much as 3 feet across.",
+   "key_sha256": "97505f6f7274893ca752c8ebca2ba813b41e4eb14db32252375a54ffda4e361f",
+   "note": "Grounds: 'The male selects […]' and 'made of sticks […]'. 'As much as' keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are bluish green; an 1899 book calls them pale greenish-blue.",
+   "key_sha256": "9713257d728fea1cd21d1992afa8ef5839874982c891b8088a41a96632e71af1",
+   "note": "Grounds: 'bluish green eggs' (Wikipedia) and 'pale greenish-blue' (Saunders, 1899). Both are cited correctly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of a pair found breeding near Glogau, in Silesia, in 1863. Their nest was slightly built and placed in an old fir tree; on 28 June it held three newly hatched birds.",
+   "key_sha256": "0cfa087839643be7b8c90a57ad421d9df83d5fd2ebc0f771048a7ec6617cebf1",
+   "note": "Saunders, 1899: 'near Glogau, in Silesia, a pair was found breeding by A. von Homeyer in 1863' and 'The nest found by Homeyer was slightly built and placed in an old fir-tree, and three recently hatched birds were found in it on June 28th'. Calling it the pair's nest follows from these words.",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies slowly, with its neck drawn back, as herons and bitterns do. Cranes, storks, spoonbills and ibises fly with their necks stretched out.",
+   "key_sha256": "9bd7b83859b2198b4c9d8e2ca2dac2b73b8e5a4dcfd8876d4ab40dd066bc2132",
+   "note": "Matches 'flight is slow […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Normally this is not a noisy bird. Disturbed, it croaks, low and hoarse. In breeding colonies it often calls loudly: a croaking “cuk cuk cuk”, with squawks pitched higher.",
+   "key_sha256": "d6ed42de95faea8f110c3a7636ffeaa42c894997fec8f6b8a85aaf13d91fea29",
+   "note": "Matches 'not normally a […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is 2–3 years old when it first breeds, pairing with one mate each season. Nobody knows whether the two stay together for the season after.",
+   "key_sha256": "5ac636e5bcc1c73c64bb48f16e4f4c1f0307914e6d0f0377f2bca48019c2c6bb",
+   "note": "Matches 'begins to breed […]' and 'Whether the pairing […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book mostly names a part of it, such as the south of Russia. North Africa, Abyssinia, Burma and Ceylon are drawn as the map’s Northern Africa, Ethiopia, Myanmar and Sri Lanka. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "c6c1c000aada0ccc3b83db31b41ebf64694117edaa015d97eb992ffde6f716b1",
+   "note": "The book names parts of most of these lands: 'the south of Russia', 'marshy parts of Italy', 'the south ... of France', 'the east of Spain', 'Northern India'. The legend draws North Africa, Abyssinia, Burma and Ceylon as Northern Africa, Ethiopia, Myanmar and Sri Lanka, and the map text lists what is 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives over most of the world’s tropical regions and its warmer temperate ones: in the Americas, Africa, Asia and southern Europe.",
+   "key_sha256": "283c03372c18699f638b1958d365d9d9b159a9465f929c25f4ed1370176d152b",
+   "note": "Matches 'across most of […]' and 'occur in Asia […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lately it has been spreading into more northern parts of Europe. The Nordic countries knew it in the past as a rare visitor; then Sweden saw its first breeding in 2012, and Denmark in 2014.",
+   "key_sha256": "c86c45619668579036a1a0f24bcfc2d77612947d0aff44800dd5a21ce45c12ed",
+   "note": "Matches 'Recently ... spreading to more […]', 'historically a rare visitor' in the Nordic countries, and 'first breeding was […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Nordic_countries/p1/s1",
+    "wp:Nordic_countries/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it visiting the south of Sweden occasionally.",
+   "key_sha256": "ecd3fa34c3f7d10639357dc0d8c5b736b3c949f9537c7cd011daaf364d60580d",
+   "note": "The ground is Saunders's 1899 book: 'occasionally visits the south of Sweden'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the UK a pair was first seen nesting in May 2012, at a nature reserve in Somerset. In a report of 2025 the RSPB tells of 56 pairs nesting on five of its reserves.",
+   "key_sha256": "1a84d6c0f388b6cf8930a960157adeba3ebe7fcc9bdae12ba03903e22b69ac47",
+   "note": "Matches 'On 22 May 2012 ... observed nesting in […]', and the '2025 Wildlife on […]' giving '56 pairs nesting […]'.",
+   "rests_on": [
+    "wp:Presence_in_Great_Britain/p1/s1",
+    "wp:Presence_in_Great_Britain/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have gone down in some southern parts of the United States, because habitat was lost. Wetlands above all were spoiled: drained, grazed, cleared, burned, turned saltier or overrun by foreign plants.",
+   "key_sha256": "7972145b0092da70148b40be0b1f20f850d222596a9a2629257641e77be3abed",
+   "note": "Matches 'in some parts […]'. The causes listed come from the sentence; leaving out groundwater extraction is only an omission.",
+   "rests_on": [
+    "wp:Threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, it adapts well to places where people live. Near wetlands and other waters in towns and suburbs it is easy to see.",
+   "key_sha256": "003a2f84e1dd05dc5d91e6feaa38f32d5f072923ab1d7bf79f6c101b67c06afd",
+   "note": "Matches 'adapts well to […]'.",
+   "rests_on": [
+    "wp:Threats/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is on money: the back of a Brazilian 5-real banknote, New Zealand’s $2 coin and Hungary’s 5-forint coin all show a great egret.",
+   "key_sha256": "d641b621d4a110754f30f5d66cc346e308e9f62ab49d3310d0b3f38a47a21b8b",
+   "note": "The grounds say it is depicted on […] and features on the […].",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill changes colour. In the breeding season it may turn darker; an 1899 book has it black then and yellow afterwards.",
+   "key_sha256": "c21b73c52030fed10e4066323da39267bc0eaaf65a806d8b159d0a2a5a5fc10d",
+   "note": "Wikipedia says 'the bill may […] the line keeps the 'may'. The 1899 Saunders book says 'bill black during the breeding-season, but afterwards yellow'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The National Audubon Society’s symbol is a great egret.",
+   "key_sha256": "0cf2dccc29fe95311bdc34caabed27853413d4b4fcfee5f25a2c6577c68a7fb9",
+   "note": "The ground says 'The great egret […].'",
+   "rests_on": [
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Latin: “ardea” means heron and “alba” means white. Carl Linnaeus, a naturalist from Sweden, gave it that name in 1758.",
+   "key_sha256": "95cfde42a007b4532aba59e2cad3d00db83fdd8512155fe6ed8b6f08e406916a",
+   "note": "The grounds give 'Latin ardea, \"heron […]\"' and say it was described 'in 1758 […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are great white heron, great white egret, large egret and common egret. An 1899 book heads its account “The Great White Heron”.",
+   "key_sha256": "eae1c7eded016c5d6f5664c7304eada9b3942233be45f7d3bf4c7f86ea4675a5",
+   "note": "The article gives the names common egret, large […] and great white heron. The 1899 Saunders book heads its account 'THE GREAT WHITE HERON'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Caribbean lives another “great white heron”, sometimes confused with this bird: it is a white form of the great blue heron, a close relative.",
+   "key_sha256": "e081da2907cf78268ca313c624c0ef2e13c14890244151af3d15cafbcddf3f35",
+   "note": "The ground says 'sometimes confused with […]', and the line keeps the 'sometimes'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American Ornithological Society, as of 20 October 2026, counts the birds of the Old World and those of the New World as two species: the “great white egret” (Ardea alba) and the “American egret” (Ardea egretta). Other authorities have not yet taken up the split.",
+   "key_sha256": "3e362a81d9640ec5ec97bdfe5b034b95ff953e83cdf6a6f0ba0df33176682646",
+   "note": "The ground gives the date 'As of October […]' and the AOS treatment as separate species: Ardea alba 'great white egret' and Ardea egretta 'American egret'. It also says 'Other authorities have […].'",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3",
+    "wp:Taxonomy/p4/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s length is of a European bird, measured to the end of the tail.",
+   "key_sha256": "ed595538ab4c7d58a80fc1eddcd6e6910728a36be4898ef64c75affd81543a3d",
+   "note": "The book says 'Length of the European bird to end of tail about 35 in.' The note says only what the measurement is of, so it claims no figure and leaving out 'about' is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "length1",
+    "number2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occasionally visits the south of Sweden, and the north-east of Prussia, but is of very rare occurrence in Poland; although near Glogau, in Silesia, a pair was found breeding by A. von Homeyer in 1863”, and the map does not draw it: the book has the bird as an occasional visitor to the first two lands and as very rare in the third, and a straggler’s land is not filled; of Silesia it tells of one pair; and no area of the map’s set is named Prussia or Silesia.",
+   "key_sha256": "29df916571460692a7a6e42e53107745e0b79a593eda1adbcdbc743b6f38b4a9",
+   "note": "The book says the bird 'occasionally visits' south Sweden and north-east Prussia, is 'of very rare occurrence in Poland', and that 'a pair was found breeding' near Glogau in Silesia; the note reports this correctly. The map's set of names is not among the grounds, so the claim that it holds no Prussia or Silesia was not checked, though both are historical names.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the area drained by the Danube and its tributaries it was formerly plentiful in summer, but owing to persecution for the sake of its plumes, its numbers have been much reduced of late years; in the Black Sea district”, and the map does not draw it: a river’s basin and a district told by a sea: neither is a land that the map’s set names.",
+   "key_sha256": "15500f8f1784b5763de521f8f4e7a0289870a8ec9e3f611905f18708377d0d89",
+   "note": "The quoted words name 'the area drained by the Danube and its tributaries' (a river basin) and 'the Black Sea district' (a district named by a sea). Neither is a land, and the 'south of Russia' falls outside the quoted words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Throughout the basin of the Mediterranean”, and the map does not draw it: the lands round a sea; no area of the map’s set has that name.",
+   "key_sha256": "57f75b4a40140fbd8de48ac01bb9e42290b57b0d04a2a43d77b4d6cd6772f6af",
+   "note": "“Throughout the basin of the Mediterranean” names the lands round a sea, not a single area of the map's set, so leaving it undrawn is right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “sometimes wanders to the Azores”, and the map does not draw it: the book has it wandering there sometimes: a straggler’s land is not filled.",
+   "key_sha256": "1b51b202451223ddd519070e6ebe4e9f38e4f1d5ba322d0463db21fcf8a461ef",
+   "note": "The book says it “sometimes wanders to the Azores”, which describes a straggler, and the rule does not fill a straggler's land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the warmer portions of Asia as far as Burma”, and the map does not draw it: a part of a continent, told by its warmth and by a limit (“as far as”); no area of the map’s set has that name.",
+   "key_sha256": "3fb273761cc318612eb9ad629f7bcf038e23ed2c98aa50fc6f08fe3c3562e33e",
+   "note": "“the warmer portions of Asia as far as Burma” is a part of a continent marked by warmth and bounded by a limit (“as far as”). Even if Asia stands in the set, the book's words do not cover all of it.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far south as the Orange Free State”, and the map does not draw it: a limit (“as far south as”): the end of where the bird had been obtained, not a place of its own.",
+   "key_sha256": "0f6c9c25b595a001b4ef1f0f9520f40e2b8b52ca11ff6fedd01d2739d75571c2",
+   "note": "“it has been obtained as far south as the Orange Free State” gives a southern limit, which the rule does not fill.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except the Americas, the United Kingdom, Sweden and Denmark, which sentences of Wikipedia’s add. The first line below names Africa, Asia and southern Europe; of those the map draws only the lands that the book names.",
+   "key_sha256": "38ab0ed666c29001a1d805f60c2f89563b0448f0bd9ddb6f3b43ca2541dc050e",
+   "note": "The book's lands (Russia, Italy, France, Spain, Abyssinia, North Africa, Northern India, Burma, Ceylon) match the fills. Americas, UK, Sweden and Denmark come from the Wikipedia sentences, and the first line names “the Americas, Africa, Asia and southern Europe”.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "range4",
+    "range4",
+    "nest6",
+    "wp:lead/p1/s2",
+    "wp:Presence_in_Great_Britain/p1/s1",
+    "wp:Nordic_countries/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the south of Russia, it is still common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0740b2baa60123ec27aa5babecf9a38da4e1743cc50c46d8bad26a57d7fbc553",
+   "note": "“the south of Russia, it is still common” says the bird is found there, which carries Lives. The book means only the south, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "455bdf0e764a3f94cbda26c9c2d4fb5061abbd184adee526c9fa2caa5830673b",
+   "note": "“in the marshy parts of Italy it is not infrequent” says it is found there, which carries Lives. The book means only the marshy parts, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d39c4c3856b569d57a0c96a6a59b30e1e685484ca77b493a0c1fc1db257d9621",
+   "note": "“it visits the south (and exceptionally the north) of France” says it occurs there, which carries Lives. The book means mainly the south, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in the marshy parts of Italy it is not infrequent, especially in winter; it visits the south (and exceptionally the north) of France, and the east of Spain”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a3a1147a77dd3920d6a90ecdf8c76b110a1331ec0ebffbd5dd8eca5dc44a4f76",
+   "note": "“it visits … the east of Spain” says it occurs there, which carries Lives. The book means only the east, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Winters”, for these words of the book: “In North Africa it occurs principally in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "330db1c1493a893360650d457849e666fbf33ab2f45b4a32afb29e50a4bae014",
+   "note": "“In North Africa it occurs principally in winter” names the same land and carries Winters, given the hedge “principally”. The book does not say whether its North Africa includes Sudan.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ethiopia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “has been found, like the Purple Heron, on the high table-lands of Abyssinia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d5d9d70fb8b9c9091f934a1c4ef2ada8a2a8cb36917762911bf9786fa27864e",
+   "note": "\"has been found ... on the high table-lands of Abyssinia\": Abyssinia is an older name for Ethiopia, and \"found\" fits Lives. The book means only the highlands, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5901fb9b14bbaea4b39e41016c2f3509dfab9ab55c0728323947f65bf8170d79",
+   "note": "\"In Northern India ... the nests are built\" and \"in the Carnatic ... this and all Herons breed\" say the bird nests in India, which fits Breeds. The book means only parts of India, which the rule allows.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e03f33911e1f41e54ff92acf204392ab981a2be9e626eaf0ab34605e365829fd",
+   "note": "\"In Northern India and Burma the nests are built\": Burma is the older name for Myanmar, and nesting fits Breeds.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Northern India and Burma the nests are built from June to August in half-submerged groves, but in the Carnatic and Ceylon, this and all Herons breed from December to February”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "32afc919fbce8c966d19318ecdc42c96787f05af317920b6541d9eb90102993d",
+   "note": "\"in the Carnatic and Ceylon, this and all Herons breed\": Ceylon is the older name for Sri Lanka, and \"breed\" fits Breeds.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Americas” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Americas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "32291dcfc71e31d484770fd72cfb8b2b8054be435b6e26bfe63028954d155aa4",
+   "note": "\"The four subspecies […] ... the Americas\" names the Americas as a place where the bird occurs, with no hedge, which fits Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Breeds”, for these words of Wikipedia’s: “UK”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "77b9fd8fde326864a75d79c3626acca5645f0f95cd9355bcb677d121aa33a9a9",
+   "note": "\"a pair of […]\" says the bird nested there, which fits Breeds.",
+   "rests_on": [
+    "wp:Presence_in_Great_Britain/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Sweden” and “Denmark” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Sweden in 2012 and in Denmark”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "50524e202d0bed210e545ad692404df2608c6a32330cb22b69ae64a5a0a119bc",
+   "note": "\"The first breeding […]\" says the bird bred in both lands, which fits Breeds.",
+   "rests_on": [
+    "wp:Nordic_countries/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plumes",
+   "key_sha256": "adebb681f98041e56c080c6a6d790384047a155f2a76c549a6bfaf546c68ae65",
+   "note": "Every line under the title concerns the plumes: the ornamental back feathers, the dorsal train, and the killing and persecution for \"aigrettes\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "nest5",
+    "wp:Threats/p1/s1",
+    "range2",
+    "wp:Threats/p1/s2",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "fc676d6beb9f6bcd4b94345baea3b1141b0363d11d598f9e9476000f473986ba",
+   "note": "\"can measure 80 […] ... in length\": the row name \"Its length\" matches the figure, which is the length and not the wingspan or the height.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in an 1899 book",
+   "key_sha256": "68f4d999aa9f4a0473c451361f1d27deab815b209c4d1e06bcbe355d1ca1ade1",
+   "note": "\"Length of the European bird to end of tail about 35 in\" is from the 1899 book, and 35 in is 88.9 cm. The label leaves out \"European bird\", which is an omission and not a claim.",
+   "rests_on": [
+    "length1"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill, in an 1899 book",
+   "key_sha256": "7094c8e18c0e49a14c95d59eae09a7edc253d155bc2f8e9468369552582b14e0",
+   "note": "The 1899 Saunders manual gives \"bill 6 in.\", which is 15.2 cm. The year and kind of source match.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "0732b88074b0a56ce6f3ffcd39683c108515938b67d6122db248f2a7a151c70b",
+   "note": "The ground's \"with a wingspan […]\" is what the label names: the wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 1,000 g on average.",
+   "key_sha256": "861f62990a58d7048f9d4b4a0fbe9736f856800bbbe08e0d88dc3b09a44ac0dc",
+   "note": "\"with an average […]\" matches \"About 1,000 g on average.\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f3b34f00bda513d23d4778d33ee9c895bdf561f26cbf0621c51d559b170cbc05",
+   "note": "Everything under the title is size (height, length, wingspan, bill, mass) or look (\"all-white plumage\", yellow bill, black legs and feet). The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "length1",
+    "number2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "690b743dd25b2e61f6bcbb00d6be6698050934482465a2f7fc1de5252153f368",
+   "note": "The quotation is from Saunders, An Illustrated Manual of British Birds, 1899: \"The 3–4 eggs are pale greenish-blue\". That is a book of 1899.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on them.",
+   "key_sha256": "56224ff3bbefedf9c61fa5a65b536d0fe3eaeefb4222bb8f00318389a5ac9e42",
+   "note": "\"Both sexes incubate […]\" carries \"Both parents sit on them.\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the young.",
+   "key_sha256": "4487a67a98ab78bcb16c9eefe4197741438926e06b97eec4220764869acdaabe",
+   "note": "\"The young are […]\" carries \"Both parents feed the young.\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "\"The game card: nest: platform.\" matches the label and what stands under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ad63a8ab6af2a10698a07b4a908ba455fa4f491fb9b50c21159c7d904620a941",
+   "note": "Under the title stand flight (\"Its flight is […]\"), calls (\"low, hoarse croak\", \"cuk cuk cuk\") and pairing (\"monogamous pairs each season\"). All are behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is white all over. Its yellow bill and its black legs and feet tell it from other white egrets, as its size does. In the breeding season the lower legs may turn lighter and the bill darker: black, says an 1899 book, and yellow afterwards.",
+   "key_sha256": "e4581027b44dbf48070ff07ed8162c11392aa35e615898e734dd7d9ef3043771",
+   "note": "Wikipedia gives 'all-white plumage', 'Apart from size … yellow bill and […]', and 'the bill may […]'. Saunders 1899 gives 'bill black during the breeding-season, but afterwards yellow'. The line keeps the hedge 'may' and names the 1899 book correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Finland had its first nesting pair in 2018. The two raised four young in a colony of grey herons, at Porvoo.",
+   "key_sha256": "ea96b8d9bff4153c4a74fffd1ad4236e9a11c9eca7314f560ec51e6fcbc41517",
+   "note": "The ground says 'In 2018, a […]', which matches the line in full.",
+   "rests_on": [
+    "wp:Nordic_countries/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea alba",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "433456312108778aafdb443491acdd4b8d2d1194035c5d6f9374c94098d47e37",
+   "note": "The title 'Size and look' stands over height, length, wingspan, mass, the 1899 book's length and bill figures, and the plumage and colour description. All of these are size or appearance, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "length1",
+    "number2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "nest5"
+   ]
+  }
+ ]
+}

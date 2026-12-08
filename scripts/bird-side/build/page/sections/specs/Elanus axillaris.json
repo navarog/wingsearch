@@ -1,0 +1,889 @@
+{
+ "bird": "Elanus axillaris",
+ "slug": "black-shouldered-kite",
+ "name": "Black-Shouldered Kite",
+ "sources": {
+  "wikipedia": "Black-shouldered_kite",
+  "wikidata": "Q594328"
+ },
+ "why": [
+  "The article’s opening has this kite hunting over grassland by hovering, with mice as its main food, and its part on food gives numbers for both. So the lead is the hovering mouse-hunter, with the height of a hover and the share of attacks that succeed as figures. The page has no picture, because the packet names no figure of the book.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, a new nest against an old one, two long journeys. The 1865 book stands beside the article where its writer saw the bird himself or says otherwise (a summer visitor, living more on insects and reptiles; a nest he never found; his own name for the bird given up), and the map is the book’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hovering mouse-hunter",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small bird of prey hunts over open grassland: it hovers and searches the ground below in an orderly way.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s6"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Mostly it eats small rodents, especially the house mouse, an introduced animal.",
+      "on": [
+       "wp:lead/p2/s7"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it hovers",
+       "stat": {
+        "id": "hover",
+        "fig": "10–12",
+        "unit": "m",
+        "as": "Typically, a kite hovers 10 to 12 m",
+        "on": [
+         "wp:Food_and_hunting/p2/s8"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Attacks that succeed",
+       "stat": {
+        "id": "success",
+        "fig": "75",
+        "unit": "%",
+        "as": "about 75%",
+        "on": [
+         "wp:Food_and_hunting/p3/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hover2",
+      "say": "It stares down at one spot, sometimes for seconds only, often a minute or longer, then glides quickly to a new lookout and hovers again.",
+      "on": [
+       "wp:Food_and_hunting/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "drop",
+      "say": "It drops on its prey without a sound, feet first and wings high: sometimes in a single long drop, more often in two steps or more, hovering between.",
+      "on": [
+       "wp:Food_and_hunting/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "35",
+         "unit": "cm",
+         "as": "around 35 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "80–100",
+         "unit": "cm",
+         "as": "between 80 and 100 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A female, on average",
+       "stat": {
+        "id": "w-f",
+        "fig": "300",
+        "unit": "g",
+        "as": "around 300 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "w-f-wd",
+          "wd": "P2067:2"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "A male, on average",
+       "stat": {
+        "id": "w-m",
+        "fig": "260",
+        "unit": "g",
+        "as": "260 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "w-m-wd",
+          "wd": "P2067:1"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds are pale grey above, with a white head and underside. A black mark like a comma starts in front of the deep red eye and runs over and behind it.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "shoulder",
+      "say": "The front edge of each outer wing is black. On a perched bird that shows as bold black “shoulders”, which gave the bird its name.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "shoulder-b",
+      "say": "An 1865 book: a jet-black mark runs from the shoulders over most of the wing.",
+      "on": [
+       "look"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It may stay in one place or wander. Its usual home is open grassland, or a valley, dotted with clumps of trees.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "perch",
+      "say": "Its favourite perch to hunt from is a dead tree.",
+      "on": [
+       "wp:Food_and_hunting/p2/s9"
+      ]
+     },
+     "more": {
+      "id": "perch-b",
+      "say": "An 1865 book: it was seen perched on dead, leafless branches of eucalyptus trees, especially trees apart from the rest of the forest, where it could look all around.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s7",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_hunting/p1/s2",
+        "from": "reptiles"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents” and a snake for “reptiles”."
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Mice and mammals as small, in its diet",
+       "stat": {
+        "id": "diet",
+        "fig": "90",
+        "unit": "%",
+        "as": "over 90%",
+        "on": [
+         "wp:Food_and_hunting/p1/s2"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It has become a specialist at hunting house mice, and often follows mouse plagues in the countryside.",
+      "on": [
+       "wp:Food_and_hunting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "If it can, a grown bird catches two or three mice daily: around a thousand in a year.",
+      "on": [
+       "wp:Food_and_hunting/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also takes rats, grasshoppers, birds and small reptiles when it can get them, and very rarely even rabbits.",
+      "on": [
+       "wp:Food_and_hunting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1865 book, going by its feeble bill and legs, had it living more on insects and reptiles than on birds or four-footed animals.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "Three or four eggs",
+        "on": [
+         "wp:lead/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30",
+        "unit": "days",
+        "as": "30 days",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A new nest, across",
+        "stat": {
+         "id": "nest-new",
+         "fig": "28–38",
+         "unit": "cm",
+         "as": "around 28 to 38 cm",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A much-used nest, across",
+        "other": true,
+        "stat": {
+         "id": "nest-old",
+         "fig": "78",
+         "unit": "cm",
+         "as": "around 78 cm",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow cup of sticks, large and untidy, usually among the leaves near a treetop. Both birds gather material; only the female builds.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of an 1865 book could never learn anything about its nest and eggs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dull white with red-brown blotches, often heavier round the larger end. They are laid two to five days apart.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "court",
+      "say": "In courtship the male dives at the female and feeds her in mid-air: she flips upside down and grabs the food from his talons with hers.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "court-b",
+      "say": "The two may tumble down with talons locked, and let go just before landing.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "group",
+      "say": "It usually hunts alone or in a pair. At one mouse plague as many as 70 were reported feeding together.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalisations/p1/s2",
+      "from": "a clear whistled",
+      "to": "when perched"
+     },
+     "lead_in": "Its main calls, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "the southern portions of the Australian continent",
+       "to": "the southern portions of the Australian continent"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "at Swan River on the west coast",
+       "to": "at Moreton Bay on the east"
+      },
+      "why": "a river and a bay; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "g_two",
+       "from": "do not proceed so far south as Tasmania",
+       "to": "do not proceed so far south as Tasmania"
+      },
+      "why": "the book says the bird does not go there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Australia’s mainland is filled whole, though the book speaks of its southern portions. Not drawn: Tasmania, where the book says the bird does not go, and a river and a bay it names.",
+    "on": [
+     "habitat1",
+     "g_two"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865. A line below tells of occasional visits to northern Tasmania, which is not filled.",
+    "of": [
+     "map1",
+     "nd2",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is reported all across Australia, but is commonest in the fairly fertile corners of the mainland, south-west and south-east, and in Queensland’s south-east.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1865 book knew it as a summer visitor to the south of Australia, spread very widely but thinly.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is rare in deep desert and other dry country, and an occasional visitor to northern Tasmania and to the islands of Torres Strait.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Farthest recovery of a banded bird",
+        "stat": {
+         "id": "band",
+         "fig": "1,073",
+         "unit": "km",
+         "as": "1,073 km",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "From its nest a young bird may settle as far as",
+        "other": true,
+        "stat": {
+         "id": "disperse",
+         "fig": "1,000",
+         "unit": "km",
+         "as": "1,000 km",
+         "on": [
+          "wp:Breeding/p4/s1"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "On the whole, this bird has gained from Europeans coming to Australia: cleared land, irrigation, grain harvests and the way grain is stored suit far greater numbers of mice.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its range is large and its numbers are rising.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male was once watched bringing at least 14 mice inside an hour to the well-grown young in a nest.",
+      "on": [
+       "wp:Food_and_hunting/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A rabbit three-quarters grown is a heavy load for so small a bird, yet one female was seen struggling to her nest with one.",
+      "on": [
+       "wp:Food_and_hunting/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "At first the mother feeds mice to her chicks in tiny pieces. After a week or two they can swallow a mouse whole.",
+      "on": [
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An English ornithologist, John Latham, described it first, in 1801. He called it Falco axillaris: axilla is Latin for “armpit”, for the dark patches beneath its wings.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Latham worked from one of four paintings that Thomas Watling made in the 1790s of a Sydney-district bird. Watling had also recorded Geo-ga-rack, a Dharug term.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "John Gould named the same bird Elanus notatus in 1838, seemingly unaware of what Latham had written. His book of 1865 gives notatus up as a synonym.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "name"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s8",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern) and no year; the line on its range and its numbers rests on the first half of the sentence"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young bird is rusty brown on neck and breast, streaked darker, and its eyes are dark brown; an 1865 book has the feathers of its upper side tipped with buffy brown.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "young"
+   ],
+   "why": "Size and look has its four tiles; left out for length"
+  },
+  {
+   "say": "While it hovers its body hangs nearly upright, head to the wind.",
+   "on": [
+    "wp:Food_and_hunting/p2/s5"
+   ],
+   "why": "the lead has its four tiles and ran long"
+  },
+  {
+   "say": "The grass or ground cover where it lives stands between 30 cm and 1.5 m high and can be reached from the air.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "left out for length; the line on its home keeps the grassland and the clumps of trees"
+  },
+  {
+   "say": "It hunts over pasture, vineyards and fields of grain or vegetables, often on ground just harvested or ploughed.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "cut for length; Conservation says what farming did for the bird"
+  },
+  {
+   "say": "Near towns it is met on wasteland, sports fields, golf courses and grassy roadsides; forest, bare ground and rocky ground it avoids.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The young stay in the nest for about 36 days; the opening has them fully fledged inside five weeks.",
+   "on": [
+    "wp:Breeding/p3/s8",
+    "wp:lead/p2/s4"
+   ],
+   "why": "two figures of the article that do not quite agree (see the doubts); Nesting has its four tiles"
+  },
+  {
+   "say": "A week after leaving the nest, a young bird can catch mice for itself.",
+   "on": [
+    "wp:Breeding/p3/s11"
+   ],
+   "why": "a fourth fun fact, and fun facts hold three"
+  },
+  {
+   "say": "For about their first two weeks the mother covers the chicks day and night, and the father generally brings food when she calls.",
+   "on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "cut for length; the third fun fact tells how the chicks are fed"
+  },
+  {
+   "say": "It roosts in company, and holds a territory when food is short; flicking the tail up on landing, over and over, is thought to be possibly a territorial display.",
+   "on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "cut for length; Behaviour keeps the courtship, the mouse plague and the calls"
+  },
+  {
+   "say": "Outside the breeding season it is mostly silent; in it, its calls are weak but can go on and on.",
+   "on": [
+    "wp:Vocalisations/p1/s1"
+   ],
+   "why": "Behaviour shows the calls themselves, as a block of the article’s own words"
+  },
+  {
+   "say": "Where sheep and rabbits are many its numbers may fall, since those animals pack the soil and leave mice less room.",
+   "on": [
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "cut for length: with it the face stood at 1,032 words"
+  },
+  {
+   "say": "A researcher, Stephen Debus, holds that DDT did not thin this bird’s eggshells, and believes poisons used against mice or locusts could reach it at second hand.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "one man’s belief, and hard to say plainly for a child of ten"
+  },
+  {
+   "say": "In the wheatbelt of the south-west it is now among the raptors recorded most often.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "On an upright branch it holds on with one foot above the other, both turned inwards, which keeps it steady even on quite thin branches.",
+   "on": [
+    "wp:Food_and_hunting/p2/s10"
+   ],
+   "why": "weighed as a fun fact; hard to picture without a drawing"
+  },
+  {
+   "say": "Pairs are monogamous and usually breed between August and January; in a good season some breed twice.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "Its nest sits 5 to 20 m up or more, generally in a tree that stands alone or exposed; old nests of magpies, crows or ravens are known to be used too.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "A much-used nest is 58 cm deep.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the sentence’s “around” stands before the other figure; the ruler keeps to the two widths, which can be compared"
+  },
+  {
+   "say": "The eggs measure 42 mm by 31 mm and are a tapered oval.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "cut for length; the line on the eggs keeps their colour"
+  },
+  {
+   "say": "It also goes by a longer name, with “Australian” set before it: that tells it from two kites of Eurasia and America that once went by the same name.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "cut for length; Its names keeps Latham, Watling and Gould"
+  },
+  {
+   "say": "The letter-winged kite of Australia looks much like it, but has striking black marks under its wings.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "a second bird to explain; cut for length"
+  },
+  {
+   "say": "An 1865 book calls the two Australian kites of this genus truly beautiful from beneath, silvery white against jet-black marks, and has them hawk for insects in the air.",
+   "on": [
+    "g_two"
+   ],
+   "why": "said of two species together, not of this one alone"
+  },
+  {
+   "say": "An 1865 book calls it much less courageous than the other Australian birds of its family.",
+   "on": [
+    "food1"
+   ],
+   "why": "an old writer’s judgement of character, not a fact a child can check"
+  },
+  {
+   "say": "The writer of an 1865 book shot a young bird not long out of the nest under the Liverpool range, and thought it probable that it had been bred in New South Wales.",
+   "on": [
+    "nest1"
+   ],
+   "why": "one bird and a guess; the small line under the nest says only that he never learned of nest or eggs"
+  },
+  {
+   "say": "In 1916 Gregory Mathews pressed for the name E. notatus, which was then used for many years; in 1980 Schodde and Mason brought E. axillaris back.",
+   "on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Taxonomy/p2/s6",
+    "wp:Taxonomy/p2/s7"
+   ],
+   "why": "a quarrel over names, not for a child of ten"
+  },
+  {
+   "say": "The banded bird’s journey ended at Lithgow, in New South Wales, three years and a half after it began around Red Banks in South Australia.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "stood as a note under the ruler of journeys; cut for length, the distance stays on the ruler"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it"
+  },
+  {
+   "say": "“Grasshoppers” as a third food picture, under the cricket.",
+   "on": [
+    "wp:Food_and_hunting/p1/s2"
+   ],
+   "why": "a pair of picture and word that no reader has held yet; grasshoppers are named in a line of Food instead"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The lead: the bird’s English name comes from its black wing patches, but what the article’s opening and its longest part tell of is the hovering hunt for mice; that is the lead, and the shoulders stand under Size and look.",
+  "What it eats: the 1865 book has it living more on insects and reptiles than on birds or four-footed animals, and gives its feeble bill and legs as the sign; the article has mice and mammals of that size at over 90% of the diet. The article’s stands on the face, the book’s in a small line under it, told as the book’s.",
+  "Whether it travels: the 1865 book calls it a summer visitant to the south of the continent; the article says it may stay put or wander, and has it reported all over Australia. Both are shown, the book’s as the book’s.",
+  "The map is the book’s alone (Gould, 1865). “The southern portions of the Australian continent” fills the mainland whole: the area “Australia (main part)” and not the country, because the book’s account of the genus says the two Australian kites do not go so far south as Tasmania. Swan River and Moreton Bay, where the book has the bird found, are a river and a bay and are not drawn; both lie inside the fill.",
+  "The map, the passage on the young bird (nest1): it names the Liverpool range and the colony of New South Wales, the first a range of mountains, the second only as where the bird had probably been bred. Neither is listed with the places not drawn: the passage speaks of one bird shot, both lie inside the filled mainland, and the page uses the passage under Nesting only. A reader may want them listed.",
+  "The map, Wikipedia: no place rests on a sentence. The opening’s words for the whole country would paint over the book’s one fill, which the generator refuses; Queensland, the Northern Territory and South Australia lie inside the fill; Tasmania is named only for occasional visitors to its north (a hedge), with King Island and the islands of Torres Strait, which are no areas of the map’s set. Tasmania stays plain, as the book has it, and the line under the map says so.",
+  "The second line of Range leaves out three names of its sentence (western Cape York, the Northern Territory, King Island) for length.",
+  "The weights: the article gives averages, around 300 g for a female and 260 g for a male; Wikidata has 293 g and 249 g for an adult female and male, from a paper on body sizes. The article’s stand on the face, Wikidata’s behind the “i” of each as another source’s figure.",
+  "The wingspan: the article’s 80 to 100 cm stands; the game card prints 87 cm; Wikidata’s 88 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown.",
+  "The length: the article says around 35 cm twice (the opening and the description); the book’s passages as held give no measure.",
+  "The clutch: the article’s opening has three or four eggs, its part on breeding three to four; the opening’s words are the figure. Wikidata’s 3.5 has a fraction and is not shown.",
+  "Days on the eggs: the article has 30 days in its part on breeding and “around thirty” in its opening; the first is the figure, since the generator reads no number word above twelve. Wikidata’s 31 days cites the Handbook of the Birds of the World and is not shown.",
+  "Leaving the nest: the article has the nestling time at around 36 days, and elsewhere the chicks fully fledged, and flying, at five weeks. The two do not quite agree; neither is shown.",
+  "The two journeys on one ruler: the article gives 1,073 km as the most distant recovery of a banded bird, and says a young bird’s new territory can be as much as 1,000 km from its nest. The second row’s name carries that “can”; the article does not say whether the banded bird was a young one.",
+  "The nest: the game card says “platform”, the article a shallow cup of sticks. The card’s word is shown as the card’s.",
+  "The crown: one sentence of the description has crown, neck and upperparts pale grey and the head white; another, setting it against the letter-winged kite, gives this bird a white crown, not a grey one. The page says pale grey above with a white head, and names no crown.",
+  "The scientific name: the article reads axillaris as “of the armpit”, for dark patches beneath the wings; it also tells that Mathews took Latham’s black axillaries for a mark of the letter-winged kite. The page gives the article’s reading of the word and leaves the quarrel among the candidates.",
+  "Gould’s name: the article has Gould describe the bird in 1838, under the name Elanus notatus, and later concede Latham’s name; the 1865 book is Gould’s own and says the same in the first person (he and Vigors had not studied Latham’s birds enough; melanopterus and notatus become synonyms). The line names the book as his by its year; that the book of 1865 is Gould’s stands in the passage’s citation.",
+  "“Introduced”: the article calls the house mouse introduced; the page says “an introduced animal” and does not say by whom or when.",
+  "One sentence of the part on hunting names “the black-winged kite” where it compares hovering with the nankeen kestrel’s: by its place it means this bird, by its words another. It is not used.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. Two sentences of the article state the same status and name no year; both are in status_read. The line on the large range and the rising numbers rests on the second of them and states no status.",
+  "Not used from Wikidata: “endemic to Australia” (no source) and the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: “rodents” under the rat and “reptiles” under the snake are both stand-ins a reader has held before; no new pair is asked for. Reptiles are a small part of the diet by the article (taken when available); the picture is there because both the article and the 1865 book name them.",
+  "The second row of the ruler of journeys: a first name for it (“How far … a young bird can settle”) was doubted by a second reader, since the sentence gives the 1,000 km as an upper end; the row is now named “… may settle as far as”, and was read true.",
+  "Length: 55 statements and 1,009 words on the face (the first build had 59 statements and 1,334 words). Twenty-seven further facts were weighed and stand under candidates; the cuts for length are marked there."
+ ]
+}

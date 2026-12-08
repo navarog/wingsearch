@@ -1,0 +1,26 @@
+{
+ "bird": "Falco subbuteo",
+ "files": {
+  "sections/wikipedia/Eurasian_hobby.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_hobby",
+   "fetched": "2026-12-06T17:03:13Z",
+   "bytes": 223717,
+   "sha256": "f20bc70f4aabd2397b51d5b38c31a056e6ed80b173cba5aa7de663934bdc2b5e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25876.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25876.json",
+   "fetched": "2026-12-05T02:52:08Z",
+   "bytes": 212777,
+   "sha256": "d8d4e6e81a43516c37ece4187a710977f02b5cb665f3f601544ac276d86ea431",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25876.html": {
+   "url": "https://www.wikidata.org/wiki/Q25876",
+   "fetched": "2026-12-06T17:03:29Z",
+   "bytes": 757095,
+   "sha256": "819e95f61d3e2f69882e35dc0d6c966594ca9abc30c029c29a44f74a14b0e5d7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

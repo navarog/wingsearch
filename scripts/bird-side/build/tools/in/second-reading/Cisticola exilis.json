@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: 'Sp. 209.' then 'CISTICOLA EXILIS.' in capitals; the English name stands on the next line in small capitals with large E, G and W ('EXILE GRASS-WARBLER.'), taken as type style. A small speck stands after the last full stop.",
+   "words": "Sp. 209. CISTICOLA EXILIS. Exile Grass-Warbler."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The title is in curly double quotation marks in the print, set off by spaces inside the marks (space width not counted). 'Cisticola' is in italics.",
+   "words": "This species appears to have been first noticed by Latham in the seventh volume of his “General History of Birds” under the title of Exile Warbler, and to have been subsequently placed in the genus Cisticola by Vigors and Horsfield while engaged in naming the collection of Australian birds in the possession of the Linnean Society."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Its natural habitat is New South Wales and South Australia, in both of which colonies I observed it to be abundantly dispersed among the thick beds of grasses which clothe the valleys and open plains."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'It is' stands at the end of the line shown.",
+   "words": "It is"
+  },
+  "voice2-2": {
+   "same": true,
+   "note": "A small raised speck stands between 'male' and 'becomes' and another low speck after 'resembling'; both look like dirt on the page, not printed marks. 'Maluri' is in italics.",
+   "words": "very retiring in its habits, generally creeping about among the grasses, and will almost admit of being trodden upon before it will rise and take wing; during the months of spring the male becomes somewhat bolder, and early in the morning will frequently perch on the highest of the grasses and pour forth a pretty but feeble song, resembling that of the Maluri."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The 'i' of 'in' before 'dissecting' is a little damaged at the foot (looks slightly like 'j') but reads 'in'. 'cer-tainty' and 'per-fectly' are divided at line ends.",
+   "words": "As some confusion existed respecting the sexes of the various species of this genus, I was particular in dissecting all the individuals I shot, and I can therefore state with certainty that the plumage of both sexes of this species is perfectly similar, and that the only outward difference between them consists in the female being somewhat smaller than her mate."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Crown of the head, back, wing-coverts, scapularies, and tail-feathers brownish black, each feather narrowly margined with buff; sides and back of the neck and all the under surface sandy buff, fading into white on the throat and centre of the abdomen; bill and feet flesh-brown."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A thin slanting scratch or pen stroke runs through the 'i' of 'colonies', making it look a little like 'colonjes'; the letter reads as 'i'.",
+   "words": "I have never received it from either of the other colonies, all of which, however, are inhabited by nearly allied species."
+  }
+ }
+}

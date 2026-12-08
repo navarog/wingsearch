@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "nut'talli",
+     "picture_has": "nut′talli",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is there in both and in the same place, after 'nut'. Only its form differs: the print has a slanting wedge-shaped stroke (a prime-like stress mark), the words have the straight upright apostrophe. All letters, points and brackets agree. The English name is in small capitals with large Y and M ('YELLOW-BILLED MAGPIE.'), taken as type style.",
+   "words": "P. nut'talli. (To Thos. Nuttall.) Yellow-billed Magpie.",
+   "then": "NOT YET LOOKED AT; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads: P. nut'talli. (To Thos. Nuttall.) YELLOW-BILLED MAGPIE. with a stress mark after 'nut', one i at the end of 'nuttalli', and the English name in small capitals with large Y and M (type style). The line goes on with 'Bill and bare space about', which is after the last word given and was not compared. All letters and marks clearly legible.",
+    "words": "P. nut′talli. (To Thos. Nuttall.) Yellow-billed Magpie."
+   }
+  },
+  "g-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "PI'CA",
+     "picture_has": "PI′CA",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is there in both and in the same place, after 'PI'. Only its form differs: the print has a slanting wedge-shaped stroke (a prime-like stress mark), the words have the straight upright apostrophe. All letters, points and brackets agree. 'MAGPIES.' is in small capitals with a large M, taken as type style; 'pica' is in italics.",
+   "words": "PI'CA. (Lat. pica, a pie.) Magpies.",
+   "then": "NOT YET LOOKED AT; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Print reads: PI'CA. (Lat. pica, a pie.) MAGPIES. with the heading in bold capitals, a stress mark after 'PI', and 'Magpies' in small capitals with large M (type style). The line goes on with 'Tail extremely long, ...', not compared. All letters and marks clearly legible.",
+    "words": "PI′CA. (Lat. pica, a pie.) Magpies."
+   }
+  },
+  "bill-1": {
+   "same": true,
+   "words": "Bill and bare space about eye yellow. Smaller. Otherwise like the last, of which it is a perpetuated accident!"
+  },
+  "european-1": {
+   "same": true,
+   "note": "'Psilorhinus morio' is in italics and runs over a line end without division.",
+   "words": "The European Magpie sometimes shows the same thing, and in some other species, like Psilorhinus morio, the bill is indifferently black or yellow."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "California, common W. of the Sierras Nevadas."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "General habits, nest, and eggs the same as those of the other species."
+  },
+  "g_tail-1": {
+   "same": true,
+   "note": "The fraction is printed as a small one over two with a level bar, the same as the one-half sign given. The print goes on after 'length' with a comma.",
+   "words": "Tail extremely long, when fully developed forming more than ½ the total length"
+  },
+  "g_look-1": {
+   "same": true,
+   "words": "Plumage black, iridescent, with masses of white; bill black or yellow. Sexes alike."
+  },
+  "g_habits-1": {
+   "same": true,
+   "note": "The dash after 'terrestrial,' is a long dash with a space on each side. The apostrophe in 'Magpie’s' is curly in the print, as in the words. 'irregu-lar' and 'char-acter' are divided at line ends. 'arboreal and somewhat' is lightly printed but reads clearly.",
+   "words": "Habits arboreal and somewhat terrestrial, — very irregular, in fact, a Magpie’s general character being none of the best, though the generic characters are excellent."
+  }
+ }
+}

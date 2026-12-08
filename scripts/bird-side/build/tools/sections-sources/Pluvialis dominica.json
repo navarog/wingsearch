@@ -1,0 +1,26 @@
+{
+ "bird": "Pluvialis dominica",
+ "files": {
+  "sections/wikipedia/American_golden_plover.html": {
+   "url": "https://en.wikipedia.org/wiki/American_golden_plover",
+   "fetched": "2026-12-06T17:07:28Z",
+   "bytes": 189118,
+   "sha256": "9e2b1a4018574f021ac07f9efca42079d5c67d3594fc3a8e4eaea0ec656df700",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q216836.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q216836.json",
+   "fetched": "2026-12-05T00:45:55Z",
+   "bytes": 189502,
+   "sha256": "129992cc1ed82db331dfed6c818ca9b57cdcbd859bd74246e50f881be1e3ef76",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q216836.html": {
+   "url": "https://www.wikidata.org/wiki/Q216836",
+   "fetched": "2026-12-06T17:07:49Z",
+   "bytes": 679605,
+   "sha256": "6574a6b1cee16f7822f790cfb7ce1169734d998b1442911269df75a21ebfb475",
+   "licence": "CC0 1.0"
+  }
+ }
+}

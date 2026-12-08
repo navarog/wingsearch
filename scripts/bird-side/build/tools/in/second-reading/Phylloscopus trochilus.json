@@ -1,0 +1,83 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals 'THE WILLOW-WREN.'; second line has the Latin name in a capital and small capitals (PHYLLOSCOPUS TRÓCHILUS) with one acute accent, on the O of tróchilus; no accent seen on PHYLLOSCOPUS. Then '(Linnæus).' with the æ ligature. Small capitals taken as type style.",
+   "words": "THE WILLOW-WREN. Phylloscopus tróchilus (Linnæus)."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The Willow-Wren makes its appearance in the southern portions of this country about the first week in April, and from that time until the middle of September it is by far the most abundant of the three species of small greenish-yellow Warblers which annually visit us."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In England it is generally distributed, although somewhat local in Cornwall; and it is common in suitable parts of Wales."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "'summer-/visitor' is divided at the line end at its hyphen, so this cut-out cannot show whether the compound carries a hyphen mid-line. 'Færoes' has the æ ligature.",
+   "words": "To the mainland of Scotland it is a regular and abundant summer-visitor, and in the northern districts its numbers have considerably increased of late years; but to the Outer Hebrides, Orkneys and Shetlands (as well as the Færoes) it appears to be only a wanderer, chiefly in autumn."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "The Willow-Wren ranges nearly as far as the northern extremity of the Continent in summer, while southward it breeds throughout the greater part of Europe down to the Straits of Gibraltar, and eastward to the Caucasus; in Siberia to as far as the valley of the Yenesei."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Its winter-quarters may be said to begin in the south of France, and extend throughout the basin of the Mediterranean; but the majority"
+  },
+  "range5-2": {
+   "same": true,
+   "words": "of birds pass on to the oases of Africa, and some even to Cape Colony."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The second l of 'wall' is a broken sort: a short upper stroke with a dot below it, looking like '!' or ':' before the full stop (wal!.). Not read for certain as l from the shape alone. 'on' is in italics.",
+   "words": "The domed nest, loosely constructed of dry grass, and always lined with feathers, is generally placed among long herbage on the ground, but sometimes at the foot of a bush; exceptionally up to four feet from the ground, or even in a hole in a wall."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Double quotation marks are curly in the print, as in the words; the comma stands inside the closing mark after 'Hay-bird' and the semicolon outside after 'Oven-birds'. A space follows the opening mark before 'Hay-bird' (spacing only).",
+   "words": "The shape of the nest has procured for this species and its congeners the name of “Oven-birds”; while in many places the Willow-Wren is also known as the “Hay-bird,” from the dry materials employed, or perhaps from the fact that the nest is often found in the corner of a hay-field."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The type is displaced in the second measurement: the print reads '·62 by· 46in.', that is, the raised point stands close against 'by', then a gap, then '46in.' with no space before 'in.'. The same characters in the same order as the words, differing only in spacing, so not counted. Both points are raised. The dash in '6–8' reads as an en dash.",
+   "words": "The 6–8 eggs are white, blotched and speckled with much lighter red than is the case with the eggs of the Chiffchaff, but exceptionally they are pure white: average measurements ·62 by ·46 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "In England the first brood is hatched about the middle of May, a second being often produced in June."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'Willow-/Wren' is divided at the line end at its hyphen (the name stands mid-line with a hyphen in other cut-outs). 'unrecognizable' is printed with z.",
+   "words": "The merry song of the Willow-Wren, consisting of a few often-repeated notes, may be heard during the season in nearly every coppice; and sometimes calls attention in our London parks to a begrimed songster which would otherwise be almost unrecognizable."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'aphides' is in italics.",
+   "words": "Inasmuch as its food consists chiefly of flies, aphides, and other insects, this species is useful to the gardener, although it pecks and damages currants and other fruit to an unimportant extent."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The adult male in spring has the upper parts olive-green, yellower on the rump; a yellowish streak over the eye and ear-coverts; wings and tail olive-brown, margined with greenish-yellow; under parts yellowish-white, more sulphur-coloured on the flanks; under wing-coverts brimstone-yellow; bill, legs and feet brown."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in 4·9, 2·7 and ·7 are clear; 'Length' ends one line and '4·9 in.' begins the next.",
+   "words": "Length 4·9 in.; wing 2·7 in.; tarsus ·7 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "'Length' ends one line and '4·9 in.' begins the next.",
+   "words": "Length 4·9 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·7 is clear.",
+   "words": "wing 2·7 in."
+  }
+ }
+}

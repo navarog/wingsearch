@@ -1,0 +1,26 @@
+{
+ "bird": "Athene noctua",
+ "files": {
+  "sections/wikipedia/Little_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_owl",
+   "fetched": "2026-12-06T15:17:39Z",
+   "bytes": 277218,
+   "sha256": "08e68302351fecf299f2c08de2ab1e491d03f7c4c700351a9d62fdb6f3e0b3a5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q129958.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q129958.json",
+   "fetched": "2026-12-05T02:54:44Z",
+   "bytes": 252135,
+   "sha256": "ff852035c612b10f84b98d6bd02569d8728eee346c4d5fd15821eaa1725f2a14",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q129958.html": {
+   "url": "https://www.wikidata.org/wiki/Q129958",
+   "fetched": "2026-12-06T15:17:50Z",
+   "bytes": 896476,
+   "sha256": "325f51d2ee8bad5fef226ee3661b980dd6b9702b99485ad368880798e2d1e4e3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

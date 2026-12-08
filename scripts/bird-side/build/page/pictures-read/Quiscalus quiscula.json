@@ -1,0 +1,25 @@
+{
+ "bird": "Quiscalus quiscula",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf539",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a dark bird perched on a branch, its head to the left and its long tail to the right. It has a pointed bill and a pale eye.",
+   "agrees": true,
+   "remark": "The cut is a black-ink engraving on cream paper of a dark bird on a branch, its head and straight pointed bill at the left, its long tail held out to the right, and its eye a pale ring around a dark pupil; every statement in the line can be seen and nothing is added. It leaves out that the bird crouches forward with its body nearly level, that both feet with hooked claws grip a gnarled, broken-ended branch, and that the wing feathers are drawn with a scaled pattern, the wingtips standing above the base of the tail. It also leaves out the soft hatched oval tint behind the bird, and that the cut stops just below the feet, while on the book page the branch runs on down to the caption.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "coues1903-1-leaf539",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 483, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 483, and the figure stands in the upper half of the page, at the right, beside about the ninth to twenty-first of some forty-nine lines of text, so 'upper part' is right. The printed caption under it on the page reads 'Fig. 323. - Purple Grackle, reduced. (Sheppard del. Nichols sc.)', with both names spelled as the credit gives them; on the engraving itself I found no name, initials or monogram in any of the four quarters, only stray hatching strokes under the left end of the branch and faint show-through from the back of the leaf at lower right. The author Coues, the year 1903 and 'vol. 1' cannot be seen on these pictures (the running head says only 'ICTERIDAE - QUISCALINAE: AMERICAN GRACKLES.'), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

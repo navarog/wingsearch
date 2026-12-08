@@ -1,0 +1,684 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tetrao urogallus",
+ "common": "Western Capercaillie",
+ "card": {
+  "id": 568,
+  "common": "Western Capercaillie",
+  "set": "promoUK",
+  "points": 7.0,
+  "wingspan_cm": 110,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The name “capercaillie” comes from the Scottish Gaelic word meaning “horse of the woods.”",
+  "power": "Draw 2 new bonus cards. Keep 1 and give 1 to another player.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 769,
+   "page": "491",
+   "lines": [
+    [
+     769,
+     2
+    ],
+    [
+     769,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 769,
+     "page": "491",
+     "text_layer": "THE CAPERCAILLIE. Tetrao urogallus, Linnreus.",
+     "text": "THE CAPERCAILLIE. Tetráo urogállus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Tetrao urogallus, Linnreus",
+       "scan": "Tetráo urogállus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Capercaillie”, Tetrao urogallus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n768/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 769,
+   "page": "491",
+   "lines": [
+    [
+     769,
+     4
+    ],
+    [
+     769,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 769,
+     "page": "491",
+     "text_layer": "The Capercaillie — also known as the Wood-Grouse, and the male as the Cock-of-the-wood — was formerly an inhabitant of the pineforests of the British Islands; but at some remote period it became extinct in England and Wales, while in Scotland and Ireland the same fate appears to have overtaken it in the second half of the last century.",
+     "text": "The Capercaillie—also known as the Wood-Grouse, and the male as the Cock-of-the-wood—was formerly an inhabitant of the pine-forests of the British Islands; but at some remote period it became extinct in England and Wales, while in Scotland and Ireland the same fate appears to have overtaken it in the second half of the last century.",
+     "differences": [
+      {
+       "text_layer": "Capercaillie — also",
+       "scan": "Capercaillie—also"
+      },
+      {
+       "text_layer": "Cock-of-the-wood — was",
+       "scan": "Cock-of-the-wood—was"
+      },
+      {
+       "text_layer": "pineforests",
+       "scan": "pine-forests"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n768/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n768/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 769,
+   "page": "491",
+   "lines": [
+    [
+     769,
+     9
+    ],
+    [
+     769,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 769,
+     "page": "491",
+     "text_layer": "In 1837 its re-introduction from Sweden was successfully accomplished in Perthshire, and from that county, Forfarshire, and some other centres of distribution, it has now spread over the central districts as far as Loch Lomond, East Stirlingshire and Fife, while its further extension seems chiefly a question of time.",
+     "text": "In 1837 its re-introduction from Sweden was successfully accomplished in Perthshire, and from that county, Forfarshire, and some other centres of distribution, it has now spread over the central districts as far as Loch Lomond, East Stirlingshire and Fife, while its further extension seems chiefly a question of time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n768/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n768/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     7
+    ],
+    [
+     770,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "The Capercaillie inhabits the pine-forests of Scandinavia up to lat. 70°, and in Denmark its remains are found in the kitchenmiddens of the prehistoric races who lived before the fir-woods had given way to the oak and the birch.",
+     "text": "The Capercaillie inhabits the pine-forests of Scandinavia up to lat. 70°, and in Denmark its remains are found in the kitchen-middens of the prehistoric races who lived before the fir-woods had given way to the oak and the birch.",
+     "differences": [
+      {
+       "text_layer": "kitchenmiddens",
+       "scan": "kitchen-middens"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     10
+    ],
+    [
+     770,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "It is still abundant among the conifers of Russia, but is decreasing in those of Poland, Northern and Central Germany, the various branches of the Alps and Carpathians, the Balkans, the Pyrenees, and the Cantabrian range.",
+     "text": "It is still abundant among the conifers of Russia, but is decreasing in those of Poland, Northern and Central Germany, the various branches of the Alps and Carpathians, the Balkans, the Pyrenees, and the Cantabrian range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     19
+    ],
+    [
+     770,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "Early in spring the male Capercaillie begins his love-song of peller, peller, peller, to attract the hens, at the same time erecting his tail and drooping his wings in a sort of ecstasy: a proceeding known as his \" play \" or \" spel,\" and which is repeated for a short time about Michaelmas.",
+     "text": "Early in spring the male Capercaillie begins his love-song of peller, peller, peller, to attract the hens, at the same time erecting his tail and drooping his wings in a sort of ecstasy: a proceeding known as his “play” or “spel,” and which is repeated for a short time about Michaelmas.",
+     "differences": [
+      {
+       "text_layer": "\" play \" or \" spel,\"",
+       "scan": "“play” or “spel,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     23
+    ],
+    [
+     770,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "The nest is a hollow scraped in the ground under a tree or bush, the 6-12 eggs being pale reddish-yellow, with brown spots and blotches: measurements 2*2 by i'5 in.",
+     "text": "The nest is a hollow scraped in the ground under a tree or bush, the 6–12 eggs being pale reddish-yellow, with brown spots and blotches: measurements 2·2 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "2*2 by i'5",
+       "scan": "2·2 by 1·5"
+      },
+      {
+       "text_layer": "6-12",
+       "scan": "6–12"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     27
+    ],
+    [
+     770,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "The food of the adults consists of tender shoots of the Scotch fir (rarely of the spruce), with various berries in summer; the young eat insects, worms &:c.",
+     "text": "The food of the adults consists of tender shoots of the Scotch fir (rarely of the spruce), with various berries in summer; the young eat insects, worms &c.",
+     "differences": [
+      {
+       "text_layer": "&:c.",
+       "scan": "&c."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     29
+    ],
+    [
+     770,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "The name Capercaillie is, I believe, derived from the Celtic galmr a goat — with allusion to the elongated chinfeathers of the male and his amorous behaviour in spring — and coille a wood: i.e., 'goat of the wood '; but some authorities prefer cabhar an old man, or gobur a horse.",
+     "text": "The name Capercaillie is, I believe, derived from the Celtic gabur a goat—with allusion to the elongated chin-feathers of the male and his amorous behaviour in spring—and coille a wood: i.e., ‘goat of the wood’; but some authorities prefer cabhar an old man, or gobur a horse.",
+     "differences": [
+      {
+       "text_layer": "galmr a goat — with",
+       "scan": "gabur a goat—with"
+      },
+      {
+       "text_layer": "chinfeathers",
+       "scan": "chin-feathers"
+      },
+      {
+       "text_layer": "spring — and",
+       "scan": "spring—and"
+      },
+      {
+       "text_layer": "'goat of the wood '",
+       "scan": "‘goat of the wood’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     34
+    ],
+    [
+     770,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "The adult male has a strong hooked bill; upper plumage chiefly dark slate-grey, nearly black on the tail; chest dark glossy-green; lower parts almost black; legs covered with hair-like brown feathers, short in summer, but overhanging the toes in winter.",
+     "text": "The adult male has a strong hooked bill; upper plumage chiefly dark slate-grey, nearly black on the tail; chest dark glossy-green; lower parts almost black; legs covered with hair-like brown feathers, short in summer, but overhanging the toes in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     37
+    ],
+    [
+     770,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "There is great variation in size: average length 35 in.; wing 14-5.",
+     "text": "There is great variation in size: average length 35 in.; wing 14·5.",
+     "differences": [
+      {
+       "text_layer": "14-5",
+       "scan": "14·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     38
+    ],
+    [
+     770,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "average length 35 in.",
+     "text": "average length 35 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "label": "Length, average",
+   "value": "35",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "88.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 770,
+   "page": "492",
+   "lines": [
+    [
+     770,
+     25
+    ],
+    [
+     770,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 770,
+     "page": "492",
+     "text_layer": "Incubation lasts about a month, and the young are usually hatched early in June.",
+     "text": "Incubation lasts about a month, and the young are usually hatched early in June.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n769/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "range1",
+     "habitat2",
+     "range2",
+     "voice1",
+     "nest1",
+     "food1",
+     "habitat4",
+     "range3",
+     "size1",
+     "number1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 769,
+   "parts": [
+    "Already the",
+    {
+     "leaf": 770,
+     "p": [
+      "area of coniferous",
+      "and birch."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 770,
+   "parts": [
+    [
+     "It is found from",
+     "complete bar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "range1",
+  "habitat2",
+  "range2",
+  "voice1",
+  "nest1",
+  "food1",
+  "habitat4",
+  "range3",
+  "size1",
+  "number1",
+  "nest2"
+ ]
+}

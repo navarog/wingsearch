@@ -1,0 +1,26 @@
+{
+ "bird": "Acanthisitta chloris",
+ "files": {
+  "sections/wikipedia/Rifleman_(bird).html": {
+   "url": "https://en.wikipedia.org/wiki/Rifleman_(bird)",
+   "fetched": "2026-12-06T16:58:48Z",
+   "bytes": 290057,
+   "sha256": "34864ff4ca39f2a8d9aa008e57a9b86398d5ee6edc754d1a237475c0f7051392",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q646366.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q646366.json",
+   "fetched": "2026-12-05T05:50:45Z",
+   "bytes": 123659,
+   "sha256": "27950a7e136b3a10b152aaa9b3359bffa4e79d472c5dd30e53f3085708f6c1fa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q646366.html": {
+   "url": "https://www.wikidata.org/wiki/Q646366",
+   "fetched": "2026-12-06T16:59:14Z",
+   "bytes": 451242,
+   "sha256": "b77f03744c118ce3b5f230f233084d19bee8a231ad55d6136c7eede824807de1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

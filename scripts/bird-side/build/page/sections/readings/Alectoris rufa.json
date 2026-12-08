@@ -1,0 +1,1164 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Alectoris rufa",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sometimes called the French partridge. The name tells it apart from the grey partridge, also called the English partridge.",
+   "key_sha256": "286e4507035157c169e3a661409956b4fbb6aa3e61a5245663c368120422928c",
+   "note": "The grounds say \"sometimes known as […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, too, says it is often called the French Partridge.",
+   "key_sha256": "3fd230a7e3227b5a4f71126abc149a5515c7bad65eb85865d5019bb673d3fd8e",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, says \"often called the French Partridge\". The source kind, the year and the hedge all match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It came to Great Britain from France, brought in during the 18th century. Since then it has grown into an important game bird there.",
+   "key_sha256": "303ad16cdf3bdd9ea5b4e0013cb562706374b3ee2555f0e2a50f6042a1425723",
+   "note": "The grounds say \"introduced from France […]\".",
+   "rests_on": [
+    "wp:Great_Britain/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it was successfully settled in England about 1770, when large numbers of eggs were hatched under domestic fowls on two estates in Suffolk.",
+   "key_sha256": "65a57a7413d48f9c6662f379a4ade23f37f1cba04db558ad870d7058fefd3ecf",
+   "note": "Saunders 1899 says \"successfully acclimatized in England about 1770, when large numbers of eggs were hatched under domestic fowls on two estates in Suffolk\". The line keeps \"about\" and the details.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People breed these partridges for shooting. As game they are sold, and eaten.",
+   "key_sha256": "367cb712796c320d9efef0dae4fdd84f361dc6730041e3c77c20caa9227dc62a",
+   "note": "The grounds say \"bred for shooting […]\".",
+   "rests_on": [
+    "wp:Cultivation_and_consumption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a round bird: light brown on the back, grey on the breast and buff on the belly. Its face is white and carries a black gorget, a band bordering the throat behind and below.",
+   "key_sha256": "419b462da6be733a0574ce1a0360ba1b866e5f18de0daff2f7456bd095ee76bd",
+   "note": "The grounds give \"rotund\", \"light brown back […]\" and \"face is white […]\". They also say the chin and […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flanks carry bold bars of bright rufous-brown, each with a narrow black front edge. Typically there are eight to ten.",
+   "key_sha256": "98dee42e8c3689ebe6d8d7c867e3d7ab213ebd016e9419119a6c4371a1e96585",
+   "note": "The grounds say \"bold bright rufous […]\".",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The legs are red, or pinkish-red. The eye-ring is bright red, and so is the bill.",
+   "key_sha256": "db2117f133adae33068016da38bf959f3b116f7ef5e583d969eae7a956dcdfcf",
+   "note": "The grounds give \"red legs\", \"legs are pinkish-red\", \"bill is bright red\" and \"bright red eye-ring\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p4/s1",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the female is rather smaller and duller in colour and has no knobs on her legs; the male’s red legs have rudimentary spur-knobs.",
+   "key_sha256": "b20a6313530b666c81c9308f872777cd16894a075c66545fe864188676d3de13",
+   "note": "Saunders 1899 says the female is \"rather smaller and duller in colour, without any knobs on her legs\". Of the adult male he says \"legs red, with rudimentary spur-knobs\".",
+   "rests_on": [
+    "female1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry, low-lying country is where it breeds: farmland, say, or open ground full of stones.",
+   "key_sha256": "76756aea71d5497cb38ae682bc74527be6fc32e039532afb81581c4210a8ef03",
+   "note": "The grounds say it \"breeds on dry […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being a bird of the Mediterranean, it thrives where it is hot and dry and the soil is sandy.",
+   "key_sha256": "936dd49014bccb75c4ca620c61ff96b562dcda3a86b475685aa497109bc2ae62",
+   "note": "The grounds say 'As it is […]', and the line restates this plainly.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the birds of its group are alike in their liking for dry or mountainous districts.",
+   "key_sha256": "cb6df54cb3f3d20ffffb2256d6728a319ce3ee12356f12765c742bc5b03d96a6",
+   "note": "Saunders 1899 says the group's members 'resemble each other in their partiality for dry or mountainous districts'. The line keeps only one of the listed likenesses, which is allowed.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a seed-eater. The young above all also take insects, which give them protein they cannot do without.",
+   "key_sha256": "60c240d6915019bba247de386c5eec996f7c4b28eb18b634660775fb9e3288dd",
+   "note": "'a seed-eating […]' carries 'above all' and 'protein they cannot do without'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists leaves, seeds and insects as its food, found chiefly on waste land that is drier and more open than the land where the Grey Partridge is often found.",
+   "key_sha256": "8642d93b2f97635e9aaf9c4128eae91f7307d4055a3255f55f741dd050a24767",
+   "note": "Saunders 1899 gives 'leaves, seeds and insects, obtained chiefly on waste land of a drier and more open nature than that frequented by the Grey Partridge'. 'Often found' is a fair plain rendering of 'frequented', and the hedge 'chiefly' is kept.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground.",
+   "key_sha256": "47f23aeb4d290130e4ca6781f50325094483203bce3e9c19103bb10689f2ac4b",
+   "note": "The grounds say 'laying its eggs […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the nest scanty and finds it usually on grassy banks, often in thick brushwood, and not seldom in the side or on the top of a stack.",
+   "key_sha256": "cac151b2f59678579785866c42c9b3ce669a7b9d8d8452e3162c051ec08597f1",
+   "note": "Saunders 1899 gives 'The scanty nest is usually on grassy banks, often in thick brushwood, and not infrequently in the side or on the top of a stack'. All the hedges are kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as yellowish-white with rufous-brown speckles, and measures them at 1·6 by 1·25 inches.",
+   "key_sha256": "93f998bb243803513b3acf213b66010f13b2304a5dc56a0f620ac767f9ec436f",
+   "note": "Saunders 1899 says the eggs are 'yellowish-white, speckled with rufous-brown: measurements 1·6 by 1·25 in.', which matches the line.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "two1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This partridge is able to breed two clutches at the same time. Because of that it is widely reared in captivity and then set free for shooting.",
+   "key_sha256": "968b2145936787f40439b0d99eeaa557e1e0e29a01533065590210038089c5dd",
+   "note": "The grounds say 'The ability to […]'. The cause and the wording are kept.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Disturb it, and it would sooner run than fly. If it has to fly, it goes only a short way, on rounded wings.",
+   "key_sha256": "e776107b94ccd8b9ccdf2f885bf8b71c6c4148ad9354a7997a348d5aabc2ede5",
+   "note": "The grounds say 'prefers to run […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the ground and does not migrate. Outside the breeding season it gathers in flocks.",
+   "key_sha256": "147f9a175d908d11033ccc735a80a09232565e9fe7d1396de79c98d7e1023d65",
+   "note": "The grounds say 'a non-migratory […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it perches in a tree, says an 1899 book, and it may often be seen on gates and palings.",
+   "key_sha256": "82bdac2babd7c2badf18289ac221d85a5631d68f5fbb4597c0b4891de5665d32",
+   "note": "The book says 'occasionally perches on trees, and may often be seen on gates and palings' (Saunders, 1899). 'Now and then' keeps the hedge, and the year and kind of source are right.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call has three syllables: ka-chu-chu.",
+   "key_sha256": "1be5e4af2886431b8eefca69da2f997f00c98a5541b419d3e73c20133f1aa8d9",
+   "note": "The ground says 'The call is […].'",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes the note as a grating “chuk, chuk, chukar”.",
+   "key_sha256": "b6adb1fc1ae5b23ae9b29211d682b60721d0b9f5c8a22ae10685fb6350e67acf",
+   "note": "The ground says 'The note is a grating chuk, chuk, chukar' (Saunders, 1899).",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main parts of France and Italy and all of England are filled, though the book names less: the centre, east and south of France, part of north-western Italy and some counties of England. Spain and Portugal are filled, without their islands, for the book’s “Spanish Peninsula”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "4830c2cc22c4fdcb8ea56c51b16d13200667acc0d6e6465ab5624b838db9b9fd",
+   "note": "The legend fills France (main part), Spain and Portugal (main part) for 'Spanish Peninsula', Italy (main part) and England, and the book's words are 'centre, east, and south of France', 'part of North-western Italy' and Suffolk, Norfolk and other counties. The unfilled places are listed as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds naturally in the south-west of Europe: France, Iberia (that is, Spain and Portugal) and the north-west of Italy.",
+   "key_sha256": "1772018d516774ff2f2380d80b47d14135552a5c76b9d9c69c6479ab0302e5db",
+   "note": "The grounds say 'breeds naturally in […])', and 'France, Spain and Portugal' supports the gloss of Iberia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Great_Britain/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In south-eastern Europe a very similar bird, the rock partridge, takes its place.",
+   "key_sha256": "b25a6bc9c39006c884c41eb397dfaa9f1d5131ac1d87ed82df7f80769492ab73",
+   "note": "The ground says 'replaced in southeastern […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England and Wales it now lives wild in flat country, having been brought in as a game bird. Sutherland is the farthest north it has been seen breeding.",
+   "key_sha256": "7075a9e23aae688a85e44ec6f597e4638495dc4dbec993dbe6f6790e912ba336",
+   "note": "The ground says 'naturalised in flat […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book also finds it on the Azores, on Madeira and on Gran Canaria, probably brought by the early settlers, and on the Balearic Islands, Elba and Corsica.",
+   "key_sha256": "4a9b35b1bff3aaacce442d87dce047c29fd6be17f436298b8b4606f286dfc8d1",
+   "note": "The book says 'also found in the Azores, Madeira, and on the island of Gran Canaria: probably introduced by the early settlers', and 'the Balearic Islands, Elba, Corsica ... are left to the ‘French’ bird' (1899). The hedge is kept.",
+   "rests_on": [
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are thought to be going down throughout its range.",
+   "key_sha256": "dd3f58cc44c7a51512a6bc0aacede966dec5eea19f988be6b6a27a1bc67e11f2",
+   "note": "The ground says 'believed to be […]'.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chukar is a similar partridge. Breeding chukars, or crosses of chukar and red-leg, is prohibited, because of the effect on wild red-legs.",
+   "key_sha256": "47822dc43dd14ee39750a99bdb6cef6b2b86863cb5c97a1fa1b1232601d5b2e0",
+   "note": "The grounds say 'Similar species is […]' and 'breeding of chukars ... and red-legged […]'. The line adds no place.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s5",
+    "wp:New_Zealand/p4/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand’s aviary red-legs are all descended from an attempt, one of the last made, to establish the species in the wild.",
+   "key_sha256": "e8d0f10de3da849eaa75ec40c329ef3b93ad07ffa7888e87ab775870325342de",
+   "note": "Grounds: aviary birds 'are all […]'. Leaving out the Acclimatisation Society is an omission, not a fault.",
+   "rests_on": [
+    "wp:New_Zealand/p1/s1",
+    "wp:New_Zealand/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In July 1980, 1,500 eggs were sent off from the United Kingdom. Two days late, the boxes arrived, and they had evidently grown too hot on the way; only 135 chicks hatched.",
+   "key_sha256": "e45e326acc9ffacc05a3ca54ead38619dea6c97b0ed7bd1ceb359fe588cfadba",
+   "note": "'A consignment of […]' all match the line.",
+   "rests_on": [
+    "wp:New_Zealand/p2/s1",
+    "wp:New_Zealand/p2/s2",
+    "wp:New_Zealand/p2/s4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild rabbits and these partridges have been known to live together.",
+   "key_sha256": "1b2d6bc1ae1b6ade6d8fbd50f36b00da1d246b09356e51da0e9f59709e2cb262",
+   "note": "'They have been […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says few species bear a cage better: by a southern practice, thousands were carried about in cages for most of their lives, to lure their wild relatives within shot.",
+   "key_sha256": "385ab5e824e9e46dccc3b2752c4d58a00a771fae200368c5d8b21f816220e63c",
+   "note": "Saunders 1899: 'Few species bear confinement better… carried about in cages during the greater part of their lives, owing to the southern practice of using them to lure their wild relatives within shot.' 'Most of their lives' is a fair plain rendering of 'the greater part'.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Alectoris, goes back to an Ancient Greek word for a chicken of the farmyard. Rufa means red, or rufous, in Latin.",
+   "key_sha256": "130668de68caa44317ecb45d12823e1f25bbd9fd32dcc27322b3bd4c30506689",
+   "note": "'The genus name […].'",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and named it Tetrao rufus.",
+   "key_sha256": "0b574c2b1b2b887784595c2c2f22635713e5b978a71917684ff0b18fcc6fddf8",
+   "note": "'formally described in […]'. The line leaves out the edition, which is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Red-legged Partridge” and gives the scientific name Cáccabis rúfa.",
+   "key_sha256": "4b195acf84898c6a283282522e6805ffb2f40a214c44e2f89609149741321d87",
+   "note": "Saunders 1899, p. 503: 'THE RED-LEGGED PARTRIDGE. Cáccabis rúfa (Linnæus).' The book and year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Red-legged partridge”, the revision of 23 November 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q754863, as it stood on 15 November 2026: one mass, 20.1 gram, marked “birth weight”; none of a grown bird. Saunders, 1899, pp. 503–504: none.",
+   "key_sha256": "9c9d3aeab1cc2d76f4ed1ffeb7f2edd1f2d01764ed9fb1dd9201622ab8771ef8",
+   "note": "No sentence, list, caption or box row of the article gives a weight. Wikidata has only 'mass: 20.1 gram' with the role 'birth weight', and the Saunders passages give no weight, so the line's account of each source is right."
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length and the wing are an 1899 book’s; the spread of the wings is Wikidata’s.",
+   "key_sha256": "794a6649da80131be0d0b5e681c580919b6c40495e7a73285a4ff5c807719df4",
+   "note": "34.3 cm equals Saunders' 'Length 13·5 in.' and 15.9 cm equals his 'wing 6·25 in.' (1899). 48 cm is Wikidata's 'wingspan: 48 centimetre'.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” and “insects” are an 1899 book’s words.",
+   "key_sha256": "f6a47e1a15c216328641da494fcf033f540fd256205b268fdaf98d48b1181e02",
+   "note": "Saunders 1899 gives 'leaves, seeds and insects', so both words are the book's. The picture under 'insects' is a scarab beetle judged a 'stand-in', which 'A beetle stands for' rightly admits.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “on the island of Gran Canaria”, and the map does not draw it: the name of one island; the map’s set has an area for the Canary Islands together and none with this island’s name.",
+   "key_sha256": "05e78a99e81ac0d160c23252e356c8fb859803fce11ec576c62f0d0285b2833b",
+   "note": "The book does say the bird is \"found ... on the island of Gran Canaria\", so the note's reason for leaving it undrawn fits. But nothing in the grounds shows the map's set, so the claim that it \"has an area for the Canary Islands together\" cannot be checked.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Elba”, and the map does not draw it: an island; no area of the map’s set has that name.",
+   "key_sha256": "26b70428f09aca05c27d6681e7c948eb646c58850883d0eddf3d4c48f57182e0",
+   "note": "The book names Elba among the islands \"left to the 'French' bird\". The map's list of drawn areas has no Elba. The full set of area names is not in the grounds, but nothing in them contradicts the note.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “which also occupies Sicily”, and the map does not draw it: the book names the island as another bird’s (C. saxatilis), not as a place of this partridge.",
+   "key_sha256": "0c5f11a86d2952ebaf4c31e6b89a3aafbbf2b3bc2a33de526d0befc070075eb1",
+   "note": "The book says \"C. saxatilis, which also occupies Sicily\": Sicily is named as the other bird's island, not this partridge's.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Sardinia is held by the Barbary Partridge”, and the map does not draw it: the book names the island as the Barbary Partridge’s, not as a place of this bird.",
+   "key_sha256": "62a14a147b4f535bfacb97a9bcbf484d3cef7612608594ed6ae5e95496416254",
+   "note": "The book says \"Sardinia is held by the Barbary Partridge\": the island is named as another bird's, not as a place of this one.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Alps and the Apennines”, and the map does not draw it: two ranges of mountains, where the book says its progress eastward is barred.",
+   "key_sha256": "c8fa6da53a065112b57859cc75c96963b41291ed6dcc976772e69a6c5ee1d147",
+   "note": "The book says \"In the Alps and the Apennines its progress eastward is barred\": two mountain ranges, named as a barrier, as the note says.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not only in the above county, but also in Norfolk, Lincolnshire, Cambridgeshire, Essex, some of the Midlands, and on dry ground along both sides of the Thames valley”, and the map does not draw it: counties, a district and a river’s valley inside England; no area of the map’s set has these names, and England, which holds them, is drawn.",
+   "key_sha256": "81bf7e108e40f25b64588003a7ada8e7146bf54abaa9cf56ada81b88abd0ee7f",
+   "note": "Norfolk, Lincolnshire, Cambridgeshire, Essex, the Midlands and the Thames valley all lie within the book's \"in England\". The map lists England under Lives, so England is drawn as the note says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Wales is added for a sentence of Wikipedia’s, and filled whole though the sentence speaks of its flat areas. Italy’s main part is filled whole, where the book and the first line below say only the north-west. Sutherland, Gran Canaria and Elba, named in the lines below, are not drawn.",
+   "key_sha256": "f292b89b9ae67f2bcd7b44ea1c1eccffb05a0b7ead9623b342457c5c1f553aaf",
+   "note": "The map lists Wales and Italy (main part) under Lives. Wikipedia names Wales only for \"flat areas of […]\", and both the book (\"part of North-western Italy\") and the first line (\"the north-west of Italy\") give only the north-west. Sutherland, Gran Canaria and Elba are named in the lines and are not among the drawn areas.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the centre, east, and south of France it is generally distributed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "407d2efd42e25510a27d1a9d8a9781264c8a1d48b77bb409d4b19ca89856bad8",
+   "note": "\"In the centre, east, and south of France it is generally distributed\" names France and says the bird is found there. Under the rule, meaning only part of France is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “indigenous to the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "687c54bed3f895d3baf87b5a5011afb6576d4b549e753f5c2af64ff1fd5d494d",
+   "note": "\"indigenous to the Spanish Peninsula\" says the bird lives in the peninsula, and Spain lies within it. The book means more than Spain alone, but the rule allows filling the whole area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “indigenous to the Spanish Peninsula”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "aebf77075254357a9ef1c7151d0b50acebd8d72b36eca742f4ee01c03aa80a8a",
+   "note": "The book's words are \"Spanish Peninsula\", which does not name Portugal by its name or an older name of the same land. Portugal lies within the peninsula, so it is unclear whether the rule's naming requirement is met.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “also found in the Azores, Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b1301e408df9cec5c9fb3f1183ad19802915b955fc51cea3f77120a3058a3545",
+   "note": "The book says \"also found in the Azores\", which names the area and says the bird is found there. That fits \"Lives\"; the hedge \"probably introduced\" is about its origin, not its presence.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “also found in the Azores, Madeira”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "58df7ff0b05e86365da9c468847c3947dd4582291cfc191d783890c312c8a840",
+   "note": "The book says \"also found in the Azores, Madeira\", which names Madeira as a place where the bird is found. That carries \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Balearic Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f61cf990e73c2120894aa89ff8c2f3868b5b8862cd550c33f56acff741a13a1c",
+   "note": "\"The Balearic Islands ... are left to the 'French' bird\" says the bird holds these islands. That carries \"Lives\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Corsica” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "43080611d8ae32111c720e611d065b1f734232ab46e496d815bec8cbb1e68d0a",
+   "note": "\"Corsica ... [is] left to the 'French' bird\" says the bird occupies Corsica. That carries \"Lives\".",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the Balearic Islands, Elba, Corsica, and part of North-western Italy are left to the ‘French’ bird”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c5896ef8430467e14ddc3eda9d634415d04dc1e2c68c96ffea5d4248327eb7c4",
+   "note": "\"part of North-western Italy are left to the 'French' bird\" names Italy as a place the bird holds. The book means only a part, which the rule allows; Sicily and Sardinia, which the book sets apart, are outside the main part.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “successfully acclimatized in England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6b8aea43a135f20cb75ed51e67631dc55b141e57960c4a6ccc7a32999a661c95",
+   "note": "\"successfully acclimatized in England ... now thoroughly established\" says the bird lives in England. The counties named are only parts, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” is filled and listed under “Lives”, for these words of Wikipedia’s: “Wales”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b93b3f00b9d9f60b4d01f7268ecc8c660cc0a02b31dc3d05143100b0c8ce069f",
+   "note": "\"naturalised in flat […]\" names Wales as a place where the bird lives. The flat areas are a part, which fills the land whole by the clause cited.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The French partridge",
+   "key_sha256": "e73d402ea714f961a32d96f39a374e9491a9c15837970786af22e9db8e3b386b",
+   "note": "The grounds say \"sometimes known as […]\" and, in the 1899 book, \"often called the French Partridge\". They also say it was \"introduced […]\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "voice1",
+    "wp:Great_Britain/p1/s2",
+    "nest1",
+    "wp:Cultivation_and_consumption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "0b1b6815bb1947efb737cf72eee3aa087fe782bcdfaff582bf4a5e653d1e33f6",
+   "note": "The book's \"Length 13·5 in.\" is a length, and 13.5 in is 34.3 cm. \"How long\" names the figure rightly.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1899 book.",
+   "key_sha256": "80880943e3c6ff790603b26bf1231bacef86ea49bc6be8e67aec7f282af11af6",
+   "note": "The figure rests on \"Length 13·5 in.\" from Saunders, An Illustrated Manual of British Birds, 1899. The kind of source and the year are right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "a84478cfb7ff2b7d0bc0b878945acf9dd467de28d6c3bafef0d3d570f68c76dc",
+   "note": "Wikidata gives 'wingspan: 48 centimetre', and the page shows 48 cm under 'Wings spread'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "86dbbe0fcb1c98534485786bbd3f59350f44d8a13eebde71eaeeb5d8451bd46d",
+   "note": "The 48 cm figure is Wikidata's: 'wingspan: 48 centimetre', with a BTO reference.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4a7e1cd656b88dee75a1fb7553ee8ff529861fbda2127c60eb6e0f44a5614852",
+   "note": "Saunders 1899 gives 'Length 13·5 in.', which is 34.3 cm, and the row names it as the length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing",
+   "key_sha256": "c317e56ed81a155e0d29e2dd81bb4ac9a687b78d9fe547a19228231c0c2d4ac9",
+   "note": "Saunders 1899 gives 'wing 6·25 in.', which is 15.9 cm, so 'One wing' fits a wing length rather than a wingspan.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2243068eda7ca112702f2f9fffdebd5ae83554258eb116cff47b48964389be58",
+   "note": "Wikidata gives 'wingspan: 48 centimetre', which matches 'Its wings, spread'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8d765b73df914334770b31810bb95f4b4abed467fbe385f67405cea86f11ffb2",
+   "note": "The part holds size figures (length, wingspan, wing) and the plumage and leg descriptions, so 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "number1",
+    "wd:P2050",
+    "number2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s5",
+    "wp:lead/p2/s3",
+    "wp:Description/p4/s1",
+    "wp:Description/p2/s5",
+    "female1",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "862acf56666d7ca09fcf87fbcdb8aaae3e82584f3cc4190a422dfb0046d62b80",
+   "note": "Saunders says of the nest 'the 15–18 eggs', which the page shows as 15–18 eggs in a clutch.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "89b98019d442c481a1054347f5fbbae8204a071a9bb262aee69ef464cfda8b97",
+   "note": "The figure is quoted from Howard Saunders, An Illustrated Manual of British Birds, 1899, so the book and year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "e9d0961fbc6c1f22f0fe5f22a686c60564c4382d792fcf0761bfa25d482de518",
+   "note": "Wikidata states 'litter size: 12', and the page shows 12 under 'Wikidata has:'.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "486dfea838640b57784fbb787f1f4d420a9f549cc0e62aedc8b4838db7975171",
+   "note": "Saunders 1899 says 'Incubation lasts 23 days', which 'Days the eggs are sat on' renders in plainer words.",
+   "rests_on": [
+    "incub1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s words.",
+   "key_sha256": "ffddcef3c581934f1a78874e8c57442063401a6a7262dd30aaabccfa326695b3",
+   "note": "The figure of 23 days rests on 'Incubation lasts 23 days' from Howard Saunders, An Illustrated Manual of British Birds, 1899. So the 1899 book is the right kind of source and year.",
+   "rests_on": [
+    "incub1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-16",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ca4850c12dddadef9f6c6d8369717159cf70404d7cc652cb7a8d7776678177f6",
+   "note": "What stands under the title is its manner of running rather than flying, flocking, being non-migratory and perching, plus its call 'ka-chu-chu' and the 1899 note 'chuk, chuk, chukar'. All of that is behaviour and voice.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "wp:Distribution_and_habitat/p1/s4",
+    "habits2",
+    "wp:lead/p2/s6",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-17",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c4c3edf3c95dfdb29bb1f7379cecbacc7a9550366636f7f9a200641dd87ac207",
+   "note": "Everything under the title is the bird's range: 'breeds naturally in […])', naturalised in England and Wales, and the 1899 book's places. The places where it is absent (Sicily, Sardinia, the Alps and Apennines) are listed as 'named in the book, not drawn' and are not claimed as places it lives, so the title claims nothing beyond the grounds.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "range4",
+    "range4",
+    "range4",
+    "range4",
+    "nest1",
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main parts of France and Italy and all of England are filled, though the book names less: the centre, east and south of France, part of north-western Italy and some counties of England. For the book’s “Spanish Peninsula” Spain is filled, without its islands; Portugal is filled for a sentence of Wikipedia’s. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "65ab4014f48413f7bf9b7c3c157a753d19856fc8362e1c0ca3074150281c5220",
+   "note": "The legend fills France (main part), Italy (main part), England, Spain (main part) for \"Spanish Peninsula\" and Portugal for \"The natural range … is France, Spain […]\". The book names only \"centre, east, and south of France\", \"part of North-western Italy\" and some English counties, and the places not drawn are listed, so the line matches its grounds.",
+   "rests_on": [
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Great_Britain/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “on the island of Gran Canaria”, and the map does not draw it: an island; no area of the map’s set has that name.",
+   "key_sha256": "5f5d39835969073f18a4fd74eada8758e6c3e95f1b82f1c711ed8f2f61b8b3c5",
+   "note": "The map lists \"on the island of Gran Canaria\" under \"Named in the book, not drawn\", which carries the first half. The reason given, that no area of the map's set has that name, cannot be checked, because the set is not among the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; Portugal and Wales are added for sentences of Wikipedia’s, Wales filled whole though its sentence speaks of flat areas. Italy’s main part is filled whole, where the book and the first line below say only the north-west. Sutherland, Gran Canaria and Elba, named in the lines below, are not drawn.",
+   "key_sha256": "396e6880905c68e7d6ceeb554e8fb0ad7ea4f1aa5c00b7048a5b149a5822dc54",
+   "note": "Wales and Portugal rest on Wikipedia's sentences, and the Wales sentence says \"flat areas of […]\". Italy (main part) is filled where the book and \"north-west of Italy\" say only part. Sutherland, Gran Canaria and Elba appear in no filled area.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4d99f567e77bc41a7152b3891eae2f7a6b5bbd9e462476fd22b655760d586a33",
+   "note": "\"The natural range […]\" names Portugal as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Great_Britain/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The French partridge",
+   "key_sha256": "c37833f1b7d5148f3c158c3533d78cee13d8f72c79fafaf11a66882c4527fb1b",
+   "note": "The part says \"sometimes known as […]\" and \"introduced from France […]\". As a title the name does not claim more than this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Great_Britain/p1/s2",
+    "nest1",
+    "wp:Cultivation_and_consumption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "label-17",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "b8b601f107d00e1b70df8e8300906024dec2281c477b94b833f4c2fa3b7b4c24",
+   "note": "The part gives the bird's range: France, Iberia, north-west Italy, England and Wales, and the islands, along with the map and its notes. The title claims nothing beyond this.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Great_Britain/p1/s1",
+    "range3",
+    "range4",
+    "range4",
+    "range4",
+    "range4",
+    "nest1",
+    "range2",
+    "range3",
+    "range4",
+    "nest1",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Great_Britain/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range3",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Alectoris rufa",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “on the island of Gran Canaria”, and the map does not draw it: a single island, which the book names by itself.",
+   "key_sha256": "2d53ca8b1f266c67c9b975942ff466e72a560e4639299e7a638efec80c256db3",
+   "note": "The 1899 Saunders manual does say the bird is found \"on the island of Gran Canaria\", naming that single island by itself. The note claims nothing more of the book; that the map does not draw the island is the page's own account, which the grounds do not contradict.",
+   "rests_on": [
+    "range3"
+   ]
+  }
+ ]
+}

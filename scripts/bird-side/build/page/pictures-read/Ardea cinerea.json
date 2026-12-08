@@ -1,0 +1,25 @@
+{
+ "bird": "Ardea cinerea",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf597",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a tall bird standing on long thin legs, seen from the side and facing left, with a long neck bent in a curve and a long pointed bill. A dark stripe runs from above its eye to thin feathers that hang behind its head, dark streaks run down the front of its neck, and long loose feathers hang from its breast.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white wood engraving of a heron in left-facing profile, both feet on the ground with the long thin legs set apart, the neck in an S-curve and a long pointed bill. The black stripe from above the eye into thin plumes hanging behind the head, the row of dark dashes down the front of the neck and the long loose plumes hanging from the breast are all there, and the line says nothing that is not in the picture. It leaves out the setting a visitor who cannot see would want to hear of: reeds and a strip of water behind the bird, tall grass on the right, and far off on the left a tiny human figure standing by trees. It also leaves out the black patch at the bend of the wing and does not say the bird is a heron.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf597",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 367, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head ARDEIDAE (printed with the AE ligature) and the printed number 367, and the figure fills the upper part of the page, above the heading THE COMMON HERON and the text, so page number and place are right. I searched all four quarters and read no name, initials or monogram: the only small marks are a few loops on the ground between the legs and scratchy tufts along the lower edge, which look like pebbles and grass and are not readable as letters. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

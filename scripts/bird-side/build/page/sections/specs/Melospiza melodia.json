@@ -1,0 +1,795 @@
+{
+ "bird": "Melospiza melodia",
+ "slug": "song-sparrow",
+ "name": "Song Sparrow",
+ "sources": {
+  "wikipedia": "Song_sparrow",
+  "wikidata": "Q842599"
+ },
+ "why": [
+  "The lead is the song: the article has the bird named for its songs and gives numbers for them, and the 1903 book hears it sing even in winter. The book’s engraving, a streaked bird with its bill a little open, stands beside the lead.",
+  "Its other mark is how much it varies: the weights stand on one ruler (the whole span, the mean of all races, the mean of one subspecies), and the many named subspecies are told beside the 1903 book’s East and West. The map is the 1903 book’s, with Mexico added as a winter land for a sentence of the article. The cowbird has a tile of its own under Behaviour."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf475",
+  "alt": "An old black-and-white engraving of a small bird perched on a slanting stem, seen from the side and facing right, with its bill a little open. Its back, breast and sides are marked with dark streaks and spots; thin thorny twigs cross behind it, and leaves with toothed edges grow below.",
+  "credit": "From Coues, 1903, vol. 1, p. 419, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bird of many songs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This sparrow gets its name from its songs, and it has a rich stock of them.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Tunes one bird may know",
+       "stat": {
+        "id": "songs",
+        "fig": "20",
+        "unit": "songs",
+        "as": "many songs—as many as 20 different tunes",
+        "on": [
+         "wp:Song/p2/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It usually sings one song many times over, then changes to another. The bird may also make up as many as 1,000 variations on a basic theme.",
+      "on": [
+       "wp:Song/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book says it often pipes in the most dreary scenes, and counts its clear notes among the few snatches of bird song that enliven winter.",
+      "on": [
+       "voice4"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "voice4",
+      "from": "A hearty, sunny songster",
+      "to": "A hearty, sunny songster"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–18",
+        "unit": "cm",
+        "as": "11 to 18 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "18–25.4",
+        "unit": "cm",
+        "as": "18 to 25.4 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11.9–53",
+        "unit": "g",
+        "as": "11.9 to 53 g",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "Lightest to heaviest"
+       },
+       {
+        "label": "All races, on average",
+        "stat": {
+         "id": "w-all",
+         "fig": "32",
+         "unit": "g",
+         "as": "32 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Subspecies melodia, on average",
+        "other": true,
+        "stat": {
+         "id": "w-nom",
+         "fig": "22",
+         "unit": "g",
+         "as": "about 22 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is brown above, its back streaked with dark. Underneath it is white, streaked with dark, and the middle of its breast has a dark brown spot.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Size differs a great deal between its many subspecies. In all, 52 have been named; 25 of them are still accepted.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Subspecies/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book finds the bird constant in the East but split into many races in the West, some so different that they have been taken for separate species.",
+      "on": [
+       "g_type"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in many kinds of places. Across most of the United States and Canada it likes brushland and marshes best, salt marshes among them.",
+      "on": [
+       "wp:Distribution_and_life_history/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It does well close to people too: in suburbs, on farm fields and beside roads.",
+      "on": [
+       "wp:Distribution_and_life_history/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book calls it very abundant everywhere in shrubbery and tangle, in gardens, orchards and parks, and in swamps as well.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_life_history/p2/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_life_history/p2/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects and seeds are its main food. Small crustaceans may be eaten too by birds that live in salt marshes.",
+      "on": [
+       "wp:Distribution_and_life_history/p2/s2",
+       "wp:Distribution_and_life_history/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on the ground, among shrubs, or where the water is very shallow.",
+      "on": [
+       "wp:Distribution_and_life_history/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five eggs",
+        "on": [
+         "wp:Description/p1/s10"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "eggs 4–6",
+         "to": "eggs 4–6"
+        }
+       }
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "13–15",
+        "unit": "days",
+        "as": "average incubation time of 13–15 days",
+        "on": [
+         "wp:Description/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest sits on the ground in a sheltered spot, or else in a shrub or a tree.",
+      "on": [
+       "wp:Distribution_and_life_history/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1b",
+      "say": "A 1903 book has the eggs greenish or greyish white, marked with browns in endless ways: speckled, blotched or clouded.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "Two or three broods may be raised, says a 1903 book.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "The male sings to tell others that a territory is his, and to draw females to him.",
+      "on": [
+       "wp:Song/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "By song a bird can tell a neighbour from a stranger. A female can pick out the songs of her own mate among the neighbours’ songs, and likes them better.",
+      "on": [
+       "wp:Song/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A handful of birds with territories next to its own are typically the ones a song sparrow learns its songs from.",
+      "on": [
+       "wp:Song/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "The brown-headed cowbird is a parasite of the song sparrow’s nest. Its eggs look much like the sparrow’s, only slightly larger, and song sparrows can raise a cowbird chick along with their own.",
+      "on": [
+       "wp:Predators_and_parasites/p2/s1",
+       "wp:Predators_and_parasites/p2/s2",
+       "wp:Predators_and_parasites/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Song sparrows know a cowbird for a threat, and attack one that comes near the nest. Yet a later study found the attacks may draw cowbirds in: a female cowbird uses them to pick out the female sparrows more likely to raise a cowbird chick well.",
+      "on": [
+       "wp:Predators_and_parasites/p2/s3",
+       "wp:Predators_and_parasites/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "Eastern U. S. and Canada",
+       "to": "Eastern U. S. and Canada"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "one of the common winter Sparrows of the Middle States",
+       "to": "one of the common winter Sparrows of the Middle States"
+      },
+      "why": "no area of the map’s set has the name “Middle States”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern”. The “Middle States”, which the book names for winter, are not drawn.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_life_history/p1/s3",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States (without Alaska and Hawaii) and Canada are each filled whole, though the 1903 book they are filled from says only “Eastern U. S. and Canada”. Mexico is a winter land that a sentence of Wikipedia’s adds. Norway and Great Britain, where the last line below has a few strays, are not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the southern half of its range it stays all year. Birds of the north fly for the winter to Mexico or the south of the United States, and mix there with the ones that never migrate.",
+      "on": [
+       "wp:Distribution_and_life_history/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Very rarely one strays as far as western Europe: a few have been recorded in Norway and Great Britain.",
+      "on": [
+       "wp:Distribution_and_life_history/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Taken as a whole, the species is common and widespread. It easily counts among the most plentiful native sparrows of North America.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Longest life of a wild bird",
+       "stat": {
+        "id": "life",
+        "fig": "11.3",
+        "unit": "years",
+        "as": "11.3 years",
+        "on": [
+         "wp:Description/p1/s8"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It seems that a song sparrow is born afraid of hawks and owls, but has to learn to fear cats.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Hawks, owls and cats all commonly prey on it.",
+      "on": [
+       "wp:Predators_and_parasites/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Listen for the first four notes of Beethoven’s Fifth Symphony: enthusiasts report that one song, often heard in the suburbs, sounds very much like them.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2022 a study from Duke University found that a male remembers a 30-minute playlist of his songs, and uses it to arrange what he sings now and next.",
+      "on": [
+       "wp:Song/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "It looks as if a male shuffles and repeats his songs on purpose, possibly so that a female keeps listening.",
+      "on": [
+       "wp:Song/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book calls it the familiar and beloved Song Sparrow, and says the authors of Citizen Bird call it “Everybody’s Darling”.",
+      "on": [
+       "g_type"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is Melospiza melodia. A 1903 book explains Melospiza as made of two Greek words: one for song or melody, one the name of some finch in Aristotle.",
+      "on": [
+       "wp:lead/p1/s1",
+       "H:g"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book gives it two more names, Silver-tongue and “Everybody’s Darling”, and explains melodia as a noun that means melody, or a melodious song.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the heading of the book’s account holds a Greek letter (U+1FF3) that no font of the build holds, so its box cannot be shown and no line can rest on it; a request is written. “Everybody’s Darling” is told from another passage"
+  },
+  {
+   "say": "In a 1903 book the streaks across the breast are black in the middle and brown at the edges, and usually form a blotch on it.",
+   "on": [
+    "look"
+   ],
+   "why": "the page ran long; the article’s line has the streaks and the breast spot, and the book’s picture shows them"
+  },
+  {
+   "say": "In the end it settles close to its teachers, or takes the place of one, and can then sing to its neighbours in songs they share.",
+   "on": [
+    "wp:Song/p3/s3",
+    "wp:Song/p3/s4"
+   ],
+   "why": "the page ran long; Behaviour keeps the line on learning from a handful of neighbours"
+  },
+  {
+   "say": "It changes how it behaves after its own run-ins with enemies, and after watching other birds meet them.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s2"
+   ],
+   "why": "the page ran long; a fun fact tells which fear seems inborn and which is learned, and names the three common predators"
+  },
+  {
+   "say": "When cowbirds were brought to one island, more nests failed, yet a study found next to no effect on the number of song sparrows.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s6"
+   ],
+   "why": "the page ran long; the cowbird has a tile of its own under Behaviour"
+  },
+  {
+   "say": "A 1903 book: the nest is usually near the ground, in a bush or a tuft of grass, or on the ground itself.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the article’s line on the nest says nearly the same"
+  },
+  {
+   "say": "A 1903 book counts it among the common winter sparrows of the Middle States.",
+   "on": [
+    "range2"
+   ],
+   "why": "the page ran long; the line under the map’s legend names the Middle States as the book’s winter land"
+  },
+  {
+   "say": "What is inborn and what is learned is drawn from tests on birds raised by hand, set beside what wild birds do.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s3"
+   ],
+   "why": "the page ran long; the fun fact keeps the hedge (“it seems”)"
+  },
+  {
+   "say": "Birds whose territory has shrub cover, away from the shore between the tides, get through winter better and have more success in breeding.",
+   "on": [
+    "wp:Distribution_and_life_history/p2/s5"
+   ],
+   "why": "the page ran long; Habitat keeps three lines"
+  },
+  {
+   "say": "In California five named forms of the bird are on the state’s list of Species of Special Concern.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "a state’s listing of five forms, each with a category that would need explaining; named in status_read"
+  },
+  {
+   "say": "A bird’s bill gives off heat, and the subspecies with larger bills went strongly with hotter small climates.",
+   "on": [
+    "wp:Physiology/p2/s2",
+    "wp:Physiology/p2/s3"
+   ],
+   "why": "needs heat control and “microclimate” explained to a child of ten; the three fun facts are things the bird does"
+  },
+  {
+   "say": "The Savannah sparrow and Lincoln’s sparrow are the two birds it is most easily mixed up with out of doors.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "about two other birds, whose looks the page would have to describe as well"
+  },
+  {
+   "say": "Its cap is brown and so is its long, rounded tail; the face is grey, and each eye has a brown streak running through it.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the look keeps the streaks and the breast spot, which the book’s picture shows too"
+  },
+  {
+   "say": "The singing is made of repeated notes, quick single notes and trills, and sounds crisp and clear, so that people can easily tell the songs apart.",
+   "on": [
+    "wp:Song/p2/s1",
+    "wp:Song/p2/s2"
+   ],
+   "why": "the lead has four tiles already; the numbers and the 1903 book say more"
+  },
+  {
+   "say": "A bird is most likely to learn the songs that its neighbours have in common.",
+   "on": [
+    "wp:Song/p3/s2"
+   ],
+   "why": "the line on learning from neighbours and its small line say as much"
+  },
+  {
+   "say": "The American kestrel, dogs and snakes seem to be less of a threat to it than cats, hawks and owls.",
+   "on": [
+    "wp:Predators_and_parasites/p1/s1"
+   ],
+   "why": "the source’s wording of this is unclear; the line keeps to the three common predators"
+  },
+  {
+   "say": "Some evidence points to the attacks on cowbirds being learned, not inborn.",
+   "on": [
+    "wp:Predators_and_parasites/p2/s4"
+   ],
+   "why": "the cowbird has three lines already, and a fun fact tells what is learned and what is inborn"
+  },
+  {
+   "say": "Day length and signals from inside the body both make the breeding organs of males and females grow as the season nears.",
+   "on": [
+    "wp:Physiology/p1/s4",
+    "wp:Physiology/p1/s5"
+   ],
+   "why": "too hard for a child of ten"
+  },
+  {
+   "say": "Few bird species of North America have as many forms; the article sets it beside the horned lark and the coal tit.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the count of subspecies under Size and look says it with numbers"
+  },
+  {
+   "say": "A 1903 book: the female averages near the smaller measures, and the species is remarkably constant in size, form and colouring.",
+   "on": [
+    "size2"
+   ],
+   "why": "the book’s passage on East and West says the same of the eastern bird and is shown; see the doubts"
+  },
+  {
+   "say": "A 1903 book gives the eggs as 0.75–0.85 by 0.55–0.60 (inches).",
+   "on": [
+    "nest1"
+   ],
+   "why": "a measure in inches that the book’s data does not hold as a number; Nesting is full"
+  },
+  {
+   "say": "Wikidata gives an adult’s weight as 24 gram.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "it lies inside Wikipedia’s span and between its two averages; a third average on the ruler would say little"
+  },
+  {
+   "say": "Wikidata calls it a bird of the day (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and the fact is true of most small birds"
+  },
+  {
+   "say": "Egg colour: brown, the spots a greenish white.",
+   "on": [
+    "wp:Description/p1/s9"
+   ],
+   "why": "taken out in the second pass of 7 Dec 2026: the 1903 book gives the two colours the other way round, and the second reader holds the book right; the page keeps the book’s line"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The lead: the song is taken as what the bird is known for (its name, the article’s numbers, the 1903 book). How much it varies stands under Size and look.",
+  "The songs: the figure’s unit is “songs”; its sentence speaks of many songs and then counts them as tunes; the hedge that stands before the number there is shown as “up to”. The same sentence does not say whether its 1,000 variations are of each tune or of all; the line keeps to “a basic theme” and decides nothing.",
+  "The length: Wikipedia has 11 to 18 cm; the 1903 book’s 5.90–6.50 inches (15.0–16.5 cm) lies inside it. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: Wikipedia has 18 to 25.4 cm; the book’s extent of 8.25–9.25 inches (21.0–23.5 cm) lies inside it and stands behind the “i”. The card prints 20 cm, which is not shown.",
+  "The weight: Wikipedia gives a span and two averages; all three are on one ruler. Wikidata’s 24 gram (marked “adult weight”, from a paper on avian body sizes) lies between the two averages and is not shown.",
+  "How much it varies: the 1903 book calls its species remarkably constant in size, form and colouring, the article calls the bird highly variable in size. The book’s species is the eastern bird: its passage on the genus says constant in the East and split into many races in the West. The page tells both, each as its source’s.",
+  "The row “Subspecies melodia, on average”: the sentence names that subspecies in full, with the bird’s two initials, and calls it widespread and nominate. A longer name of the row was too close to the sentence by the measure.",
+  "The clutch: Wikipedia has three to five eggs, the 1903 book 4–6. Both are shown.",
+  "The egg colour: the article has brown eggs with greenish-white spots; the 1903 book has greenish or greyish-white eggs marked with browns. The two read as each other’s reverse. Both are shown, each as its source’s.",
+  "Broods: the 1903 book says two or three may be reared. The article says only, in a sentence on a study of cowbirds, that the bird raises more than one. The card’s own line of text is the game’s and is not used.",
+  "The cowbird: the article says the nests are parasitized and does not say in so many words that the cowbird lays its eggs there. The page says “a parasite of the nest” and tells what the next sentences tell: the look of the cowbird’s eggs, and that song sparrows can raise its chick.",
+  "The map, the book’s fill: “Eastern U. S. and Canada” fills the United States (main part) and Canada, each whole, by the rule of names; “Eastern” may be meant of both. The kind is “Lives”: the book says it breeds in nearly all its range and winters nearly throughout, which is neither “breeds” nor “all year” of every part. The “Middle States” are not drawn: no area of the set has that name.",
+  "The map, from sentences: Mexico is added as “Winters” (clause “named”) for the sentence that sends the northern birds there or to the south of the United States for the winter. The south of the United States lies inside the book’s fill and stays “Lives”. Not added: Great Britain and Norway (vagrants: a hedge), California (inside the book’s fill). Alaska stays unfilled: no sentence of the article’s running text names it.",
+  "Where it is found: the article’s one sentence on this speaks of the habitats the bird favours over most of the two countries. A first line of Range that said the bird itself is found over most of both was doubted by a second reader (round 601) and dropped; the first line of Habitat now says what the sentence says, and Range keeps two lines under the map.",
+  "The line under the map: a wording that had the two countries “filled whole from a book of 1903” was doubted by a second reader (round 602), since it could be read as the book naming the whole of both. The line now gives the book’s own words for them, and so says nearly what the line under the legend says.",
+  "Length: 51 statements and 994 words on the face. A first form had 58 statements and 1149 words; what was cut for length stands among the candidates.",
+  "S3: two sentences speak of a status. One gives the same status as Wikidata’s (Least Concern) and no year. The other is California’s own listing of five named forms of the bird. Neither is shown beside the status; both are in status_read.",
+  "The names: the heading of the book’s account gives two more English names (Silver-tongue, “Everybody’s Darling”) and explains the word melodia. It holds a Greek letter (U+1FF3, an omega with a small iota under it) that no font of the build holds; the generator refuses a page that cites it. So no line rests on that heading, “Silver-tongue” and the meaning of melodia are not on the page, and a request is written. The heading of the genus has Greek letters that the build’s Greek font holds; they show only in the box behind the “i”, as the book’s own words.",
+  "The 1903 book’s passage on the genus (g_type) and the genus’s heading are marked in the data as said of the genus Melospiza. The passage speaks of the Song Sparrow by name; the lines that rest on it say only what it says of this bird.",
+  "Food pictures: “insects” under the beetle (a stand-in, named under the pictures) and “seeds” under the grain are pairs a reader has held before. The small crustaceans of the salt marshes are said in a line: the sentence hedges them, and no picture in hand was read for the word.",
+  "The picture: the lettering under the figure is not among the book’s passages, so the hero has no caption. The credit names the two makers as the packet’s line of the figure gives them."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "a listing by the state of California, of five named forms of the bird alone: not a Red List status of the species, and no year"
+  }
+ ]
+}

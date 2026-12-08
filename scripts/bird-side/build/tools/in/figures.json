@@ -1,0 +1,292 @@
+{
+ "about": "Where each picture of the file stands on its page scan. box = left, top, right, bottom in per cent of the page picture, set by eye a little outside the figure and inside the text around it; figures.py then trims to the ink and checks the edges. cut_out = boxes (per cent of the page) left out of the cut because the book sets text there. credit = lettering read on the scan itself. makers = the people of in/people.json who made the picture, as its lettering names them; an empty list with makers_not_named where the book names nobody.",
+ "figures": {
+  "coues-fig316": {
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "box": [
+    47.5,
+    23.4,
+    95.6,
+    51.8
+   ],
+   "pad": 40,
+   "width": 640,
+   "lettering": "Sheppard del. Nichols sc. (in the caption)",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ]
+  },
+  "coues-fig265": {
+   "volume": "coues1903-1",
+   "leaf": 455,
+   "box": [
+    28.8,
+    52.2,
+    94.0,
+    80.8
+   ],
+   "width": 640,
+   "lettering": "L. A. Fuertes (in the caption)",
+   "makers": [
+    "fuertes"
+   ]
+  },
+  "coues-fig314": {
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "box": [
+    45.5,
+    45.2,
+    93.0,
+    68.3
+   ],
+   "pad": 30,
+   "width": 640,
+   "lettering": "Sheppard del. Nichols sc. (in the caption); small initials in the picture, which the second reader of the pictures read as “E.S.” and “H.H.N.”",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ]
+  },
+  "coues-fig195": {
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "box": [
+    12.0,
+    11.6,
+    86.0,
+    51.02
+   ],
+   "width": 640,
+   "lettering": "signed L. A. Fuertes in the picture",
+   "makers": [
+    "fuertes"
+   ]
+  },
+  "coues-fig196": {
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "box": [
+    59.3,
+    56.8,
+    93.0,
+    69.8
+   ],
+   "width": 480,
+   "lettering": "Ad. nat. del. E. C. (in the caption)",
+   "makers": [
+    "coues"
+   ]
+  },
+  "coues-fig245": {
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "box": [
+    2.5,
+    55.3,
+    63.0,
+    82.6
+   ],
+   "width": 640,
+   "lettering": "Sheppard del. Nichols sc. (in the caption)",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ]
+  },
+  "coues-fig246": {
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "box": [
+    8.5,
+    12.2,
+    51.5,
+    31.09
+   ],
+   "width": 480,
+   "lettering": "L. A. Fuertes (in the caption)",
+   "makers": [
+    "fuertes"
+   ]
+  },
+  "coues-fig132": {
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "box": [
+    3.0,
+    59.5,
+    46.0,
+    86.5
+   ],
+   "cut_out": [
+    [
+     32.8,
+     59.5,
+     46.0,
+     69.9
+    ]
+   ],
+   "width": 640,
+   "lettering": "signed Louis A. Fuertes in the picture",
+   "makers": [
+    "fuertes"
+   ]
+  },
+  "coues-fig131": {
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "box": [
+    62.0,
+    51.36,
+    93.0,
+    63.6
+   ],
+   "width": 480,
+   "lettering": "Ad. nat. del. E. C. (in the caption)",
+   "makers": [
+    "coues"
+   ]
+  },
+  "coues-fig122": {
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "box": [
+    59.5,
+    34.6,
+    92.5,
+    55.0
+   ],
+   "width": 480,
+   "lettering": "Ad nat. del. E. C. (in the caption)",
+   "makers": [
+    "coues"
+   ]
+  },
+  "coues-fig25": {
+   "volume": "coues1903-1",
+   "leaf": 156,
+   "box": [
+    12.0,
+    28.4,
+    95.0,
+    65.9
+   ],
+   "width": 1000,
+   "lettering": "none",
+   "makers": [],
+   "makers_not_named": "no name on the figure or in its caption"
+  },
+  "coues-fig460": {
+   "volume": "coues1903-2",
+   "leaf": 149,
+   "box": [
+    3.5,
+    24.4,
+    94.0,
+    71.18
+   ],
+   "width": 640,
+   "lettering": "From Brehm (in the caption)",
+   "makers": [],
+   "makers_not_named": "the caption says “From Brehm” (his “Thierleben”, from which the publishers took the cut); who drew it is not named, and no name was read on the cut"
+  },
+  "coues-fig409": {
+   "volume": "coues1903-2",
+   "leaf": 76,
+   "box": [
+    9.5,
+    28.3,
+    60.3,
+    49.17
+   ],
+   "width": 480,
+   "lettering": "Ad. nat. del. E. C. (in the caption)",
+   "makers": [
+    "coues"
+   ]
+  },
+  "cassin-plate2": {
+   "volume": "cassin1856",
+   "leaf": 30,
+   "page": "Plate 2",
+   "box": [
+    12.5,
+    8.8,
+    96.5,
+    82.4
+   ],
+   "width": 640,
+   "trim": false,
+   "lettering": "Geo. G. White, del.; Drawn on stone by W. E. Hitchcock; Lith. Printed & Col'd by J. T. Bowen, Philad. (below the picture)",
+   "makers": [
+    "white",
+    "hitchcock",
+    "bowen"
+   ]
+  },
+  "beal-plate4": {
+   "volume": "beal1911",
+   "leaf": 53,
+   "page": "Plate IV",
+   "box": [
+    3.2,
+    5.6,
+    94.0,
+    89.0
+   ],
+   "width": 640,
+   "trim": false,
+   "lettering": "signed Louis Agassiz Fuertes in the picture; Breuker & Kessler Co. Lith. Phila. below it",
+   "makers": [
+    "fuertes"
+   ]
+  },
+  "saunders-p181": {
+   "volume": "saunders1899",
+   "leaf": 347,
+   "box": [
+    17.0,
+    7.8,
+    75.0,
+    35.8
+   ],
+   "width": 640,
+   "lettering": "none read",
+   "makers": [],
+   "makers_not_named": "not named in the book; no name was read on the cut"
+  },
+  "saunders-p225": {
+   "volume": "saunders1899",
+   "leaf": 411,
+   "box": [
+    13.0,
+    7.0,
+    75.0,
+    44.5
+   ],
+   "pad": 50,
+   "width": 640,
+   "lettering": "none read",
+   "makers": [],
+   "makers_not_named": "not named in the book; no name was read on the cut"
+  },
+  "coues-fig625": {
+   "volume": "coues1903-2",
+   "leaf": 374,
+   "box": [
+    9.5,
+    27.2,
+    93.2,
+    64.4
+   ],
+   "width": 640,
+   "lettering": "signed D. G. Elliot and Edwin Sheppard in the picture; From “Wild Fowl of North America,” by D. G. Elliot (in the caption)",
+   "makers": [
+    "elliot",
+    "sheppard"
+   ]
+  }
+ }
+}

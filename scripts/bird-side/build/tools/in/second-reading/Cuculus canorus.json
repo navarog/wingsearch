@@ -1,0 +1,68 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "1104. Cuculus canorus. The Cuckoo."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Decimal points raised (6·7, 7·3, ·8, 1·25). The i-dot of 'tail' is not visible (worn).",
+   "words": "Length about 13; tail 6·7 to 7·3; wing 8 to 9, and occasionally longer; tarsus ·8; bill from gape 1·25."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "i-dots of 'migratory' and 'Australia' not visible (worn).",
+   "words": "A migratory bird found at one season or another throughout the greater part of the Old World and even in Australia."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "i-dots of 'in' (after Cuckoo,) and of 'is' (southward is) not visible (worn).",
+   "words": "The Cuckoo, in the months from July to April, may be found in almost any part of India, Ceylon, or Burma, but to the southward is of rare occurrence."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The acute accent on the a of Godávari is clearly printed. i-dots of the first 'is', 'Baluchistan', 'breeding-season' and 'period' not visible (worn).",
+   "words": "It is common throughout the Himalayas and the hills of Afghanistan and Baluchistan in the breeding-season, May and June, but it has been found at the same period, April, May, and June, by several observers, by myself amongst others, in the forest country between Chutia Nagpur and the Godávari, so that it probably breeds there."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "i-dots of 'this', 'in' (common in), 'bird' and 'it' not visible (worn).",
+   "words": "Wardlaw Ramsay found this species common in Karennee in March, and Oates shot a very young bird in Pegu on August 8th, so it probably breeds in the Burmese hills."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "The food of the Cuckoo consists of caterpillars, grubs, worms, and soft-bodied insects."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Not certain: in 'swift' the i has no visible dot and the f is a damaged sort without its hook, so that the word looks like 'swıtt'; the i-dot of 'like' is also not visible. Nothing else differs.",
+   "words": "The flight is swift and singularly like that of a Hawk."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The i-dot of the last i in 'bisyllabic' is not visible (worn).",
+   "words": "The bisyllabic call, from which the bird derives its name in many languages, is only heard in the breeding-season, and is peculiar to the male bird."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Not certain: the f of 'of' at the end of the first line (eggs of) is damaged and looks like a t ('ot'). i-dots of 'is' (India, is), of the second i in 'similis' and of the i in 'Oreicola' are not visible (worn).",
+   "words": "The breeding-season, in India, is in May and June, and eggs of this bird have been found in the nests of Pipits (Oreocorys sylvanus and Anthus similis), Bush-Chats (Pratincola caprata, P. maura, Oreicola ferrea), and the Magpie-Robin (Copsychus saularis)."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Not certain: the n of the last 'and' (red and pale) is worn and looks like a u ('aud'). i-dots of 'pinker' and 'yellowish' not visible (worn).",
+   "words": "The eggs vary greatly in colour, some are much pinker than others; the ground-colour varies from white to pink, spotted, streaked, and mottled with brownish or yellowish red and pale purple."
+  },
+  "names-1": {
+   "same": true,
+   "note": "The acute accent on the u of Dún is clearly printed.",
+   "words": "The European Cuckoo, Jerdon; Phuphu, H., Dehra Dún; Kupwah, Kumaun; Kukku, Lepcha; Akku, Bhot."
+  },
+  "cap60-1": {
+   "same": true,
+   "note": "Not certain: the fraction at the end is a very small stacked fraction (one mark over another with a bar between); it looks like 1 over 1 but the figures cannot be read for certain. The print sets it upright-stacked, the words as ¹⁄₁. The capital C before 'canorus' is badly worn and looks like an opening bracket with a raised tick; the i-dot of 'Fig' is not visible.",
+   "words": "Fig. 60.—Head of C. canorus, ¹⁄₁"
+  }
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardeola ralloides",
+ "common": "Squacco Heron",
+ "card": {
+  "id": 230,
+  "common": "Squacco Heron",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 86,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "In mating displays, male squacco herons erect their long showy plume feathers.",
+  "power": "Gain 1 face-up [card] that can live in [wetland].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 611,
+   "page": "377",
+   "lines": [
+    [
+     611,
+     2
+    ],
+    [
+     611,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 611,
+     "page": "377",
+     "text_layer": "THE SQUACCO HERON. Ardea ralloides, Scopoli.",
+     "text": "THE SQUACCO HERON. Ardea ralloídes, Scopoli.",
+     "differences": [
+      {
+       "text_layer": "Ardea ralloides",
+       "scan": "Ardea ralloídes"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Squacco Heron”, Ardea ralloides, Scopoli: the card's bird under an older genus name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n610/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 611,
+   "page": "377",
+   "lines": [
+    [
+     611,
+     16
+    ],
+    [
+     611,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 611,
+     "page": "377",
+     "text_layer": "On the Continent the Squacco Heron is only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France; but it is not uncommon in the valley of the Loire, where I believe it breeds.",
+     "text": "On the Continent the Squacco Heron is only a straggler to Poland, Northern Germany, Denmark, Holland, Belgium and the north of France; but it is not uncommon in the valley of the Loire, where I believe it breeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n610/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n610/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 611,
+   "page": "377",
+   "lines": [
+    [
+     611,
+     19
+    ],
+    [
+     612,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 611,
+     "page": "377",
+     "text_layer": "South of that line and of the Alpine ranges, it is generally distributed in suitable localities throughout Central and",
+     "text": "South of that line and of the Alpine ranges, it is generally distributed in suitable localities throughout Central and",
+     "differences": []
+    },
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "Southern Europe, from spring to autumn.",
+     "text": "Southern Europe, from spring to autumn.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n610/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n610/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     3
+    ],
+    [
+     612,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "From the Canaries we find it numerous and resident in North Africa — including Egypt, and it inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal; while the late Sir Edward Newton obtained it in Madagascar.",
+     "text": "From the Canaries we find it numerous and resident in North Africa—including Egypt, and it inhabits that vast continent as far south as Namaqua Land, the Transvaal and Natal; while the late Sir Edward Newton obtained it in Madagascar.",
+     "differences": [
+      {
+       "text_layer": "Africa — including",
+       "scan": "Africa—including"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     7
+    ],
+    [
+     612,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "Persia appears to be its eastern limit in Asia.",
+     "text": "Persia appears to be its eastern limit in Asia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     8
+    ],
+    [
+     612,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "The Squacco Heron breeds in colonies, in company with other members of the family; building a slight nest of sticks, on bushes or trees in flooded marshes.",
+     "text": "The Squacco Heron breeds in colonies, in company with other members of the family; building a slight nest of sticks, on bushes or trees in flooded marshes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     13
+    ],
+    [
+     612,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "The 4-6 eggs are greenish-blue — smaller and darker than those of the Buff-backed Heron: measurements i\"5 by i\"i in.",
+     "text": "The 4–6 eggs are greenish-blue—smaller and darker than those of the Buff-backed Heron: measurements 1·5 by 1·1 in.",
+     "differences": [
+      {
+       "text_layer": "greenish-blue — smaller",
+       "scan": "greenish-blue—smaller"
+      },
+      {
+       "text_layer": "i\"5 by i\"i in",
+       "scan": "1·5 by 1·1 in"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     15
+    ],
+    [
+     612,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "Li its breeding-haunts this species is very pugnacious towards its congeners.",
+     "text": "In its breeding-haunts this species is very pugnacious towards its congeners.",
+     "differences": [
+      {
+       "text_layer": "Li its",
+       "scan": "In its"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     16
+    ],
+    [
+     612,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "The food consists largely of water-beetles and other insects, small crabs, molluscs, frogs, minute fish, and occasionally small mammals: an entire shrew having been found in the crop of one examined by the late Mr. Rodd.",
+     "text": "The food consists largely of water-beetles and other insects, small crabs, molluscs, frogs, minute fish, and occasionally small mammals: an entire shrew having been found in the crop of one examined by the late Mr. Rodd.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     19
+    ],
+    [
+     612,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "In its habits this bird is somewhat inactive, passing the greater portion of the day in one position, the head being drawn in between the shoulders like that of a Bittern",
+     "text": "In its habits this bird is somewhat inactive, passing the greater portion of the day in one position, the head being drawn in between the shoulders like that of a Bittern",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     36
+    ],
+    [
+     612,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "Length 20 in.; wing 9 in.",
+     "text": "Length 20 in.; wing 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     36
+    ],
+    [
+     612,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "Length 20 in.",
+     "text": "Length 20 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "label": "Length",
+   "value": "20",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "50.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     36
+    ],
+    [
+     612,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "wing 9 in.",
+     "text": "wing 9 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "9",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     24
+    ],
+    [
+     612,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "It is usually very silent, but occasionally utters a harsh rarr.",
+     "text": "It is usually very silent, but occasionally utters a harsh rarr.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 612,
+   "page": "378",
+   "lines": [
+    [
+     612,
+     29
+    ],
+    [
+     612,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 612,
+     "page": "378",
+     "text_layer": "The adult in breeding-plumage has the head and hind neck pale buff, streaked with dark lines; the occiput furnished with eight or nine long lanceolate plumes, which are pure white in the centre and margined with black; sides and front of the neck warm buff; back more vinaceous; dorsal plumes elongated and filamentous; wing-coverts pale buff; rest of plumage white; bill cobalt-blue at the base, black at the point; lores naked and green; irides yellow; legs yellowish-pink; soles yellow.",
+     "text": "The adult in breeding-plumage has the head and hind neck pale buff, streaked with dark lines; the occiput furnished with eight or nine long lanceolate plumes, which are pure white in the centre and margined with black; sides and front of the neck warm buff; back more vinaceous; dorsal plumes elongated and filamentous; wing-coverts pale buff; rest of plumage white; bill cobalt-blue at the base, black at the point; lores naked and green; irides yellow; legs yellowish-pink; soles yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n611/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range3",
+     "range4",
+     "nest1",
+     "nest3",
+     "nest4",
+     "food1",
+     "habits1",
+     "size1",
+     "number1",
+     "number2",
+     "voice1",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 612,
+   "parts": [
+    [
+     "Seebohm and Young",
+     "in 1897."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 612,
+   "parts": [
+    [
+     "The adult in",
+     "soles yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 612,
+   "parts": [
+    [
+     "In the immature",
+     "the back."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "range4",
+  "nest1",
+  "nest3",
+  "nest4",
+  "food1",
+  "habits1",
+  "size1",
+  "number1",
+  "number2",
+  "voice1",
+  "look1"
+ ]
+}

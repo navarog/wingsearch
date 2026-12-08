@@ -1,0 +1,26 @@
+{
+ "bird": "Colaptes auratus",
+ "files": {
+  "sections/wikipedia/Northern_flicker.html": {
+   "url": "https://en.wikipedia.org/wiki/Northern_flicker",
+   "fetched": "2026-12-06T15:16:31Z",
+   "bytes": 334056,
+   "sha256": "3a444fd6d29f52e2824d5d9d190d40570df7b3e18d750d370ab29b6c48a02028",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q16819.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16819.json",
+   "fetched": "2026-12-05T02:44:03Z",
+   "bytes": 149819,
+   "sha256": "5d87ed2bd966aace2aab93937a402389b9e26bd6809afdd3923e42bc418ed4df",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q16819.html": {
+   "url": "https://www.wikidata.org/wiki/Q16819",
+   "fetched": "2026-12-06T15:16:42Z",
+   "bytes": 548640,
+   "sha256": "3074de29e423811fdf7fa4a9a218252729bb01674222b2df136b30ab04c6e073",
+   "licence": "CC0 1.0"
+  }
+ }
+}

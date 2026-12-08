@@ -1,0 +1,29 @@
+{
+ "bird": "Xenicus gilviventris",
+ "fills": [
+  {
+   "area": "NZ-CAN",
+   "kind": "lives",
+   "words": "the Canterbury Province",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-OTA",
+   "kind": "lives",
+   "words": "in the Otago Province",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in the Southern Alps",
+   "why": "a range of mountains, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the Black Peak",
+   "why": "a mountain peak; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "bird": "Anthornis melanura",
+ "readings": [
+  {
+   "icon": "lorc/dripping-honey",
+   "word": "honey",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a piece of honeycomb seen from the front: a cluster of six-sided cells, some open and some filled, with thick drops of honey running down from the lower edge (could also be: a drawing of a chemical molecule (rings of six) with drips, or dripping wax; honeycomb with honey is much likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a honeycomb with thick drops of honey running from it, so honey itself is shown and is easy to recognise.",
+   "round": "701"
+  }
+ ]
+}

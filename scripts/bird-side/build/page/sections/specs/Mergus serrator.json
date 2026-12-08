@@ -1,0 +1,864 @@
+{
+ "bird": "Mergus serrator",
+ "slug": "red-breasted-merganser",
+ "name": "Red-Breasted Merganser",
+ "sources": {
+  "wikipedia": "Red-breasted_merganser",
+  "wikidata": "Q189609"
+ },
+ "why": [
+  "The lead is the bill with its saw edges: Wikipedia’s article comes back to it in its opening, in its description and in what serrator means, and the 1899 book has an Irish name for the bird that is taken from it. The fast flight, the other thing the article notes the bird for, is drawn under Behaviour as the two speeds of one clocked male.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, a male’s weight against a female’s, the two speeds. Food has lines and no pictures, because the build holds no picture of a fish, the main food. The clutch is the 1899 book’s alone. The map is the book’s, with Norway and Northern America added for sentences of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf743",
+  "alt": "An old black-and-white engraving of two ducks with long, thin bills, both facing left. One swims in front, with a dark head, a pale collar and white patches on its wing; the other stands on a rock behind it, with a paler head and a short crest at the back of the head.",
+  "credit": "From Saunders, 1899, p. 473, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The saw bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its long, thin, red bill has edges like a saw.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Etymology/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "These saw-like points let it keep hold of slippery fish, the prey it takes most often.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It hunts under water: it dives from the surface and chases the animals that live there.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The serrator in its scientific name, Mergus serrator, is Latin for a sawyer; the word comes in the end from serra, a saw. It is meant for the bill.",
+      "on": [
+       "wp:Etymology/p1/s2",
+       "wp:Etymology/p1/s3",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "51–64",
+        "unit": "cm",
+        "as": "51–64 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "66–74",
+        "unit": "cm",
+        "as": "66–74 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, on Wikidata",
+       "stat": {
+        "id": "span-wd",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure; that is 87 cm."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "950–1,350",
+         "unit": "g",
+         "as": "950–1,350 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "800–1,100",
+         "unit": "g",
+         "as": "800–1,100 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "On average the males are slightly larger."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It wears a spiky crest. A male’s head is dark and shines green; his neck is white, his breast rusty, his back black and his underside white.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown female is greyish brown, with a rusty head. Young birds look like females, but with a shorter crest and slightly smaller white patches on the wings.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on freshwater lakes and rivers. Each year it migrates from there to winter quarters that are mostly on the coast.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers salt water. The common merganser, which is similar and closely related, prefers fresh water, but the two often overlap.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly small fish, and also worms, crustaceans, amphibians and insects that live in water.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says it feeds by day, chiefly on small fish, trout and young salmon among them.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest3",
+        "from": "seldom more than 10 in number",
+        "to": "seldom more than 10 in number"
+       },
+       "whose": "An 1899 book’s words."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–35",
+        "unit": "days",
+        "as": "28 to 35 days",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "How long an egg is",
+       "stat": {
+        "id": "egg-l",
+        "fig": "5.8–6.8",
+        "unit": "cm",
+        "as": "5.8–6.8 cm",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Once hatched, the young are out of the nest within",
+       "stat": {
+        "id": "leave",
+        "fig": "24",
+        "unit": "hours",
+        "as": "24 hours",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests on the ground, in a sheltered place near water. Often that is close to a sea coast or an estuary, but far from always.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book found the nest well hidden in heather, brushwood or long grass, and lined with drab-coloured down.",
+      "on": [
+       "nest2",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1899 book: the eggs are drab with a greenish tinge, and are usually laid in the later part of May.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This duck is noted for how fast it flies.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s airspeed",
+        "stat": {
+         "id": "sp-air",
+         "fig": "130",
+         "unit": "km/h",
+         "as": "130 km/h",
+         "on": [
+          "wp:Behaviour/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "The same male, over land",
+        "other": true,
+        "stat": {
+         "id": "sp-land",
+         "fig": "160",
+         "unit": "km/h",
+         "as": "160 km/h",
+         "on": [
+          "wp:Behaviour/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Both speeds are of one male, clocked when an aeroplane flushed a group of the birds."
+     }
+    },
+    {
+     "line": {
+      "id": "disp1",
+      "say": "Courting males stretch, bend and pull in their necks to a steady beat, often several in time together, showing their crests now fanned, now straight.",
+      "on": [
+       "wp:Display/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "disp1b",
+      "say": "Females watch from close by to choose a mate. Often they chase the males, or even attack them.",
+      "on": [
+       "wp:Display/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A courting male’s call is like a cat’s meow; the female’s is a rasping “prrak prrak”. In flight the female gives a harsh “gruk”. At other times the bird is largely silent.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:Voice/p1/s2",
+       "wp:Voice/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "during the winter along the shores of England and Wales",
+       "to": "during the winter along the shores of England and Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "In Scotland it is resident",
+       "to": "In Scotland it is resident"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest1",
+       "from": "In Ireland",
+       "to": "In Ireland"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "nest1",
+       "from": "it nests regularly on most of the large loughs",
+       "to": "it nests regularly on most of the large loughs"
+      }
+     },
+     {
+      "area": [
+       "GRL",
+       "ISL",
+       "FRO",
+       "su-RUE"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map4",
+       "word": "habitat2",
+       "from": "This species breeds in Greenland",
+       "to": "Northern Russia"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "voice1",
+       "from": "It ranges across Northern Siberia",
+       "to": "It ranges across Northern Siberia"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "abundant in the Hebrides and Orkneys",
+       "to": "less frequent in the Shetlands"
+      },
+      "why": "three groups of islands; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "Scandinavia",
+       "to": "Scandinavia"
+      },
+      "why": "the book writes only “Scandinavia” here and names no country of it"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "on the islands of the Baltic",
+       "to": "along its southern shores"
+      },
+      "why": "islands and shores of a sea, where the book has it breed only sparingly; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat3",
+       "from": "the lakes and large rivers of the Continent",
+       "to": "the waters of Algeria and Egypt"
+      },
+      "why": "the book writes only “the Continent” and names no land of it; the Mediterranean is a sea; and “as far as the waters of Algeria and Egypt” is a limit"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "voice1",
+       "from": "to the Pacific in summer",
+       "to": "to Japan and China in winter"
+      },
+      "why": "limits (“to”): the book says how far it ranges in summer and in winter, not that it is found all through Japan or China; the first is an ocean"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "voice1",
+       "from": "only a single example",
+       "to": "is on record"
+      },
+      "why": "one bird on record: the book calls it exceedingly rare in India, or overlooked there"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range2",
+       "from": "In America it inhabits the northern districts",
+       "to": "extends to the Bermudas"
+      },
+      "why": "the northern districts of a continent, told by a direction and a line of latitude, and a limit (“extends to”) for the winter range; the map draws whole areas and no such line"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England, Wales and the two parts of Russia are each filled whole, though the book names only their shores or their north. For its Ireland, Ireland and Northern Ireland are both filled. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat1",
+     "nest1",
+     "habitat2",
+     "voice1",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-northern-america",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p1/s1",
+      "from": "northern North America"
+     }
+    },
+    {
+     "area": "NOR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Migration/p1/s2",
+      "from": "Norway"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; sentences of Wikipedia’s add Norway and Northern America. That area is filled whole, though the first line below gives only the north of North America; of Europe, only the lands in the legend are drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Much of the Northern Hemisphere is its home, from temperate lands to the subarctic. Its breeding places lie in Greenland, Europe, the north of North America and the Palearctic.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is mostly a migrant: birds that breed in the north winter further south, on coastal waters.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In parts of north-western Europe with an oceanic climate its birds largely stay all year or move only short distances: Britain, Ireland, Iceland, Norway and islands of the Baltic Sea.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "An 1899 book has it migrate in winter as far as the waters of Algeria and Egypt, and range in winter to Japan and China.",
+      "on": [
+       "habitat3",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is widespread and common, and its numbers worldwide are stable. In some areas, though, they may be going down.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Among the threats: wetlands are destroyed, so it loses habitat; it is exposed to toxins such as lead and pesticides; and it gets caught as bycatch in commercial fishing.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Anglers and fish farmers, who see it as a competitor, have persecuted it too; in Britain, Scotland above all, illegal persecution is significant.",
+      "on": [
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "A treaty on migratory birds between Canada and the United States counts it as a game bird. So it has some protection, yet in North America it may be hunted in some seasons and places.",
+      "on": [
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Only males show the red breast of the bird’s name, and only while they wear breeding plumage.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book calls its flesh extremely unpalatable: very bad to eat.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When someone comes near a family, an 1899 book says, the father soon leaves. The mother stays with her young, diving and doubling in the water “with marvellous rapidity”.",
+      "on": [
+       "nest4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Mergus, the first word of its scientific name, is Latin. Pliny and other Roman writers used the word for a water bird; which one is not specified.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758, under the name it still has: Mergus serrator.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Ireland, an 1899 book says, it was known as “Sheld-Duck”, and occasionally, from its sharp serrated bill, as “Spear-Wigeon”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The display is done while swimming; it begins in the middle of November and lasts until June, rarely July.",
+   "on": [
+    "wp:Display/p1/s2"
+   ],
+   "why": "the page stood at 60 statements; the display itself is told"
+  },
+  {
+   "say": "Outside the breeding season it gathers in flocks; the flocks of the spring journey are mostly smaller than those of autumn and winter.",
+   "on": [
+    "wp:Migration/p1/s3"
+   ],
+   "why": "the page stood at 60 statements; a plain fact of many ducks"
+  },
+  {
+   "say": "An agreement to conserve the migratory waterbirds of Africa and Eurasia (AEWA) covers it.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "a treaty’s long name; Conservation has four tiles"
+  },
+  {
+   "say": "Hunters take little interest in it, and relatively few of the birds are shot.",
+   "on": [
+    "wp:Conservation/p1/s4"
+   ],
+   "why": "the page stood at 60 statements; the line on hunting says that it is allowed"
+  },
+  {
+   "say": "It has no subspecies. Greenland’s birds were once sometimes set apart as one, for being very slightly larger on average; that is not accepted now.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Of the birds of its genus, Mergus, it is the one found most regularly on salt water.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "Habitat says already that it prefers salt water"
+  },
+  {
+   "say": "An egg’s width is 4.3 to 4.7 cm.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the egg’s length is shown; the page stood at 60 statements"
+  },
+  {
+   "say": "An 1899 book measures the eggs “2·5 by 1·7 in.”",
+   "on": [
+    "nest3"
+   ],
+   "why": "the book’s measure stands inside a quotation and is no number of the data; at 6.35 by 4.3 cm it lies within the article’s two spans"
+  },
+  {
+   "say": "An 1899 book gives the grown male red eyes, a long thread-like crest and reddish-orange legs and toes.",
+   "on": [
+    "look1"
+   ],
+   "why": "Size and look has four tiles"
+  },
+  {
+   "say": "An 1899 book: it swims very low, and on land, a Mr. Chapman said, it sits nearly upright.",
+   "on": [
+    "habits1"
+   ],
+   "why": "weighed as a fun fact; three stand already"
+  },
+  {
+   "say": "An 1899 book found it generally spread along the shores of England and Wales in winter, not fond of inland waters then, though sometimes seen far up tidal rivers.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the map’s legend shows the winter shores in the book’s words, and Habitat says that it prefers salt water"
+  },
+  {
+   "say": "An 1899 book measured the folded wing: 24.1 cm in a male, only 22.9 cm in a female.",
+   "on": [
+    "number2",
+    "number3"
+   ],
+   "why": "a ruler of male and female stands already, for the weights"
+  },
+  {
+   "say": "An 1899 book gives a male’s length as 24 inches, which is 61.0 cm.",
+   "on": [
+    "number1"
+   ],
+   "why": "inside the article’s span of lengths; the page stood at 60 statements"
+  },
+  {
+   "say": "An 1899 book: in Ireland hundreds may sometimes be seen together in severe weather.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a note on one land in the 1890s"
+  },
+  {
+   "say": "An 1899 book: the nest may lie at the end of a small tunnel into thick briars, sometimes in the burrow of a Sheld-Duck, or in Iceland among broken lava.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the small line on the nest keeps the book’s other places"
+  },
+  {
+   "say": "A female common merganser shows more contrast between head and breast, and a light chin patch that this bird lacks.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "about telling two birds apart; hard without a picture of both"
+  },
+  {
+   "say": "Wikidata: an adult male weighs 1.135 kg, an adult female 908 g.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "both lie inside Wikipedia’s spans, which stand on the ruler"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives 66–74 cm, Wikidata 0.87 metre (its source is a paper on the flight speeds of birds), which is 87 cm and lies above Wikipedia’s span; the card prints 78. Wikipedia’s stands first, Wikidata’s beside it under its own name, and the ruler draws Wikipedia’s.",
+  "The length: the 1899 book’s 24 inches (61.0 cm, a male) lies inside Wikipedia’s 51–64 cm and is not shown; it is among the candidates.",
+  "The weight: Wikidata’s adult male (1.135 kg) and adult female (908 g) lie inside Wikipedia’s two spans and are not shown. Wikidata’s 72 gram is marked “birth weight” and is not shown.",
+  "The clutch: the article gives none. The 1899 book’s “seldom more than 10 in number” stands as the figure, in the book’s words.",
+  "The lead: the saw-edged bill is taken as what the bird is known for; the fast flight, which the card’s own line is about, stands under Behaviour.",
+  "The speeds: one sentence gives one male two speeds, an airspeed and a speed over land, measured when an aeroplane put a group to flight. The page shows both as the sentence names them and does not say which is the bird’s own doing; the figures in miles are left out.",
+  "The book’s Goosander: the 1899 book sets this bird against the Goosander, the article against the common merganser. No source in hand says that the two names mean one bird, so the page uses the article’s name alone.",
+  "Food: no food pictures. The main food is small fish, for which the build has no picture; a frog and a beetle alone under Food would mislead.",
+  "The map, the British Islands: England and Wales are “Winters”, Scotland “All year”, Ireland “Breeds”, each for the book’s own word. The book’s Ireland is the whole island and fills both Ireland and Northern Ireland. The article has the birds of Britain and Ireland largely staying all year; the map keeps the book’s words and the third line under it gives the article’s.",
+  "The map, Russia: the book names Northern Russia as a breeding land and, apart from it, Northern Siberia as where the bird ranges in summer. Russia in Europe is filled as “Breeds” and Russia in Asia as “Lives”, each whole.",
+  "The map, not drawn for the book: Scandinavia (no country named), the Continent, the Baltic, the Mediterranean with Algeria and Egypt (a limit), Japan and China (limits of the range in winter; a reader took the words to mean that the bird does reach them then, and the small line under Range says so), India (one bird on record), America’s northern districts and the Bermudas (a limit).",
+  "The map, from Wikipedia: Norway is filled as “Lives” for the sentence that lists it among the lands where the birds largely stay; “All year” was not taken because of the sentence’s “largely”. The area Northern America (Canada, the United States, Greenland, Bermuda and Saint Pierre and Miquelon in the map’s set) is filled as “Breeds” for the article’s words on the north of North America, by the clause “part” (a first reader doubted the clause “named”, since the area holds the whole United States): the smaller area was taken, since the whole continent in the set reaches to Panama. Bermuda, which the book gives as the end of the winter range, lies inside that fill.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The article’s opening also speaks of a threat from lost habitat in some areas; that is no listing, and the first line of Conservation rests on it.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The Palearctic is named in the first line of Range as the article names it; no source in hand explains the word, so the page does not.",
+  "Length: the page stands at 60 statements; the cuts made for it are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p2/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

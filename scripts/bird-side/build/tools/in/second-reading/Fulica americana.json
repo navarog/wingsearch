@@ -1,0 +1,134 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "america'na",
+     "picture_has": "america′na",
+     "class": "accent"
+    }
+   ],
+   "note": "The stress mark is in the words and at the right place (after the a), but set as a straight typewriter apostrophe; the print has a slanted stroke like a prime. Form of the mark only (akin to the class quotes). All letters, figures and punctuation agree. The names are printed in capitals and small capitals, taken as type style. Three names break at a line end at their hyphen (MARSH-/HEN, MEADOW-/HEN, and MUD-/HEN after Coot or); the words keep the hyphen, as in MUD-HEN, MOOR-HEN, POND-HEN printed within a line; the print alone cannot show whether the hyphen belongs to the name. WA-/TER-HEN is a divided word.",
+   "words": "F. america'na. (Figs. 604, 605.) American Coot. Water-hen. Mud-hen. Marsh-hen. Moor-hen. Meadow-hen. Pond-hen. Mud-coot. White-billed Coot or Mud-hen. Ivory-billed Coot. White-bill. Hen-bill. Crow-bill.",
+   "then": "kept: the mark after “america” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+  },
+  "s-2": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (SEA-CROW.), taken as type style.",
+   "words": "Sea-crow."
+  },
+  "s-3": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (POND-CROW.), taken as type style.",
+   "words": "Pond-crow."
+  },
+  "s-4": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (CROW-DUCK.), taken as type style.",
+   "words": "Crow-duck."
+  },
+  "s-5": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (BLUE PETER.), taken as type style.",
+   "words": "Blue Peter."
+  },
+  "s-6": {
+   "same": true,
+   "note": "Printed in capitals and small capitals (FLUSTERER.), taken as type style.",
+   "words": "Flusterer."
+  },
+  "s-7": {
+   "same": true,
+   "note": "Printed in capitals and small capitals, taken as type style; the d of d’eau is a small capital (lower case) and the apostrophe is curly, as in the words.",
+   "words": "Splatterer. Shuffler. Pelick. Pull-doo (Poule d’eau)."
+  },
+  "look-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Dark slate-color, paler or grayish below, blackening on head and neck, tinged with olive on the back."
+  },
+  "white-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "white-2": {
+   "same": true,
+   "words": "Crissum, whole edge of wing, and tips of secondaries, white."
+  },
+  "bill-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "bill-2": {
+   "same": true,
+   "note": "yellowish-green breaks at the line end at its hyphen (yellowish-/green); the words keep the hyphen.",
+   "words": "Bill white or flesh-color, marked with reddish-black near end and at base of frontal plate; feet dull olivaceous or livid yellowish-green; iris carmine; claws black."
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young similar, paler and duller, with much white on under parts; the shield undeveloped; the bill obscured with a dingy shade, and without the reddish spots."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 14.00–16.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 23.00–27.00"
+  },
+  "plate-1": {
+   "same": true,
+   "words": "The frontal plate is much smaller in this than in some other species, in which it covers all the forehead; it is said to swell in the breeding season after a shrunken winter state."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Entire temperate North America, even to Alaska and sometimes Greenland; Mexico, Central America, and West Indies; abundant; breeds throughout its range; migratory northerly; resident in the South."
+  },
+  "habitat-1": {
+   "same": true,
+   "words": "Inhabits during the breeding season, and mostly at other times, reedy sloughs, pools, and sluggish streams, seeking safety in concealment rather than by flight."
+  },
+  "nest-1": {
+   "same": true,
+   "note": "The picture also shows, at the right of its first two lines, the caption of Fig. 605, which is no part of the text. Double quotation marks about floating are curly in the print as in the words.",
+   "words": "Nesting most like that of Grebes; a hollowed heap of bits of dead reeds, just out of the water, sometimes “floating” in the sense that the mass of broken-down reeds upon which it rests lies on the water, but sometimes on dry ground a little away from water."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs about a"
+  },
+  "eggs-2": {
+   "same": true,
+   "note": "A small speck touches the d of dozen at the left margin; not type.",
+   "words": "dozen,"
+  },
+  "chicks-1": {
+   "same": true,
+   "words": "The young hatch covered with black down, fantastically striped with bright orange-red, the bill vermilion tipped with black."
+  },
+  "cap604-1": {
+   "same": true,
+   "note": "FIG. is in small capitals (type style).",
+   "words": "Fig. 604. — American Coot, nat. size. (L. A. Fuertes.)"
+  },
+  "cap605-1": {
+   "same": true,
+   "note": "FIG. is in small capitals (type style).",
+   "words": "Fig. 605. — American Coot, right foot."
+  },
+  "cap605-2": {
+   "same": true,
+   "words": "(L. A."
+  },
+  "cap605-3": {
+   "same": true,
+   "words": "Fuertes.)"
+  },
+  "eggslook-1": {
+   "same": true,
+   "note": "All words, hyphens (clay-color, pin-heads), commas, the curly apostrophe in hen’s and the closing full stop agree with the print. Two small scan blemishes, neither changing the reading: the m of 'sometimes' is slightly broken (looks a little like 'in'), and the l of 'larger' has a speck at its top. The cut-out shows more before ('dozen, 1.75-2.00 × 1.20-1.35,') and after ('The young hatch ...'), which was not compared.",
+   "words": "shaped like an average hen’s egg, clear clay-color, uniformly and minutely dotted with dark brown and neutral tint, usually like pin-heads, sometimes in larger blotches."
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "coues1903-1-leaf539",
+ "volume": "coues1903-1",
+ "leaf": 539,
+ "page": "483",
+ "page_from": "the scan data",
+ "source": "keytonorthameric01coue/n536_w1200.jpg",
+ "source_sha256": "b4bfad22c0efed89f12fba92b0072480d63a31840c5b0cfc3c46c5be9e793c7d",
+ "source_size": [
+  2195,
+  3532
+ ],
+ "box_set_by_eye": [
+  758,
+  860,
+  2090,
+  1560
+ ],
+ "cut": [
+  758,
+  860,
+  2090,
+  1560
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-1-leaf539.webp",
+ "size": [
+  640,
+  336
+ ],
+ "bytes": 27972,
+ "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+ "lettering": "Sheppard del. Nichols sc. (in the caption)",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+  "makers": [
+   "sheppard",
+   "nichols"
+  ],
+  "published": 1903
+ }
+}

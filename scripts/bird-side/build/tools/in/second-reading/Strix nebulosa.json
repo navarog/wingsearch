@@ -1,0 +1,64 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters and punctuation agree. The stress mark after 'cine' is printed as a short slanted stroke (like a prime); the words give a straight apostrophe in the same place. The two English names are in capitals and small capitals.",
+   "words": "S. cine'rea. (Lat. cinerea, ashy.) Great Gray Owl. Spectral Owl."
+  },
+  "feet-1": {
+   "same": true,
+   "words": "Feet completely feathered to claws; bill and eyes yellow;"
+  },
+  "above-1": {
+   "same": true,
+   "words": "Entire upper parts dark brown, mottled with grayish-white in confused and intricate pattern, reducible in general to dissipation of bars."
+  },
+  "disc-1": {
+   "same": true,
+   "words": "The great facial disc watered with dark brown and light gray in regular rings concentric with each eye, the outermost ring dark brown and stronger than the rest, bounded below with a ragged white collar."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 2 feet or more"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent about 5 feet"
+  },
+  "immense-1": {
+   "same": true,
+   "words": "An immense Owl, one of the largest of all,"
+  },
+  "range-1": {
+   "same": true,
+   "note": "'N. Am.,' and 'U. S.' are printed with the full stops and a space between the letters, as in the words.",
+   "words": "inhabiting Northern N. Am., straying irregularly south into the U. S. in winter, to southern New England, New York, New Jersey, Ohio, Illinois, Dakota, Montana, Wyoming, Idaho, Oregon, and northern California; common in wooded regions of the fur countries and Alaska, but not frequenting the barren grounds."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "Nest in trees, of sticks, mosses, and feathers;"
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs 2, 3, or 4,"
+  },
+  "eggslook-1": {
+   "same": true,
+   "note": "'apparent' is divided at a line end; the apostrophe in bird's is a curved (typeset) one, as in the words.",
+   "words": "not equal-ended and rather small for the bird’s apparent dimensions, about 2.15 × 1.70,"
+  },
+  "season-1": {
+   "same": true,
+   "words": "laid from April to July."
+  },
+  "wood-1": {
+   "same": true,
+   "words": "Like others of the genus it is a wood Owl;"
+  },
+  "prey-1": {
+   "same": true,
+   "words": "while its prowess enables it to prey upon creatures up to the size of Grouse and Hares."
+  }
+ }
+}

@@ -1,0 +1,579 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Rallus elegans",
+ "common": "King Rail",
+ "card": {
+  "id": 158,
+  "common": "King Rail",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 51,
+  "egg_limit": 6.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "King rails declined 90% from 1966 to 2015, due to habitat loss and pesticide runoff.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 334,
+   "page": "854",
+   "lines": [
+    [
+     334,
+     47
+    ],
+    [
+     334,
+     48
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "854",
+     "text_layer": "R. e'legans. (Lat. elegans, choice.) King Rail. Great Red-breasted Rail. Freshwater Marsh-hen.",
+     "text": "R. e'legans. (Lat. elegans, choice.) King Rail. Great Red-breasted Rail. Fresh-water Marsh-hen.",
+     "differences": [
+      {
+       "text_layer": "Freshwater",
+       "scan": "Fresh-water"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "R. elegans, “King Rail”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at again on the cut-out, the point after “King Rail” stands a little above the foot of the line, where the points after the heading's other names (“Great Red-breasted Rail.”, “Fresh-water Marsh-hen.”) stand on it; between two names of a heading this book sets a full stop everywhere; it is read as a full stop that printed high, and that reading is not certain (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "King Rail.",
+        "picture_has": "KING RAIL· (the point after RAIL stands above the baseline, like a raised point)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The point after KING RAIL sits visibly higher than the other full stops of the line (after legans, choice, RED-BREASTED RAIL and MARSH-HEN, which are on the baseline). It may be a full stop that printed high, but it looks like a raised point and I cannot tell for certain. The stress mark after the e of e'legans is a short straight upright stroke in the print; the words have a straight mark in the same place. The names are in capitals and small capitals (type style) and their large capitals agree with the words. The print has FRESH- at a line end and WATER on the next line, so it cannot show whether that hyphen belongs to the word or only divides it at the line end.",
+      "words": "R. e'legans. (Lat. elegans, choice.) King Rail. Great Red-breasted Rail. Fresh-water Marsh-hen.",
+      "then": "kept: looked at again on the cut-out, the point after “King Rail” stands a little above the foot of the line, where the points after the heading's other names (“Great Red-breasted Rail.”, “Fresh-water Marsh-hen.”) stand on it; between two names of a heading this book sets a full stop everywhere; it is read as a full stop that printed high, and that reading is not certain (written by the builder's hand into this bird's file: the merge tool has no entry for a later bird)"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "like",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 334,
+   "page": "854",
+   "lines": [
+    [
+     334,
+     48
+    ],
+    [
+     334,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "854",
+     "text_layer": "With a general resemblance to crepitans, but larger and much more brightly colored.",
+     "text": "With a general resemblance to crepitans, but larger and much more brightly colored.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 334,
+   "page": "854",
+   "lines": [
+    [
+     334,
+     49
+    ],
+    [
+     335,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "854",
+     "text_layer": "Adult ^ 9 • Above, distinctly streaked with brownish-black and tawny-olive, the darker color being the central field of each feather; becoming rich chestnut on wing-coverts,",
+     "text": "Adult ♂ ♀: Above, distinctly streaked with brownish-black and tawny-olive, the darker color being the central field of each feather; becoming rich chestnut on wing-coverts,",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9 •",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 335,
+     "page": "855",
+     "text_layer": "and plain dark brown on hind-neck and top of head.",
+     "text": "and plain dark brown on hind-neck and top of head.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "below",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 334,
+   "page": "854",
+   "lines": [
+    [
+     334,
+     49
+    ],
+    [
+     335,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "854",
+     "text_layer": "Adult ^ 9 •",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9 •",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 335,
+     "page": "855",
+     "text_layer": "Below, rich rufous or cinnamon -red, brightest on breast, fading on throat and belly; a line of the same over eye, and dusky line through eye; h)wer eyelid white. Flanks and lining of wings blackish, broadly and distinctly barred with white;",
+     "text": "Below, rich rufous or cinnamon-red, brightest on breast, fading on throat and belly; a line of the same over eye, and dusky line through eye; lower eyelid white. Flanks and lining of wings blackish, broadly and distinctly barred with white;",
+     "differences": [
+      {
+       "text_layer": "cinnamon -red",
+       "scan": "cinnamon-red"
+      },
+      {
+       "text_layer": "h)wer",
+       "scan": "lower"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n333/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 335,
+   "page": "855",
+   "lines": [
+    [
+     335,
+     7
+    ],
+    [
+     335,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "855",
+     "text_layer": "Length 17.(M)-l!l.(M>",
+     "text": "Length 17.00–19.00",
+     "differences": [
+      {
+       "text_layer": "17.(M)-l!l.(M>",
+       "scan": "17.00–19.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up"
+   ],
+   "label": "Length",
+   "value": "17.00–19.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2–48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 335,
+   "page": "855",
+   "lines": [
+    [
+     335,
+     7
+    ],
+    [
+     335,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "855",
+     "text_layer": "extent il.-UKMJo.CM)",
+     "text": "extent 23.00–25.00",
+     "differences": [
+      {
+       "text_layer": "il.-UKMJo.CM)",
+       "scan": "23.00–25.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "23.00–25.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "58.4–63.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 335,
+   "page": "855",
+   "lines": [
+    [
+     335,
+     8
+    ],
+    [
+     336,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 335,
+     "page": "855",
+     "text_layer": "Kasteru V. S., mther southerly, Te.\\-as to the Middl<' St:ii.'< n';:nl;irly. N.w Kul'Imh.I and Dutaii.. .Msually: in the",
+     "text": "Eastern U. S., rather southerly, Texas to the Middle States regularly, New England and Ontario casually; in the",
+     "differences": [
+      {
+       "text_layer": "Kasteru V. S., mther",
+       "scan": "Eastern U. S., rather"
+      },
+      {
+       "text_layer": "Te.\\-as to the Middl<' St:ii.'< n';:nl;irly. N.w Kul'Imh.I and Dutaii.. .Msually:",
+       "scan": "Texas to the Middle States regularly, New England and Ontario casually;"
+      }
+     ]
+    },
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "interior to Missouri, Kansas, Nebraska, Iowa, Wisconsin, and Michigan.",
+     "text": "interior to Missouri, Kansas, Nebraska, Iowa, Wisconsin, and Michigan.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n334/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winters",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     1
+    ],
+    [
+     336,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Winters in the South.",
+     "text": "Winters in the South.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     2
+    ],
+    [
+     336,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Inhabits preferably swamps and marslies above tide-water.",
+     "text": "Inhabits preferably swamps and marshes above tide-water.",
+     "differences": [
+      {
+       "text_layer": "marslies",
+       "scan": "marshes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 336,
+   "page": "856",
+   "lines": [
+    [
+     336,
+     2
+    ],
+    [
+     336,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 336,
+     "page": "856",
+     "text_layer": "Nesting siniihir to that of crepitans; eggs not distinguishable.",
+     "text": "Nesting similar to that of crepitans; eggs not distinguishable.",
+     "differences": [
+      {
+       "text_layer": "siniihir",
+       "scan": "similar"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n335/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "like",
+     "look",
+     "below",
+     "len",
+     "ext",
+     "range",
+     "winters",
+     "habitat",
+     "nest"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 335,
+   "parts": [
+    [
+     "Length 17.(M)-l!l.(M>; extent",
+     "the .same."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers of their own"
+  }
+ ],
+ "uses": [
+  "like",
+  "look",
+  "below",
+  "len",
+  "ext",
+  "range",
+  "winters",
+  "habitat",
+  "nest"
+ ]
+}

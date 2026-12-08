@@ -1,0 +1,73 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE COMMON SNIPE. Second line: Latin name in a capital G and small capitals, GALLINAGO CŒLÉSTIS, with the Œ ligature and an acute accent on the E of the second word; no accent is to be seen on GALLINAGO at this size of picture. Then '(Frenzel).'",
+   "words": "THE COMMON SNIPE. Gallinago cœléstis (Frenzel)."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "'moor-' / 'lands' is divided at a line end; read as one word.",
+   "words": "This species still breeds in England and Wales wherever drainage has not abolished the localities suited to its habits, and it is comparatively abundant in the marshes of Suffolk, Norfolk and Lincolnshire, while it is generally distributed on the northern moorlands, and up to a considerable elevation in Scotland and Ireland."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'Færoes' has the æ ligature in print.",
+   "words": "The Snipe is said to have occurred in South Greenland, and is fairly abundant as a breeding-species in Iceland, the Færoes, and throughout northern and temperate Europe down to the marshes of Northern Italy."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "On passage or as a winter-visitor it is found in the Atlantic Islands, as well as on the African side of the Mediterranean basin; it ascends the Nile valley to Abyssinia, and reaches Aden; while on the west side it occurs in Senegambia."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In Asia, south of 70° N. in Siberia, it breeds down to the lofty table-lands of Yarkand, crosses the great central ranges on migration, and is found in winter"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "as far as the Moluccas."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print has curly single quotation marks round 'bleating' (set with a space inside each mark); the words have the same curly marks.",
+   "words": "During the breeding-season both sexes of the Snipe produce, while on the wing and especially towards evening, a drumming or ‘bleating’ sound, which appears to be chiefly due to the action of the wings, slightly assisted by the expanded tail-feathers."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Long dashes before 'usually' and after 'bird'; raised points in 1·6 and 1·1.",
+   "words": "In April, though exceptionally in March, a slight nest in a tuft of grass, heather or bunch of rushes, or on the open moor, is prepared; the eggs—usually 4 in number and very large for the size of the bird—are yellowish- or greenish-white, blotched somewhat obliquely with several shades of brown: measurements 1·6 by 1·1 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The alarm-note—scape, scape, and chip, chip—is as well known as is the zig-zag flight of the bird on being flushed; when feeding, however, the Snipe may be sometimes approached unawares, and will then try to escape notice by squatting."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "As its food consists of worms, insects and small molluscs, the Snipe often becomes very thin during a continuance of frost; its average weight is 4 ozs."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 10·75 and 2·5.",
+   "words": "The tail-feathers are normally 14 in number; length of the bird 10·75 (bill 2·5), wing 5 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 5 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The apostrophe in 'Sabine’s' is curly in print and in the words.",
+   "words": "A detailed description is rendered unnecessary by the wood-cut; and space will be more profitably devoted to a vignette of the so-called Sabine’s Snipe, which is now generally admitted to be merely a dark form, seldom found outside the British Islands, wherein more than 60 examples have been obtained."
+  },
+  "visitors-1": {
+   "same": true,
+   "words": "The birds produced in the British Islands are few, however, compared to those which annually visit us in October and November, when many are killed by striking against the lanterns of lighthouses. These migrants, though they frequently shift their ground under the influence of the weather, often remain until March."
+  },
+  "length-1": {
+   "same": true,
+   "note": "Raised points in 10·75 and 2·5.",
+   "words": "length of the bird 10·75 (bill 2·5), wing 5 in."
+  }
+ }
+}

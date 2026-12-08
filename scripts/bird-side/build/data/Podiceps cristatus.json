@@ -1,0 +1,820 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Podiceps cristatus",
+ "common": "Great Crested Grebe",
+ "card": {
+  "id": 134,
+  "common": "Great Crested Grebe",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 65,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Great crested grebe parents will choose their favorite chicks and rear them individually.",
+  "power": "Draw 1 [card] for each empty card slot in this row. At the end of your turn, keep 1 and discard the rest.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 417,
+   "page": "353",
+   "lines": [
+    [
+     417,
+     1
+    ],
+    [
+     417,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "PODICEPS CRISTATUS. (GREAT CRESTED GREBE.)",
+     "text": "PODICEPS CRISTATUS. (GREAT CRESTED GREBE.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Podiceps cristatus, “Great Crested Grebe”: the card's bird",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 417,
+   "page": "353",
+   "lines": [
+    [
+     417,
+     18
+    ],
+    [
+     417,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "The feathers of the nape are produced in soft filamentous plumes, forming two black occipital crests, nearly 2 inches in length; the corresponding plumage of the neck is developed in a similar manner, forming a thick ruff of a beautiful silky texture, bright chestnut in its anterior portion and then jet black",
+     "text": "The feathers of the nape are produced in soft filamentous plumes, forming two black occipital crests, nearly 2 inches in length; the corresponding plumage of the neck is developed in a similar manner, forming a thick ruff of a beautiful silky texture, bright chestnut in its anterior portion and then jet black",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 417,
+   "page": "353",
+   "lines": [
+    [
+     417,
+     18
+    ],
+    [
+     417,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "Total length 22 inches; wing, from flexure, 7:5; bill, along the ridge 2°4, along the edge of lower mandible 3; tarsus 2°75; longest toe and claw 3°25.",
+     "text": "Total length 22 inches; wing, from flexure, 7·5; bill, along the ridge 2·4, along the edge of lower mandible 3; tarsus 2·75; longest toe and claw 3·25.",
+     "differences": [
+      {
+       "text_layer": "7:5",
+       "scan": "7·5"
+      },
+      {
+       "text_layer": "2°4",
+       "scan": "2·4"
+      },
+      {
+       "text_layer": "2°75",
+       "scan": "2·75"
+      },
+      {
+       "text_layer": "3°25",
+       "scan": "3·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 417,
+   "page": "353",
+   "lines": [
+    [
+     417,
+     18
+    ],
+    [
+     417,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 417,
+     "page": "353",
+     "text_layer": "Total length 22 inches",
+     "text": "Total length 22 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n416/mode/1up"
+   ],
+   "label": "Total length, adult male",
+   "value": "22",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "55.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 418,
+   "page": "354",
+   "lines": [
+    [
+     418,
+     16
+    ],
+    [
+     418,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 418,
+     "page": "354",
+     "text_layer": "THE species described above is no doubt identical with that inhabiting Australia, and named Podiceps australis by Mr. Gould.",
+     "text": "The species described above is no doubt identical with that inhabiting Australia, and named Podiceps australis by Mr. Gould.",
+     "differences": [
+      {
+       "text_layer": "THE species",
+       "scan": "The species"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 418,
+   "page": "354",
+   "lines": [
+    [
+     418,
+     17
+    ],
+    [
+     418,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 418,
+     "page": "354",
+     "text_layer": "On a careful comparison of specimens, however, I can see no reason for separating it from the well-known Podiceps cristatus of Europe; and I therefore agree with Dr. Finsch in the adoption of that name.",
+     "text": "On a careful comparison of specimens, however, I can see no reason for separating it from the well-known Podiceps cristatus of Europe; and I therefore agree with Dr. Finsch in the adoption of that name.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestling",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 418,
+   "page": "354",
+   "lines": [
+    [
+     418,
+     12
+    ],
+    [
+     418,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 418,
+     "page": "354",
+     "text_layer": "Nestling. Covered with soft down; the head, neck, and upper parts generally, pale buff, with numerous longitudinal stripes of black, which are broadest on the back; the underparts yellowish white. Bill yellow, crossed at the base and in the middle with black, changing to white near the tips of both mandibles; legs and feet light olive-brown.",
+     "text": "Nestling. Covered with soft down; the head, neck, and upper parts generally, pale buff, with numerous longitudinal stripes of black, which are broadest on the back; the underparts yellowish white. Bill yellow, crossed at the base and in the middle with black, changing to white near the tips of both mandibles; legs and feet light olive-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 421,
+   "page": "357",
+   "lines": [
+    [
+     421,
+     18
+    ],
+    [
+     421,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "357",
+     "text_layer": "According to my experience the eggs of this species are ovoido-elliptical in form, measuring 2-25 inches in length by 1:45 in breadth, and greenish white thickly smeared and stained with yellowish brown, and often presenting a very dirty appearance.",
+     "text": "According to my experience the eggs of this species are ovoido-elliptical in form, measuring 2·25 inches in length by 1·45 in breadth, and greenish white thickly smeared and stained with yellowish brown, and often presenting a very dirty appearance.",
+     "differences": [
+      {
+       "text_layer": "2-25",
+       "scan": "2·25"
+      },
+      {
+       "text_layer": "1:45",
+       "scan": "1·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size3",
+     "number1",
+     "name1",
+     "range1",
+     "nestling",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 417,
+   "parts": [
+    [
+     "Inrides red; bill",
+     "transparent horn-colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 418,
+   "parts": [
+    [
+     "Bill yellow, crossed",
+     "light olive-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 418,
+   "parts": [
+    [
+     "The specimen on",
+     "the underparts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 418,
+   "parts": [
+    [
+     "Dr. Hector considers",
+     "ever shot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 418,
+   "parts": [
+    [
+     "On a comparison",
+     "the ear-coverts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 418,
+   "parts": [
+    [
+     "Mr. Travers has",
+     "* Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 418,
+   "parts": [
+    "Instit. 1869, vol. ii. p. 388."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 419,
+   "parts": [
+    [
+     "The water of",
+     "frozen over."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 419,
+   "parts": [
+    [
+     "They are but",
+     "water. ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 419,
+   "parts": [
+    [
+     "Whether this discoloration",
+     "prepared to say."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 419,
+   "parts": [
+    [
+     "“Tt has been",
+     "parent birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 419,
+   "parts": [
+    [
+     "J. C. Atkinson,",
+     "all over."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 419,
+   "parts": [
+    [
+     "He worked at",
+     "upon it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 419,
+   "parts": [
+    [
+     "I am, however,",
+     "assimilated BAD"
+    ],
+    {
+     "leaf": 420,
+     "p": [
+      "in general colour",
+      "close search."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 420,
+   "parts": [
+    [
+     "Before the actual",
+     "unusual circumstances."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 420,
+   "parts": [
+    [
+     "“The New-Zealand bird,",
+     "are not."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 420,
+   "parts": [
+    [
+     "The children of",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 420,
+   "parts": [
+    [
+     "When they do",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 420,
+   "parts": [
+    [
+     "“The eggs do",
+     "produced chicks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 420,
+   "parts": [
+    [
+     "This added material",
+     "become addled."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 420,
+   "parts": [
+    [
+     "They take to",
+     "feeding them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 420,
+   "parts": [
+    [
+     "When engaged in",
+     "immersed, so as"
+    ],
+    {
+     "leaf": 421,
+     "p": "to leave nothing but the small head and neck visible.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 421,
+   "parts": [
+    [
+     "The habit of",
+     "referred to."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 421,
+   "parts": [
+    [
+     "Nor is the suggestion",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 421,
+   "parts": [
+    [
+     "“TJ have never",
+     "considerable size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 421,
+   "parts": [
+    [
+     "I visited the",
+     "recently occupied."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 421,
+   "parts": [
+    [
+     "According to my",
+     "dirty appearance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 419,
+   "parts": [
+    [
+     "Podiceps cristatus is found at all seasons",
+     "Spencer mountain-range"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 419,
+   "parts": [
+    [
+     "There are several",
+     "for life."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 419,
+   "parts": [
+    [
+     "These nests are",
+     "by diving."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 419,
+   "parts": [
+    [
+     "The eggs are usually three in number",
+     "completely discoloured."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 420,
+   "parts": [
+    [
+     "Both the male and female Grebe",
+     "to feed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 420,
+   "parts": [
+    [
+     "When the water of the lake is rising",
+     "the flood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 420,
+   "parts": [
+    [
+     "The young birds are of a greyish colour",
+     "usual in the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size3",
+  "number1",
+  "name1",
+  "range1",
+  "nestling",
+  "eggs"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "bird": "Falco mexicanus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "abundant in western U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. into Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "lives",
+   "words": "Alberta, British Columbia and Saskatchewan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "lives",
+   "words": "Alberta, British Columbia and Saskatchewan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-SK",
+   "kind": "lives",
+   "words": "Alberta, British Columbia and Saskatchewan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "especially on the Plains",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "E. occasionally to Illinois",
+   "why": "a limit (“E. … to”), and the book has the bird come so far only occasionally; Illinois lies inside the main part of the United States, which is filled whole",
+   "fact": "nd2"
+  },
+  {
+   "words": "from Montana at lat. 49° to Arizona and S. California",
+   "why": "the ends of a stretch (“from … to”), which are limits; the three states lie inside the main part of the United States, which is already filled",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. Three things to know: (1) the stress mark after 'melo' is printed as a thin slanted prime-like stroke (′), the words give a straight apostrophe ('); (2) the print divides SILVER- / TONGUE at a line end, so the print cannot show whether the hyphen belongs to the name (Silver-tongue) or only to the line break (Silvertongue); 'tongue' has no large initial; (3) the Greek word is small: an iota subscript under the omega and an acute on the iota are seen, as in the words, but they are at the limit of what the cut-out shows. English names are in capitals and small capitals, taken as type style; double quotation marks and apostrophe are curly in the print as in the words.",
+   "words": "M. melo'dia. (Gr. μελῳδία, melodia, Lat. melodia, a noun, meaning melody, or a melodious song. The adj. would be meloda or melodicus. Figs. 281, 282.) Song Sparrow. Silver-tongue. “Everybody’s Darling.”"
+  },
+  "g-1": {
+   "same": true,
+   "note": "Heading word in full capitals MELOSPI′ZA. as in the words; the stress mark is printed as a slanted prime-like stroke (′), the words give a straight apostrophe ('). Greek accents (acute on the epsilon of the first word, acute on the iota of the second) are seen as in the words; the Greek is small. SONG SPARROWS is in capitals and small capitals, taken as type style.",
+   "words": "MELOSPI'ZA. (Gr. μέλος, melos, song, melody, and σπίζα, spiza, name of some Finch in Aristotle.) Song Sparrows."
+  },
+  "look-1": {
+   "same": true,
+   "note": "The print divides 'brown-' / 'edged' at a line end; the words give 'brown-edged' with the hyphen, parallel to 'black-centred' in the same line. 'maxil-' / 'lary' is divided at a line end and is one word in the words.",
+   "words": "Below, white, slightly shaded with brownish on flanks and crissum; with numerous black-centred, brown-edged streaks across breast and along sides, usually forming a pectoral blotch and coalescing into maxillary stripes bounding white throat"
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Length 5.90–6.50, usually 6.30; extent 8.25–9.25, usually 8.50–9.00; wing 2.40–2.75, usually about 2.60; tail nearer 3.00. ♀ averaging near the lesser dimensions, but the species remarkably constant in size, form, and coloring."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "Eastern U. S. and Canada; breeds in nearly all its range, wintering nearly throughout; one of the common winter Sparrows of the Middle States."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "A very abundant bird everywhere in shrubbery and tangle, garden, orchard, and park, as well as swamp and brake."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "A hearty, sunny songster, whose quivering pipe is often tuned to the most dreary scenes; the limpid notes being one of the few snatches of bird melody that enlivens winter."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The range 0.75–0.85 is divided at the line end after the dash. The figure caption stands to the right of these lines and is not part of the words.",
+   "words": "Nesting various, usually near the ground in bush or grass tuft, or on the ground: eggs 4–6, 0.75–0.85 × 0.55–0.60, greenish or grayish-white, endlessly varied with browns, from reddish to chocolate as surface-markings, and lavender or purplish shell-markings, either speckled, blotched, or clouded; no general effect describable in few words."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Two or three broods may be reared."
+  },
+  "cap281-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Fig. 281.",
+     "picture_has": "not in the cut-out; it begins at the dash",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out shows '— Song Sparrow. (L. A. Fuertes.)', which agrees with the words from the dash onward. 'Fig. 281.' could not be compared.",
+   "words": "Fig. 281. — Song Sparrow. (L. A. Fuertes.)",
+   "then": "NOT YET LOOKED AT"
+  },
+  "cap282-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Fig. 282. —",
+     "picture_has": "only the right-hand end of a dash at the left edge; 'Fig. 282.' is not in the cut-out",
+     "class": "missing from the picture"
+    },
+    {
+     "words_have": "Nichols sc.)",
+     "picture_has": "not in the cut-out; it ends at 'del.'",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out shows only the line 'Song Sparrow, reduced. (Sheppard del.', which agrees with the words. The whole caption can be read in another cut-out of this bird, nest1-1.png, where it stands as 'FIG. 282. — Song Sparrow, reduced. (Sheppard del. / Nichols sc.)' (FIG. in capital and small capitals), agreeing with the words.",
+   "words": "Fig. 282. — Song Sparrow, reduced. (Sheppard del. Nichols sc.)",
+   "then": "NOT YET LOOKED AT"
+  },
+  "g_type-1": {
+   "same": true,
+   "note": "Double quotation marks and apostrophe are curly in the print as in the words; the dash after the closing quotation mark is a long dash set with spaces. 'look-' / 'ing' is divided at a line end.",
+   "words": "The type of the genus is the familiar and beloved Song Sparrow, which the authors of Citizen Bird call “Everybody’s Darling”—a bird of constant characters in the East, but which in the West is split into numerous geographical races, some of them looking so different from typical melodia that they have been considered as distinct species, and even placed in other genera."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The range is divided at the line end after the dash: '5.90–' / '6.50'.",
+   "words": "Length 5.90–6.50, usually 6.30"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 8.25–9.25, usually 8.50–9.00"
+  }
+ }
+}

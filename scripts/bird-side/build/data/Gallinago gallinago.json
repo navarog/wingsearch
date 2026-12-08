@@ -1,0 +1,737 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gallinago gallinago",
+ "common": "Common Snipe",
+ "card": {
+  "id": 504,
+  "common": "Common Snipe",
+  "set": "promoEurope",
+  "points": 3.0,
+  "wingspan_cm": 46,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Snipes use their tail feathers to create a drumming sound while diving during courtship.",
+  "power": "For each type of action you used this round, draw 1 [card] from the deck. Keep 1 or tuck 1 behind this bird, and discard the rest.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 873,
+   "page": "573",
+   "lines": [
+    [
+     873,
+     1
+    ],
+    [
+     873,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 873,
+     "page": "573",
+     "text_layer": "THE COMMON SNIPE. Gallinago ccelestis (Frenzel).",
+     "text": "THE COMMON SNIPE. Gallinago cœléstis (Frenzel).",
+     "differences": [
+      {
+       "text_layer": "ccelestis",
+       "scan": "cœléstis"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Snipe”, Gallinago cœlestis (Frenzel): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 873,
+   "page": "573",
+   "lines": [
+    [
+     873,
+     3
+    ],
+    [
+     873,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 873,
+     "page": "573",
+     "text_layer": "This species still breeds in England and Wales wherever drainage has not abolished the localities suited to its habits, and it is comparatively abundant in the marshes of Suffolk, Norfolk and Lincolnshire, while it is generally distributed on the northern moorlands, and up to a considerable elevation in Scotland and Ireland.",
+     "text": "This species still breeds in England and Wales wherever drainage has not abolished the localities suited to its habits, and it is comparatively abundant in the marshes of Suffolk, Norfolk and Lincolnshire, while it is generally distributed on the northern moorlands, and up to a considerable elevation in Scotland and Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 873,
+   "page": "573",
+   "lines": [
+    [
+     873,
+     13
+    ],
+    [
+     873,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 873,
+     "page": "573",
+     "text_layer": "The Snipe is said to have occurred in South Greenland, and is fairly abundant as a breeding-species in Iceland, the Faeroes, and throughout northern and temperate Europe down to the marshes of Northern Italy.",
+     "text": "The Snipe is said to have occurred in South Greenland, and is fairly abundant as a breeding-species in Iceland, the Færoes, and throughout northern and temperate Europe down to the marshes of Northern Italy.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 873,
+   "page": "573",
+   "lines": [
+    [
+     873,
+     16
+    ],
+    [
+     873,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 873,
+     "page": "573",
+     "text_layer": "On passage or as a winter-visitor it is found in the Atlantic Islands, as well as on the African side of the Mediterranean basin; it ascends the Nile valley to Abyssinia, and reaches Aden; while on the west side it occurs in Senegambia.",
+     "text": "On passage or as a winter-visitor it is found in the Atlantic Islands, as well as on the African side of the Mediterranean basin; it ascends the Nile valley to Abyssinia, and reaches Aden; while on the west side it occurs in Senegambia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 873,
+   "page": "573",
+   "lines": [
+    [
+     873,
+     19
+    ],
+    [
+     874,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 873,
+     "page": "573",
+     "text_layer": "In Asia, south of 70° N. in Siberia, it breeds down to the lofty table-lands of Yarkand, crosses the great central ranges on migration, and is found in winter",
+     "text": "In Asia, south of 70° N. in Siberia, it breeds down to the lofty table-lands of Yarkand, crosses the great central ranges on migration, and is found in winter",
+     "differences": []
+    },
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "as far as the Moluccas.",
+     "text": "as far as the Moluccas.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     4
+    ],
+    [
+     874,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "During the breeding-season both sexes of the Snipe produce, while on the wing and especially towards evening, a drumming or ' bleating ' sounds which appears to be chiefly due to the action of the wings, slightly assisted by the expanded tail-feathers.",
+     "text": "During the breeding-season both sexes of the Snipe produce, while on the wing and especially towards evening, a drumming or ‘bleating’ sound, which appears to be chiefly due to the action of the wings, slightly assisted by the expanded tail-feathers.",
+     "differences": [
+      {
+       "text_layer": "' bleating ' sounds which",
+       "scan": "‘bleating’ sound, which"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     7
+    ],
+    [
+     874,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "In April, though exceptionally in March, a slight nest in a tuft of grass, heather or bunch of rushes, or on the open moor, is prepared; the eggs — usually 4 in number and very large for the size of the bird — are yellowish- or greenish-white, blotched somewhat obliquely with several shades of brown: measurements i \"6 by i 'i in.",
+     "text": "In April, though exceptionally in March, a slight nest in a tuft of grass, heather or bunch of rushes, or on the open moor, is prepared; the eggs—usually 4 in number and very large for the size of the bird—are yellowish- or greenish-white, blotched somewhat obliquely with several shades of brown: measurements 1·6 by 1·1 in.",
+     "differences": [
+      {
+       "text_layer": "eggs — usually",
+       "scan": "eggs—usually"
+      },
+      {
+       "text_layer": "bird — are",
+       "scan": "bird—are"
+      },
+      {
+       "text_layer": "i \"6 by i 'i in.",
+       "scan": "1·6 by 1·1 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     12
+    ],
+    [
+     874,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "The alarm-note — scape, scape, and chip, chip — is as well known as is the zig-zag flight of the bird on being flushed; when feeding, however, the Snipe may be sometimes approached unawares, and will then try to escape notice by squatting.",
+     "text": "The alarm-note—scape, scape, and chip, chip—is as well known as is the zig-zag flight of the bird on being flushed; when feeding, however, the Snipe may be sometimes approached unawares, and will then try to escape notice by squatting.",
+     "differences": [
+      {
+       "text_layer": "The alarm-note — scape",
+       "scan": "The alarm-note—scape"
+      },
+      {
+       "text_layer": "chip — is",
+       "scan": "chip—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     18
+    ],
+    [
+     874,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "As its food consists of worms, insects and small molluscs, the Snipe often becomes very thin during a continuance of frost; its average weight is 4 ozs.",
+     "text": "As its food consists of worms, insects and small molluscs, the Snipe often becomes very thin during a continuance of frost; its average weight is 4 ozs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     21
+    ],
+    [
+     874,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "The tail-feathers are normally 14 in number; length of the bird 1075 (bill 2 \"5), wing 5 in.",
+     "text": "The tail-feathers are normally 14 in number; length of the bird 10·75 (bill 2·5), wing 5 in.",
+     "differences": [
+      {
+       "text_layer": "1075 (bill 2 \"5)",
+       "scan": "10·75 (bill 2·5)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     22
+    ],
+    [
+     874,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "wing 5 in.",
+     "text": "wing 5 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Wing",
+   "value": "5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     22
+    ],
+    [
+     874,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "A detailed description is rendered unnecessary by the wood-cut; and space will be more profitably devoted to a vignette of the so-called Sabine's Snipe, which is now generally admitted to be merely a dark form, seldom found outside the British Islands, wherein more than 60 examples have been obtained.",
+     "text": "A detailed description is rendered unnecessary by the wood-cut; and space will be more profitably devoted to a vignette of the so-called Sabine’s Snipe, which is now generally admitted to be merely a dark form, seldom found outside the British Islands, wherein more than 60 examples have been obtained.",
+     "differences": [
+      {
+       "text_layer": "Sabine's",
+       "scan": "Sabine’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "visitors",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 873,
+   "page": "573",
+   "lines": [
+    [
+     873,
+     7
+    ],
+    [
+     873,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 873,
+     "page": "573",
+     "text_layer": "The birds produced in the British Islands are few, however, compared to those which annually visit us in October and November, when many are killed by striking against the lanterns of lighthouses. These migrants, though they frequently shift their ground under the influence of the Aveather, often remain until March.",
+     "text": "The birds produced in the British Islands are few, however, compared to those which annually visit us in October and November, when many are killed by striking against the lanterns of lighthouses. These migrants, though they frequently shift their ground under the influence of the weather, often remain until March.",
+     "differences": [
+      {
+       "text_layer": "Aveather",
+       "scan": "weather"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n872/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "length",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 874,
+   "page": "574",
+   "lines": [
+    [
+     874,
+     21
+    ],
+    [
+     874,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 874,
+     "page": "574",
+     "text_layer": "length of the bird 1075 (bill 2 \"5), wing 5 in.",
+     "text": "length of the bird 10·75 (bill 2·5), wing 5 in.",
+     "differences": [
+      {
+       "text_layer": "1075 (bill 2 \"5)",
+       "scan": "10·75 (bill 2·5)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n873/mode/1up"
+   ],
+   "heading_note": "the line “COMMON SNIPE.” at the head of leaf 874 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Length",
+   "value": "10·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "nest1",
+     "range1",
+     "range2",
+     "nest2",
+     "nest3",
+     "food1",
+     "food2",
+     "size1",
+     "number1",
+     "voice1",
+     "visitors",
+     "length"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 874,
+   "parts": [
+    [
+     "A closely-allied species",
+     "the Bermudas."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 874,
+   "parts": [
+    [
+     "Occasionally it perches",
+     "limited experience."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "nest1",
+  "range1",
+  "range2",
+  "nest2",
+  "nest3",
+  "food1",
+  "food2",
+  "size1",
+  "number1",
+  "voice1",
+  "visitors",
+  "length"
+ ]
+}

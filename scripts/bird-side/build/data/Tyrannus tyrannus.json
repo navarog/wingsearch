@@ -1,0 +1,584 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tyrannus tyrannus",
+ "common": "Eastern Kingbird",
+ "card": {
+  "id": 104,
+  "common": "Eastern Kingbird",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 38,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The kingbird displays its orange crown while defending its territory.",
+  "power": "When another player plays a bird in their [forest], gain 1 [invertebrate] from the supply.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 569,
+   "page": "513",
+   "lines": [
+    [
+     569,
+     53
+    ],
+    [
+     569,
+     53
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 569,
+     "page": "513",
+     "text_layer": "Kingbird. Bee-biro. Bee-martin.",
+     "text": "Kingbird. Bee-bird. Bee-martin.",
+     "differences": [
+      {
+       "text_layer": "Bee-biro",
+       "scan": "Bee-bird"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "T. tyrannus, “Kingbird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n566/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     6
+    ],
+    [
+     570,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "Length about 8.00; extent 14.50; wing 4.50; tail 3.50, even or slightly rounded; bill small; under 1.00.",
+     "text": "Length about 8.00; extent 14.50; wing 4.50; tail 3.50, even or slightly rounded; bill small, under 1.00.",
+     "differences": [
+      {
+       "text_layer": "small; under",
+       "scan": "small, under"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     7
+    ],
+    [
+     570,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "Temperate N. Am., but chiefly U. S. to Rocky Mts.; rare or casual on the Pacific slope; N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°; abundant in summer; migratory mainly in April and September; breeds throughout itsrange; winters oti the southern border and beyond in some of the West Indies, and through Central Am. and S. Am. to Bolivia.",
+     "text": "Temperate N. Am., but chiefly U. S. to Rocky Mts.; rare or casual on the Pacific slope; N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°; abundant in summer; migratory mainly in April and September; breeds throughout its range; winters on the southern border and beyond in some of the West Indies, and through Central Am. and S. Am. to Bolivia.",
+     "differences": [
+      {
+       "text_layer": "itsrange",
+       "scan": "its range"
+      },
+      {
+       "text_layer": "oti the",
+       "scan": "on the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     19
+    ],
+    [
+     570,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "This trim and shapely ''martinet,\"' in severe black and white but with fiery pompon, is familiar to all, and equally noted for irritability, pugnacity, intrepidity, and its inveterate enmity to Crows, Hawks, and Owls, wliich it does not hesitate to attack, cither in defence of its nest or just to show its spunk; but in its turn it is attacked and sometimesworsted by the Hummingbird.",
+     "text": "This trim and shapely “martinet,” in severe black and white but with fiery pompon, is familiar to all, and equally noted for irritability, pugnacity, intrepidity, and its inveterate enmity to Crows, Hawks, and Owls, which it does not hesitate to attack, either in defence of its nest or just to show its spunk; but in its turn it is attacked and sometimes worsted by the Hummingbird.",
+     "differences": [
+      {
+       "text_layer": "''martinet,\"'",
+       "scan": "“martinet,”"
+      },
+      {
+       "text_layer": "wliich",
+       "scan": "which"
+      },
+      {
+       "text_layer": "cither",
+       "scan": "either"
+      },
+      {
+       "text_layer": "sometimesworsted",
+       "scan": "sometimes worsted"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     37
+    ],
+    [
+     570,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "Nest a conspicuous object in the orchard or by the wayside, on the horizontal bough of a tree, large, cupped, compactly woven and matted with fibrous^ and disintegrated vegetable substances; eggs 3-5, usually 3 or 4, rarely more, 0.85 to 1.05 long, averaging 0.95 X 0.72, white, rosy, or creamy, variously spotted or blotched in bold (often beautiful) pattern with reddish and darker brown surface-spots and lilac shell-markings.",
+     "text": "Nest a conspicuous object in the orchard or by the wayside, on the horizontal bough of a tree, large, cupped, compactly woven and matted with fibrous and disintegrated vegetable substances; eggs 3–5, usually 3 or 4, rarely more, 0.85 to 1.05 long, averaging 0.95 × 0.72, white, rosy, or creamy, variously spotted or blotched in bold (often beautiful) pattern with reddish and darker brown surface-spots and lilac shell-markings.",
+     "differences": [
+      {
+       "text_layer": "fibrous^ and",
+       "scan": "fibrous and"
+      },
+      {
+       "text_layer": "0.95 X 0.72",
+       "scan": "0.95 × 0.72"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     42
+    ],
+    [
+     570,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "The Kingbird destroys a thousand noxious insects for every bee it eats!",
+     "text": "The Kingbird destroys a thousand noxious insects for every bee it eats!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 569,
+   "page": "513",
+   "lines": [
+    [
+     569,
+     53
+    ],
+    [
+     570,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 569,
+     "page": "513",
+     "text_layer": "Adult $ 9: No olive nor decided yellow. Only two outer primaries obviously emarginate (fig. 343, b). Tail nearly even — if anything a little rounded. Blackish-ash, still darker or quite black on head,",
+     "text": "Adult ♂ ♀: No olive nor decided yellow. Only two outer primaries obviously emarginate (fig. 343, b). Tail nearly even — if anything a little rounded. Blackish-ash, still darker or quite black on head,",
+     "differences": [
+      {
+       "text_layer": "Adult $ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "crown with a flaming spot. Below, pure white, the breast shaded with plumbeous. Wings dusky, with much whitish edging. Tail black, broadly and sharply tipped with white, the outer feather sometimes edged with the same. Bill and feet black.",
+     "text": "crown with a flaming spot. Below, pure white, the breast shaded with plumbeous. Wings dusky, with much whitish edging. Tail black, broadly and sharply tipped with white, the outer feather sometimes edged with the same. Bill and feet black.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n566/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n566/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     42
+    ],
+    [
+     570,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "They are laid mostly in June, but in difi\"erent latitudes are found also in May and July.",
+     "text": "They are laid mostly in June, but in different latitudes are found also in May and July.",
+     "differences": [
+      {
+       "text_layer": "difi\"erent",
+       "scan": "different"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     6
+    ],
+    [
+     570,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "Length about 8.00",
+     "text": "Length about 8.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "label": "Length",
+   "value": "8.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     6
+    ],
+    [
+     570,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "extent 14.50",
+     "text": "extent 14.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "14.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap346",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 570,
+   "page": "514",
+   "lines": [
+    [
+     570,
+     52
+    ],
+    [
+     570,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 570,
+     "page": "514",
+     "text_layer": "Fig. 346. — Kingbird.",
+     "text": "Fig. 346. — Kingbird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n567/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account, below the heading of the next species in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "nest2",
+     "food1",
+     "look1",
+     "nest3",
+     "len",
+     "ext",
+     "cap346"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "nest2",
+  "food1",
+  "look1",
+  "nest3",
+  "len",
+  "ext",
+  "cap346"
+ ]
+}

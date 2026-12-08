@@ -537,14 +537,25 @@
       "wpw": "wp:Range_and_migration/p2/s3",
       "from": "Uruguay"
      }
+    },
+    {
+     "area": "BRA",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range_and_migration/p2/s3",
+      "from": "southern Brazil"
+     }
     }
    ],
    "map_note": {
-    "text": "The north of the map is filled from a book of 1903: Canada and the United States with Alaska, each whole, though the bird breeds in the west. Argentina and Uruguay are filled for a sentence of Wikipedia’s; southern Brazil, which that sentence also names, is not drawn.",
+    "text": "The north of the map is filled from a book of 1903: Canada and the United States with Alaska, each whole, though the bird breeds in the west. Argentina, Uruguay and Brazil are filled for a sentence of Wikipedia’s; Brazil is filled whole, though that sentence names only its south.",
     "of": [
      "map1",
      "mapw1",
      "mapw2",
+     "mapw3",
      "rng2",
      "rng3"
     ]
@@ -785,7 +796,7 @@
   "Weights: Wikipedia’s sentence gives averages of 0.81 kg (male) and 1.15 kg (female); Wikidata gives 808 gram and 1.109 kilogram, each citing a paper. The page shows Wikipedia’s two; Wikidata’s are not shown (two units, and they say nearly the same).",
   "Wikidata’s wingspan (127) cites the Handbook of the Birds of the World: not shown. Wikipedia’s 117–137 cm stands on the face, the 1903 book’s male and female measures in its box.",
   "The clutch: Wikipedia says one to four eggs, averaging two to three; the 1903 book “usually 2”. Both are shown, the book’s right under the figure.",
-  "The map (the book’s “Western N. Am.”) fills Canada, the main United States and Alaska whole, and nothing in South America. S1: two fills are added from Wikipedia’s sentence wp:Range_and_migration/p2/s3, Argentina and Uruguay as “winters”; “southern Brazil” names a part of a country and is not drawn. The breeding states that Wikipedia names (Arizona, New Mexico […] others) lie inside the book’s fill and are not added. map_note is true of the map without those fills; map_note_with_wikipedia is the line for the map with them.",
+  "The map (the book’s “Western N. Am.”) fills Canada, the main United States and Alaska whole, and nothing in South America. S1: three fills are added from Wikipedia’s sentence wp:Range_and_migration/p2/s3, Argentina, Uruguay and Brazil as “winters”; “southern Brazil” names a part of a country, and the country is filled whole (the rule of the named lands, ruled by the owner on 6 Dec 2026). The breeding states that Wikipedia names (Arizona, New Mexico […] others) lie inside the book’s fill and are not added. map_note is true of the map without those fills; map_note_with_wikipedia is the line for the map with them.",
   "S3: the article says the IUCN does not consider the bird threatened and names no year; nothing to add to Wikidata’s Least Concern. California’s own listing as threatened since 1983 stands as a small line (con3b).",
   "“Second longest migrant […]” is given as “only Peregrine Falcons that nest in the Arctic migrate farther”.",
   "The first layout’s picture for this bird (the book’s fig. 469) shows the Buzzard of Europe, not this bird; it is not used here.",

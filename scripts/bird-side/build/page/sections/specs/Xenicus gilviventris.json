@@ -1,0 +1,754 @@
+{
+ "bird": "Xenicus gilviventris",
+ "slug": "new-zealand-rock-wren",
+ "name": "New Zealand Rock Wren",
+ "sources": {
+  "wikipedia": "New_Zealand_rock_wren",
+  "wikidata": "Q135589"
+ },
+ "why": [
+  "The lead is the mountain: the article calls the rock wren the one truly alpine bird of New Zealand and says it stays up through the winter, and the 1873 book has it met with at 8000 feet and, in its next sentence, constantly seen where plants are a few inches high. A child can picture a tiny bird under the snow.",
+  "The bird has a book and no picture. Where the sources give numbers they are drawn: the male’s weight against the female’s, the weeks on the eggs against the weeks of feeding, the fall of numbers in one mountain range. The book’s own measures stand in its own words and inches. The map is the book’s two provinces; what the article says beyond them stands in the lines under the map. The feathers of the nest are the first fun fact, not the lead: one sentence carries them."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bird of the high mountains",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "New Zealand has only one truly alpine bird, a bird that belongs to the high mountains: the rock wren.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it lives",
+       "stat": {
+        "id": "alt",
+        "fig": "900–2,500",
+        "unit": "m",
+        "as": "900–2500 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book has it seen",
+        "stat": {
+         "id": "alt-book",
+         "word": "size2",
+         "from": "at an elevation of 8000 feet",
+         "to": "at an elevation of 8000 feet"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Many alpine birds move lower down for the winter. Rock wrens do not: it seems they find shelter and food among fallen rocks, beneath the snow.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Where the plants grow only a few inches tall, an 1873 book says, it was constantly to be seen:",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "lead4b",
+      "quote": "size3",
+      "from": "fluttering over the loose rocks",
+      "to": "their larvæ"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, typically",
+       "stat": {
+        "id": "len",
+        "fig": "9",
+        "unit": "cm",
+        "as": "typically about 9 centimetres",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "Total length 3·75 inches",
+         "to": "Total length 3·75 inches"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male",
+        "stat": {
+         "id": "w-m",
+         "fig": "16",
+         "unit": "g",
+         "as": "around 16 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A female, also about",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "20",
+         "unit": "g",
+         "as": "females 20 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "How heavy it is. The female is the heavier of the two."
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It is a very small bird with long legs and rounded wings, and it has almost no tail.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1",
+      "say": "The male is greenish; his underside is pale and his flanks are yellow. The female tends to be browner, but how much the two differ changes from place to place.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "claw",
+      "say": "An 1873 book remarks on its hind toe: the claw is even longer than the toe itself, and much more developed than in X. longipes, a bird that frequents trees. The book sees in this a build specially fitted to the bird’s peculiar habits.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "tailbook",
+      "say": "The same book adds that nearly two thirds of the tail lies hidden under the feathers that cover it.",
+      "on": [
+       "size1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The places it likes best lie near the treeline: low scrub, slopes of loose stones (scree) and fallen rocks.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its mountain home is full of rocks to shelter among and thick with plants, and not many rodents can survive there.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1873 book: a Dr. Hector found it on mountain-sides in the Otago Province, among stunted plants.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "Old remains suggest that it also lived in lowland forest once, before Polynesian settlers came.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "size3",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p3/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour/p3/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1873 book. “Berries” and “seeds” are Wikipedia’s words; the bird takes those only sometimes."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is invertebrates, small animals without a backbone, which it takes on the ground. Now and then it eats seeds or berries, and even the nectar of flax flowers.",
+      "on": [
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is very much a bird of the ground: it feeds among fallen rocks, on open scree and in low scrub.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "Around three eggs",
+        "on": [
+         "wp:Behaviour/p2/s5"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Weeks the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "three weeks",
+        "on": [
+         "wp:Behaviour/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days a chick takes to fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "24",
+        "unit": "days",
+        "as": "about 24 days",
+        "on": [
+         "wp:Behaviour/p2/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "Feeding the chicks, at least",
+        "other": true,
+        "stat": {
+         "id": "fed",
+         "fig": "4",
+         "unit": "weeks",
+         "as": "at least 4 weeks",
+         "on": [
+          "wp:Behaviour/p2/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A pair keeps its territory all year round. Together the two build a large nest that is closed in, with a tunnel for the way in.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The lining is feathers, and often they come from birds of other species.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are laid late in spring.",
+      "on": [
+       "wp:Behaviour/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Flying is not its strength. It rarely goes farther than 30 m through the air, or higher than 2 m above the ground.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "On its long legs it would rather run and hop; its rounded wings serve for short flights only.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "As it hops and runs it bobs and flicks its wings, in a way that marks it out.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Three high-pitched notes make up its call. Now and then a pair calls as a duet.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-CAN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the Canterbury Province",
+       "to": "the Canterbury Province"
+      }
+     },
+     {
+      "area": "NZ-OTA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size2",
+       "from": "in the Otago Province",
+       "to": "in the Otago Province"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "in the Southern Alps",
+       "to": "in the Southern Alps"
+      },
+      "why": "a range of mountains, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "size2",
+       "from": "on the Black Peak",
+       "to": "on the Black Peak"
+      },
+      "why": "a mountain peak; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The two provinces are filled whole, though the 1873 book speaks only of their mountains. The Southern Alps and the Black Peak, which the book names too, are not drawn.",
+    "on": [
+     "range1",
+     "size2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873 and shows the two provinces it names, Canterbury and Otago. The Tasman Mountains, the Victoria Range and the Southern Alps, named in the second line below, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand’s South Island is the only place in the world where it lives.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Today it is found only high up in three mountain areas: the Tasman Mountains, in Northwest Nelson; Westland’s Victoria Range; and the Southern Alps.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are going down, because mammals brought in by people prey on it. Mice and stoats threaten it most: they eat the eggs and the young.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:Conservation/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A warming climate is a threat in the long run too: rats will then be able to move higher up the mountains.",
+      "on": [
+       "wp:Conservation/p3/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Drop in numbers in the Murchison Mountains, in two decades",
+       "stat": {
+        "id": "decline",
+        "fig": "44",
+        "unit": "%",
+        "as": "44%",
+        "on": [
+         "wp:Conservation/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Trapping predators has helped the wrens: their daily survival improved, and so did the share of eggs that hatched and of young that fledged.",
+      "on": [
+       "wp:Conservation/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "From 2008 to 2010, 40 rock wrens were moved to Secretary Island in Fiordland, where there are no rodents. A survey in 2010 found 12 birds without bands there, a sign that the wrens were breeding.",
+      "on": [
+       "wp:Conservation/p4/s1",
+       "wp:Conservation/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the 1930s Guthrie-Smith took 791 feathers out of a single nest. Most were weka feathers; some came from kea, kererū, kiwi and kākāpō.",
+      "on": [
+       "wp:Behaviour/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Rock wrens gather feathers so eagerly that people who wanted to know whether kākāpō lived nearby have searched rock wren nests for the feathers of those endangered parrots.",
+      "on": [
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Herbert Guthrie-Smith, who wrote in the 1930s, was glad to think that the rock wren would probably survive. Even weasels and rats, he thought, would hardly find enough prey in such lonely heights; with its cover and its food unchanged, the bird could be counted relatively safe.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p2/s1",
+       "wp:Conservation/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "It did not come true.",
+      "on": [
+       "wp:Conservation/p3/s1",
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "For 2022, a vote made the rock wren New Zealand’s Bird of the Year.",
+      "on": [
+       "wp:Conservation/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It has several Māori names. Pīwauwau means “little complaining bird”. Tuke means “twitch”, after the way it bobs. Mātuitui is a third.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Away from New Zealand it sometimes goes by the name rockwren, which tells it apart from North America’s rock wren, an unrelated bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book calls it the Rock-Wren. Its writer got his first specimens from Dr. Haast, who had discovered the bird in the Southern Alps. He described it as a new species and named it Xenicus haasti.",
+      "on": [
+       "H:s",
+       "range1",
+       "name1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "quote": "name1",
+      "from": "wishing thus to dedicate it",
+      "to": "science in New Zealand"
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It belongs to the New Zealand wrens, a family called Acanthisittidae. Only two of them survive: the rock wren and the rifleman.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Its closest relatives were the stout-legged wrens and, after them, the bushwren. All of them are extinct.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "When the upper Hollyford was studied in 2012–13, stoats were found to be raiding most of the nests.",
+   "on": [
+    "wp:Conservation/p3/s4"
+   ],
+   "why": "a detail of one valley; the line on the threats names the stoats, and Conservation has its four tiles"
+  },
+  {
+   "say": "Since Europeans settled the South Island the bird has become patchier; a study of more than 2,100 sightings from 1912 to 2005 found its area much smaller since the 1980s.",
+   "on": [
+    "wp:Conservation/p3/s2"
+   ],
+   "why": "the build has no unit word for sightings, and the fall of numbers in the Murchison Mountains says the same more plainly"
+  },
+  {
+   "say": "Secretary Island measures 8,140 ha and is the third-tallest island of New Zealand.",
+   "on": [
+    "wp:Conservation/p4/s1"
+   ],
+   "why": "about the island, not the bird; the line on the move keeps the birds moved and the birds found"
+  },
+  {
+   "say": "DNA of remains once taken for North Island birds proved closer to wrens of the southern South Island; the specimen is put down to a wrong label by its first collector.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the plan came to 62 statements; a story of a museum label is hard for a child of ten, and Range says plainly that the bird lives on the South Island alone"
+  },
+  {
+   "say": "Guthrie-Smith also held that deer, rabbits, opossums and other imported animals were unlikely to harm the rock wren.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "the fun fact keeps his weasels and rats, which are the nearer to what came true: stoats and mice"
+  },
+  {
+   "say": "The 1873 book’s other measures, in inches: the folded wing, the bill along its ridge and along the lower edge, the tarsus, the middle toe and the hind toe, each with its claw.",
+   "on": [
+    "size1"
+   ],
+   "why": "only the length has a figure of today beside it; a row of old measures is not for a child of ten. That the hind toe with its claw equals the middle toe with its claw agrees with the book’s remark on the claw, which is shown"
+  },
+  {
+   "say": "Wikidata gives a mass of 17.7 gram, marked as an adult weight, and one of 2.55 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ],
+   "why": "the adult figure names no sex and lies between the article’s male and female, so a third bar would only puzzle; what “birth weight” means for a bird the item does not say"
+  },
+  {
+   "say": "The article’s sentence on the 1930s nest names the weka as the bird most of the 791 feathers came from; a figure of 791 could stand large.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "the build knows no unit word “feathers”, so the number stands in a line (a request is written)"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “New Zealand rock wren”, the revision of 15 November 2026: no sentence, caption or box gives one. Wikidata, item Q135589, as it stood on 14 November 2026: no wingspan. Buller, 1873, pp. 117–118: the folded wing only (“wing, from flexure, 2·1”)."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives about 9 cm as typical, the 1873 book 3·75 inches for its specimen. The book’s measures are no figures of the build (they stand inside a quotation), so the page shows the inches as the book’s own words and does not turn them into metric; by the usual factor they come to about 9.5 cm, which agrees.",
+  "The weight: Wikipedia gives the male about 16 g and the female 20 g. The word for “about” stands before the male’s figure only; the page reads it of both and says so in the name of the female’s row. Wikidata’s adult weight of 17.7 gram (no sex named) lies between the two and is not shown; its 2.55 gram is marked “birth weight” and is not shown.",
+  "The clutch: Wikipedia has about three eggs. Wikidata’s “litter size” is 3.1, a number with a fraction and by its look a mean; it is not shown.",
+  "Days on the eggs: Wikipedia says three weeks. Wikidata gives 20 days and names the Handbook of the Birds of the World as its source, the printed forerunner of a Cornell work that this site links and never copies; the figure is not shown.",
+  "How high: Wikipedia gives 900 to 2,500 m for the zones the bird keeps to. The 1873 book tells of one man who met it on a peak at 8000 feet; that is one sighting, not a span, and it is shown under the figure as the book’s own words, in feet (about 2,440 m, inside Wikipedia’s span).",
+  "The book’s line in the lead: its sentence begins with “There”, which by the sentence before it points to the peak at 8000 feet. A first wording said “High up”; a second reader held that the sentence by itself does not say so. The line now keeps to the sentence’s own words (plants a few inches tall), and the 8000 feet stand right above it, under the figure.",
+  "The map: the 1873 book names two provinces of its day, Canterbury and Otago, and both are filled whole as “Lives”, by the rule of names. The province of 1873 and the region of today that the map’s set calls by the same name do not have quite the same bounds; the page takes the old name for the same land. The article places the bird over more of the South Island (Northwest Nelson, Westland, and Fiordland for the birds moved to an island). None of those is an area of the map’s set under that name, and a fill of the whole South Island for the article’s opening sentence would paint over both of the book’s fills, which the generator refuses. So the map shows less land than the lines under it name, and the line under the map says so.",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2021.3. No sentence of the article states a status of the rock wren; the article’s box says Endangered too, without a year. One sentence uses the word “endangered” of another bird, the kākāpō; it is named in status_read.",
+  "The names: the 1873 book heads its account with the scientific name the card has, and its writer tells that he had earlier named the bird Xenicus haasti. The passage does not say in so many words that the pioneer of science it honours is Dr. Haast; the page sets the book’s own words about the dedication right under the name and leaves the step to the reader. The article’s box credits today’s name to Pelzeln, 1867; that stands in no sentence and is not shown.",
+  "X. longipes: the 1873 book compares the hind claw with that of a tree-frequenting bird it calls X. longipes. The article speaks of an extinct bushwren; no source in hand says that the two are the same bird, so the page keeps the book’s name and does not say “bushwren” there.",
+  "Guthrie-Smith’s words of the 1930s are a forecast that failed; the page tells them as what he thought, with the article’s own remark that it was not to be.",
+  "The nest’s 791 feathers stand in a line and not as a large figure: the build has no unit word for feathers. A request is written.",
+  "The lead: the mountain life is taken as what the bird is known for. The nest of feathers and the bobbing (which gave it a Māori name, and which the game card’s line mentions) stand under Fun facts, Behaviour and Its names.",
+  "Two rulers only (the weights, the weeks at the nest). The flight figures (2 m, 30 m) stand in a line: in the sentence the hedge “rarely” stands far before them. The birds moved to Secretary Island and the unbanded birds found there are told in a line, since a ruler of 40 against 12 would look like a fall."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Behaviour/p2/s4",
+   "why": "the word “endangered” is said there of the kākāpō, a parrot whose feathers are looked for in the nests; the sentence states no status of the rock wren and no year"
+  }
+ ]
+}

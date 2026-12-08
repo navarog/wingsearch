@@ -1,0 +1,120 @@
+{
+ "bird": "Mergus serrator",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "winters",
+   "words": "during the winter along the shores of England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "winters",
+   "words": "during the winter along the shores of England and Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "all-year",
+   "words": "In Scotland it is resident",
+   "fact": "map2"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "In Ireland",
+   "fact": "map3",
+   "why": "“it nests regularly on most of the large loughs”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "breeds",
+   "words": "In Ireland",
+   "fact": "map3",
+   "why": "“it nests regularly on most of the large loughs”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "GRL",
+   "kind": "breeds",
+   "words": "This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "ISL",
+   "kind": "breeds",
+   "words": "This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "FRO",
+   "kind": "breeds",
+   "words": "This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "This species breeds in Greenland, Iceland, the Færoes, Scandinavia, Northern Russia",
+   "fact": "map4"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "It ranges across Northern Siberia",
+   "fact": "map5"
+  },
+  {
+   "area": "sub-northern-america",
+   "kind": "breeds",
+   "words": "northern North America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NOR",
+   "kind": "lives",
+   "words": "Norway",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "abundant in the Hebrides and Orkneys, though less frequent in the Shetlands",
+   "why": "three groups of islands; no area of the map’s set has these names",
+   "fact": "nd1"
+  },
+  {
+   "words": "Scandinavia",
+   "why": "the book writes only “Scandinavia” here and names no country of it",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the islands of the Baltic, as well as along its southern shores",
+   "why": "islands and shores of a sea, where the book has it breed only sparingly; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "the lakes and large rivers of the Continent, though less plentiful there than the Goosander; yet on the coasts it is more numerous, and it is by no means rare throughout the Mediterranean, migrating as far as the waters of Algeria and Egypt",
+   "why": "the book writes only “the Continent” and names no land of it; the Mediterranean is a sea; and “as far as the waters of Algeria and Egypt” is a limit",
+   "fact": "nd4"
+  },
+  {
+   "words": "to the Pacific in summer, and to Japan and China in winter",
+   "why": "limits (“to”): the book says how far it ranges in summer and in winter, not that it is found all through Japan or China; the first is an ocean",
+   "fact": "nd5"
+  },
+  {
+   "words": "only a single example, obtained off Karachi, is on record",
+   "why": "one bird on record: the book calls it exceedingly rare in India, or overlooked there",
+   "fact": "nd6"
+  },
+  {
+   "words": "In America it inhabits the northern districts from the Pacific to the Atlantic, reaching as far south in summer as about lat. 45° N., while its winter-range extends to the Bermudas",
+   "why": "the northern districts of a continent, told by a direction and a line of latitude, and a limit (“extends to”) for the winter range; the map draws whole areas and no such line",
+   "fact": "nd7"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bird": "Cuculus canorus",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "in almost any part of India, Ceylon, or Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "in almost any part of India, Ceylon, or Burma",
+   "fact": "map1"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "the hills of Afghanistan",
+   "fact": "map2"
+  },
+  {
+   "area": "AUS",
+   "kind": "lives",
+   "words": "and even in Australia",
+   "fact": "map3"
+  },
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "Europe",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "con-africa",
+   "kind": "winters",
+   "words": "Africa",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Ceylon",
+   "why": "the book goes on to say that to the southward the bird is of rare occurrence, and those words can be read of Ceylon; the page leaves a land in such doubt unfilled",
+   "fact": "nd6"
+  },
+  {
+   "words": "throughout the greater part of the Old World",
+   "why": "no area of the map’s set has that name, and the book speaks only of the greater part of it",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout the Himalayas",
+   "why": "a range of mountains",
+   "fact": "nd2"
+  },
+  {
+   "words": "Baluchistan",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "in the forest country between Chutia Nagpur and the Godávari",
+   "why": "a stretch of country told by its two ends (“between … and …”); no area of the map’s set has either name",
+   "fact": "nd4"
+  },
+  {
+   "words": "common in Karennee in March, and Oates shot a very young bird in Pegu",
+   "why": "no area of the map’s set has either name, Karennee or Pegu",
+   "fact": "nd5"
+  }
+ ]
+}

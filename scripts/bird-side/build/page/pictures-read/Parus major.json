@@ -1,0 +1,25 @@
+{
+ "bird": "Parus major",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf241",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a thick, rough branch, seen from the side. Its head is dark with a large white patch on the cheek, and a dark stripe runs down its breast; far behind it stand trees, a fence and a thin spire.",
+   "agrees": true,
+   "remark": "The figure is a black-line engraving of a small bird perched upright on a thick, rough-barked branch, its body in side view; the head is black with a large white cheek patch, and a black stripe runs from the throat down the breast, and in the lower left, small and distant, stand trees, a rail fence and a thin spire topped by a cross. Everything the line says can be seen and it adds nothing that is absent. It leaves out that the head is turned so the short pointed bill points right, towards the bird's back, that the folded wing shows dark feathers with pale edges, that the long tail slants down to the lower right, and that the branch ends broken and splintered against a sky of fine horizontal lines with foliage behind.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf241",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 103, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed page number at the top right of the page is 103, beside the running head PARIDÆ, and the figure stands in the upper part of the page, above the heading THE GREAT TITMOUSE and the text. I searched all four enlarged quarters and found no name, initials or monogram: the zigzag strokes at the lower left read as grass and the faint broken strokes by the branch end at the lower right as plant outlines, not letters. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

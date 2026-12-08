@@ -1,0 +1,1123 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cygnus olor",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is called “mute” because it is less noisy than other swans. Its sounds are often described as grunts, snorts and hoarse whistles.",
+   "key_sha256": "a8267bc9d9425aed9f5276acfa083099542d743c104ef2cbcc00346c5797f81d",
+   "note": "The line matches 'derives from it […]' and 'often described as […]\"'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "wingsound",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings in flight are heard from: 1–2 km",
+   "key_sha256": "ddc727f4ea2a17c3a9afcee3cd75290a66b69eff317d80c25792044ce5c0b817",
+   "note": "The line gives 'can be heard […]' as the source does: same span, same unit, said of the wings […].",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Best known is the throb of its wings in flight, a sound unique to this species.",
+   "key_sha256": "13f73b319079d3d66032a5a04d313b4b8ee66169ad04a713f5aa13c74a508b9d",
+   "note": "The line matches 'The most familiar […]'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the wild bird’s note at pairing time is loud and trumpet-like, but fainter in tame birds.",
+   "key_sha256": "81e9b674a3d9c17f02ed2dd08fa5f08b985c4fc794eae24c72202d4daed7fe1d",
+   "note": "The book is Saunders, An Illustrated Manual of British Birds, 1899, and it says 'The note of the wild bird in pairing-time is loud and trumpet-like, but it is fainter in tame individuals'. The line names the right kind of source and year.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 140–160 cm",
+   "key_sha256": "03c2745018840d8983a6a694256c8bcfa82d647be81e0bf182b1821c333ed198",
+   "note": "'Usually 140–160 cm' carries the source's 'typically range from […]', said of adult length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 200–240 cm",
+   "key_sha256": "9c4d4bed0477e3c3e1d520e97c1771fe98cfe0708e2bbe0f0d7599931912e8c5",
+   "note": "The line matches 'with a 200 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "mass-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, in British studies: 9.2–14.3 kg",
+   "key_sha256": "1943c850b72a1f9d8c7968b89edfea7ec7614c0a2b8d05374762fa79de5f6ace",
+   "note": "The line matches 'In several studies […]'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "mass-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, in British studies: 7.6–10.6 kg",
+   "key_sha256": "aecbaf908559aeef275eb369e6a4a4713d9e563b790a5d86facf7b9e755787e7",
+   "note": "The line matches 'females (known as pens) ... weight range of […]' from the same British studies.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "mass-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One very large Polish cob: nearly 23 kg",
+   "key_sha256": "4f5cae532b2ccea2e9e0a6058f40471bb737dffcd019804c2186230a141f2bbf",
+   "note": "The line matches 'one unusually big […]'. It keeps the hedge 'almost' as 'nearly'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown mute swan is white, with dark grey legs. Its bright orange beak has a black nail and a marked knob on top, bigger on a male.",
+   "key_sha256": "b3f611964ef63ac72e2c0ead654b5948fe1ebe7a1007e6422f5de361face0250",
+   "note": "Each part has a ground: 'The plumage is […]', 'bright orange, with ... a black nail', and 'pronounced knob atop […]'. 'Grown' fits 'Adults of this […]' in the length sentence.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "cyg1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young, known as cygnets, are not bright white, and for their first year the bill is a dull greyish black.",
+   "key_sha256": "d484531cd8b448549d6f6262735f6b99a9a1949ba6b7b86d26ebb9dc6b1818c7",
+   "note": "The line matches \"not the bright […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of plants: its long neck reaches water plants under the surface, and it grazes on land too.",
+   "key_sha256": "85d20ed328e1c4d05781968d2e7f62a00ac276352513ed254be9d28f1709fe94",
+   "note": "\"Many kinds of plants\" plainly renders \"a wide range […]\". The rest matches \"reaching submerged aquatic […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farm crops such as wheat and oilseed rape are commonly eaten too. Winter flocks may badly damage a crop, often as much by trampling it as by eating.",
+   "key_sha256": "873090858d594eb939066f0a91b431ef378689329263f36cc3d564bdc66413ee",
+   "note": "The line keeps \"commonly\", \"may\" and \"often\". \"Badly damage\" renders \"significant crop damage\", and the line keeps \"as much through trampling ... as through direct consumption\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Frogs, fish and water insects make up small shares of what it eats.",
+   "key_sha256": "221403ab65fdfc35bed7fa86a96fcbe337f82ad659a5fe0246280f97fbb78261",
+   "note": "\"Small shares\" matches \"small proportions of […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists water plants, water insects and the like, also grain, and bread.",
+   "key_sha256": "d25d1f288b4f1aebff107f14f0802638331dbf700f7915d2ab33fad58dc41750",
+   "note": "The grounds show Saunders, An Illustrated Manual of British Birds, 1899, so the line names the right kind of source and year. \"Water-plants ..., aquatic insects &c., also of grain, and bread\" is rendered faithfully.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–8 eggs",
+   "key_sha256": "31c1aa403ff90b050e885189bad4c239d7d3220273595d72f398eac912b4e50f",
+   "note": "\"Usually 5–8 eggs\" keeps the hedge of \"typically 5–8 eggs\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 36 days",
+   "key_sha256": "c51ed7c87ff16beb3ad8f1902802606c194e3c1d11641fb16e8169e734431ad8",
+   "note": "\"About 36 days\" matches \"The female broods […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg: 294–396 g",
+   "key_sha256": "e7948b4b674e5f75329337f7fe8ad716c9d8318116424b8152cec054fe466e3a",
+   "note": "The figure is the egg's mass: \"with a mass […]\". The number, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "hatchw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cygnet just hatched: 180–248 g",
+   "key_sha256": "11c9a2d707a8e3b0645fa9c46c071aa9139729872433f09e1980dc263a81aa42",
+   "note": "The figure matches \"Cygnets hatch weighing […]\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a large mound of waterside plants in shallow water, on an island in a lake or at its very edge.",
+   "key_sha256": "fb4eeef1f155a4d6c994a402af396fbe74e5a904272c626c091f13881beb66b4",
+   "note": "The line matches \"large mounds ... with waterside vegetation […]\". The singular \"an island\" describes one nest and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair often uses the same nest again each year. An 1899 book, citing a Mr. Stevenson, says swans build a fresh one each season.",
+   "key_sha256": "0c3f3996fe450014427ff1f61adfb9752270664db350700cbbf5925215620ec7",
+   "note": "The line keeps the hedge in \"often reuse the […]\". The book says \"According to the late Mr. H. Stevenson, Swans … build a fresh nest each season\", and the source is Saunders, 1899.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs dull greenish-white; a female begins with 3–5, it says, and later sometimes lays 10–12.",
+   "key_sha256": "18f3aad26e888c544adf85ad44e1aaf5d7ef6608fb820280525cdd36d556a785",
+   "note": "The book says \"commence with 3–5 eggs, but later the clutch sometimes consists of 10–12, which are dull greenish-white\". The hedge \"sometimes\" is kept, and the book is the 1899 Saunders.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually mute swans are strongly territorial: a smaller lake has just one pair.",
+   "key_sha256": "c86797605af66f6eddf00ccff3631f19a7b26aeb2c822a1c001f285f47bb5cbe",
+   "note": "The ground says \"usually strongly territorial […]\". The line's opening \"Usually\" governs the whole sentence, so the hedge is kept; leaving out the colonial exception is allowed.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mute swan can be very aggressive when defending its nest. Most often it hisses loudly first; if that fails, it strikes with bony spurs in its wings and bites.",
+   "key_sha256": "a98f5fac99a24a14b4a93c5798cf792c7eae46d7800f70a37e38d5e43d8e3408",
+   "note": "The grounds say \"very aggressive in […]\", \"Most defensive acts … begin with a […] … physical attack\" and \"striking … with bony spurs […]\". The line's \"Most often\" matches \"Most defensive acts\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A common threat display is called busking: the swan half raises its wings and curves its neck back.",
+   "key_sha256": "fa42c0c46e1ff75ae8a772d1ad5b68c9d43cb7d9677a9b544d1484f94f8d4680",
+   "note": "The ground says \"Busking, a pose […].\"",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To escape rivals or capture it can dive several metres under water and travel 40–50 m that way.",
+   "key_sha256": "c7be77390d460c4cd6c3caca6f955d00d8c4c4b5260d6a6aa7dd0efa6ba84065",
+   "note": "The ground says \"To avoid rivals […]\".",
+   "rests_on": [
+    "wp:Behaviour/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Speed in flight: up to 88.5 […]",
+   "key_sha256": "527d008a6c55af4c2f23cc4cad7e0f12116e2eb9046a447effdbfa45eaa5f7eb",
+   "note": "The ground says \"speeds in flight […]\". The number, unit and the hedge \"up to\" all match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom and Ireland stand for the book’s “British Islands”. Each land is filled whole, even where the book names a part of it. “About this map” lists what else the book names.",
+   "key_sha256": "1b7addc18f68a82a0d669f67c6d9191f9e62e11b924f49e66f9f0ba8dfe0b247",
+   "note": "The legend maps the book's \"generally distributed throughout the British Islands\" to United Kingdom and Ireland. The map text lists \"Named in the book, not drawn: …\" (the Outer Hebrides, East Prussia, etc.), which matches the line's claims about whole-land fill and \"About this map\".",
+   "rests_on": [
+    "habits1",
+    "range1",
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mute swan’s native home is a large part of Europe, with parts of Asia eastward to Primorsky Krai. It is a rare winter visitor to Africa’s far north.",
+   "key_sha256": "e8a2ba3ca095961a56cd0372a65c713fd3cb2e6aa0d1786d3be0e6a3bfeaf1dd",
+   "note": "The grounds say \"native to much […]\" and \"as far east […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People took it to North America, which now has the largest numbers outside the native range, and to southern Africa and Australasia.",
+   "key_sha256": "0748782e6b60546dd536316ba631da324eb1b185e8a6cb39c4ef7d3b45ad8763",
+   "note": "The ground says \"introduced species in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain, Ireland and the north-west and centre of Europe, they typically stay put; severe weather may bring short moves.",
+   "key_sha256": "c268285878eab209992d0638d37cede7fac628d9716a28f89d4a47849f437bdf",
+   "note": "Matches 'typically do not […]' for Ireland, Britain, and […].",
+   "rests_on": [
+    "wp:Migration/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Swans that breed in China, Mongolia and eastern Russia fly thousands of kilometres south-east for the winter. The journey takes 30–32 days.",
+   "key_sha256": "274b6a29b91d2293ce9125987855d300d1369240c03ead116e9cb01c78aeb396",
+   "note": "The grounds say birds breeding in […]', and that this 'happens over a […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mute swans generally live on fresh water, such as lakes, lagoons and slow rivers, and prefer medium to larger waters.",
+   "key_sha256": "9685ab428325ca6ddb54be370bb7d62ccf14585f2788aaf54c339eb553062131",
+   "note": "Matches 'generally inhabit various […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The native population, young included: about 500,000 birds",
+   "key_sha256": "c2096e8e4ee34526e0ec758edfa0a1a737d74474bdd6e68f545c0311785ad4f8",
+   "note": "The figure is the sentence's 'about 500,000 birds … (adults plus young)'. Leaving out 'at the end […]' is an omission, and 'young included' reflects it.",
+   "rests_on": [
+    "wp:Native_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting wiped out most mute swans of Western Europe between the 13th and 19th centuries. Better protected in the late 1800s and early 1900s, they won back most of their old range, or all of it.",
+   "key_sha256": "8712b36e40538fa2ac5a1508682e06fdeec6042e8fca3963288ed3e5e511bd46",
+   "note": "'largely exterminated by […]' after 'better protection in […]' are rendered faithfully.",
+   "rests_on": [
+    "wp:Native_populations/p4/s1",
+    "wp:Native_populations/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "con5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America its numbers have grown greatly, and it is now seen as an invasive species there.",
+   "key_sha256": "cd15e8a20ad4c8fa1a9ca5d58051bc62184556d10d69295c7ca965f572b78ea5",
+   "note": "Matches 'has expanded greatly […]'.",
+   "rests_on": [
+    "wp:Introduced_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between about 1960 and the early 1980s, swan numbers over many parts of England fell markedly again, chiefly from lead poisoning: the birds swallowed lead shot and thrown-away lead fishing weights. Once most of that lead was replaced, numbers quickly rose again.",
+   "key_sha256": "75f7e3bb205bd624afe707f94d63a3dd867fa57c2051f2111f92e12071e04c17",
+   "note": "Keeps 'from around 1960 […]', 'significantly', 'many parts of England' and 'primarily … lead poisoning', and 'mostly replaced' leading to 'increased again rapidly'.",
+   "rests_on": [
+    "wp:Native_populations/p4/s3",
+    "wp:Native_populations/p4/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the Bishop’s Palace in Wells, England, mute swans of the moat have for centuries been taught to beg for food by ringing bells with strings tied to them. Two can still ring for lunch.",
+   "key_sha256": "37351e264397c090fef0f13e4664438f384511c02ebacb4e1d254385427a2397",
+   "note": "Matches 'in the moat […]' and 'Two swans are […]'.",
+   "rests_on": [
+    "wp:In_popular_culture/p4/s1",
+    "wp:In_popular_culture/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the busking pose, wings half raised, a swan may let the wind carry it several hundred metres: so-called windsurfing.",
+   "key_sha256": "e9abff122b5fe76347fb71756fb387b7cc848fca053df072f74ff1ee415c99ec",
+   "note": "Keeps the hedge 'may'. 'wind-assisted transportation […]' and 'wings half raised' are from the grounds.",
+   "rests_on": [
+    "wp:Behaviour/p3/s3",
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the mother often carries her young on her back, sometimes lifting them up with her foot as she sinks low in the water.",
+   "key_sha256": "9195486aaa3ba11ad016373f347027fa8581357e1beb9ad6542d9e5b8190e955",
+   "note": "The grounds are an 1899 book (Saunders, An Illustrated Manual of British Birds). The line keeps 'frequently carries them on her back', 'sometimes raises them with her foot' and 'sinking her body low in the water'.",
+   "rests_on": [
+    "young1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is known as a cob, a female as a pen, a young bird as a cygnet.",
+   "key_sha256": "27d7ee94c138c793a5fd60291b07b81aaaa307c9bb53d1704b93386cce35e4c1",
+   "note": "The grounds say \"males (known as cobs)\", \"females (known as pens)\" and \"Young birds, called cygnets\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the black lump at the base of the male’s bill the “berry”.",
+   "key_sha256": "1c45c8c72d43fbd6726bd855b8e0a355c8fbc5f4a95d44d57db73d5f076813fb",
+   "note": "The 1899 Saunders manual says of the adult male that \"the basal tubercle or 'berry'\" of the bill is black.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For many centuries Great Britain’s mute swans were kept for food and marked, by nicks in beak or foot webs, to show the owner. Unmarked birds were the Crown’s, hence the name “Royal Bird”.",
+   "key_sha256": "9fac513661532ee3b2d7652925b480429860ffa5b666e44666eeb58b10ea1c4f",
+   "note": "The grounds say \"For many centuries … domesticated for food … marked by nicks […]\" and \"unmarked birds became […] … 'Royal Bird'\".",
+   "rests_on": [
+    "wp:Native_populations/p3/s1",
+    "wp:Native_populations/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it the Mute or Tame Swan, and repeats, without vouching for it, a story that Richard I brought it to England from Cyprus.",
+   "key_sha256": "f9801c380eb3c9974d77304b605da2599afbcea5c7fbbca95af1e46f3ed04a36",
+   "note": "The 1899 book names \"The Mute or Tame Swan\" and says it \"is said to have been brought to England from Cyprus by Richard I.; but be this as it may\", so it does not vouch for the story.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peat beds in East Anglia, in Great Britain, have yielded remains of mute swans that date back 6,000 years.",
+   "key_sha256": "ebe28d008b87334d6f966f2c6d5370993bf2f92b4c404955645ed177cea831f8",
+   "note": "The grounds say \"Mute swan subfossils […]\". \"Remains\" is a plainer word for subfossils.",
+   "rests_on": [
+    "wp:Evolution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are known as cobs. No heavier flying bird than the Polish one has ever been verified, though some doubt it could still take off.",
+   "key_sha256": "93ca5a1b2f05421e26edfa9cecc288049a78a000596bb0ab85ce17536fde1c0a",
+   "note": "The grounds say \"males (known as cobs)\" and \"the largest weight […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even the heaviest new cygnet weighs less than the lightest egg.",
+   "key_sha256": "ca35656049e944b3dd6338a0173b17284519a0694d72fbfd8f2cada17526146a",
+   "note": "The heaviest cygnet weighs 248 g at hatching (\"180–248 g\"), which is less than the lightest egg (\"294–396 g\").",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in some of the Outer Hebrides”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "a56d8cabaab156b08f1f0f3f06400848bdee32047f8b491daf270a7d403def8a",
+   "note": "The book says \"introduced in some of the Outer Hebrides\", which is a group of islands, not a land of the map's kind. The map's set is not among these grounds, but no such area name is plausible.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “especially in East Prussia”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "247b1dbe09f4ab8c1a74a2c0d266c9ab217a9136bb8d46827e96e6c5a1d60628",
+   "note": "The book says \"especially in East Prussia\", a former province that no present area of the map's set is named for. The set itself is not given in these grounds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the Lower Danube”, and the map does not draw it: a river, not a land.",
+   "key_sha256": "0967e91b2fb865d97380cc6944c94e3c9127669f798c28f8598d88e5bcdcfed6",
+   "note": "The book says \"on the Lower Danube\", which is a river, not a land, so it gives no ground to fill an area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the vicinity of the Black and Caspian Seas, and in Turkestan”, and the map does not draw it: two seas, which are no lands, and a name that no area of the map’s set has.",
+   "key_sha256": "ac92341839eb592a7ad883186241482db21dfa5e5617f40a5b78f9ced4f53528",
+   "note": "The book's words are \"in the vicinity of the Black and Caspian Seas, and in Turkestan\": two seas and Turkestan, a historical region. The map's set is not among the grounds, so that Turkestan is missing from it cannot be checked here, though it is likely.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “traced through Asia to Mongolia, and to North-west India”, and the map does not draw it: a direction and its two ends (“through … to”): the book does not say in which lands of Asia the bird is found.",
+   "key_sha256": "c053edcea877e4c5c924fe1d9411fc6cd12e5d6354f47c06fa4fc2f8b632406e",
+   "note": "\"can also be traced through Asia to Mongolia, and to North-west India\" is a direction with two end points. It names no land of Asia where the bird is found along the way.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is the 1899 book’s; a sentence of Wikipedia’s adds Mongolia and China. Europe beyond the lands the book names one by one is shown only as a winter land. North America, southern Africa and Australasia, named below, are not drawn.",
+   "key_sha256": "fc7e75551256ff8222a69a2787496bac1393853be94895a17a1e23cd4a505fdd",
+   "note": "The map lists Mongolia and China under Breeds, which the Wikipedia sentence \"Birds breeding in […]\" carries. It shows Europe only as \"Winters\" beyond the named lands, and it does not draw North America, Southern Africa or Australasia.",
+   "rests_on": [
+    "habits1",
+    "range1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1c12bd2704cf94844ceae71b65f1a565d5205aeba99c47a14ab87455e516e9bb",
+   "note": "\"generally distributed throughout the British Islands\" says the bird lives throughout, but \"British Islands\" is not a name of the United Kingdom. It covers both the United Kingdom and Ireland, so it is unclear whether the book names this area.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed throughout the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0251d6b397d9a1061513730ed5da2998dce0d869b0963f4e448aa606070e4d4c",
+   "note": "\"throughout the British Islands\" takes in Ireland, but it is not a name of Ireland, since it also covers the United Kingdom. It is unclear whether it names this area under the rule.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it is found in many parts of Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "20baeb3798864fa84486d53d6d0d373372c423320148d80e0f687d5ee79ae9a9",
+   "note": "The book says \"in a free (as well as in a half-protected) condition it is found in many parts of Germany\", which fits Lives. That it means only parts of Germany is allowed by the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “still breeds in a perfectly wild state at no greater distance from us than Denmark and the south of Sweden”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e0459022b51f84917e9d474d7446d11cc82fd8846aa48bc5693f0c45282cfe2",
+   "note": "The book says the bird \"still breeds in a perfectly wild state ... Denmark\", which carries Breeds. \"No greater distance from us than\" is said of how near Britain the place lies, not as a range limit.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “still breeds in a perfectly wild state at no greater distance from us than Denmark and the south of Sweden”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e2dcbdb1e6c2da9531b0bdfb6146ec2063c37ab636d055b0691643d4d16dfb1",
+   "note": "The book says the bird \"breeds ... in the south of Sweden\", which carries Breeds. It means only the south, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Thoroughly wild birds nest in considerable numbers in Central and Southern Russia, and on the Lower Danube; sparingly on some of the lakes in Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "223702d87763c359ca8115c070c65cbc474127cae579cdd10dac7775435f0624",
+   "note": "The book says \"Thoroughly wild birds nest in considerable numbers in Central and Southern Russia\", which carries Breeds. It means only part of Russia, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Thoroughly wild birds nest in considerable numbers in Central and Southern Russia, and on the Lower Danube; sparingly on some of the lakes in Greece”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "385e5551cc05942efe147bce0955d98fe1269464fc2ff773bd3775254c879886",
+   "note": "The book says the birds \"nest ... sparingly on some of the lakes in Greece\", which carries Breeds. It means only part of Greece, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Winters”, for these words of the book: “In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b6ba8f2ea20ebe8c82707061274c05ff819132503ad7fdc567fa2be09127d08",
+   "note": "The book says \"In winter the Mute Swan occurs on the waters of the greater part of Europe\", which names Europe as a place it winters. The book means only \"the greater part\", but the rule fills the whole area.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9d2549dbe04edda6019686f36ff574688a8cb4d3bedf810d3179370587208c77",
+   "note": "In the same winter sentence the book says it \"is a regular visitor to the lakes of Algeria\", so Algeria is named as a winter place.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In winter the Mute Swan occurs on the waters of the greater part of Europe, and is a regular visitor to the lakes of Algeria and Egypt”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "efec3708cd53bda6f1c995f29ad3d3adc3da5d50814ffc9572c479caa06f9f8f",
+   "note": "In the same winter sentence the book says it is \"a regular visitor to the lakes of ... Egypt\", so Egypt is named as a winter place.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mongolia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Mongolia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ac7724d57ff0be860339fc1ce86474e5221b820326131a108096aff923b81be3",
+   "note": "\"Birds breeding in Mongolia\" names Mongolia as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “China” is filled and listed under “Breeds”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a4937081ea263ea0680ee597287857569f519497eaf02af6e6574e74c5912ea0",
+   "note": "\"Birds breeding in ... China\" names China as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The swan called mute",
+   "key_sha256": "403ee43d4fee35b5ad3b9697f6ccde125dc7160863dcf65a90bf0aea92e0b629",
+   "note": "The title stands over the origin of the name (\"less vocal than […]\") and the bird's sounds. It claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s5",
+    "wp:Behaviour/p2/s5",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ee13e6c2e547d42b34d4a79477b4a2aa22941a6312314479102d163a6e440d97",
+   "note": "The title stands over length, wingspan, weights and plumage and bill, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Running to take off, it reaches around 48 km/h.",
+   "key_sha256": "f1d16d0920de3a61360c3adfbaf1613daea16b830d9c514c3304f3b52bf3c07d",
+   "note": "The grounds say \"during takeoff they […]\". The line keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "8c9c0c4c2064d587c6032af50e9e0f9011db8254dfa1d7e0aeeb01307196d7bf",
+   "note": "The title stands over range, breeding, wintering and habitat lines, all drawn from the grounds. \"Where it lives\" claims nothing beyond them.",
+   "rests_on": [
+    "habits1",
+    "range1",
+    "range1",
+    "nest1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "habitat2",
+    "habits1",
+    "range1",
+    "nest1",
+    "nest1",
+    "habitat2",
+    "habits1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s7",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3",
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted when breeding is over. Russia has up to 350,000 of them.",
+   "key_sha256": "399971144a2df607182fd563b4d2184b914a97b1df81e0d5a21f35ef247bdc1e",
+   "note": "The source says \"at the end […]\" and \"of which up […]\". The line keeps the hedge \"up to\" and adds nothing.",
+   "rests_on": [
+    "wp:Native_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "food3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Frogs, fish and water insects make up small shares of what it eats. An 1899 book’s list adds grain, and bread.",
+   "key_sha256": "48085a6ac737af5898cfa3301c92738a389c7d04ae456e34ea9323f1c961c774",
+   "note": "Wikipedia says mute swans \"also […]\". Saunders (1899, p. 418) lists \"also of grain, and bread\"; the book and year are right.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each land is filled whole, even where the book names a part of it. The book’s “British Islands” name no single land of the map and are not drawn from its words: the United Kingdom and Ireland are filled for sentences of Wikipedia’s. “About this map” lists what else the book names.",
+   "key_sha256": "614194a75a957cd0e102490f19724d88e94e92e5464717e56c94609879877f90",
+   "note": "The legend fills whole lands where the book names a part (\"the south of Sweden\", \"Central and Southern Russia\"). It shows the United Kingdom and Ireland as Wikipedia's words, and the \"British Islands\" passage stands among the \"Named in the book, not drawn\" entries.",
+   "rests_on": [
+    "habits1",
+    "range1",
+    "nest1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “throughout the British Islands in a semi-domesticated condition, and of late years it has even been introduced in some of the Outer Hebrides”, and the map does not draw it: “the British Islands” is a name over two lands of the map’s set, the United Kingdom and Ireland, and names neither by itself; the Outer Hebrides are islands whose name no area of the set has.",
+   "key_sha256": "b9226942339a9770c88b042e3d544d4b25076176b41c886f94a6b122789dd195",
+   "note": "\"throughout the British Islands\" covers both the United Kingdom and Ireland, so it names neither by itself. The Outer Hebrides are a group of islands with no area of their own in the set; the line states both rightly.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is the 1899 book’s; sentences of Wikipedia’s add the United Kingdom, Ireland, Mongolia and China. Europe beyond the lands named one by one is shown only as a winter land. North America, southern Africa and Australasia, named below, are not drawn.",
+   "key_sha256": "500a43265f9148aac9fc5d6b30701f34c96ab3a67fdd954b2f39f5beba6bf238",
+   "note": "The map takes Germany, Denmark, Sweden, Russia, Greece, Europe, Algeria and Egypt from the book, and the United Kingdom, Ireland, Mongolia and China from Wikipedia. Europe appears only under Winters, and the introductions in North America, Australasia and Southern Africa are not drawn.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "wp:Native_populations/p2/s1",
+    "wp:Migration/p1/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Lives”, for these words of Wikipedia’s: “United Kingdom”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d6627bf98c7216fdb3225ab0dd17f1efd7e9ae8e69b7cd1a2440b45b0a1690fd",
+   "note": "\"The population in […]\" names the land as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Native_populations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bd00336dea3a60787d0a9b89717674554ad1f6b30572fb7eb501bb933e265fbb",
+   "note": "\"Birds in Ireland ... typically do not migrate\" says the bird is found in Ireland and stays there, which carries \"Lives\".",
+   "rests_on": [
+    "wp:Migration/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cygnus olor",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "89a1bc5bd1ec3f843e6159257bcebbf1ded8a91fedaa55498f8c0a666cba4775",
+   "note": "The title stands over the range map, the range sentences, the movement sentences and the habitat sentence (\"generally inhabit various […]\"). All of these say where the bird lives, and the title claims nothing more.",
+   "rests_on": [
+    "range1",
+    "wp:Native_populations/p2/s1",
+    "wp:Migration/p1/s7",
+    "range1",
+    "nest1",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "habitat2",
+    "habits1",
+    "range1",
+    "nest1",
+    "nest1",
+    "habitat2",
+    "habits1",
+    "range1",
+    "nest1",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:Migration/p1/s7",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3",
+    "wp:Habitat/p1/s1"
+   ]
+  }
+ ]
+}

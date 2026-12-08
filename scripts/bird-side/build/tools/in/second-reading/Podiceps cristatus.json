@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals in print: the name with its full stop, then the English name in brackets with the full stop inside.",
+   "words": "PODICEPS CRISTATUS. (GREAT CRESTED GREBE.)"
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "size1-2": {
+   "same": true,
+   "note": "'chest-nut' is divided at a line end in print. Print goes on with a semicolon after 'jet black', after the last word given.",
+   "words": "The feathers of the nape are produced in soft filamentous plumes, forming two black occipital crests, nearly 2 inches in length; the corresponding plumage of the neck is developed in a similar manner, forming a thick ruff of a beautiful silky texture, bright chestnut in its anterior portion and then jet black"
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "size3-2": {
+   "same": true,
+   "note": "The decimal points are raised points in print (7·5, 2·4, 2·75, 3·25), as in the words.",
+   "words": "Total length 22 inches; wing, from flexure, 7·5; bill, along the ridge 2·4, along the edge of lower mandible 3; tarsus 2·75; longest toe and claw 3·25."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Adult male."
+  },
+  "number1-2": {
+   "same": true,
+   "words": "Total length 22 inches"
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The first word is printed 'THE' in capital and small capitals (opening of the text), taken as type style.",
+   "words": "The species described above is no doubt identical with that inhabiting Australia, and named Podiceps australis by Mr. Gould."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "On a careful comparison of specimens, however, I can see no reason for separating it from the well-known Podiceps cristatus of Europe; and I therefore agree with Dr. Finsch in the adoption of that name."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "An opening double quotation mark stands before 'Podiceps' in print (quoted matter in the book), before the first word given; print goes on ', and upon the borders of' after the last word given. Neither was compared.",
+   "words": "Podiceps cristatus is found at all seasons of the year upon Lake Guyon, a small lake in the Nelson Province, lying close under the Spencer mountain-range"
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'Anatidæ' has the ligature in print.",
+   "words": "There are several apparently permanent nests on the borders of the lake, which have been occupied by pairs of birds for many years in succession, from which I am led to infer that, as in the case of some of the Anatidæ, these birds pair for life."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "A small stray speck stands after 'of' before 'pond-weeds'; it is not a mark of punctuation.",
+   "words": "These nests are built amongst the twiggy branches of trees which have fallen from the banks of the lake, and now lie half floating in its waters, and are formed of irregularly laid masses of various species of pond-weeds, chiefly Potamogeton, found growing in the lake, and which the birds obtain by diving."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "An opening double quotation mark stands before 'The' in print, before the first word given; not compared.",
+   "words": "The eggs are usually three in number, and are somewhat peculiar in form, having an apparent thickening in the middle and tapering towards both ends. When first laid they are of a chalky and slightly greenish hue, but soon become completely discoloured."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "An opening double quotation mark stands before 'Both' in print, before the first word given; not compared.",
+   "words": "Both the male and female Grebe assist in the labour of incubation, although I believe that the chief part of this task devolves upon the female, and that she is only relieved by her partner for the purpose of enabling her to feed."
+  },
+  "nest12-1": {
+   "same": true,
+   "note": "An opening double quotation mark stands before 'When' in print, before the first word given; not compared.",
+   "words": "When the water of the lake is rising, in consequence of heavy rain, the birds are seen busily engaged in procuring material and building up the nest so as to raise the eggs above the reach of the flood."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "The print itself has the word doubled, 'they are are carried', exactly as the words give it. An opening double quotation mark stands before 'The' in print, before the first word given; not compared.",
+   "words": "The young birds are of a greyish colour, striped with black, and, particularly when of a small size, are not easily detected whilst floating on the water. They take to the water immediately after being excluded from the egg; and both parents exhibit the greatest solicitude in tending and feeding them. When fatigued, they are are carried on the backs of the old birds, taking their station immediately behind the insertion of the wings, for which purpose the parent bird immerses itself deeper than usual in the water."
+  },
+  "nestling-1": {
+   "same": true,
+   "note": "Print agrees word for word and mark for mark over four lines: 'Nestling.' (italic) with full stop, semicolons after 'down', 'back' and 'mandibles', 'upper parts' as two words, 'underparts' as one word, 'mandibles' divided at the line end as 'man-dibles', 'olive-brown' with hyphen and closing full stop. Clear print.",
+   "words": "Nestling. Covered with soft down; the head, neck, and upper parts generally, pale buff, with numerous longitudinal stripes of black, which are broadest on the back; the underparts yellowish white. Bill yellow, crossed at the base and in the middle with black, changing to white near the tips of both mandibles; legs and feet light olive-brown."
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "Print agrees over three lines: 'ovoido-elliptical' with hyphen, the points of 2·25 and 1·45 are raised points, 'greenish white' and 'yellowish brown' without hyphen, no comma after 'experience' or 'white', full stop after 'appearance' ('Mr. Potts has sent me a coloured' after it is not compared). Clear print.",
+   "words": "According to my experience the eggs of this species are ovoido-elliptical in form, measuring 2·25 inches in length by 1·45 in breadth, and greenish white thickly smeared and stained with yellowish brown, and often presenting a very dirty appearance."
+  }
+ }
+}

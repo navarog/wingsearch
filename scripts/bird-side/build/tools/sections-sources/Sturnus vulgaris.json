@@ -1,0 +1,26 @@
+{
+ "bird": "Sturnus vulgaris",
+ "files": {
+  "sections/wikipedia/Common_starling.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_starling",
+   "fetched": "2026-12-06T15:17:18Z",
+   "bytes": 800985,
+   "sha256": "5bb0ee493724b719580d54c6d9b2492d44e853e5d344dd00f5f932772ec77a3c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25469.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25469.json",
+   "fetched": "2026-12-05T02:51:22Z",
+   "bytes": 275602,
+   "sha256": "4a182a87a33bebad049d1f3a0f0830f3fbb9e156942becb77d6fad906fe26e99",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25469.html": {
+   "url": "https://www.wikidata.org/wiki/Q25469",
+   "fetched": "2026-12-06T15:17:29Z",
+   "bytes": 1009064,
+   "sha256": "a6cd2dde4c694432275ab21ed9e396b62e1383176ae2e5d9ead421940b0b1741",
+   "licence": "CC0 1.0"
+  }
+ }
+}

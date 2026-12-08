@@ -1,0 +1,23 @@
+{
+ "bird": "Haliaeetus pelagicus",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a rounded domed shell on top, two dot eyes under it, and two big pincer claws held up at lower left and lower right; no walking legs drawn (could also be: a lobster or crayfish seen head-on (less likely, the body is round and wide, not long); at a quick look also a cartoon face or mask with two eyes)",
+   "verdict": "fits",
+   "note": "The picture reads as a crab seen head-on, with a domed shell, two eyes and two raised pincer claws, which is the animal the word names, though the walking legs are not drawn.",
+   "round": "icons-701"
+  },
+  {
+   "icon": "delapouite/duck",
+   "word": "ducks",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a duck seen from the side, standing and facing right: round head with an eye, flat broad bill, plump body with a wing outlined on it, short upturned tail, two short legs on a webbed foot (could also be: a goose or other waterfowl (less likely, the neck is short and the bill flat like a duck's))",
+   "verdict": "fits",
+   "note": "The picture is plainly a duck in side view, with a flat bill, plump body, wing and webbed foot, which is exactly what the word names.",
+   "round": "icons-701"
+  }
+ ]
+}

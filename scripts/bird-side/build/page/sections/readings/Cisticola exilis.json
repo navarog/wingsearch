@@ -1,0 +1,880 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cisticola exilis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been called the finest tailor among birds, for the way it makes its nest: it often stitches the nest together with spider threads.",
+   "key_sha256": "7bc7a2d9945d2eb9cd4e39f25b4df5b3df133e6f30a0ee6a078ed587a3c1abfb",
+   "note": "The grounds say \"Described as the […]\" and that it \"frequently stitches its […]\". \"Often\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been named a tailorbird, though the 13 species known by that name are no close relatives of it.",
+   "key_sha256": "bcfcf9918fe476a70309351f994553d31419ad22e80e3898ca2a381511ebec0c",
+   "note": "The grounds say \"It has been […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Maitland Mercury tells how it builds: it makes holes, threads cobweb silk through, and last of all pulls the whole construction together.",
+   "key_sha256": "907445fd2f8572daac2d7d019f201ec999c1b846bddd26000943f8bc6c203470",
+   "note": "The grounds say \"According to the […] builds by \"creating holes […]'\". The line follows these words.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the nest together. He gives her spider-web threads, and she does the stitching.",
+   "key_sha256": "a7f0fbf8a11819c72a3e92f02a21230cef668e091c7d8d1d513c22bff35bd3c1",
+   "note": "The grounds say the nests are […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9–11.5 cm",
+   "key_sha256": "a3cabb9a9438c202b487fb80cd73401bb0c57b1e44ee090261ac9dad46149a52",
+   "note": "The sentence says \"growing to 9 […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 6–10 g",
+   "key_sha256": "39c6fe031f5f7fd9dcf80b6f786327ca2fa2533c4822f8896da173033f2d1515",
+   "note": "The sentence says \"weighing 6–10 […])\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the male looks different: his body turns golden, his head golden-orange and his chin dull, and his tail is much shorter.",
+   "key_sha256": "77e1e73825ebdea1e9b4685723653a063fe5d3220689863e321a3ac48bb25648",
+   "note": "The grounds say the male's features \"only present during […]\" are \"a golden body […]\". They also give \"a much shorter tail\" for the mating season.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males with shorter tails have been found to breed with more success, which may be the reason.",
+   "key_sha256": "0e82f935735578b81174221832f69020c7cd3c56c1c235608f1211e7715d2451",
+   "note": "The grounds say \"this may be […]\". The line keeps the hedge with \"may be the reason\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females, and males outside the breeding season, look alike: brown above with black or dark brown streaks, cream below, and golden on the head.",
+   "key_sha256": "e432425b70bef60dbe6846bc0c5f193023165026138e4e04a978deb425102a5a",
+   "note": "The grounds say \"Females and males […]\", with \"a cream-coloured […]\". They add \"streaks of black […]\" and \"a golden head\".",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book’s writer dissected every one he shot: male and female had perfectly similar plumage, and the female was only somewhat smaller.",
+   "key_sha256": "46b121968941a2d1166dad85bbb1891c733927d44b7d1941be72da055b92c649",
+   "note": "Gould's 1865 Handbook says \"I was particular in dissecting all the individuals I shot\" and that \"the plumage of both sexes ... is perfectly similar\". It adds that \"the only outward difference\" is \"the female being somewhat smaller\". The line's \"only somewhat smaller\" fairly carries this.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live on grassy hills and savannas, in woodland and scrub, by rivers, in wetlands or on irrigated farmland: in places where the grass grows tall and thick.",
+   "key_sha256": "686bfb336dec1986c9aaaca0f8bf991fb3964789e52a455d9dc225fde70066fb",
+   "note": "The ground lists \"grassy hills, savannas […]\", and the line keeps the hedge \"can be\" as \"can live\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book’s writer saw it in plenty among the thick beds of grasses of valleys and open plains.",
+   "key_sha256": "d6c65937c43e032d7c17319221c0bc14a82825522fdcfb4019757e4e14401e8f",
+   "note": "Gould's 1865 Handbook says \"I observed it to be abundantly dispersed among the thick beds of grasses which clothe the valleys and open plains\". The line names the right kind of source and year, and leaving out the colonies is allowed.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly likes to keep close to the ground, though not in the breeding season.",
+   "key_sha256": "f6d8b130f2600500ee3a49f34efc03f28a80685c7117184571913f1f97157e7f",
+   "note": "The ground says \"With the exception […]\", and the line keeps both \"mostly\" and the exception.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both animals and plants: mainly animals without a backbone, insects and small slugs for example, but grass seeds too.",
+   "key_sha256": "a5ca421e0ccdcf62aa3fcb1b4f7388524cdbe7ad990bd8a82c3d816b4c2aae4b",
+   "note": "The ground says \"omnivorous, primarily eating […]\". \"Mainly\" keeps \"primarily\", and \"for example\" keeps \"such as\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually looks for its food on the ground. It moves slowly, and keeps hidden from its prey among plants such as grass.",
+   "key_sha256": "4caee55707bb63d9c6af7edc09cb91cb3816b1ef05638457cbe9bf0839708f5a",
+   "note": "The ground says \"typically forages on […]\", and \"usually\" keeps \"typically\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "3c0e0d80c2b092986cf4c259f389e67c06cf2f5519a0fa6a8be5c91618c58a5b",
+   "note": "The ground says \"Three or four […] matches 3–4 eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs that hatch: 32%",
+   "key_sha256": "df6e5c4a803d928b854cdaafcba75e5a7e50dc447e53ae9fa34406e6eef28118",
+   "note": "The ground says \"The rate of […]%\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are sat on: 11 days",
+   "key_sha256": "2d72f8a4fb3e3a2d443d10c194cc81ead2675f82cae1db24b2d12a0f0e6cc296",
+   "note": "The ground says \"incubated by the […]\". The name \"sat on\" is a plainer word for incubated, and the figure matches.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nestling",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young stay in the nest: 11–13 days",
+   "key_sha256": "e844025b69455a81c4c8105791c606039ebd3aee9bbfce5e47801626db683f25",
+   "note": "The ground says \"Young remain in […]\", which matches the figure, span and name.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is round, with its way in at the side. It is built of grass, green leaves and soft down from plants, used so that it is hard to see.",
+   "key_sha256": "9e5f1cb00971024bbe0e3297ccb3db43784e50f2a0679aab4086584f54fd6170",
+   "note": "The grounds say \"built with green […]\" and \"round in shape […]\". \"Hard to see\" is a plain word for camouflaged.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits in a shrub, a tussock of grass or some other plant, at most 3 m above the ground.",
+   "key_sha256": "2a6c05340956276524cd7e4352f1c685f335d9ad86c8a4f5494683aad74aab6d",
+   "note": "The grounds say nests are built 'in shrubs, grass […]', and the line keeps all of this.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Later she feeds the chicks, while the male guards the nest and chases off animals that come close.",
+   "key_sha256": "6e0df6aa34ca0cc430421611fb940f46efa3957b42965eebef78b20bacaf3cd5",
+   "note": "The grounds say the eggs 'are incubated by […]', and 'the female feeds […]'.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male sometimes flies and calls for display. He climbs straight up, spirals to cruising height and circles, singing, for as long as 5 minutes; then he drops steeply to just over the ground.",
+   "key_sha256": "f4504b762a0af6d0c779f9c437ce0967829a8fc1b6c29838d67ddc0a55313315",
+   "note": "The line keeps the hedge 'sometimes' and gives 'up to 5 minutes' as 'for as long as 5 minutes'. It drops the 50 m figure, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "disp-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "His cruising height in display: about 50 m",
+   "key_sha256": "693263499ecd01afd738b261e208e4fdeb8ccf20badcf8b2a88da5eea691117a",
+   "note": "The quoted words say 'cruising height of […]', so the figure and its hedge 'about' match.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s territory, in Queensland: 0.2–1.4 ha",
+   "key_sha256": "96897dabfa43e94abf0401c925d500f2dff738ff7f0323ff3163de53005d33e1",
+   "note": "The grounds say 'The male defends […]'. The span, unit and place all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often makes a variety of sounds, unlike those of other birds. When it calls, a crest shows on its head.",
+   "key_sha256": "fdd3703c360f98c1cd900c0179480f44851b2313dd9b0e005e557c971aa7d434",
+   "note": "'frequently makes a […]' and 'When vocalizing the […]' together carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: in spring the male grows somewhat bolder, and early in the morning will often perch on the highest of the grasses to pour out a pretty but feeble song.",
+   "key_sha256": "b0ae37a7d1044bf1cf4ec28116ecda75bb32d92b8cabb7bad2b0d9a2794237b0",
+   "note": "Gould's Handbook, 1865, says 'during the months of spring the male becomes somewhat bolder, and early in the morning will frequently perch on the highest of the grasses and pour forth a pretty but feeble song'. The kind of source and the year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two states are filled whole for an 1865 book, whose writer had never received the bird from the other colonies.",
+   "key_sha256": "3a718efc213de439dd781c01deb051adf512f2af47081ae40f62847b871df90b",
+   "note": "The legend fills New South Wales and South Australia under Lives for the 1865 book's words 'Its natural habitat is New South Wales and South Australia'. The book also says 'I have never received it from either of the other colonies'.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all the cisticolas it is the commonest in Australia, and also between India and the Philippines.",
+   "key_sha256": "30dfc66e30e0ec821b0b7722f04191a0807a73b1996c0b819f56e6928f03cfe1",
+   "note": "The grounds say 'the most common […]'. 'Between' is only a plainer wording of the span and claims no more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually stays in one place all its life, though changes to its habitat sometimes make it move.",
+   "key_sha256": "171b2c1e523776b3fd6547888fcb805c589a0d0f1f011c44f5744e08948e8112",
+   "note": "The grounds say 'usually inhabits a […]', and the line keeps both hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both its range and its numbers are very large, and the numbers are thought to be going up.",
+   "key_sha256": "541fa0e3cf8956b4ba63b8cbbfca1e23dbdb5b0a361422a8a9205354ecae0c2f",
+   "note": "\"It has a […]\". The Status sentence makes clear that it is the population that is increasing.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "dens",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds to a hectare, most areas: about […]",
+   "key_sha256": "8fc23f1b926fa97c787168899dc8587e2a1c2888f6db17b6d03277f4b59d0368",
+   "note": "\"in most areas […]\". The figure, the unit, the hedge \"about\" and the scope \"most areas\" all match.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "dens-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds to a hectare, the Kimberley: up to 27 birds",
+   "key_sha256": "7009ff0c91c00f9c7b7f2292f8b5cb16c947c0a2646aeb11ccca1ce9b8c953f3",
+   "note": "\"in the Kimberley […]\". \"Up to 27\" keeps the bound of \"as many as 27\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the young are in the nest, their droppings are swallowed by the female.",
+   "key_sha256": "7d4050a7c497f1852f7f9ad230ec3126fdcbf2e8a4738703f98743433c649ea6",
+   "note": "\"Young remain in […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it very retiring: it generally creeps about among the grasses, and will almost let itself be trodden on before it rises and flies.",
+   "key_sha256": "407628c2375b072ca2aac78b456ecbe4abc79ccea00319f5abeca6f4a0506403",
+   "note": "Gould's 1865 Handbook says: \"very retiring in its habits, generally creeping about among the grasses, and will almost admit of being trodden upon before it will rise and take wing\". The book and year are right.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its mating time is usually the rainy season, which differs between countries: its breeding season is May to July in China, but December to March in New Guinea.",
+   "key_sha256": "e381da41c67917569fa5081a813a6f09807be182fd2089a9fdd7fd5f7fe1b929",
+   "note": "\"typically mates during […]\" is kept as \"usually\". \"May–July in China\" and \"December–March in […]\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of Australia it can breed at any time of year.",
+   "key_sha256": "4de3a4572b6765adeee6173889c4cc206d23f62ff70dee3412e8771e96ea7647",
+   "note": "\"It can breed […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two naturalists, Thomas Horsfield and Nicholas Vigors, described it in 1827 and named it Malurus exilis. In Latin, exilis means “thin”, “slender” or “small”.",
+   "key_sha256": "cb554f0c4b7fa80cc8ce6602309849635494a1e432866b6c2865115af08f7149",
+   "note": "\"described by the […]\" and \"exilis is the […]\"\". The order of the names does not matter.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Exile Grass-Warbler”, and says Latham appears to have noticed the bird first, as the Exile Warbler.",
+   "key_sha256": "57644f658621f99ca0a7f503dd8b0de60897a187d57cf7ce0736e811eae59531",
+   "note": "Gould 1865, p. 350: \"CISTICOLA EXILIS. Exile Grass-Warbler\" and \"appears to have been first noticed by Latham ... under the title of Exile Warbler\". The hedge \"appears\" is kept.",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Golden-headed cisticola”, the revision of 8 February 2026: no sentence, list, caption or box gives one. Wikidata, item Q795503: no wingspan. Gould, 1865, vol. 1, pp. 350–351: no measure of the wings.",
+   "key_sha256": "62ffa0e523d7840aef91ec19c2175afeaea00cc9d4010ee52a4bfdcaaa1e1639",
+   "note": "The article gives no wingspan; \"cruising height of […]\" is a height of flight, not a wingspan. Wikidata has no P2050. The Gould passages given hold no wing measure, but the book file says it has only passages, \"not the whole pages\", so it cannot carry the claim that pp. 350–351 have no measure of the wings."
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”; the seeds meant are grass seeds.",
+   "key_sha256": "54be89253184b54f8db0395720250c7ccb4f38e971981df29655abc7f8455a9c",
+   "note": "The grounds say \"primarily eating invertebrates […]\", so the seeds meant are grass seeds. The beetle picture is marked a stand-in for \"insects\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “I have never received it from either of the other colonies”, and the map does not draw it: the book says its writer never had the bird from them, and it names none of them.",
+   "key_sha256": "7033b56a83dc0b37b314bfe3207c4442ead077b56461e9b2eac2a817d8588275",
+   "note": "The book says \"I have never received it from either of the other colonies\" and names none of them, so the note's reading is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales and South Australia are filled from a book of 1865; Australia and thirteen more countries, each whole, for one sentence of Wikipedia’s.",
+   "key_sha256": "aa8b7642427d2ab75a99d9b36bd0d712428f046a9b0173276555a5b86d7cce3f",
+   "note": "The 1865 book names \"New South Wales and South Australia\". The Wikipedia sentence names Australia and thirteen more countries (Cambodia through Vietnam), and the map fills each whole under Lives.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Kimberley is in Western Australia.",
+   "key_sha256": "f745ec0ee123d52c48db1167041edb3fc470584db2cd42b91f73065c7d719954",
+   "note": "The sentence reads \"in the Kimberley […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Its natural habitat is New South Wales and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a69f4203b31b2df6f26d814a88a02285253f0b01b3afb1e987b906b79bcd8e2",
+   "note": "The book says \"Its natural habitat is New South Wales … I observed it to be abundantly dispersed\", which carries Lives. The colony of 1865 may not match the modern state exactly; the rule allows that.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Its natural habitat is New South Wales and South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f5b2e18f78ad2130b5922b8a1d45cfa7f81ec82687fd02c64d324680f2454258",
+   "note": "The book says \"Its natural habitat is … South Australia … abundantly dispersed\", which carries Lives. The 1865 colony's bounds differ from the modern state's, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "48d14cdafd50c8f8af2fdcccf8a2ab453cd41adfe59888eb249b826140bf668a",
+   "note": "The sentence says the range is \"covering Australia\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Cambodia”, “People's Republic of China”, “India”, “Indonesia”, “Laos”, “Myanmar” and “Nepal” are filled and listed under “Lives”, for these words of Wikipedia’s: “Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ed90134260a80e40bb4af22293d0077b7dab1dedc18f0f3dd5ac0cd63e7315bc",
+   "note": "The sentence says the range is \"covering … Cambodia, China, India […]\", with no hedge; Lao PDR is Laos.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea”, “Philippines”, “Taiwan”, “Thailand”, “East Timor” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5ad176bfaa051baeab0494f86b7562b44f24222b8b334fb3632d79fbeee851bf",
+   "note": "The sentence says the range is \"covering … Papua New Guinea […]\"; Timor-Leste is East Timor.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0fc137a99f8e8129120e563dcc73a678de550b0f355f4e508bfbdde5e60d9419",
+   "note": "The sentence speaks only of the IUCN believing the \"population is increasing globally\", a population trend. It states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "af7e7b3dc083c0a62fc44975f8fde54ac2e2527d017f3be6989b6cc14acaa5ab",
+   "note": "The sentence gives only \"lists it as […]\", with no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that sews its nest",
+   "key_sha256": "6a55ac6f0881bcbb95c57895c5d26ae3f1143c19591cb557bdfb021cbd957384",
+   "note": "The grounds say \"frequently stitches its […]\" and that both sexes build it with the female \"stitching\". \"Sews its nest\" is a plainer word for this, and the hedge \"often\" is kept in the line under the title.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight, by Wikipedia",
+   "key_sha256": "cb74e3c9384137510a2a208293a95c8628b3e1a31c28d070083f45bf0ac5fb77",
+   "note": "The Wikipedia sentence gives \"weighing 6–10 g\", which is what stands under the row.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At birth, by Wikidata",
+   "key_sha256": "46b804fac43c94bf9463aaa5fa854009cfb6f1d0c84ec481ccc296a577d8134f",
+   "note": "Wikidata's statement is \"mass: 0.99 gram\" with the role \"birth weight\", so \"At birth, by Wikidata\" fits it.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2c50ae676ef5822c8d67bbfc5a7c4c02a0e6b37906188eb65b97e0bd4dd8ebb0",
+   "note": "What stands under the title is length, weight, birth weight and plumage (\"golden body colour\", \"cream-coloured underside\", Gould's \"plumage of both sexes\"), all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its sounds run, in Wikipedia’s words, from a",
+   "key_sha256": "08ec8a78d3142b3ee718a0c88a53b5c92be50885d360a3bd553c175d5b152ac6",
+   "note": "Wikipedia gives the range \"according to the […]\". The quoted \"teewip\" and \"wheezz, whit-whit\" are the Council's words reported by Wikipedia, and calling them \"Wikipedia's words\" drops that attribution.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Golden-headed cisticola”, the revision of 8 February 2026: no sentence, list, caption or box gives one. Wikidata, item Q795503: no wingspan. The passages of Gould, 1865, that this build holds (from pp. 350–351 of vol. 1): none gives a measure of the wings.",
+   "key_sha256": "b0d3a9b68344166d2bf10e9b48a6fbdae2aa6aca342963af48adaf0fb38aeff3",
+   "note": "No sentence, list, caption or box of the article gives a wingspan; it gives only length (9–11.5 cm) and weight. Wikidata has no P2050 statement, and the Gould passages (pp. 350–351) give no wing measure; size1 describes only plumage colours."
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its sounds run, as Wikipedia quotes the Sunshine Coast Council, from a",
+   "key_sha256": "e21cf96767f5872c23a6586e1577d787b93fe672fa659db330f4ede227b4bacf",
+   "note": "The label follows \"It produces a […]\\\".\" It credits the quoted range to the Council as the article does and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The two states are filled whole for an 1865 book, whose writer had never received the bird from the other colonies.",
+   "key_sha256": "900535697a1732f41c401543d15027ef6268e968ae58eb2764f3ee716c0ee48c",
+   "note": "The book (Gould, 1865) says \"Its natural habitat is New South Wales and South Australia\" and \"I have never received it from either of the other colonies\". The page calls the colonies \"states\", which still names the same lands.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "New South Wales and South Australia are filled from a book of 1865; Australia and thirteen more countries, each whole, for one sentence of Wikipedia’s.",
+   "key_sha256": "551f11213b7ef718bae45cd4b6896472b1fcde687c58ab89c0d04a8891c2b705",
+   "note": "The single sentence \"covering Australia, Cambodia, China, ... and Vietnam\" names Australia and thirteen more lands, and the map fills fourteen. New South Wales and South Australia rest on Gould's 1865 \"Its natural habitat is New South Wales and South Australia\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the areas “Nepal”, “Cambodia”, “Myanmar”, “People's Republic of China”, “Laos”, “India” and “Indonesia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Cambodia, China, India, Indonesia, Lao People's Democratic Republic, Myanmar, Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7f996022aee0fc61334fee29fc26710114e5f68cfe214fc70b26bab2d862b322",
+   "note": "\"a very large […]\" names these lands as places of the bird without a hedge. China and Lao PDR map to People's Republic of China and Laos.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "621",
+   "verdict": "true",
+   "line": "On the map the areas “Vietnam”, “Papua New Guinea”, “Thailand”, “Philippines”, “East Timor” and “Taiwan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Papua New Guinea, Philippines, Taiwan, Thailand, Timor-Leste, and Vietnam”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2e433fc893be1b78c594979f21dfe7621594a19b0891d42fabe24c3ce37f8937",
+   "note": "\"covering ... Papua New Guinea […]\" names these as the bird's range without a hedge. Timor-Leste is East Timor.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cisticola exilis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "245514b863cff8eec0efd42aa65bc7ce5f2a1da0afd2886bb592f53af80513bc",
+   "note": "The title \"Size and look\" stands over the length (9–11.5 cm), the weight (6–10 g) and the plumage lines. All of these are size or appearance, and the title claims nothing more than the grounds give.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "range1"
+   ]
+  }
+ ]
+}

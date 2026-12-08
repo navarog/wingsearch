@@ -1,0 +1,887 @@
+{
+ "bird": "Strix occidentalis",
+ "slug": "spotted-owl",
+ "name": "Spotted Owl",
+ "sources": {
+  "wikipedia": "Spotted_owl",
+  "wikidata": "Q748921"
+ },
+ "why": [
+  "The lead is the old forest: Wikipedia has the bird as a resident of old-growth forest, names timber cutting as its main threat and has each subspecies fought over by conservationists and loggers. The 1903 book’s guess that the bird was less rare than supposed stands there against the decline the article reports.",
+  "The book is a key of 1903 that tells this owl from another by its spots, its size and its brown; its words stand first under Size and look, Nesting, Behaviour, Range and Its names. Numbers are drawn where the sources give them: length against spread wings and the book’s length, and the heights at which the three subspecies live. The map is the book’s four states and Mexico, with the north-west added from Wikipedia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "An owl of old forests",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This owl is a resident bird. Its home is old-growth forest in the west of North America.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "It occurs in forests of many kinds, hardwood and conifer alike. But it prefers old-growth forests and forests late in their growth, with a closed canopy and trees of uneven ages.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its main threat is generally taken to be the loss of habitat to timber cutting.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Each of its subspecies is often the subject of a dispute: conservationists on one side; developers, cattle grazers, loggers and other groups whose work can affect forest conservation on the other.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book thought it “probably not so rare as has been supposed”. Wikipedia’s article says that every study of the trend in its numbers has found a decline.",
+      "on": [
+       "range",
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length, on average",
+       "stat": {
+        "id": "len",
+        "fig": "43",
+        "unit": "cm",
+        "as": "average length of 43 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, on average",
+       "stat": {
+        "id": "span",
+        "fig": "114",
+        "unit": "cm",
+        "as": "wingspan of 114 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Weight, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "600",
+        "unit": "g",
+        "as": "weight of 600 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "of": "span",
+        "label": "Its wings spread, on average",
+        "kind": "span"
+       },
+       {
+        "label": "Length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A 1903 book says the barring of its upper parts is mostly broken up into spots. On the head these are small, round and white.",
+      "on": [
+       "spots"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Below, the book finds bars everywhere, with little difference in pattern between belly and breast. The lining of the wings is tawny, fully spotted with dusky.",
+      "on": [
+       "under",
+       "lining"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The book holds it against another owl: “Decidedly smaller than that species”, it says, and the general brown “on the whole warmer”.",
+      "on": [
+       "smaller",
+       "warmer"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Wikipedia’s article sets it beside the barred owl, a similar-looking bird that is larger and greyer. The spotted owl’s marks below are cross-shaped; the barred owl has bars on the breast and streaks on the belly.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Elevation, northern subspecies",
+        "stat": {
+         "id": "elev-n",
+         "fig": "21–2,012",
+         "unit": "m",
+         "as": "21–2,012 m",
+         "on": [
+          "wp:Habitat/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Elevation, California subspecies",
+        "stat": {
+         "id": "elev-c",
+         "fig": "300–2,590",
+         "unit": "m",
+         "as": "300–2,590 m",
+         "on": [
+          "wp:Habitat/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Elevation, Mexican spotted owl",
+        "stat": {
+         "id": "elev-m",
+         "fig": "1,800–2,600",
+         "unit": "m",
+         "as": "1,800–2,600 m",
+         "on": [
+          "wp:Habitat/p2/s3"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "The heights at which each of the three can be found. The Mexican one lives rather higher than the other two."
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Big trees seem to be what all three subspecies prefer for nesting and for roosting. They generally seek a canopy that covers more than 40%, often more than 70%.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Chaparral and pinyon woodland may serve the Mexican subspecies too, including places in deep canyons with steep walls and little canopy cover.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Lifespan_and_mortality/p3/s5",
+        "from": "woodrats"
+       }
+      },
+      {
+       "icon": "delapouite/squirrel",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Lifespan_and_mortality/p3/s5",
+        "from": "northern flying squirrels"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “woodrats” and a squirrel for “northern flying squirrels”. Both are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Woodrats are its most common prey overall. Northern flying squirrels are also among the animals it takes most often; they may make up more than 30% of its prey.",
+      "on": [
+       "wp:Lifespan_and_mortality/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its food varies from place to place, yet most of it is a few kinds of mammal. In some parts of the range, other mammals make up much of it: rabbits, snowshoe hares, voles, pocket gophers, deer mice and several kinds of squirrel, for example.",
+      "on": [
+       "wp:Lifespan_and_mortality/p3/s4",
+       "wp:Lifespan_and_mortality/p3/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Bats, and prey that are not mammals, are taken less: birds such as jays, woodpeckers and smaller owls, and also insects, reptiles and amphibians.",
+      "on": [
+       "wp:Lifespan_and_mortality/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually contain two eggs",
+        "on": [
+         "wp:lead/p1/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "eggs known to be 4 in one case",
+         "to": "eggs known to be 4 in one case"
+        }
+       }
+      },
+      {
+       "kicker": "How high a nest can be",
+       "stat": {
+        "id": "height",
+        "fig": "12–60",
+        "unit": "m",
+        "as": "between 12 and 60 metres",
+        "on": [
+         "wp:lead/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A 1903 book has the nest in the hollow of a tree, or built on a branch, of small sticks, bark, hay and feathers.",
+      "on": [
+       "nest"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Wikipedia’s article says it builds no nest of its own. It uses holes in trees, dead wood and snags, or a nest that a bird of prey or a squirrel has left.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The same book knew of eggs laid in April. It gives their size as “about 2.05 × 1.80”, names no unit, and calls the shape well rounded.",
+      "on": [
+       "eggs",
+       "season",
+       "eggslook"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "By Wikipedia’s article the eggs are smooth and white, slightly grainy in texture, and just over 50 mm long. Some nests hold as many as four.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Brooding the eggs and tending the young falls to the female; her mate supplies the food.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Reports from western Oregon put the time on the eggs at about a month. After fledging, a chick takes three to four months to become independent.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A 1903 book says its habits, as far as they were known, did not differ from the Barred Owl’s.",
+      "on": [
+       "habits"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is a hunter of the night that sits and waits. Often it hunts from a perch, swooping or pouncing on its prey; it may also take tree-living prey off trunks and limbs.",
+      "on": [
+       "wp:Lifespan_and_mortality/p3/s1",
+       "wp:Lifespan_and_mortality/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Now and then it hunts by day.",
+      "on": [
+       "wp:Lifespan_and_mortality/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A pair is monogamous. When a breeding attempt fails, the two rarely nest again.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "US-CO",
+       "US-NM",
+       "US-AZ",
+       "US-CA"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Colorado, New Mexico, Arizona, California",
+       "to": "Colorado, New Mexico, Arizona, California"
+      }
+     },
+     {
+      "area": [
+       "MX-BCN",
+       "MX-BCS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "Lower California",
+       "to": "Lower California"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "some parts of Mexico",
+       "to": "some parts of Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Western U. S., southerly",
+       "to": "Western U. S., southerly"
+      },
+      "why": "a part of a country, told by two directions (western, southerly)"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "original specimen from Fort Tejon",
+       "to": "original specimen from Fort Tejon"
+      },
+      "why": "the place one specimen came from; no area of the map’s set has that name, and the book sets it under California, which is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The four states and Mexico are each filled whole, though the book says only “some parts” of Mexico. For “Lower California” the map fills Baja California and Baja California Sur. “Western U. S., southerly” is not drawn as a land of its own.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-BC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "British Columbia"
+     }
+    },
+    {
+     "area": [
+      "US-WA",
+      "US-OR"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Washington and Oregon"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903, but for British Columbia, Washington and Oregon, which a sentence of Wikipedia’s adds. Utah and Texas, named in the last line below for separate groups of the bird, are not filled. In Mexico that line names only four states; the map fills the whole country.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "A 1903 book places it in the western United States, southerly. It had been found in Colorado, New Mexico, Arizona, California, Lower California and some parts of Mexico; the original specimen came from Fort Tejon.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "By Wikipedia’s article the northern spotted owl’s range is nearly unbroken: it starts in the south-west of British Columbia, goes on by way of western Washington and Oregon, and ends at Marin County in California.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The California spotted owl lives from the southern Cascade Range, through the Sierra Nevada’s western side, as far as Tulare County. Separate groups live in mountain areas near the coast and in the south of California, between Monterey County and the north of Baja California.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The Mexican spotted owl lives in separate groups, in canyons and mountain ranges. In the south-west of the United States it is found in Arizona, New Mexico, Colorado, Utah and the far west of Texas, among other places; in western Mexico, in Chihuahua, Sonora, eastern Coahuila and Nuevo León.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In the United States, the Endangered Species Act lists the northern and the Mexican subspecies as threatened. NatureServe rates the species as Vulnerable.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In recent years barred owls have pushed out the northern and the California subspecies. Barred owls are more aggressive, eat a wider range of food and live in more kinds of habitat.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In a trial that began in 2009, barred owls were removed from chosen areas. Without them, the studies found, spotted owl numbers did not fall and could recover.",
+      "on": [
+       "wp:Conservation/p5/s1",
+       "wp:Conservation/p5/s2",
+       "wp:Conservation/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A fast decline of the northern spotted owl, in the far north of its range, was reported by 2006. In that year Canada was thought to have under 30 breeding pairs.",
+      "on": [
+       "wp:Conservation/p4/s1",
+       "wp:Conservation/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Where barred owls are pushing spotted owls out, the two may breed with each other, though their genes are quite distinct. The mixed owl is called a “sparred owl”.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The northern spotted owl is among a few cases in which the “God committee” has been called on, as the Endangered Species Act provides. It was to decide whether more federal forest should be opened up to commercial logging.",
+      "on": [
+       "wp:Conservation/p2/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Papers on managing forests and spotted owls often blame severe wildfire for recent declines. Yet when the studies were reviewed systematically and analysed together, fires were found to bring spotted owls more benefits than costs.",
+      "on": [
+       "wp:Conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book heads its account with three English names: Western Barred Owl, Spotted Owl and Xanthus Owl.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It gives the Latin word occidentalis as meaning western.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is a true owl with three recognised subspecies, the northern, the California and the Mexican spotted owl, which range from British Columbia as far as Mexico.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5",
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s2",
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "As a rule it does not breed in every year: on average the chance that it breeds is 62%.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "weighed as a third figure of Nesting; left out to keep the page at sixty statements"
+  },
+  {
+   "say": "A young owl may begin to breed after one year; two years or more is commoner.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page was full; Behaviour keeps the hunt and the pair"
+  },
+  {
+   "say": "Home ranges are large as a rule and vary in size; they are smaller when the owls breed, and a female’s is larger than a male’s.",
+   "on": [
+    "wp:Home_range_and_density/p1/s1",
+    "wp:Home_range_and_density/p1/s2"
+   ],
+   "why": "the article gives the sizes in acres and, in brackets, with a unit of length where an area is meant (see the doubts); without a figure the line says little"
+  },
+  {
+   "say": "Adults usually live through a year at a rate above 80%, young owls at 21–29%; for fledglings of the Mexican kind in New Mexico the rate can drop to 11%.",
+   "on": [
+    "wp:Lifespan_and_mortality/p1/s2",
+    "wp:Lifespan_and_mortality/p1/s3"
+   ],
+   "why": "a ruler of survival was weighed for Conservation; left out to keep the page at sixty statements"
+  },
+  {
+   "say": "It is long-lived: 16 or 17 years are the greatest ages on record, and they are of the northern kind.",
+   "on": [
+    "wp:Lifespan_and_mortality/p1/s1"
+   ],
+   "why": "a record by itself is no fun fact, and the page was full"
+  },
+  {
+   "say": "Most deaths come from predators, hunger and possibly disease; fishers, goshawks, crows, great horned owls, red-tailed hawks and golden eagles are named among the predators.",
+   "on": [
+    "wp:Lifespan_and_mortality/p1/s4",
+    "wp:Lifespan_and_mortality/p2/s1"
+   ],
+   "why": "a long list; the page keeps to the two threats the article calls main ones"
+  },
+  {
+   "say": "In some areas great horned owls and barred owls are its rivals for food and room, and barred owls lower the northern kind’s survival and breeding.",
+   "on": [
+    "wp:Lifespan_and_mortality/p2/s2",
+    "wp:Lifespan_and_mortality/p2/s3",
+    "wp:Lifespan_and_mortality/p2/s4"
+   ],
+   "why": "the barred owl stands under Conservation already"
+  },
+  {
+   "say": "Once independent, the young leave in late summer to autumn; they often move less than 31 km.",
+   "on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p2/s8"
+   ],
+   "why": "the page was full"
+  },
+  {
+   "say": "The breeding season begins early in spring and ends late in summer or in autumn; the pair begin to preen and roost together in February or March.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page was full; the book’s April stands under Nesting"
+  },
+  {
+   "say": "Some nest sites serve again and again, and by day it most often roosts in the kind of cover it picks for nesting.",
+   "on": [
+    "wp:Nesting/p1/s2",
+    "wp:Nesting/p1/s4"
+   ],
+   "why": "the page was full"
+  },
+  {
+   "say": "The article’s opening names rock crevices as a third kind of nest site.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the line on the nest rests on the fuller sentence of the Nesting section, which does not name them"
+  },
+  {
+   "say": "Tall shrubs in plenty are common in its habitat, and all the subspecies appear to value water close by.",
+   "on": [
+    "wp:Habitat/p2/s2",
+    "wp:Habitat/p2/s4"
+   ],
+   "why": "the page was full; Habitat keeps the heights and the trees"
+  },
+  {
+   "say": "The California kind hunts in unlogged forest that grew up after wildfire, and more severe fire in a territory raises its breeding.",
+   "on": [
+    "wp:Habitat/p1/s3"
+   ],
+   "why": "hard for a child of ten; the fun fact on fire gives the gist"
+  },
+  {
+   "say": "The Gila Wilderness holds the biggest population of the Mexican kind.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the page does not say where that wilderness lies, and no sentence does"
+  },
+  {
+   "say": "A federal judge in February 2008 upheld the naming of land in four states (Arizona, Colorado, New Mexico, Utah) as habitat critical to the Mexican kind; an appeal by a cattle growers’ association failed.",
+   "on": [
+    "wp:Conservation/p3/s2",
+    "wp:Conservation/p3/s3"
+   ],
+   "why": "a court case; its area is given in acres and, in brackets, with a unit of length where an area is meant"
+  },
+  {
+   "say": "The yearly decline was 7.2% by 2006 across the north of Washington and the south-west of British Columbia, and there are experts who expect the bird to be gone from Canada soon.",
+   "on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ],
+   "why": "the line on Canada keeps to the report and the count of pairs"
+  },
+  {
+   "say": "The committee ruled for an exemption of 1,700 acres; the legal fight went on at several levels.",
+   "on": [
+    "wp:Conservation/p2/s5",
+    "wp:Conservation/p2/s6"
+   ],
+   "why": "a figure in acres, and law more than bird; the fun fact stops at what the committee was to decide"
+  },
+  {
+   "say": "The 1903 book: its toes are feathered as in the species it calls “S. nebulosa”.",
+   "on": [
+    "smaller"
+   ],
+   "why": "a detail of the key; the size and the brown say more to a visitor"
+  },
+  {
+   "say": "The 1903 book: on back and wing-coverts the broken barring makes an irregular variegation.",
+   "on": [
+    "spots"
+   ],
+   "why": "hard words; the spots on the head are shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "“S. nebulosa”: two passages of the 1903 book hold this bird against a species of that name. The builder of the packet saw on the book’s own page of that owl that the name is the Barred Owl’s there; no passage in the packet says so, and so the page does not say it. Since the second pass after the second reader the page leaves the book’s name out of its line (“another owl”), shows the book’s words of the comparison and sets beside them, as Wikipedia’s, the comparison with the barred owl. Today that name is the Great Grey Owl’s: the page does not take the book’s species for that bird, and a reader who knows today’s name should not either.",
+  "The book itself names the Barred Owl twice in the packet: in the heading (this bird as “Western Barred Owl”) and in the passage on habits. Those two lines of the page say “Barred Owl” as the book’s.",
+  "The under parts: the 1903 book has them marked in bars everywhere; the article calls the markings cross-shaped. Both are shown, each as its source’s.",
+  "The nest: the book has it in a hollow tree or built on a branch of sticks, bark, hay and feathers; the article says the bird builds none of its own. Both are shown, the book’s first, and the line under it names Wikipedia.",
+  "The clutch: the article’s “usually two” stands on the face; the book’s one case of 4 is shown under it as the book’s. The article agrees that some nests reach four.",
+  "The length: the article’s average of 43 cm stands on the face; the book’s “16.00 or more” (inches by the proved data, 40.6 cm) is a row of the ruler.",
+  "The size of the egg: the book’s passage gives “about 2.05 × 1.80” and no unit. The page shows the figures as the book’s words and says that no unit is named; inches are likely (2.05 inches would be 52 mm, beside the article’s little over 50 mm), but no passage says so.",
+  "“On average” over the wingspan and the weight: the article’s sentence sets the word before the length and lists the two others after it; the page reads it as said of all three.",
+  "The wingspan: the article’s 114 cm is shown. The game card prints 102; the page shows of the card only the nest.",
+  "Not shown as figures: the sizes of home ranges, the density of pairs and the area of critical habitat. The article gives each in acres or per unit, and in brackets with a unit of length where an area is meant; the page cannot tell which metric unit was meant.",
+  "The map, the United States: the book’s “Western U. S., southerly” is not filled. Read strictly, the rule of names fills a land whole for a part of it, which here would paint the whole country, or the map’s West with Alaska and Hawaii, for a bird the book then places in four states. The four states are filled and the line under the legend says what is not drawn. One who reads the rule the other way would fill the United States.",
+  "The map, Mexico: filled whole for the book’s “some parts of Mexico”, by the rule that a part fills the land. “Lower California” is taken as the old name of the peninsula and fills both of its states in the set; the article has the bird only in the north of Baja California.",
+  "The map, Wikipedia’s places: British Columbia, Washington and Oregon are filled as “Lives” by the clause “part” (the sentence names the south-west of the first and the west of the two others). Utah and Texas are not filled: their sentence names them for groups of the Mexican kind that live apart from one another, and the rule does not fill a land named for a cut-off population. Chihuahua, Coahuila, Nuevo León and Sonora lie inside the Mexico the book fills.",
+  "British Columbia is filled though the article has the bird nearly gone from Canada (under 30 breeding pairs thought to be there in 2006); Conservation says so.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3; the article says the same twice and names no year. Beside it the page shows, as Wikipedia’s, the listing of two subspecies under the law of the United States and NatureServe’s rating; the proposals of 2023 for the California kind are named in status_read and not shown.",
+  "The lead: the old forest and the fight over its timber are taken as what the bird is known for; the spots that name it stand under Size and look.",
+  "The article sets hunting and food under the heading of life span and deaths; the page cites those sentences by that place.",
+  "Not used from Wikidata: the range map image, which has no source of its own and is a file of someone else’s.",
+  "Length: 60 statements, the most a page should have; the map with its legend and lines takes about a quarter of the words on the face."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s6",
+   "why": "the same status as Wikidata’s (near threatened); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s, named as the Red List’s, with a falling trend; no year"
+  },
+  {
+   "on": "wp:Conservation/p2/s1",
+   "why": "a listing of two subspecies under a law of the United States, not the Red List; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Conservation/p1/s2",
+   "why": "NatureServe’s own rating of the species, not the Red List’s; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Conservation/p2/s2",
+   "why": "a proposal of 2023 to list one subspecies under a law of the United States: not the Red List, and not yet a listing"
+  },
+  {
+   "on": "wp:Conservation/p2/s3",
+   "why": "what is proposed for two populations of one subspecies under the same law: not the Red List, and not yet a listing"
+  },
+  {
+   "on": "wp:Conservation/p2/s4",
+   "why": "names the Act for its committee; it states no status of the bird"
+  }
+ ]
+}

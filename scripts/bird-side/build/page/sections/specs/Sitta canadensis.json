@@ -1,0 +1,815 @@
+{
+ "bird": "Sitta canadensis",
+ "slug": "red-breasted-nuthatch",
+ "name": "Red-Breasted Nuthatch",
+ "sources": {
+  "wikipedia": "Red-breasted_nuthatch",
+  "wikidata": "Q597684"
+ },
+ "why": [
+  "The lead is the way it climbs: Wikipedia’s article has it going up and down trunks and coming down head first, walking under branches and never leaning on its tail. A child can watch for exactly that on a tree. The 1903 book’s picture of the head stands beside it.",
+  "Where the sources give numbers they are drawn: the length and the spread wings beside a 1903 book’s measures of a male, and how high the nest hole can be. The article’s Habitat is two sentences and stands with Range under “Where it lives”; the life span stands under Conservation, which is titled for it. The map takes its winter land from the book and its breeding lands from one sentence of the article."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf334",
+  "alt": "An old black-and-white engraving of a bird’s head and neck, seen from the side and facing left, with a straight, sharply pointed bill. The top of the head is black; under it a white stripe runs above the eye, a broad black band runs from the bill through the eye towards the back of the head, and the throat is pale.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap138",
+   "from": "Fig. 138.",
+   "to": "nat. size."
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 278, in the upper part of the page. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption gives no name."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Head first down the trunk",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small songbird climbs up and down the trunks and big branches of trees to look for food. On the way down it often goes head first.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s7",
+       "wp:Feeding_behaviour_and_diet/p1/s1",
+       "wp:Feeding_behaviour_and_diet/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It can “walk” along a branch’s underside, too.",
+      "on": [
+       "wp:Feeding_behaviour_and_diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Woodpeckers and creepers prop themselves on their tails when they climb. This bird does not.",
+      "on": [
+       "wp:Feeding_behaviour_and_diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11",
+        "unit": "cm",
+        "as": "11 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "22",
+        "unit": "cm",
+        "as": "22 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "9.9",
+        "unit": "g",
+        "as": "9.9 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "A male’s length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "A male’s wings, spread, in a 1903 book",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "The two rows of 1903 are a book’s measures of a grown male."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is blue-grey above and rusty, or cinnamon, below. Its cap is black. A white stripe runs over the eye and a black one through it; the throat is white and the straight bill grey.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female wear much the same feathers. A grown male is a brighter orange below; females and young birds have duller heads and are paler underneath.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The 1903 book says of the female that her crown is like her back, and that the stripe along the side of her head is merely blackish.",
+      "on": [
+       "female"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s8",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p1/s8",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food changes with the season: mostly insects in summer, now and then one caught in the air, and conifer seeds in winter.",
+      "on": [
+       "wp:Feeding_behaviour_and_diet/p2/s1",
+       "wp:Feeding_behaviour_and_diet/p2/s2",
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Sunflower seeds, suet and peanut butter are what it takes at bird feeders.",
+      "on": [
+       "wp:Feeding_behaviour_and_diet/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–8",
+        "unit": "eggs",
+        "as": "2–8 eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12–13 days",
+        "on": [
+         "wp:Breeding/p3/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Weeks the young spend in the nest",
+       "stat": {
+        "id": "nestling",
+        "fig": "2–3",
+        "unit": "weeks",
+        "as": "2–3 weeks",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high the nest hole is",
+        "stat": {
+         "id": "nest-h",
+         "fig": "1.53–37",
+         "unit": "m",
+         "as": "1.53–37 m",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its usual height",
+        "other": true,
+        "stat": {
+         "id": "nest-u",
+         "fig": "4.6",
+         "unit": "m",
+         "as": "around 4.6 m",
+         "on": [
+          "wp:Breeding/p2/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a hole that it digs for itself in dead wood, often not far above the ground. The pair share the digging, which takes from one week to eight.",
+      "on": [
+       "wp:lead/p1/s9",
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each egg is white, cream or pinkish under a cover of reddish-brown speckles. A clutch is usually 5 or 6 eggs.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An egg is 1.0–1.3 cm across and 1.5–1.8 cm from end to end.",
+      "on": [
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and ways",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call sounds high, nasal and weak. Written down, it is “yenk” or “ink”.",
+      "on": [
+       "wp:Voice/p1/s1",
+       "wp:Voice/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Voice/p1/s3",
+      "from": "a slowly repeated series",
+      "to": "eeen eeen eeen"
+     },
+     "lead_in": "Its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "court",
+      "say": "To court a female, a male turns his back to her, lifts his head and his tail, lets his wings droop and sways from one side to the other.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair",
+      "say": "The female sits on the eggs and broods the young; both parents bring the food.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "winters S. through the S. States",
+       "to": "winters S. through the S. States"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      },
+      "why": "a part of a continent, told by its climate; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "breeding from the northern tier of States northward",
+       "to": "only in mountainous regions"
+      },
+      "why": "a limit and a direction (“from … northward”), then a kind of country (“mountainous regions”); no area of the map’s set is called the northern tier of States"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South of the United States is filled whole for the book’s “S. States”, the Southern States. Its “Temperate N. Am.” and its “northern tier of States” are not drawn: “About this map” says why.",
+    "on": [
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "US-region-northeast",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s4",
+      "from": "northeastern and western United States"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The winter land, the South of the United States, is from a book of 1903. The breeding lands are from one sentence of Wikipedia’s, each filled whole. The west of the United States, where that sentence also has the bird breeding, is not filled; nor is the Midwest, nor the north of Mexico, named in a line below.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Conifer forests are where it breeds: across Canada and Alaska, and in the north-east and the west of the United States.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is often a resident, staying all year. Yet it regularly moves farther south when its food supply fails; how many birds go, and where they winter, differs from one year to the next.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Habitat_and_range/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Now and then some reach the north of Mexico, where the bird is a rare visitor in winter.",
+      "on": [
+       "wp:Habitat_and_range/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book has it breeding from the northern tier of States northward, and farther south only in mountains. The book calls the bird common in woodland.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range across the world is large, and its numbers are going up.",
+      "on": [
+       "wp:Conservation_status_and_threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In the Americas a law protects it, a Migratory Bird Treaty Act that dates from 1918.",
+      "on": [
+       "wp:Conservation_status_and_threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its life span",
+       "stat": {
+        "id": "life",
+        "fig": "6",
+        "unit": "years",
+        "as": "around 6 years",
+        "on": [
+         "wp:Breeding/p3/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "guad",
+      "say": "It once lived on Guadalupe, an island off Mexico’s west coast. It seems to be gone from there: the last known record on the island is from 1971.",
+      "on": [
+       "wp:Habitat_and_range/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Male and female smear sap round the entrance to their nest hole, presumably to help keep predators away.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People compare its call to a child’s noisemaker, a tin trumpet or a toy horn made of tin.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Voice/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In Europe this bird is a stray, and an extremely rare one. Yet one bird came safely through a winter in eastern England.",
+      "on": [
+       "wp:Habitat_and_range/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “nuthatch” began as “nuthack”. It tells of a habit: the bird jams a nut into a crack in the bark of a tree, then hacks at it till it breaks open.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The “red breast” of its name is the male’s underparts, which are rusty in colour.",
+      "on": [
+       "wp:Etymology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book calls it the Red-bellied Nuthatch, and also the Canada Nuthatch.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its scientific name is Sitta canadensis. The second word is Neo-Latin and means “belonging to Canada”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Mathurin Jacques Brisson, a French zoologist, described the bird in 1760, from a specimen that had been collected in Canada. He called it Le torchepot de Canada in French.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Rootlets, moss, grass and shreds of bark make the lining. Both birds build, the female doing most of it.",
+   "on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the page ran long; the line on the nest keeps the digging, which is this bird’s own"
+  },
+  {
+   "say": "The 1903 book explains the name as Latin, “of Canada; an Iroquois word”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the bracket does not say of which word “an Iroquois word” is meant; the article’s meaning of canadensis stands"
+  },
+  {
+   "say": "Like all nuthatches, this one is monogamous.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "a hard word, said of every nuthatch; the line on the two parents stands"
+  },
+  {
+   "say": "It often jams a piece of food into a crack in the bark, so as to break it up with its bill.",
+   "on": [
+    "wp:Feeding_behaviour_and_diet/p2/s4"
+   ],
+   "why": "the page ran long; the same habit is told under Its names, where it explains the word nuthatch"
+  },
+  {
+   "say": "A 1903 book calls a grown male’s underparts rusty-brown, very variable in shade and usually palest on the throat.",
+   "on": [
+    "look"
+   ],
+   "why": "the page ran long; the article’s colours stand, and the book’s note on the female, which tells the two apart"
+  },
+  {
+   "say": "In the east of the United States the range is growing southwards.",
+   "on": [
+    "wp:Habitat_and_range/p1/s3"
+   ],
+   "why": "the page ran long; Range keeps where it breeds, how it moves and what the book says"
+  },
+  {
+   "say": "It tends to look for food alone or in a pair.",
+   "on": [
+    "wp:Feeding_behaviour_and_diet/p1/s5"
+   ],
+   "why": "the page ran long; the lead keeps to the climbing"
+  },
+  {
+   "say": "Wikidata has a mass of 1.15 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the article gives no weight at hatching to set beside it, and a bird is hatched, not born; the grown bird’s 9.9 g is shown"
+  },
+  {
+   "say": "A black-capped chickadee holds its food in its feet; this bird wedges it into bark.",
+   "on": [
+    "wp:Feeding_behaviour_and_diet/p2/s4"
+   ],
+   "why": "the page ran long; the wedging itself is told under Its names"
+  },
+  {
+   "say": "A 1903 book gives the eggs as “0.65 × 0.54 down to 0.60 × 0.45” and calls them like the Carolina Nuthatch’s, only smaller.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage states no unit, so the measure cannot stand as a figure; the article’s egg size in centimetres is shown"
+  },
+  {
+   "say": "A 1903 book says its habits are like those of the Carolina Nuthatch.",
+   "on": [
+    "nest1"
+   ],
+   "why": "says nothing of this bird without the other bird’s account"
+  },
+  {
+   "say": "A 1903 book gives a male’s wing as 2.60, its tail as 1.50 and its bill as 0.50.",
+   "on": [
+    "size2"
+   ],
+   "why": "no unit in the passage and no figure of the article to set beside them; the length and the spread wings are shown"
+  },
+  {
+   "say": "There is normally a single brood in a year.",
+   "on": [
+    "wp:Breeding/p3/s5"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "In 1766 Carl Linnaeus gave the bird the name Brisson had used, Sitta canadensis.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the page ran long; Its names keeps Brisson, who described it first"
+  },
+  {
+   "say": "Sitta, the genus name, goes back to an Ancient Greek name for the nuthatch of Eurasia.",
+   "on": [
+    "wp:Etymology/p1/s1"
+   ],
+   "why": "the article writes the Greek word in Greek letters, which a page may not show; Its names is full"
+  },
+  {
+   "say": "It was at times thought to be one species with four other nuthatches, of Corsica, China, Algeria and Krüper’s.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs “species group” explained; not for a child of ten"
+  },
+  {
+   "say": "It has no subspecies anywhere in its wide range.",
+   "on": [
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "“monotypic” is a hard word, and nothing on the page needs it"
+  },
+  {
+   "say": "In Mexico it is a rare winter visitor to Nuevo León and Baja California Norte, and down the Pacific slope to Sinaloa.",
+   "on": [
+    "wp:Habitat_and_range/p1/s2"
+   ],
+   "why": "a list of states; the small line under the range says “the north of Mexico”"
+  },
+  {
+   "say": "One stray was recorded on Mexico’s Isla Socorro, and Europe’s western Palearctic has two records.",
+   "on": [
+    "wp:Habitat_and_range/p1/s5",
+    "wp:Habitat_and_range/p1/s6"
+   ],
+   "why": "counts of stray birds; the winter in England is the one a child would repeat"
+  },
+  {
+   "say": "Strays have been recorded down to the Gulf Coast.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "the line on Mexico says as much of the far south"
+  },
+  {
+   "say": "Wikidata calls its daily rhythm diurnality: a bird of the day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and the article does not speak of it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names two cuts of the book. The one on p. 277 (leaf 333) shows a head with a dark cap and a plain white face, no stripe at the eye; it stands on the page where the account of the nuthatch before this one ends, and it is not used. The one on p. 278 (leaf 334) has the white eyebrow and the black band through the eye, and the caption proved for this bird (“Fig. 138. — Canada Nuthatch”) stands on that page: it is the hero. I opened both files to tell them apart.",
+  "The picture’s maker: the caption says “Ad. nat. del. E. C.”. The credit gives those words, reads them as “drawn from nature by E. C.” and says only that the letters match Elliott Coues’s initials; the figure’s record names Coues as its maker.",
+  "The map, “Temperate N. Am.”: by the rule of names the book’s words hold the continent’s name, and the whole of North America would be filled, from Greenland to Panama, for a bird of northern forests. The first layout filled Canada and the main United States for the same words of the same book (Red-winged Blackbird), and a ruling does the same for “interior North America”; no ruling lists “Temperate N. Am.”, and a writer adds none. The page lists the words as not drawn (a part of a continent, as “North-western Africa” is on the European Robin’s page) and a request for a ruling is written.",
+  "The map, “the S. States”: read as the Southern States and filled as the map’s area “South (United States of America)”, kind Winters. That is a judgment: the area’s name is not the book’s name letter for letter, and “S. through” also tells a direction.",
+  "The map, Wikipedia’s places: Canada and Alaska are named outright in the opening’s sentence on breeding. The same sentence names the north-east and the west of the United States. The whole country cannot be filled for it: the book’s winter fill lies inside the country, and the generator refuses a sentence’s fill that covers a book’s. So the page fills the smallest area named that the set has: the group of states called Northeast. The Midwest stays plain: no sentence and no words of the book name it, though the book’s “northern tier of States” must reach into it.",
+  "The map, the west of the United States: not filled, though the sentence names it. The set’s only area for it, “West (United States of America)”, holds Alaska, which the sentence names apart, and Hawaii, where no source places the bird. The page was first built with that area filled, and its reader passed the place; but a line under the map that said Hawaii was filled with it was doubted, because no ground shows what the area holds. A map whose line cannot say what it fills should not fill it: the West was taken out, and the line under the map says that the west is not filled. A request is written.",
+  "The map, not added: Mexico and its states Nuevo León, Baja California and Sinaloa (rare winter visitors: a hedge), Isla Guadalupe and Isla Socorro (no area of the set; one gone, one a stray), England (one stray bird), the eastern United States of the sentence on the spreading range (a part of the country, and the country cannot be filled over the book’s South).",
+  "The length: Wikipedia gives 4.5 in (11 cm); the 1903 book gives a male 4.50–4.75 inches, 11.4–12.1 cm. Wikipedia’s inch figure is the book’s lower end, and 11 cm is a rounding down of it. Both are shown on one ruler.",
+  "The wingspan: Wikipedia gives 8.5 in (22 cm); the book’s “extent” of a male is 8.00–8.50 inches, 20.3–21.6 cm; the game card prints 23 cm. Wikipedia’s and the book’s are shown; “extent” is taken as the spread of the wings, as on the other pages made from this book.",
+  "The weight: Wikipedia’s 9.9 g stands alone. Wikidata’s only mass is 1.15 g, marked as a birth weight; it is among the candidates.",
+  "The clutch: in Wikipedia 2 to 8 eggs, 5 or 6 as a rule. Wikidata’s “litter size” is 5.5, a number with a fraction (by its look a mean), which a page does not show.",
+  "The nest’s height: the article’s opening says the nest often lies near the ground; its Breeding section gives a span of 1.53 m to 37 m, with about 4.6 m as the usual height. The line keeps the opening’s hedge and the ruler shows the two figures. In the article the bracket after the usual height is not closed; the figures in feet beside the metres agree with them.",
+  "Sap or pitch: the article’s opening says the entrance is smeared with pitch, the Breeding section says sap. The fun fact says sap, the word of the fuller sentence, and keeps its “presumably”.",
+  "The egg’s size: the article gives 1.5–1.8 cm by 1.0–1.3 cm. The book’s “0.65 × 0.54 down to 0.60 × 0.45” has no unit in the passage; read as inches it is about 1.65 × 1.37 cm down to 1.52 × 1.14 cm, which agrees. Not shown, for want of a unit.",
+  "The call: the opening likens it to a tin trumpet; the Voice section, to a toy horn of tin and to a child’s noisemaker. The fun fact names all three.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article states the same status and no year. Its sentence on Isla Guadalupe uses a word of listings for a local loss; both sentences are named in status_read.",
+  "The article’s heading promises threats, and its two sentences name none; the page says nothing of threats and writes no note of them.",
+  "The book’s heading calls the bird “Red-bellied Nuthatch”; the card and the article say red-breasted. Told under Its names as the book’s.",
+  "The book’s “an Iroquois word” stands in the heading’s bracket after “of Canada”; it is most likely said of the word Canada. The line quotes the bracket and does not say of which word.",
+  "Length: 53 statements and 1065 words on the face, above the guide’s aim; the map with its long legend and its two lines takes about 240 of them. Six facts cut for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status_and_threats/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Habitat_and_range/p1/s4",
+   "why": "no Red List status: it tells that the bird seems to be gone from one island, and 1971 is the year of the last record there, not of a listing"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Periparus ater",
+ "files": {
+  "sections/wikipedia/Coal_tit.html": {
+   "url": "https://en.wikipedia.org/wiki/Coal_tit",
+   "fetched": "2026-12-06T15:11:30Z",
+   "bytes": 255915,
+   "sha256": "d481ed22e4088025051073bd66dcc2e15914d1a6c87b5a2ec4202bcb0133bec8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q191096.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q191096.json",
+   "fetched": "2026-12-05T02:50:25Z",
+   "bytes": 180573,
+   "sha256": "2bae9974a22af1e957c4bb76414e25ae16ff4575b1d754864383c46c8a9788de",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q191096.html": {
+   "url": "https://www.wikidata.org/wiki/Q191096",
+   "fetched": "2026-12-06T15:11:35Z",
+   "bytes": 651898,
+   "sha256": "fd42af26dc9bb6e8ebf6ad725ad2617081df2176ff7f2678293cca7e6cc73a27",
+   "licence": "CC0 1.0"
+  }
+ }
+}

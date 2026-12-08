@@ -1,0 +1,580 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Melospiza lincolnii",
+ "common": "Lincoln's Sparrow",
+ "card": {
+  "id": 161,
+  "common": "Lincoln's Sparrow",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Thomas Lincoln collected this sparrow in Canada with John James Audubon.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     38
+    ],
+    [
+     472,
+     39
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "M. lin'colni. (To Thomas Lincoln, who accompanied Audubon to Labrador in 1833. Figs. 277, 278.) Lincoln's Song Sparrow.",
+     "text": "M. lin'colni. (To Thomas Lincoln, who accompanied Audubon to Labrador in 1833. Figs. 277, 278.) Lincoln’s Song Sparrow.",
+     "differences": [
+      {
+       "text_layer": "Lincoln's",
+       "scan": "Lincoln’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "M. lincolni, “Lincoln’s Song Sparrow”: the card's bird (Melospiza lincolnii)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     39
+    ],
+    [
+     472,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "$ 9: Below, white, with a broad brownish-yellow belt across breast; sides of body and neck, and crissum, washed with the same; extent and intensity of this buff very variable, often leaving only chin, throat, and belly purely white, but a pectoral band is always evident.",
+     "text": "♂ ♀: Below, white, with a broad brownish-yellow belt across breast; sides of body and neck, and crissum, washed with the same; extent and intensity of this buff very variable, often leaving only chin, throat, and belly purely white, but a pectoral band is always evident.",
+     "differences": [
+      {
+       "text_layer": "$ 9:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     39
+    ],
+    [
+     472,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "$ 9:",
+     "text": "♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "$ 9:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "Bill blackish, lighter below; feet brownish.",
+     "text": "Bill blackish, lighter below; feet brownish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     39
+    ],
+    [
+     472,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "$ 9:",
+     "text": "♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "$ 9:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "Length 5.50-6.00; extent 7.75- 8.25; wing and tail, each, about 2.50, latter rather shorter.",
+     "text": "Length 5.50–6.00; extent 7.75–8.25; wing and tail, each, about 2.50, latter rather shorter.",
+     "differences": [
+      {
+       "text_layer": "7.75- 8.25",
+       "scan": "7.75–8.25"
+      },
+      {
+       "text_layer": "5.50-6.00",
+       "scan": "5.50–6.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 473,
+   "page": "417",
+   "lines": [
+    [
+     473,
+     8
+    ],
+    [
+     473,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "417",
+     "text_layer": "N. Am. at large; a peculiar species, not so well known as it might be, less numerous in the Atlantic States than in the interi'ir and West; and keeping very close in shrubbery.",
+     "text": "N. Am. at large; a peculiar species, not so well known as it might be, less numerous in the Atlantic States than in the interior and West; and keeping very close in shrubbery.",
+     "differences": [
+      {
+       "text_layer": "interi'ir",
+       "scan": "interior"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 473,
+   "page": "417",
+   "lines": [
+    [
+     473,
+     12
+    ],
+    [
+     473,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "417",
+     "text_layer": "Migratory; winters in the South; breeds at least from N. New York and New England to Arctic regions, and in the West S. at least to mountains of Colorado and California; S. in winter to Panama.",
+     "text": "Migratory; winters in the South; breeds at least from N. New York and New England to Arctic regions, and in the West S. at least to mountains of Colorado and California; S. in winter to Panama.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 473,
+   "page": "417",
+   "lines": [
+    [
+     473,
+     17
+    ],
+    [
+     473,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 473,
+     "page": "417",
+     "text_layer": "Nesting like that of the Song Sparrow, and <'ggs not distinguishable with certainty; they average smaller, about 0.75 X 0.55; the ground color varies from whitish to greenish-white or brownish- white, and the markings are usually coarsely blotched.",
+     "text": "Nesting like that of the Song Sparrow, and eggs not distinguishable with certainty; they average smaller, about 0.75 × 0.55; the ground color varies from whitish to greenish-white or brownish-white, and the markings are usually coarsely blotched.",
+     "differences": [
+      {
+       "text_layer": "<'ggs",
+       "scan": "eggs"
+      },
+      {
+       "text_layer": "0.75 X 0.55",
+       "scan": "0.75 × 0.55"
+      },
+      {
+       "text_layer": "brownish- white",
+       "scan": "brownish-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     39
+    ],
+    [
+     472,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "$ 9:",
+     "text": "♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "$ 9:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "Length 5.50-6.00",
+     "text": "Length 5.50–6.00",
+     "differences": [
+      {
+       "text_layer": "5.50-6.00",
+       "scan": "5.50–6.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.50–6.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0–15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 472,
+   "page": "416",
+   "lines": [
+    [
+     472,
+     39
+    ],
+    [
+     472,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "$ 9:",
+     "text": "♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "$ 9:",
+       "scan": "♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 472,
+     "page": "416",
+     "text_layer": "extent 7.75- 8.25",
+     "text": "extent 7.75–8.25",
+     "differences": [
+      {
+       "text_layer": "7.75- 8.25",
+       "scan": "7.75–8.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n469/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "7.75–8.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.7–21.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "size1",
+     "size2",
+     "name1",
+     "habitat2",
+     "nest1",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 472,
+   "parts": [
+    [
+     "Wings with much",
+     "their ends."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 473,
+   "parts": [
+    [
+     "FRINGILLIDJE: FINCHES, BUNTINGS,",
+     "Song Sparrow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 473,
+   "parts": [
+    "(Lat. striata, streaked, striped.) 31."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 473,
+   "parts": [
+    [
+     "Brewster, Auk, April,",
+     "900; A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap278",
+   "leaf": 473,
+   "parts": [
+    {
+     "p": "Lincoln's Song Sparrow.",
+     "nth": 1
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "size1",
+  "size2",
+  "name1",
+  "habitat2",
+  "nest1",
+  "len",
+  "ext"
+ ]
+}

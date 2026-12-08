@@ -1,0 +1,26 @@
+{
+ "bird": "Tetrao urogallus",
+ "files": {
+  "sections/wikipedia/Western_capercaillie.html": {
+   "url": "https://en.wikipedia.org/wiki/Western_capercaillie",
+   "fetched": "2026-12-06T15:14:53Z",
+   "bytes": 433528,
+   "sha256": "5b3c9c422f82838170cfea88ab5c81908ae543ba03411edd26c7ab86f8844935",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q129059.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q129059.json",
+   "fetched": "2026-12-05T05:52:59Z",
+   "bytes": 245142,
+   "sha256": "41171c08f98bdea33f1a266e0f0afac52dce3fee45fe6099b94a02ec77e53280",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q129059.html": {
+   "url": "https://www.wikidata.org/wiki/Q129059",
+   "fetched": "2026-12-06T15:15:03Z",
+   "bytes": 881163,
+   "sha256": "70165f14a587c4f19840d388adb57b9819f15e7a41b90d9fb712b553494d1839",
+   "licence": "CC0 1.0"
+  }
+ }
+}

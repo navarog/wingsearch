@@ -1,0 +1,1009 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ardea purpurea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This heron is secretive. It tends to skulk among the reeds and spends less time in open places than the grey heron.",
+   "key_sha256": "985a6b768250ae24fa9eb2be65997c63b67af0bb9dd26c6481e33a4642afb5cf",
+   "note": "Grounds: 'a secretive bird […]'. The line keeps 'tends to' and the comparison.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its long neck is thin and snake-like, so that birds standing in a lake edged with reeds, nearly belly-deep in water, are hard to make out.",
+   "key_sha256": "64d334885fb62fce83566b0ad88f3108669478fc37cd15340e6c74f45dba15b1",
+   "note": "Saunders 1899 says 'From the thinness of the long snake-like neck, the birds are with difficulty distinguished when they are standing in a reed-margined lake, nearly up to the belly in water'. The book and its year match.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like the grey heron, which is the more common bird, but it is slightly smaller, slimmer and darker in its feathers.",
+   "key_sha256": "270967902b0c03d82a0c42dba31000f7e1807626fdb5a8546422732b707711a0",
+   "note": "Grounds: 'similar in appearance […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 78–97 cm",
+   "key_sha256": "0011ae60050608065209a707f93fe2fe95e868ea012c341c0681b6098db8b332",
+   "note": "Grounds: '78–97 cm […]'. The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 120–152 cm",
+   "key_sha256": "c0ca114d5f9d091fa340708f4d422c16f9a26a3e37fddc376731e7de0e9769ba",
+   "note": "Grounds: 'a 120–152 […]'. The figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.5–1.35 kg",
+   "key_sha256": "47915544d7e02cb2dc7b3bb7fbe30de0404875ed36c902f892fdf1585cda57c1",
+   "note": "Grounds: 'weighing only 0.5 […]'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "tall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How tall it stands: 70–94 cm",
+   "key_sha256": "429bc6cd6b2d8f58dbe5b175b0a8d1d969d929c277c1a5b10b82f6b26327b099",
+   "note": "Grounds: 'a standing height […]'. The figure is the standing height.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult has a black forehead and crown. A dark stripe runs down the back of its neck and ends in a thin crest that hangs loose.",
+   "key_sha256": "a4b7282baec40951dd30a9126d3f5f01f52fedd0f988251a5304f4bbe25e8e3c",
+   "note": "Grounds: 'Adults have the […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives the adult glossy purplish-black on the crown and long plumes, dark slate-grey on the back, rich maroon-red on the breast, a yellow bill and very long toes.",
+   "key_sha256": "11ff592fea4963b76217a96d7cf2c690680fab3aa7ea23b08abe6884d5101c43",
+   "note": "Saunders 1899: 'crown and long plumes glossy purplish-black ... back and wing-coverts dark slate-grey ... breast rich maroon-red ... bill yellow; toes very long'. The line leaves out the wing-coverts, which is allowed.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in marshes, lagoons and lakes that have thick plant growth all round.",
+   "key_sha256": "b09b2721e489bd4c621b49e791d0f1fec9ca5a237aa182068ab02907836b0c30",
+   "note": "Grounds: 'inhabits marshes, lagoons […]'. 'Thick plant growth all round' is a plain rewording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it chooses fresh water, above all where beds of Phragmites reed grow. On the coast it may also be found in mangrove swamps.",
+   "key_sha256": "3b75592678e2ad03fb421a3ab9baadebdac0434ac41cec0a794f00f7430cdb11",
+   "note": "The line keeps both hedges, \"usually chooses freshwater […]\" and \"may frequent mangrove […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats small mammals, amphibians and fish. Snakes, lizards, spiders, insects, water snails, crustaceans and nestling birds are taken as well.",
+   "key_sha256": "b01e104472a49e13cbc0c314ef350760a5fcf72d2293fe0ccdad5a90ab1f1e71",
+   "note": "\"The diet consists […]\" with the other prey \"also eaten\". The line only changes the order and keeps \"mainly\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book names eels above all among the fishes it eats.",
+   "key_sha256": "b34491958aff80f594435c41fd8ae969e15252af05f7cad823379471e4d3cb8f",
+   "note": "\"fishes (especially eels)\" in Saunders, An Illustrated Manual of British Birds, 1899, so the book and year are right.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds where the water is shallow. Often it waits for prey without moving, or stalks it slowly, and it grabs the prey with its strong beak.",
+   "key_sha256": "ca68a1e79a5c42bde158ed5d15c7b4777a7888562e1997c75e788a4ba0dc0290",
+   "note": "\"feeds in shallow […]\" and \"will often wait […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–5 eggs",
+   "key_sha256": "e64e657ac0e9e3a3268e40ae486a0d690412d47667c419e67b50191b67138520",
+   "note": "\"The clutch is […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 24–28 days",
+   "key_sha256": "826194cbe38097e91ef86428362cebc47dd2c86e9af0ae2a37484b6a63857dc9",
+   "note": "\"incubation, which lasts […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge […] 6 weeks",
+   "key_sha256": "2de48faceb59c8bb434dff6c30e1ff39318a305d84a0499aa982e18f1f1e3251",
+   "note": "\"The young fledge […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s10"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is bulky. The bird makes it of sticks, dead reeds or whatever else is at hand, and pulls the stuff together carelessly.",
+   "key_sha256": "202ba460e4e8f376932323919429f90d8515797004bd95a6b71a0a6b74bd9eba",
+   "note": "\"builds a bulky […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of nests near Amsterdam about three feet above the water: twelve or fifteen reeds bent down to make a platform, with smaller pieces laid across it.",
+   "key_sha256": "332f966a68807921a3252deb4a59367eec1ea5ede7fea0615c3986436202e0aa",
+   "note": "In the 1899 Saunders book, Crowley describes nests \"at the Naarden Meer, near Amsterdam\", \"about three feet above the water\", made by \"bending down twelve or fifteen reeds to form a platform\" with \"smaller pieces arranged crosswise\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is bluish green and, on average, 56 by 45 mm in size.",
+   "key_sha256": "b945d4f85e08afbadc732723664f77edddb4d62766b0d5a37e6bcfb9afb55826",
+   "note": "\"The eggs are […]\". The line says \"on average\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives 2·2 by 1·5 inches, and says the eggs are smaller than the Common Heron’s.",
+   "key_sha256": "bdd3f14ec77689b63b768c1a6e1304b9d715f855adce6dfd07bd775ff371a256",
+   "note": "The 1899 Saunders manual gives \"smaller than those of the Common Heron: measurements 2·2 by 1·5 in.\" The line matches the book, the year and the figures.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests in a colony with others, but sometimes a nest stands alone.",
+   "key_sha256": "f30101fc655522cf1bdf70df2331695fb4d7a8ec3758b9607cdbb5038f2c90cc",
+   "note": "The source says \"usually breeds in […]\", and the line keeps both hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies slowly, with its neck pulled back and its legs trailing far out behind the tail.",
+   "key_sha256": "80c0af0de663b0c47b43caebea04a1c6d1e7a601a37ccf72e6b1b849c4ddc06c",
+   "note": "The source says \"Flight is slow […]\". The line only uses plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "act1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is busiest at dawn and at dusk. At night and around midday it roosts together with other birds; while it has young to rear, it is more active by day.",
+   "key_sha256": "1fcbc513c25decf55d6e42f26c678e9e320855798ecd0cb53eda5e2dfc7efa0c",
+   "note": "The source says \"most active at […]\". The line follows it faithfully.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "act1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it shy, and says it feeds in the twilight or even by night.",
+   "key_sha256": "1a1c7259b68e4a40096f2ced51fa7f7cdd6e687e21c79d12ee2dcc9bd443417c",
+   "note": "The 1899 book says \"shy, and crepuscular or even nocturnal in its time of feeding\". \"Twilight or even by night\" renders this fairly.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls “frarnk”, a harsh sound, but more quietly and at a higher pitch than the grey heron.",
+   "key_sha256": "22f9946ae2f543d017e5e4909c0d77d7884f1227ea3879695354a2cb4a21b6ef",
+   "note": "The source says \"a harsh \\\"frarnk […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "stand1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often stands with its neck stretched out at a slant, which the grey heron does not do. Even nestlings tend to stand this way.",
+   "key_sha256": "5bb709f54774f29744d9ca1e05dd873e8635576041424d9c55f5190065434b69",
+   "note": "\"Unlike that bird\" refers back to the grey heron. The source says \"it often adopts […]\", and the line keeps \"often\" and \"tend to\".",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "France is filled whole, with its lands overseas, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d2e1051fff0eeaf52e10828f4e5b6c77b55c5d140524745448ccf678d3314cca",
+   "note": "The legend gives only \"on the map: France\". The grounds do not show whether France's overseas lands are filled, so \"with its lands overseas\" is not carried. The rest (Netherlands, Spain and Portugal main parts, Ethiopia, the not-drawn list) matches the legend.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Africa, Asia and Europe. The western birds range from Portugal in the west to Lake Balkhash in Kazakhstan. In between they live over much of the centre and south of Europe, and in parts of North Africa.",
+   "key_sha256": "5fb881b842731472d623f1bd3faa53fc5a5274dc7cf3e13c64ac64fa70a6ba1a",
+   "note": "The source says \"breeds in Europe […]\" and the western race […]\". The line keeps \"much of\" and \"parts of\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east it is found from the Indian subcontinent across to the Philippines and eastern China. Northwards it reaches the basins of two rivers, the Amur and the Ussuri.",
+   "key_sha256": "9d96c8ae78434b6b13bdda02c577b435ccddb762a9b465ee222c37f67abdf11a",
+   "note": "The source says the eastern race […]\". Leaving out \"about 49°N\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From August to October the western birds fly south to tropical Africa; in March they come back north. The birds of Africa stay where they are, and so do most of the eastern birds.",
+   "key_sha256": "b3a395f9c3760f5f7a13cf0c3ba5a68ee3d5b9611d232f57825d6e3392c67d89",
+   "note": "The grounds say the western birds migrate south to tropical Africa between August and October and return north in March. 'Most of the eastern birds' stay matches 'The eastern population […]', and 'The African birds […]' carries the rest.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "World estimate, 2019: 180,000–380,000 birds",
+   "key_sha256": "c9f9ad54eb819350b9e4f2da8fc5efcce7884de868d3d1d0b8fd174cdf2c37da",
+   "note": "The figure and its year match 'estimated to comprise […] name keeps the hedge 'estimate'.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are probably going down.",
+   "key_sha256": "7187025d3f295056190251790bb302be9acd277f2027f3f212d5e3e34d2485fd",
+   "note": "The line matches 'the population is […]', with the hedge 'probably' kept.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What threatens it most is that wetlands are drained and disturbed, and above all that reed beds are destroyed.",
+   "key_sha256": "3153cac7ef911171883f6ffe14e94f43e19ccbb5f11cad7414deb27dc60fe431",
+   "note": "The line matches 'The chief threat […]'. 'Above all' fairly renders 'particularly'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Already in 1899 a book wrote that drainage had lately interfered with its nesting places in Holland.",
+   "key_sha256": "c1292c9ec86b7956eb0e56bf46eed010e96100016bd9f86b0081518d980f8bdf",
+   "note": "The source is Saunders' 1899 Manual, which says its nesting-places in Holland were 'lately interfered with by drainage'. The kind of source and the year match the line.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Long toes let this heron walk on plants that float on the water. It sometimes walks across bushes too, and does not even try to grip their branches.",
+   "key_sha256": "6b0f4888d9c728f96a59d7d229641c8937f4e3c1bcdc7670d2030e0bb2c3ab86",
+   "note": "The line matches 'walk on floating […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When an adult arrives with food, the chicks pull its beak down. The adult then brings food up from its crop on to the nest; the young may also take food right out of its beak.",
+   "key_sha256": "511122293b379dbe530984872aa798b847df5670cf47448c711738f6b0fc9dbb",
+   "note": "The line matches 'beak is dragged […]' and 'the young may […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s9"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the way back north, these herons often fly on past their usual range. So they turn up as strays in northern Europe, Britain included.",
+   "key_sha256": "b0ad39d4afbd90da90b0503b8c8d3cc5c312a325295f2c0ae0ef371ec76cd45a",
+   "note": "'On the way back north' rests fairly on 'returning northwards' and 'on their return'. But 'So they turn up as strays' adds a causal link: the grounds only join 'often overshoot their […]' with 'and'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Records have come from Trinidad and Tobago, Barbados, Brazil and French Guiana as well.",
+   "key_sha256": "ff5dc65a5aa98acf6f31639d51cf0a36c0314d8d608d972c2af22205ba533282",
+   "note": "The line matches 'They have also […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ardea is the Latin word for “heron”. The second half of its scientific name comes from purpureus, “coloured purple”.",
+   "key_sha256": "01a5ec343a6cb1cf3f8ffc06d14f1d78445b90579a227310020a78982a0bdf74",
+   "note": "The line matches 'Latin ardea \"heron […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, gave it the name Ardea purpurea in 1766.",
+   "key_sha256": "544b16e6ff319ad98bab810ba8bbf6097247a634e0b9c5e5128cd60065394b24",
+   "note": "The grounds say \"in 1766 the […]\", which is all the line says.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a snake for “reptiles” and a frog for “amphibians”. The first two are an 1899 book’s words; the third is Wikipedia’s.",
+   "key_sha256": "f2d45c5eacb9dd832aa8c6319fd769b1b0a4cca446392234b0416cf7b21c9752",
+   "note": "The 1899 book lists \"small mammals, reptiles\" and Wikipedia's sentence lists \"amphibians\". The rat, snake and frog pictures are stand-ins for those words, so the attributions are right.",
+   "rests_on": [
+    "food2",
+    "food2",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “principally a visitor on passage to Belgium”, and the map does not draw it: the book has it there mainly as a bird of passage, one that goes through and does not stay.",
+   "key_sha256": "5a3588bd0e7f5262873ad0b18bfed7cdb945bd0cef414c417f1174125d9c915c",
+   "note": "The book says \"principally a visitor on passage to Belgium\". The line's \"mainly as a bird of passage\" keeps the hedge \"principally\", and leaving Belgium unfilled follows the page's rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Central Germany to the swampy parts of Southern Russia”, and the map does not draw it: a limit (“from … to”): the two ends of a stretch of land, not places of their own.",
+   "key_sha256": "f22ad3940d0755e42377552abf3c560bbd3d01756a13628aad93bebdeb9f18fa",
+   "note": "\"from Central Germany to the swampy parts of Southern Russia\" is a \"from … to\" span, which the page's rule treats as a limit and does not fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Canaries (rarely)”, and the map does not draw it: the book says “rarely”: a straggler’s land is not filled.",
+   "key_sha256": "439d9d4bd5ce6219044ab06d2ed318ffee34902f673589379cd35ec18b19ce3c",
+   "note": "The book says \"the Canaries (rarely)\", so the line rightly treats this as a straggler's land and leaves it unfilled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to Cape Colony and Madagascar”, and the map does not draw it: a limit (“down to”): the names after it are ends of the range, not places of their own.",
+   "key_sha256": "660da99f924563cf7abb46465f9a38113be44790c4b87101494312ceca6d28b1",
+   "note": "\"inhabits suitable localities down to Cape Colony and Madagascar\" is a \"down to\" limit. Madagascar is filled only through Wikipedia's sentence, as note-6 says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing.",
+   "key_sha256": "25bf6fae8823c3df9e03b105962cbb50e1ed87eb45b44e7337834d543580b66d",
+   "note": "The map's own words show Madeira, Cape Verde, Northern Africa, Ethiopia, Netherlands, France, Spain and Portugal resting on the book, with Senegal and Madagascar from Wikipedia's \"breeds in Senegal… and in Madagascar\". Nothing in Asia is filled, while the Wikipedia lines reach to Kazakhstan, the Philippines and the Amur.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Its nesting-places nearest to our shores are in Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1b18683a70b191f6a4a82bd023a33ca950eb4fd69f3faeae105baa7ff18d33b0",
+   "note": "\"Its nesting-places nearest to our shores are in Holland\": Holland is an older or shorter name for the Netherlands, and \"nesting-places\" carries \"Breeds\". Holland strictly means only part of the country, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "01a1e035af56c29670f8b22438a35e07b2c12121da9599060de4bacc8b0897b9",
+   "note": "\"it breeds in considerable numbers … in some parts of the south and east of France\" names France and says it breeds there. The book means only parts of France, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In the Spanish Peninsula it nests freely”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fe663a2e074fb387dfef62a4d9a28adaf48d264cd228ea8482d0ad971a70b48f",
+   "note": "\"In the Spanish Peninsula it nests freely\" says it breeds there. The peninsula holds the whole of Spain's main part, and also Portugal.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In the Spanish Peninsula it nests freely”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a633bc36264f6431c2c1a0989d6cc840351126fe2ce1ec9352a4b4d38840114",
+   "note": "\"In the Spanish Peninsula it nests freely\": the Spanish Peninsula is an older name for the Iberian Peninsula, which holds Portugal, and \"nests\" carries \"Breeds\". The book means the whole peninsula, so the rule's whole-area fill applies.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8b47be12a878c5a6e1f3b1dd3bcac745bd921e5d1382ed9ee8e36b3e5a26b50b",
+   "note": "\"It is found in Madeira\" names the area and says the bird is there, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cape Verde” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "566e8575831df56cd2fbe5551f9fb1f982d34fab812c9f86c7325972ebf26118",
+   "note": "\"It is found in ... Cape Verde Islands\" names Cape Verde by its older name and says the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "050044c999605c8d23e6e3e3befbfdb26831335c36fb4ff46da173dfc2dde72b",
+   "note": "\"found ... in Northern Africa\" names the subregion itself. The book may mean only a part of it, such as the Mediterranean north rather than Sudan or Western Sahara, but under the rule that is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ethiopia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Abyssinia it has been obtained”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a81860808747f89c03cf30a3a53169e0339f5a1f537f346d8481b5862fe7a714",
+   "note": "\"in Abyssinia it has been obtained at an elevation of 9,000 ft.\": Abyssinia is the older name of Ethiopia, and a specimen taken there means the bird is found there, which carries \"Lives\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Senegal” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Senegal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "36b5d220ede1dbc56dd27fdb86592ce89e9b09daa5afde1952225d00c2fb34f3",
+   "note": "\"the bird breeds […]\" says it breeds there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madagascar” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Madagascar”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "de16db30bcd4fcd7d1f8aa1e14e93b1a938b2ba81dfacc1b2be217288a219217",
+   "note": "\"the bird breeds ... in Madagascar\" says it breeds there, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f7a772d276107d9a4af777e9690375f65babf64fe844212807dd96ca282a08b4",
+   "note": "The sentence states only \"least concern\" from the IUCN and gives no year, so it holds no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d97b174ebaa7a1d0d58dce81e38414b39fa2b42caefb6256b74080719ea34576",
+   "note": "The sentence gives \"least concern on […]\". Its only year is 2019, for the population estimate, which is not newer than 2021.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hidden in the reeds",
+   "key_sha256": "a1e1e83da407d507133b3bc6ae3a4d7728f2f26199229f8e32e85d8525267d44",
+   "note": "The grounds carry the title: \"tending to skulk […]\", \"secretive\", and the book's birds \"with difficulty distinguished\" in a reed-margined lake.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "habitat3",
+    "habitat3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "eec1d5f426d0a667acc58dec9243be2f6ec70b9f3ab8140e1c5330dfa62ff73f",
+   "note": "The ground reads \"78–97 cm […]\", which is the figure the row shows.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "74f266ef557b0c307c420d39fe5b320698928d50b34eb654abbd356b313ad40d",
+   "note": "The ground gives \"a 120–152 […]\", and \"wings, spread\" names a wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, in an 1899 book",
+   "key_sha256": "f4e824bc4e420a958b2b302caabda46d47832fccb4395c73ace81cb15bd502e3",
+   "note": "Saunders' 1899 book gives \"bill 6 in.\", which is about 15.2 cm. The year and the kind of source match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e863b303323006dc3b067c2733953bbb339f44406bc5803e64f3301a5e85666b",
+   "note": "Below the title stand the length, wingspan, weight, standing height, bill and plumage descriptions, all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "1bbf189453edc0c6da72d8d4f456798cac5504b67bfd48605552239718cbe53b",
+   "note": "The quotation \"usually 3 in number\" comes from Howard Saunders, An Illustrated Manual of British Birds, 1899, so the year and kind of source match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "31ea8a1efac1be14dfb229b3319ebd049314070fd7b93a45cb26955c451ff6ec",
+   "note": "Below the title stand flight, daily activity, shyness and feeding time, the \"frarnk\" call, and posture. These are behaviour and voice, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "food1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "France is filled whole, though the book names the marshes of the Loire and parts of the south and east. Holland is drawn as the Netherlands, the Spanish Peninsula as the main parts of Spain and Portugal, Abyssinia as Ethiopia. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "5520eb9842c7aee39d5ab8d76930afd531d7652b2649413fdd032e3830ac1423",
+   "note": "The legend draws Holland as Netherlands, the Spanish Peninsula as Spain and Portugal (main part) and Abyssinia as Ethiopia, and France is filled whole though the book names only 'the marshy districts of the Loire, and in some parts of the south and east of France'. The map text has a 'Named in the book, not drawn' list; the grounds do not show the heading 'About this map', but nothing in them goes against it.",
+   "rests_on": [
+    "habitat2",
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the way back north, these herons often fly on past their usual range, and they turn up as strays in northern Europe, Britain included.",
+   "key_sha256": "faa2806f75f85ca5b6beeed578c8ae36228d619fd22e36e9a9a1694263b5b44c",
+   "note": "'Purple herons often […]', with the return being 'northwards in March'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are filled as whole countries, so their lands overseas are coloured as breeding lands too, French Guiana among them; no source says the bird breeds there, and a fun fact below has French Guiana only among stray records.",
+   "key_sha256": "2b5b099e5e3669f57e1d25d23416fff27d6b9ba3cbd004aa7828e385806e1555",
+   "note": "The map lists Lives: Madeira, Cape Verde, Northern Africa, Ethiopia and Breeds: Netherlands, France, Spain, Portugal from the 1899 book, plus Senegal and Madagascar from 'In Africa, the […]… and in Madagascar'. Nothing in Asia is filled, while the lines reach to Lake Balkhash, China and the Philippines. The picture's western edge of 59° W, far past Cape Verde, fits French Guiana being coloured with France; no ground says the bird breeds there, and the article has it only among places it 'has also been recorded'.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "803",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are filled as whole countries, so their lands overseas are coloured as breeding lands too, French Guiana among them; the lines below name none of those lands as a breeding place, and a fun fact has French Guiana only among stray records.",
+   "key_sha256": "2bd56fc7b40491bd5fd5a24db8bf8b5f6cb9c70c2e204e2e897beb01f8f8bd63",
+   "note": "Most of the note is carried by the grounds. The map's fills match the 1899 book (Holland, Loire and France, the Spanish Peninsula, Madeira, Cape Verde, Northern Africa, Abyssinia), with Senegal and Madagascar from \"In Africa, the […]… and in Madagascar\". The lines below do reach Asia and central Europe, and French Guiana appears only in \"They have also […]…\". What the grounds do not show is that overseas lands such as French Guiana are coloured: the map lists only \"Breeds: Netherlands, France\" (with \"main part\" for Spain and Portugal alone), so that claim is inferred rather than stated.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ardea purpurea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "804",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, except Senegal and Madagascar, which a sentence of Wikipedia’s adds. The lines below reach much farther than the map: in Europe only the Netherlands, France, Spain and Portugal are filled, and in Asia nothing. France and the Netherlands are filled as whole countries, not as their main parts alone: any land overseas that the map counts to them is coloured with them, though the book names only Holland and parts of France. A fun fact below has French Guiana only among stray records.",
+   "key_sha256": "e65e38023db6f18687d3f13cad10ee131dddbb3c18370c545a10e7b48d9ec837",
+   "note": "The map lists Madeira, Cape Verde, Northern Africa, Ethiopia, Netherlands, France, Spain and Portugal from Saunders 1899, and Senegal and Madagascar from the Wikipedia sentence 'breeds in Senegal […]'. No Asian land is filled, and in Europe only those four countries are. France and the Netherlands appear without the '(main part)' that Spain and Portugal carry, so the note rightly says they are filled whole, though the book names only 'Holland' and 'some parts of the south and east of France'. French Guiana stands only in 'They have also […]…'.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "nest1",
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  }
+ ]
+}

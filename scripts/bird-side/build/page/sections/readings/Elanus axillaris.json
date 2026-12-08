@@ -1,0 +1,795 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Elanus axillaris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small bird of prey hunts over open grassland: it hovers and searches the ground below in an orderly way.",
+   "key_sha256": "bbe9671d929b1e859412c0cbe352ffe46ad4632fab524865e793902329ffdcee",
+   "note": "Grounds: 'small raptor', 'hunts in open […]'. 'In an orderly way' fairly renders 'systematically'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats small rodents, especially the house mouse, an introduced animal.",
+   "key_sha256": "fab6e70dcfc8f1ad85f841645ce0c00372fac85a795b554ddc928d1a65a3b25a",
+   "note": "Grounds: 'mainly eats small […]'. 'Mostly' and 'especially' keep the hedges.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "hover",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it hovers: usually 10–12 m",
+   "key_sha256": "ffbbdc99636cb5306063c33a9f9159ccc86f9874ed554cc61a3f21c11f75b2fe",
+   "note": "Grounds: 'Typically, a kite […] … above a particular spot'. 'Usually' keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Food_and_hunting/p2/s8"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "success",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Attacks that succeed: about 75%",
+   "key_sha256": "6e255dbe9b49093458d00a76b8799cb0fa30c0601e643b0700fbbf5841b4f2c0",
+   "note": "Grounds: 'about 75% of […]'. The figure and its hedge match.",
+   "rests_on": [
+    "wp:Food_and_hunting/p3/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "hover2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stares down at one spot, sometimes for seconds only, often a minute or longer, then glides quickly to a new lookout and hovers again.",
+   "key_sha256": "f5cfeb61daeaec22ebdb78e619e87169949601b5919603dba268e51361f3dc9f",
+   "note": "Grounds: 'peering down intently […]'. The line follows this closely.",
+   "rests_on": [
+    "wp:Food_and_hunting/p2/s8"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "drop",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drops on its prey without a sound, feet first and wings high: sometimes in a single long drop, more often in two steps or more, hovering between.",
+   "key_sha256": "151ad14b8abe94d353dc9a9fbb69485bf3300915c0fd22d03a102ae688d42005",
+   "note": "Grounds: 'drops silently onto […]'. The line follows this faithfully.",
+   "rests_on": [
+    "wp:Food_and_hunting/p3/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: about 35 cm",
+   "key_sha256": "88f3d2a7ab6fc13191dadbfe23c95dda886a2e49c27e6aaca3f4abc8c0466329",
+   "note": "Grounds: 'around 35 cm … in length'. The figure and its hedge match, and it is said of the adult.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 80–100 cm",
+   "key_sha256": "837176823c768ccce5882a2759c9ad193d1cb1c72c86263829a2ab68e0db9dda",
+   "note": "Grounds: 'a wingspan of […]'. 'Wings, spread' is the wingspan, and the span matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: about 300 g",
+   "key_sha256": "de251c454a6d17f557037f8e3d4c44d45ec35158180e2ddfb3ec62e750045ef6",
+   "note": "Grounds: 'The female … weighing on average […]'. The figure, the hedge and the sex match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 260 g",
+   "key_sha256": "99c91281bb10f8d6483ad013c160a0f59fcd07b8fa23f4abcefd0803439a59f6",
+   "note": "Grounds: 'the male's average […]'. The figure, 'on average' and the sex match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are pale grey above, with a white head and underside. A black mark like a comma starts in front of the deep red eye and runs over and behind it.",
+   "key_sha256": "b60fa787f2afcd27f89225a1bcd66048390577ae646795936610bae2c41165ef",
+   "note": "Grounds: \"crown, neck and […]\" and \"black comma-shaped […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "shoulder",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The front edge of each outer wing is black. On a perched bird that shows as bold black “shoulders”, which gave the bird its name.",
+   "key_sha256": "9b6ff0c4eba60d06a60615b1f59c3c41cf73bd5b38bfe339c9460c592c1066fb",
+   "note": "Grounds: \"leading edge of […]'\" and \"gains its name […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "shoulder-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: a jet-black mark runs from the shoulders over most of the wing.",
+   "key_sha256": "6475e471b70ef5a295b302b511cb9ce08070a52cf3bde87e5f0b754c931dd67f",
+   "note": "Gould 1865: \"a jet-black mark commences at the shoulders and extends over the greater portion of the wing\". The book and year match.",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may stay in one place or wander. Its usual home is open grassland, or a valley, dotted with clumps of trees.",
+   "key_sha256": "6a513cba77e9271b0aedc1cea199f3c5b4176675200847bbf82e49cf681d037a",
+   "note": "Grounds: \"may be sedentary […]\". \"Usual\" keeps the hedge of \"generally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "perch",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its favourite perch to hunt from is a dead tree.",
+   "key_sha256": "9e0b29c16edb01cb21b4c64cae58d33775ee24dd627773e224f6b54709594ba3",
+   "note": "Grounds: \"When hunting from […].\"",
+   "rests_on": [
+    "wp:Food_and_hunting/p2/s9"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "perch-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: it was seen perched on dead, leafless branches of eucalyptus trees, especially trees apart from the rest of the forest, where it could look all around.",
+   "key_sha256": "cab0054061c420e1561870b313167bc06e0117557ec469d84382e6ade6182b62",
+   "note": "Gould 1865: \"seen perched upon the dead and leafless branches of the Eucalypti, particularly such as were isolated from the other trees of the forest, whence it could survey all around\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "diet",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mice and mammals as small, in its diet: over 90%",
+   "key_sha256": "bac490679340dd874368365a658e3feef6bce532ad96d8009af4861fbdd302c4",
+   "note": "Grounds: \"mice and other […]\". The figure and the hedge \"over\" match.",
+   "rests_on": [
+    "wp:Food_and_hunting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has become a specialist at hunting house mice, and often follows mouse plagues in the countryside.",
+   "key_sha256": "bca58a9b352e5ea43be87e547b83199cf1b629f00bcfbad79d697f883abec012",
+   "note": "Grounds: \"specialist predator of […]\".",
+   "rests_on": [
+    "wp:Food_and_hunting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If it can, a grown bird catches two or three mice daily: around a thousand in a year.",
+   "key_sha256": "5e77e98b89c30bad12b1707052d7ec31cd1380cefaf04fc2bb44d16f25ef6901",
+   "note": "Grounds: \"adults take two […]\". The hedges \"if they can\" and \"around\" are kept.",
+   "rests_on": [
+    "wp:Food_and_hunting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes rats, grasshoppers, birds and small reptiles when it can get them, and very rarely even rabbits.",
+   "key_sha256": "e7a399a72d1429d78912352a0e6c12076b589b28731e7adde7ce2f0680c90d18",
+   "note": "Grounds: \"takes other suitably […]\".",
+   "rests_on": [
+    "wp:Food_and_hunting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book, going by its feeble bill and legs, had it living more on insects and reptiles than on birds or four-footed animals.",
+   "key_sha256": "b5b0d6982cdadc7aaa52168ffdaa504e5fe0688e859b7ca7645cb99c8af04de0",
+   "note": "Gould 1865 says 'as its feeble bill and legs would indicate, lives more on insects and reptiles than on birds or quadrupeds'; the line keeps the comparison and the reason.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "e09cca4ffae8fb868ab531828c8274db562989487b1db01c0da2da421d268339",
+   "note": "'Three or four […]' gives 3–4 eggs.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 30 days",
+   "key_sha256": "c8aec01fa36b5b42c6e4ed7388e0707198a7eceeb25e14c466144525e2bfd4b3",
+   "note": "'The female incubates […]' gives exactly 30 days, with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nest-new",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A new nest, across: about 28–38 cm",
+   "key_sha256": "080025fa5c211dc8cad2ec6cdedf172632cc9021222848c8853a0d62869d28b1",
+   "note": "'around 28 to […]': the hedge, span and unit are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nest-old",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A much-used nest, across: about 78 cm",
+   "key_sha256": "2d6720d75953913f688024b0882c25ba009be71c25aac449609ea4ccd50dc668",
+   "note": "'growing to around […] ... after repeated use': the hedge and figure match, and 'much-used' fits 'repeated use'.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow cup of sticks, large and untidy, usually among the leaves near a treetop. Both birds gather material; only the female builds.",
+   "key_sha256": "d84de24c77b7540eb871a28f6a802d8b43f53051979a579518351cb9cb363b45",
+   "note": "'A large untidy […]' and 'Both sexes collect […]' carry the line, 'usually' included.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book could never learn anything about its nest and eggs.",
+   "key_sha256": "5ffeea22685424b13340d0a992c5baff3c935c9242d9483a0e8493e23b89ac7a",
+   "note": "Gould 1865 writes 'I could never obtain any information respecting the nest and eggs'; the line keeps the book, the year and the claim.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are dull white with red-brown blotches, often heavier round the larger end. They are laid two to five days apart.",
+   "key_sha256": "82ecc3572449a22875b849fd32135cdbe5941572dfb85b1aa663fc598448857a",
+   "note": "'dull white eggs ... with red-brown […]' and 'laid at intervals […]' carry the line, 'often' included.",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "court",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In courtship the male dives at the female and feeds her in mid-air: she flips upside down and grabs the food from his talons with hers.",
+   "key_sha256": "f30e4346597cd57f9a3388077a342b829fc316bfb1367d74b7e49ca99b8489cf",
+   "note": "'Courting males dive […]' and 'The female grabs […]' carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "court-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two may tumble down with talons locked, and let go just before landing.",
+   "key_sha256": "4523777fb6436f5e307865d8871192dd5f2ee4b212be4aa3dee1447a832d942e",
+   "note": "'They may lock […]': the line keeps the 'may'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "group",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually hunts alone or in a pair. At one mouse plague as many as 70 were reported feeding together.",
+   "key_sha256": "a10a138c85ddea293bc9dfa19e6eb5e8a7ad849ff19fb92eb7f9bd2d66689c21",
+   "note": "The grounds say \"usually hunt singly […]\" and \"up to 70 […]\". \"As many as 70 were reported\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s mainland is filled whole, though the book speaks of its southern portions. Not drawn: Tasmania, where the book says the bird does not go, and a river and a bay it names.",
+   "key_sha256": "c6539e44e26218b9b5406e4ec37bdb65ec30c4bdff746e685f39af62e4a76a44",
+   "note": "The book gives \"the southern portions of the Australian continent\", so it means only part of the mainland, which the rule allows and the line states. It names Swan River and Moreton Bay, and says the birds \"do not proceed so far south as Tasmania\".",
+   "rests_on": [
+    "habitat1",
+    "g_two"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is reported all across Australia, but is commonest in the fairly fertile corners of the mainland, south-west and south-east, and in Queensland’s south-east.",
+   "key_sha256": "b81ae976a4d17f36248885551def8f96aaa6d664616fac0e33c527f8efe5dab6",
+   "note": "The line matches \"reported throughout Australia […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book knew it as a summer visitor to the south of Australia, spread very widely but thinly.",
+   "key_sha256": "3805749c67b4a56270fda83dabaa28078ed447864ad4ae01cf87fba5fc867358",
+   "note": "Gould's 1865 Handbook says it is \"a summer visitant to the southern portions of the Australian continent… very widely but thinly dispersed\". The kind of source and the year are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rare in deep desert and other dry country, and an occasional visitor to northern Tasmania and to the islands of Torres Strait.",
+   "key_sha256": "11cd9bf81a9f15b6a6ef21ca866826c673d0b4a78a89623c7a835c18b013b7ad",
+   "note": "The grounds say \"rare in the […]\" and \"occasional visitors to […]\". Leaving out the examples and King Island is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "band",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farthest recovery of a banded bird: 1,073 km",
+   "key_sha256": "799e433adb83fbc5999934c2da3aa0c5c7500942233cb78478dc9f033d3e056d",
+   "note": "The grounds say \"The most distant […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "disperse",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How far from its nest a young bird can settle: 1,000 km",
+   "key_sha256": "6dda8133f876d39d3140c0c78c1d70702ff8c50ee3c34db7eb26671601719021",
+   "note": "The sentence says the territory \"can be as […]\", which is an upper limit. The figure shows a bare \"1,000 km\" without \"up to\", and only the \"can\" in the name keeps part of that hedge.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the whole, this bird has gained from Europeans coming to Australia: cleared land, irrigation, grain harvests and the way grain is stored suit far greater numbers of mice.",
+   "key_sha256": "5b2e02089cfdca9b0b9a45b86db97045f5566831f4719b53f3d28bd4726066f2",
+   "note": "The line follows \"on the whole, benefited… through land clearing […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large and its numbers are rising.",
+   "key_sha256": "6f901920c8d76f61db5f605b8b153084bb2e695e4027012ba94c8ce84b2e2981",
+   "note": "The grounds say \"the species has […]\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male was once watched bringing at least 14 mice inside an hour to the well-grown young in a nest.",
+   "key_sha256": "e5af8fbf92f7315e26db5fab410f18df3e4f7432ed9d83f5a7f14e257ab0ef53",
+   "note": "The grounds say \"a male was […]\". \"At least\" means the same as \"no less than\".",
+   "rests_on": [
+    "wp:Food_and_hunting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rabbit three-quarters grown is a heavy load for so small a bird, yet one female was seen struggling to her nest with one.",
+   "key_sha256": "51ae0100c54a657086762939ebe0c0c4c65749d686916fd57a6aa631d3ef59f7",
+   "note": "The grounds say a female 'was seen to […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Food_and_hunting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first the mother feeds mice to her chicks in tiny pieces. After a week or two they can swallow a mouse whole.",
+   "key_sha256": "e7a96879552a89fa568b8ae988c334a2c802745ead54e26e5945f05c16e6ee61",
+   "note": "The grounds say the female feeds them 'in tiny […]'. The line follows this.",
+   "rests_on": [
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An English ornithologist, John Latham, described it first, in 1801. He called it Falco axillaris: axilla is Latin for “armpit”, for the dark patches beneath its wings.",
+   "key_sha256": "fae826839be95b5cac7db540315106944bd67a94be3c01553630d67f862ce320",
+   "note": "The grounds give 'first described by […]' and say axilla means 'armpit', 'relating to […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Latham worked from one of four paintings that Thomas Watling made in the 1790s of a Sydney-district bird. Watling had also recorded Geo-ga-rack, a Dharug term.",
+   "key_sha256": "cbcd59c03c367175282a525ce37bd7626d66173750cd4cfa78963f0e80b46b98",
+   "note": "The grounds say the description 'was based […]' and that 'Watling had recorded […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould named the same bird Elanus notatus in 1838, seemingly unaware of what Latham had written. His book of 1865 gives notatus up as a synonym.",
+   "key_sha256": "7db36ff202174e13ec0f760744bc70b4f9d1b701bb1bd815b10e682b2030a80d",
+   "note": "The grounds give 'described the same […]'. In the 1865 Handbook Gould writes that 'notatus of myself, must therefore be reduced to synonyms'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "name"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents” and a snake for “reptiles”.",
+   "key_sha256": "691507204b9abb5f7c91aa9a078b032f576c8fb29df314d6b1d9019cd67ccdc6",
+   "note": "The pictures are delapouite/rat under 'rodents' and lorc/snake under 'reptiles', both held as stand-ins. The diet includes rats and 'small reptiles'.",
+   "rests_on": [
+    "wp:lead/p2/s7",
+    "wp:Food_and_hunting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Swan River on the west coast, at Moreton Bay on the east”, and the map does not draw it: a river and a bay; no area of the map’s set has either name.",
+   "key_sha256": "1da92fbf6ec0f264d4ede06bb62b5fc700f76664559312af8f603ad82928ca3a",
+   "note": "The book's words 'at Swan River on the west coast, at Moreton Bay on the east' name a river and a bay, and neither is an area name of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “do not proceed so far south as Tasmania”, and the map does not draw it: the book says the bird does not go there.",
+   "key_sha256": "9b26afb1d89be3b3e599bf79d36971e157fd30b26d54862973b8ee6ee16b132e",
+   "note": "The book says both species 'do not proceed so far south as Tasmania', which is a place where the bird is missing.",
+   "rests_on": [
+    "g_two"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865. A line below tells of occasional visits to northern Tasmania, which is not filled.",
+   "key_sha256": "84a3116134b8639d1b8bdfb4dc74a470e97d7421b2990e0351b261d6c15ea671",
+   "note": "The map is filled from Gould's Handbook, 1865, and lists only 'Lives: Australia (main part)'. The article's line about 'occasional visitors to […]' stands on the page, and Tasmania is not filled.",
+   "rests_on": [
+    "habitat1",
+    "g_two",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the southern portions of the Australian continent”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4422f0cf93995193ba810898d92d69d303330bc2b168e03d7212b87e80bf0e0b",
+   "note": "The book says the bird is 'a summer visitant to the southern portions of the Australian continent ... being found' there, so the mainland is named and the bird is said to be found in it. The book means only the southern part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3bf2519bebb8d9cacafac1093527cb75c79e5420f854b11852eb6631754ba49e",
+   "note": "The sentence says only \"rated as least […] and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1d2506a77abeea3fdb8647c89a60a2afcf857d4274ddf6977c9b8b59114544de",
+   "note": "The sentence says only \"listed as 'Least […]\" and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hovering mouse-hunter",
+   "key_sha256": "60163c01c1519a1c93599f74252ea7ee209be36fc9455edd6377ff4d4a7e2e4e",
+   "note": "The grounds say it hunts \"by hovering\" and \"mainly eats small […] they speak of \"a mouse or […]\". So \"hovering mouse-hunter\" fits what stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s6",
+    "wp:lead/p2/s7",
+    "wp:Food_and_hunting/p2/s8",
+    "wp:Food_and_hunting/p3/s2",
+    "wp:Food_and_hunting/p2/s8",
+    "wp:Food_and_hunting/p3/s1"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "51e88628fe2790dd1dd056a811a47192539f74a935e363104829be38cec498c0",
+   "note": "What stands under the title is length, wingspan and weights (\"around 35 cm\", \"80 and 100 cm\", \"300 g\", \"260 g\") and plumage, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:lead/p1/s4",
+    "look"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", which is what the title introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main calls, in Wikipedia’s words",
+   "key_sha256": "3f9890bae877574cf87b4e6cf7b5ef55397958fd2faa65267ba4711d109b629e",
+   "note": "The words under it are quoted from Wikipedia, and \"main\" matches \"It primarily utters\".",
+   "rests_on": [
+    "wp:Vocalisations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "58af92a7fa2a775fdc9921e3fd0ff66a6ebf4acd9f77c21dd889da24b75bfc17",
+   "note": "Under the title stand courtship, hunting behaviour and the calls (\"chee, chee, chee\", \"skree-ah\"), so \"Behaviour and voice\" claims nothing more than what follows.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Behaviour/p1/s1",
+    "wp:Vocalisations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Elanus axillaris",
+   "fact": "disperse",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "From its nest a young bird may settle as far as […]",
+   "key_sha256": "51cd844909f460229f76498eae10bdd6fb714df969912e9ba9c24acf491e0063",
+   "note": "The ground says juveniles take up territory that […]\". The line's \"may settle as far as […]\" keeps the figure, the unit and the hedge, and \"young bird\" stands for \"Juveniles\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  }
+ ]
+}

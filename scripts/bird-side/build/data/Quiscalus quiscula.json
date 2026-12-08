@@ -1,0 +1,901 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Quiscalus quiscula",
+ "common": "Common Grackle",
+ "card": {
+  "id": 83,
+  "common": "Common Grackle",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 43,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "In winter, grackles roost in large flocks that can include millions of individuals.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     46
+    ],
+    [
+     538,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Purple Crow Blackbird. Common Crow Blackbird. Keeltailed Grackle. Purple Grackle. Rusty Hinge.",
+     "text": "Purple Crow Blackbird. Common Crow Blackbird. Keel-tailed Grackle. Purple Grackle. Rusty Hinge.",
+     "differences": [
+      {
+       "text_layer": "Keeltailed",
+       "scan": "Keel-tailed"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Q. quiscula, “Purple Crow Blackbird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     6
+    ],
+    [
+     539,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Length 12.00- 13.50; extent 17.00-18.50; wing 5.00-0.00, averaging 5.60; tail 4.50-6.00, usually under 5.50; bill 1.25, very variable; tarsus 1.25; graduation of tail 1.00-1.50.",
+     "text": "Length 12.00–13.50; extent 17.00–18.50; wing 5.00–6.00, averaging 5.60; tail 4.50–6.00, usually under 5.50; bill 1.25, very variable; tarsus 1.25; graduation of tail 1.00–1.50.",
+     "differences": [
+      {
+       "text_layer": "12.00- 13.50",
+       "scan": "12.00–13.50"
+      },
+      {
+       "text_layer": "5.00-0.00",
+       "scan": "5.00–6.00"
+      },
+      {
+       "text_layer": "17.00-18.50",
+       "scan": "17.00–18.50"
+      },
+      {
+       "text_layer": "4.50-6.00",
+       "scan": "4.50–6.00"
+      },
+      {
+       "text_layer": "1.00-1.50.",
+       "scan": "1.00–1.50."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     8
+    ],
+    [
+     539,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Adult 9: Blackish, quite lustrous; sufficiently similar to $; length 11.00-12.00; wing about 5.00; tail about 4.50.",
+     "text": "Adult ♀: Blackish, quite lustrous; sufficiently similar to ♂; length 11.00–12.00; wing about 5.00; tail about 4.50.",
+     "differences": [
+      {
+       "text_layer": "Adult 9:",
+       "scan": "Adult ♀:"
+      },
+      {
+       "text_layer": "to $;",
+       "scan": "to ♂;"
+      },
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     10
+    ],
+    [
+     539,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Birds of this character, without perfectly brassy back and steel-blue head, are usual iu the Atlantic States; abundant and generally distributed, mi- -gratory and gregarious, breeding anywhere in their range, but chietly northerly.",
+     "text": "Birds of this character, without perfectly brassy back and steel-blue head, are usual in the Atlantic States; abundant and generally distributed, migratory and gregarious, breeding anywhere in their range, but chiefly northerly.",
+     "differences": [
+      {
+       "text_layer": "usual iu the",
+       "scan": "usual in the"
+      },
+      {
+       "text_layer": "mi- -gratory",
+       "scan": "migratory"
+      },
+      {
+       "text_layer": "chietly",
+       "scan": "chiefly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     15
+    ],
+    [
+     539,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Nesting vai-iable, in tree or bush, on bough or in a hollow, at any height; sometimes in an artificial retreat, or a Fish-hawk's nest.",
+     "text": "Nesting variable, in tree or bush, on bough or in a hollow, at any height; sometimes in an artificial retreat, or a Fish-hawk’s nest.",
+     "differences": [
+      {
+       "text_layer": "vai-iable",
+       "scan": "variable"
+      },
+      {
+       "text_layer": "hawk's",
+       "scan": "hawk’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     20
+    ],
+    [
+     539,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Nest bulky, of any trash, usually with mud; eggs of the character and with all the indescribable variability of others",
+     "text": "Nest bulky, of any trash, usually with mud; eggs of the character and with all the indescribable variability of others",
+     "differences": []
+    },
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "of the genus; usually bluish or greenish, with purpliish veiiiing and clouding, zigzagged and flourished with dark browns or blackish; averaging about 1.15 X 0.85, but ranging from 1.25 X 0.90 to 1.00 X 0.80 in size; 4-6 in number, rarely 7, oftenest 5.",
+     "text": "of the genus; usually bluish or greenish, with purplish veining and clouding, zigzagged and flourished with dark browns or blackish; averaging about 1.15 × 0.85, but ranging from 1.25 × 0.90 to 1.00 × 0.80 in size; 4–6 in number, rarely 7, oftenest 5.",
+     "differences": [
+      {
+       "text_layer": "purpliish veiiiing",
+       "scan": "purplish veining"
+      },
+      {
+       "text_layer": "1.15 X 0.85",
+       "scan": "1.15 × 0.85"
+      },
+      {
+       "text_layer": "1.25 X 0.90",
+       "scan": "1.25 × 0.90"
+      },
+      {
+       "text_layer": "1.00 X 0.80",
+       "scan": "1.00 × 0.80"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     26
+    ],
+    [
+     539,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Grackles are absent from their northerly breeding-grounds for only a small part of the year, when they flock southerly, often in immense bands scouring about for food.",
+     "text": "Grackles are absent from their northerly breeding-grounds for only a small part of the year, when they flock southerly, often in immense bands scouring about for food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     28
+    ],
+    [
+     539,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "At times they are very injurious to crops, but this is ofi'set by tlieir destruction of noxious insects.",
+     "text": "At times they are very injurious to crops, but this is offset by their destruction of noxious insects.",
+     "differences": [
+      {
+       "text_layer": "ofi'set",
+       "scan": "offset"
+      },
+      {
+       "text_layer": "tlieir",
+       "scan": "their"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     47
+    ],
+    [
+     538,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Of medium size, with moderately keeled and graduated tail, shorter than wings.",
+     "text": "Of medium size, with moderately keeled and graduated tail, shorter than wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 538,
+   "page": "482",
+   "lines": [
+    [
+     538,
+     49
+    ],
+    [
+     539,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 538,
+     "page": "482",
+     "text_layer": "Adult ^: Iridescence very variable with season,",
+     "text": "Adult ♂: Iridescence very variable with season,",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "age, and sexual vigor, as well as on different parts of the body; but always intense iu liealthy adults, and at its height during the love-ardor; variously purple, green, blue, violet, and bronzy; not the extensive green of the last species, nor usually the decided brassy of the next variety; wings and tail mostly purplish; dark purplish and steel-blue on head, neck, and breast; bacli more greenish or bronzy.",
+     "text": "age, and sexual vigor, as well as on different parts of the body; but always intense in healthy adults, and at its height during the love-ardor; variously purple, green, blue, violet, and bronzy; not the extensive green of the last species, nor usually the decided brassy of the next variety; wings and tail mostly purplish; dark purplish and steel-blue on head, neck, and breast; back more greenish or bronzy.",
+     "differences": [
+      {
+       "text_layer": "iu liealthy",
+       "scan": "in healthy"
+      },
+      {
+       "text_layer": "bacli",
+       "scan": "back"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n535/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     6
+    ],
+    [
+     539,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "J3ill and feet ebony black. Iris straw-yellow.",
+     "text": "Bill and feet ebony black. Iris straw-yellow.",
+     "differences": [
+      {
+       "text_layer": "J3ill",
+       "scan": "Bill"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     6
+    ],
+    [
+     539,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "Length 12.00- 13.50",
+     "text": "Length 12.00–13.50",
+     "differences": [
+      {
+       "text_layer": "12.00- 13.50",
+       "scan": "12.00–13.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "12.00–13.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5–34.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     7
+    ],
+    [
+     539,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "extent 17.00-18.50",
+     "text": "extent 17.00–18.50",
+     "differences": [
+      {
+       "text_layer": "17.00-18.50",
+       "scan": "17.00–18.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "17.00–18.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2–47.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     9
+    ],
+    [
+     539,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "length 11.00-12.00",
+     "text": "length 11.00–12.00",
+     "differences": [
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "11.00–12.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9–30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     29
+    ],
+    [
+     539,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "The courtsliips of the males look very curious to a dispassionate observer, being carried on with the most grotesque actions and ludicrous attitudes, as well as curious vocalization.",
+     "text": "The courtships of the males look very curious to a dispassionate observer, being carried on with the most grotesque actions and ludicrous attitudes, as well as curious vocalization.",
+     "differences": [
+      {
+       "text_layer": "courtsliips",
+       "scan": "courtships"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap323",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 539,
+   "page": "483",
+   "lines": [
+    [
+     539,
+     23
+    ],
+    [
+     539,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 539,
+     "page": "483",
+     "text_layer": "F'\"- 3-3- —Purple Grackle, reduced. (Sheppard del. Nichols sc.)",
+     "text": "Fig. 323. — Purple Grackle, reduced. (Sheppard del. Nichols sc.)",
+     "differences": [
+      {
+       "text_layer": "F'\"- 3-3- —Purple",
+       "scan": "Fig. 323. — Purple"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n536/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account, inside a sentence of the account in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "size3",
+     "nest1",
+     "food1",
+     "nest2",
+     "food2",
+     "food3",
+     "look1",
+     "look2",
+     "look3",
+     "lenm",
+     "extm",
+     "lenf",
+     "habits1",
+     "cap323"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 539,
+   "parts": [
+    "J3ill and feet ebony black."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 539,
+   "parts": [
+    [
+     "S. N. 1758, p.",
+     "No. 511.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "size3",
+  "nest1",
+  "food1",
+  "nest2",
+  "food2",
+  "food3",
+  "look1",
+  "look2",
+  "look3",
+  "lenm",
+  "extm",
+  "lenf",
+  "habits1",
+  "cap323"
+ ]
+}

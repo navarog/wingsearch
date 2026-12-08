@@ -1,0 +1,26 @@
+{
+ "bird": "Ardea herodias",
+ "files": {
+  "sections/wikipedia/Great_blue_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_blue_heron",
+   "fetched": "2026-12-06T15:15:50Z",
+   "bytes": 354412,
+   "sha256": "d7ac2db6b3df63db6253ebf7c3aeeb2c2998005f9bec468a7b7c51209873f698",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q333796.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q333796.json",
+   "fetched": "2026-12-05T02:41:49Z",
+   "bytes": 156602,
+   "sha256": "f62a1824b4eb1f7aeb959ea56c69653f16a5e8ad14cebe43015b1d75a9536456",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q333796.html": {
+   "url": "https://www.wikidata.org/wiki/Q333796",
+   "fetched": "2026-12-06T15:16:00Z",
+   "bytes": 587006,
+   "sha256": "645ace6883640cd0fd308bed80d4fa7812eb3084aa3654a7ee9fee8a9f0d9a9f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

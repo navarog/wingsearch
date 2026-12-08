@@ -1,0 +1,755 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Periparus ater",
+ "common": "Coal Tit",
+ "card": {
+  "id": 76,
+  "common": "Coal Tit",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 16,
+  "egg_limit": 6.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Coal tits store spruce seeds (and sometimes invertebrates) for winter.",
+  "power": "Gain 1 [seed] from the supply and cache it on this card. At any time, you may spend [seed] cached on this card.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 245,
+   "page": "105",
+   "lines": [
+    [
+     245,
+     2
+    ],
+    [
+     245,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 245,
+     "page": "105",
+     "text_layer": "THE COAL-TITMOUSE. Parus ater, Linnffius.",
+     "text": "THE COAL-TITMOUSE. Parus ater, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Linnffius",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Coal-Titmouse”, Parus ater, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n244/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     3
+    ],
+    [
+     246,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "The Coal-Tit is a resident species in England, Wales and Ireland, and appears to have increased during the present century; although it is still, as a rule, less numerous than the Great and Blue Tits.",
+     "text": "The Coal-Tit is a resident species in England, Wales and Ireland, and appears to have increased during the present century; although it is still, as a rule, less numerous than the Great and Blue Tits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     5
+    ],
+    [
+     246,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "In Scotland, on the contrary, it is the commonest of the family in the north, and is fairly distributed, except in the Outer Hebrides, Orkneys and Shetlands.",
+     "text": "In Scotland, on the contrary, it is the commonest of the family in the north, and is fairly distributed, except in the Outer Hebrides, Orkneys and Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     8
+    ],
+    [
+     246,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "On the Continent the greyer-backed race is found in summer as far north as lat. 65°, a partial migration taking place in winter; but in the central and southern portions of Europe the bird is generally distributed as a resident.",
+     "text": "On the Continent the greyer-backed race is found in summer as far north as lat. 65°, a partial migration taking place in winter; but in the central and southern portions of Europe the bird is generally distributed as a resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     17
+    ],
+    [
+     246,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "In the Caucasus occurs a larger form, P. michaloivskii, intermediate in tint between that of our islands and the typical race of the Continent; and under various other names, according as the bird increases in brightness of colour and length of crest, the Coal-Tit is found across Asia to Kamchatka, China and Japan.",
+     "text": "In the Caucasus occurs a larger form, P. michalowskii, intermediate in tint between that of our islands and the typical race of the Continent; and under various other names, according as the bird increases in brightness of colour and length of crest, the Coal-Tit is found across Asia to Kamchatka, China and Japan.",
+     "differences": [
+      {
+       "text_layer": "michaloivskii",
+       "scan": "michalowskii"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     23
+    ],
+    [
+     246,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "The nest, commenced in iNIarch or April, is placed in a hole in a tree, a crevice in a wall, a mouse's, mole's or rabbit's burrow in a bank or the level ground, foundations of crows' nests, &c.; while Bond found one on the branch of a fir-tree, close to the bole.",
+     "text": "The nest, commenced in March or April, is placed in a hole in a tree, a crevice in a wall, a mouse’s, mole’s or rabbit’s burrow in a bank or the level ground, foundations of crows’ nests, &c.; while Bond found one on the branch of a fir-tree, close to the bole.",
+     "differences": [
+      {
+       "text_layer": "iNIarch",
+       "scan": "March"
+      },
+      {
+       "text_layer": "crows'",
+       "scan": "crows’"
+      },
+      {
+       "text_layer": "mouse's",
+       "scan": "mouse’s"
+      },
+      {
+       "text_layer": "mole's",
+       "scan": "mole’s"
+      },
+      {
+       "text_layer": "rabbit's",
+       "scan": "rabbit’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     27
+    ],
+    [
+     246,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "Moss and wool, rabbits' fur, or deer's hair and feathers, are the materials; the 7-1 1 eggs being white, spotted with light red: measurements \"6 by, '45 in.",
+     "text": "Moss and wool, rabbits’ fur, or deer’s hair and feathers, are the materials; the 7–11 eggs being white, spotted with light red: measurements ·6 by, ·45 in.",
+     "differences": [
+      {
+       "text_layer": "rabbits'",
+       "scan": "rabbits’"
+      },
+      {
+       "text_layer": "7-1 1",
+       "scan": "7–11"
+      },
+      {
+       "text_layer": "\"6 by, '45",
+       "scan": "·6 by, ·45"
+      },
+      {
+       "text_layer": "deer's",
+       "scan": "deer’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     29
+    ],
+    [
+     246,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "The note is decidedly more shrill than that of its congeners.",
+     "text": "The note is decidedly more shrill than that of its congeners.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     30
+    ],
+    [
+     246,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "The young are fed largely upon green caterpillars, but besides these, insects, nuts and seeds are eaten.",
+     "text": "The young are fed largely upon green caterpillars, but besides these, insects, nuts and seeds are eaten.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     32
+    ],
+    [
+     246,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "Adult male: crown, nape, throat, and upper breast glossy blueblack, with a large white nuchal spot; cheeks and sides of the neck white; back grey, tinged with olive in most British specimens; rump brownish-fawn; quills ash-brown, with dull white margins to the secondaries; wing-coverts with white tips, which form two bars; tail ash-brown; breast dull white, passing into fawn on the belly and fianks; bill, legs and feet dark horn-colour.",
+     "text": "Adult male: crown, nape, throat, and upper breast glossy blue-black, with a large white nuchal spot; cheeks and sides of the neck white; back grey, tinged with olive in most British specimens; rump brownish-fawn; quills ash-brown, with dull white margins to the secondaries; wing-coverts with white tips, which form two bars; tail ash-brown; breast dull white, passing into fawn on the belly and flanks; bill, legs and feet dark horn-colour.",
+     "differences": [
+      {
+       "text_layer": "blueblack",
+       "scan": "blue-black"
+      },
+      {
+       "text_layer": "fianks",
+       "scan": "flanks"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     38
+    ],
+    [
+     246,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "Length 4*25 in.; wing 2 \"4 in.",
+     "text": "Length 4·25 in.; wing 2·4 in.",
+     "differences": [
+      {
+       "text_layer": "4*25",
+       "scan": "4·25"
+      },
+      {
+       "text_layer": "2 \"4",
+       "scan": "2·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     38
+    ],
+    [
+     246,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "Length 4*25 in.",
+     "text": "Length 4·25 in.",
+     "differences": [
+      {
+       "text_layer": "4*25",
+       "scan": "4·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "label": "Length",
+   "value": "4·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "10.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     41
+    ],
+    [
+     246,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "The white patch on the nape readily distinguishes the Coal-Tit from the Marsh-Tit.",
+     "text": "The white patch on the nape readily distinguishes the Coal-Tit from the Marsh-Tit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 246,
+   "page": "106",
+   "lines": [
+    [
+     246,
+     38
+    ],
+    [
+     246,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 246,
+     "page": "106",
+     "text_layer": "wing 2 \"4 in.",
+     "text": "wing 2·4 in.",
+     "differences": [
+      {
+       "text_layer": "2 \"4",
+       "scan": "2·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n245/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "6.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "range3",
+     "range4",
+     "range5",
+     "nest1",
+     "nest2",
+     "voice1",
+     "food1",
+     "size1",
+     "size2",
+     "number1",
+     "habitat3",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 245,
+   "parts": [
+    [
+     "Sharpe and Dresser",
+     "is abundant."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 245,
+   "parts": [
+    [
+     "Against the migration-hypothesis",
+     "the fact"
+    ],
+    {
+     "leaf": 246,
+     "p": "that it seldom visits Heligoland.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 246,
+   "parts": [
+    [
+     "In the mountains",
+     "by ]\\Ir."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "range3",
+  "range4",
+  "range5",
+  "nest1",
+  "nest2",
+  "voice1",
+  "food1",
+  "size1",
+  "size2",
+  "number1",
+  "habitat3",
+  "number2"
+ ]
+}

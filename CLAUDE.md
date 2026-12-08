@@ -23,6 +23,7 @@ python3 -I scripts/bird-side/take-in.py <hand-over>   # brings a hand-over of th
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
+npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -165,6 +166,17 @@ the name of a ruling's source in a bonus card's dialog and in the list's panel,
 and the line about a plate's upscaled picture under the plate and in the list of credits (see "Internationalization").
 It also holds the part about the bird, which is the other way round: the part says that it is English, and a word of the site's in it that the language has says the site's language.
 `src/app/page-language.spec.ts` holds `<html lang>` and `<html dir>` to the language of the store, and the CDK to being told a change of direction, with a stand-in language that runs right to left.
+`src/app/ruling-texts.service.spec.ts` holds the rulings in the visitor's language (see "The translation memory, and the files built from it"),
+with a language of its own that the site does not have:
+that nothing is asked for in English or in a language without a rulings file,
+that the file is asked for when a ruling is first asked for and once,
+a ruling without a translation,
+a heading the list joined from two,
+a file that cannot be fetched and is asked for again later,
+a translation with markup or a symbol its English text does not have,
+one with a tag that is opened and not closed,
+every example of the list that the builder is held to as well (`ruling-texts.fixture.json`),
+and the list's panel drawn before the file is there and drawn again when it is.
 `src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
 what it says of a ruling by its record and by its source,
 its name for a screen reader,
@@ -197,7 +209,7 @@ and the two specs in `src/app/ruling-finder/` render that page's template and dr
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
 that a bird's file and the part's style sheet are fetched once and asked for again after a failure,
-that the markup of every part the site ships is let in whole,
+that the markup of three parts the site ships is let in whole (the browser tests open every one),
 that a part with anything out of the lists is refused whole and runs nothing while it is read,
 that the lands of the map come between their two marks and only when the map is near,
 that the site's own words follow the language and a page's own texts do not,
@@ -262,6 +274,42 @@ nothing in it is drawn by nothing,
 and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
+`test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
+the cells of every workbook to the lines of its memory,
+by reading each workbook again with the importer,
+and every language file to being,
+byte for byte,
+what the builder makes of its memory.
+It tries that on copies with one fault each (a changed cell,
+an emptied cell,
+a cell of the interface,
+a changed line of printed text,
+a line taken out,
+a line that no cell has,
+a changed writer,
+the workbook's lines in another order or with other line ends,
+a language file changed by hand) and fails on a fault that is not found.
+A line that stands twice in a memory is refused by the memory's reader, which names its place, before the importer has anything to say of it.
+It holds the importer to giving a memory that was made elsewhere the file of its language in its first line, and to refusing a memory of another language.
+It holds `.gitattributes` to pinning the line ends of the memories.
+With a language that is made up and stands in no file of the repository it holds what the builder does with a line by who wrote it:
+the short form (`m`, `c`),
+a card's own line before the plain one,
+an orphan,
+a text that stays English,
+a machine's line never where a printed text or a text by people stands,
+a line by people of a card's own never where a printed text was typed in for that card,
+and a printed text given to the cards it was typed in for.
+And it holds a rulings memory to the file it is built into (by the English text,
+with who made each translation,
+no markup and no symbol but its English text's,
+and no `<` that opens a tag and does not close it),
+the builder to the list of examples the site's own look at a translation is held to (`src/app/ruling-texts.fixture.json`),
+every English ruling to fitting that rule as its own translation,
+the rulings files to the rulings memories,
+the four templates that draw a ruling to asking for its text in the visitor's language,
+and the English rulings to a hash,
+whose message says what a changed ruling does to its translations.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/interface-words.test.mjs` holds every text of the interface to the lookup and every text of the lookup to a row of the `Other` sheet in every language file;
 it reads the templates and the code of `src/app`,
@@ -419,6 +467,7 @@ every plate is a file of Wikimedia Commons or a leaf of a book at the Internet A
 every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
 and only the picture of a leaf may have a query in its address),
 what a credit shows is in the words its record quotes,
+a credit that the hand review worded is the credit its record shows,
 a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
@@ -428,6 +477,7 @@ a plate from a book that prints neither name of its card has a line that says wh
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
 and is held back where its file was uploaded again,
+the folder's README names every such file that came into the pack later with an edit,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate whose book's record says only that no copyright issue is known stands on years that were read,
 a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
@@ -504,6 +554,8 @@ what the list of credits says about the edited plates is true of them,
 and the folder's README names the plates that were edited,
 while the front README says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
+It holds the number that the folder's README and this file give of plates whose painted scene was taken away to the records:
+the edited plates from Wikimedia Commons from which a background was taken away.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
@@ -539,8 +591,16 @@ as it was given out nothing changes,
 a changed word names its bird and its statement and no other bird,
 a bird less is named as taken out,
 and a file on neither list,
-a pinned source and a page the record lacks are each refused.
-The three scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+a new kind of file in a folder of its own,
+a pinned source of each kind and a page the record lacks are each refused.
+It runs `scripts/bird-side/test_site_maps.py`,
+which holds the answer `scripts/bird-side/site-maps.py` gives the build's measure of a map's pixels to its one costly question,
+which paths hold a point,
+to the build's own answer:
+on rings made up for the test,
+on the base's own rings,
+and on the edges the build's function finds with either.
+The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -548,7 +608,10 @@ the part's break points to what the site's sheet takes more than the build's pag
 the part's style sheets to setting no `visibility`,
 the signs' fonts to the build's files,
 the fixed words to being rows of every language file,
-and the service worker's lists to naming no file of the part.
+the service worker's lists to naming no file of the part,
+and the part's browser tests to having no hook for all the tests of their file,
+with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
+It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
 `test/bird-side-sources.test.mjs` runs `scripts/bird-side/with-sources.py`,
 the checks that need the pinned sources,
@@ -896,7 +959,8 @@ where that picture lies,
 printed from one device pixel and from two,
 the first time and again,
 and is whole on one sheet with its credit under it,
-on every page that goes to paper whole and has a plate;
+on fourteen of the pages that go to paper whole and have a plate,
+spread evenly over their list;
 that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
@@ -910,9 +974,21 @@ and that the service worker's lists and the first page name no larger picture.
 The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 on every bird that has the part,
+in a test a bird,
 every statement and every other marked text against the record,
 the parts in their order,
-and every small "i" and its box named after its statement;
+every small "i" and its box named after its statement,
+every "i" opening its own box,
+whole inside the window,
+and "Close" closing it,
+every picture arrived,
+nothing reaching sideways,
+no text left to a font of the device,
+and the page left as any card's page is,
+by Escape,
+the bar's cross or a click beside the sheet;
+that the looks at the pictures,
+the boxes and the way out each name a planted fault;
 for three birds that differ,
 the part on the site against the page that was passed,
 element for element,
@@ -924,7 +1000,10 @@ the part in a guessed bird's card over the daily puzzle,
 where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
-that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels;
+that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels,
+in a test for every five birds;
+that the measure of a map's pixels sees a land a shade off its colour,
+and the look at a map's lines an area that is given a stroke;
 another language of the site;
 a device that asks for a dark page;
 a file with a script,
@@ -967,6 +1046,28 @@ Shown: the switch with its count, the address and the typed phrase.
 the mark on what is English inside another language and none on the English site,
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
+`e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
+with a language that is made up,
+built by the repository's builder when the test runs and answered in the place of German's files:
+the rulings file asked for when a ruling is first shown,
+once,
+and not on the list,
+in a search or on a page without a ruling;
+a ruling drawn in English,
+marked,
+until the file is there,
+and in the language after;
+a translated ruling and a ruling without a translation in each of the four places that show one;
+the rulings in English,
+marked,
+without a connection,
+where the server has no such file and where the file is no rulings file;
+a rulings file with a tag that is opened and not closed,
+whose ruling stays English with nothing of the tag on the page;
+and,
+on the build as it is,
+that a language asks for a rulings file exactly when its language file says that it has one,
+which today is no language.
 `e2e/daily-languages.spec.ts` plays the daily puzzle in German:
 every sentence of the board,
 of "How to play",
@@ -1226,6 +1327,11 @@ a bird or a handful of birds now,
 and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
 where that was measured to be the same look as a load.
 By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+That was with the part about the bird on twenty birds.
+With 110 the list is a quarter longer,
+and one machine's times laid on both lists make the slowest shard a quarter longer too:
+about 9 minutes of tests,
+with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1235,7 +1341,7 @@ and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
 On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 or 9 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 8 to 10 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
@@ -2041,7 +2147,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   The bar of the card's page says nothing of where it leads: it has one cross on every card.
   A card that is loaded anew is still a card that was opened on the site, because the mark that says so is the history entry's own: its cross leads to the question.
   A card opened from a result in a tab of its own has nothing behind it, and its cross puts the list in its place.
-- **Its words are rows of the translation sheets; the rulings are English.**
+- **Its words are rows of the translation sheets; the rulings are searched in English.**
   The page's own texts go through the lookup like every text of the site (see "Internationalization"),
   each a whole sentence with its places:
   `The {count} closest rulings, best match first.`,
@@ -2050,7 +2156,12 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   not a finished string,
   and the template hands both to `appWords` or `appSentence`.
   Until a language has a row the text is English and says so.
-  The rulings exist in English only and carry `appEnglish`.
+  The rulings are English in the card data, and the search ranks those English texts in every language.
+  A result is drawn through `RulingTexts` like every ruling:
+  in a language that has a translation of it,
+  which none has yet,
+  it is shown in that language,
+  and otherwise it says that it is English (see "The translation memory, and the files built from it").
   The three example questions are questions to those rulings and are asked as written,
   so they stay English in every language (they are in `NOT_WORDS` of `test/interface-words.test.mjs`, by name),
   and the hint under the field says to ask in English.
@@ -2307,6 +2418,7 @@ There is no compile-time locale build.
   [src/app/store/languages.ts](src/app/store/languages.ts) reads it, and the select, the address and the cookie go through that file; nothing else in `src/app` may hold a list of codes.
   A language's code names everything of it:
   `i18n/<code>.xlsx`,
+  `i18n/tm/<code>.jsonl`,
   `assets/data/i18n/<code>.json`,
   `assets/data/species/<code>.json`,
   the flag `assets/icons/i18n/<code>.webp`,
@@ -2323,7 +2435,7 @@ There is no compile-time locale build.
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
   `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
-  Adding a language is a line in the list, the four files and nothing in the app.
+  Adding a language is a line in the list, the four files, the memory that `npm run i18n` makes of the workbook, and nothing in the app.
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
   so the version that renamed `dk.json` and `jp.json` had neither language kept,
@@ -2474,7 +2586,9 @@ There is no compile-time locale build.
   A card's own text that the language file lacks is marked the same way:
   `setLanguage` notes on each card which texts the file had (`translated`),
   and the templates ask `[appEnglish]="englishOnly(card, 'Power text')"`.
-  The rulings, which are English in every language, carry a plain `appEnglish`.
+  A ruling is English unless the language has a translation of it,
+  which none has yet,
+  and its element asks `[appEnglish]="rulingTexts.inEnglish(ruling.text)"` (see "The translation memory, and the files built from it").
   Three things cannot carry the mark and are said in English without it:
   a tooltip (Material draws it in a layer of its own that takes a class and nothing else, so it gets the class `words-in-english`, which holds it left to right),
   an `aria-label` on an element with content of its own (`lang` there would be the language of everything inside it),
@@ -2509,7 +2623,7 @@ There is no compile-time locale build.
   add its English as a row at the end of the `Other` sheet of `i18n/template.xlsx`,
   run `scripts/transform/sync-i18n-sheets.py` (which copies the row into every language's workbook;
   before that existed,
-  ten of the eleven were nine rows behind the template and no translator had ever been shown them) and then `scripts/transform/run.py language-to-json`.
+  ten of the eleven were nine rows behind the template and no translator had ever been shown them) and then `npm run i18n` (`scripts/transform/run.py language-to-json` runs the same two tools).
   `test/interface-words.test.mjs` reads every template and every file of code under `src/app` and fails on a text written any other way (between tags,
   in `alt`,
   `aria-label`,
@@ -2617,6 +2731,9 @@ There is no compile-time locale build.
   which appends `[anatomist]`-style icons to bird names.
   Read as a plain truthy value, so any non-empty cell turns it on; Spanish is the only language that does.
   The `Parameters` sheet went undocumented for translators until the field tables in `i18n/README.md` grew a section for it.
+  One parameter is in no workbook:
+  `Translated rulings`,
+  which the builder of the language files writes for a language that has a rulings file (see "The translation memory, and the files built from it").
 
   That flag was also a live trap.
   In every workbook but two it was written as the *formula* `=FALSE()` (Spanish: `=TRUE()`),
@@ -2644,11 +2761,157 @@ Two things guard it now:
 - `src/app/store/i18n.spec.ts` asserts, for all eleven committed language files, that the `English name` stored against each id is the name that id actually has in the card data.
   This is the one thing about these files that no other spec can catch, and it runs in CI, which the script does not.
 
-`English name` is kept in the generated JSON (the notebook drops `Expansion` and `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
+`English name` is kept in the generated JSON (the builder writes no `Expansion` and no `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
+The importer of the workbooks (next section) is a third guard: it refuses a row that is named otherwise than the card with its id, and names the sync script.
 
-The notebook also drops rows with nothing translated in them.
+The builder also leaves out rows with nothing translated in them.
 Post-sync every sheet has all 747 cards,
 and a row holding only the English name that identifies it is indistinguishable from no row at all — the merge skips nulls field by field — so shipping them cost ~850KB across the eleven files and changed nothing on screen.
+
+### The translation memory, and the files built from it
+
+A language's texts are in three files, and each of the last two is made from the one before:
+
+```
+i18n/<code>.xlsx  --import.mjs-->  i18n/tm/<code>.jsonl  --build.mjs-->  src/assets/data/i18n/<code>.json
+```
+
+`npm run i18n` runs both tools ([scripts/i18n/](scripts/i18n/)); they are plain Node with no package, make no request and call no model.
+The memory has one line for every text, and a line says who wrote it: a printed edition (`official`), people (`community`) or a machine (`machine`).
+That is what the memory is for: the workbooks can only hold printed text and the site's own labels, and a text from anywhere else has no place in them.
+Today every line of the eleven memories is made from a workbook, and no language has a line by a machine.
+
+- **The workbook stays the way in for printed text, and the memory follows it.**
+  The importer makes a line of every cell that holds a text and puts those lines in the place of every line the memory had from a workbook (a line's `source` names the workbook it is from).
+  So a text is changed in the workbook, and `npm run i18n` is run; a line of the memory that says it is from a workbook is never changed by hand.
+  `test/i18n-files.test.mjs` reads every workbook again and fails, with the text, on a cell the memory does not have as it is typed and on such a line that is not what the workbook says.
+  **A pull request that changes a workbook is therefore red until the tool was run and its two files are committed with the workbook**;
+  before the memory,
+  such a change was green and showed nothing on the site until somebody ran the notebook.
+  A line that is not from a workbook is never changed by the importer; a text typed into the workbook takes the place of such a line that has its kind, its English text and its card.
+  Where the workbook's text of a card is the plain line and a line from elsewhere is that card's own, the two are two lines and both stay in the memory; the builder then takes the printed one (below).
+  `import.mjs --check` names a memory whose lines are the workbook's and whose file is not written as the tools write it (lines in another order, other line ends);
+  `.gitattributes` pins the memories' line ends.
+  Of a memory's first line the importer writes the language's file and the parameters of the workbook's last sheet, and keeps what else it says.
+  So a memory that a translation run made elsewhere is brought in as it is: its first line can name the commit of the English the run was made against, and the importer gives it the rest.
+- **A line is found by its kind, its English text and, where it has one, its card** (`ctx`, the card's English name; never an id, because ids are positions).
+  A line without `ctx` is the text of every card that prints that English, and a card's own line is taken before it.
+  The workbooks have English texts with more than one translation: two cards with the same power, typed in differently.
+  The translation that stands on the most cards is the plain line (on a tie the one whose first card's English name sorts first), and every other card has a line of its own.
+  `import.mjs --check` prints for each language how many lines its memory has, how many such texts on how many card fields, and how many lines of a card's own.
+  Where a text was typed in for some of the cards that print it and not for the others, the plain line names the cards it was typed for (`on`).
+  **The builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
+  `build.mjs --shared` gives a printed text to every card that prints its English and marks such a field `o`; that would change what today's languages show, and nothing runs it.
+- **A built file says who wrote what is not printed, in a short form.**
+  On an entry of `birds` or `bonuses`,
+  `m` lists the fields a machine translated and `c` names the people for each field that is theirs (`"c": {"Common name": "Wikidata"}`);
+  a row of `other` that a machine translated says `"m": true`.
+  A field in none of them is the printed text of that card, and the labels of the site's own pages that the workbook's translators wrote carry no mark either.
+  The few points lines whose numbers a script set to the English card's (`i18n/aligned-with-english.json`, see "Internationalization") are the exception:
+  no printed card was read for them,
+  a workbook has no place to say so,
+  the importer makes `official` of such a cell like of any other,
+  and the built file marks nothing on it.
+  Nothing in the app reads the marks yet.
+  **A machine's line never stands where a printed text or a text by people does**:
+  the importer puts a workbook's text in its place,
+  and the builder takes a person's line before a machine's whichever of the two is the card's own.
+  **And a line by people never stands where a printed text was typed in for the card**, also where the person's line is the card's own and the printed text the plain line.
+  So of the two lines a text of a card can have the builder takes,
+  in this order:
+  the printed text that was typed in for the card,
+  a line by people,
+  with `--shared` the printed text that was typed in for another card with the same English,
+  a machine's line;
+  and of two of one kind the card's own before the plain one.
+  An `orphan` (a line whose English no card has any more) is never built, and neither is a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
+- **The language files are, byte for byte, what the notebook wrote.**
+  The builder writes them as `simplejson` did (ASCII only, two spaces a level, no line end after the last brace),
+  with the rows in the order of the language's own workbook,
+  which is not the order of the ids:
+  rows added later stand at a sheet's end.
+  With no line by a machine or by other people in any memory, no file has a mark, and none changed when the builder took the notebook's place.
+  `scripts/transform/language-to-json.ipynb` is kept as a door:
+  it runs the two tools,
+  so `scripts/transform/run.py language-to-json`,
+  which every script that adds rows to the workbooks ends with,
+  still makes the files again.
+  It needs `node` now, and no Python package.
+- **The files are committed, all three kinds.**
+  A language file that is built and not committed would have to be built before anything that reads `src/assets/data/i18n`:
+  the dev server,
+  the Docker container (which mounts `src/` read-only),
+  the Karma specs that import a language file as a module,
+  the data tests that read them and the browser tests that read them from the source.
+  Committed, they are a third copy, and the data test holds each to being what the builder makes; that is how the repository keeps every other generated file.
+  What it costs is a larger diff when a language's texts change.
+- **The reader of the workbooks is the repository's own** (`scripts/i18n/workbook.mjs`): a workbook is a zip of XML, and the tools read the cells with Node alone.
+  A formula is read as the value the workbook kept for it, an empty text as an empty cell, and a Japanese sheet's reading aids are left out, as pandas did.
+  One thing differs from pandas and matters to no cell today (the twelve workbooks were searched):
+  a cell whose text is `NA`,
+  `None`,
+  `null` or another of pandas' words for nothing is that text,
+  where pandas read it as empty.
+- **After a merge**, a memory can hold the marks of a conflict, and the tools say so.
+  Take one side's workbooks whole (a workbook cannot be merged) with that side's memories and language files, bring the other side's rows in with the script that adds them, and run `npm run i18n`.
+
+**A language's rulings are a memory and a file of their own.**
+The rulings are English in the card data.
+`i18n/tm/<code>.rulings.jsonl` holds a language's translations of them (kinds `ruling`, `ruling.general` and `ruling.heading`), and the builder makes `src/assets/data/rulings/<code>.json` of it.
+No language has one yet, so the folder is not there, and every ruling is shown in English as before.
+
+- **The file holds translations by their English text**: `{"rulings": {"<English text>": {"t": "…", "m": true}}, "headings": {"<English heading>": {…}}}`, with `m` and `c` as in a language file.
+  Not by a ruling's id:
+  70 of the 360 ids stand on more than one text (a ruling that is filed under several cards, in each card's words),
+  and a ruling whose English was edited must not be shown in a translation of what it used to say.
+  So an edited ruling is shown in English until its line has followed,
+  and so is every ruling whose text holds a link to a card after regenerated card data has shifted that card's id,
+  because the link is part of the text.
+  `test/i18n-files.test.mjs` holds the English rulings to a hash for that reason: whoever changes a ruling is told there what it does to the translations.
+- **It is in a folder of its own**,
+  because every `.json` beside the language files is read as a language file:
+  by more than a dozen data tests,
+  by `e2e/bird-side.spec.ts` and by `scripts/bird-art/form.mjs`.
+- **It is asked for when a ruling is first drawn, and not before.**
+  `RulingTexts` ([src/app/ruling-texts.service.ts](src/app/ruling-texts.service.ts)) is asked by the four places that draw a ruling,
+  as they draw it:
+  `rulingTexts.text(ruling.text)` for the text,
+  `rulingTexts.heading(ruling.name)` for a general ruling's heading,
+  and `inEnglish()` and `headingInEnglish()` for the mark (`[appEnglish]`).
+  In a language that has a rulings file the first of those calls asks for `assets/data/rulings/<language>.json`,
+  once for a language in a visit;
+  the list,
+  a search and a card's page without a ruling ask for nothing.
+  Until the file is there every ruling is English and says so, and a place that was drawn before it arrived is drawn again, because what the service reads are signals.
+  **A page is not held back for the file** (see "A bird's page"): a ruling that has a translation changes where it stands when the file arrives after the page is shown.
+  A file that cannot be fetched leaves the rulings in English, marked, and a ruling drawn ten seconds or more later asks again.
+  A heading that the list joined from two (`A / B`) is translated when both parts are.
+- **A language says in its language file that it has a rulings file**:
+  the parameter `Translated rulings`,
+  which the builder writes when the rulings memory builds anything,
+  and takes out again when it does not.
+  The site asks for the rulings file of no other language, so in today's eleven no visit makes a request it did not make before.
+- **A ruling is drawn as the markup it holds, and a link in it is followed** (`applink`, which `ApplinkDirective` also follows to another site).
+  The element is drawn with `| safe`,
+  and the site has no Content-Security-Policy,
+  so what a translation may hold is a rule:
+  the tags and the symbols (`[forest]`) of its English text and no other,
+  and no `<` that is no part of such a tag.
+  A tag that is opened and not closed holds nothing that a search for tags finds,
+  and the picture the page writes in the place of the next symbol closes it:
+  a rule that looks for whole tags only builds and shows such a translation,
+  and the page then runs what its tag says.
+  A `>` alone opens nothing and is a translation's to use (`>65 cm`); a less-than sign is written `&lt;`.
+  The builder refuses a line that breaks the rule, and fails; `RulingTexts` looks again by the same rule when the file arrives, because the file is data, and shows such a ruling in English.
+  The rule is written twice (`unfit` in `scripts/i18n/rulings.mjs`, `fits` in `ruling-texts.service.ts`),
+  and `src/app/ruling-texts.fixture.json` is one list of examples for both:
+  the data test holds the builder to every line of it and the Karma spec the site.
+  **A new way for a translation to bring markup goes into that list first.**
+- **What is not there yet**:
+  nothing on the page says that a ruling's translation is a machine's (the note beside a ruling has a place for one more sentence, see "The note beside a ruling"),
+  the rules question page searches the English texts whatever language a result is shown in,
+  and the page written at build time for a card is English.
+  A rulings file is a file of the service worker's lazy group, like a language file: one line of `ngsw.json`, fetched for nobody ahead of time, and kept once a visit has asked for it.
 
 ### Routing and card detail
 
@@ -3007,7 +3270,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (391 of the 491; see "The larger picture" under "The historical plates"):
+    where the plate has one (354 of the 509; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -3040,7 +3303,8 @@ A bonus card keeps its dialog.
     between `beforeprint` and `afterprint` the screen is not asked,
     because the answer is then the paper's and the other file would have to be fetched while the sheet is made.
     So a page printed from one device pixel has the card's picture where it lies on the screen, as before there were larger pictures, and one printed from a dense screen has the larger picture.
-    `e2e/plate-large.spec.ts` prints every page that goes to paper whole and has a plate,
+    `e2e/plate-large.spec.ts` prints fourteen of the pages that go to paper whole and have a plate,
+    spread evenly over their list (ten whose plate has a larger picture, four whose plate has none; while fourteen pages had the bird side and a plate it printed them all),
     three times each from one device pixel and from two,
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
@@ -3056,7 +3320,7 @@ A bonus card keeps its dialog.
     printed on Letter sheets without margins,
     six had the plate across the end of a sheet and five more the credit on the next sheet or over two sheets.
     With the two rules three plates stand where they stood, eleven begin the next sheet, and one page takes a sheet more.
-    The same test holds it for each of those pages:
+    The same test holds it for each page it prints:
     the plate's picture once in every print,
     its frame (worked out from where the picture lies, by `plate-frame.ts`) inside its sheet,
     the credit's link to the scan's page under it on the same sheet,
@@ -3298,14 +3562,15 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Twenty birds' pages end with "The bird":
+Some birds' pages end with "The bird" (110 of the 707 on 7 December 2026; `src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Three of the twenty have nine sections, because their sources say nothing for one.
+Some have nine sections, because their sources say nothing for one (18 of the 110).
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
+The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
 - **A part is a page that was made, read and passed elsewhere, and the repository changes no word of it.**
   A page is made by the build in `scripts/bird-side/build/` (Python, standard library) where its pinned sources are:
@@ -3327,6 +3592,20 @@ The first layout of this part, for three birds and from old books alone, is gone
   and the three `bird-side-signs` fonts with their two licence texts in `src/assets/fonts/`.
   `scripts/bird-side/taken-in.json` has the SHA-256 of each, and `npm run test:data` holds each to it.
   The same command on a newer hand-over leaves the repository as that hand-over gives it, takes out what it no longer gives, and says what changed bird by bird; a second run changes nothing.
+  **A file of a hand-over that the tool neither takes nor knows to leave stops it before it writes anything** (`TAKE` and `LEFT` in the tool).
+  A `*` in a name of those two lists stands for one name and never reaches into a folder below,
+  so a kind of file that a later batch brings in a folder of its own is asked about and never passed in silence;
+  only a folder that is left whole is named with `**`.
+  A third list,
+  `NEVER`,
+  stands over `TAKE`:
+  a file that a name of `TAKE` fits is refused all the same when it is a book's text layer or scan record,
+  a picture of a book's page,
+  anything in a folder of pinned sources or a layer of the map's source.
+  Do not loosen it;
+  `test_take_in.py` plants a file of each of those kinds among the files that are taken,
+  and a page's picture and a folder of sources where neither list speaks,
+  and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
 - **Every statement has its record, and that is the rule of the part.**
@@ -3343,7 +3622,13 @@ The first layout of this part, for three birds and from old books alone, is gone
   `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
-  In the workflow, inside `npm run test:data`: `check.py`, with the build's own tests of the map's rule, of every page's map and of the base's borders, `test_check.py` and `test_take_in.py`.
+  In the workflow,
+  inside `npm run test:data`:
+  `check.py`,
+  with the build's own tests of the map's rule,
+  of every page's map and of the base's borders,
+  `test_check.py`,
+  `test_take_in.py` and `test_site_maps.py`.
   They are plain Python with no package and make no request, so the workflow's runner needs `python3` and nothing else for them.
   `check.py` names every test of the build's that skips itself, with the reason: the three that draw a page in a browser are not run there, and the browser tests run their measure.
   In the workflow's browser tests: the part as a browser draws it, and the build's measure of every map's pixels (`scripts/bird-side/site-maps.py`).
@@ -3372,8 +3657,13 @@ The first layout of this part, for three birds and from old books alone, is gone
   nothing in the workflow does that for them.
 - **Which birds have one is in the bundle; what a bird's says is fetched.**
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
+  That list is the one thing of the part that every visitor downloads,
+  and it grows with the pages:
+  at 110 birds it is 4.8 kB,
+  and the first load is 3.3 kB more than it was at twenty birds (1.6 kB gzipped),
+  some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (57 to 118 kB, 9 to 18 kB gzipped) is fetched when its page opens,
+  A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
   as a `<link>`.
@@ -3421,6 +3711,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   The component hands the translation only what a bird's file names under `labels`, and follows the language when its file arrives late or is changed.
   None is translated today.
   Three lines of the list are words of the frame a page was made in and are drawn nowhere on the site; the test names them.
+  The list is the build's, for every page it can make, so a line can be a row before a page draws it (a unit no figure has yet); the test says how many such lines there are and pins none.
   A page's own texts,
   its titles among them,
   are English in every language of the site,
@@ -3438,6 +3729,9 @@ The first layout of this part, for three birds and from old books alone, is gone
   and does not cancel it.
   And a press beside an open box that lands on the page's ground closes the box and not the page (`boxOpen()` in `BirdCardDetailComponent`).
   A browser that does not know the popover (Firefox before 125) gets the part without the boxes and their "i"; every source is still named in the list at the end.
+  **On a phone the box behind a wingspan can be narrower than a word in it**: the address that Wikidata names as its source, which has no place to break.
+  On two pages the box then scrolls sideways by 2 and 3px (the Red Crossbill's and the Bearded Reedling's, at 390px).
+  That is the pages' own style, so it is not mended on the site: `e2e/bird-side.spec.ts` pins the two boxes by name (`KNOWN_TO_SCROLL`), fails on a third, and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
 - **A page with the part has three `navigation` landmarks.**
   A passed page ends, before its sources, with its own row of links to eBird, All About Birds and Wikipedia, under the name the species links under the card have.
@@ -3474,16 +3768,34 @@ The first layout of this part, for three birds and from old books alone, is gone
   to the build's own measure (`scripts/bird-side/site-maps.py`):
   along every edge two areas share and away from the edges,
   no pixel may have another colour than it must have.
-  It tries the measure with a land a shade off its colour, never with a drawn line.
+  What is compared on a map is worked out by the build's tool,
+  and nearly all of that work was one question,
+  which paths hold a point:
+  `site-maps.py` answers it sooner and the same,
+  and `test_site_maps.py` holds its answer to the build's.
+  The measure's floors,
+  so many pixels compared for each picture,
+  hold for the five maps of a test together:
+  a batch can bring small maps to stand together in a test,
+  which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
+  It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
+  For all 110 birds of 7 December 2026,
+  by the sizes of the files gzipped as Pages serves them:
+  opened and not scrolled,
+  15 to 26 kB;
+  read to the end,
+  260 to 399 kB,
+  with a book's picture of up to 132 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part costs what it did: the bundle is 26 kB smaller than with the first layout (4 kB gzipped).
+  A page without the part asks for no file of it, and for the same number of files as before there were 110: what it pays is the list in the bundle (above).
+  The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
   and the service worker has them in no list:
@@ -3511,8 +3823,8 @@ The first layout of this part, for three birds and from old books alone, is gone
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
   for every bird at the widths of each layout in English,
-  and in every other language for one bird on a screen 320px wide,
-  where the test then goes on to the other birds and holds each credit to the room that page held before its credit came.
+  and in every other language for one bird of every twenty on a screen 320px wide,
+  where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -5279,17 +5591,17 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-491 public-domain plates from old bird books (455 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.7 MB,
+509 public-domain plates from old bird books (473 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+14.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 491 of the 747 bird and hummingbird cards (65.7%).
-391 of the 491 plates have a larger picture for a card's page as well,
+a plate for 509 of the 747 bird and hummingbird cards (68.1%).
+354 of the 509 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-33.6 MB,
+29.6 MB,
 which no list names and only that page asks for ("The larger picture" below).
-409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
-Another 24 plates have a record and are held back ("A plate can be held back" below).
+Another 22 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
 a bird that has a plate is painted with it in the list and on its card,
 and the bird's page shows the plate whole with its credit under it;
@@ -5334,10 +5646,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (168 kB, 15 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (176 kB, 16 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 491 show no work,
+  artist · work · year (44 of the 509 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -5369,7 +5681,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 267 of the 491),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 276 of the 509),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -5424,7 +5736,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     and the credit does not leave out that its painter died less than 100 years ago).
     One plate of the pack has the first: the Orange-Breasted Bunting's (card 656), from the *Magasin de Zoologie*, whose record at the Internet Archive has no field that speaks of rights.
     The site owner allows such a plate where its ground rests on a year that was read on the plate itself, and this one prints its year, 1841.
-    No plate of the pack has the third today: the one record with such a painter is held back, and the made-up plate of the tests shows both sentences.
+    No plate of the pack has the third today: the two records with such a painter are held back, and the made-up plate of the tests shows both sentences.
     **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words.
     The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
     **A fourth sentence stands in the same place and is about the bird's name, not about the ground**: "The book names this bird Phalacrocorax dilophus, a name that was first given to another bird."
@@ -5521,7 +5833,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 20 were found later by the bird's name,
+  The other 36 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
@@ -5560,6 +5872,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the current one entered with "higher resolution, color, brightness",
   so that plate is held back from the start,
   as the plates of the first import with such words are.
+  So is Princess Stephanie's Astrapia's (card 326), whose file has two as well, the current one entered with "lightened".
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
   and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
   `scripts/plates/decisions.json` is the hand review of those plates (57 left out for good,
@@ -5570,6 +5883,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
+  One corrected credit is of a file that was found by the bird's name:
+  the Boat-Billed Heron's page (card 615) lists six people of its book in its Author field and the plate itself prints who drew it,
+  so the credit names that one.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive;
@@ -5687,11 +6003,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
-  At least twenty-two plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
-  twelve of the plates from books that were cut plainly,
+  At least twenty-one plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Maned Duck's flanks, the Manx Shearwater's throat and breast),
+  eleven of the plates from books that were cut plainly,
   seven of the ten whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
+  The Red-Breasted Merganser's was a twenty-second until it was edited: its flank and collar, which the cut had taken with the white, came back when its painted scene was taken away.
   The Pacific Sea-Eagle's was a twenty-third until it was edited:
   the cut had taken the feathers drawn on its white shoulder,
   thigh and forehead with the white,
@@ -5799,13 +6116,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  391 of the 491 plates have a larger picture: 391 from the scan's own pixels and none enlarged by an upscaler.
-  100 keep the card's picture:
-  10 whose scans have hardly more of the bird than the card's picture,
+  354 of the 509 plates have a larger picture: 354 from the scan's own pixels and none enlarged by an upscaler.
+  155 keep the card's picture:
+  9 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
-  and the 84 that were edited after the cut.
+  and the 140 that were edited after the cut.
   The other 6 came into the pack after the larger pictures were made and have none yet (cards 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-  Together they are 33.6 MB, 86 kB a plate and 220 kB at the most.
+  Together they are 29.6 MB, 84 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -5966,13 +6283,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
-  were fetched on 4 December 2026 (three files on 5 December: the Red Avadavat's rendition, and the file page and the rendition of the American Bittern's wider scan),
+  were fetched on 4 December 2026 (five files on 5 December:
+  the Red Avadavat's rendition,
+  the file page and the rendition of the American Bittern's wider scan,
+  and of the files found after the first nineteen the Amazon Kingfisher's and the Willow Tit's renditions),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
-  those of the 20 files found later were cut on 5 December from the files of the table,
-  and the American Bittern's,
+  those of the first 20 files found later were cut on 5 December from the files of the table,
+  the American Bittern's,
   from its wider scan,
-  on 6 December),
+  on 6 December,
+  and those of the files found after these 20,
+  16 in all,
+  on 7 December),
   the leaves and records of the books at the Internet Archive from 4 to 6 December,
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
@@ -5994,8 +6317,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  24 are held back:
-  9 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
+  22 are held back:
+  10 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
   1 whose page states a licence that asks for credit while its record does not hold the credit yet (the Many-Colored Fruit-Dove's,
@@ -6003,11 +6326,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   under CC BY 2.0:
   it was found by the bird's name,
   and its record was written while the pack could credit no licence),
-  1 whose page says that the plate shows another bird than the card's (the Emu's,
+  2 whose page says that the plate shows another bird than the card's (the Emu's,
   card 286:
   its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
-  and that "the specimen was later shown to come from King Island instead"),
-  7 whose cut loses a pale bird with the paper,
+  and that "the specimen was later shown to come from King Island instead") and (the Willow Tit's,
+  card 445,
+  which was found by the bird's name:
+  its page says that the plate shows a Coal Tit above and the Willow Tit below,
+  the plate prints one title over both figures and no word at either,
+  and the scan's right edge cuts the lower figure's tail and wing),
+  3 whose cut loses a pale bird with the paper,
   2 whose bird cannot be taken out of its painted scene whole,
   and 1 whose cut with the painted scene left out is not in the pack yet (the California Scrub-Jay's, card 583).
   The last three are plates from books that had a record before the painted scenes were gone through:
@@ -6021,14 +6349,55 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons,
   whose bird stands in a vignette of ground,
   water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl).
-  Plates of that kind have had their scene taken away since (the American White Pelican's, the Anhinga's and the American Bittern's first; next point):
+  Seventy-four plates of that kind have had their scene taken away since (the American White Pelican's,
+  the Anhinga's and the American Bittern's first,
+  and fifty-seven more that the table of the folder's README names,
+  the House Sparrow's,
+  the Common Kingfisher's,
+  the Common Snipe's,
+  the Black Swan's,
+  the Snowy Owl's and the American Oystercatcher's among them,
+  and fourteen that were found later by the bird's name,
+  the Harpy Eagle's,
+  the White-Headed Duck's and the Yellow-Eyed Penguin's,
+  the Jabiru's,
+  the Red-Crowned Crane's,
+  the Southern Rough-Winged Swallow's and the Sungrebe's,
+  the Boat-Billed Heron's,
+  the Least Seedsnipe's,
+  the Magenta Petrel's,
+  the Mute Swan's,
+  the Philippine Eagle's and the Sandwich Tern's,
+  and the Amazon Kingfisher's;
+  five of the seventy-four had no painted scene,
+  the Red-Crowned Crane's,
+  which stood on bare paper,
+  the Least Seedsnipe's,
+  whose mound is the cutter's own cut,
+  the Common Merganser's,
+  the Griffon Vulture's and the Purple Martin's,
+  and are counted for their credits' words:
+  the same operation brought back the white of the bird that the cut had taken for paper,
+  and beside the Purple Martin it took away the end of a word of the plate's lettering;
+  next point):
   each is a row of the table of edited plates in the folder's README whose credit adds "background removed",
-  and whether they were among the 22 was not written down.
-  More plates of that kind have had their scene taken away after those three, the Common Kingfisher's among them, which the folder's README names as one of the 22.
-  More plates of that kind have had their scene taken away after those three, the Common Snipe's and the Black Swan's among them: the table of the folder's README names every plate that was edited.
-  More plates of that kind have had their scene taken away after those three,
-  the Snowy Owl's and the American Oystercatcher's among them:
-  the table of the folder's README names every plate that was edited.
+  and that table names every plate that was edited.
+  So have five plates from books,
+  the Red-Breasted Merganser's,
+  the Common Goldeneye's,
+  the Tundra Swan's,
+  the Great Egret's and the Swainson's Hawk's,
+  and a painted landscape and a block of painted water were taken away from two more,
+  the Greater Roadrunner's and the Great Cormorant's.
+  Whether a plate was among the 22 was written down for seven files of Wikimedia Commons alone,
+  the seven that the folder's README names as counted then:
+  the Common Cuckoo's,
+  the Malleefowl's,
+  the House Sparrow's,
+  the Common Kingfisher's,
+  the Snowy Owl's,
+  the Wrybill's and the American Oystercatcher's,
+  which were.
   The others are the plain cut and their credits say nothing of an edit, which is why the list of credits speaks of a scene or a background that was taken away only where a credit says so.
   On the site a bird whose plate is held back is a bird without a plate.
 - **A plate can be edited after the cut**,
@@ -6222,6 +6591,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 ## Data pipeline
 
 `scripts/` is maintainer tooling in groups — `transform/` (spreadsheets → JSON),
+`i18n/` (the translation memory and the language files built from it),
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
@@ -6232,6 +6602,9 @@ and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
+`i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
+which need Node and nothing else,
+with `--check` and on copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
@@ -6274,7 +6647,11 @@ transformed by Jupyter notebooks that **write straight into `src/assets/data/`**
   `general.json`,
   `goals.json`,
   `parameters.json`.
-- [scripts/transform/language-to-json.ipynb](scripts/transform/language-to-json.ipynb) converts every `i18n/*.xlsx` (except `template.xlsx`) into `src/assets/data/i18n/<lang>.json`.
+- [scripts/transform/language-to-json.ipynb](scripts/transform/language-to-json.ipynb) makes `src/assets/data/i18n/<lang>.json` of every `i18n/*.xlsx` (except `template.xlsx`),
+  by running the two tools of `scripts/i18n/`:
+  the workbooks are read into the translation memory (`i18n/tm/`),
+  and the language files are built from it (see "The translation memory, and the files built from it").
+  It reads no workbook itself any more; `npm run i18n` is the same without Python.
 
 Run either without Jupyter via `scripts/transform/run.py <notebook-name>`, which execs its code cells in order — that is how `rulings/refresh.sh` regenerates the data.
 Both notebooks resolve every path from the repo root, so they behave identically from Jupyter, from `run.py`, and from any cwd inside the checkout; don't reintroduce cwd-relative paths.

@@ -1,0 +1,22 @@
+{
+  "about": "Translations of one ruling, and whether each may be shown in the place of its English text. A ruling is drawn as the markup it holds, so a translation may have the tags and the symbols of its English text and nothing else that opens a tag. The builder of the rulings files (unfit in scripts/i18n/rulings.mjs) and the site (fits in src/app/ruling-texts.service.ts) are each held to every line of this list, by test/i18n-files.test.mjs and by src/app/ruling-texts.service.spec.ts.",
+  "english": "If <strong applink=\"/card/3\">this bird</strong> is <i>wider</i> than 65 cm, lay an [egg] on it.",
+  "translations": [
+    { "fits": true, "what": "the tags and the symbol of its English text, in another order", "text": "Zzz [egg] <i>breiter</i> als 65 cm: <strong applink=\"/card/3\">dieser Vogel</strong>." },
+    { "fits": true, "what": "none of them", "text": "Zzz ohne Verweis und ohne Symbol." },
+    { "fits": true, "what": "a symbol of its English text, twice", "text": "Zzz [egg] und noch ein [egg]." },
+    { "fits": true, "what": "a greater-than sign", "text": "Zzz >65 cm, und 3 > 2 [egg]." },
+    { "fits": true, "what": "a less-than sign as a page writes it", "text": "Zzz &lt;65 cm [egg]." },
+    { "fits": false, "what": "a tag of its own", "text": "Zzz <img src=\"x\" onerror=\"alert(1)\">" },
+    { "fits": false, "what": "a tag that is not closed, before a symbol whose picture would close it", "text": "Zzz <img src=x onerror=alert(1) [egg]" },
+    { "fits": false, "what": "a tag that is not closed, at the text's end", "text": "Zzz [egg] <img src=x onerror=alert(1)" },
+    { "fits": false, "what": "a tag of its English text that is not closed", "text": "Zzz <strong applink=\"/card/3\" onclick=alert(1) [egg]" },
+    { "fits": false, "what": "a tag that a tag of its English text closes", "text": "Zzz <img src=x onerror=alert(1) <i>breiter</i> [egg]" },
+    { "fits": false, "what": "a `<` before a tag of its English text", "text": "Zzz <<i>breiter</i>" },
+    { "fits": false, "what": "a less-than sign", "text": "Zzz 3 < 5 [egg]" },
+    { "fits": false, "what": "a tag of its English text in other letters", "text": "Zzz <I>breiter</I>" },
+    { "fits": false, "what": "a link to another card", "text": "Zzz <strong applink=\"/card/99999\">eine andere Karte</strong>" },
+    { "fits": false, "what": "a link out of the site", "text": "Zzz <a href=\"https://example.com\">hier</a>" },
+    { "fits": false, "what": "a symbol of its own", "text": "Zzz [kein-symbol]" }
+  ]
+}

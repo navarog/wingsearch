@@ -1,0 +1,76 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line is set in full capitals, as the words give it. Second line is in capitals and small capitals (type style) with the acute accents on the E and the U and the ligature in Linnæus, all as given.",
+   "words": "THE RUFF. Machétes púgnax (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "col- / lectors is divided at a line end.",
+   "words": "The Ruff and Reeve—the latter being the name applied to the female—used formerly to breed in many of the marshy districts of England; but drainage has greatly restricted their haunts, while collectors have done their best to extirpate the birds which arrive in spring and attempt to nest."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "It breeds far north in Scandinavia, and in Russia up to Waigats Island, while southward, it nests in Poland, Germany, Holland, Belgium, and the north of France."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "On migration it is found over the rest of Europe, its winter-range commencing on the southern side of the Mediterranean, touching the Canaries and Madeira, and extending down both sides of Africa to Cape Colony."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Degree sign after 75 and the full stops in lat. and N. are as given.",
+   "words": "In Siberia the Ruff nests up to lat. 75° N., and during the cold season it visits Turkestan, India, Burma, and occasionally Borneo, China and Japan."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "measure- / ments is divided at a line end; raised points in 1·8 and 1·2; &c. with its full stop and comma as given.",
+   "words": "The latter make their nests about the middle of May in tussocks of grass &c., on the drier part of swamps; the eggs, 4 in number, are greyish-green, blotched and spotted with reddish-brown: measurements 1·8 by 1·2 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The males keep apart and appear to take no share in rearing the young, which are somewhat less able to take care of themselves than are the nestlings of most Waders; but in autumn flocks are formed, sometimes of very large numbers."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Ligature in larvæ and the hyphens of bread-and-milk as given.",
+   "words": "The food usually consists of insects and their larvæ, worms &c., but seeds of aquatic plants, rice, and other vegetable substances are freely eaten, while in confinement the birds used to be fattened on boiled wheat or bread-and-milk."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note is a low tu-whit, tu-whit."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Raised points in 12·5, 1·5 and 7·25; the print has a thin space before the semicolon (width of space only).",
+   "words": "Length 12·5 in. (bill 1·5), wing 7·25 in.; ordinary weight 6 ozs., but of a fatted bird 10 ozs."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 12·5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 7·25 in."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Length of the female 10 in., wing barely 6 in."
+  },
+  "hill1-1": {
+   "same": true,
+   "note": "Double curly quotation marks round hill, as given; osten- / tatiously is divided at a line end; both long dashes as given.",
+   "words": "Ruffs are polygamous, and in spring they “hill”; that is, they assemble upon knolls of ground, where, erecting the long feathers, from which their name is derived, they spar, bill to bill—ostentatiously, but with little damage to themselves—for the females."
+  },
+  "spring1-1": {
+   "same": true,
+   "words": "In spring the male sheds the feathers of the face, and caruncles take their place; curled tufts of feathers appear on the sides of the head; and by the beginning of May a shield-like erectile ruff is developed, which lasts through June. Every variety of purplish-black, chestnut, grey and white is shown on this ruff and also on the feathers of the back, each bird annually regaining the same colour."
+  },
+  "moult1-1": {
+   "same": true,
+   "words": "After the moult the male resembles the female (in the foreground) in plumage, though he is about one-third larger; the neck and upper breast are buff, lower breast and belly dull white; primaries dusky-brown, feathers of the back dark brown with buff margins; the latter being especially conspicuous in young birds."
+  }
+ }
+}

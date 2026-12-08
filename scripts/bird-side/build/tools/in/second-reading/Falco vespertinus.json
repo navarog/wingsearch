@@ -1,0 +1,83 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals 'THE RED-FOOTED FALCON.'; second line has the Latin name in a capital and small capitals (FALCO VESPERTÍNUS) with an acute accent on the I, a comma, then 'Linnæus.' with the æ ligature. Small capitals taken as type style.",
+   "words": "THE RED-FOOTED FALCON. Falco vespertínus, Linnæus."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "'summer-visitor' stands at the start of a line with its hyphen.",
+   "words": "This small species (sometimes misnamed the Orange-legged Hobby, though it is more nearly akin to the Kestrel) is merely a summer-visitor to Europe, in the eastern portions of which it has an extensive northerly range, though in the west its appearance is irregular."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The three words end the last line of the page; a signature mark 'E E' stands below and is not part of the words.",
+   "words": "It has been"
+  },
+  "range4-2": {
+   "same": true,
+   "note": "Degree sign after 65 is clear.",
+   "words": "found in the south of Sweden, and as far north as lat. 65° in Finland; but Dr. Menzbier thinks that it has only extended its migration to the northern provinces of Russia within the last fifty years."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The l of 'Falcon' is a broken sort: an upright stem with a gap and a separate dot at its foot, so that it looks like '!' (Fa!con). Not read for certain as l from the shape alone. 'repre-/sentative' is divided at the line end. 'F. amurensis' is in italics.",
+   "words": "The Red-footed Falcon breeds in Siberia as far as Yeneseisk and even Lake Baikal; but eastward the representative is F. amurensis (the adult male of which is white beneath the wing instead of grey), and this visits India."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "On migration our species is found in Asia Minor and South-eastern Europe; while in the Danubian provinces and Hungary it breeds in considerable numbers; but westward it is only a straggler, and in Spain it is rare, though it has visited the Canaries in spring."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "In winter it is found in Africa down to Damara Land."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Raised points in 1·45 and 1·15 are clear; the dash in '4–6' reads as an en dash. The s of 'eggs' is slightly imperfect but legible.",
+   "words": "In May or June this species appropriates the old nest of a Crow, Magpie or Rook, in which it deposits 4–6 eggs, of a yellower red than those of the Kestrel and smaller in size: measurements 1·45 by 1·15 in."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Five or six nests so occupied may be found in one tree; and in its general habits this Falcon is remarkably gregarious, numbers roosting close together."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'dragonflies' is one word without hyphen; 'field-mice' has its hyphen mid-line.",
+   "words": "The food consists chiefly of dragonflies, large moths, beetles, grasshoppers and other insects; also of lizards, shrews and field-mice."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'ki' is in italics.",
+   "words": "The flight resembles that of the Kestrel, and lacks the dash of that of the Hobby; the note is a clear, shrill ki, often repeated, especially towards evening, at which time the bird usually seeks its prey."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The adult male has the head, shoulders, breast and tail nearly black; mantle and under wing-coverts lead-grey; quills paler, with black shafts; thighs, vent and under tail-coverts rich chestnut; bill dark horn-colour; cere, orbits, legs and feet reddish; claws nearly white."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The female has the head, nape and under wing-coverts chiefly chestnut; mantle and tail slate-grey, with darker bars; principal quills brownish, barred on the inner webs with buffish-white; length 12 in.; wing 10 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "length 12 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 10 in."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in 11·5 and 9·7 are clear; no 'in.' after 11·5 in the print, as in the words.",
+   "words": "Length 11·5; wing 9·7 in."
+  },
+  "number3-1": {
+   "same": true,
+   "note": "Raised point in 9·7 is clear.",
+   "words": "wing 9·7 in."
+  }
+ }
+}

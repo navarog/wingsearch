@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in full capitals as the words give it. Second line in capitals and small capitals (acute on the U of PANURUS and on the A of BIARMICUS); (Linnæus) in brackets, upper and lower case with the ligature, no comma before the bracket.",
+   "words": "THE BEARDED TITMOUSE. Panúrus biármicus (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The dash after 'perhaps' stands at a line end.",
+   "words": "The drainage of the reedy fens and meres has destroyed the former breeding-grounds of the Bearded Tit in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire; perhaps—aided by the greed of collectors—even in Suffolk."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The places where the bird can now be observed in the nesting-season are mostly in the Broad-district of Norfolk, with, perhaps, one locality in Devonshire."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It is a resident species in England, seldom wandering far from its usual haunts; and if our indigenous birds should be exterminated, there is little hope of their place being supplied by migrants from the Continent."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The hyphen of 'reed-beds' is faint and short. 'compara-tively' is divided at a line end.",
+   "words": "An exceptional wanderer to Heligoland, and rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter, to escape the severity of the weather."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "The line ends with 'Austro-' as the words give it. Below the line the picture also shows the signature mark 'I 2' of the foot of the page, which is not part of the words.",
+   "words": "It is found in suitable situations in Poland, Austro-"
+  },
+  "habitat4-2": {
+   "same": true,
+   "words": "Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia: the coloration of specimens becoming gradually paler from England eastward to Central Asia."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The print has curly single quotation marks round 'Reed Pheasant,' with the comma inside the closing mark, as the words give them.",
+   "words": "On the Norfolk Broads the ‘Reed Pheasant,’ as it is called, often begins to lay early in April; the nest being placed near the water, in sedge, crushed-down reeds, or aquatic plants, but never suspended from the stems."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "It is composed of flat grass-blades, sedges, and dead flags, with a lining of the flower of the reed."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The T of 'The' at the end of the first line is worn (looks like ''I'he'). Raised points stand before 7 and before 55 (·7, ·55). The dash in 5–7 is a short dash, longer than a hyphen.",
+   "words": "The 5–7 eggs are shining creamy-white, sparingly streaked with short wavy lines of reddish-brown: average measurements ·7 by ·55 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "The m of 'same' is broken (looks like 'sarne'). 'Some-times' is divided at a line end.",
+   "words": "Sometimes two hens occupy the same nest, each laying an egg daily until a total of 10 is reached."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "ping, ping and ee-ar, ee-ar are in italics.",
+   "words": "The note is a clear, ringing ping, ping; and when the nest is approached a plaintive ee-ar, ee-ar is uttered."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Even in the winter the birds are lively and musical, and at that season they may be seen in flocks of forty or fifty together; often roving from the frozen inland waters to those which are kept open by the influence of the tide."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The b of 'been' and the second l of 'molluscs' are worn (look like 'ḅeen', 'moliuscs'). Succinea amphibia is in italics.",
+   "words": "The food consists largely of the seed of the reed in winter; but in summer the crops of some individuals have been found closely packed with such small shell-bearing molluscs as Succinea amphibia."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The e of 'white' in 'buffish-white' is worn (looks like 'whitc'). 'longitu-dinally' is divided at a line end; 'orange-' (after flanks) stands at a line end with 'tawny' on the next line, the same word is printed 'orange-tawny' within a line higher up.",
+   "words": "The adult male has the crown bluish-grey; a black loral patch descends diagonally from below the eye and terminates in a pointed moustache; nape, back and rump orange-tawny; secondaries longitudinally striped with buffish-white, black, and rufous; primaries brown with white outer margins; tail mostly rufous; chin and throat greyish-white turning into greyish-pink on the breast; flanks orange-tawny; under tail-coverts jet black; bill yellow; legs and feet black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in 6·75 and 2·25.",
+   "words": "Length 6·75 in.; wing 2·25 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in 6·75.",
+   "words": "Length 6·75 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·25.",
+   "words": "wing 2·25 in."
+  }
+ }
+}

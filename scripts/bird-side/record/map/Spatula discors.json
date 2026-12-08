@@ -1,0 +1,122 @@
+{
+ "bird": "Spatula discors",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "North America",
+   "fact": "map1"
+  },
+  {
+   "area": "USA",
+   "kind": "breeds",
+   "words": "also breeds indefinitely in its U. S. range",
+   "fact": "map2"
+  },
+  {
+   "area": "US-ND",
+   "kind": "breeds",
+   "words": "nests abundantly in N. Dakota",
+   "fact": "map3"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "winters S. and to West Indies and northern South America",
+   "fact": "map4"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "winters S. and to West Indies and northern South America",
+   "fact": "map4"
+  },
+  {
+   "area": "US-FL",
+   "kind": "winters",
+   "words": "Florida, Louisiana, and Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "winters",
+   "words": "Florida, Louisiana, and Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "winters",
+   "words": "Florida, Louisiana, and Texas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "chiefly E. of the Rocky Mts.; scarce on the Pacific coast",
+   "why": "a range of mountains and a coast, and no area of the map’s set has either name; North America is filled whole for other words of the book",
+   "fact": "nd1"
+  },
+  {
+   "words": "abundant in the U. S. southerly in winter",
+   "why": "the United States are filled as “Breeds” for other words of the book, and the book does not say which states it means by “southerly”; so no land is turned into a winter land for these words",
+   "fact": "nd2"
+  },
+  {
+   "words": "casual in Europe",
+   "why": "the book says the bird is only casual there, a stray visitor",
+   "fact": "nd3"
+  }
+ ]
+}

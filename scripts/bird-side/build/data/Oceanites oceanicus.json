@@ -1,0 +1,445 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Oceanites oceanicus",
+ "common": "Wilson's Storm Petrel",
+ "card": {
+  "id": 254,
+  "common": "Wilson's Storm Petrel",
+  "set": "european",
+  "points": 6.0,
+  "wingspan_cm": 38,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "This is an abundant species, but most humans will never see one because they live mostly at sea.",
+  "power": "Draw 1 [card] for each empty card slot in this row. At the end of your turn, keep 1 and discard the rest.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     29
+    ],
+    [
+     525,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "O. ocean'icus. (Lat. oeeanicus, oceanic.) Wilson's Stormy Petrel.",
+     "text": "O. ocean'icus. (Lat. oceanicus, oceanic.) Wilson’s Stormy Petrel.",
+     "differences": [
+      {
+       "text_layer": "oeeanicus",
+       "scan": "oceanicus"
+      },
+      {
+       "text_layer": "Wilson's",
+       "scan": "Wilson’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "O. oceanicus, “Wilson's Stormy Petrel”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "adult",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     30
+    ],
+    [
+     525,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Adult: Dark sooty-brown, pale gray on wing-coverts, black on wings and tail; upper tail-coverts, and frequently crissum, sides of rump, and base of tail, white.",
+     "text": "Adult: Dark sooty-brown, pale gray on wing-coverts, black on wings and tail; upper tail-coverts, and frequently crissum, sides of rump, and base of tail, white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     30
+    ],
+    [
+     525,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Adult:",
+     "text": "Adult:",
+     "differences": []
+    },
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Bill and feet black, but webs with a large yellow spot; iris brown.",
+     "text": "Bill and feet black, but webs with a large yellow spot; iris brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     30
+    ],
+    [
+     525,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Adult:",
+     "text": "Adult:",
+     "differences": []
+    },
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Length 7.00; extent about 16.00; wing about 6.00; tail 8 00, nearly even but slightly emarginate; tibia bare 1 .00; tarsus 1.30; middle toe and claw 1.10; bill 0.50.",
+     "text": "Length 7.00; extent about 16.00; wing about 6.00; tail 3.00, nearly even but slightly emarginate; tibia bare 1.00; tarsus 1.30; middle toe and claw 1.10; bill 0.50.",
+     "differences": [
+      {
+       "text_layer": "tail 8 00",
+       "scan": "tail 3.00"
+      },
+      {
+       "text_layer": "1 .00",
+       "scan": "1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     30
+    ],
+    [
+     525,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Adult:",
+     "text": "Adult:",
+     "differences": []
+    },
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Length 7.00",
+     "text": "Length 7.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "label": "Length, adult",
+   "value": "7.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     30
+    ],
+    [
+     525,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Adult:",
+     "text": "Adult:",
+     "differences": []
+    },
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "extent about 16.00",
+     "text": "extent about 16.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "label": "Extent, adult",
+   "value": "16.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     34
+    ],
+    [
+     525,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "One of the commonest and best known Stormy Petrels, widely dispersed over the waters of the globe; on the Atlantic N. to Lal)rador and Great Britain; Antarctic and Indian Oceans; Australia; New Zealand; breeds in southern seas; common in summer on our Atlantic coast.",
+     "text": "One of the commonest and best known Stormy Petrels, widely dispersed over the waters of the globe; on the Atlantic N. to Labrador and Great Britain; Antarctic and Indian Oceans; Australia; New Zealand; breeds in southern seas; common in summer on our Atlantic coast.",
+     "differences": [
+      {
+       "text_layer": "Lal)rador",
+       "scan": "Labrador"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 525,
+   "page": "1045",
+   "lines": [
+    [
+     525,
+     37
+    ],
+    [
+     525,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "1045",
+     "text_layer": "Nest in burrows or crevices; egg single, white.",
+     "text": "Nest in burrows or crevices; egg single, white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n524/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "adult",
+     "size1",
+     "size2",
+     "len",
+     "ext",
+     "range1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "adult",
+  "size1",
+  "size2",
+  "len",
+  "ext",
+  "range1",
+  "nest1"
+ ]
+}

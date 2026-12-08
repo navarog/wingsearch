@@ -1,0 +1,26 @@
+{
+ "bird": "Passer domesticus",
+ "files": {
+  "sections/wikipedia/House_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/House_sparrow",
+   "fetched": "2026-12-06T15:15:55Z",
+   "bytes": 1061007,
+   "sha256": "084c3493238cdcfae6542d27f045bb82153b1f27249731eefe01991c05de64c6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q14683.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q14683.json",
+   "fetched": "2026-12-05T02:54:13Z",
+   "bytes": 312987,
+   "sha256": "ab614237ba328131e146034679f105ffc5ad6af11c36a4f2afc1e3e9379dd0ab",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q14683.html": {
+   "url": "https://www.wikidata.org/wiki/Q14683",
+   "fetched": "2026-12-06T15:16:05Z",
+   "bytes": 1136490,
+   "sha256": "fb20ddaf3a100657f2237f021ee57f5bf3eeaa214eac69ef468083720a7cdcec",
+   "licence": "CC0 1.0"
+  }
+ }
+}

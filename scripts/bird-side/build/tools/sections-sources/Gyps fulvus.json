@@ -1,0 +1,26 @@
+{
+ "bird": "Gyps fulvus",
+ "files": {
+  "sections/wikipedia/Eurasian_griffon_vulture.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_griffon_vulture",
+   "fetched": "2026-12-06T15:15:08Z",
+   "bytes": 262048,
+   "sha256": "66fc59edfe3db7f75e8bb77c0a12902fa429215ff8b4a2d8ad3d3f73e62f4950",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q177856.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q177856.json",
+   "fetched": "2026-12-05T02:53:42Z",
+   "bytes": 199477,
+   "sha256": "8f184a0e571b2200835e25298ae87e9dddfc13231fa435d73a3ce84c5dee199d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q177856.html": {
+   "url": "https://www.wikidata.org/wiki/Q177856",
+   "fetched": "2026-12-06T15:15:19Z",
+   "bytes": 709077,
+   "sha256": "d2e1b1cd51f5bcecf257ff2f6a9ed3dd0545a9b34facbe3e44fb524b7e2d422c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

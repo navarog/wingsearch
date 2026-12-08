@@ -1,0 +1,1167 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The robin is fairly unafraid of people. Where someone is digging, in a garden for example, it comes looking for earthworms and whatever else to eat has just been turned up.",
+   "key_sha256": "a5b9514a5bf22f8c5c21c0c7aff798f202d8aaa0b167f51fda6f99b35222a625",
+   "note": "Matches 'relatively unafraid of […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Britain and Ireland people would never hurt a robin: they counted it a friend of the gardener.",
+   "key_sha256": "a8e1733d66a5e0102885e37d0a0caedb28c7f6848439d68e4e30d4a14542fc95",
+   "note": "The source says 'considered robins to […]', with the reason given as 'partly due to' the blood-of-Christ association. The line's colon makes the gardener's-friend view the reason, which the source does not say.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the mainland of Europe robins were hunted like most other small birds, and so they are more wary there.",
+   "key_sha256": "6cf151b4eb05c5920a11047f58dc558cdb8001e94ca9eb7193284b9af5f38ff8",
+   "note": "Matches 'In continental Europe […]' and 'Consequently, they are […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it probably the most characteristic of Britain’s birds, and a favourite.",
+   "key_sha256": "5547afad37009ce23cf2a17d5c8de68b30d5a7cc837c18cbbe9c683308ccd014",
+   "note": "Saunders 1899 says 'probably the most characteristic of our British species' and that its associations 'render it a favourite'. The hedge 'probably' is kept and the source kind and year are right.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5–14 cm",
+   "key_sha256": "05444d114a59e3a6218ab971f6d6486af111e0c6de94f6c3a9c54d729c0886fc",
+   "note": "'12.5–14.0 cm ... long' is the length; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 20–22 cm",
+   "key_sha256": "c1833652272c59a74d16aa2344d358a8b2f724d796658a8cf4e66530433b7509",
+   "note": "'with a wingspan […]' is the wingspan; it matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 16–22 g",
+   "key_sha256": "3fff2e344b2db5b5c68ac7625a3bcebc490b4f943478dbca2f8a0d365b4bf378",
+   "note": "'weighs 16–22 g' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike: face and breast orange, edged with bluish grey at the sides of neck and chest; brownish above, whitish on the belly.",
+   "key_sha256": "e0fbf0d3e50c1611d75d6f967318685b45dbbd8df2d33e074f60ea027cd52659",
+   "note": "Matches 'male and female […]' and 'upperparts are brownish ... belly whitish'.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young robin leaving the nest is mottled brown all over. Two to three months later some orange feathers grow under its chin.",
+   "key_sha256": "1695c375fcbaf1e959167f84db52cc091ad25f32fe8797a0dcec80136ad1a895",
+   "note": "Matches 'colouration is entirely […]' and 'After two to […].'",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual food is small creatures of the ground, such as insects, worms and spiders. In autumn and winter it adds seeds, fruit and berries.",
+   "key_sha256": "43d27c5c0d7658f5fa63fd983fdeaf2ef88163f3281deeea5c5f6b0c6a99a0f3",
+   "note": "Matches 'In autumn and […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robins have even been found to eat small animals with backbones, fish and lizards among them, and carrion: animals found dead.",
+   "key_sha256": "5b25d3077dd0a72a1a2c37ef247bf168012c229844569554336c994fb5db68ae",
+   "note": "The grounds say \"even known to […]\". The line says only that in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 5–6 eggs",
+   "key_sha256": "1d15b1f14fcd00dc8792bddd2df3cb0ca445bff95149607bcdfd5a1ded6f1a9a",
+   "note": "The grounds say \"clutches of five […]\", which matches 5–6 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest is generally made of grass, leaves and moss, and lined with feathers, hair and fine grass.",
+   "key_sha256": "6ed2a73a200dba90936580b1d81b559a66b5cfe7845305a9f2710dc992cb335a",
+   "note": "The grounds say \"generally composed of […]\". The hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds the nest in banks, in holes of walls, among ivy and in hollow trees.",
+   "key_sha256": "5ef8d45f90e31e7f03910f582faa46fcd991ad2d2f8265a451e6d23d74f9c00b",
+   "note": "Saunders' 1899 Manual says the nest \"is placed in banks, holes of walls, amongst ivy, and in hollow trees\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: white, buff or cream, with reddish-brown speckles or blotches that are often heavier at the big end.",
+   "key_sha256": "bae9a265e5d047d3a875032c2851d76a0f89cba194756e738c49c263690c3ac5",
+   "note": "The grounds say \"cream, buff or […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male robin is highly territorial. He will fiercely attack another male, or any rival, that comes into his territory.",
+   "key_sha256": "2302ed3d9653142269825a4ea2ae3cc0f08ae298534492303508572f974efeed",
+   "note": "The grounds say \"Male robins are […]\". \"Any rival\" restates \"competitors\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some robins have been recorded attacking their own reflection.",
+   "key_sha256": "fd35fa007adc1a49fc36f388af37cfe124f8289d58573f9cfecb9f757fc7be24",
+   "note": "The grounds say \"recorded instances of […]\". \"Some robins\" fits that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "fights",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult robin deaths that come from fights over territory, in some areas: up to 10%",
+   "key_sha256": "dd8a32ab9539111a0268437cf5ccbee992c65f776db7e762dc73376a832223e4",
+   "note": "The grounds say \"accounting for up […]\". The figure and both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s4"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sing all through the year, winter included, when each holds a territory of its own.",
+   "key_sha256": "1593eb9208bcaa020ffc00c5466105dc93beab0de467db7e61c715e1cbee641d",
+   "note": "The grounds say \"Both the male […]\". The line matches.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "sing1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male usually begins to sing in the morning one hour ahead of sunrise, and usually stops about half an hour after sunset.",
+   "key_sha256": "837f94d86823806bec621e78d4f10c1b9a6f8492d225db20c6245dfb85afe89a",
+   "note": "The grounds say \"usually initiate their […] stop \"around thirty minutes […]\". Both \"usually\" hedges are kept; dropping \"civil\" before sunrise is a plainer wording, not an added claim.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, also where the book calls the bird very local or not abundant. The British Islands are drawn as the United Kingdom and Ireland. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "7dabc8798db8e9a94f7f749dee73f3187da156b95b3899705327f82ba90ea598",
+   "note": "The legend fills Europe under Breeds for \"it breeds throughout Europe\", and the very local South of Spain and the not abundant Russia lie within it. Iceland is left out on Wikipedia's words, the British Islands are drawn as the United Kingdom and Ireland, and the unmapped places are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The robin lives across Europe, eastward to Western Siberia and southward to Algeria, in North Africa. In the south-east its range runs to the Caucasus mountains and Iran.",
+   "key_sha256": "7e0580c3d6490dc8c1f0bb0339608a37b2e8b0bab7d1054685a379195367f632",
+   "note": "\"from Western Siberia […]\" and \"In the southeast […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robins of the south and west of the range stay where they are all year. Those of the east and north, where winter is harsher, migrate.",
+   "key_sha256": "1e2f2e1fe3ea0f6db93b7062338d5d32540777e26f152361da4964d60e643470",
+   "note": "\"sedentary in the […]\" says the same.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western Europe and Britain take in robins from Russia and Scandinavia, which come away from harsher winters.",
+   "key_sha256": "219e58743ea80096998146fde4a13811c6d44f05889c86e90d5e089dd77c323e",
+   "note": "\"Scandinavian and Russian […]\" is rephrased without addition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robins of mainland Europe that migrate in winter like spruce woods best, in the north of Europe. In Great Britain the preference is for parks and gardens.",
+   "key_sha256": "6118efe9d38a4a19247d5a2011db243e523711ab5278ff1b36f9b49b235c119d",
+   "note": "\"Continental European robins […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are hundreds of millions of robins, spread over a very wide range.",
+   "key_sha256": "e1870adfc8049d41739cf21c861b3eb4f0ba1805ae77f7401eb52f64316533b8",
+   "note": "\"an extensive range […]\" matches the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their numbers appear to be going up.",
+   "key_sha256": "bafdd8ad1d990c00cdfc7e058a39f40c11161be845923e139f30d3747d06418c",
+   "note": "\"the population appears […]\" is kept with its hedge \"appears\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A robin’s life expectancy, on average: 1.1 years",
+   "key_sha256": "6fd95c54a096816b4c8d55379eb98e9367b1433280646e8a4d7304261939607d",
+   "note": "\"a robin has […]\" gives the same figure, unit and name.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The age one robin on record reached: 19 years",
+   "key_sha256": "1bfc9b8c3ee88e578438f1c510a7de109a391405605cbb11a172b81b943f3df8",
+   "note": "\"One robin has […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A robin may nest in a kettle someone threw away, a watering can, a flower pot or a hat, or on the handlebars of a bicycle.",
+   "key_sha256": "737313058bbd6b4583f9b6f9112587b1a6016cf7a1b752bcd65f89798db18e33",
+   "note": "\"they may also use ... bicycle handlebars ... discarded kettles, watering […]\" carries the line, and its hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says pages could be filled with the extraordinary sites it sometimes chooses.",
+   "key_sha256": "a5558ea7b42264e25d890d6d6ed6f1d49ee0e8821ef95a288619b067b2d32213",
+   "note": "The book says \"pages might be filled with details of the extraordinary sites sometimes selected\" (Saunders, 1899). The line keeps the hedge \"sometimes\" and the year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The robin has a magnetic compass: it finds its way by sensing the Earth’s magnetic field, and the light that enters its eye affects that sense.",
+   "key_sha256": "00b172e3d8397dc76c2346bfaa33be1b92624888910b9f906d3a8f54ecb96b08",
+   "note": "The grounds say the robin has a magnetic compass and senses \"the magnetic field […]\", and that this sense \"is affected by […]\". The line says only that.",
+   "rests_on": [
+    "wp:Magnetoreception/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robins may sing at night too, above all in towns lit up after dark. Some town robins do it to get away from the noise people make by day.",
+   "key_sha256": "15733c47bd8da7efe8870f5c7792b889ea9fb854389820317ce749b0f60450d2",
+   "note": "\"Nocturnal singing can […]\" carries \"may … above all in towns lit up\". \"Some urban robins […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s7",
+    "wp:Vocalisation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its original name was “redbreast”. In the 1400s it became popular to call well-known creatures by human names, and this one became “robin redbreast”, later just “robin”.",
+   "key_sha256": "e76084d6659f5d4bc8ce40e410edfe56bd3cae21b5c66f8802c87ae35db894d8",
+   "note": "\"original name of 'redbreast'\" and \"In the 15 […]\" match the line. The 1400s are the 15th century.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robin began as a pet form of the name Robert.",
+   "key_sha256": "5d8c7fb9fd84859f34b5c57b61ad3f53d664598e90d2b837627538cb3eae1cef",
+   "note": "\"As a given […]\": \"pet form\" is a plainer word for \"diminutive\".",
+   "rests_on": [
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breast behind the name “redbreast” is orange. “Orange” became an accepted colour name in English only in the 16th century.",
+   "key_sha256": "eb0e1d3144395a5eb481aa9a59563a70da6bc848d3f0a129e3d21cd2210a3fd5",
+   "note": "\"distinctive orange breast … original name of 'redbreast'\" and \"did not become […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Redbreast” and says the bird is familiarly known as the Robin.",
+   "key_sha256": "a823f343ecb3b83967ca2020ac76a4e47833fbc48e46b684b0555dccef6d2884",
+   "note": "The heading reads \"THE REDBREAST\" and the text reads \"The Redbreast, familiarly known as the Robin\" (Saunders, 1899), so the kind of source and the year are right.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The American robin, a bird much larger than this one, got its name from colouring like the European robin’s; the two are not close relatives.",
+   "key_sha256": "fa923f9f316d86ac005df86053e24aa0fabbb85d4d84126a904c14534a660e84",
+   "note": "\"a much larger […]\" carries the whole line.",
+   "rests_on": [
+    "wp:Other_robins/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “seeds” is Wikipedia’s word.",
+   "key_sha256": "ef77d7dda0ca3fcfcb43cbee2796c0817ee84dbf868e120d74c923b369ada11b",
+   "note": "The picture reader judged the beetle a \"stand-in\" for \"insects\", which the line says. \"insects\" and \"berries\" stand in Saunders 1899, and \"seeds\" stands in the Wikipedia sentence \"with berries, fruit […]\".",
+   "rests_on": [
+    "food2",
+    "food2",
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in some of the Hebrides and sparingly in the Orkneys”, and the map does not draw it: no area of the map’s set has either name.",
+   "key_sha256": "37f77b6ef5a2c5f926dfc74345630cda93381fed933243066084d19e81a57461",
+   "note": "The book does say \"breeding in some of the Hebrides and sparingly in the Orkneys\". But the grounds do not show the map's set of areas, so I cannot check the claim that no area has either name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “only a migrant in the Shetlands”, and the map does not draw it: the book says it is only a migrant there, and no area of the map’s set has that name.",
+   "key_sha256": "259c627daf531790548bd13577c76e63c5ae5ee72ed635eb5a9ef8495393dda6",
+   "note": "The book says \"as yet only a migrant in the Shetlands\", and the page's rule does not fill a place where the bird is only a migrant or straggler. The Shetlands are not among the drawn areas.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the South of Spain”, and the map does not draw it: a limit (“down to”): the book says how far south in Europe it breeds.",
+   "key_sha256": "ba7930e093d540e1f24c03b6dccdcddeade956165bb7ad5900124e58e405302c",
+   "note": "\"Breeds throughout Europe down to the South of Spain\" is a southern limit of the breeding range, which the rule does not fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North-western Africa”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "1d776d58885ba5c34d1d876e74c267bdc6b15c65c9ec073f2f3f53ab47ef1691",
+   "note": "\"North-western Africa\" is part of a continent named by a direction. No area named so is in the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “eastward, across Russia—where it is not abundant—to the Ural Mountains”, and the map does not draw it: a direction and a limit (“eastward … to”), and the limit is a range of mountains.",
+   "key_sha256": "4eb448878da76426a4b2a1dc1798d38da8e885963e60144a295b87d4e2161ac7",
+   "note": "\"eastward, across Russia ... to the Ural Mountains\" is a direction and a limit, and the limit is a mountain range, so the rule leaves it unfilled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Algeria, which a sentence of Wikipedia’s adds; another leaves Iceland plain, where the bird is a vagrant. Western Siberia, the Caucasus and Iran, named in the first line below, are not drawn.",
+   "key_sha256": "d6993bfe969185752ab1bfc43b285dd6a3aec5b0676da496d5fa3511dbe82e64",
+   "note": "The map lists Lives: Algeria from the Wikipedia sentence \"from Western Siberia ... to Algeria\", and Not here: Iceland from \"It is a […]\". The line above names Western Siberia, the Caucasus and Iran, none of which is drawn.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many robins die in their first year. One that gets past it can expect to live longer.",
+   "key_sha256": "8390119c864d15f06a52bae324637d7ffe20646df45a20b0bb0e62f86c4f926f",
+   "note": "The grounds say \"high mortality in […]\" and \"once past its […]\". The note says no more than that.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “it breeds throughout Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "951fdaf003fa25beaa1867b8a6dcc66d030134caedfb835e17ab01b1f966e93f",
+   "note": "\"it breeds throughout Europe\" names Europe and says the bird breeds there. Under the rule the whole area is filled even though the book is qualified by \"very local\" in south Spain and \"not abundant\" in Russia. Iceland, which the area holds, is listed separately as Not here.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f523c304223954e91b5bc6b825b65050976653e06ecb7550a50783d8cc8953d6",
+   "note": "\"it breeds ... the Canaries, Madeira and the […] Canaries\" is a shorter name for the Canary Islands, and \"breeds\" governs the list.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e0b3fd1b2c0b9f748aae4621ea36123653e6fe40bdbb0f7902b718d1a4d435c6",
+   "note": "\"it breeds ... the Canaries, Madeira and the Azores\" names Madeira as a breeding place.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “the Canaries, Madeira and the Azores”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e52696436b569564b8bc0263bf5c84f0972afc43b2945669e1e85813bad0430",
+   "note": "\"it breeds ... the Canaries, Madeira and the Azores\" names the Azores as a breeding place.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Generally distributed throughout the British Islands”. The legend’s word rests on: “it is also a resident species”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "463b83df6a7592666597442c6706e1a65da128eaffe0e49afb13964ddace1eac",
+   "note": "The 1899 book says the bird is \"Generally distributed throughout the British Islands\" and calls it \"a resident species\". The British Islands take in the United Kingdom, so the All year fill holds under the rule. The Shetlands, where it is \"only a migrant\", are a part the rule lets the whole fill cover.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “Generally distributed throughout the British Islands”. The legend’s word rests on: “it is also a resident species”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "328776ef9e13cd0fe61d977300c1437f23f76da56225cc7feddb6ab03fed0046",
+   "note": "\"British Islands\" does take in Ireland, but it is not Ireland's own name. The word \"resident\" is said of \"our British species\", and Ireland is never named, so it is unclear whether the book carries All year for Ireland.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Algeria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Algeria”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b27ceb025bafb98df4102ced8553489240090c6fd290b07cfd52042ede600728",
+   "note": "The sentence says \"from Western Siberia […]\", naming Algeria as an end of the range. The page's stated clause fills such an end, so the Lives fill holds by that ruling.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Iceland”.",
+   "key_sha256": "1e9bebb7ac83fae5cf834b08ef79de8f68f9284a97e964360a21d2386fa6eb83",
+   "note": "\"It is a […]\" says the bird only strays there, which carries leaving Iceland unfilled as \"Not here\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "2950883f30f85b7b090fa366d3a01fc71c04b1e2caca48825f98616cdcc0416f",
+   "note": "The sentence says only \"evaluates it as […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The gardener’s friend",
+   "key_sha256": "a59d9bb7eb185658bafdf90d5990548074b73fca426438a90a6cdb486873ca9e",
+   "note": "The grounds say \"The British and […] the part beneath is about its closeness to gardeners.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "15fdaf19dd8dd94b2f1f67102ab7d69d6752832e2bfbb6ff4f00fa8813cbed50",
+   "note": "The sentence says the robin \"is 12.5 […] ... long\", so 12.5–14 cm is its length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "aec187ce0f0f4b5ccc70eb077c3accc84a503dcea0f331ac0ddd6b8a226f9654",
+   "note": "The sentence gives \"a wingspan of […]\", which is what \"Its wings, spread\" names.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "821c1238a38675be3ac3048df8d1ac4996e8eb7e5c975da547e3beb42881d5a3",
+   "note": "Under the title stand the length, wingspan, weight and plumage, which are size and look and nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "cb0a180e101175f91ab4876be3a73944716742fa6bdc8fa53073bb3e75874cdd",
+   "note": "The quoted words come from Saunders, An Illustrated Manual of British Birds, 1899, p. 38, which is a book of 1899.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "116b051b523c46c488d022a710378c23014942502e6cc88d85246c70aacc38aa",
+   "note": "Wikidata gives 'egg incubation period: 15 day'. 'Days the eggs are sat on' is a plain rendering of the incubation period and claims nothing more.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "45b0b36f1372932da23bddc7b6fe5ae07fc85c0fdc2f2174e9e737cdea5f1171",
+   "note": "The 15 days comes from Wikidata's item Q25334 ('egg incubation period: 15 day'), so 'Wikidata's figure' names its source rightly.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "15c29c3db83bda90a57b467f16bfb7050a41f0b8f365286efe0ce341d6b0fc50",
+   "note": "Everything under the title is behaviour (territorial attacks, attacking reflections, deaths in fights) or voice (singing all year, song times in the breeding season). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s4",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c022c31a7cb7ebcbc9c7d056dcc4dc03938ddac100c2dc130d621e61a4b3c4bd",
+   "note": "Everything under the title concerns range, breeding areas, residence, migration and winter habitat ('found across Europe', 'breeds throughout Europe', 'sedentary in the […]'). 'Where it lives' fits them and claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "name1",
+    "nest1",
+    "nest1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "ce4d01df2e6a74f59a12d545d6272167bfc27d08c3a1ad5ac7696c9748544315",
+   "note": "Under the title stand the IUCN status ('least concern'), population size and trend, which are conservation, and 'average life expectancy […]' and 'reaching 19 years […]', which are life span. The title fits both and claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s1",
+    "wp:Conservation_status/p1/s2",
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Britain and Ireland people counted the robin a friend of the gardener and would never hurt it.",
+   "key_sha256": "788477fd3843e2797ee4ce4027dfbb0e3bad73602652fe1f1d6aabc670a337cf",
+   "note": "The source says 'The British and […].' The line drops the stated reason, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland, also where the book calls the bird very local or not abundant. For the British Islands the United Kingdom is drawn as “All year”; Ireland keeps the fill of Europe. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "9c1b8a6db42db30beaa347636050955e8306b79e21d6a9760cbf83f821a94012",
+   "note": "The line matches the legend: Europe is filled as Breeds, the United Kingdom as All year and Iceland as Not here, and 'Named in the book, not drawn' lists the places the book names. A ruling on the UK fill itself might weigh 'only a migrant in the Shetlands' against 'All year', but this line only describes what the map does.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in some of the Hebrides”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "3fe692e3d18faed360537bb546a8971c0afabe1d53b69a4b3108ed4f8e1ec91a",
+   "note": "The book's words 'now found breeding in some of the Hebrides' name a part of the islands, not one of the map's areas. The map's list puts it under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “sparingly in the Orkneys”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "1bcbd66cc97dd4846a8edc14a8aa23d3f991289d3fff016482129b8eaf61d422",
+   "note": "The book's words 'sparingly in the Orkneys' name a part of the islands, not one of the map's areas. The map's list puts it under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Algeria, which a sentence of Wikipedia’s adds; another leaves Iceland plain, where the bird is a vagrant. Western Siberia, the Caucasus and Iran, named in the first line below, are not drawn.",
+   "key_sha256": "80ed9cb2d26fe4116bfa7cabfe6f4f9812ac02c12f78d256483360962902b6c4",
+   "note": "The book's fills are dated 1899, Algeria rests on Wikipedia's 'to Algeria in […] Iceland on 'It is a […].' Western Siberia, the Caucasus and Iran are named in the page line and do not appear among the map's areas.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The gardener’s friend",
+   "key_sha256": "422f78e28439b48ac65d61b45255d88334b5599c797a5098caf87b970ffc88fd",
+   "note": "The title rests on 'The British and […] on 'Well known to […]'. Under it the page itself limits this to Britain and Ireland and sets the continent apart.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "71a85f6e0ea13ba463e947c69f6169681fccc62346886876dc590b2d1d6f1a27",
+   "note": "Everything under the title is about range, breeding areas, residence and migration, e.g. 'It is found […]' and 'sedentary in the […]'. The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "name1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "sing1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "In the breeding season a male usually starts singing an hour before sunrise and usually stops about half an hour after sunset.",
+   "key_sha256": "140024ae6756f8667a1da001f144b9a23351406a310a140442c4e127a3d5e445",
+   "note": "The grounds say \"an hour before […]\". The line drops \"civil\", and civil sunrise may not be the same moment as sunrise, so the start time may say more than the grounds carry. The rest, with both \"usually\" kept and \"around thirty minutes […]\" given as \"about half an hour\", matches.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Europe is filled whole but for Iceland. For the British Islands the United Kingdom is drawn as “All year”; Ireland keeps the fill of Europe. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "73659a8ad85714f9463d50b98c480f01b229b72b65ba46cd0766571f6b1b6b07",
+   "note": "The map grounds give Breeds: Europe, All year: United Kingdom only, Not here: Iceland, and a \"Named in the book, not drawn\" list. So the line's account (Europe filled but for Iceland, the UK as All year, Ireland left with Europe's fill, the undrawn places listed) is what the map does.",
+   "rests_on": [
+    "habitat1",
+    "nest1",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The American robin, a much bigger bird, is named for colouring like the European robin’s; the two are not close relatives.",
+   "key_sha256": "07282d096599de21c8ab5f115761a11dddccdfe094f0a770c54abc06500f7e14",
+   "note": "The grounds say \"a much larger […]\". The line says only that.",
+   "rests_on": [
+    "wp:Other_robins/p1/s1"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "dd056a8331338d9701db4f2f0f3a74196cbe386108ca11655c4a975b74b95f9f",
+   "note": "Under the title stand lines on territorial attacks, attacks on their own reflection, deaths from disputes, and song through the year and in the breeding season. The title \"Behaviour and voice\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s4",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "308297d956ff89d653fdc2e637981c4f0d8e2b5631013ab8d94c0fe4bd1f8167",
+   "note": "Under the title stand the range from Wikipedia and Saunders 1899, the map, the Iceland vagrant entry, sedentary versus migratory birds, and wintering habitats. All are about where the bird lives, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "name1",
+    "nest1",
+    "nest1",
+    "nest1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "name1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "sing1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "In the breeding season a male usually starts singing one hour ahead of civil sunrise, and usually stops about half an hour after sunset.",
+   "key_sha256": "08383f3a2426164db2d186311d220bc24e65140033264920ad71413df122f038",
+   "note": "The ground says 'usually initiate their […]'. The line keeps both 'usually' hedges and renders 'around' as 'about'.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Erithacus rubecula",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3cf1c3520d51313748723496455fc97b38d621207a3a5260979c786ea82a7180",
+   "note": "Under the title stand territorial behaviour (attacks on rivals and on reflections, deaths in disputes) and song ('Both the male […]'). 'Behaviour and voice' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s3",
+    "wp:Behaviour_and_ecology/p3/s4",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s6"
+   ]
+  }
+ ]
+}

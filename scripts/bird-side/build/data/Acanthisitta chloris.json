@@ -1,0 +1,855 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Acanthisitta chloris",
+ "common": "Rifleman",
+ "card": {
+  "id": 537,
+  "common": "Rifleman",
+  "set": "promoNZ",
+  "points": 3.0,
+  "wingspan_cm": 15,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Normally foraging in the canopies, riflemen can take to the ground in the absence of predators.",
+  "power": "If there are no [rodent] in the birdfeeder, gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 144,
+   "page": "112",
+   "lines": [
+    [
+     144,
+     1
+    ],
+    [
+     144,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "112",
+     "text_layer": "ACANTHISITTA CHLORIS. (RIFLEMAN.)",
+     "text": "ACANTHISITTA CHLORIS. (RIFLEMAN.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Rifleman”, Acanthisitta chloris",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n143/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 144,
+   "page": "112",
+   "lines": [
+    [
+     144,
+     31
+    ],
+    [
+     144,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "112",
+     "text_layer": "Total length 8 inches; extent of wings 5°25; wing, from flexure, 1:5; tail -25; bill, along the ridge ‘4, along the edge of lower mandible ‘55; tarsus 75; middle toe and claw ‘6; hind toe and claw ‘55.",
+     "text": "Total length 3 inches; extent of wings 5·25; wing, from flexure, 1·5; tail ·25; bill, along the ridge ·4, along the edge of lower mandible ·55; tarsus ·75; middle toe and claw ·6; hind toe and claw ·55.",
+     "differences": [
+      {
+       "text_layer": "length 8 inches",
+       "scan": "length 3 inches"
+      },
+      {
+       "text_layer": "5°25",
+       "scan": "5·25"
+      },
+      {
+       "text_layer": "1:5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "tail -25",
+       "scan": "tail ·25"
+      },
+      {
+       "text_layer": "ridge ‘4",
+       "scan": "ridge ·4"
+      },
+      {
+       "text_layer": "mandible ‘55",
+       "scan": "mandible ·55"
+      },
+      {
+       "text_layer": "tarsus 75",
+       "scan": "tarsus ·75"
+      },
+      {
+       "text_layer": "claw ‘6",
+       "scan": "claw ·6"
+      },
+      {
+       "text_layer": "claw ‘55",
+       "scan": "claw ·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n143/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 144,
+   "page": "112",
+   "lines": [
+    [
+     144,
+     26
+    ],
+    [
+     144,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 144,
+     "page": "112",
+     "text_layer": "Male.",
+     "text": "Male.",
+     "differences": []
+    },
+    {
+     "leaf": 144,
+     "page": "112",
+     "text_layer": "Total length 8 inches",
+     "text": "Total length 3 inches",
+     "differences": [
+      {
+       "text_layer": "length 8 inches",
+       "scan": "length 3 inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n143/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n143/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     12
+    ],
+    [
+     145,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "THE Rifleman is the smallest of our New-Zealand birds; and although comparatively common, very little is at present known of its natural history.",
+     "text": "The Rifleman is the smallest of our New-Zealand birds; and although comparatively common, very little is at present known of its natural history.",
+     "differences": [
+      {
+       "text_layer": "THE Rifleman",
+       "scan": "The Rifleman"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     13
+    ],
+    [
+     145,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "It is very generally distributed over the middle and southern portions of the North Island, in all suitable localities, and throughout the whole extent of the South Island.",
+     "text": "It is very generally distributed over the middle and southern portions of the North Island, in all suitable localities, and throughout the whole extent of the South Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     15
+    ],
+    [
+     145,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "It is to be met with generally on the sides and summits of the wooded ranges, seldom or never in the low gullies.",
+     "text": "It is to be met with generally on the sides and summits of the wooded ranges, seldom or never in the low gullies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     19
+    ],
+    [
+     145,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "In its habits it is lively and active, being incessantly on the move, uttering a low feeble cheep (like the cry of a young bird), accompanied by a constant quivering of the wings.",
+     "text": "In its habits it is lively and active, being incessantly on the move, uttering a low feeble cheep (like the cry of a young bird), accompanied by a constant quivering of the wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     23
+    ],
+    [
+     145,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "Its powers of flight are very feeble, and it simply uses its wings for short passages from one tree to another.",
+     "text": "Its powers of flight are very feeble, and it simply uses its wings for short passages from one tree to another.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     26
+    ],
+    [
+     145,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "The stomachs of all that I have opened contained numerous remains of minute insects, sometimes mixed with finely comminuted vegetable matter.",
+     "text": "The stomachs of all that I have opened contained numerous remains of minute insects, sometimes mixed with finely comminuted vegetable matter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     28
+    ],
+    [
+     145,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "It is of so excitable a nature that it may be decoyed into the open hand by rapidly twirling a leaf, so as to simulate the fluttering of a bird, accompanied by an imitation of its simple note.",
+     "text": "It is of so excitable a nature that it may be decoyed into the open hand by rapidly twirling a leaf, so as to simulate the fluttering of a bird, accompanied by an imitation of its simple note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     30
+    ],
+    [
+     145,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "Mr. Potts found a nest of this species, “very cleverly built, in a roll of bark that hung suspended in a thicket of climbing convolvulus,” and, at another time, in a small hole in the trunk of a black birch.",
+     "text": "Mr. Potts found a nest of this species, “very cleverly built, in a roll of bark that hung suspended in a thicket of climbing convolvulus,” and, at another time, in a small hole in the trunk of a black birch.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 146,
+   "page": "114",
+   "lines": [
+    [
+     146,
+     7
+    ],
+    [
+     146,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 146,
+     "page": "114",
+     "text_layer": "From these facts we may, I think, reasonably infer that this species produces two broods in the season.",
+     "text": "From these facts we may, I think, reasonably infer that this species produces two broods in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n145/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 146,
+   "page": "114",
+   "lines": [
+    [
+     146,
+     10
+    ],
+    [
+     146,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 146,
+     "page": "114",
+     "text_layer": "The eggs vary in number from three to five; they are very fragile, almost spherical, and perfectly white.",
+     "text": "The eggs vary in number from three to five; they are very fragile, almost spherical, and perfectly white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n145/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n145/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "climb1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     20
+    ],
+    [
+     145,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "It is generally to be seen running up the boles of the larger trees, often ascending spirally, prying into every chink and crevice, and moving about with such celerity that it is rather difficult for the collector to obtain a shot.",
+     "text": "It is generally to be seen running up the boles of the larger trees, often ascending spirally, prying into every chink and crevice, and moving about with such celerity that it is rather difficult for the collector to obtain a shot.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 145,
+   "page": "113",
+   "lines": [
+    [
+     145,
+     24
+    ],
+    [
+     145,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 145,
+     "page": "113",
+     "text_layer": "Its tail is extremely short, and is hardly visible when the bird is in motion.",
+     "text": "Its tail is extremely short, and is hardly visible when the bird is in motion.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n144/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "number1",
+     "range2",
+     "range3",
+     "habitat1",
+     "voice1",
+     "habits1",
+     "food1",
+     "voice2",
+     "nest1",
+     "nest5",
+     "nest6",
+     "climb1",
+     "tail1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 144,
+   "parts": [
+    "Nat. i. p. 979 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 144,
+   "parts": [
+    "Ind, Orn. ii. p. 529 (1790)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 144,
+   "parts": [
+    "Voy. de l’Astr. i. p. 221, pl. 18. fig. 1 (1830)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 144,
+   "parts": [
+    "Mag. de Zool. 1842, pl. 27."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 144,
+   "parts": [
+    "Acanthisitta punctata, Ellman, tom. cit. p. 7466."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 144,
+   "parts": [
+    "Irides and bill dark brown; feet paler brown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 145,
+   "parts": [
+    [
+     "Examples vary in",
+     "of green."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 145,
+   "parts": [
+    [
+     "Captain Hutton found",
+     "the Cuckoo!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 145,
+   "parts": [
+    [
+     "A bird-collector at",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 145,
+   "parts": [
+    [
+     "Finding the aperture",
+     "entrance to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 145,
+   "parts": [
+    [
+     "In the Canterbury",
+     "few feathers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 146,
+   "parts": [
+    [
+     "Mr. Gilbert Mair",
+     "fallen tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 146,
+   "parts": [
+    [
+     "The Rifleman has",
+     "been sitting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "number1",
+  "range2",
+  "range3",
+  "habitat1",
+  "voice1",
+  "habits1",
+  "food1",
+  "voice2",
+  "nest1",
+  "nest5",
+  "nest6",
+  "climb1",
+  "tail1"
+ ]
+}

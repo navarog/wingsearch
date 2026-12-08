@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree. The stress mark after 'pi' is printed as a thin slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The English names are in capitals and small capitals, taken as type style.",
+   "words": "S. pi'nus. (Lat. pinus, a pine. Fig. 256.) Pine Linnet. Pine Finch. Pine Siskin. American Siskin."
+  },
+  "g-1": {
+   "same": true,
+   "note": "Heading word in full capitals SPI′NUS. as in the words; the stress mark is printed as a slanted prime-like stroke (′), the words give a straight apostrophe ('). The Greek word is small; an acute on the iota and a final sigma are seen, as in the words. LINNETS. SISKINS. is in capitals and small capitals, taken as type style.",
+   "words": "SPI'NUS. (Gr. σπίνος, spinos; Lat. spinus, a linnet, siskin, or some other related bird.) Linnets. Siskins."
+  },
+  "look-1": {
+   "same": true,
+   "note": "The print divides 'olivaceous-' / 'brown' at a line end; the words give 'olivaceous-brown' with the hyphen.",
+   "words": "Adult ♂ ♀: Continuously streaked, above with dusky or dark olivaceous-brown and flaxen or whitish, below with dusky and whitish, the whole body usually suffused with yellowish, most evident on rump."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "Length about 4.75; extent 8.75; wing 2.75; tail 1.75."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "Very variable in yellowness of tone, sometimes quite bright, again plain streaky, dusky and whitish or flaxen; but the yellow coloration of the wings and tail is distinctive."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'N.' / 'Am.' falls across a line end; 're-' / 'gions' is divided at a line end.",
+   "words": "N. Am. at large, breeding northerly and in alpine regions southerly (to Rocky Mts. of New Mexico and Arizona, and Sierra Nevadas of California); N. New England, etc.; in winter through most of U. S. into Lower California and Mexico; abundant."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The last letter of 'eggs' is a slightly damaged piece of type but reads as s.",
+   "words": "Nest in trees, preferably conifers; a well-concealed, flattish structure, compactly built of small twigs, rootlets, plant fibres, and hair; eggs 3–4, pale greenish, speckled with reddish-brown, and blackish chiefly about the larger end, about 0.70 × 0.50."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Flight undulatory; voice querulous."
+  },
+  "kin-1": {
+   "same": true,
+   "note": "'re-' / 'sembles' is divided at a line end. The figure caption stands to the left of the first two lines and is not part of the words.",
+   "words": "This bird closely resembles no other of our country, but is the exact representative in America of the European Siskin, Tarin, or Aberdevine, S. spinus."
+  },
+  "cap256-1": {
+   "same": true,
+   "note": "FIG. is printed with a capital F and small capitals IG, taken as type style; the dash is a long dash set close between '256.' and 'Pine'.",
+   "words": "Fig. 256. — Pine Finch, reduced. (Sheppard del. Nichols sc.)"
+  },
+  "g_habit-1": {
+   "same": true,
+   "note": "'gre-' / 'garious' is divided at a line end.",
+   "words": "Sexes alike. Habit gregarious. Nest in trees. Eggs speckled."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "len-2": {
+   "same": true,
+   "words": "Length about 4.75"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Adult ♂ ♀:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 8.75"
+  }
+ }
+}

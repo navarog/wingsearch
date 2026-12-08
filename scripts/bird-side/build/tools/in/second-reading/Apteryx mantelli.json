@@ -1,0 +1,106 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals: APTERYX MANTELLI. with a full stop, then (NORTH-ISLAND KIWI.) in brackets with hyphen and the full stop inside.",
+   "words": "APTERYX MANTELLI. (NORTH-ISLAND KIWI.)"
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Colon after body; 2 inches; 1·25 with a raised point.",
+   "words": "The wings are rudimentary, and are entirely concealed by the plumage of the body: in a bird of the largest size the humerus measures only 2 inches, and the cubitus 1·25."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "The print has a closing double quotation mark after cry. which lies after the last word given and was not compared.",
+   "words": "They go together in companies of from six to twelve, and make the country resound at night with their shrill cry."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "During my residence in Wanganui, I have had in my possession at various times no less than seventeen of these birds, of different ages, and all obtained from the same locality, which appears to be the last stronghold of the Apteryx in the North Island."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In former years they were very abundant in the mountainous part of the Hokianga district, north of Auckland; but according to all accounts they are now comparatively scarce in that part of the country."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Semicolon after activity, colon after change, earth-worms with a hyphen.",
+   "words": "Night is the time of its activity; and the whole nature of the bird then undergoes a change: coming forth from its diurnal retreat full of animation, it moves about the aviary unceasingly, tapping the walls with its long slender bill, and probing the ground in search of earth-worms."
+  },
+  "food8-1": {
+   "same": true,
+   "words": "While hunting for its food the bird makes a continual sniffing sound through the nostrils, which are placed at the extremity of the upper mandible."
+  },
+  "food13-1": {
+   "same": true,
+   "words": "On getting the worm fairly out of the ground, it throws up its head with a jerk, and swallows it whole."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "2nd January without the word of, as in the words; semicolon after egg.",
+   "words": "On the 2nd January the first egg was laid, and for a day or more the female remained on the egg; but as soon as she quitted the nest the male bird took to it, and remained constantly sitting."
+  },
+  "nest10-1": {
+   "same": true,
+   "note": "Curly apostrophe in Kiwi's, as in the words; semicolon after comment.",
+   "words": "The enormous size of the Kiwi’s egg has often been the subject of speculation and comment; for, till the fact was established beyond all question, it seemed almost impossible that the very large eggs occasionally brought in by the natives were the produce of this bird."
+  },
+  "size16-1": {
+   "same": true,
+   "note": "5·3 and 3·1 with raised points; creamy-white with a hyphen.",
+   "words": "An egg of this species, obtained at Whangaroa, is broadly elliptical in form, measuring 5·3 inches in length by 3·1 in breadth, with a granulate surface, or, more correctly, covered with minute puncta, and of a creamy-white colour, more or less stained."
+  },
+  "names1-1": {
+   "same": true,
+   "note": "Native names. is in italics (type style), followed by a full stop and a long dash; Kiwi-parure with a hyphen.",
+   "words": "Native names.—Kiwi and Kiwi-parure."
+  },
+  "lenm-1": {
+   "same": true,
+   "note": "No comma between back and 23 in the print, as in the words. Male. is in italics (type style). The lower line of the cut-out is cut through and is not part of the words.",
+   "words": "Male. Extreme length, following the curvature of the back 23 inches"
+  },
+  "lenf-1": {
+   "same": true,
+   "note": "Comma after body; 27·5 with a raised point. Female. is in italics (type style). The lower line of the cut-out is cut through and is not part of the words.",
+   "words": "Female. Extreme length, following the curvature of the body, 27·5 inches"
+  },
+  "billm-1": {
+   "same": true,
+   "note": "Semicolon after inches; comma after bill; 4·25 with a raised point.",
+   "words": "Male. Extreme length, following the curvature of the back 23 inches; bill, along the ridge 4·25"
+  },
+  "billf-1": {
+   "same": true,
+   "note": "Semicolon after inches; no comma after bill in the print, as in the words; ridge 6.",
+   "words": "Female. Extreme length, following the curvature of the body, 27·5 inches; bill along the ridge 6"
+  },
+  "obs1-1": {
+   "same": true,
+   "note": "The line begins with Obs. in italics, which lies before the first word given and was not compared.",
+   "words": "As will be at once apparent from the above measurements, the male is considerably smaller than the female."
+  },
+  "day1-1": {
+   "same": true,
+   "note": "Long dash after ball with no space on either side.",
+   "words": "During the day it retires into a small dark chamber, where it remains coiled up in the form of a ball—and if disturbed or dislodged, moves drowsily about, and seeks the darkest corner of its prison, when it immediately rolls itself again into an attitude of repose."
+  },
+  "defence1-1": {
+   "same": true,
+   "note": "provoked is divided pro-voked at the line end.",
+   "words": "When provoked it erects the body, and, raising the foot to the breast, strikes downwards with considerable force and rapidity, thus using its sharp and powerful claws as weapons of defence."
+  },
+  "worms1-1": {
+   "same": true,
+   "note": "constitute is divided con-stitute at the line end; colon after food; semicolon after body; comma after long.",
+   "words": "It is interesting to watch the bird, in a state of freedom, foraging for worms, which constitute its principal food: it moves about with a slow action of the body; and the long, flexible bill is driven into the soft ground, generally home to the very root, and is either immediately withdrawn with a worm held at the extreme tip of the mandibles, or it is gently moved to and fro, by an action of the head and neck, the body of the bird being perfectly steady."
+  },
+  "egg1-1": {
+   "same": true,
+   "note": "measuring ends the upper line and 5·3 inches in length begins the next; raised point in 5·3.",
+   "words": "measuring 5·3 inches in length"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Line 1 is in capitals, 'THE COAL-TITMOUSE.' with the hyphen; line 2 has 'PARUS ATER' in capitals and small capitals with no accent or stress mark visible, a comma, then 'Linnæus.' with the æ ligature.",
+   "words": "THE COAL-TITMOUSE. Parus ater, Linnæus."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The Coal-Tit is a resident species in England, Wales and Ireland, and appears to have increased during the present century; although it is still, as a rule, less numerous than the Great and Blue Tits."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In Scotland, on the contrary, it is the commonest of the family in the north, and is fairly distributed, except in the Outer Hebrides, Orkneys and Shetlands."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "'lat. 65°,' with full stop, degree sign and comma.",
+   "words": "On the Continent the greyer-backed race is found in summer as far north as lat. 65°, a partial migration taking place in winter; but in the central and southern portions of Europe the bird is generally distributed as a resident."
+  },
+  "range5-1": {
+   "same": true,
+   "note": "'P. michalowskii' is in italics, ending in double i; 'Kamchatka'.",
+   "words": "In the Caucasus occurs a larger form, P. michalowskii, intermediate in tint between that of our islands and the typical race of the Continent; and under various other names, according as the bird increases in brightness of colour and length of crest, the Coal-Tit is found across Asia to Kamchatka, China and Japan."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Not quite certain: the mark after 'fir-tree' is lighter and smaller than the other commas of the passage, a point with only a short faint tail; it reads as a comma, as the words have it, but could be taken for a full stop. Apostrophes in mouse’s, mole’s, rabbit’s and crows’ are curved, the same form as in the words; '&c. ;' as given.",
+   "words": "The nest, commenced in March or April, is placed in a hole in a tree, a crevice in a wall, a mouse’s, mole’s or rabbit’s burrow in a bank or the level ground, foundations of crows’ nests, &c.; while Bond found one on the branch of a fir-tree, close to the bole."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Not certain: after 'by' the print has a small low mark close to the 'y', followed by the raised point of '·45'. The low mark reads as a small comma, as the words give it ('by, ·45'), but it is smaller and fainter than the other commas here and could be a full point or a speck. Otherwise: '7–11' with a dash, colon after 'red', raised points in '·6' and '·45', curved apostrophes in rabbits’ and deer’s.",
+   "words": "Moss and wool, rabbits’ fur, or deer’s hair and feathers, are the materials; the 7–11 eggs being white, spotted with light red: measurements ·6 by, ·45 in."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The note is decidedly more shrill than that of its congeners."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'cater-pillars' is divided at a line end.",
+   "words": "The young are fed largely upon green caterpillars, but besides these, insects, nuts and seeds are eaten."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'blue-black' has its hyphen at a line end; the words keep the hyphen, as in the other colour compounds of this passage. Comma after 'tips' before 'which form two bars'.",
+   "words": "Adult male: crown, nape, throat, and upper breast glossy blue-black, with a large white nuchal spot; cheeks and sides of the neck white; back grey, tinged with olive in most British specimens; rump brownish-fawn; quills ash-brown, with dull white margins to the secondaries; wing-coverts with white tips, which form two bars; tail ash-brown; breast dull white, passing into fawn on the belly and flanks; bill, legs and feet dark horn-colour."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in '4·25' and '2·4'; semicolon after the first 'in.'.",
+   "words": "Length 4·25 in.; wing 2·4 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Raised point in '4·25'.",
+   "words": "Length 4·25 in."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "The white patch on the nape readily distinguishes the Coal-Tit from the Marsh-Tit."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '2·4'; the words run over two lines of the picture.",
+   "words": "wing 2·4 in."
+  }
+ }
+}

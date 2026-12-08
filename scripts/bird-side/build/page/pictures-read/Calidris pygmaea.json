@@ -1,0 +1,25 @@
+{
+ "bird": "Calidris pygmaea",
+ "readings": [
+  {
+   "figure": "coues1903-2-leaf292",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of a small wading bird standing at the edge of water, with tall grass behind it. The bird leans forward with its head lowered; its dark bill, which widens into a flat rounded tip, points down at the ground.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white drawing of a small sandpiper on a pale bank, with dark rippled water in the lower right foreground and tall grass filling the background; the bird leans forward on both feet with its head lowered, and its dark bill, broadened at the end into a spatula, points down so that the tip almost touches the ground. Everything the line says can be seen; the bill tip is slightly lozenge-shaped with rounded corners rather than a true circle, but 'flat rounded tip' is a fair reading of it. The line leaves out the scaly dark-and-light pattern of the back and wings, the white underside with rows of small dark spots on breast and flank, the pointed wing tips raised and crossed above the short tail, and the handwritten signature in the lower left corner.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-2-leaf292",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 812, in the middle of the page. The picture is signed Edwin Sheppard.",
+   "agrees": true,
+   "remark": "The top of the page carries the printed number 812, and the figure (Fig. 569) lies in the middle band of the page, a little below centre, with text above and below it; a smaller drawing of the bill alone (Fig. 568) is at the upper left and is not the figure cut. In the lower left corner of the figure a handwritten signature reads 'Edwin Sheppard.', spelled as the line gives it, and the other three quarters carry no lettering. The author Coues and the year 1903 cannot be seen on these pictures (the running head names only the section, Systematic Synopsis, Limicolae), so that part is not judged. The printed caption under the figure says it was taken from 'North American Shore Birds' by D. G. Elliot, which the line does not mention.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

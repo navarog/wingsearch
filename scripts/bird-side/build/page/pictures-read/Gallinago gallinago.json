@@ -1,0 +1,25 @@
+{
+ "bird": "Gallinago gallinago",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf873",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird standing on pale ground, seen from the side, with a very long, straight bill that points to the right. Its head is striped and its back and wings are covered with dark, pale-edged feathers; behind it are a bare, gnarled branch, water and tufts of grass.",
+   "agrees": true,
+   "remark": "The figure is an unframed black-line engraving of a snipe-like wader in side view facing right, on bare white ground: a very long, straight bill pointing right (tilted slightly down), dark stripes over the crown and through the eye, and back and wings covered with dark, pale-edged, scalloped feathers. Behind it at the left is a pale, gnarled, leafless limb with thin bare twigs, with rippled water below it and a dark band of water at the right, a clump of reeds in the right background and a grass tuft at the lower right, so everything the line says can be seen. It leaves out that one foot is lifted and crossed in front of the standing leg as if in mid-step, the speckled neck and breast above a pale belly, the barred tail tip, and that there is no lettering on the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf873",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 573, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page prints 573 at the right of the running head CHARADRIIDAE, and the figure fills the upper half of the page, above the heading THE COMMON SNIPE, so the page number and the place on the page are right. I searched all four quarters and read no name, initials or monogram: the only loose marks are grass ticks at the lower left and a few short ground dashes at the lower right, the last of them angular (roughly like a K or a <) but lying among the dashes and not readable as lettering. The author Saunders and the year 1899 cannot be seen on these pictures, which show only the running head, the page number, the figure and the text about the Common Snipe; I judged the rest.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

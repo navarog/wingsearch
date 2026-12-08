@@ -1,0 +1,815 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Merops apiaster",
+ "common": "European Bee-Eater",
+ "card": {
+  "id": 118,
+  "common": "European Bee-Eater",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 38,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Honeybees make up approximately three-quarters of this bird’s diet.",
+  "power": "Reset the birdfeeder. If you do, gain 1 [invertebrate] from the birdfeeder after resetting.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 487,
+   "page": "283",
+   "lines": [
+    [
+     487,
+     2
+    ],
+    [
+     487,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 487,
+     "page": "283",
+     "text_layer": "THE BEE-EATER. Merops apiaster, Linnreus.",
+     "text": "THE BEE-EATER. Mérops apiáster, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Merops apiaster, Linnreus",
+       "scan": "Mérops apiáster, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Bee-eater”, Merops apiaster, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 487,
+   "page": "283",
+   "lines": [
+    [
+     487,
+     4
+    ],
+    [
+     487,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 487,
+     "page": "283",
+     "text_layer": "The first British-killed Bee-eater on record was obtained in Norfolk in ]une 1793, and since that time over thirty examples have been obtained (while many others have been noticed) south of Derbyshire in England and Pembrokeshire in Wales: chiefly on the spring migration.",
+     "text": "The first British-killed Bee-eater on record was obtained in Norfolk in June 1793, and since that time over thirty examples have been obtained (while many others have been noticed) south of Derbyshire in England and Pembrokeshire in Wales: chiefly on the spring migration.",
+     "differences": [
+      {
+       "text_layer": "]une",
+       "scan": "June"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 487,
+   "page": "283",
+   "lines": [
+    [
+     487,
+     20
+    ],
+    [
+     487,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 487,
+     "page": "283",
+     "text_layer": "It is said to have bred in Central and Southern (iermany, as well as near Abbeville in the north of France, while it nests not infrequently in Languedoc and Provence; but north of the Alps and Carpathians, and of about lat. 55^ in Russia, it only does so exceptionally.",
+     "text": "It is said to have bred in Central and Southern Germany, as well as near Abbeville in the north of France, while it nests not infrequently in Languedoc and Provence; but north of the Alps and Carpathians, and of about lat. 55° in Russia, it only does so exceptionally.",
+     "differences": [
+      {
+       "text_layer": "(iermany",
+       "scan": "Germany"
+      },
+      {
+       "text_layer": "55^",
+       "scan": "55°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 487,
+   "page": "283",
+   "lines": [
+    [
+     487,
+     24
+    ],
+    [
+     488,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 487,
+     "page": "283",
+     "text_layer": "In Southern Russia, Turkey, Greece,",
+     "text": "In Southern Russia, Turkey, Greece,",
+     "differences": []
+    },
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "along the valley of the Danube, and in Southern Italy, the Bee-eater is abundant; and in the Spanish Peninsula it swarms from the beginning of April until the latter part of August.",
+     "text": "along the valley of the Danube, and in Southern Italy, the Bee-eater is abundant; and in the Spanish Peninsula it swarms from the beginning of April until the latter part of August.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n486/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     3
+    ],
+    [
+     488,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "It visits the Canaries and Madeira, and is common throughout the basin of the Mediterranean and in North Africa, while in winter it is found as far south as Cape Colony.",
+     "text": "It visits the Canaries and Madeira, and is common throughout the basin of the Mediterranean and in North Africa, while in winter it is found as far south as Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     8
+    ],
+    [
+     488,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "Eastward, it reaches the Altai Mountains in summer, and North-western India in winter.",
+     "text": "Eastward, it reaches the Altai Mountains in summer, and North-western India in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     10
+    ],
+    [
+     488,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "The Bee-eater generally breeds in colonies, like the Sand-Martin, and banks by the side of rivers or dried-up watercourses may be seen honeycombed with its excavations, commenced soon after arrival; the bill of the bird being sometimes worn down by the operation.",
+     "text": "The Bee-eater generally breeds in colonies, like the Sand-Martin, and banks by the side of rivers or dried-up watercourses may be seen honeycombed with its excavations, commenced soon after arrival; the bill of the bird being sometimes worn down by the operation.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     14
+    ],
+    [
+     488,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "In the great plains below Seville holes are often bored diagonally or even vertically in the ground; and as the shafts vary from three or four to eight or nine feet in depth, the eggs, placed in a smaller chamber at the end, are not reached without labour.",
+     "text": "In the great plains below Seville holes are often bored diagonally or even vertically in the ground; and as the shafts vary from three or four to eight or nine feet in depth, the eggs, placed in a smaller chamber at the end, are not reached without labour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     17
+    ],
+    [
+     488,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "These, generally 5-6 in number, are laid upon the bare earth, though afterw-ards surrounded by castings and the wing-cases &c. of coleopterous insects; they are pure glossy white, nearly globular in shape: measurements i in. by -9 in.",
+     "text": "These, generally 5–6 in number, are laid upon the bare earth, though afterwards surrounded by castings and the wing-cases &c. of coleopterous insects; they are pure glossy white, nearly globular in shape: measurements 1 in. by ·9 in.",
+     "differences": [
+      {
+       "text_layer": "afterw-ards",
+       "scan": "afterwards"
+      },
+      {
+       "text_layer": "i in. by -9 in.",
+       "scan": "1 in. by ·9 in."
+      },
+      {
+       "text_layer": "5-6",
+       "scan": "5–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     23
+    ],
+    [
+     488,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "SacksfuU of birds are taken in Spain by spreading a net over the face of an occupied bank and pouring water into a parallel trench cut at some distance back; for the Bee-eater is hated by the peasants, owing to the ravages inflicted upon their numerous hives, though it also destroys large numbers of wasps, locusts, grasshoppers, beetles and other insects.",
+     "text": "Sacksfull of birds are taken in Spain by spreading a net over the face of an occupied bank and pouring water into a parallel trench cut at some distance back; for the Bee-eater is hated by the peasants, owing to the ravages inflicted upon their numerous hives, though it also destroys large numbers of wasps, locusts, grasshoppers, beetles and other insects.",
+     "differences": [
+      {
+       "text_layer": "SacksfuU",
+       "scan": "Sacksfull"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     28
+    ],
+    [
+     488,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "The flight is light and undulating; the note is a sharp quilp.",
+     "text": "The flight is light and undulating; the note is a sharp quilp.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     30
+    ],
+    [
+     488,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "The adult male has the lores and ear-coverts black; forehead white below, pale green above; head, neck, upper back and a broad bar on the secondaries, chestnut-brown; remaining quills chiefly bluish-green; lower back tawny-yellow; tail green, the two elongated central feathers tipped with black; throat bright yellow, with a black band; under parts greenish-blue; bill black; feet reddishbrown.",
+     "text": "The adult male has the lores and ear-coverts black; forehead white below, pale green above; head, neck, upper back and a broad bar on the secondaries, chestnut-brown; remaining quills chiefly bluish-green; lower back tawny-yellow; tail green, the two elongated central feathers tipped with black; throat bright yellow, with a black band; under parts greenish-blue; bill black; feet reddish-brown.",
+     "differences": [
+      {
+       "text_layer": "reddishbrown",
+       "scan": "reddish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     36
+    ],
+    [
+     488,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "Length ii*25 in.; wing 6 in.",
+     "text": "Length 11·25 in.; wing 6 in.",
+     "differences": [
+      {
+       "text_layer": "ii*25",
+       "scan": "11·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     36
+    ],
+    [
+     488,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "wing 6 in.",
+     "text": "wing 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 488,
+   "page": "284",
+   "lines": [
+    [
+     488,
+     36
+    ],
+    [
+     488,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 488,
+     "page": "284",
+     "text_layer": "Length ii*25 in.",
+     "text": "Length 11·25 in.",
+     "differences": [
+      {
+       "text_layer": "ii*25",
+       "scan": "11·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n487/mode/1up"
+   ],
+   "label": "Length",
+   "value": "11·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "28.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "range6",
+     "range7",
+     "habitat1",
+     "habitat2",
+     "size1",
+     "food1",
+     "food2",
+     "voice1",
+     "size2",
+     "size3",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 487,
+   "parts": [
+    "Further north its visits have been rarer."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 487,
+   "parts": [
+    [
+     "Mr. W. Eagle",
+     "12th 1897."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 487,
+   "parts": [
+    "In Ireland, to the south of co."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 487,
+   "parts": [
+    [
+     "Dublin, this species",
+     "2nd 1892."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 487,
+   "parts": [
+    [
+     "The Bee-eater has",
+     "been obtained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 488,
+   "parts": [
+    [
+     "In Egypt it is",
+     "M. persicus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 488,
+   "parts": [
+    [
+     "Though sometimes found",
+     "the season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "nest1",
+  "range6",
+  "range7",
+  "habitat1",
+  "habitat2",
+  "size1",
+  "food1",
+  "food2",
+  "voice1",
+  "size2",
+  "size3",
+  "number1",
+  "number2"
+ ]
+}

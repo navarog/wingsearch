@@ -1,0 +1,1008 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This medium-sized plover flies one of the longest migration routes known. It breeds in the Arctic and spends the winter in the south of South America.",
+   "key_sha256": "2a5234cd859eb89e9824b3089b52c28f6c571ada8a9b54f8ed35c513ca8d9abe",
+   "note": "Each part has a ground: 'medium-sized plover', 'one of the […] … and Alaska' and 'winter in […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "route",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its migration route: over 40,000 km",
+   "key_sha256": "e3bc0974a091994033a17d32f87a8f65e83bf09db571437a8776533dfd1c089c",
+   "note": "The figure and hedge match the sentence: 'one of the […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ocean",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part over open ocean: 3,900 km",
+   "key_sha256": "e59ce8f62010a46fb68879e68082bb9b7a4b887df2bd590081a8f43a6fb56ce8",
+   "note": "The figure matches the sentence: '3,900 km (2,400 […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its migration path is elliptical: an oval. Going north, the birds cross Central America between January and April, then gather in places such as Illinois, in great numbers, before the last push north.",
+   "key_sha256": "d9aaba7ac2d6051b0f626a29b4f85cb9c9034bb55c8719ebc70390fc07c8e810",
+   "note": "This follows 'elliptical migration path […]'. The hedge 'places like' is kept as 'places such as'.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In fall the route lies further east. Most of it is over sea, the western Atlantic and the Caribbean Sea, and it ends at the winter grounds in Patagonia.",
+   "key_sha256": "2e91dc19a3fed6454aaaee7d4748efa1b8f438083b95aa05b8680d3932a9c9fb",
+   "note": "This follows 'a more easterly […]'. The hedge 'mostly' is kept as 'Most of it'.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the ocean crossing it lives on body fat, which it builds up before it sets off.",
+   "key_sha256": "c1b5f8b6ebf243ecce4be04683cfecae62d88535e3ac08b838298865a8667ca1",
+   "note": "'It does this […]' follows the sentence on the open-ocean stretch where 'it cannot […]'. That carries 'for the ocean crossing'.",
+   "rests_on": [
+    "wp:Distribution/p1/s8",
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head and bill are small. In breeding dress the belly, breast, neck and face are black; crown and nape are white, down to the breast’s side. Black and white mottling covers the back, with spots of pale gold. A breeding female looks similar, with less black.",
+   "key_sha256": "1b5abf8de5abf7b488a4186dc651c6425829ca41fb4ed4e175ba9e52330ade11",
+   "note": "All parts match the grounds: 'head is small […]' and 'breeding female is […]'.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on both sexes in summer: blackish above, “everywhere spangled with golden-yellow” and mostly with white too; glossy brownish-black on all the under parts, on the sides of the head and around the bill.",
+   "key_sha256": "a41145f17245d315bd740422c3c6e7e4d87f563d15ef420ca34573bdf90925f3",
+   "note": "Coues, Key to North American Birds, 1903, says of '♂ ♀, in summer': 'Upper parts blackish, everywhere spangled with golden-yellow, and mostly also with white'. It also says 'Region immediately around bill, sides of head … and entire under parts, glossy brownish-black'.",
+   "rests_on": [
+    "spangled",
+    "black"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter birds of both sexes have a whitish eyebrow; they are grey-brown above and a paler grey-brown below.",
+   "key_sha256": "5aee1777e2a24d644ca66dbe13c729ba90ae733fb4c8b7e20c7dcdc3ab52de8f",
+   "note": "This matches 'both sexes have […]'.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The 1903 book finds winter birds and young much alike, and very different from the breeding dress: the under parts have no black. They are greyish-white, streaked and mottled with dark greyish-brown.",
+   "key_sha256": "7f1cf0bb27e409daf9ccbbc39b9a8c6824c91b5372c0eb5c3fa5521d08ed7a36",
+   "note": "The book says the under parts are 'grayish-white, clearest on chin, belly, and crissum'. Only 'throat and sides of head' are streaked, and only 'breast and sides of neck and body' are mottled. The line can be read as saying all the under parts are streaked and mottled.",
+   "rests_on": [
+    "winter",
+    "under"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The land it breeds on is tundra. Its nest lies in a dry, open place on the ground.",
+   "key_sha256": "218643b051b090d51e8fe0ab8a08b6d770c984f028d229cdfbb22306b1140946",
+   "note": "The grounds say \"breeding habitat ... is Arctic tundra\" and \"nest on the […]\". Saying only \"tundra\" leaves the place out but adds nothing.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tidal flats, beaches, fields and tundra are where it looks for food, usually by sight.",
+   "key_sha256": "e2a75df6102e9ca0fdc8ee6ae441ade61aec7de2c950a3d487bba8063d4e0369",
+   "note": "The grounds say \"forage for food […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other foods are fish, crustaceans, and snails and earthworms that live on land.",
+   "key_sha256": "a825259c9e0ed70e9ec155dddc79195d5a5bc3071651978844d2abda456fb58e",
+   "note": "The grounds list \"terrestrial earthworms, terrestrial snails ... crustaceans, fish\". \"Other foods\" leaves out insects, berries and seeds without claiming anything beyond the list.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4 eggs",
+   "key_sha256": "824b29cf19440abf1bed10d8c1f71b74fd0993d0236259338e1b60f64eea1203",
+   "note": "The grounds say \"lays a clutch […] ... eggs\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 26–27 days",
+   "key_sha256": "d8c396059916c74a76ac297a0c00f96dce44c3b652e25c25a750a8a5741a2538",
+   "note": "The grounds say \"incubated for a […]\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Egg colour: from white to buff, with heavy blotches of brown and black.",
+   "key_sha256": "516dec11eeafea717e5cab7ec08406fde892f771cec764f8b10e0916cfa65b03",
+   "note": "The grounds say \"white to buff […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They generally measure about 48 mm by 33 mm. A 1903 book, which also counts 4 eggs, gives their size as “1.80–2.00 × 1.30–1.35” and names no unit there.",
+   "key_sha256": "f9eee9c7454ce86f38a2a93d02c6ed6ca285e84d2c84c5136ed97c310f0f963b",
+   "note": "The grounds say \"generally measure around […]\", and Coues's 1903 Key gives \"Eggs 4\" and \"size 1.80–2.00 × 1.30–1.35\" with no unit shown. The line names the kind of source and year correctly.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "eggs",
+    "eggsize"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a scrape, lined with leaves, grass and lichens.",
+   "key_sha256": "0497625773de05b277e8cd9aa08cae39f2c99b63bca977b15f145bc5317f7037",
+   "note": "The grounds say \"uses scrape nests […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day the male sits on the eggs; at night the female takes over.",
+   "key_sha256": "dc54ef0f083b4057e5e5c6fded47e41c58fdf7cce6b7cd43512a0e90dd4e534c",
+   "note": "The grounds say \"the male incubating […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "chicks1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within hours of hatching the chicks leave the nest, and within a day they are feeding themselves.",
+   "key_sha256": "6c218b08c8d01b8c41323a9e8dee64f45dd58ae1355ff097e02fd8d9b2157083",
+   "note": "The grounds say \"leaving the nest […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "chicks1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the downy young: yellow above, varied with black, with a white eye spot and white under parts.",
+   "key_sha256": "8ab430f9d603a05c1eedb0bc52a3d292668b4ab904ff35d32b3c211479b9ebea",
+   "note": "Coues 1903 says \"Downy young are yellow above, varied with black, an eye spot and the under parts white.\" The line restates this faithfully.",
+   "rests_on": [
+    "downy"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it breeds, this plover is very territorial and makes aggressive displays at its neighbours. Some hold a territory on the wintering grounds too.",
+   "key_sha256": "e54076bfcfde11155bbad79a31a9193d2b55c0bdbf20d413ce8512c2651f96a9",
+   "note": "The grounds say \"very territorial, displaying […]\" at the breeding grounds, and \"Some ... are also territorial […].\" The hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its moult after breeding comes in September and October, when it is already on its winter grounds. That is at least a month later than the Pacific golden plover’s, which is in August.",
+   "key_sha256": "266fa2c6e3a5e3a21cf347394def35b28a2b070718d5aecf34f097d2f374c2f0",
+   "note": "The grounds say \"a month or […]).\" \"At least a month\" matches \"a month or more\".",
+   "rests_on": [
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in their first summer often gain only part of the summer dress, with incomplete black. They are then easier to confuse with the other golden plovers.",
+   "key_sha256": "22775c0fe534fe612e7e1a0faeba427707a4e80ab965bda0c54d69203860dda2",
+   "note": "The grounds say \"first-summer immature […].\" The other golden plovers are named in the adjoining ground (Pacific and European).",
+   "rests_on": [
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled whole. The book’s “most of Western Hemisphere” and its Arctic breeding regions are not drawn: the map has no area of either name.",
+   "key_sha256": "656ccdf370f8b5b2e57004319473361dca9ad99df0117e1f84d0bba42ecd7fb9",
+   "note": "The legend fills North America under Lives for \"North America at large\". The map description lists \"most of Western Hemisphere; breeds in Arctic regions\" as named in the book but not drawn.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds lie in Alaska and in northern Canada, from Baffin Island westward to Yukon and the far north of British Columbia.",
+   "key_sha256": "ea4f8253a316285586d734705c87ac1c22e8b185960c078e1a7b58be904089fa",
+   "note": "The grounds say \"northern Canada (Baffin […].\" The line adds nothing beyond this.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In western Europe it is a regular but scarce migrant in fall; Great Britain typically has 20–25 sightings a year. In spring it is recorded far less often.",
+   "key_sha256": "b3c0d1bbae1df4870195bae5ef9470285eaef4b281d7f7a995a1322b25c60c36",
+   "note": "The grounds say \"regular though scarce […].\" The figure and the hedges are kept.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book places it in “North America at large”, in fact in most of the Western Hemisphere, and has it breed in Arctic regions.",
+   "key_sha256": "4cbabaa3fb2b4001c894619fdcf2fda282a6b4294ea6aac872af961751b8e5dc",
+   "note": "Coues 1903 says \"North America at large — in fact, most of Western Hemisphere; breeds in Arctic regions.\" The line matches.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States, the book says, it is generally seen in “the muddy-bellied state” of winter birds and young, though “beautiful black-bellied birds” may be found late in the spring migration.",
+   "key_sha256": "fc012f47643111f1ed01fe319d177a6f6b3001e0291a777af62ecf451a087ee9",
+   "note": "The grounds say \"the muddy-bellied state in which the Golden Plover is generally seen in the U. S., though beautiful black-bellied birds ... may be found late in the vernal migration.\" That state is the winter and young dress described in the second ground.",
+   "rests_on": [
+    "muddy",
+    "under"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it a well-known and highly esteemed game-bird, the usual “field-plover” of sportsmen; young birds of the first autumn, it says, “make the best eating”. It used to pass north and south in spring and fall “in great waves”, the book says, giving fine sport in fall.",
+   "key_sha256": "ddc39f807f902fd6812c6c7023f537419035f902767307fad8e0bad152027b71",
+   "note": "The book says \"usual 'field-plover' of sportsmen; a well-known and highly esteemed game-bird\" and \"Young of the first autumn, which make the best eating\". It also says \"passes N. and S. in spring and fall, formerly in great waves and affording fine sport at the latter season\"; the line keeps \"formerly\" as \"used to\".",
+   "rests_on": [
+    "field",
+    "eating",
+    "range"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In early October 1492 Columbus had been at sea for 65 days, with no land in sight, when shorebirds drew his attention to the Americas close by. Going by dates and migration patterns, they were most likely this plover and the Eskimo curlew.",
+   "key_sha256": "d7d4f3af538d7fd35ecf258552b3d0cce93d5f96c4ee84c61ea4a9b41f6b0cd6",
+   "note": "The grounds say 'early October 1492 […]' and 'most likely' from 'a comparison of […]'. The line keeps every one of these, including the hedge.",
+   "rests_on": [
+    "wp:Distribution/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pluvialis, the name of its genus, is Latin for “relating to rain”; pluvia is “rain”.",
+   "key_sha256": "12b12cafc38dabad978bf08ccaebe8fa4ba61f879b49ed05c5fdd34a0e65feb3",
+   "note": "The grounds say 'The genus name […]\"', and the line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old belief was that golden plovers came together in flocks when rain was near.",
+   "key_sha256": "864754ce48cacdbd0f4fa122183f588739f3d608e7aadde2668be4c38977e2d1",
+   "note": "The grounds say 'It was believed […]'. The line puts the same belief in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its axillary feathers, the feathers of the “armpit”, are grey, as the Pacific golden plover’s are. The European golden plover’s are white.",
+   "key_sha256": "f486e57f0880ba5a5807836eb818a87cf1eba865c5e0fc29567cf68e44c4763a",
+   "note": "The grounds say it 'shares grey […]' with the Pacific golden plover and that the European golden plover 'also has white […]'. The line matches both.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book calls the lining of its wings and its axillars “sooty-gray or ashy (neither black nor white)”.",
+   "key_sha256": "2dcfeab773f6ea67d859f58409c22482c5fe6e679f1aab0d84363bec89c153e8",
+   "note": "The quotation stands under '♂ ♀, in summer' in Coues 1903. The line drops 'in summer', so it can be read as true of the bird in every season.",
+   "rests_on": [
+    "lining"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dominica, the second word of its scientific name, refers to Santo Domingo in the West Indies, which is now Hispaniola.",
+   "key_sha256": "4dbfbb31b17226366280e9ef1cdf27eec915f69e390c3ac0b3dae880d8992b7c",
+   "note": "The grounds say 'The species name […]', and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book names the bird C. dominicus and explains the word as Latin: “of St. Domingo”.",
+   "key_sha256": "150bf74e77529866d2cd954cf766904c10064de42211aa10e88171a87c14a46d",
+   "note": "Coues 1903 heads the entry 'C. domi'nicus. (Lat. dominicus, of St. Domingo.)'. The line gives the name and the explanation correctly.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is more like the Pacific golden plover, and was once counted as one species with it, as the “lesser golden plover”. The Pacific bird is the slimmer of the two; it has longer legs, and its back is usually yellower.",
+   "key_sha256": "941852f9205cb31c43671fbd4e1a4aa7d750c26bf868fb6e3c19ec053f128ac6",
+   "note": "The grounds say 'once considered conspecific […]\"' and that the Pacific bird 'is slimmer… longer legs, and […]'. The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also like the European golden plover, but smaller and slimmer, with longer legs for its size.",
+   "key_sha256": "6e9fb6b29e64bcd3d15a1c62ead28d51fc3e0e5456456aed9bff510649786ebf",
+   "note": "The grounds say it is 'smaller, slimmer […]'. 'Longer legs for its size' renders 'relatively longer-legged' fairly.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding dress its lower belly and undertail are solid black; the Pacific and the European bird show at least some white on undertail and flanks.",
+   "key_sha256": "f6c094da1071e2e79d2aebb5d932b4de6894a69e4af39d3494212d8275f14cf8",
+   "note": "The grounds say 'solid black lower […]' in breeding plumage and 'at least some […]' for the other two plovers. The line matches.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with more than twenty names, among them Whistling Plover, Frost-bird, Toad-head, Hawk’s-eye, Squealer and Prairie Pigeon. Under one of its figures the caption calls the bird simply “Golden Plover”.",
+   "key_sha256": "4d349483746026cbdfc04353b58e5146bd1c874980738658a3ad7146b59567b6",
+   "note": "The heading lists 23 names after the Latin, including Whistling Plover, Toad-head, Hawk’s-eye, Squealer, Frost-bird and Prairie Pigeon. The caption of Fig. 521 reads “Golden Plover, in fall or winter, reduced”.",
+   "rests_on": [
+    "H:s",
+    "cap521"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book speaks of “a profusion of vernacular names”, some of them very apt. “Prairie-pigeon”, it says, is heard only in the West, and even there more often means Bartram’s Sandpiper.",
+   "key_sha256": "5bdf99c6abbf13e763a7ef2d8d5d134edbbdbd466042c6284ea7dc6b056e0a38",
+   "note": "The ground reads “a profusion of vernacular names, some of them very pat” (pat means apt) and “‘prairie-pigeon’ is only heard in the West, and even there is oftener applied to Bartram’s Sandpiper”.",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: the wingspan that Wikipedia gives. It stands only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “American golden plover”, the revision of 4 May 2026: its section Description has a list under the word “Measurements”, with a length, a weight and a wingspan; no sentence gives any of the three, and this page cites sentences alone. The wingspan on the page is Wikidata’s (item Q216836, as it stood on 14 November 2026: 0.62 metre); the “extent” of Coues, 1903, p. 772, stands on the ruler under it.",
+   "key_sha256": "edca26945b4df732d4361634d97a886f83cd98b9fef59ab8970c8f4200d23434",
+   "note": "The wingspan stands only in the list under Description (“Wingspan: 65–67 cm”); no sentence of the article gives length, weight or wingspan. Wikidata’s P2050 is 0.62 metre, as the line says."
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out over the ocean it has no chance to stop, feed or drink.",
+   "key_sha256": "25c1595b8b87a6397aab6d85216f01888fc63a6914054b169cc4da85af40208a",
+   "note": "The sentence reads “3,900 km … is over open […]”; the line rephrases it without adding anything.",
+   "rests_on": [
+    "wp:Distribution/p1/s6",
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Extent” is the book’s word; this page takes it to be the spread of the wings.",
+   "key_sha256": "2da7e2764878c38ba92a54ebe6f800b6176ddd988f8caf7497a50a1bc1fd74e9",
+   "note": "The book prints “extent 22.50”. The line openly says the reading of it as the spread of the wings is the page’s own, not the book’s.",
+   "rests_on": [
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The four words are Wikipedia’s.",
+   "key_sha256": "b3266d3024ddb436019fde9f9421099dd4af289213aa5f5454ebe3ab67dcc51b",
+   "note": "The beetle picture is judged a stand-in for “insects”. All four words (insects, insect larvae, berries, seeds) stand in the Diet sentence.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “most of Western Hemisphere”, and the map does not draw it: no area of the map’s set has that name, and the book names no land of it besides North America.",
+   "key_sha256": "11be412f68865932d1a0e684deb88ac2752bd357a709376c1f31d87301870933",
+   "note": "The range passage reads “North America at large — in fact, most of Western Hemisphere” and names no other land of that hemisphere.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “breeds in Arctic regions”, and the map does not draw it: no area of the map’s set is named for the Arctic, and the book names no land there.",
+   "key_sha256": "30caed5e56bdd72e31361a7020db477f64bac25ffdc1cf074dfa13e4c0f94141",
+   "note": "The book says only “breeds in Arctic regions” and names no land there.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled from a 1903 book; the lands marked “Breeds” and “Winters” rest on two sentences of Wikipedia’s. British Columbia and South America are filled whole, though those sentences name only the far north of the one and the south of the other. Western Europe, where the second line below has a scarce migrant, is not drawn.",
+   "key_sha256": "1791cfdb4c1d9a00902870b45b54aa2201ae0c521f34a22dc79cda5cfda25be6",
+   "note": "The map lists North America under Lives from the book, and Breeds and Winters from the breeding and wintering sentences. Those sentences name only “northernmost British Columbia” and “southern South America”. The western Europe sentence is not on the map.",
+   "rests_on": [
+    "range",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d72a12b55ae068e102058b62eff249259683b6376438fdf6055376b964f7bacf",
+   "note": "“North America at large” names the area and says the bird is found there, which fits Lives. Coues’s book may mean mainly the part north of Mexico, but under the rule filling the whole area is no fault.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Canada (Canada)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e850236db06989da1a70945614e2cd66a4374a31234b81c14b0a47edecfa5aa5",
+   "note": "The sentence says the breeding habitat is \"Arctic tundra […]\", with no hedge, so filling Northern Canada under Breeds holds.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northernmost British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6aa8ba09210b2442bf4b42b46cb03948881dcddf61ba3c5e9ddcbb16c96ac944",
+   "note": "The sentence names \"northernmost British Columbia\" as breeding habitat. Only a part of the province is meant, which the rule allows to fill the whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "346433d3f77738747f9d67bbb3711776559336fd0fa4fc69ba38df04c42865db",
+   "note": "The sentence names \"Alaska\" as breeding habitat, with no hedge.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern South America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f212ce283f42cddb732cd1c4cf8bcd35695ee3521406a5666fe576c074d83da0",
+   "note": "\"They are migratory […]\" names the land as a winter place. Only the south is meant, which the rule allows to fill the whole.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long migration",
+   "key_sha256": "2a14e4fc59258763564d7da1d975d32a8bcc8c6ca3db89730a7d4f793b4d3ee6",
+   "note": "The title rests on \"one of the […]\". It names the migration and claims no more than that.",
+   "rests_on": [
+    "wp:Distribution/p1/s6",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s6",
+    "wp:Distribution/p1/s7",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s5",
+    "wp:Distribution/p1/s8",
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "9ca10c111692c33cc89e112c193b07b8d7b39ce6de5c24ac22cbbac900d42b2a",
+   "note": "Wikidata gives \"wingspan: 0.62 metre\", so the name \"Wings spread\" fits the figure.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "94dd0ea9791f330a8935630e3136868d306eff52a67da3cf5f7c2f9d4a330ec3",
+   "note": "The figure 0.62 m is from Wikidata's item Q216836, as the line says.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "4df57d178d960977ab465ad42b7827d4bac4130179fb16d7399e10d8f26f21ae",
+   "note": "Wikidata gives \"mass: 145 gram\", which is a weight, so \"How heavy\" fits.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, marked there as an adult’s weight.",
+   "key_sha256": "08f67c8c328777a6886be3d9bb7ab450611e6d61b6267dda7986626a8552a997",
+   "note": "Wikidata marks the 145 g with the role \"adult weight\", as the line says.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, in a 1903 book",
+   "key_sha256": "d54cc310765b0aaff7f5ddff5c719d91987d9a2515e27343afbf86e1eeec38ab",
+   "note": "Coues' Key to North American Birds, 1903, gives \"Length 10.00–11.00\" (inches). That converts to 25.4–27.9 cm, and the source is a book of 1903, as the row name says.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its “extent”, in a 1903 book",
+   "key_sha256": "d2825ab60b215d58613b3077d51390e4ee567a0b6a496af33d4140c7042017a7",
+   "note": "The row stands over Coues 1903's \"extent 22.50\" (inches, which is about 57.1 cm), so calling it the extent in a 1903 book is right.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "14aa603f1077817802f3d2321709a4907e05122883cb7f5c0342b0bf7657e94e",
+   "note": "Under the title stand wingspan, mass, length, extent and plumage descriptions, all of size or look. The title claims nothing more.",
+   "rests_on": [
+    "wd:P2050",
+    "wd:P2067:2",
+    "len",
+    "ext",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "spangled",
+    "black",
+    "wp:Description/p2/s4",
+    "winter",
+    "under"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat and food",
+   "key_sha256": "9a36932f6008354df0ec89d69dd13d2ab0693a67737a5841d4388e29ce63698a",
+   "note": "Under the title stand breeding habitat (tundra), nest site, foraging places and the food list, all habitat or food.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Names and look-alikes",
+   "key_sha256": "28bafc7fd6152db0fe1656f132b130d5e7b34623f2e6654580daae909728236e",
+   "note": "Under the title stand the meaning of \"dominica\", Coues's vernacular names, and comparisons with the Pacific and […]. These are names and look-alikes.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "H:s",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s5",
+    "H:s",
+    "cap521",
+    "names"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1903 book finds winter birds and young much alike, and very different from the breeding dress: the under parts have no black. They are greyish-white, with dark greyish-brown streaks on the throat and the sides of the head, and mottling on the breast and the sides of neck and body.",
+   "key_sha256": "a0d954aa63ae7caa33821ec6318ab2524eafe406ff2365fd02e15259b035bc03",
+   "note": "The source says winter birds and young are 'much alike, very different from breeding dress', with under parts that 'have no black, being grayish-white', the 'throat and sides of head streaked, breast and sides of neck and body mottled, with dark grayish-brown'. The line keeps all of this.",
+   "rests_on": [
+    "winter",
+    "under"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book, describing both sexes in summer, calls the lining of the wings and the axillars “sooty-gray or ashy (neither black nor white)”.",
+   "key_sha256": "1a91b8ba59fb4abc69b2b458542a5d6162284fc7fbe24558523e6c15e2155057",
+   "note": "Under '♂ ♀, in summer' the 1903 book has 'Lining of wings, and axillars, sooty-gray or ashy (neither black nor white)', and the line quotes it exactly.",
+   "rests_on": [
+    "lining"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d864a389e36c50b1c865182586ae475766d9709611fc1fc4e9cc94085f9f5446",
+   "note": "Everything under the title is size (wingspan, mass, length, extent) or plumage description. The figures match their grounds: 10.00–11.00 in is 25.4–27.9 cm and 22.50 in is about 57.1 cm. 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wd:P2050",
+    "wd:P2067:2",
+    "len",
+    "ext",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "spangled",
+    "black",
+    "wp:Description/p2/s4",
+    "winter",
+    "under"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It is like the European golden plover, but smaller and slimmer, with longer legs for its size.",
+   "key_sha256": "c44173c0dd9cf6219eb21a7f855f58e51ff9c85973169f26c0a10e4da881decc",
+   "note": "The grounds say \"smaller, slimmer and […]\". \"Longer legs for its size\" is a fair plain rendering of \"relatively longer-legged\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pluvialis dominica",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "Names and look-alikes",
+   "key_sha256": "1353fa0dde43a25f69b60ffa31f2c399520eec114eccf204d6f50131d1e23ff7",
+   "note": "Under the title stand the meaning of the name dominica, the 1903 book's list of vernacular names, and comparisons with the European and Pacific golden plovers. \"Names and look-alikes\" covers these and claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "H:s",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "H:s",
+    "cap521",
+    "names"
+   ]
+  }
+ ]
+}

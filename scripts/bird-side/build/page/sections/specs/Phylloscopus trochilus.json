@@ -1,0 +1,816 @@
+{
+ "bird": "Phylloscopus trochilus",
+ "slug": "willow-warbler",
+ "name": "Willow Warbler",
+ "sources": {
+  "wikipedia": "Willow_warbler",
+  "wikidata": "Q27239"
+ },
+ "why": [
+  "The lead is the journey: the article says twice that hardly any animal, and hardly any bird of this size, migrates farther, and it gives one big figure for one subspecies. The weight stands beside that figure, because the smallness is half of the wonder.",
+  "The article is short, so the 1899 book carries the food, the eggs and the old country names, and Wikidata gives the wingspan and the days on the eggs. Where the article has numbers they are drawn: the length against the spread wings, and the pairs on a square kilometre in three places. The map is the book’s alone."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf195",
+  "alt": "An old black-and-white engraving of a small, slim bird perched on a bare, slanting branch, seen from the side and facing left. It has a thin pointed bill, a dark eye, a pale throat and belly, darker wings and a long tail; behind it are feathery sprays of foliage, and below it tufts of grass beside water.",
+  "credit": "From Saunders, 1899, p. 69, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long journey",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Small as it is, the willow warbler makes one of the longest journeys of any animal when it migrates.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far one subspecies migrates",
+       "stat": {
+        "id": "far",
+        "fig": "12,000",
+        "unit": "km",
+        "as": "up to 12,000 km",
+        "on": [
+         "wp:Behaviour/p1/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "7–15",
+        "unit": "g",
+        "as": "7–15 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The birds of that subspecies fly from eastern Siberia all the way to southern Africa: among the longest migrations made by any bird of this size.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11–12.5",
+        "unit": "cm",
+        "as": "11–12.5 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is greenish brown. Its underside is off-white to yellowish, and the greenish-brown wings are plain: they have no wingbars.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It looks very like the chiffchaff. A bird that is not singing can be told by its paler, pinkish-yellow legs (the chiffchaff’s are dark brown to blackish), its longer, paler bill and its longer wingtip.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is open woodland with trees, and with cover on the ground for nesting. Willow, alder and birch habitats matter most.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It prefers woodland that is young, open and scrubby, where the trees are small; it prefers damp woodland too.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Places that people have changed count too, such as coppice, and plantations no older than 10–20 years.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "What it likes best also includes water, such as streams, and low patches of bramble that give cover to the nest.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "Browsing deer can damage the low cover that it needs.",
+      "on": [
+       "wp:Status_and_conservation/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "flies",
+        "to": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1899 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect-eater, as most Old World warblers are.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1899 book says it feeds chiefly on flies, aphids and other insects, and so is useful to the gardener. It pecks at currants and other fruit too, the book adds, but the damage is unimportant.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest2",
+        "from": "6–8",
+        "to": "6–8"
+       },
+       "whose": "From an 1899 book."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It usually builds its nest right against the ground, often among low plants.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book describes a domed nest, loosely made of dry grass and always lined with feathers.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In an 1899 book the eggs are white with blotches and speckles of red, a much lighter red than on a chiffchaff’s eggs. As an exception they are pure white.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1899 book has the first brood in England hatching about the middle of May.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "A simple whistle that runs downwards, over and over: that is its song. Its contact call has two syllables, “hoo-eet”; the chiffchaff’s “hweet” is closer to one syllable.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1899 book calls the song merry: a few notes, often repeated, to be heard in the season in nearly every coppice.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "spring1",
+      "say": "It is among the first warblers back in northern Europe in spring, though the chiffchaff, a close relative, returns earlier.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "it breeds throughout the greater part of Europe",
+       "to": "it breeds throughout the greater part of Europe"
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "in Siberia",
+       "to": "in Siberia"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "range4",
+       "from": "it breeds throughout the greater part of Europe",
+       "to": "in Siberia"
+      }
+     },
+     {
+      "area": "su-ENG",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "nest3",
+       "from": "In England the first brood is hatched",
+       "to": "In England the first brood is hatched"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range1",
+       "from": "common in suitable parts of Wales",
+       "to": "common in suitable parts of Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "range2",
+       "from": "To the mainland of Scotland it is a regular and abundant summer-visitor",
+       "to": "To the mainland of Scotland it is a regular and abundant summer-visitor"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "to the Outer Hebrides",
+       "to": "only a wanderer"
+      },
+      "why": "the book says the bird appears to be only a wanderer on these islands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "down to the Straits of Gibraltar",
+       "to": "eastward to the Caucasus"
+      },
+      "why": "limits (“down to”, “eastward to”): a strait and a range of mountains tell how far south and east in Europe it breeds"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "Its winter-quarters may be said to begin in the south of France",
+       "to": "throughout the basin of the Mediterranean"
+      },
+      "why": "the book hedges where the winter quarters begin (“may be said”) and names only the south of France for it; the basin of the Mediterranean is the lands round a sea, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range5",
+       "from": "the majority of birds pass on to the oases of Africa",
+       "to": "some even to Cape Colony"
+      },
+      "why": "the book names no land of Africa here but its oases, and Cape Colony as how far some of the birds go (“even to”); no area of the map’s set has these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe and Scotland are each filled whole, though the book says the greater part of Europe and the mainland of Scotland. Siberia, where the book follows the bird only as far as the Yenesei, is drawn as Russia in Asia. The book’s oases of Africa are not drawn.",
+    "on": [
+     "range4",
+     "range2",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-africa",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "sub-Saharan Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Africa, which a sentence of Wikipedia’s adds as the winter land. Europe and Africa are filled whole; the first line below speaks of temperate and northern Europe, the second of Africa south of the Sahara.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is very common and widespread. It breeds all over temperate and northern Europe, and from Ireland eastwards to the basin of the Anadyr River, in eastern Siberia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Every population is highly migratory, and almost all the birds spend the winter in Africa south of the Sahara.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book of British birds has it appearing in the south of the country about the first week of April.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and numbers",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Per km² in Scandinavia",
+        "stat": {
+         "id": "dens1",
+         "fig": "1,100",
+         "unit": "pairs",
+         "as": "up to 1,100 pairs",
+         "on": [
+          "wp:Status_and_conservation/p2/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Per km² in central Siberia, at the peak",
+        "stat": {
+         "id": "dens2",
+         "fig": "27",
+         "unit": "pairs",
+         "as": "27 pairs",
+         "on": [
+          "wp:Status_and_conservation/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Per km² in Switzerland",
+        "stat": {
+         "id": "dens3",
+         "fig": "9",
+         "unit": "pairs",
+         "as": "9 pairs",
+         "on": [
+          "wp:Status_and_conservation/p2/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Nowhere are the pairs packed closer than in Scandinavia, where no bird is commoner. Switzerland lies at the breeding range’s southern edge."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Finland and Sweden together are home to 24 million pairs.",
+      "on": [
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Northern Spain as a whole counts just 100 pairs in total.",
+      "on": [
+       "wp:Status_and_conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In England its numbers have dropped by 70%, on average, in the last 25 years. The south-east has seen the biggest falls.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In Scotland there have been some increases. An 1899 book already found the numbers in Scotland’s northern districts considerably increased.",
+      "on": [
+       "wp:Status_and_conservation/p3/s2",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In many places it was called the “Hay-bird”, an 1899 book says: for the dry stuff of its nest, or perhaps because the nest is often found in the corner of a hay-field.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The shape of the nest, the book says, earned this species and the others of its genus the name “Oven-birds”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In London’s parks, an 1899 book says, the song sometimes gave away a bird so begrimed that it would otherwise have been almost unrecognizable.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Willow warblers change colour from west to east: the green and yellow tones of the plumage fade, so that birds of the middle are browner and those farthest east mostly greyish.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Before 1843 this bird, the chiffchaff and the wood warbler were taken for one single bird, the “willow wren”. In that year William Yarrell fixed the English name willow warbler.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book heads its account of the bird “The Willow-Wren”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its genus name joins the Ancient Greek words for “leaf” and “seeker”; the second part of its scientific name is Ancient Greek for “wren”.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758. He named it Motacilla trochilus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The far travellers follow a flyway named Asian–East African.",
+   "on": [
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "a name that tells a child little; the lead keeps the two ends of the journey"
+  },
+  {
+   "say": "Below, young birds are yellower than the adults.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page passed 60 statements; Size and look keeps the adult and the chiffchaff"
+  },
+  {
+   "say": "Very rarely one strays to Alaska; it has been seen on St. Lawrence Island.",
+   "on": [
+    "wp:Behaviour/p2/s1"
+   ],
+   "why": "a stray, not a place of the bird; Range has three lines under the map already"
+  },
+  {
+   "say": "An 1899 book has most of them passing on to the oases of Africa, and some even to Cape Colony.",
+   "on": [
+    "range5"
+   ],
+   "why": "“About this map” lists the book’s oases of Africa and Cape Colony among what is not drawn; the page ran long"
+  },
+  {
+   "say": "An 1899 book: from its coming until the middle of September it is by far the most abundant of the three small greenish-yellow warblers that visit Britain each year.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page ran long; Range keeps the week it arrives"
+  },
+  {
+   "say": "The genus it is placed in today, Phylloscopus, holds around 80 species; Friedrich Boie set it up in 1826.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page passed 60 statements; Its names keeps what the names mean"
+  },
+  {
+   "say": "Science counts three subspecies of it.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs “subspecies” explained; the fun fact on the colours tells what differs"
+  },
+  {
+   "say": "An 1899 book measures the wing at 2·7 inches (6.9 cm) and the tarsus at ·7 inch.",
+   "on": [
+    "number2",
+    "size3"
+   ],
+   "why": "one measured specimen; the ruler keeps the length and the spread wings"
+  },
+  {
+   "say": "An 1899 book describes the adult male in spring: olive-green above and yellower on the rump, a yellowish streak over the eye, yellowish-white below; bill, legs and feet brown.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s colours stand on the face; the book’s brown legs do not agree with the article’s (told in the doubts)"
+  },
+  {
+   "say": "An 1899 book: the nest is generally placed among long herbage on the ground, sometimes at the foot of a bush, and exceptionally up to four feet up or even in a hole in a wall.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s line on where the nest is built stands on the face; Nesting is full"
+  },
+  {
+   "say": "An 1899 book: in England a second brood is often produced in June.",
+   "on": [
+    "nest3"
+   ],
+   "why": "against the article’s list of the bird’s year, which a page cannot cite (told in the doubts); neither is shown"
+  },
+  {
+   "say": "An 1899 book gives the eggs’ average measurements as ·62 by ·46 inch.",
+   "on": [
+    "nest2"
+   ],
+   "why": "a measure in inches that the book’s data does not hold as a number; of little use to a child"
+  },
+  {
+   "say": "An 1899 book finds it generally distributed in England, though somewhat local in Cornwall.",
+   "on": [
+    "range1"
+   ],
+   "why": "a detail of Britain in the 1890s; the map says England"
+  },
+  {
+   "say": "Plenty of lichen, and fields rich in bracken and mosses, are among the things it prefers; it will use young or open conifer forests as well.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "Habitat has three tiles with five statements; the line keeps the water and the bramble"
+  },
+  {
+   "say": "Thickets of differing height along woodland rides help it, and shrubs that form thickets, blackthorn for one, give it pockets of habitat.",
+   "on": [
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p1/s5"
+   ],
+   "why": "advice for foresters more than a fact a child would keep"
+  },
+  {
+   "say": "In England two bodies offer grants for work on woodland.",
+   "on": [
+    "wp:Status_and_conservation/p3/s3"
+   ],
+   "why": "about schemes for people; the sentence does not name the bird"
+  },
+  {
+   "say": "Its shape is more elegant than the chiffchaff’s.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "a judgement of the eye; the line keeps the legs, the bill and the wingtip"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 11–12.5 cm, the 1899 book 4·9 inches, which is 12.4 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 19 cm (its source is the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 19 too.",
+  "The clutch: the article gives none, in its sentences or elsewhere. The 1899 book’s 6–8 stands as the figure, named as the book’s. Wikidata’s “litter size” is 5.7, from a paper on clutch sizes: a number with a fraction, by its look a mean, and not shown; it lies below the book’s span.",
+  "Days on the eggs: neither the article nor the book gives a figure. Wikidata’s 13 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "Broods: the 1899 book has a second brood often produced in June in England. The article’s list of the bird’s year, which is no sentence and cannot be cited, has one brood as the usual thing and two as rare. The page shows only when the first brood hatches, as the book’s, and leaves the second brood out.",
+  "The legs: the article gives the legs as pale and pinkish-yellow, and makes that the mark against the chiffchaff; the 1899 book calls bill, legs and feet brown. The article’s stands on the face; the book’s description is among the candidates.",
+  "Winter: the 1899 book lets the winter quarters begin in the south of France and run round the Mediterranean, with most birds going on to Africa. The article has almost the whole population wintering south of the Sahara. The page says the article’s, and fills no winter land in Europe; the book’s words are listed behind “About this map”.",
+  "The east of the range: the 1899 book follows the bird in Siberia as far as the Yenesei; the article takes it on to the Anadyr River’s basin. The map fills Russia in Asia whole for the book’s “Siberia”, as the House Sparrow’s and the Great Tit’s maps do.",
+  "The map, Europe: the book’s words fill the continent, which in the map’s set holds Iceland and the Faroe Islands. The book itself has the bird only as a wanderer in the Færoes, and no sentence of the article names either land, so neither can be left plain. The line under the legend says that the book means the greater part of Europe.",
+  "The map, Britain: England is drawn as “Breeds” for the book’s words on the first brood there; Wales and Scotland as “Lives”, since the book says of them only that the bird is common or a summer visitor. Scotland is filled whole though the book has the bird only as a wanderer in the Outer Hebrides, the Orkneys and the Shetlands, for which the map’s set has no areas.",
+  "The map, Africa: filled whole as “Winters” for the article’s words on the land south of the Sahara (clause “part”), so the Sahara and the north coast are filled too. A first form filled it for the book’s “oases of Africa”; a second reader doubted that those words cover the whole continent of the map’s set, with its islands, so the book’s words went to the places not drawn. The south of France is not filled either: the book names it as where the winter quarters begin, with “may be said”, and a fill would paint France as a winter land only.",
+  "The map, from the article: Africa alone is added. Ireland, Sweden, Finland, Switzerland and Spain lie inside the filled Europe; eastern and central Siberia inside the filled Russia in Asia; the southern Africa of the long journey inside the filled Africa; Alaska is named for very rare strays only.",
+  "“This country”: the 1899 book’s line on the first week of April speaks of the southern portions of this country; the page says “the south of the country” and calls the book one of British birds, as its title does.",
+  "The family: the article’s sentence on food sets the bird among the Old World warblers and names the family Sylviidae, while the article’s box gives the family as Phylloscopidae. The page says only that most Old World warblers eat insects, as this bird does.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article states a status; its box, which is not cited, says the same and names no year.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The picture: its description and its credit are written from the cut itself and wait for the reader of pictures; no maker’s name was read on it.",
+  "The densities: the three figures are pairs on a square kilometre, said in the names of the rows; the article calls the Siberian one a peak and the Scandinavian one “up to”. The 24 million pairs of Sweden and Finland and the 100 pairs of northern Spain are totals and stand in lines, not on the ruler.",
+  "Length: 59 statements and about 1,120 words on the face, above the guide’s aim; the map with its legend, its two lines and the book’s long words in the legend takes about 260 of them. The second brood, the Alaska strays, the book’s Cape Colony and the count of species in the genus were cut to keep the page under 60 statements; they are among the candidates."
+ ],
+ "status_read": []
+}

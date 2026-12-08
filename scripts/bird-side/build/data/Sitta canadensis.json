@@ -1,0 +1,513 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sitta canadensis",
+ "common": "Red-Breasted Nuthatch",
+ "card": {
+  "id": 200,
+  "common": "Red-Breasted Nuthatch",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "These birds put resin around their nest opening to keep out attackers.",
+  "power": "Cache 1 [seed] from the supply on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     54
+    ],
+    [
+     333,
+     55
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "S. canaden'sis. (Lat, of Canada; an Iroquois word. Fig. 138.) Red-bellied Nuthatch. Canada Nuthatch.",
+     "text": "S. canaden'sis. (Lat., of Canada; an Iroquois word. Fig. 138.) Red-bellied Nuthatch. Canada Nuthatch.",
+     "differences": [
+      {
+       "text_layer": "(Lat,",
+       "scan": "(Lat.,"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. canadensis, “Red-bellied Nuthatch”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     55
+    ],
+    [
+     334,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J , adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J , adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "Entire under parts rusty-brown, very variable in shade, from rich fulvous to brownish-white, usually palest on throat, deepest on sides and crissum",
+     "text": "Entire under parts rusty-brown, very variable in shade, from rich fulvous to brownish-white, usually palest on throat, deepest on sides and crissum",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     55
+    ],
+    [
+     334,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J , adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J , adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "Length 4.50-4.75; extent 8.00-8.50; wing 2.60; tail 1.50; bill 0.50.",
+     "text": "Length 4.50–4.75; extent 8.00–8.50; wing 2.60; tail 1.50; bill 0.50.",
+     "differences": [
+      {
+       "text_layer": "4.50-4.75",
+       "scan": "4.50–4.75"
+      },
+      {
+       "text_layer": "8.00-8.50",
+       "scan": "8.00–8.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 334,
+   "page": "278",
+   "lines": [
+    [
+     334,
+     14
+    ],
+    [
+     334,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "9: Crown like back; lateral stripe on head merely blackish.",
+     "text": "♀: Crown like back; lateral stripe on head merely blackish.",
+     "differences": [
+      {
+       "text_layer": "9: Crown",
+       "scan": "♀: Crown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 334,
+   "page": "278",
+   "lines": [
+    [
+     334,
+     16
+    ],
+    [
+     334,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "Temperate N. Am., range on the whole more northerly than that of carolinensis, breeding from the northern tier of States northward, and further south only in mountainous regions; winters S. through the S. States; common in woodland; habits like those of the Carolina Nuthatch; eggs similar, smaller, 0.65 X 0.54 down to 0.60 X 0.45.",
+     "text": "Temperate N. Am., range on the whole more northerly than that of carolinensis, breeding from the northern tier of States northward, and further south only in mountainous regions; winters S. through the S. States; common in woodland; habits like those of the Carolina Nuthatch; eggs similar, smaller, 0.65 × 0.54 down to 0.60 × 0.45.",
+     "differences": [
+      {
+       "text_layer": "0.65 X 0.54",
+       "scan": "0.65 × 0.54"
+      },
+      {
+       "text_layer": "0.60 X 0.45",
+       "scan": "0.60 × 0.45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap138",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 334,
+   "page": "278",
+   "lines": [
+    [
+     334,
+     2
+    ],
+    [
+     334,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "Fig. 138. — Canada Nuthatch, uat size. (Ad. nat. del. E. C.)",
+     "text": "Fig. 138. — Canada Nuthatch, nat. size. (Ad. nat. del. E. C.)",
+     "differences": [
+      {
+       "text_layer": "uat size",
+       "scan": "nat. size"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     55
+    ],
+    [
+     334,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J , adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J , adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "Length 4.50-4.75",
+     "text": "Length 4.50–4.75",
+     "differences": [
+      {
+       "text_layer": "4.50-4.75",
+       "scan": "4.50–4.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "4.50–4.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4–12.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 333,
+   "page": "277",
+   "lines": [
+    [
+     333,
+     55
+    ],
+    [
+     334,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 333,
+     "page": "277",
+     "text_layer": "<J , adult:",
+     "text": "♂, adult:",
+     "differences": [
+      {
+       "text_layer": "<J , adult:",
+       "scan": "♂, adult:"
+      }
+     ]
+    },
+    {
+     "leaf": 334,
+     "page": "278",
+     "text_layer": "extent 8.00-8.50",
+     "text": "extent 8.00–8.50",
+     "differences": [
+      {
+       "text_layer": "8.00-8.50",
+       "scan": "8.00–8.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n330/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n331/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "8.00–8.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3–21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "size2",
+     "female",
+     "nest1",
+     "cap138",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 334,
+   "parts": [
+    "Bill dark plumbeous, paler below; feet plumbeousbrown."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 333,
+   "parts": [
+    [
+     "Canada Nuthatch. <J",
+     "carolinensis); central"
+    ],
+    {
+     "leaf": 334,
+     "p": "5 YS TEMA TIC S YNOPSIS. — PA SSERES — OSCINES.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser; narrowed by hand to the item `look` (the mark and one part of the description)"
+  },
+  {
+   "item": "range2",
+   "leaf": 334,
+   "parts": [
+    "Fig. 138. — Canada Nuthatch, uat size."
+   ],
+   "why": "proposed by the chooser; set down by hand as the caption `cap138`"
+  }
+ ],
+ "uses": [
+  "look",
+  "size2",
+  "female",
+  "nest1",
+  "cap138",
+  "len",
+  "ext"
+ ]
+}

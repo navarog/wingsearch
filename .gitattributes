@@ -5,6 +5,11 @@
 # that had actually changed.
 src/assets/data/**/*.json text eol=lf
 
+# A translation memory is written one way, line ends included (scripts/i18n/memory.mjs), and
+# test/i18n-files.test.mjs holds each to the bytes the importer writes. Pin them to LF so that no
+# checkout gives the tools a file that is not the one committed.
+i18n/tm/*.jsonl text eol=lf
+
 # Spreadsheets are zip archives. Never diff or normalize them, whatever a translator's core.autocrlf
 # happens to be set to.
 *.xlsx binary

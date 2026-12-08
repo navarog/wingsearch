@@ -1,0 +1,109 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "THE TREE-SPARROW. Passer montánus (Linnæus)."
+  },
+  "spread-1": {
+   "same": true,
+   "words": "The Tree-Sparrow is rarer and more local than the preceding species, but it is undoubtedly extending its range"
+  },
+  "isles-1": {
+   "same": true,
+   "words": "In the south-west of England it is as yet uncommon, and it is not abundant in Wales, although it breeds in Brecon; while it is very local in Lancashire and Cumberland."
+  },
+  "isles-2": {
+   "same": true,
+   "words": "On the mainland of Scotland its settlements are mostly along the eastern side, from the Border to Sutherland. Unknown in Ireland until 1852, it is now a resident and increasing species near Dublin"
+  },
+  "europe-1": {
+   "same": true,
+   "words": "About 1869 the Tree-Sparrow reached the Færoes, where it has multiplied exceedingly; and in Norway, although still local, it has now spread beyond the Arctic circle. Throughout the rest of northern and temperate Europe it is generally distributed; in Hungary and Slavonia it is more abundant than the House-Sparrow"
+  },
+  "south-1": {
+   "same": true,
+   "words": "I have specimens from Valencia and Málaga in Spain, but the bird has not yet been obtained in Portugal. It is rather common in some parts of the south of France, and breeds in many towns, but is very local in the Pyrenees."
+  },
+  "africa-1": {
+   "same": true,
+   "words": "In Algeria and Tunisia it is rare, but it is said to visit Egypt and Arabia"
+  },
+  "asia-1": {
+   "same": true,
+   "words": "it is found throughout the greater part of Asia south of about 58° N. lat., down to the Philippines and the Malay Peninsula; and in Java, where it was introduced less than a century ago, it has already varied so much from the type as to be named var. malaccensis by M. Dubois."
+  },
+  "america-1": {
+   "same": true,
+   "words": "Imported specimens, or their descendants, have been obtained in North America."
+  },
+  "nest-1": {
+   "same": true,
+   "words": "The nest is often placed at some distance from habitations, in the rotten wood of pollard-willows and other trees; but in many districts it is built in the outer side of the thatch of barns and outhouses, and beneath the tiles of roofs, as well as under the coping of old walls and in sea-cliffs; in fact almost any hole will serve."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "the 4–6 eggs"
+  },
+  "food-1": {
+   "same": true,
+   "words": "The young are fed on caterpillars and other insects, soft vegetables &c., but later, both they and their parents live principally upon small seeds; while in winter both young and old frequent rick-yards, highroads and even streets of towns, for the horse-droppings."
+  },
+  "song-1": {
+   "same": true,
+   "words": "The male has a slight, though somewhat pleasant song, but the ordinary call-note is a shrill chirp."
+  },
+  "look-1": {
+   "same": true,
+   "words": "The adult has the lores and a streak under each eye black, crown and nape warm reddish-brown; cheeks and ear-coverts white, with a triangular black patch"
+  },
+  "smaller-1": {
+   "same": true,
+   "words": "it is a decidedly smaller species than the House-Sparrow"
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 5·6 in."
+  },
+  "wing-1": {
+   "same": true,
+   "words": "wing 2·75 in."
+  },
+  "overlooked-1": {
+   "same": true,
+   "note": "the words run over three printed lines; the print has a space before the semicolon that precedes the stretch, which is outside the words",
+   "words": "but it is difficult to sketch its distribution with accuracy, owing to the strong probability that, from its resemblance to the House-Sparrow, it has often been overlooked."
+  },
+  "southcommon-1": {
+   "same": true,
+   "words": "and, although local, it may be said to be common in most parts of"
+  },
+  "southcommon-2": {
+   "same": true,
+   "words": "the south, except in the islands of the Mediterranean."
+  },
+  "broods-1": {
+   "same": true,
+   "note": "the print has a space before the semicolon after 'season' (spacing only)",
+   "words": "Two, and even three broods are reared in the season; the first being hatched about the middle of April."
+  },
+  "hybrid-1": {
+   "same": true,
+   "note": "both dashes are long (em) dashes in the print, as in the words; 'House-Sparrow' stands whole at the start of a line",
+   "words": "In captivity—and exceptionally in the wild state—this species has bred with the House-Sparrow."
+  },
+  "sexes-1": {
+   "same": true,
+   "words": "Unlike the preceding species, the sexes are alike in plumage."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "the hyphens of 'House-Sparrow', 'wing-coverts' and 'greyish-white' all stand within a line in the print; spaces before semicolons are spacing only",
+   "words": "mantle, wings and tail much as in the male House-Sparrow, but both upper and lower wing-coverts tipped with white, forming two distinct bands; chin and throat to upper breast black; under parts greyish-white, brownish on the flanks; bill black; legs and feet pale brown."
+  },
+  "young-1": {
+   "same": true,
+   "words": "In the young bird the plumage is duller, and the bands on the wings are tinged with buff."
+  }
+ }
+}

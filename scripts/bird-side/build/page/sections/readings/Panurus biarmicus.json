@@ -1,0 +1,1175 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male’s head is grey, and he has black “moustaches”. A beard, for all the bird’s name, he has not.",
+   "key_sha256": "1ecae7b79e5e221cb8e4b2fb60160ab2480c712e38f3d6b7b5b72d9812ce5624",
+   "note": "The grounds say \"The adult male […])\". The line says the same.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When males compete for food, the one whose moustaches are longest usually wins. Females, too, prefer males with longer ones.",
+   "key_sha256": "46a5e4281643846c9235cd307eb6f73ca6b3feef219bf904ffa276fc99cc352b",
+   "note": "The grounds say \"the one with […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Life_cycle/p2/s5"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: on the grown male a black patch slants down from below the eye and ends in a pointed moustache.",
+   "key_sha256": "10418afacb28231075fb6c8382ef3c733233386bc3da3c4a969abf98564adec9",
+   "note": "The grounds say \"a black loral patch descends diagonally from below the eye and terminates in a pointed moustache\" for the adult male. The source is an 1899 book (Saunders, 1899), so the line names it rightly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14.5–17 cm",
+   "key_sha256": "130c1d4041c2db1e5af06c7b598fe519e291345ceb11c09b16acad89fb8a6afc",
+   "note": "The grounds say \"14.5–17 cm […]\". The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small bird with a long tail. Most of it is orange-brown; throat and chest are whitish, and the tail feathers have white edges.",
+   "key_sha256": "e7785f1d2f8a12387d127257a1cad46db955a99f15af0d1c4ac3e2eea24e9dd3",
+   "note": "The grounds say \"small bird… with a long […]\". The line leaves out the wing pattern, which is allowed.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s1",
+    "wp:Appearance_and_voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown female is generally paler. Her head is more brownish, and she has no black moustaches.",
+   "key_sha256": "02618d731f075f6d5504472a6f48c997beb295680c4fa63ae66dea63d2bd6633",
+   "note": "The grounds say \"generally paler, with […]\". The line leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a specialist of reed beds, above all those of common reed, by lakes, swamps or rivers with fresh or brackish water.",
+   "key_sha256": "d40f9715650c9c1d0b8f2d614d8b74e8cd5164413fab7a328037b6163ed01bfb",
+   "note": "The grounds say \"habitat specialist found […]\". \"Above all\" keeps the sense of \"primarily\", and leaving out the other plants is an omission only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it perches or climbs on reeds and plants like them. It also hops readily on the ground, above all in swampy places.",
+   "key_sha256": "5c5aa215af935ef8ac16b4c3a81135d3b9d518212f4d80733624c1969b4e5263",
+   "note": "The grounds say \"typically found perched […]\". Leaving out \"at water's edge\" is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded in China, above sea level: up to 3,050 m",
+   "key_sha256": "9803d3b4bea174e6aadb605ca0c9c759a1fcaff3eac984d35352bed4257f5132",
+   "note": "The grounds say \"has been recorded […]\". The figure, unit, \"up to\" and place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it mostly eats insects (as adults, pupae or larvae) and other small invertebrates, spiders and snails among them.",
+   "key_sha256": "226d3457a83c867906ad93c2b817c701d75ecec0f1e87165706a3275f3ab5129",
+   "note": "The grounds say \"In the summer… mostly eats adult […])\". \"Mostly\" is kept and \"among them\" fits \"etc\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In late autumn and winter it mostly feeds on seeds, such as those of rushes, common nettle and common reed.",
+   "key_sha256": "49127ce84d65ea92bf57112c7a2175fc5d5f26fa4fa094f729aeb92c3dd099e0",
+   "note": "The source says \"mostly feed on […]\". The line keeps the hedge and names only plants the source lists.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in summer the crops of some birds were found closely packed with small molluscs in shells.",
+   "key_sha256": "1555488a2dfaa5b6ee3c422feae33b50adccd24c331cefc66e45edf3f746690e",
+   "note": "The 1899 Saunders book says \"in summer the crops of some individuals have been found closely packed with such small shell-bearing molluscs\". The line matches, including \"some\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–8 eggs",
+   "key_sha256": "78996006b66300321ffa063d9b86a86a2ffe2d8f610f0f89eaf66fcfd56868e3",
+   "note": "The sentence gives \"3 to 11 […]\". The figure, its span and the hedge \"usually\" are the sentence's.",
+   "rests_on": [
+    "wp:Life_cycle/p5/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the cup-shaped nest together. It is fixed to reeds or similar plants, at most about 0.7 m up.",
+   "key_sha256": "1def1ed31896f219b87102d303b9a1be0f46f8e9bd3402e679ec616228a4ae12",
+   "note": "The grounds say \"Both sexes participate […]\" and that it is \"attached […]\". They put it \"from almost ground […]\", so \"at most about 0.7 m\" keeps the hedge.",
+   "rests_on": [
+    "wp:Life_cycle/p5/s1",
+    "wp:Life_cycle/p5/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is made of flat grass-blades, sedges and dead flags, and lined with the flower of the reed.",
+   "key_sha256": "2171dba9e8fa0247a75d09174d6ddc453a7f493c537d0bd6fe7e753efbcf4eec",
+   "note": "The 1899 book says \"composed of flat grass-blades, sedges, and dead flags, with a lining of the flower of the reed\". The line matches.",
+   "rests_on": [
+    "habitat5",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There can be 3 to 11 eggs. Both parents sit on them for up to two weeks; the young then spend up to about two weeks in the nest.",
+   "key_sha256": "d17bff673dbdb2cf887fe5f82ccaf2d0233237ac26dc419db100a3b7233f0cee",
+   "note": "The sentence gives \"3 to 11\" eggs, \"Both sexes participate […]\" and \"another up to […]\". The line keeps both hedges.",
+   "rests_on": [
+    "wp:Life_cycle/p5/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs are shining creamy-white, with a few short wavy streaks of reddish-brown.",
+   "key_sha256": "22cabdba09e729ee8587fba946de7c7cbb557b83c3f1fa1824ffb249c0886fac",
+   "note": "The 1899 book says \"shining creamy-white, sparingly streaked with short wavy lines of reddish-brown\". \"A few short wavy streaks\" is a fair plain rendering.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds pair up just a few weeks after they have fledged. A pair generally lasts for life: the two stay together all year and sleep close together.",
+   "key_sha256": "c363576483663be66aac28c824d476b1ecd816d933dadec6c04da2702b06d60b",
+   "note": "The grounds say \"only a few […]\" and \"generally life-long\". They also say \"stay together throughout […]\". The line keeps \"generally\".",
+   "rests_on": [
+    "wp:Life_cycle/p2/s1",
+    "wp:Life_cycle/p2/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is social. Outside the breeding season one usually sees it in groups of a few tens at most, exceptionally of as many as two hundred.",
+   "key_sha256": "7dfff6e82100a237ae8cb6505613e527de4c11cb1a2d7a4a007800828afc381d",
+   "note": "The sentence says \"social\" and \"during […]\". The line keeps \"usually\" and \"exceptionally\".",
+   "rests_on": [
+    "wp:Life_cycle/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in winter they may be seen in flocks of forty or fifty.",
+   "key_sha256": "146bf05e1c4fe5a76b37191afa63d23f5a4d12d1f02c08d32fef328a4b3e9d65",
+   "note": "The 1899 book says \"at that season they may be seen in flocks of forty or fifty together\", referring to winter. The line keeps \"may\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is easy to overlook in the dense reeds. Often a metallic “ping” gives it away: the call with which the birds keep in contact.",
+   "key_sha256": "8c1e8265cfcf78e1b05cfc1f546bb13cf803a79010bb9878af2adaf2911c4839",
+   "note": "The grounds say \"easily overlooked\" because of \"dense reed bed habitat\", and that its presence is \"often […] the metallic \"ping\" call \"used ... to maintain contact […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p4/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Germany, European Russia and the Siberian part of Russia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "e5a0016831e7a29a0994872f0c673e20924ee6d7b57ba7d212f93a7925975a83",
+   "note": "The book means parts of these lands (\"Germany east of the Moselle\", \"South Russia\", \"Southern Siberia\"). The legend draws Holland as Netherlands and Austro-Hungary as Austria and Hungary, and the map's \"Named in the book, not drawn\" list holds Heligoland, the Black and Caspian Seas, Turkestan, Yarkand and Central Asia.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is temperate Europe and Asia, from the British Isles, France and Spain as far as the Manchurian region. The range tends to be quite patchy.",
+   "key_sha256": "c85884b251f38585bb48165347d9952a80cf43d55ab73c9f5d49db2dfac0ad47",
+   "note": "The grounds say \"native to temperate […]\" and \"distribution tends to […]\". \"Patchy\" is a fair plainer word for \"spotty\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the latter half of the twentieth century it spread north. Denmark and Sweden got it as a breeder late in the 1960s, Finland late in the 1980s.",
+   "key_sha256": "693772c5b0b4fb0665ae66833a65a9e67e0de5830a0365b81f0f3b14ca54db97",
+   "note": "The grounds say \"in the second […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe alone is estimated to hold around 500,000 adults or more. By far most of the range is in Asia, so the adults in all are presumed to number at least 3,000,000.",
+   "key_sha256": "4c780ffb51a7ba81a39f958aba78d21f24c2bf6ed043ca776436b1f54601a861",
+   "note": "The grounds say \"estimated that there […]\" and \"presumed to be […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The severe winter of 1946–47 almost wiped it out: the summer after, Norfolk and Suffolk had around six pairs at the most.",
+   "key_sha256": "6b7166a9bbf7acf9421564b8ad2f062414befc7b7fe712cf0dd8a9842a9afa49",
+   "note": "The grounds say \"the severe 1946 […]\".",
+   "rests_on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p2/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: draining the reedy fens and meres had destroyed its former breeding-grounds in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire.",
+   "key_sha256": "0ea7780e91eb394f3a9de24a5138563c6ad01cf2e6c8b964d3bf716a40998873",
+   "note": "Saunders 1899 says \"The drainage of the reedy fens and meres has destroyed the former breeding-grounds ... in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire\". Leaving out the hedged Suffolk is only an omission.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "eng",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in England, as of 2019: over 500 pairs",
+   "key_sha256": "14c42be42fcd83a7c49d14c4e34d2980ffeb72de888582d396f91c5ef0eb71e4",
+   "note": "The grounds say \"As of 2019 ... England, which is […]\".",
+   "rests_on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p3/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "tay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scotland’s Tay mouth, possibly over: 250 pairs",
+   "key_sha256": "8c41e96d2e383274f55e65aeb434ebf4e9c93b6076371f66ce24b8ae8d14bdf4",
+   "note": "The grounds say \"the largest ... at the mouth […] hedge \"possibly\" is kept, and the line adds no year.",
+   "rests_on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p3/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between about September and December it swallows grit, such as coarse sand or small grains of gravel. It helps to grind the tough seeds.",
+   "key_sha256": "1a5f1e429a46b481b2691587394b64ef12740c43cea752ae324b0c2a86410913",
+   "note": "The grounds say \"from around September […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: sometimes two hens share one nest, each laying an egg a day until there are 10.",
+   "key_sha256": "1412046bce655b80674e71c033117f6699a56e2971d7d3db802130d3432cc1cf",
+   "note": "The 1899 Saunders text says \"Sometimes two hens occupy the same nest, each laying an egg daily until a total of 10 is reached\". The line keeps the \"sometimes\" and the figure.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book saw little hope that migrants from the Continent would replace England’s own birds if they were wiped out.",
+   "key_sha256": "7097005a362e977d3933578add6bbf027ccbeb0828e7af871f67d3f02c3bff6c",
+   "note": "The book's words are \"if our indigenous birds should be exterminated, there is little hope of their place being supplied by migrants from the Continent\". They speak of England, so \"England's own birds\" is a fair plain rendering.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1965 several birds turned up in Great Britain that had been ringed in the Netherlands: the first proof that it can cross the English Channel.",
+   "key_sha256": "e0a124031a4c0fa695d2c2ecabbc2454adb4c96e11fab2b542077eacdc176d8a",
+   "note": "The grounds say \"its ability to […]\". The line matches.",
+   "rests_on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p2/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People frequently call it the bearded tit, occasionally the bearded parrotbill: it was once believed a close relative of tits or parrotbills.",
+   "key_sha256": "bca9736aeb93766a6cc9b578e604dbe047a6122351dc044e3a5dca55010be962",
+   "note": "The grounds say \"frequently known as […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is now known to have no close relatives; its family, Panuridae, holds no other species.",
+   "key_sha256": "5a5826203e792550a40e9f0179af2a843240ef26bd05ac16316ddc3599bc78de",
+   "note": "The grounds say \"known to lack […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word biarmicus comes from Bjarmaland, today a part of Russia. It rests on a confusion from when the bird was first described: its range does not reach there.",
+   "key_sha256": "be2dcd45194cf429aef300287966b3c51bbbb85e46532500a71098b9e0a54ca1",
+   "note": "The grounds say \"a Latinised form […])\". The line only leaves out detail.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it the Bearded Titmouse, and says that on the Norfolk Broads it is called the “Reed Pheasant”.",
+   "key_sha256": "84036c23d3b8b3ed9ee740fccecb1ba6169ec40da8afd133cdd477f9dd59901e",
+   "note": "The 1899 book has the heading \"THE BEARDED TITMOUSE\" and the words \"On the Norfolk Broads the 'Reed Pheasant,' as it is called\".",
+   "rests_on": [
+    "H:s",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are Wikipedia’s.",
+   "key_sha256": "a118c9db107bfc8d419f556a031e24b9ec8ac1d98210c2af7cb6523e80871736",
+   "note": "\"insects\" and \"seeds\" both stand in the Wikipedia diet sentences. The insects picture is a scarab beetle, held as a stand-in for the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the former breeding-grounds of the Bearded Tit in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire; perhaps—aided by the greed of collectors—even in Suffolk”, and the map does not draw it: the book says its breeding-grounds there were destroyed; these are counties, for which the map’s set has no areas.",
+   "key_sha256": "2533716f81122aecf97871ad509ea44e4957295e9ab88c16cc8db3acf844819c",
+   "note": "The book says the drainage \"has destroyed the former breeding-grounds\" in these counties. The note rightly gives that and the lack of county areas as reasons for not drawing them.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Broad-district of Norfolk, with, perhaps, one locality in Devonshire”, and the map does not draw it: a district of one county and, with a “perhaps”, one spot in another; the map’s set has no area for either county.",
+   "key_sha256": "95fd281dc1c43271cd0b5842e5e847918af677b51a8860666ffd1d879034e663",
+   "note": "The book's words are \"mostly in the Broad-district of Norfolk, with, perhaps, one locality in Devonshire\". The note describes these fairly as a district of one county and a hedged single spot in another.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “An exceptional wanderer to Heligoland”, and the map does not draw it: the book has it there only as an exceptional wanderer, a straggler; and no area of the map’s set has that name.",
+   "key_sha256": "14c08565722f5ba16fb0a2d46fb7cc7d44f44c33900ebaa0368e136d6de7e33a",
+   "note": "The book says \"An exceptional wanderer to Heligoland\", so the bird is only a straggler there. Heligoland is not among the areas the map lists.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand”, and the map does not draw it: marshes beside two seas, and two names that no area of the map’s set has.",
+   "key_sha256": "40f388caf07af0bb1493db13a13e8ba49fc4f84b156ecb9037f7f74b6d8e1b4e",
+   "note": "The words name \"the marshes of the Black and Caspian Seas\", then \"Turkestan, Yarkand\". None of these appears among the map's filled areas.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from England eastward to Central Asia”, and the map does not draw it: a direction with its two ends (“from … eastward to”), said of how the colour of specimens changes; England is filled for other words of the book, Central Asia is not filled.",
+   "key_sha256": "94feaaa080aa69403cec89fb9aeb76a2e36521c253d04953548b929fa11b7b81",
+   "note": "\"the coloration of specimens becoming gradually paler from England eastward to Central Asia\" is a direction about colour. The map lists England under All year for other words, and Central Asia is not filled.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+   "key_sha256": "4a3ce49c9d3c3b437fb2451761cef14c843399bec5c504233e4122dff0ff5f3b",
+   "note": "The map lists Spain and France under Lives, and Denmark, Sweden and Finland under Breeds, from Wikipedia's sentences. The rest come from the 1899 book, and England alone of the British Isles is filled (All year). The first line below ends the range \"as far as the Manchurian region\", which is not drawn.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Tay site is the United Kingdom’s largest; the bird first settled there early in the 1990s.",
+   "key_sha256": "a449796b4e82e82e2001c71e5aa16b31bc33ec6e1b69581e8356ca462465abf0",
+   "note": "The ground says \"the largest in […]\".",
+   "rests_on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p3/s1",
+    "wp:In_the_United_Kingdom_and_Ireland/p3/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5998da81f8e490d92c2d6a2e627353e39023008f6f53fed72249dab96461707d",
+   "note": "\"rare in Holstein and Germany east of the Moselle\" says the bird is present in Germany, rare but not a straggler. The book means only part of Germany, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "718bdcaecf5c6de919f7e8d53816e4f943d81e2c4eaacf3b8dbc164133b6a1a3",
+   "note": "\"becomes comparatively common in the great reed-beds of Holland\" uses Holland, an older or shorter name for the Netherlands. It may mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belgium” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3fe21d2bb663af29c3acba1b75bb94b3762539e0c9604ea49d6976bf675f6de8",
+   "note": "\"visiting Belgium in autumn\" is a regular visit, not a straggler, so the bird is found there as Lives requires.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Luxembourg” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "988c941a408757a67e4228acb941a3d3a64d2fc470bcacb02663b0be1c733f7b",
+   "note": "\"Luxembourg in winter\" (visiting) says the bird is found there, which Lives requires; Winters would be the more exact word.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c6eac50ba5a62537bb73c7cb2bdbe4a0b32e99e60d95c50ddd3cb4037090757c",
+   "note": "\"It is found in suitable situations in Poland\" says the bird is found there.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Austria” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "73d1a158fc6dc14e600c673ba056f06f604d1f0b1d4386e68ba25f63f7876483",
+   "note": "The book's words \"It is found in suitable situations in ... Austro-Hungary\" use an older name that covers Austria, and \"found\" matches Lives. The book means the bird only in suitable spots, which is no fault under the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Hungary” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "559d8410e8a2e1bef4ba6dda4e8cdeb52438a3118f15444078c8b9f5da645b27",
+   "note": "\"Austro-Hungary\" is an older name that covers Hungary, and \"It is found in suitable situations\" matches Lives. The book means only suitable parts, which is allowed by the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "06fd4365b4898829dd2c56bcd3a715bbfa93d46d6f7c18d151e802f97f35dca9",
+   "note": "\"South Russia—especially in the marshes of the Black and Caspian Seas\" says the bird is found in a part of European Russia, which carries Lives. The book means only the south, which is no fault under the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Siberian (Russia)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c2727da1da99b816ca311f28f636cd1bf3cb4a6736b2a4eb1edda369d35edef7",
+   "note": "\"It is found in ... Southern Siberia\" names Siberia and says the bird is found there, which carries Lives. Only the southern part is meant, which is allowed by the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “All year”, for these words of the book: “a resident species in England”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "83ac5066d1341e60a07f245151f30535ac542c856690efbfbafc3df827461bef",
+   "note": "\"It is a resident species in England, seldom wandering far from its usual haunts\" says the bird stays the whole year, which matches All year.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Spain” and “France” are filled and listed under “Lives”, for these words of Wikipedia’s: “Spain, France”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "60de795192723b116ad370565a590f31a784a11533b461046e37864f19f4286b",
+   "note": "\"native to temperate […]\" names Spain and France as the western end of the native range. That is the clause the page fills by.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Denmark” and “Sweden” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Denmark and Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c18fba8aa98aa937e5704a47277a0b1cd8556fc7a3e5f6dde23bec13a8d09c58",
+   "note": "\"it first established […]\" carries Breeds.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Finland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Finland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3bbe619c73a305a562a405c5253fd234f47a44da044a5f03651f95da7929cae0",
+   "note": "\"it becoming established […]\" carries Breeds.",
+   "rests_on": [
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1e1bdd28f5305584cb4c604c0896988ff59329e133a9b796f97ae9d4f9a98521",
+   "note": "\"widespread with a […]\" states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The moustache",
+   "key_sha256": "4f9374b07fe0847b93b1f257d587d31ed481e8573a05ec1edd54c4b2eec02db1",
+   "note": "The part speaks of the male's black \"moustaches\" (\"not […]\"), their length as a signal, and the 1899 book's \"pointed moustache\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Life_cycle/p2/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "f69c8c69ed422ca892ada43a93428dad96d4e68045c4e64f5403c5f64aa1d842",
+   "note": "Wikidata gives 'wingspan: 17 centimetre'; 'Wings spread' names a wingspan and claims nothing more.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "ed00ae1bdb40ddfb33b88060d8840e61e50169fa9d4cd9a7abc0d914ae961f5c",
+   "note": "The 17 cm figure is Wikidata's: 'Wikidata's item of the bird (Q192817) says: wingspan: 17 centimetre'.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "dc60b19f216b091b0dd6c8b3af7127a9c1ed0ad675ae1d97a2cf3386366651c6",
+   "note": "Wikidata gives 'mass: 15.3 gram'; 'How heavy' fits a mass.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure for an adult.",
+   "key_sha256": "a36217bc1994b30f9577b5b95956e43ccca0bbde88186f2fc42eb64e618776db",
+   "note": "Wikidata marks the figure 'object of statement has role: adult weight', so 'for an adult' is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d114f27c4a52b02d79743802654e255ed966341733882775b85bcc1a94b04753",
+   "note": "The sentence gives '14.5–17 cm […]', which matches 'Its length'.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "16934e145fa3bda7910d53aa8529292ffd66b2155063fad9fe374d555e3b75e3",
+   "note": "Wikidata gives 'wingspan: 17 centimetre'; 'Its wings, spread' names the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e65ca44f0608ecacea026538141d53b801a32b75e10bea71ccafb62b4713efc6",
+   "note": "Under the title stand the length, wingspan and mass figures and the plumage lines ('mostly orange-brown', 'female is generally paler'), which are size and look.",
+   "rests_on": [
+    "wp:Appearance_and_voice/p1/s1",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:Appearance_and_voice/p1/s1",
+    "wp:Appearance_and_voice/p1/s2",
+    "wp:Appearance_and_voice/p1/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "2cf02b696eaf771b0b15dafa8fb066fb26b78d1d60932ec60300f06a35719e30",
+   "note": "The ground is Howard Saunders, 'An Illustrated Manual of British Birds, 1899', which is a book of 1899, and it says 'The 5–7 eggs'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "11579ba0107cec3a6e71c2363c4459a2120850f7b0af39c8ebca7f8e81c687e8",
+   "note": "Wikidata gives 'egg incubation period: 12 day'; incubation is the time the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "bc0160773d6974eacce3d63e00cf49e7f1c275f0c76c9be4899167843972f736",
+   "note": "The 12-day figure comes from Wikidata Q192817, 'egg incubation period: 12 day'.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in one season",
+   "key_sha256": "769f8481249eccf166cbefd753ceb1f3d34669b2cddd14929d69325732f3fba8",
+   "note": "The source's \"broods in a season\" carries \"Broods in one season\", and the figure under it keeps the hedges \"typically\", \"less frequently\" and \"rarely\".",
+   "rests_on": [
+    "wp:Life_cycle/p3/s2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a71370dc59cf727aaba5d50c14cc28d7a2c3d1f8197a8f5b08c501e32a4bd05f",
+   "note": "Pairing, social grouping and flocking are behaviour, and the metallic \"ping\" contact call is voice, so the title claims nothing more than the lines under it. Those lines keep their sources' hedges (\"generally\", \"usually\", \"exceptionally\", \"may\") and name the 1899 book correctly.",
+   "rests_on": [
+    "wp:Life_cycle/p2/s1",
+    "wp:Life_cycle/p2/s2",
+    "wp:Life_cycle/p1/s1",
+    "voice1",
+    "wp:Appearance_and_voice/p4/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Belgium and Luxembourg, which the book has the bird only visit, are not drawn. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "7b25357744fd086d1b6c3bbc9cf0fc456b429fb48db457b665ff257c55bd4559",
+   "note": "The book has \"Germany east of the Moselle\", \"South Russia\" and \"Southern Siberia\", which are parts of the filled areas. It calls Holland and Austro-Hungary by those names and has the bird \"visiting Belgium in autumn and Luxembourg in winter\". The map's \"Named in the book, not drawn\" list holds the other places.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "After a run of hard winters only a few birds were left, at a few places in the south-east of England. The severe winter of 1946–47 almost wiped those out: the summer after, Norfolk and Suffolk had around six pairs at the most.",
+   "key_sha256": "76d9b613e84b0623cd82942bfb43eb025a9482d2c29c19465643d98941b0cf0a",
+   "note": "\"a small number […]\" and \"at most around […]\" after \"the severe 1946 […]\". Leaving out \"1930s and […]\" is only an omission.",
+   "rests_on": [
+    "wp:In_the_United_Kingdom_and_Ireland/p2/s2",
+    "wp:In_the_United_Kingdom_and_Ireland/p2/s3"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The book names “visiting Belgium in autumn and Luxembourg in winter”, and the map does not draw it: the book has the bird only visit these two lands, the one in autumn and the other in winter; the map has no colour for a visit.",
+   "key_sha256": "f4aea37bff17dc9d73a70069cd8bc4dc510e26e68ff427fb957e1ea8232afd08",
+   "note": "The book says \"visiting Belgium in autumn and Luxembourg in winter, to escape the severity of the weather\", and the map's legend has only Lives, Breeds and All year.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Spain, France and the Netherlands are drawn as their main parts, in Europe. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+   "key_sha256": "345badcb90c7cf111c2940f79bf4e11ddce06b4c751909ffd76b35de860e44e3",
+   "note": "The legend gives the book (1899) for every fill except Spain, France, Denmark, Sweden and Finland, which rest on Wikipedia's sentences. Only England is filled of the British Isles […]\" is the far end of the range on the page's line, and the map has no area of that name.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "090627aff50ceb08b667f3fc7c4803b7eeb54b2909c43d1650f6044b7600432d",
+   "note": "The book says the bird is \"rare in ... Germany east of the Moselle\": rare, but found there, not called a straggler. The book means only part of Germany, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "99df8a743b4b570d2e0c464bea2f53ea0fa6fbc221f111e2524c883d1b1db8e7",
+   "note": "\"comparatively common in the great reed-beds of Holland\": Holland is the older name for the Netherlands. The book may mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in suitable situations in Poland, Austro-Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b843c75f533218612e5f7ec5589cee58ee0acefdd2679dfbde0029dd2eb2d214",
+   "note": "\"It is found in suitable situations in ... Southern Siberia\" names part of Russia in Asia as a place where the bird is found. Filling the whole area is allowed by the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the areas “Spain (main part)” and “France (main part)” are filled and listed under “Lives”, for these words of Wikipedia’s: “Spain, France”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "49a23f458aedac8c8a02a726c244a2feb791e7b35f6d47ddcad47b6e93e77fbc",
+   "note": "\"native to temperate […]\" names Spain and France as an end of the native range, which is the clause the page cites.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "which",
+   "kind": "say",
+   "round": "644",
+   "verdict": "true",
+   "line": "Germany, Russia in Europe and Russia in Asia are filled whole, though the book means parts of them; Holland is drawn as the Netherlands, Austro-Hungary as today’s Austria and Hungary. Belgium and Luxembourg, which the book has the bird only visit, are not drawn. “About this map” lists the other places the book names that are not drawn.",
+   "key_sha256": "152a14d7b6b80240f7ed44e63f2b060d51d605abb37134000606dde862d6f1a1",
+   "note": "The book says \"Germany east of the Moselle\", \"South Russia\" and \"Southern Siberia\", which are parts of the filled areas, so \"filled whole, though the book means parts\" holds. Holland is mapped as the Netherlands and Austro-Hungary as Austria and Hungary, and \"visiting Belgium in autumn and Luxembourg in winter\" stands among the places named but not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "644",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Each of these is filled whole, France with its lands overseas. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+   "key_sha256": "efe370bc46e9169dd87f53c6d34271b7b93f76e5fcaba092e50c690ac666051c",
+   "note": "Spain, France, Denmark, Sweden and Finland do rest on Wikipedia's sentences, only England of the British Isles is filled, and the Manchurian region is not drawn. Nothing in the grounds shows that France is filled \"with its lands overseas\", so that part is not carried.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "644",
+   "verdict": "true",
+   "line": "On the map the area “Netherlands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e99c1de0ff37b05346ff7b432d5ee5e63c63102ed20f26806343113e9f37d09",
+   "note": "\"the Bearded Tit becomes comparatively common in the great reed-beds of Holland\": Holland is an older name for the Netherlands, and the bird is said to be found there, which fits \"Lives\". The book means only the reed-beds, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Panurus biarmicus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "645",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Spain, France, Denmark, Sweden and Finland, which sentences of Wikipedia’s add. Of the British Isles only England is filled; the Manchurian region, where the first line below ends the range, is not drawn.",
+   "key_sha256": "54cae15f51425f6cbb7a2deee7744279fb581aa1c6d63a3e35c880ea0a55f3ca",
+   "note": "The map's fills match its grounds. Germany, Netherlands (Holland), Poland, Austria and Hungary (Austro-Hungary), Russia (South Russia, Southern Siberia) and England (\"resident species in England\") come from Saunders's 1899 manual. Spain, France, Denmark, Sweden and Finland come from the Wikipedia sentences, England is the only British Isles fill, and the Manchurian region named in the range line is not drawn.",
+   "rests_on": [
+    "range2",
+    "habitat1",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Conservation_status/p3/s2",
+    "wp:Conservation_status/p3/s4"
+   ]
+  }
+ ]
+}

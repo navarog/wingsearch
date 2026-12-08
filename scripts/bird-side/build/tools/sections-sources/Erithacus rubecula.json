@@ -1,0 +1,26 @@
+{
+ "bird": "Erithacus rubecula",
+ "files": {
+  "sections/wikipedia/European_robin.html": {
+   "url": "https://en.wikipedia.org/wiki/European_robin",
+   "fetched": "2026-12-06T07:49:47Z",
+   "bytes": 415666,
+   "sha256": "b71f9bd7d1fd2e3d29aa4c1db4b9b0d9d6b87f587c02961b1225533ba560bc66",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25334.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25334.json",
+   "fetched": "2026-12-05T02:52:55Z",
+   "bytes": 227504,
+   "sha256": "3f208e7d28666125f9bb80cafdbb23a44c8dec2dd86e4285a9e71174f02fa61b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25334.html": {
+   "url": "https://www.wikidata.org/wiki/Q25334",
+   "fetched": "2026-12-06T07:49:53Z",
+   "bytes": 794400,
+   "sha256": "54e40081712b43b3bdedd17ed0c83c4730820a33783c5c3762a01b9a5c222bbf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

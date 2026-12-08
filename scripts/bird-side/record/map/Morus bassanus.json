@@ -1,0 +1,34 @@
+{
+ "bird": "Morus bassanus",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "Scotland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "breeds",
+   "words": "Ireland",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "breeds",
+   "words": "Wales",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

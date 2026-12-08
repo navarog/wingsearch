@@ -1,0 +1,849 @@
+{
+ "bird": "Melospiza lincolnii",
+ "slug": "lincolns-sparrow",
+ "name": "Lincoln's Sparrow",
+ "sources": {
+  "wikipedia": "Lincoln%27s_sparrow",
+  "wikidata": "Q692323"
+ },
+ "why": [
+  "Both sources begin with the same thing: this sparrow keeps out of sight. The article calls it very secretive and little documented, and the 1903 book says it is “not so well known as it might be” and keeps very close in shrubbery. So the lead is the hiding, with the song that gives the bird away, and the book’s figure of the bird beside it.",
+  "The article gives its measurements only in a list, so the length and the spread wings are the 1903 book’s, on one ruler, and the weight is Wikidata’s. The article’s numbers stand where a sentence has them: the clutch, the days on the eggs and in the nest, the song types. The calls are written out in the article, so they stand as its own words in a marked block. The map is the book’s, with three breeding lands and Mexico added from two sentences of the article."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf473",
+  "alt": "An old black-and-white drawing of a small bird perched on a thin, leafy twig, seen from the side with its head to the right. It has a short pointed bill, dark streaks on its back and fine streaks on its breast, and beside it a stem bears a dark, knobbly berry and several small star-shaped husks.",
+  "credit": "From Coues, 1903, vol. 1, p. 417, in the upper part of the page. The picture is signed L. A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The secretive sparrow",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small sparrow often keeps out of sight beneath thick cover on the ground. It can be told by its song, which is sweet and like a wren’s.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a very secretive bird. Even where it is common, people often neither see nor hear it.",
+      "on": [
+       "wp:Vocalizations/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Its skulking, and its liking for places thick with cover, make it hard to say exactly how far its range goes.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A 1903 book calls it “a peculiar species, not so well known as it might be”, and says it keeps very close in shrubbery.",
+      "on": [
+       "name1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "ext"
+       },
+       "whose": "From the same book."
+      },
+      {
+       "kicker": "How heavy, full-grown",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female have the same plumage. A grown bird is olive-brown above, streaked with dark; its breast is light brown with fine streaks, its throat and belly white.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book: how far the buff colour spreads varies a great deal, but a band across the breast always shows.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is brushy country with plenty of cover, often close to water.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It is mainly found in wet thickets, in bogs with shrubs, and in places where moss is the main plant.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "caterpillars"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In winter it lives mostly on small seeds, from grasses and weeds. In the breeding season it feeds mainly on arthropods, such as moths, flies, beetles, spiders and mayflies.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It mostly feeds on the ground, among dense plants. It catches prey in its bill while hopping, and typically swallows it whole.",
+      "on": [
+       "wp:Diet/p1/s4",
+       "wp:Diet/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "typically 3–5 eggs",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "about 12–14 days",
+        "on": [
+         "wp:Reproduction/p1/s6"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest",
+       "stat": {
+        "id": "fledge",
+        "fig": "9–12",
+        "unit": "days",
+        "as": "about 9–12 days",
+        "on": [
+         "wp:Reproduction/p1/s7"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest in early June. It lies on the ground, under thick grass or shrubs: a shallow open cup made of grasses or sedges, well covered.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: greenish-white to pale green, with reddish-brown spots. The eggs are oval.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book: they cannot be told with certainty from a Song Sparrow’s eggs, though on average they are smaller.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs2",
+      "say": "The female lays an egg a day and starts to sit before the last is laid. The male does not sit.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Song and calls",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "As far as is known, only males sing. Their song is sweet and gurgling, like a wren’s; within its genus, Melospiza, it is unique.",
+      "on": [
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "Often it opens with several quick, high notes, then turns into a trill that begins low, jumps up suddenly and then drops.",
+      "on": [
+       "wp:Vocalizations/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Song types of one bird, on average",
+       "stat": {
+        "id": "types",
+        "fig": "3.7",
+        "unit": "types",
+        "as": "average of 3.7 different song types",
+        "on": [
+         "wp:Vocalizations/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "sing1",
+      "say": "It sings only when the breeding season begins, before the eggs are sat on, and most often in the morning.",
+      "on": [
+       "wp:Vocalizations/p1/s7"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p2/s1",
+      "from": "one is an aggressive",
+      "to": "buzzy zeet"
+     },
+     "lead_in": "Its two calls, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "name1",
+       "from": "N. Am. at large",
+       "to": "N. Am. at large"
+      }
+     },
+     {
+      "area": "US-region-south",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "winters in the South",
+       "to": "winters in the South"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "breeds at least from N. New York",
+       "to": "to Arctic regions"
+      },
+      "why": "a limit (“from … to …”): the book says from where to where it breeds, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "in the West S. at least to mountains",
+       "to": "Colorado and California"
+      },
+      "why": "a direction and a limit (“S. at least to”), and what the limit names is mountains"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "S. in winter to Panama",
+       "to": "S. in winter to Panama"
+      },
+      "why": "a limit (“S. … to”): the book says how far south it goes in winter"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole for the book’s “N. Am. at large”, and the South of the United States for its “the South”. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "name1",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Canada"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "US-region-northeast",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "northeastern and western United States"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat_and_distribution/p3/s1",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are a 1903 book’s, but for Canada, Alaska and the Northeast of the United States as breeding lands and Mexico as a winter land, which two sentences of Wikipedia’s add. The west of the United States, where the first line below also has the bird breeding, is not marked as a breeding land.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in mountain zones, the subalpine and the montane, across Alaska, Canada, and the west and north-east of the United States. Towards the east of its range it is less common.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it goes to the southern United States, and on down to Mexico and the north of Central America.",
+      "on": [
+       "wp:Habitat_and_distribution/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it going south in winter as far as Panama.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it a less common bird. It says little has been recorded about it, because it is secretive and breeds only in boreal regions.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "How good a male’s songs are is linked to the shape of his bill: the lower the bill is for its width, the poorer the songs.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A male hatched later in the season tends to have a bill less fit for the kind of song that draws females, and so breeds less well.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On its first day out of the nest a young bird mostly cannot fly. It learns fast: by day six it manages over 10 metres in one flight.",
+      "on": [
+       "wp:Reproduction/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Lincoln of the name is Thomas Lincoln, from Dennysville in Maine. His friend John James Audubon named the bird after him.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Wikipedia’s article says Lincoln shot the bird in Nova Scotia in 1834, on a trip he made with Audubon.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book, which calls the bird Lincoln’s Song Sparrow, says the name is for Thomas Lincoln, “who accompanied Audubon to Labrador in 1833”: another place, and a year earlier.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Melospiza is a genus of three species. The other two are the song sparrow and the swamp sparrow.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The cap is brown, with a grey stripe down the middle; the cheeks are brown on a grey face, with a buff moustache and a narrow ring round the eye.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ],
+   "why": "the page ran long; the book’s figure shows the head, and the look keeps to what tells the bird apart"
+  },
+  {
+   "say": "Its winter homes in the south include tropical forests, forests of pine and oak, swamp forests by the Pacific and dry subtropical scrub.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s4"
+   ],
+   "why": "a list of kinds of forest, hard for a child of ten; Habitat keeps three lines"
+  },
+  {
+   "say": "Lower down, mixed groves, shrubs with willows, and bogs of tamarack and black spruce are places for it too.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ],
+   "why": "the page ran long; the line on wet thickets and bogs says the main thing"
+  },
+  {
+   "say": "It finds its food mostly on the ground and at the foot of willows; for singing it goes up into willow branches and tall trees.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s5"
+   ],
+   "why": "the lines on feeding and on singing say as much"
+  },
+  {
+   "say": "In winter it may now and then come to a bird feeder.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "After leaving the nest the young may still be looked after by their parents for 2–3 weeks more.",
+   "on": [
+    "wp:Reproduction/p1/s7"
+   ],
+   "why": "the page ran long; the days in the nest stand as a figure"
+  },
+  {
+   "say": "Males reach the breeding ground from the middle to the end of May and start singing to win a mate.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "the page ran long; the line on when it sings covers the start of the season"
+  },
+  {
+   "say": "The zeet is generally given from under dense cover; the chip from an open perch, to draw attention, or in a quarrel. Both are used to defend the nest.",
+   "on": [
+    "wp:Vocalizations/p2/s3",
+    "wp:Vocalizations/p2/s4"
+   ],
+   "why": "Song and calls has its four tiles; the block gives the two calls themselves"
+  },
+  {
+   "say": "There is a hoarse, buzzing run of calls as well, used in mating, in quarrels over territory and when a male guards his mate.",
+   "on": [
+    "wp:Vocalizations/p2/s5"
+   ],
+   "why": "a third call, written out in letters a child cannot sound; the block keeps to the two main calls"
+  },
+  {
+   "say": "It has few song types, as the swamp sparrow has, but its song is many-syllabled like a song sparrow’s, where the swamp sparrow’s is simple.",
+   "on": [
+    "wp:Vocalizations/p1/s5",
+    "wp:Vocalizations/p1/s6"
+   ],
+   "why": "a comparison of three birds that needs the other two explained; the figure of the song types stands"
+  },
+  {
+   "say": "Song quality sways which males the females prefer, and so how well a male breeds.",
+   "on": [
+    "wp:Reproduction/p2/s2"
+   ],
+   "why": "the small line under the first fun fact says what follows for a late-hatched male"
+  },
+  {
+   "say": "A young bird looks much like a young swamp sparrow, streaky on the chest.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a mark for telling two young birds apart in the hand; not for a child of ten"
+  },
+  {
+   "say": "Three subspecies are known; some writers would count two of them as one.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "needs “subspecies” explained; Its names keeps to the man and the genus"
+  },
+  {
+   "say": "The article gives dates in May for when its migration starts and dates in August and September for how long it lasts.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s3"
+   ],
+   "why": "the sentence is hard to read: a migration that runs from May to September looks more like the stay on the breeding grounds; told in the doubts"
+  },
+  {
+   "say": "In winter, the article says, it will also eat land animals with backbones when there are any to be had.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "by its look a slip of the article’s for animals without backbones; told in the doubts and not shown"
+  },
+  {
+   "say": "A 1903 book: the bill is blackish, lighter below, and the feet are brownish.",
+   "on": [
+    "size1"
+   ],
+   "why": "a detail of a skin in the hand; the look has its two lines"
+  },
+  {
+   "say": "A 1903 book gives wing and tail as about 2.50 each, the tail rather the shorter.",
+   "on": [
+    "size2"
+   ],
+   "why": "a measure in the book’s inches that is no number of the proved data; the length and the spread wings stand"
+  },
+  {
+   "say": "A 1903 book: the eggs are about 0.75 by 0.55, whitish to greenish-white or brownish-white, usually with coarse blotches.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the egg colour stands on the face, and the book’s measure is in inches inside a quotation"
+  },
+  {
+   "say": "A 1903 book says its nesting is like the Song Sparrow’s.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the small line under the eggs already sets it beside the Song Sparrow"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 4.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page may not show it"
+  },
+  {
+   "say": "Wikidata calls it a bird of the day (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "its source is given only as an item number, and the fact is true of most small birds"
+  },
+  {
+   "say": "It prefers to have dense shrubs close by.",
+   "on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ],
+   "why": "the page ran long; the lead and the first line of Habitat already tell of the cover"
+  },
+  {
+   "say": "On migration it also uses low country, the Great Plains and the Great Basin for example, and towns and suburbs in the east.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s2"
+   ],
+   "why": "the page ran long; two names of regions that a child would need a map for"
+  },
+  {
+   "say": "Usually the nest sits in a hollow of sphagnum moss, or inside a mountain birch or a low willow shrub.",
+   "on": [
+    "wp:Reproduction/p1/s2"
+   ],
+   "why": "the page ran long; the line on the nest says it lies hidden on the ground"
+  },
+  {
+   "say": "It often sings from an open perch, and in flight as well.",
+   "on": [
+    "wp:Vocalizations/p1/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In 2010 one was seen in the Dominican Republic, the first ever recorded there; Haiti’s mountain regions have several records too.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s2"
+   ],
+   "why": "the page ran long; records of single birds, not a part of the range"
+  },
+  {
+   "say": "On migration it passes over a large part of the United States, though not the west.",
+   "on": [
+    "wp:Habitat_and_distribution/p3/s1"
+   ],
+   "why": "the page ran long; the two lines under the map keep to where it breeds and where it winters"
+  },
+  {
+   "say": "Parents do not feed their chicks quite what they eat themselves: grown birds typically eat prey such as spiders, and the chicks get a bigger share of plant food and of prey like grasshoppers.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page ran long; the sentence speaks of levels of a food chain, which the line could only half say"
+  },
+  {
+   "say": "It looks rather like a song sparrow, but is trimmer and smaller, and the streaks on its breast are finer.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the song sparrow is named among its kin"
+  },
+  {
+   "say": "While it migrates, bushes and thickets are its home, especially along rivers and streams.",
+   "on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ],
+   "why": "the page ran long (over 1,000 words on the face); Habitat keeps where it lives, and the range tells of the winter"
+  },
+  {
+   "say": "A 1903 book found it less numerous in the Atlantic States than in the interior and the West.",
+   "on": [
+    "name1"
+   ],
+   "why": "the page ran long; the first line under the map says the same of today: less common towards the east"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Lincoln's sparrow”, the revision of 6 August 2026: no sentence speaks of either. Wikidata, item Q692323, as it stood on 14 November 2026: the status, and nothing on either. Coues, 1903, vol. 1, pp. 416–417: nothing on either."
+  }
+ ],
+ "doubts": [
+  "Size: Wikipedia’s article has its length, weight and wingspan only in a list under “Adult measurements:”, and this page cites sentences alone. So the length and the spread wings are the 1903 book’s (14.0–15.2 cm and 19.7–21.0 cm from its inches) and the weight is Wikidata’s 18.8 g, marked there as an adult weight. All three lie inside the spans of the article’s list. The game card prints a wingspan of 20 cm.",
+  "The clutch: Wikipedia’s sentence has it typically at 3–5. Wikidata’s “litter size” of 4.5 is not shown (a count with a fraction). The 1903 book gives no clutch.",
+  "The name: Wikipedia’s article has Lincoln shooting the bird in Nova Scotia in 1834; the 1903 book’s heading has him going with Audubon to Labrador in 1833, and does not say where the bird was shot. Both stand under Its names, each as its source’s, and the line says they differ in place and year. The page cannot settle it.",
+  "Food: the article’s sentence on winter food ends with land animals that have backbones, eaten when available. Beside the next sentence’s list of insects and spiders this looks like a slip for animals without backbones. The page does not show it.",
+  "Migration dates: the article has a sentence with dates from the middle of May to September for the “migration period”. As written it cannot be told whether these are days of passage or of the stay on the breeding grounds; not used.",
+  "Range: “subalpine and montane zones” is said as “mountain zones, the subalpine and the montane”: plainer words beside the article’s terms, which the page cannot explain from its sources.",
+  "The map, North America: the book’s “N. Am. at large” fills the continent of the map’s set whole, which runs to Panama and holds Greenland and the islands of the Caribbean. The rule of names fills the continent; the line under the legend says it is filled whole for those words.",
+  "The map, the South: the book’s “winters in the South” is read as the Southern States and fills the map’s area “South (United States of America)” as a winter land. That is a judgment: the words could also be read as a direction. The book uses “the West” in the same passage as a name for a part of the country.",
+  "The map, what the book names and the page does not draw: the breeding range is given by its ends (“from N. New York and New England to Arctic regions”, and in the West south “at least to mountains of Colorado and California”), and the winter range by its end at Panama. The book’s “less numerous in the Atlantic States than in the interior and West” compares numbers inside the filled continent; it is not listed among the places not drawn, and stands among the candidates.",
+  "The map, Wikipedia’s places: Canada and Alaska are named outright in the sentence on the breeding range, and so are the north-east and the west of the United States. The Northeast is filled as the smallest area of the set that the words name. The set’s only area for the west, “West (United States of America)”, holds Alaska, which the sentence names apart, and Hawaii, where no source places the bird; it is not filled, and the line under the map says so. Mexico is filled as a winter land by the clause “end”: the sentence has the winter range reaching down to it, and it joins the filled South. The lands of Central America are not filled as winter lands: the sentence names only the north of Central America, and no country.",
+  "The map, the Caribbean: the article has one bird seen in the Dominican Republic in 2010 and several records from Haiti. These are records, not a range; neither land is marked for them, though both lie inside the continent that the book’s words fill.",
+  "The status: no sentence of the article speaks of a status (its box alone has Least Concern), so status_read is empty and nothing stands beside Wikidata’s Least Concern, of the Red List’s edition 2021.3.",
+  "Conservation is thin: the status and one line. Neither the article nor the book speaks of a threat or of numbers rising or falling; the sources say so once (“Looked for, and not found”).",
+  "The picture: the figure stands on p. 417, the second page of the account, and is signed L. A. Fuertes in the picture. The book’s heading names “Figs. 277, 278”, but the lettering under the figure is not among the proved passages, so the hero has no caption.",
+  "Song types: the article gives an average of 3.7 for one bird; the figure’s name says “on average”, since the generator knows no such hedge.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The winter range’s southern end: the article has it reaching the north of Central America, the 1903 book Panama. Both stand under the map, each as its source’s.",
+  "The title of the lead: “The secretive sparrow” keeps to the article’s own word for the bird; a title that said the bird “keeps hidden” would have dropped the article’s “often”.",
+  "Length: 53 statements and 1,002 words on the face. A first form had 59 statements and 1,199 words; six statements and four further sentences were cut for length, and all ten stand among the candidates. Range, with the map’s legend and the lines under it, takes 217 of the words."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,13 @@
+{
+ "bird": "Sula nebouxii",
+ "fills": [
+  {
+   "area": "su-ECG",
+   "kind": "breeds",
+   "words": "Galápagos Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

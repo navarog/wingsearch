@@ -1,0 +1,26 @@
+{
+ "bird": "Upupa epops",
+ "files": {
+  "sections/wikipedia/Common_hoopoe.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_hoopoe",
+   "fetched": "2026-12-06T15:16:16Z",
+   "bytes": 342622,
+   "sha256": "b534e06e1bbe1604b0467b10d36c9255c17fb58b007c36c82bd3e515562369c6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25247.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25247.json",
+   "fetched": "2026-12-05T05:24:08Z",
+   "bytes": 219451,
+   "sha256": "d7ba64ad55fe55f2d52e4852121a7a48666246cf0a45b6fe0623330b4bda7620",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25247.html": {
+   "url": "https://www.wikidata.org/wiki/Q25247",
+   "fetched": "2026-12-06T15:16:26Z",
+   "bytes": 770263,
+   "sha256": "405742c1e38c27c2476694ce0a6a0909db5000816a7d3d817534ba5c23238cb4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

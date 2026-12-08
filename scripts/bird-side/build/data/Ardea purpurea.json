@@ -1,0 +1,873 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ardea purpurea",
+ "common": "Purple Heron",
+ "card": {
+  "id": 415,
+  "common": "Purple Heron",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 135,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "This patient predator is most active at dawn and dusk, waiting motionless before stabbing its prey.",
+  "power": "Choose any 2 [die]. Roll them up to 3 times. Each time, if you roll at least 1 [invertebrate] or [fish], cache 1 here. If not, stop and return all food cached here this turn.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 599,
+   "page": "369",
+   "lines": [
+    [
+     599,
+     2
+    ],
+    [
+     599,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 599,
+     "page": "369",
+     "text_layer": "THE PURPLE HERON. Ardea purpurea, Linnaeus.",
+     "text": "THE PURPLE HERON. Ardea purpúrea, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Ardea purpurea",
+       "scan": "Ardea purpúrea"
+      },
+      {
+       "text_layer": "Linnaeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Purple Heron”, Ardea purpurea, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n598/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 599,
+   "page": "369",
+   "lines": [
+    [
+     599,
+     17
+    ],
+    [
+     600,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 599,
+     "page": "369",
+     "text_layer": "Its nestingplaces nearest to our shores are in Holland, where it is still by no",
+     "text": "Its nesting-places nearest to our shores are in Holland, where it is still by no",
+     "differences": [
+      {
+       "text_layer": "nestingplaces",
+       "scan": "nesting-places"
+      }
+     ]
+    },
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "means uncommon, though lately interfered with by drainage; but, while principally a visitor on passage to Belgium, it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France.",
+     "text": "means uncommon, though lately interfered with by drainage; but, while principally a visitor on passage to Belgium, it breeds in considerable numbers in the marshy districts of the Loire, and in some parts of the south and east of France.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n598/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n598/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     4
+    ],
+    [
+     600,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "In the Spanish Peninsula it nests freely, as it does also from Central Germany to the swampy parts of Southern Russia; migrating, as a rule, in the cold season from all the countries on the northern side of the Mediterranean.",
+     "text": "In the Spanish Peninsula it nests freely, as it does also from Central Germany to the swampy parts of Southern Russia; migrating, as a rule, in the cold season from all the countries on the northern side of the Mediterranean.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     8
+    ],
+    [
+     600,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "It is found in ^Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa, while in Abyssinia it has been obtained at an elevation of 9,000 ft., and it inhabits suitable localities down to Cape Colony and Madagascar.",
+     "text": "It is found in Madeira, the Canaries (rarely) and Cape Verde Islands, as well as in Northern Africa, while in Abyssinia it has been obtained at an elevation of 9,000 ft., and it inhabits suitable localities down to Cape Colony and Madagascar.",
+     "differences": [
+      {
+       "text_layer": "^Madeira",
+       "scan": "Madeira"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     14
+    ],
+    [
+     600,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "Its breeding-places are usually difficult of access, being situated in flooded swamps, or in the midst of dense masses of reeds.",
+     "text": "Its breeding-places are usually difficult of access, being situated in flooded swamps, or in the midst of dense masses of reeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     15
+    ],
+    [
+     600,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "Mr. Philip Crowley describes the nests at the Naarden Meer, near Amsterdam, as placed about three feet above the water, and made by bending down twelve or fifteen reeds to form a platform, on which some smaller pieces were arranged crosswise, and this agrees with my experience in Spain.",
+     "text": "Mr. Philip Crowley describes the nests at the Naarden Meer, near Amsterdam, as placed about three feet above the water, and made by bending down twelve or fifteen reeds to form a platform, on which some smaller pieces were arranged crosswise, and this agrees with my experience in Spain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     20
+    ],
+    [
+     600,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "The bluish-green eggs, usually 3 in number, are smaller than those of the Common Heron: measurements 2' 2 by I \"5 in.",
+     "text": "The bluish-green eggs, usually 3 in number, are smaller than those of the Common Heron: measurements 2·2 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "2' 2 by I \"5 in",
+       "scan": "2·2 by 1·5 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     22
+    ],
+    [
+     600,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "In its habits the Purple Heron is shy, and crepuscular or even nocturnal in its time of feeding.",
+     "text": "In its habits the Purple Heron is shy, and crepuscular or even nocturnal in its time of feeding.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     23
+    ],
+    [
+     600,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "From the thinness of the long snake-like neck, the birds are with difficulty distinguished when they are standing in a reed-margined lake, nearly up to the belly in water; for their bodies, in the shimmering sunlight, exactly resemble tussocks of rushes.",
+     "text": "From the thinness of the long snake-like neck, the birds are with difficulty distinguished when they are standing in a reed-margined lake, nearly up to the belly in water; for their bodies, in the shimmering sunlight, exactly resemble tussocks of rushes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     27
+    ],
+    [
+     600,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "The note is more guttural than that of its congener.",
+     "text": "The note is more guttural than that of its congener.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     28
+    ],
+    [
+     600,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "The food consists of small mammals, reptiles, fishes (especially eels) and aquatic insects.",
+     "text": "The food consists of small mammals, reptiles, fishes (especially eels) and aquatic insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     36
+    ],
+    [
+     600,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "Length about -^2) '\"• (bill 6 in.); wing i4'25.",
+     "text": "Length about 33 in. (bill 6 in.); wing 14·25.",
+     "differences": [
+      {
+       "text_layer": "-^2) '\"•",
+       "scan": "33 in."
+      },
+      {
+       "text_layer": "i4'25",
+       "scan": "14·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     37
+    ],
+    [
+     600,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "bill 6 in.",
+     "text": "bill 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "label": "Bill",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "length1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     36
+    ],
+    [
+     600,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "Length about -^2) '\"•",
+     "text": "Length about 33 in.",
+     "differences": [
+      {
+       "text_layer": "-^2) '\"•",
+       "scan": "33 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "label": "Length",
+   "value": "33",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "83.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     36
+    ],
+    [
+     600,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "Length about -^2) '\"• (bill 6 in.); wing i4'25",
+     "text": "Length about 33 in. (bill 6 in.); wing 14·25",
+     "differences": [
+      {
+       "text_layer": "-^2) '\"•",
+       "scan": "33 in."
+      },
+      {
+       "text_layer": "i4'25",
+       "scan": "14·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "14·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     30
+    ],
+    [
+     600,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "The adult has the crown and long plumes glossy purplish-black; cheeks and sides of the neck fawn-colour, streaked with bluish-black; back and wing-coverts dark slate-grey; elongated filamentous dorsal feathers chestnut; tail grey; neck reddish-buff with a line of black down each side, terminating in a mass of chestnut, grey and black elongated feathers; under wing-coverts chestnut; breast rich maroon-red; thighs rufous; bill yellow; toes very long.",
+     "text": "The adult has the crown and long plumes glossy purplish-black; cheeks and sides of the neck fawn-colour, streaked with bluish-black; back and wing-coverts dark slate-grey; elongated filamentous dorsal feathers chestnut; tail grey; neck reddish-buff with a line of black down each side, terminating in a mass of chestnut, grey and black elongated feathers; under wing-coverts chestnut; breast rich maroon-red; thighs rufous; bill yellow; toes very long.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 600,
+   "page": "370",
+   "lines": [
+    [
+     600,
+     37
+    ],
+    [
+     600,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 600,
+     "page": "370",
+     "text_layer": "The sexes are alike in plumage, but the male is the larger.",
+     "text": "The sexes are alike in plumage, but the male is the larger.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n599/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "nest1",
+     "range2",
+     "nest2",
+     "size1",
+     "nest3",
+     "food1",
+     "habitat3",
+     "voice1",
+     "food2",
+     "size2",
+     "number1",
+     "length1",
+     "wing1",
+     "look1",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 599,
+   "parts": [
+    [
+     "Although the Purple",
+     "Scilly Islands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 599,
+   "parts": [
+    [
+     "The Purple Heron",
+     "and Poland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 600,
+   "parts": [
+    [
+     "In Asia, to the",
+     "fore neck."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 600,
+   "parts": [
+    "In winter the long plumes are absent."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "nest1",
+  "range2",
+  "nest2",
+  "size1",
+  "nest3",
+  "food1",
+  "habitat3",
+  "voice1",
+  "food2",
+  "size2",
+  "number1",
+  "length1",
+  "wing1",
+  "look1",
+  "sexes1"
+ ]
+}

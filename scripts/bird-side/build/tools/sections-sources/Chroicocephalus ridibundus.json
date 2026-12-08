@@ -1,0 +1,26 @@
+{
+ "bird": "Chroicocephalus ridibundus",
+ "files": {
+  "sections/wikipedia/Black-headed_gull.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-headed_gull",
+   "fetched": "2026-12-06T17:05:28Z",
+   "bytes": 385539,
+   "sha256": "4508205c231e0e11ffa8b0cd4550f84b38a40213af1d4657ad0584e82c3516fc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25634.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25634.json",
+   "fetched": "2026-12-06T17:05:59Z",
+   "bytes": 202159,
+   "sha256": "4d04875f919d52728709b69714d58305bac67772e6fd8489d29b4592722633eb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25634.html": {
+   "url": "https://www.wikidata.org/wiki/Q25634",
+   "fetched": "2026-12-06T17:05:44Z",
+   "bytes": 713525,
+   "sha256": "e2daf38f9c7387c5ef2d98c7fee6bb76db3098b4721eaf21a2a394433666cee2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

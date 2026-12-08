@@ -1,0 +1,886 @@
+{
+ "bird": "Sturnus vulgaris",
+ "slug": "common-starling",
+ "name": "Common Starling",
+ "sources": {
+  "wikipedia": "Common_starling",
+  "wikidata": "Q25469"
+ },
+ "why": [
+  "The lead is the flock: Wikipedia has huge flocks near the roosts, moving like one body without a leader, and the 1899 book already lists the gathering at roosting time among the things the bird is known for. The voice, which copies other sounds, comes second and stands under Behaviour and voice.",
+  "Where the sources give numbers they are drawn: the length against the spread wings, a day’s food against the bird’s own weight, the song types against the clicks. The map is the 1899 book’s Europe, with three places from one sentence of Wikipedia’s; the lands where people released the bird are told in a line and not filled."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf413",
+  "alt": "An old black-and-white engraving of two birds with long, pointed bills, in front of a pointed stone arch with ivy leaves beside it. The nearer bird stands on a rock, seen from the side, and its dark feathers are covered with small pale spots; the bird behind it is pale and plain, without spots.",
+  "credit": "From Saunders, 1899, p. 227, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The murmuration",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Starlings are very sociable, above all in autumn and winter. Near their roosts they may form huge, noisy flocks: murmurations.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In flight a flock forms a tight ball. It often swells, shrinks and changes shape, and seems to have no leader.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Each bird steers by its nearest neighbours, changing speed and direction as they move.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Flying so close is thought to guard them against attacks by peregrine falcons, Eurasian sparrowhawks and other birds of prey.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Very large roosts, in woods, reedbeds or city centres, can hold as many as 1.5 million birds.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–23",
+        "unit": "cm",
+        "as": "19–23 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "31–44",
+        "unit": "cm",
+        "as": "31–44 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "58–101",
+        "unit": "g",
+        "as": "58–101 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are black with a purple or green gloss, sprinkled with white, most of all in winter.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The spots are pale tips of fresh feathers, grown after the late-summer moult. By the breeding season the white tips have largely worn off.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill turns from black in winter to yellow in summer. Its legs are pink; young birds are browner than adults.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Starlings prefer towns and suburbs, where man-made structures and trees give them enough places to nest and to roost.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "They commonly feed on short grass, where food is easy to find: on airfields and golf courses, playing fields, pastures and farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “berries” are an 1899 book’s words; “seeds” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is insects and other small creatures, such as spiders, moths, beetles, bees, wasps and ants.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It also takes snails, earthworms, lizards and small amphibians and, given the chance, fruit, seeds, grain, nectar and food waste.",
+      "on": [
+       "wp:Feeding/p1/s3",
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "A starling’s weight"
+       },
+       {
+        "label": "Caged birds: animal food a day",
+        "stat": {
+         "id": "eats-animal",
+         "fig": "7–23",
+         "unit": "g",
+         "as": "7–23 g",
+         "on": [
+          "wp:Benefits_and_problems/p5/s3"
+         ]
+        }
+       },
+       {
+        "label": "Caged birds: plant food a day",
+        "other": true,
+        "stat": {
+         "id": "eats-plant",
+         "fig": "20–40",
+         "unit": "g",
+         "as": "20–40 g",
+         "on": [
+          "wp:Benefits_and_problems/p5/s3"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "four or five glossy, pale blue eggs",
+        "on": [
+         "wp:lead/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "4–7 pale blue eggs",
+         "to": "4–7 pale blue eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wpw": "wp:Breeding/p2/s1",
+        "from": "thirteen days"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The untidy nest sits in a hole, natural or man-made. It is typically made of twigs, straw and dry grass, lined with wool, feathers and soft leaves.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:Nesting/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale blue, now and then white, and commonly glossy. If one is lost during laying, the female lays another.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book: when eggs were taken away one after another, as many as forty were got from one nest in a season.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The chicks hatch blind and naked and spend three weeks in the nest, fed all the time by both parents.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song mixes tuneful sounds with machine-like noises, and often weaves in snatches copied from other birds and from sounds of nature or of people.",
+      "on": [
+       "wp:Song_and_calls/p1/s1",
+       "wp:Song_and_calls/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "In some cases a wild bird was found copying a sound after hearing it a single time.",
+      "on": [
+       "wp:Song_and_calls/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Song types a skilled singer has",
+        "stat": {
+         "id": "songs",
+         "fig": "35",
+         "unit": "types",
+         "as": "up to 35 variable song types",
+         "on": [
+          "wp:Song_and_calls/p1/s9"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Click types a skilled singer has",
+        "other": true,
+        "stat": {
+         "id": "clicks",
+         "fig": "14",
+         "unit": "types",
+         "as": "as many as 14 types of clicks",
+         "on": [
+          "wp:Song_and_calls/p1/s9"
+         ],
+         "q": "up to"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "probe1",
+      "say": "It sticks its bill into the soil and then opens it: a way to look for hidden food.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "probe1b",
+      "say": "Enlarged jaw muscles open the bill, and a narrow skull lets the eye move forward to look along it.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range5",
+       "from": "Throughout Europe our Starling is, with few exceptions, generally distributed",
+       "to": "Throughout Europe our Starling is, with few exceptions, generally distributed"
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "generally distributed throughout the United Kingdom",
+       "to": "generally distributed throughout the United Kingdom"
+      }
+     },
+     {
+      "area": "su-ESC",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "range5",
+       "from": "it reaches the Canaries",
+       "to": "it reaches the Canaries"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "range5",
+       "from": "it is a visitor",
+       "to": "during the cold season"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "In Norway the species occurs as high as Tromsö",
+       "to": "it does not exceed 57° N. lat."
+      },
+      "why": "limits: the book says how far north the bird goes in Norway, in the Urals and across Siberia; the Urals are a range of mountains as well"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range5",
+       "from": "breeds as far south as the central provinces of Italy",
+       "to": "breeds as far south as the central provinces of Italy"
+      },
+      "why": "a limit (“as far south as”) of where the bird breeds"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "the Mediterranean basin",
+       "to": "the Mediterranean basin"
+      },
+      "why": "the basin of a sea, and no area of the map’s set has that name; the book has the bird there as a visitor in the cold season"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says “with few exceptions”; Ireland lies inside it. The Canary Islands are drawn as a winter land: the book has the bird reach them in the cold season.",
+    "on": [
+     "range5",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-northern-africa",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "northern Africa"
+     }
+    },
+    {
+     "area": "IND",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "India"
+     }
+    },
+    {
+     "area": [
+      "ISR",
+      "SYR",
+      "IRN",
+      "IRQ"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Israel, Syria, Iran, and Iraq"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899, but for Northern Africa, India, Iran, Iraq, Israel and Syria: each is filled whole for a sentence of Wikipedia’s. Nepal and north-western China, named in the first line below, are not drawn, nor are the lands where people released the bird.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to Eurasia: all of Europe, Africa’s north between Morocco and Egypt, the Middle East, India (mostly its north), Nepal and north-western China.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Starlings of Europe’s west and south and of south-western Asia stay all year. North-eastern ones fly south and west for the winter: to other parts of the breeding range, and beyond it to North Africa and Iberia.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People took the starling to other lands. It has settled in North America, South Africa, Australia, New Zealand, Fiji and on several Caribbean islands.",
+      "on": [
+       "wp:Introduced_populations/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Several countries have red-listed the starling, because its numbers there fell by more than half.",
+      "on": [
+       "wp:Status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In 2004 the world’s starlings were estimated at 310 million. Their number, it is thought, is not falling by much.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Since the 1980s starlings have grown fewer in parts of Europe’s north and west: chicks find fewer of the small grassland creatures they need.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Between 1966 and 2004 the United Kingdom lost over 80% of its starlings.",
+      "on": [
+       "wp:Status/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "On average a starling lives about 2–3 years. The oldest on record reached 22 years and 11 months.",
+      "on": [
+       "wp:Breeding/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In London in 1949 the clock of Big Ben stopped: so many birds had landed on its hands.",
+      "on": [
+       "wp:Control/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Mozart had a starling as a pet. It could sing a part of his G major concerto for piano.",
+      "on": [
+       "wp:In_science_and_culture/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The bird came from a shop. He bought it when he heard, in its song, a phrase of his own: from a work he had written six weeks before, which nobody had yet performed in public.",
+      "on": [
+       "wp:In_science_and_culture/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "About 60 starlings were set free in New York’s Central Park in 1890. By an estimate, North America’s starlings have multiplied to 150 million.",
+      "on": [
+       "wp:North_America/p1/s2",
+       "wp:North_America/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People in Ireland and Great Britain just call it the starling; North Americans know it as the European starling.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The older English name was “stare”; an 1899 book still gives both. “Starling”, on record from the 11th century, at first meant only the young bird.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Denmark, flocks of over a million may be seen in spring above the marshes of south-western Jutland; local people call the sight “sort sol”, black sun.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s3"
+   ],
+   "why": "the lead has four tiles already, and this is the same sight in one more place"
+  },
+  {
+   "say": "The wings of a flock in flight make a whooshing sound that carries hundreds of metres.",
+   "on": [
+    "wp:Song_and_calls/p4/s7"
+   ],
+   "why": "the page ran long; the lead keeps to what the flock looks like"
+  },
+  {
+   "say": "A migrating starling can reach a speed of 60–80 km/h.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the page ran long; the same sentence gives a distance without saying over what time"
+  },
+  {
+   "say": "A male without a mate starts a nest and often decorates it with flowers and fresh green plants; the female later takes them out.",
+   "on": [
+    "wp:Nesting/p1/s1"
+   ],
+   "why": "a good fact, left out for length: Nesting has four tiles and the fun facts are three"
+  },
+  {
+   "say": "An 1899 book finds the nest usually in a hole of a tree, cliff, bank or wall, and also in chimneys, water-pipes and under eaves.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article’s line on the nest says where it is; Nesting is full"
+  },
+  {
+   "say": "An 1899 book adds voles, and the eggs and young of other birds, to what it eats.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the book’s words stand under two of the food pictures"
+  },
+  {
+   "say": "An 1899 book describes the male in summer as glossy black with purple and green reflections and a lemon-yellow bill.",
+   "on": [
+    "size1"
+   ],
+   "why": "agrees with the article’s lines on the look, which stand on the face"
+  },
+  {
+   "say": "An 1899 book measured the bird at 21.8 cm and its folded wing at 13.2 cm.",
+   "on": [
+    "number2",
+    "number1"
+   ],
+   "why": "the length lies inside the article’s span, which stands on the face; the folded wing is a measure for a museum, not for a child"
+  },
+  {
+   "say": "An old Welsh tale has a tamed starling that was taught words, and Pliny the Elder made the claim that starlings can learn whole sentences.",
+   "on": [
+    "wp:In_science_and_culture/p2/s2",
+    "wp:In_science_and_culture/p2/s3"
+   ],
+   "why": "about what people wrote more than about the bird; Mozart’s pet is the better story of the same gift"
+  },
+  {
+   "say": "Three years on the bird died, and Mozart gave it an elaborate funeral.",
+   "on": [
+    "wp:In_science_and_culture/p3/s4"
+   ],
+   "why": "the fun fact has its smaller line already"
+  },
+  {
+   "say": "Two broods in a year is typical for a pair, three the most.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "Around the world it lives from sea cliffs up to 1,900 m above the sea, in the mountains.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ],
+   "why": "the page ran long; Habitat keeps to where most starlings are met"
+  },
+  {
+   "say": "It walks or runs on the ground and does not hop.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "the page ran long; Behaviour and voice has the song and the way of feeding"
+  },
+  {
+   "say": "In summer the base of a male’s bill is blue-grey and that of a female’s is pink.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "a detail for a birdwatcher; the line on the bill keeps to winter and summer"
+  },
+  {
+   "say": "Droppings under a big roost may pile up 30 cm deep and kill the trees.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ],
+   "why": "the page ran long; the lead says how big a roost can be"
+  },
+  {
+   "say": "Western Australia has largely kept the bird out; in three decades the control there cost 55,000 birds their lives.",
+   "on": [
+    "wp:Australia/p1/s7",
+    "wp:Australia/p1/s8"
+   ],
+   "why": "about people’s fight against the bird in one state; Range names the lands it settled in"
+  },
+  {
+   "say": "A list of the world’s worst invaders, kept by the IUCN, includes the starling.",
+   "on": [
+    "wp:Benefits_and_problems/p2/s4"
+   ],
+   "why": "a child would take it for the bird’s Red List status, which is another thing; named among the status sentences read"
+  },
+  {
+   "say": "Wikidata gives a wingspan of 0.38 metre.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "it lies inside the article’s span of 31–44 cm, which stands on the face"
+  },
+  {
+   "say": "Its scientific name is made of the Latin words for “common” and for “starling”; Carl Linnaeus first described the bird in 1758.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "the page ran long; Its names keeps the English names"
+  },
+  {
+   "say": "As early as the 16th century “starling” had largely taken the place of “stare” for birds of every age.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "the page ran long; the line on the names stops at what the word first meant"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article’s Description gives 19–23 cm, its opening about 20 cm; the 1899 book’s 8·6 inches is 21.8 cm and lies inside the span. The span stands on the face; the book’s measure is among the candidates.",
+  "The wingspan: the article’s 31–44 cm stands alone. Wikidata’s 0.38 metre (its source is a paper on flight speeds) and the card’s 38 lie inside it and are not shown.",
+  "The clutch: the article’s opening says four or five eggs, and its Breeding section says the same with the word “normally”; the 1899 book says 4–7. Both are shown. Wikidata’s “litter size” is 2, from a paper on clutch sizes: it agrees with neither and is not shown.",
+  "Days on the eggs: the article’s opening says two weeks, its Breeding section thirteen days. The page shows the thirteen days, as Wikipedia’s own words (the generator reads number words only up to twelve, so it cannot stand as a plain figure).",
+  "How many starlings: one sentence of the article gives 310 million for 2004, another says more than 310 million and names no year. The page says 310 million for 2004. For North America the article has 150 million in one place and 140 million for the United States in 2005 in another; the fun fact uses the first.",
+  "The lead: the flock is taken as what the bird is known for; the copying of sounds, which the article’s opening also makes much of, stands under Behaviour and voice and in the fun fact on Mozart.",
+  "Big Ben: the article’s sentence says “birds”; the paragraph around it is about starling roosts in cities. The fun fact says “birds”, as the sentence does.",
+  "Mozart: the reader tool cuts the article’s sentence at the catalogue number of the concerto, so the fun fact names the key and no number.",
+  "The map, Europe: the book’s words fill the continent whole, which in the map’s set holds Iceland and reaches the Urals; the book says “with few exceptions” and names none. The article has the bird breeding in Iceland since 1935, so Iceland stays filled.",
+  "The map, the lands inside Europe: the United Kingdom is listed for the book’s own first words. Ireland (named for the bird’s increase and for its winter quarters) is not listed by itself: it lies inside the filled Europe, and the line under the legend says so. Norway is named only for how far north the bird goes, which is a limit, and stands among the places not drawn; it too lies inside the filled Europe.",
+  "The map, the Canaries: the book has the bird reach them in the cold season, as a visitor. The page reads that as a place where the bird is in winter and fills the islands as “Winters”. The article’s table of subspecies, which is no sentence, puts the bird on the Canary Islands without a season.",
+  "The map, Wikipedia’s places: Northern Africa, India, Iran, Iraq, Israel and Syria are filled as “Lives” for the one sentence that lists the native range. “Northern Africa” is the name of the set’s own area (clause “named”, as for the four lands of the Middle East). India is filled whole by the clause “part”: the sentence has the bird mainly in the north; a second reader would not take the clause “named” for it. Not added, to keep to about six areas: Nepal and the north-west of China, which the same sentence names. Not added by the rule: the Maldives (the sentence only has the bird extend into them), western Mongolia (an end of the range), Iberia as a winter land (inside the filled Europe), and every land where the bird was introduced.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same twice and names no year. The article’s sentence on red lists of several countries is not among the sentences the generator finds by its words; the writer found it, and the page shows it beside the status in the page’s own words. It names no country.",
+  "Not used from Wikidata: “endemic to”, given for six wetlands of India, which cannot be meant of a bird that lives across Europe and Asia; the range map image (no source of its own, and a page reads nothing from a map of someone else’s); “diel cycle: diurnality”, whose source is given only as an item number; the “main food source” statements, which name no source.",
+  "The word “roost” is used without an explanation; the sources give none that a line could rest on.",
+  "Length: 59 statements and about 1,140 words on the face, above the guide’s aim; the map with its legend and its two lines takes about 250 of them. What was cut for length is among the candidates.",
+  "The food eaten in a day: the article gives the two amounts for caged starlings in trials. The rows of the ruler say “caged birds”; a second reader would not take the amounts for wild birds."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s2",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Benefits_and_problems/p2/s4",
+   "why": "it names a list of invasive species that the IUCN keeps, not a Red List status of the bird, and no year"
+  }
+ ]
+}

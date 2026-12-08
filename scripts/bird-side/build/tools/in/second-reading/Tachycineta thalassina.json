@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "g-1": {
+   "same": true,
+   "note": "stress mark in print is a prime-like accent (TACHYCINE′TA); words use a straight apostrophe in the same place. Greek 'ταχυκίνητος' agrees letter for letter; the acute on the iota is small but visible.",
+   "words": "TACHYCINE'TA. (Gr. ταχυκίνητος, tachukinetos, moving rapidly.) Iris Swallows. Violet-velvet Swallows."
+  },
+  "s-1": {
+   "same": true,
+   "note": "stress mark in print is a prime-like accent (thalas′sina); words use a straight apostrophe in the same place. Greek 'θαλάσσινος' agrees letter for letter; the acute on the second alpha is small but visible.",
+   "words": "T. thalas'sina. (Gr. θαλάσσινος, thalassinos, sea-green.) Violet-green Swallow."
+  },
+  "open-1": {
+   "same": true,
+   "words": "A lovely species."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 3–6, colorless."
+  },
+  "look-1": {
+   "same": true,
+   "note": "Sign in print is the male sign ('Adult' ends one line, the sign begins the next). 'velvety-' stands at a line end with 'green,' on the next line; the words keep the hyphen (compound 'velvety-green'), which matches the print's other colour compounds; not counted as a difference.",
+   "words": "Adult ♂: Entire under parts, including sides of head to just above eyes, and an enlarged fluffy tuft on flanks tending to join its fellow over rump, pure silky white. Upper parts rich velvety-green, mixed with a little violet-purple; crown of head similar, but rather greenish-brown, with purplish tinge."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 4.50–5.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 11.50–12.50"
+  },
+  "range-1": {
+   "same": true,
+   "words": "Middle and Western Provinces, U. S., and adjoining portions of British America; E. to the"
+  },
+  "range-2": {
+   "same": true,
+   "words": "Upper Missouri, N. to the Yukon, S. in winter to Costa Rica. Breeds throughout its range, and winters extralimital."
+  },
+  "fam-1": {
+   "same": true,
+   "note": "the print has the ligature Æ in HIRUNDINIDÆ, as in the words; a space before the colon is spacing only",
+   "words": "Family HIRUNDINIDÆ: Swallows."
+  },
+  "feet-1": {
+   "same": true,
+   "note": "the word 'ill-adapted' is divided at the line end in the print ('ill-' / 'adapted'); the words have it with the hyphen, so the print alone does not show whether the hyphen belongs to the word. 'foot-hold' has its hyphen within a line in the print",
+   "words": "Feet short, small, and weak, ill-adapted to secure foot-hold, and very badly formed for walking. Swallows scarcely use their feet for locomotion, relying mainly upon their prowess of pinion."
+  },
+  "flight-1": {
+   "same": true,
+   "words": "Swallows are insectivorous, and therefore migratory in cold and temperate latitudes; unsurpassed in powers of flight, they are enabled to pass with ease and swiftness from one country to another, as the state of the weather may require."
+  },
+  "adage-1": {
+   "same": true,
+   "note": "'well-known' has its hyphen within a line in the print; the quotation marks are curly in the print and in the words, with the full stop inside the closing mark",
+   "words": "With us a few warm days in February and March often allure them northward, only to be driven back again by the cold, giving rise to the well-known adage: “One Swallow does not make a summer.”"
+  },
+  "holes-1": {
+   "same": true,
+   "note": "the word 'following' is divided at the line end in the print ('follow-' / 'ing'); the words have it in one piece. The print ends with a colon followed by a long dash, as in the words",
+   "words": "The nesting of our Swallows now presents the following categories of method: —"
+  },
+  "holes-2": {
+   "same": true,
+   "note": "the three names are in italics in the print",
+   "words": "2. Holes in trees or rocks not made by the birds, fairly furnished with soft material: Progne subis, Tachycineta bicolor, T. thalassina."
+  },
+  "opaque-1": {
+   "same": true,
+   "words": "These rich colors opaque, without gloss or sheen; wings and tail blackish, with violet and purplish gloss."
+  },
+  "female-1": {
+   "same": true,
+   "note": "the print has the sign ♀ after 'The', as in the words",
+   "words": "The ♀, and immature birds in general, differ simply in less purity and intensity of colors of upper parts."
+  },
+  "young-1": {
+   "same": true,
+   "note": "the word 'appear' is divided at the line end in the print ('ap-' / 'pear'); the words have it in one piece. 'mouse-gray' has its hyphen within a line in the print",
+   "words": "Very young birds are like T. bicolor, though smaller, being dark mouse-gray above and white below. But traces at least of the special tints speedily appear."
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Sitta carolinensis",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf333",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a bird’s head and neck, seen from the side and facing right, with a long, straight, sharply pointed bill. The top of the head is black, from above the eye to the back of the neck; the face around the round eye, the throat and the front of the neck are white.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white line engraving of a bird's head and neck in profile, facing right, with a long, straight, sharply pointed bill; the cap is black over the eye and down the back of the neck, and the face around the round eye, the throat and the front of the neck are white. Everything the description says can be seen, and it names nothing that is not there. It leaves out that the black cap reaches forward to the base of the bill, that the bill is tilted slightly upward, that bristly feathers stand at the base of the bill and on the chin, that a beaded ring surrounds the eye, and that the figure ends at the neck and carries no lettering.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf333",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 277, in the upper part of the page. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C., the initials of Elliott Coues.",
+   "agrees": true,
+   "remark": "The top of the page reads 'SITTIDAE: NUTHATCHES.' with the printed number 277, and the figure stands in the upper right of the page beside the first paragraph, so the page number and 'the upper part of the page' both hold. The printed caption under the figure reads 'Fig. 136. - Carolina Nuthatch, nat. size. (Ad. nat. del. E. C.)', as the credit quotes; these initials stand in the caption only, and I found no name, initials or monogram on the engraving itself in any of the four quarters. That the book is Coues, 1903, vol. 1, and that E. C. stands for Elliott Coues, cannot be seen on these pictures; I judged the rest.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  }
+ ]
+}

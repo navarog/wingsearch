@@ -1,0 +1,515 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Elanus axillaris",
+ "common": "Black-Shouldered Kite",
+ "card": {
+  "id": 275,
+  "common": "Black-Shouldered Kite",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 87,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "In their mating display, a female kite will grab food from a male’s talons while flipping upside-down.",
+  "power": "Reset the birdfeeder and gain 1 [rodent], if there is one. You may give it to another player; if you do, lay up to 3 [egg] on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 67,
+   "page": "53",
+   "lines": [
+    [
+     67,
+     23
+    ],
+    [
+     67,
+     25
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "53",
+     "text_layer": "Sp. 23. ELANUS AXILLARIS. V BLACK-SHOULDERED KITE.",
+     "text": "Sp. 23. ELANUS AXILLARIS. Black-shouldered Kite.",
+     "differences": [
+      {
+       "text_layer": "AXILLARIS. V BLACK-SHOULDERED KITE.",
+       "scan": "AXILLARIS. Black-shouldered Kite."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Black-shouldered Kite”, Elanus axillaris",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n66/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the headings of the same book’s other birds in this build are (“Wedge-tailed Eagle.”, “Lewin’s Honey-eater.”). The “V” of the text layer is a pencilled tick between the two lines of the heading, not print.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "gould1865-1",
+   "leaf": 67,
+   "page": "53",
+   "lines": [
+    [
+     67,
+     10
+    ],
+    [
+     67,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "53",
+     "text_layer": "Genus ELANUS, Savigny.",
+     "text": "Genus ELANUS, Savigny.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Elanus, Savigny: the group the book puts this bird in",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n66/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 67,
+   "page": "53",
+   "lines": [
+    [
+     67,
+     31
+    ],
+    [
+     68,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "53",
+     "text_layer": "The Hlanus azillaris is a summer visitant to the southern portions of the Australian continent, over which it is very widely but thinly dispersed, being found at Swan River on",
+     "text": "The Elanus axillaris is a summer visitant to the southern portions of the Australian continent, over which it is very widely but thinly dispersed, being found at Swan River on",
+     "differences": [
+      {
+       "text_layer": "Hlanus azillaris",
+       "scan": "Elanus axillaris"
+      }
+     ]
+    },
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "the west coast, at Moreton Bay on the east, and over all the intervening country.",
+     "text": "the west coast, at Moreton Bay on the east, and over all the intervening country.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n66/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n66/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 68,
+   "page": "54",
+   "lines": [
+    [
+     68,
+     3
+    ],
+    [
+     68,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "In its disposition it is much less courageous than the other members of the Australian Falconide, and, as its feeble bill and legs would indicate, lives more on insects and reptiles than on birds or quadrupeds.",
+     "text": "In its disposition it is much less courageous than the other members of the Australian Falconidæ, and, as its feeble bill and legs would indicate, lives more on insects and reptiles than on birds or quadrupeds.",
+     "differences": [
+      {
+       "text_layer": "Falconide,",
+       "scan": "Falconidæ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 68,
+   "page": "54",
+   "lines": [
+    [
+     68,
+     7
+    ],
+    [
+     68,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "I very often observed it flying above the tops of the highest trees, and where it appeared to be hawking about for insects; it was also seen perched upon the dead and leafless branches of the Hucalypti, particularly such as were isolated from the other trees of the forest, whence it could survey all around.",
+     "text": "I very often observed it flying above the tops of the highest trees, and where it appeared to be hawking about for insects; it was also seen perched upon the dead and leafless branches of the Eucalypti, particularly such as were isolated from the other trees of the forest, whence it could survey all around.",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 68,
+   "page": "54",
+   "lines": [
+    [
+     68,
+     12
+    ],
+    [
+     68,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "While under the Liverpool range I shot a young bird of this species which had not long left the nest; it is probable, therefore, that it had been bred within the colony of New South Wales; but I could never obtain any information respecting the nest and eggs.",
+     "text": "While under the Liverpool range I shot a young bird of this species which had not long left the nest; it is probable, therefore, that it had been bred within the colony of New South Wales; but I could never obtain any information respecting the nest and eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 68,
+   "page": "54",
+   "lines": [
+    [
+     68,
+     17
+    ],
+    [
+     68,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "The sexes closely assimilate to each other in colouring. The young differ in having the feathers of the upper surface tipped with buffy brown.",
+     "text": "The sexes closely assimilate to each other in colouring. The young differ in having the feathers of the upper surface tipped with buffy brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 68,
+   "page": "54",
+   "lines": [
+    [
+     68,
+     20
+    ],
+    [
+     68,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "The adults have the eye encircled by a narrow ring of black; forehead, sides of the face, and under surface of the body pure white; back of the neck, back, scapularies, and upper tail-coverts delicate grey; a jet-black mark commences at the shoulders and extends over the greater portion of the wing",
+     "text": "The adults have the eye encircled by a narrow ring of black; forehead, sides of the face, and under surface of the body pure white; back of the neck, back, scapularies, and upper tail-coverts delicate grey; a jet-black mark commences at the shoulders and extends over the greater portion of the wing",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 68,
+   "page": "54",
+   "lines": [
+    [
+     68,
+     29
+    ],
+    [
+     68,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 68,
+     "page": "54",
+     "text_layer": "On reference to the synonymy given above, it will be seen that neither Mr. Vigors nor myself had sufficiently studied the Australian Raptorial Birds described by the venerable Latham to be aware that he had assigned the specific designation of aaidluris to this Kite; the terms me/anopterus of Vigors, and notatus of myself, must therefore be reduced to synonyms.",
+     "text": "On reference to the synonymy given above, it will be seen that neither Mr. Vigors nor myself had sufficiently studied the Australian Raptorial Birds described by the venerable Latham to be aware that he had assigned the specific designation of axillaris to this Kite; the terms melanopterus of Vigors, and notatus of myself, must therefore be reduced to synonyms.",
+     "differences": [
+      {
+       "text_layer": "aaidluris",
+       "scan": "axillaris"
+      },
+      {
+       "text_layer": "me/anopterus",
+       "scan": "melanopterus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n67/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_two",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 67,
+   "page": "53",
+   "lines": [
+    [
+     67,
+     14
+    ],
+    [
+     67,
+     22
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 67,
+     "page": "53",
+     "text_layer": "Australia is tenanted by two others (H. avillaris and E. scriptus), which appear to perform very important offices in the parts of the country they frequent: both are denizens of the warmer parts of Australia, and consequently do not proceed so far south as Tasmania. They hawk for insects in the air, and are truly beautiful when seen from beneath, their silvery-white under surface offering a pleasing contrast to the conspicuous markings of jet-black.",
+     "text": "Australia is tenanted by two others (E. axillaris and E. scriptus), which appear to perform very important offices in the parts of the country they frequent: both are denizens of the warmer parts of Australia, and consequently do not proceed so far south as Tasmania. They hawk for insects in the air, and are truly beautiful when seen from beneath, their silvery-white under surface offering a pleasing contrast to the conspicuous markings of jet-black.",
+     "differences": [
+      {
+       "text_layer": "(H. avillaris",
+       "scan": "(E. axillaris"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n66/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n66/mode/1up"
+   ],
+   "of": "of the two Australian species of the genus, E. axillaris and E. scriptus",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "food1",
+     "food2",
+     "nest1",
+     "young",
+     "look",
+     "name",
+     "g_two"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 67,
+   "parts": [
+    "Trans., vol. xv. p. 185. notatus, Gould, in Proc. of Zool."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 67,
+   "parts": [
+    [
+     "Elanus axillaris, Gould,",
+     "vol.i. pl. 23."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "food1",
+  "food2",
+  "nest1",
+  "young",
+  "look",
+  "name",
+  "g_two"
+ ]
+}

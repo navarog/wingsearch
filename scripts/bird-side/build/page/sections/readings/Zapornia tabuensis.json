@@ -1,0 +1,935 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This crake is a shy bird of swamps thick with plants, and it is rarely seen.",
+   "key_sha256": "9524d4f6eb2ef83019528642bf41cee851406a4ee8b1349ed19af5dbb36eedb9",
+   "note": "The grounds give \"their shy nature\", \"is rarely seen\" and a \"preferred habitat\" of \"wetland and swamp […]\". The line restates these in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found it easier to hear than to see. In the book’s words:",
+   "key_sha256": "54650e50b65211280f1ef4927e8c2187a35c1a209473a0d07c31804258660a39",
+   "note": "Buller's 1873 book says the purring note \"may sometimes be heard on every side\" while \"it is extremely difficult to obtain a glimpse of the bird\". \"Easier to hear than to see\" is a fair summary, and the source kind and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "notes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Notes a second in its loudest call: about 25 notes",
+   "key_sha256": "bfc4de43bd644e204e05100411f45e6b597d53be7a532d8d99158caa6a490145",
+   "note": "The sentence says \"roughly 25 per […]\". \"About 25\" keeps the hedge, and the name matches what the figure is.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "That call is a high-pitched purr, thought to be the bird’s song.",
+   "key_sha256": "8352ff05529648c49d46ddafacce26b6084f5f994e678b4552ee9e539540366f",
+   "note": "The grounds give the loudest call as \"a rapid series […] … roughly 25 per second\" and separately say \"The high-pitched […]\". They never say the loudest call is the purr, so \"That call is a high-pitched purr\" joins two things the grounds keep apart.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long an adult can get: 17–20 cm",
+   "key_sha256": "88339a5424d2acf206177c69faeea7af4ad9a3cf7f91f74ad707a93d0f06d508",
+   "note": "The sentence says \"As an adult […]\", which matches the figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How wide its wings can reach: 26–29 cm",
+   "key_sha256": "d2c5da07066608ca3d5aadd73e0395afacf54556faa4f19c86834d10811a6d01",
+   "note": "The sentence says \"a wingspan of […]\", which matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What an adult can weigh: 40–50 g",
+   "key_sha256": "138ec8e51c1dc8f59d8746bab8d6805a17eaaf091cf69741c4f34d19c01113d0",
+   "note": "The sentence says \"can weigh between […]\" of the adult, which matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Head, neck and underside are bluish-grey; back and wings are a dark reddish-brown. The bill is black, and the deep red eyes stand out sharply against the head.",
+   "key_sha256": "5c03cf4008eac3d61f9872493c621f65c6141f6bee66f887de5be16ea1a67180",
+   "note": "Each part is in the grounds: head and neck \"bluish–grey slate\", underside \"also a bluish–grey\", back and wings \"dark reddish–brown\", bill black, and eyes \"deep red which […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is like an adult, but duller, paler and browner. Its eyes are brownish-orange and begin turning red as it matures.",
+   "key_sha256": "5814adc0d42932d7acdb8e05a124d16e0100a58681032dcc400c1ce3dd073ad1",
+   "note": "The grounds say the juvenile is […]… duller… paler and browner\" and its eyes are \"brownish-orange which […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of freshwater wetlands, and likes best a wetland or swamp with dense plants for its nest. It can be found feeding on open mud near such plants; when disturbed it goes back in among them.",
+   "key_sha256": "9f3f0233eb4980034f67442c4b8b2519c9ae630dd8177f484ba518abb2e12b60",
+   "note": "The grounds give \"freshwater wetland birds\", a \"preferred habitat\" of \"wetland and swamp […]\", and that they are \"foraging on open […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been found in swamps made up of flax, cabbage tree and tussock sedge, but raupo tends to be its favourite.",
+   "key_sha256": "eb3e1328a040c36d0f6cbac1d2dc00a65548a751a0650a3cf5c2473fd3604e8b",
+   "note": "Matches 'raupo tends to […]' and 'have also been […], tussock sedge, and cabbage tree'; the hedge 'tends to be' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book, too, found it especially in dense beds of raupo, which gave it plenty of shelter.",
+   "key_sha256": "ff7430555ed8dc61e93186c09bdfcf47312d2765f22fcdb78402a15929363701",
+   "note": "Buller 1873 says 'frequenting wet and swampy localities, and especially the dense beds of raupo, which afford it abundant shelter'. The source type and year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On certain small islands off the coast, where wetlands are scarce, it is known to live and feed in dry forest.",
+   "key_sha256": "7c1129e66a319c78041eb5f368f9756afa643c4df5fdd957b5b064788b0a9044",
+   "note": "Matches 'On some small […]'. 'Certain' keeps the sense of 'some'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals alike. From plants it takes seeds and fruits, the shoots of grasses and the leaves of water plants.",
+   "key_sha256": "e4e4972354c9cdaec62a62ca52ee8045efa7a2cd1ad1f5ba90cf67849f34171a",
+   "note": "'Omnivorous' is rendered as eating plants and animals alike. The plant items match 'seeds, fruits, shoots […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats insects, as adults and as larvae, with beetles among them, and spiders, worms, mollusks and crustaceans. And carrion: animals found dead.",
+   "key_sha256": "f83c3365d9005c2cfa497cbdeaa42e14442cf657414cd206e62f20daab846cab",
+   "note": "Matches 'adult and larval […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists small freshwater mollusks, insects, seeds of water plants and the tender blades of various grasses. Its thin toes, the book says, are well suited to crossing the oozy marsh in search of food.",
+   "key_sha256": "7c03d545d214cccdc05a5a965095ae841483a42b1508d2fcf353077e958197fc",
+   "note": "Buller 1873 says 'attenuated toes are well adapted for traversing the oozy marsh in search of its food, which consists of small freshwater mollusks, insects, seeds of aquatic plants, and the tender blades of various grasses'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–5 eggs",
+   "key_sha256": "024f18cbb8920976efaf5097776c22258957ad6ecda86bc0b4af8ecabd1a041f",
+   "note": "Matches 'a clutch size […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 20–22 days",
+   "key_sha256": "e708f2ed2f1b1f41d3d621e2550c3ea4b69c3a3a051319399ceef805339cf4ee",
+   "note": "Matches 'incubate the eggs […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grasses woven together make the nest, which sits among raupo and tussock sedge. Nests have been found 30 to 50 cm up from the water.",
+   "key_sha256": "e509c43dceb00b0d0458636292aa784e31fc59e31851f1b83069fab54245d1cc",
+   "note": "Matches 'interwoven grasses within […]' and 'found between 30 […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The laying season runs from late August until January is over. An egg is pinkish or a dull, creamy brown, with faint chestnut-coloured flecks.",
+   "key_sha256": "f825ba6f9085790c04e7230b1e9bbc892f2f76d8ad76cd144fbf19842d271c6c",
+   "note": "Matches 'laid from late […]' and 'dull creamy brown […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs. The chicks stay in the nest for four days at most; then both parents rear them for 4 to 5 months.",
+   "key_sha256": "07e9f3b9a520d2b089843d9e6902404abff6e9da8f0756d385f59cc9d9fdcaf8",
+   "note": "'Both the male […]' carry the line; 'four days at most' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick only three days out of the egg can already catch live prey.",
+   "key_sha256": "9d16dd09dc313e6d8ac07dde0dd2fc6c20954e60b66bdb759f3379c8e58f39c5",
+   "note": "'have the ability […]' carries the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it seldom takes wing, and then only for a very short distance. But it runs rapidly, swims very gracefully, often dives to escape its enemies, and threads its way among close-growing reed stems with wonderful speed.",
+   "key_sha256": "277a58b1a1c774a1715c518a33737f3c70bcff88bd330c871a3e097a1446aa30",
+   "note": "Buller's 1873 History of the Birds of New Zealand says 'seldom takes wing, and then only for a very short distance', 'runs with rapidity, swims very gracefully, and often dives to escape its enemies' and 'thread its way among the close-growing reed-stems with wonderful celerity'. The kind of source and the year match.",
+   "rests_on": [
+    "flight1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If predators are about, parents may pretend to be injured to draw their attention away.",
+   "key_sha256": "e88eae290394e53f3f6c4f500a743370ca5b1fd1e1365cbf42caf9cf4b8c46d5",
+   "note": "'Parents may feign […].' The line keeps the 'may'.",
+   "rests_on": [
+    "wp:Threats/p1/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has various calls, and little is known of what each one means. They include a “pit-pit” that is sharp and high-pitched, a bubbling sound, and a “mook” that changes in pitch and loudness.",
+   "key_sha256": "c9d7a028278fad7556cc7dcf08a8cca584ce867fa61684a9983b1779df30f98f",
+   "note": "'has a variety […]' and 'including a bubbling […]'. The word 'include' leaves room for the other calls.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s mainland and Tasmania are filled whole for what an 1873 book reports from Mr. Gould, and Tonga and Fiji for the book’s own words. The book’s “both Islands” name no land: New Zealand is filled for a sentence of Wikipedia’s instead.",
+   "key_sha256": "5c62d723f6bb0782acb05b0130f539315948d5317d8042e937d06119e024931a",
+   "note": "'According to Mr. Gould it is universally spread over the whole of Australia, Tasmania' is reported in the 1873 book, and 'It also occurs in the Society, Tonga, and Fiji groups' is the book's own words. 'Both Islands' names no land, and the legend fills New Zealand for Wikipedia's words.",
+   "rests_on": [
+    "range2",
+    "range2b",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is spread widely over the South Pacific: the Philippines and Indonesia, the Moluccas and New Guinea, Australia with Tasmania, Norfolk Island, Melanesia, and south-west Polynesia with New Zealand.",
+   "key_sha256": "e752d6739019482cab2b5de4f3efddce1509aceab0011aca4d7f98074a86ad7b",
+   "note": "'widely distributed throughout […]' carries every place the line names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range reaches over the southern Pacific as far as the Marquesas Islands, and to the south-east down the chain of the Tuamotus to Pitcairn’s Oeno island.",
+   "key_sha256": "1ea2bc9eb25792e5d2fae7959bd8b95417dcf789da2d2b0bfa05873ddf69cd7b",
+   "note": "'across the southern […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand it lives all over the mainland. The South Island has few, in just a handful of isolated groups; in the North Island it is spread far more widely, though its groups are still few.",
+   "key_sha256": "2cd29616f4489f1d512b06c215fa7c908958be5d1daba2ee86f53dd684c9339e",
+   "note": "'distributed throughout the mainland', 'Numbers are few […]' and 'spread far wider […]' carry the line; leaving out the place names is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Why so few in the south? One belief is that the marsh crake, a more dominant rail whose habitat is very similar, pushes it out. Or the reason may be that it bears the South Island’s colder climate less well.",
+   "key_sha256": "703ae26176406624a7b5f5747fb2fefeace058f57f757fdb60e01900a111e0f4",
+   "note": "'It is believed ... the more dominant […]' and 'Another reason may […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has also been found on many islands off the coast: the Chatham Islands, Poor Knights Island, the Kermadec Islands and Manawatāwhi (the Three Kings Islands) among them.",
+   "key_sha256": "d18bd4e39735b16a094dab4327e718bd00098ff693f7280c2091c86345836142",
+   "note": "The grounds say it 'has been found […]' the Kermadec Islands, Three Kings, Poor Knights Island […]. The line keeps 'among them'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals that hunt have been introduced, and they put the crake in danger: rats, mustelids, dogs and cats. Of these, cats appear to be the main threat.",
+   "key_sha256": "d2ab66d06f68119c1efac822dc773a54b64150957c33bb1cd4886acfa74ca81b",
+   "note": "The grounds give the introduction of […] and the vulnerability, list 'cats, dogs, mustelids […]', and say 'The major predator […]'. The hedge 'appear' is kept.",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat has been cleared too: swamps were drained and land cleared for farming, mainly when Europeans arrived. Water pollution and damage to wetlands from grazing are major threats as well.",
+   "key_sha256": "a2f797099cc26086e2a921491fd6c9a2d5fbe10bdd8f50a448b536fb71006ad2",
+   "note": "The grounds name 'swamp draining and […]' and 'Water pollution and […]'. The line keeps 'mainly' and 'major'.",
+   "rests_on": [
+    "wp:Threats/p1/s5",
+    "wp:Threats/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many live in New Zealand is not known at present: a bird so rarely seen is hard to count.",
+   "key_sha256": "f9eb9698be7d20ee3d7a941a42f47f9784b9c27a0e5465f8272562ec19460eba",
+   "note": "The grounds say 'rarely seen, it […]', which the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book says he owed his specimens of this bird chiefly to a household cat. In the book’s words:",
+   "key_sha256": "d12119f7e816bba4e77289590ce2c677b326babadb129925a4c039cfffa58960",
+   "note": "The book says 'For specimens of this bird I have been chiefly indebted to a good-natured household cat', and it is Buller's 1873 book.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Neither the writer of the 1873 book, in New Zealand, nor Mr. Gould, in Australia, was ever able to find its nest or its eggs.",
+   "key_sha256": "9e970e98c95765fe8854c01358b7b6f9fb7dc375306e6b46e6cc122a175decfe",
+   "note": "The book says 'Mr. Gould was never able to find the nest or eggs in Australia, nor have I been more successful in New Zealand'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once, though, the writer secured a brood of four newly hatched chicks. Before they were caught they ran briskly, took at once to a ditch of water and tried to escape by diving.",
+   "key_sha256": "7c5350a4c950bfad7371861553610357f9f4067c1cc6d13db42d010ef2a64509",
+   "note": "The book says 'on one occasion I was fortunate enough to secure a brood of four newly hatched chicks' and that they 'ran briskly, and, taking immediately to a ditch of water, endeavoured to elude further pursuit by diving'.",
+   "rests_on": [
+    "nest2",
+    "chicks1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pūweto is another name for it, used in New Zealand. An 1873 book gives the native names Pueto and Putoto.",
+   "key_sha256": "1fa856bc7eee8cdb51fc046ccd76ef61879eb547ff8b7557d86ac6d526048493",
+   "note": "The grounds say 'In New Zealand […]', and the 1873 book gives 'Native names.—Pueto and Putoto'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "names1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account with the names Ortygometra tabuensis and Swamp-Crake, and calls the bird an elegant little Rail.",
+   "key_sha256": "54580fde4aef533189af443a22d74044b06a47de5f5f3e95a86f59a1e5156ce1",
+   "note": "The 1873 book's heading is 'ORTYGOMETRA TABUENSIS. (SWAMP-CRAKE.)' and it says 'This elegant little Rail'.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a naturalist from Germany, described it formally in 1789. The name he coined was Rallus tabuensis; the word tabuensis comes from Tongatapu, in Tonga.",
+   "key_sha256": "269327a5a6b92f949cdc894734dc87470a952c69ce428d334b64c6e157a62529",
+   "note": "The grounds say it was 'formally described […]', who 'coined the binomial […]', and that 'tabuensis is from […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Zapornia, its genus, is Porzana with the letters in another order: an anagram. Porzana is the genus it was placed in before.",
+   "key_sha256": "7d183ba4bbba3b24788572cb2e0169691e630776530da33b5fe14913179bd3e3",
+   "note": "The grounds say \"The genus name […]\" and \"formerly placed in […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”. “Insects” is an 1873 book’s word; “seeds” and “fruits” are Wikipedia’s.",
+   "key_sha256": "037f2bb0c041068524da82c1430125c6746d79cc86c4e313e416f19e0eee95ad",
+   "note": "The grounds show the cherry under \"fruits\" and the flying-beetle under \"insects\". \"Insects\" stands in Buller's 1873 text, and \"seeds\" and \"fruits\" stand in the Wikipedia diet sentence, so each attribution holds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the islands in Bass’s Strait”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "7d85ba93d8e9f4f0720d94d9e50317c48c326ebb34d675d8bbb5b2668ecaa7de",
+   "note": "The book's words are \"the islands in Bass's Strait\", and the map lists them as \"Named in the book, not drawn\". The map's set itself is not among the grounds; nothing shows an area of that name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Society”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "0cce553cec969057b9fb4d9e030fdb314324ccec2c91d92c6bb0ff800bf9281d",
+   "note": "The book's words are \"the Society\", which is a group name, and the map lists it as named but not drawn. The set is not given in the grounds; nothing shows an area of that name.",
+   "rests_on": [
+    "range2b"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “probably over the whole extent of the Polynesian archipelago”, and the map does not draw it: the book says only “probably”: a guess, not a place where it reports the bird.",
+   "key_sha256": "63b985b4557fbc0ea955844bf5d78e39eabcfa356a165a125458fa5d4263503b",
+   "note": "The book says \"and probably over the whole extent of the Polynesian archipelago\". The line rightly keeps \"probably\" and treats it as a guess.",
+   "rests_on": [
+    "range2b"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “over both Islands”, and the map does not draw it: the words hold no name of a land; the book, a history of New Zealand’s birds, means that country’s two main islands.",
+   "key_sha256": "5fc411f191adc9a59f814ee6c7baaacf3668b49c0b09da63e1efbc6fb90b2601",
+   "note": "The book says \"sparingly dispersed with us over both Islands\". The words name no land, and the book's title, \"A History of the Birds of New Zealand\", supports reading them as New Zealand's two main islands.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from an 1873 book and from two sentences of Wikipedia’s. New Zealand is filled whole, though the lines below give the South Island few birds. Of Indonesia only its part of New Guinea is filled; Melanesia and Polynesia are not filled as wholes. The Moluccas, the Marquesas, the Tuamotus and Oeno are not drawn.",
+   "key_sha256": "a5b81342e8851dc11aa0c374958f7efd271e64d78e89db41ae9a9e25ec39b4de",
+   "note": "The fills come from Buller 1873 plus two Wikipedia sentences: the \"widely distributed\" one and \"distributed throughout the mainland\". The map list fills New Zealand whole and only Papua and Papua Barat of Indonesia, and does not list Melanesia, Polynesia, the Moluccas, the Marquesas, the Tuamotus or Oeno. The South Island remark matches \"Numbers are few […]\".",
+   "rests_on": [
+    "range2",
+    "range2b",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the whole of Australia, Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1409e6c9c2015e90e1980abf6ade4c79e8be62d7256d62b613023300cd733b53",
+   "note": "The book says \"universally spread over the whole of Australia\", which names the area and says the bird is found there, so \"Lives\" fits.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the whole of Australia, Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "54afba1b4d3d1011db05f8071cfa4d994783e7b553c04501aaebd1c60268921e",
+   "note": "The book says \"universally spread over the whole of ... Tasmania\", which names the area and says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tonga” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Tonga, and Fiji groups”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "01dfee5a72dadf954eb412ba5c2a5ed1f07f84934d59f5764360f947747b7cf9",
+   "note": "The book says \"It also occurs in the ... Tonga ... groups\". The Tonga group is the land of Tonga, and the book says the bird occurs there.",
+   "rests_on": [
+    "range2b"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Fiji” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Tonga, and Fiji groups”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f948208988775a867df2a7ea83a8867edf1b76ee7c03554c2f6b779ac4ab1d94",
+   "note": "Buller (1873) says \"It also occurs in the Society, Tonga, and Fiji groups\". This names Fiji as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range2b"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "176e54b3e05ae8d8e011e6739acb5bb4c0e1d3ff1a6cfeaa3ec5360793a45117",
+   "note": "\"In New Zealand ... is distributed throughout […]\" names New Zealand as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0d909d26e18dace00a0d35ab056e0252bc061fa1ecae037afc8ffab5e04b1779",
+   "note": "\"widely distributed throughout […]\" names the Philippines as part of its range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "25d257cee44dbf1181acf3bfe99e6faadf9449d3995a128afbb1a7e1a0ad678e",
+   "note": "\"including ... New Guinea\" names the island without a hedge. The island is made up of Papua New Guinea's main part, Papua and Papua Barat.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norfolk Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “Norfolk Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "415a4010a0ef557ecba9da58690e10e197ba5ea2e642b1c0c6b10401f30dd296",
+   "note": "\"including ... Norfolk Island\" names it as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heard, but hardly seen",
+   "key_sha256": "bf0502170bb5337b82e380cf674813334a1b231d009f224d84ec6d3521431047",
+   "note": "Buller says \"its low purring note ... may sometimes be heard on every side, it is extremely difficult to obtain a glimpse\", and the article says it is \"rarely seen\" and has a loud call. The title claims no more than this.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p4/s2",
+    "nest1",
+    "nest1",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "ea51238bb073cf7ec4d323bd4c6dde138905b54b80fa1e0725c532733e3c97b7",
+   "note": "The quoted words \"Its body weighs only two ounces\" are from Buller, A History of the Birds of New Zealand, 1873, which is a book of 1873.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "cda9850710cac1ef0ae7e0531bd4122acf5fcf403c12d9c5b3599806cfeee6d1",
+   "note": "\"can reach a […]\" is the length; the row name claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Total length in an 1873 book",
+   "key_sha256": "d96091e7cf3d9ebe6dcb8319ffc28e188599d232c37cba78578a88414bbee75b",
+   "note": "Buller (1873) gives \"Total length 7·25 inches\", which is about 18.4 cm. The row name matches the book and its year.",
+   "rests_on": [
+    "len1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "1983b2c67ceaa97edd30a6529aa85d3db376f4267945cd42a51d4bcbbbef2a9b",
+   "note": "\"a wingspan of […]\": the wings spread is a plain rendering of wingspan, not of the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "860b0cda4492328556d947e3672b58fb08d5ada7a0a13b507e61498f82242a8f",
+   "note": "Everything under the title is size (length, wingspan, weight, Buller's 'two ounces' and 'Total length 7·25 inches') or plumage and eye colour of the adult and juvenile. 'Size and look' claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size3",
+    "len1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the words introduce exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "468316db63bd016e5eb3e90745bf64c49ffe70082bb4ce2379bb7524b958e36b",
+   "note": "What stands under the title is behaviour (flight, running, swimming, diving, feigning injury) and calls ('pit-pit', bubbling, 'mook'). 'Behaviour and voice' claims nothing beyond them.",
+   "rests_on": [
+    "flight1",
+    "nest1",
+    "wp:Threats/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One of its calls is a loud purring. Its high-pitched purr is thought to be its song.",
+   "key_sha256": "60df46b17e7082ff39d2ddd000f1a2898edd12b8c4dfcf0c8725426a1d3ccf99",
+   "note": "The grounds list 'a loud purring call' among its calls, and 'The high-pitched […]' is fairly given as 'thought to be its song'.",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Heard, but hardly seen",
+   "key_sha256": "4114f6a74e9d14a4f9f13fdd4cbb0036ff8602b050d568a7d3e05bf8ba84aa2d",
+   "note": "'rarely seen' and the 1873 book's 'its low purring note … may sometimes be heard on every side, it is extremely difficult to obtain a glimpse of the bird' carry 'Heard, but hardly seen'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p2/s8",
+    "wp:Distribution_and_habitat/p4/s2",
+    "nest1",
+    "nest1",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Zapornia tabuensis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Zapornia, its genus, is an anagram of Porzana, the genus it was placed in before.",
+   "key_sha256": "3584e9c29856354dde6adef5ac01b05821e8fff49193721fbaf6e5a34985d18b",
+   "note": "The grounds say \"The genus name […]\" and \"formerly placed in […]\", which carries both parts of the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "bird": "Pluvialis dominica",
+ "slug": "american-golden-plover",
+ "name": "American Golden-Plover",
+ "sources": {
+  "wikipedia": "American_golden_plover",
+  "wikidata": "Q216836"
+ },
+ "why": [
+  "The lead is the migration: the article gives it a whole paragraph, with two distances that share a unit, so they stand on one ruler. Nothing else told of this bird is as striking as a route of that length, flown one way going north and another way going south.",
+  "The article is short, so every sentence of it that says something and every passage of the 1903 book is used once. The book’s length and “extent” stand on a ruler; its egg size, which names no unit, stands in the book’s own words. Habitat was thin and stands with Food. The other golden plovers, which the article tells this bird from, stand with its names. The packet names no figure, so the page opens with its lead."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long migration",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This medium-sized plover flies one of the longest migration routes known. It breeds in the Arctic and spends the winter in the south of South America.",
+      "on": [
+       "wp:Distribution/p1/s6",
+       "wp:lead/p1/s1",
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its migration route",
+        "stat": {
+         "id": "route",
+         "fig": "40,000",
+         "unit": "km",
+         "as": "over 40,000 km",
+         "on": [
+          "wp:Distribution/p1/s6"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Part over open ocean",
+        "stat": {
+         "id": "ocean",
+         "fig": "3,900",
+         "unit": "km",
+         "as": "3,900 km",
+         "on": [
+          "wp:Distribution/p1/s7"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Out over the ocean it has no chance to stop, feed or drink."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its migration path is elliptical: an oval. Going north, the birds cross Central America between January and April, then gather in places such as Illinois, in great numbers, before the last push north.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In fall the route lies further east. Most of it is over sea, the western Atlantic and the Caribbean Sea, and it ends at the winter grounds in Patagonia.",
+      "on": [
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "For the ocean crossing it lives on body fat, which it builds up before it sets off.",
+      "on": [
+       "wp:Distribution/p1/s8",
+       "wp:Distribution/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure, marked there as an adult’s weight."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, in a 1903 book",
+        "stat": {
+         "id": "len",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Its “extent”, in a 1903 book",
+        "stat": {
+         "id": "ext",
+         "number": "ext"
+        },
+        "kind": "span"
+       }
+      ],
+      "note": "“Extent” is the book’s word; this page takes it to be the spread of the wings."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head and bill are small. In breeding dress the belly, breast, neck and face are black; crown and nape are white, down to the breast’s side. Black and white mottling covers the back, with spots of pale gold. A breeding female looks similar, with less black.",
+      "on": [
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book on both sexes in summer: blackish above, “everywhere spangled with golden-yellow” and mostly with white too; glossy brownish-black on all the under parts, on the sides of the head and around the bill.",
+      "on": [
+       "spangled",
+       "black"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Winter birds of both sexes have a whitish eyebrow; they are grey-brown above and a paler grey-brown below.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The 1903 book finds winter birds and young much alike, and very different from the breeding dress: the under parts have no black. They are greyish-white, with dark greyish-brown streaks on the throat and the sides of the head, and mottling on the breast and the sides of neck and body.",
+      "on": [
+       "winter",
+       "under"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Habitat and food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The land it breeds on is tundra. Its nest lies in a dry, open place on the ground.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Tidal flats, beaches, fields and tundra are where it looks for food, usually by sight.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The four words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its other foods are fish, crustaceans, and snails and earthworms that live on land.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "four white to buff eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "26–27",
+        "unit": "days",
+        "as": "26 to 27 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: from white to buff, with heavy blotches of brown and black.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "They generally measure about 48 mm by 33 mm. A 1903 book, which also counts 4 eggs, gives their size as “1.80–2.00 × 1.30–1.35” and names no unit there.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "eggs",
+       "eggsize"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a scrape, lined with leaves, grass and lichens.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "By day the male sits on the eggs; at night the female takes over.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "Within hours of hatching the chicks leave the nest, and within a day they are feeding themselves.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "chicks1b",
+      "say": "A 1903 book describes the downy young: yellow above, varied with black, with a white eye spot and white under parts.",
+      "on": [
+       "downy"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Where it breeds, this plover is very territorial and makes aggressive displays at its neighbours. Some hold a territory on the wintering grounds too.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its moult after breeding comes in September and October, when it is already on its winter grounds. That is at least a month later than the Pacific golden plover’s, which is in August.",
+      "on": [
+       "wp:Description/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Birds in their first summer often gain only part of the summer dress, with incomplete black. They are then easier to confuse with the other golden plovers.",
+      "on": [
+       "wp:Description/p3/s6",
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "North America at large",
+       "to": "North America at large"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "most of Western Hemisphere",
+       "to": "most of Western Hemisphere"
+      },
+      "why": "no area of the map’s set has that name, and the book names no land of it besides North America"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "breeds in Arctic regions",
+       "to": "breeds in Arctic regions"
+      },
+      "why": "no area of the map’s set is named for the Arctic, and the book names no land there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "North America is filled whole. The book’s “most of Western Hemisphere” and its Arctic breeding regions are not drawn: the map has no area of either name.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-region-northern-canada",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "northern Canada"
+     }
+    },
+    {
+     "area": "CA-BC",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "northernmost British Columbia"
+     }
+    },
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "southern South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled from a 1903 book; the lands marked “Breeds” and “Winters” rest on two sentences of Wikipedia’s. British Columbia and South America are filled whole, though those sentences name only the far north of the one and the south of the other. Western Europe, where the second line below has a scarce migrant, is not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding grounds lie in Alaska and in northern Canada, from Baffin Island westward to Yukon and the far north of British Columbia.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In western Europe it is a regular but scarce migrant in fall; Great Britain typically has 20–25 sightings a year. In spring it is recorded far less often.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book places it in “North America at large”, in fact in most of the Western Hemisphere, and has it breed in Arctic regions.",
+      "on": [
+       "range"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In the United States, the book says, it is generally seen in “the muddy-bellied state” of winter birds and young, though “beautiful black-bellied birds” may be found late in the spring migration.",
+      "on": [
+       "muddy",
+       "under"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A 1903 book calls it a well-known and highly esteemed game-bird, the usual “field-plover” of sportsmen; young birds of the first autumn, it says, “make the best eating”. It used to pass north and south in spring and fall “in great waves”, the book says, giving fine sport in fall.",
+      "on": [
+       "field",
+       "eating",
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In early October 1492 Columbus had been at sea for 65 days, with no land in sight, when shorebirds drew his attention to the Americas close by. Going by dates and migration patterns, they were most likely this plover and the Eskimo curlew.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Pluvialis, the name of its genus, is Latin for “relating to rain”; pluvia is “rain”.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The old belief was that golden plovers came together in flocks when rain was near.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its axillary feathers, the feathers of the “armpit”, are grey, as the Pacific golden plover’s are. The European golden plover’s are white.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A 1903 book, describing both sexes in summer, calls the lining of the wings and the axillars “sooty-gray or ashy (neither black nor white)”.",
+      "on": [
+       "lining"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Names and look-alikes",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Dominica, the second word of its scientific name, refers to Santo Domingo in the West Indies, which is now Hispaniola.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book names the bird C. dominicus and explains the word as Latin: “of St. Domingo”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is like the European golden plover, but smaller and slimmer, with longer legs for its size.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In breeding dress its lower belly and undertail are solid black; the Pacific and the European bird show at least some white on undertail and flanks.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is more like the Pacific golden plover, and was once counted as one species with it, as the “lesser golden plover”. The Pacific bird is the slimmer of the two; it has longer legs, and its back is usually yellower.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book heads its account with more than twenty names, among them Whistling Plover, Frost-bird, Toad-head, Hawk’s-eye, Squealer and Prairie Pigeon. Under one of its figures the caption calls the bird simply “Golden Plover”.",
+      "on": [
+       "H:s",
+       "cap521"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The book speaks of “a profusion of vernacular names”, some of them very apt. “Prairie-pigeon”, it says, is heard only in the West, and even there more often means Bartram’s Sandpiper.",
+      "on": [
+       "names"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On the Pacific golden plover the primary projection is shorter than on this bird.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "a birdwatcher’s term that the page cannot explain from its sources; the line keeps the build, the legs and the colour of the back"
+  },
+  {
+   "say": "A 1903 book says young of the first autumn cannot be told with certainty from old birds of fall and winter.",
+   "on": [
+    "eating"
+   ],
+   "why": "the line on the winter dress already has the book finding winter birds and young much alike"
+  },
+  {
+   "say": "A 1903 book finds the greyish-white of the winter bird clearest on chin, belly and crissum.",
+   "on": [
+    "under"
+   ],
+   "why": "a detail with a word, crissum, that the page cannot explain from its sources; the line on the winter dress is long already"
+  },
+  {
+   "say": "The book’s heading points to two figures for this species (521 and 522).",
+   "on": [
+    "H:s"
+   ],
+   "why": "the page shows neither; only the caption of the first is told, for the name it uses"
+  },
+  {
+   "say": "A 1903 book: in winter the spangling above is mostly golden or somewhat greenish-yellow, with little white if any, and the colours are less pure and intense.",
+   "on": [
+    "winter"
+   ],
+   "why": "the line on the winter dress keeps to the under parts, where the book finds the chief difference; the page ran long"
+  },
+  {
+   "say": "A 1903 book says some of the bird’s names are shared with Squatarola.",
+   "on": [
+    "names"
+   ],
+   "why": "the page cannot say from its sources what Squatarola is"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "the wingspan that Wikipedia gives. It stands only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “American golden plover”, the revision of 4 May 2026: its section Description has a list under the word “Measurements”, with a length, a weight and a wingspan; no sentence gives any of the three, and this page cites sentences alone. The wingspan on the page is Wikidata’s (item Q216836, as it stood on 14 November 2026: 0.62 metre); the “extent” of Coues, 1903, p. 772, stands on the ruler under it.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The measurements: the article gives a length, a weight and a wingspan only in a list, which a page may not cite. So the length is the 1903 book’s (10.00–11.00, read as inches by the data: 25.4–27.9 cm), the weight and the wingspan are Wikidata’s, and a note in the sources says that Wikipedia’s wingspan is not shown. The list’s length and weight agree with what the page shows.",
+  "The wingspan: four figures that do not agree. The book’s “extent” is 22.50 (57.1 cm), Wikidata has 0.62 metre, the article’s list has more than either, and the card prints 66. Wikidata’s stands as the figure; the book’s stands on the ruler, named as the book’s “extent”, which the page takes to be the spread of the wings. They cannot share a ruler: one is in metres, the other in centimetres.",
+  "The weight: Wikidata’s 145 gram is marked “adult weight”. Its other mass, 26 gram, is marked “birth weight” and is not shown: it is about what an egg of the size the article gives would weigh, and nothing read says whether a chick or an egg was weighed.",
+  "The clutch: the article, the 1903 book and Wikidata (“litter size: 4”) all say four. The article’s stands as the figure; the book’s count is told in the small line on the egg size; Wikidata’s is not shown.",
+  "The egg size: the article gives millimetres, the book “1.80–2.00 × 1.30–1.35” without a unit. Read as inches, like the book’s length, that is about 46–51 by 33–34 mm, which agrees. The page does not convert it and says that no unit is named there.",
+  "The summer dress: the 1903 book describes male and female together as black below; the article says the breeding female has less black. Both are told, the book’s as the book’s.",
+  "The 1903 book names the bird C. dominicus; the passage does not spell out the genus, and the page does not either.",
+  "The route: the article’s sentence gives the distance as that of the migratory route and does not say whether it is the way there and back. The row is named “Its migration route” and says no more.",
+  "“Stage” in the article’s sentence on the way north is told as “gather”; “elliptical” is told as “an oval”.",
+  "Columbus: the article’s sentence takes it as given that shorebirds drew his attention and concludes which birds were the most likely. The fun fact keeps that order and the words “most likely”.",
+  "The map, North America: the book’s words name the continent, which is filled whole as “Lives”; in the map’s set it holds Greenland, Central America and the Caribbean. The book’s “most of Western Hemisphere” and its Arctic breeding regions are not drawn: no area has those names. The United States, where the book says the bird is generally seen in its winter dress, has no fill of its own: it lies inside the filled continent.",
+  "The map, the breeding lands: added as “Breeds” for the article’s sentence on the breeding habitat. “Northern Canada” is the set’s region of that name (Yukon, the Northwest Territories and Nunavut; clause “named”), Alaska is named outright, and British Columbia is filled whole though the sentence names only its northernmost part (clause “part”). Yukon and Baffin Island, which the sentence names too, lie inside the region and have no fill of their own.",
+  "The map, South America: filled whole as “Winters” for the article’s words on the winter in the south of that continent (clause “part”). That is far more land than the bird winters in; the line under the map says so. Patagonia, which the article names as the winter grounds, is no area of the set. A reader may think a continent should not be filled for its southern part; the rule fills a land whole for a part of it, and the second reader was given the clause.",
+  "The map, not added: Central America and Illinois (passed on the way north; both lie inside the filled North America, and “Lives” is already their kind), western Europe and Great Britain (a scarce migrant: a hedge), and Hispaniola (the name’s origin, not a place of the bird).",
+  "“N. and S. in spring and fall” in the 1903 book is told as “north and south in spring and fall”, in the line under Conservation; the page does not say which way in which season.",
+  "The 1903 book’s “muddy-bellied state” is read as the dress of winter birds and young, which the book describes just before; the line cites both passages.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status; its box has Least Concern too.",
+  "Threats: neither the article nor Wikidata says anything of a threat or of numbers. The 1903 book’s “formerly in great waves” is the only hint that the flights had grown smaller; the page tells it in the book’s words and draws no conclusion.",
+  "Food pictures: a beetle for “insects” (a stand-in a reader has held), a maggot for “insect larvae”, blackcurrants for “berries” and grain for “seeds”: all four pairs were read before. The build has no picture for earthworms, snails, crustaceans or fish; they are said in a line.",
+  "The caption: the passage is the lettering under the book’s Fig. 521, a figure of the bird in fall or winter that this page does not show (the packet names no figure). The page tells it only as a caption of a figure in the book, for the short name it uses; that the picture is of fall or winter, reduced, and came from Nuttall is not told.",
+  "The names: the heading has 23 English names after the scientific one. The page says “more than twenty” and gives six of them.",
+  "The winter dress: a first wording of the book’s line said the under parts were streaked and mottled. A second reader doubted it: the book has the streaks on the throat and the sides of the head, and the mottling on the breast and the sides of neck and body. The line now says where each is.",
+  "The lining of the wings: the book’s words stand under its description of both sexes in summer. A first wording left the season out and a second reader doubted it; the line now says that the book is describing the summer bird."
+ ],
+ "status_read": []
+}

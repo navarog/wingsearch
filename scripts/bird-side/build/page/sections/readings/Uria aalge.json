@@ -1,0 +1,1153 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Uria aalge",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says murres gather in myriads to breed on rocky islands. There they sit on their single eggs as close together as they can find room to stand, on the shelves of the cliffs.",
+   "key_sha256": "db9d50b21c5ecbd1867ff22a4dd085d241203e946981b54215cb0be080a892c0",
+   "note": "The 1903 Coues book says 'Myriads of Murres congregate to breed on rocky islands, incubating their single eggs as closely together as they can find standing-room on the shelves of the cliffs.' The line keeps all of this.",
+   "rests_on": [
+    "colony"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book tells of close ranks on ledge after ledge, and of clouds of birds whirling through the air.",
+   "key_sha256": "5cf7c6e3560660bb40833cf410472652d6834ee72057250575c3ccbf543b483e",
+   "note": "'Their ranks serried on ledge after ledge, and clouds of birds whirling through the air' is rendered faithfully, with 'close ranks' for 'serried'.",
+   "rests_on": [
+    "colony"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Pairs on the nesting ledge may be so close that their bodies touch the neighbours’. A colony of murres is known as a “loomery”.",
+   "key_sha256": "c3fc29362c06307ba9c8dca20f6614c01bcb54ff9731d1d108a8adc80de44f0f",
+   "note": "The grounds say only 'Nesting pairs may […]'; they do not name a ledge, so 'on the nesting ledge' adds a place. The 'loomery' part matches 'densely packed colonies […]\")'.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Colonies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A murre passes most of its time out at sea. Only breeding brings it to land: to islands, or to rocky shores with cliffs.",
+   "key_sha256": "2278ab88014cde30886409b4462830c05067fc1809f02e7506c6b5d1641873c8",
+   "note": "This matches 'spends most of […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 38–46 cm",
+   "key_sha256": "68f0b67f41435a94a0a003234186eca08de710503decec29daee8048e9ebbf85",
+   "note": "This matches '38–46 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 61–73 cm",
+   "key_sha256": "aa0f2b2e30f6f7dfc7703fd7fadbdc114f93893d49f2f3baeb1fff25989ba196",
+   "note": "This matches 'a 61–73 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weights reported: 775–1,250 g",
+   "key_sha256": "05911762c98cd36570d5eda2a6d1ff11af679d8cad401ad7589d263e851a99ea",
+   "note": "This matches 'A weight range […] … has been reported', and the line keeps the hedge 'reported'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, a 1903 book says, a grown bird’s head and neck are a rich dark maroon brown all round, and its upper parts a dark slaty brown. From the throat down it is pure white, with dusky or slaty marks on the sides and flanks.",
+   "key_sha256": "fbfa6252db48a8bd7a7065570d75e44ce5aa556040c502f40d86aba8820f1cba",
+   "note": "The book has 'Head and neck all around rich dark maroon brown, changing on upper parts into dark slaty-brown' and 'Under parts from throat pure white; sides and flanks marked with dusky or slaty'. The line matches both.",
+   "rests_on": [
+    "look",
+    "under"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the summer adult the same book gives a black bill, a yellow mouth, brown eyes and blackish feet.",
+   "key_sha256": "3b865aba52ad37c6ee20716b273228eb57b075f6bc2b5d36bd753ec113b7fdb4",
+   "note": "This matches 'Bill black; mouth yellow; eyes brown; feet blackish.'",
+   "rests_on": [
+    "soft"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In winter, the 1903 book says, the white of the under parts reaches the bill and the sides of the head, and goes farther round on the sides of the neck. Usually a spur of dark colour stays in the furrow behind the eye.",
+   "key_sha256": "655473b75be07801779a15fd5d680a742f8b1b2145d3ec33c16f9e6ff3e76801",
+   "note": "The book says the white reaches 'on sides of head to level of commissure'. The line drops that limit, so it can be read as the whole side of the head being white. 'Usually a spur of dark color in the furrow behind eye' is kept correctly, hedge included.",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fledglings, it says, are dusky brownish, with a white breast and belly, and whitish about the head and neck.",
+   "key_sha256": "d29848e7f7492f398965db8f00a9257ed975cd0a3cd9a7cc80f74ec97c9218a5",
+   "note": "Coues 1903: \"Fledglings dusky brownish, with white breast and belly, and whitish about head and neck\". The line matches this exactly.",
+   "rests_on": [
+    "fledge"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats small fish that swim in schools, 200 mm long or less. Among them are capelin, sand lances, sandeels, sprats, polar cod, Atlantic herring and Atlantic cod.",
+   "key_sha256": "d94bb19929e7987aacfe8ed7aee5e453462daa90da4929c1822e58b9a4b0f0d6",
+   "note": "\"mainly eats small […]\": \"Mostly\" keeps the hedge, and the same seven fish are named.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats some squid, molluscs and marine worms as well, and some crustaceans, such as amphipods.",
+   "key_sha256": "ed013a2748f37291970e265ddee1f0dfcdf8df3d489bf33a9063f3082a7cca07",
+   "note": "\"It also eats […]\": the line keeps \"some\" and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "dive",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A typical dive: usually 30–60 m",
+   "key_sha256": "686d1220151bbb5912790972c007f96e2402139e3fcadcdaa4cebef5ad01fde5",
+   "note": "\"typically dive to […]\": \"usually\" matches \"typically\", and the span and unit are the same.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "deep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deepest dives recorded: up to 180 m",
+   "key_sha256": "e1f2df316234fa821c07ed9e1ad79a1c5412578ebb3d2c50f9bc6aed3535f0d7",
+   "note": "\"Depths of up […]\": the number, unit and \"up to\" are kept.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It chases its prey under water, and it swims there with its wings, as if it were flying.",
+   "key_sha256": "ac7475003f96b357fe67dac94558899cc1ab3302717ae4334f28aedba6a686a9",
+   "note": "\"pursuit-diver that forages ... swimming underwater using […]\" and \"using their wings […]'\" carry the line.",
+   "rests_on": [
+    "wp:Diving/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "dive1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive usually lasts less than a minute, yet the bird can stay down a couple of minutes.",
+   "key_sha256": "a1f1d24c66259c1c7f86f3a4e24cd3e41b833536f6584e285c0377f9081ac087",
+   "note": "\"Dives usually last […]\" carry both parts.",
+   "rests_on": [
+    "wp:Diving/p1/s2",
+    "wp:Diving/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "03381c3368f7c995f126d388aa015eef818b613c6b1dd777576588a8b90efa0a",
+   "note": "\"their single egg […]\": a clutch of one egg.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "eggshare",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The egg, as a share of the female’s weight: about 11%",
+   "key_sha256": "82395e92f2961d16f271ae95437d75162876c31afd8f9653d7f170cf3936fe66",
+   "note": "\"around 11% of […]\": \"about 11%\" keeps the hedge, and the figure is of the female's weight.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the egg: 28–34 days",
+   "key_sha256": "e7b7793464e591969a5b8d3539932fd0ffc04d1b9b1e6d68bfcc27b31f855f49",
+   "note": "\"incubate the egg ... for the 28 […]\": the span is the same and it is the incubation period.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days a chick stays: 16–30 days",
+   "key_sha256": "dabf3d701880a7e4b474d10bf61a89e24665274ae5858bd68dd992470bfa5576",
+   "note": "The grounds say \"leave the nest […]\", so the span and unit match, and \"days a chick stays\" fairly names the time before it leaves the nest.",
+   "rests_on": [
+    "wp:Growth_of_the_chick/p5/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest. The one egg lies on a bare ledge of rock on a cliff face, and the parent warms it between its feet.",
+   "key_sha256": "277a577830efec1372c8db690780508d5d8005b84191c3135eaba7a3d4801207",
+   "note": "The grounds say \"make no nest […]\", which matches the line.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents take turns on the egg; a shift lasts from 1 to 38 hours.",
+   "key_sha256": "153cc910ae8452af0fc5c23c7149f0c78b1a8382d44aaede575a4ad1292e9433",
+   "note": "The grounds say \"Both parents incubate […]\", which matches the line.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p3/s5"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs notorious for how their colouring varies. The ground colour, it says, ranges from creamy to pure white, then through earthy, greyish, bluish or greenish white to sea-green and every darker shade of green.",
+   "key_sha256": "f351216e060cd8c7caf9b3badbb47ad546e9d12eaf16496c5a987d71d81e34a3",
+   "note": "The source is Coues, Key to North American Birds, 1903, a book, as the line says. The line follows \"notorious for their variability in coloration\" and the colour range from creamy to every darker shade of green.",
+   "rests_on": [
+    "eggs",
+    "ground"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The green eggs vary endlessly in the pattern of their markings, the book says, but are normally more streaked, in sharp angular zigzag lines that are hopelessly tangled and remind one of “Chinese literature”.",
+   "key_sha256": "c5df2213828d5d35e1191f93f5caa978fd2fbd4e01bec63bbb5a2fb8042222ad",
+   "note": "The line follows \"endlessly varied, in pattern of the markings, but are normally more streaked in sharp angular zigzag lines, inextricably confused, reminding one of Chinese literature\". \"Hopelessly tangled\" is a plain rewording of \"inextricably confused\".",
+   "rests_on": [
+    "green"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick quits its ledge about 20 days after it hatches and makes for the sea. Still unable to fly, it glides some way with fluttering wings, and its father goes with it.",
+   "key_sha256": "15adb5abdcde5ca5f047a428aa94336383ebbfdec1dc3300f3756e6514d8bfcc",
+   "note": "The grounds say \"Some 20 days […]\". \"About\" keeps the hedge of \"some\".",
+   "rests_on": [
+    "wp:lead/p3/s6"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At sea the father feeds the chick and cares for it until it can fly. That comes roughly two weeks after it fledges.",
+   "key_sha256": "15466f643097fa4a7a7bf0795365d3db8b71daa605e1546f9e8fcb458c98bb17",
+   "note": "The grounds say \"able to fly […]\" and \"Up until then […]\". The line keeps the hedge \"roughly\".",
+   "rests_on": [
+    "wp:Growth_of_the_chick/p5/s4",
+    "wp:Growth_of_the_chick/p5/s5"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "cliff",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The drop a chick glides down: up to 457 m",
+   "key_sha256": "12d74c524c1dcc93dc168a43ed895af6e1aab270cffd387cc2cfc1b13827bf50",
+   "note": "The grounds say \"glide from heights […] … to the water below\", so \"up to 457 m\" keeps the bound.",
+   "rests_on": [
+    "wp:Growth_of_the_chick/p5/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "swim",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chick’s swim south: about 1,000 km",
+   "key_sha256": "5f3bdbf10414a2839e3b56ac8b6905e1f94a1752cf2555c05f644ada42d230b4",
+   "note": "The grounds say \"In its migration […]\", so the figure, unit and hedge \"about\" match.",
+   "rests_on": [
+    "wp:Growth_of_the_chick/p5/s6"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In straight flight it is fast, with quick wing beats, but it is not very nimble, and getting into the air is hard for it.",
+   "key_sha256": "f3945acdce3ea8eed7ab8c9ce8bb818a934dce3974f60aaf271e1d33607edb91",
+   "note": "The line rests on \"fast in direct […]\", \"fast wing beats\" and \"take-off […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown birds’ main call is a growl, written “murrrr”; at large colonies it is often deafening. Chicks beg for food with a high whistle, “willee”, that carries a long way.",
+   "key_sha256": "6de93038c39ed34cdda4805964091c94b7aa7b55127b05cfbe967e6f97153d23",
+   "note": "The line matches \"the main call […]'\" and the chicks' \"high-pitched whistle […]\". It keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United Kingdom and Alaska are each filled whole, though the two sentences speak of colonies there, and the one on Alaska names a single inlet. The 1903 book’s words fill nothing; “About this map” lists what the book names.",
+   "key_sha256": "2d8982ea1e99d8e1f4ef14853352f73203e192a1b54a3d0a15912750004bd9b6",
+   "note": "The map grounds show \"All year: United Kingdom\" and \"Breeds: Alaska\" filled whole, while the sentences speak of \"breeding colonies\" and of \"colony attendance\" in \"Cook Inlet\". The book's words stand under \"Named in the book, not drawn\". The grounds do not show the heading \"About this map\" itself.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs right round the pole: it occurs in boreal and low-Arctic waters of the North Pacific and the North Atlantic.",
+   "key_sha256": "a0c939118e47c92a5e895345b61f44f5d94d29a395e644b38965520d032ec8b1",
+   "note": "The line matches \"circumpolar distribution, occurring […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it the European and American coasts and islands of the North Atlantic, to or beyond latitude 80° N. On the American side, it says, the bird breeds from the Gulf of St. Lawrence northward, and in winter is found south to New England.",
+   "key_sha256": "fe456f939d307bca2b98520a8c4cfc702d0a43949264e224cb483f018ac6b40f",
+   "note": "The line follows Coues 1903 word for word: \"to or beyond lat. 80° N.; on the American side breeding from Gulf of St. Lawrence northward; in winter S. to New England\". The year and kind of source are right.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some birds stay in one place all year. Northern birds travel south, to open water near Japan, Korea and southern California, near New England, and near the western Mediterranean.",
+   "key_sha256": "c39bfe53b0aefe8408900b3aa806a31209d5bd4d4f98396ae6e46db8b204a9a0",
+   "note": "The line matches \"Some birds are […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "UK birds generally stay near their breeding colonies the whole year, but they have also been found to migrate long distances, north as far as the Barents Sea.",
+   "key_sha256": "48eb3b1e8f44c58edf117f0932a828f64e417e3540d54d62d8b3b25359d5d5cd",
+   "note": "The line matches \"generally distributed near […]\". It keeps \"generally\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The population is large. It may number 18 million birds, or 7.3 million pairs that breed.",
+   "key_sha256": "9b256c94320aeb1113225b526d907a4509ce8faa623818ec03ffb09ea152524d",
+   "note": "\"May number\" keeps the hedge \"perhaps 7.3 million […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It had been stable. Then, in 2015–2016, murres died in masses in the northeast Pacific; the die-off is linked to the marine heatwave of 2014–2016.",
+   "key_sha256": "3154fb7e8bd6ab46399a68cd369e5ee2107d3f3ce8177e37d753d20381262935",
+   "note": "The line matches \"had been stable […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "dead",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found dead or dying: about 62,000 birds",
+   "key_sha256": "e45e246840d8cbb2dc5e555920faa0b4059522fa0a2be7248ea055b976e63731",
+   "note": "The figure matches \"About 62,000 dead […]\" and keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "drop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drop at 13 colonies: 52–78%",
+   "key_sha256": "4ea6435d3b82406938ff9cd1d08e57cc67266d9e8901dda31a6e5ccdeee5aedf",
+   "note": "The figure matches \"murre numbers plummeted […]\".",
+   "rests_on": [
+    "wp:Mass_mortality_in_global_warming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2024 the journal Science carried a study which reported that an extreme heatwave in the sea had killed roughly half of Alaska’s common murres. 4 million birds were lost, and no sign of recovery has been seen so far.",
+   "key_sha256": "45857435c9ebd91aa0469a8520f3017a1fdf607aed6c1fd981ecb7d2c62673f4",
+   "note": "The line matches the grounds. 'Approximately half of […]' becomes 'roughly half', the 4 million figure is the article's total ('lost 4 million […]'), and 'No evidence of […]' becomes 'no sign of recovery so far'.",
+   "rests_on": [
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "wp:Mass_mortality_in_global_warming/p1/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every egg has a pattern that no other egg has. Colour and pattern differ from egg to egg, which helps the parents to know their own.",
+   "key_sha256": "2a75d0bff5a1f71bd1ba25f3d16bbb5bf18b9166f22db02c5c44417eb476bb2a",
+   "note": "The grounds say 'The eggs vary […]', which is exactly what the line says.",
+   "rests_on": [
+    "wp:Eggs_and_incubation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird that has lost its egg or its chick will sometimes still carry fish to the nesting place and try to feed a chick that is not there.",
+   "key_sha256": "f5692234fce01a5a30eb531d343fb725cec691f8dcc7ccec982cfdf9bf87db96",
+   "note": "The hedge 'will sometimes' is kept. 'Nest site' and 'imaginary chick' are fairly rendered as 'nesting place' and 'a chick that is not there'.",
+   "rests_on": [
+    "wp:Growth_of_the_chick/p3/s5"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the Farallon Islands, eggers of San Francisco carried off nearly half a million eggs every year in the middle of the 1800s, as food for the growing city.",
+   "key_sha256": "91d42c6a4a91cd227b6d53b20f2543eaf35c4d38d60fca48858800e8ac7495b4",
+   "note": "The grounds say 'Eggers from San […]'. 'Nearly' keeps the hedge of 'almost'.",
+   "rests_on": [
+    "wp:As_a_food_source/p1/s4"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the eggs are so numerous as to have commercial value.",
+   "key_sha256": "4af8e554113295f68fc37b3e1a5fcee8dad2587ea93359c27fb588f0bcb23ec7",
+   "note": "The source is Coues, Key to North American Birds (1903), so 'a 1903 book' is the right kind and year. It says 'The eggs, so numerous as to have commercial value'.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the World Bird List of the IOC, the official common name is Common Murre. Common Guillemot is the name used in Ireland and the UK, and often in other parts of Europe where English is spoken as a second language.",
+   "key_sha256": "b881cb6424ecff1104f71c4675fee9fefdf4b206b7e51c764dc11beb92bb1985",
+   "note": "The grounds give Common Murre as the official name 'according to the […]' and Common Guillemot as 'used in the […]'. The line keeps the hedge 'often' and only leaves out the version number.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Erik Pontoppidan, a Danish bishop, formally described the bird in 1763 and named it Colymbus aalge. In old Danish, “aalge” was a word for an auk.",
+   "key_sha256": "6c1785c5c9a2851ad0bf0fafaacd24127ec9dbc28c2d96ade9049b3f1fbfd199",
+   "note": "The grounds say the bird was 'formally described […]', and that 'aalge is an […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the bird as U. troile: the Common or Foolish Guillemot, or Common Murre. It adds more names: Tinker or Tinkershire, Kiddaw or Skiddaw, Marrock, Willock, Scuttock, Scout, Strany, Lavy and Frowl.",
+   "key_sha256": "6fc24c552427da47d78a452c39e23cfd45eb7a515132d196d6a443189ccfe322",
+   "note": "Coues (1903), p. 1082, lists 'U. troile … Common or Foolish Guillemot … Common Murre' and then the other names exactly as the line gives them. The line only leaves out 'Guillem or Gwilym'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some murres of the North Atlantic have a white ring round the eye, with a white line running back from it: the “bridled guillemots”. They are no subspecies of their own, and the farther north murres breed, the more common such birds become.",
+   "key_sha256": "1a84017a5813eb84d2a7ede90504d13c288abe15e3772a083692cc987c6321b3",
+   "note": "The grounds say 'Some individuals in […]'. They add 'not a distinct […]'. The line follows both.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the mark a white “eye-glass”: a rim round the eye, with a handle behind it. Some birds of either sex have it, not most, and such birds were the so-called Ringed or Bridled Guillemot, U. ringvia.",
+   "key_sha256": "d665cc55731b80c250dd8df0d287a5920a4d86b4e8afc59a1242966aa6fad454",
+   "note": "Coues (1903) writes 'In some cases, not in most, a white \"eye-glass,\" consisting of a rim around eye and handle back of eye', and 'such birds, which are of either sex, being the so-called Ringed or Bridled Guillemot, U. ringvia'. The line leaves out only that this is said of adults in summer.",
+   "rests_on": [
+    "bridled"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book’s length lies inside the span that Wikipedia’s article gives; its “extent” is larger than the article’s widest wingspan. “Extent” is the book’s word; this page reads it as the spread of the wings.",
+   "key_sha256": "261f8c79b890f0b8f55eb6ae240086460dde8f78b536c5f380e49b51ec0f045c",
+   "note": "Coues gives \"Length 17.00\" (43.2 cm), which lies inside the article's \"38–46 cm\". His \"extent 30.00\" (76.2 cm) exceeds the article's widest \"61–73 cm\" wingspan. The note flags \"extent\" as the book's word.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "len",
+    "wp:Description/p1/s1",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “European and American coasts and islands of the North Atlantic, to or beyond lat. 80° N.”, and the map does not draw it: the coasts and islands of an ocean, as far as a line of latitude; no area of the map’s set has such a name.",
+   "key_sha256": "0eac9cb52e844235761367ec63fbffd50238a2a5b404aca1a804ddff92c0434b",
+   "note": "The words \"coasts and islands of the North Atlantic, to or beyond lat. 80° N.\" name an ocean's shores up to a latitude line, not an area of the map's set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the American side breeding from Gulf of St. Lawrence northward; in winter S. to New England”, and the map does not draw it: two limits (“from … northward”, “S. to”): the book gives a gulf of the sea and New England as ends of the range, and neither is the name of an area of the map’s set.",
+   "key_sha256": "efab557485bf62e0b88212e98ac46e7f18c577647c1b5a74b0d1e1e0db4bcec9",
+   "note": "\"from Gulf of St. Lawrence northward\" and \"in winter S. to New England\" are limits of the range. A gulf and New England are not areas of the set.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s, each land whole, and shows far less than the range in the first line below: that line names two oceans, and an ocean is no land of the map. The lands that northern birds travel south to, in the third line, are not drawn: the sentence speaks of open water near them. Nothing is drawn for the 1903 book’s words.",
+   "key_sha256": "ef67e3b58d516a7fa442d44a6d6aa6c4c54a66095ac8bb3c04d9aa9df0e3ef9a",
+   "note": "The map rule shows only \"Breeds: Alaska. All year: United Kingdom\", drawn from two sentences, with the book's words \"not drawn\". The migration sentence says \"open waters near\" Japan, Korea and the others, and the range sentence names oceans.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2",
+    "range",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” is filled and listed under “All year”, for these words of Wikipedia’s: “UK”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4a5f608d3e2e312a05fd82328b8eefeb13983080dc96e98136515ede8a967f9d",
+   "note": "The sentence says UK populations are […]\". The hedge \"generally\" is lost in a plain \"All year\" fill, against the rule's own \"no hedge\" clause.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Cook Inlet, Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e8253ab1fa91e63b718dcd3d8debfda1b6d03c5be695ea3da7ac547ce9182f70",
+   "note": "\"colony attendance and […] implies they breed there. But the sentence is about a 2024 heatwave study and names the place in passing, so it does not plainly state breeding in Alaska.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On one square metre, in peak season",
+   "key_sha256": "348553fbfd1e773dfbb646bde7e95fa7fab14075cacff5fb0899e823262cf390",
+   "note": "\"up to twenty […]\" matches the label.",
+   "rests_on": [
+    "wp:Colonies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crowded ledges",
+   "key_sha256": "aaceba1710cf3272f8541e4d13e7163c77326bef455473c972150115200c6a54",
+   "note": "\"as closely together as they can find standing-room on the shelves of the cliffs; their ranks serried on ledge after ledge\" and \"densely packed colonies\" carry \"crowded ledges\".",
+   "rests_on": [
+    "colony",
+    "colony",
+    "wp:Colonies/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Colonies/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4832f8c500ce8187542be49b262892d4a9c125fd556b602bd54cffedab3a2040",
+   "note": "The article says \"38–46 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length in a 1903 book",
+   "key_sha256": "047f68ff6e73d48a30041cfe90da3cdb36b0f2c8c79f60117e074a304851d947",
+   "note": "Coues 1903, \"Length 17.00\" (inches by the conversion), gives 43.2 cm. The grounds show the year 1903.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b37506849f07a77247251d3f4fdcf322c59458d1ff9cb782b781e1d1f960d772",
+   "note": "The row stands over 61–73 cm, which the sentence calls the wingspan (“a 61–73 […]”). “Its wings, spread” names that figure plainly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Extent” in the 1903 book",
+   "key_sha256": "e7130d5b5f8348801f3b171098f5c918ea4b175f55184f94b7101be54a706ae2",
+   "note": "Coues’s 1903 Key prints “extent 30.00”, and 30.00 in is 76.2 cm. The row names the book’s own word and the right year.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7df8f7a3f2f6d52c1c8c0e8fef162bf7f712e66bf59bd55730c5e8c5622d55d7",
+   "note": "Everything under this title is a size (length, wingspan, weight, the book’s length and extent) or a plumage and bare-parts description from the 1903 book. “Size and look” claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "len",
+    "ext",
+    "look",
+    "under",
+    "soft",
+    "winter",
+    "fledge"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and diving",
+   "key_sha256": "19e66fdf04968bdff09830ce2a98ed8701af22d91538954ee29af5cf93f318d3",
+   "note": "What stands under it is the diet (“mainly eats small […]…”, “also eats some molluscs…”) and the diving: depths of 30 […] and up to 180 m, dives of under a minute, a couple of minutes underwater. The title fits.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Diving/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:Diving/p1/s2",
+    "wp:Diving/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "28a93e4802d9a4ac736bbbb787869f3f6e4ded39b1a79a309a19e4e951ede0cb",
+   "note": "The quotation “their single eggs” comes from Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 1083. A book of 1903 is the right kind of source and year.",
+   "rests_on": [
+    "colony"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints “nest: wild”, and the line introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5b96e3cec3ff1217c5098bb2f23459b1b7c03667481067dfe9cca4a1ad3983c0",
+   "note": "Under it stand the chick leaving its ledge and its father’s care, its glide and its swim south, the flight (“fast in direct […]”), and the calls (“murrrr”, “willee”). All of this is behaviour or voice.",
+   "rests_on": [
+    "wp:lead/p3/s6",
+    "wp:Growth_of_the_chick/p5/s4",
+    "wp:Growth_of_the_chick/p5/s5",
+    "wp:Growth_of_the_chick/p5/s2",
+    "wp:Growth_of_the_chick/p5/s6",
+    "wp:lead/p2/s1",
+    "wp:Flight/p1/s1",
+    "wp:Flight/p1/s3",
+    "wp:Description/p5/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "536c750faa0d2530476fc586ec5e015f0d1cb184b11b2d278851ac6d41433747",
+   "note": "What follows is the range and where the bird stays: the circumpolar distribution (“circumpolar distribution… North Atlantic and […]”), migration, the 1903 book’s range, and the map with its note. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p3/s2",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range",
+    "wp:lead/p1/s2",
+    "range",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nesting pairs may be so close that their bodies touch the neighbours’. A colony of murres is known as a “loomery”.",
+   "key_sha256": "733a7efacc226153572131de3e2568db667a300fb12a73dfeb55f62af5108f3e",
+   "note": "\"Nesting pairs may […]\" keeps the hedge \"may\". The colonies are \"known as 'loomeries'\", which carries the singular \"loomery\".",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Colonies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In winter, the 1903 book says, the white of the under parts reaches the bill; on the sides of the head it comes to what the book calls the “level of commissure”, and on the sides of the neck it goes farther round. Usually a spur of dark colour stays in the furrow behind the eye.",
+   "key_sha256": "e51454f3f28e5e84e59830fffd2f8bf88e16dd47d63b39e6973dfadffac3ad84",
+   "note": "The book's winter text gives \"White of under parts reaching bill, on sides of head to level of commissure, farther around on sides of neck … usually a spur of dark color in the furrow behind eye\". The hedge \"usually\" is kept, the line only leaves things out, and the year 1903 matches the citation.",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United Kingdom and Alaska are each filled whole, as lands where a sentence of Wikipedia’s places murres: one speaks of the UK’s populations, the other of Alaska’s common murres. The 1903 book’s words fill nothing; “About this map” lists what the book names.",
+   "key_sha256": "0d7ce2dc354872d9d4a11f69f86c8cf284366292f50968afb5f14a4a4cd86f51",
+   "note": "\"UK populations\" and \"Alaska's common murre\" each place the bird's population in that land. The legend and the map lines confirm that both are filled under Lives and that the book's words are listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s, each land whole, and shows far less than the range in the first line below: that line names two oceans, and an ocean is no land of the map. Both lands are marked “Lives” and no more, though the fourth line has UK birds generally staying near their breeding colonies all year. The lands that northern birds travel south to, in the third line, are not drawn: the sentence speaks of open water near them. Nothing is drawn for the 1903 book’s words.",
+   "key_sha256": "1a2fbd148278c59ffe1f2b7dc9612b520889c3606c05acdf162469fa07db7a9b",
+   "note": "The first line names only \"the North Atlantic […]\", and the third places northern birds in \"open waters near\" the lands. The fourth line says UK birds stay near breeding colonies \"year-round\", yet the map marks only Lives, and the book's words are \"not drawn\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "wp:lead/p1/s2",
+    "range",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” is filled and listed under “Lives”, for these words of Wikipedia’s: “UK”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1a5580acea280c2195e78681293b118787ce9ad6d077cad14932a6e1d53d48b2",
+   "note": "\"UK populations are […]\" names the UK as a place of the bird. The hedge \"generally\" bears on where within it they stay, not on their presence there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a609d880c0db6d6d364010a959a6ec3d0f0a72f36e17c374bb632069471e641b",
+   "note": "\"Alaska's common murre\" names a population of the bird belonging to Alaska, which carries Lives. The sentence's main subject is the heatwave die-off, but it still places the bird in Alaska.",
+   "rests_on": [
+    "wp:Mass_mortality_in_global_warming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The crowded ledges",
+   "key_sha256": "4da4557fec8c70bd5a3b53d864f7c33a0b6330a32f5e8e26e7b726c4d1dc5f66",
+   "note": "The text under the title speaks of eggs laid close together \"on the shelves of the cliffs\", \"ranks serried on ledge after ledge\", \"densely packed colonies\" and pairs in \"bodily contact\". All of this carries \"crowded ledges\".",
+   "rests_on": [
+    "colony",
+    "colony",
+    "wp:Colonies/p1/s1",
+    "wp:lead/p3/s2",
+    "wp:Colonies/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "7e5175cedcff7d734d4b2bd01164435f8d6a671604cb836e46fe165a350d132c",
+   "note": "The part holds length, wingspan, weight and the book's \"Length 17.00\" and \"extent 30.00\", followed by plumage and colour descriptions. That is size and look and no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "len",
+    "ext",
+    "look",
+    "under",
+    "soft",
+    "winter",
+    "fledge"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "db4c8671c528ec2bd77f58726cbea95a41abfde59ad3a7d5f3757e72eff07d87",
+   "note": "The part holds the circumpolar range, the book's range, the movements and the map of the UK and Alaska. \"Where it lives\" claims nothing beyond that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "range",
+    "wp:lead/p1/s2",
+    "range",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "The United Kingdom and Alaska are each filled whole, as lands where a sentence of Wikipedia’s places murres: one speaks of the UK’s populations, the other of Alaska’s common murres. The 1903 book’s words fill nothing.",
+   "key_sha256": "3f462abffe255cf63d08cc84067897be9650160ed1af50e793b5eab0ef84d90b",
+   "note": "The legend and map show only \"Lives: United Kingdom, Alaska\", resting on \"UK populations are […]\" and \"Alaska's common murre\". No area is drawn for Coues's 1903 words, so the line describes the map as the grounds show it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "range"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled only for two sentences of Wikipedia’s, each land whole, and shows far less than the range in the first line below: that line names two oceans, and an ocean is no land of the map. Both lands are marked “Lives” and no more, though the fourth line has UK birds generally staying near their breeding colonies all year. The lands that northern birds travel south to, in the third line, are not drawn: the sentence speaks of open water near them. Nothing is drawn for the 1903 book’s words.",
+   "key_sha256": "e52fdc4ff179259ec08aaecadc348ff02b77c34bb7d0910c11a0f1e5052716bd",
+   "note": "The first line names \"North Atlantic and […]\" and the map lists only United Kingdom and Alaska under Lives. The fourth line says \"near their breeding […]\", and the third speaks of \"open waters near […], Japan and other places. Nothing is filled for the 1903 book.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "wp:lead/p1/s2",
+    "range",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Uria aalge",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "65fa092d102780455f433cf67e7db350e2ce36df38c1d012c416834b7b9723b3",
+   "note": "The title stands over the range lines (\"circumpolar distribution… North Atlantic and […]\", the migration and UK residency lines) and the map. It claims nothing beyond a heading for where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Mass_mortality_in_global_warming/p1/s1",
+    "range",
+    "wp:lead/p1/s2",
+    "range",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  }
+ ]
+}

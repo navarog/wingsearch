@@ -1,0 +1,35 @@
+{
+ "bird": "Melospiza melodia",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf475",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 419, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 419, beside the running head 'FRINGILLIDAE: FINCHES, BUNTINGS, SPARROWS.', and the figure stands in the upper part of the page, on the right, set into the text. The printed caption under it reads 'FIG. 282. - Song Sparrow, reduced. (Sheppard del. Nichols sc.)', so both names are readable as spelled and the line rightly gives the caption as their place; on the engraving itself I searched the four quarters and found no signature, initials or monogram, only two tiny specks. The author Coues and the year 1903 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf475",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird perched on a slanting stem, seen from the side and facing right, with its bill a little open. Its back, breast and sides are marked with dark streaks and spots; thin thorny twigs cross behind it, and leaves with toothed edges grow below.",
+   "agrees": true,
+   "remark": "The figure is a wood engraving in black ink of a small sparrow-like bird clasping a ridged stem that slants up to the right; the body is seen from the side with the head in right profile and the bill slightly parted, the back spotted and the breast and flanks streaked and spotted. Thorny twigs run behind the bird at left and right, and three saw-edged leaves stand below it, so every statement of the line can be seen and nothing is said that is not there. It leaves out the dark patch on the cheek with a pale ring round the eye, the tail pointing down to the lower left behind a leaf, the thicker dark curved branch behind the breast, and the oval ground of fine horizontal ruled lines. It also does not say that the figure itself carries no lettering.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "703"
+  },
+  {
+   "figure": "coues1903-1-leaf475",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 419, in the upper part of the page. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 419, as the line says, and the figure is set into the right side of the upper part of the page, beginning under the second line of text and reaching a little below the middle. The printed caption under the figure reads 'FIG. 282. — Song Sparrow, reduced. (Sheppard del. Nichols sc.)', so both names are spelled as the line gives them and the line rightly places them in the caption; on the figure itself I searched all four quarters and found no signature, initials or monogram. The author Coues, the year 1903 and volume 1 cannot be seen on these pictures (the running head reads only 'FRINGILLIDÆ: FINCHES, BUNTINGS, SPARROWS.'), so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "703"
+  }
+ ]
+}

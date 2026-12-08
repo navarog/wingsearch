@@ -1,0 +1,63 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "'Sp. 40.' then PODARGUS STRIGOIDES. in full capitals; second line in capitals and small capitals, TAWNY-SHOULDERED PODARGUS., with the hyphen and the final full stop.",
+   "words": "Sp. 40. PODARGUS STRIGOIDES. Tawny-shouldered Podargus."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The Tawny-shouldered Podargus is plentifully dispersed over New South Wales, where it is not restricted to any peculiar character of country, but inhabits alike the thick brushes near the coast, the hilly districts, and the thinly wooded plains of the interior."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "I found it breeding on the low swampy islands studding the mouth of the Hunter, and on the Apple-tree (Angophora) flats of Yarrundi, near the Liverpool Range."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "A thin diagonal pen or pencil stroke crosses the end of 'mate'; the word still reads clearly.",
+   "words": "So lethargic are its slumbers, that it is almost impossible to arouse it, and I have frequently shot one without disturbing its mate sitting close by; it may also be knocked off with sticks or stones,"
+  },
+  "habits2-2": {
+   "same": true,
+   "note": "neighbouring is divided at a line end (neighbour- / ing). A pencilled bracket stands after 'stupid.'; it is not print.",
+   "words": "and sometimes is even taken with the hand: when aroused, it flies lazily off with heavy flapping wings to a neighbouring tree, and again resumes its slumbers until the approach of evening, when it becomes as animated and active as it had been previously dull and stupid."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "Phasmidae is divided at a line end (Phas- / midae); both names end in the ligature ae. A small mark hangs under the ae of Cicadae, like a little tail; it looks like a speck or damaged type, not an accent, but cannot be read for certain.",
+   "words": "A bird I shot at Yarrundi, in the middle of the night, had the stomach filled with fresh-captured mantis and locusts (Phasmidæ and Cicadæ), which seldom move at night, and the latter of which are generally resting against the upright boles of the trees."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "occasionally is divided at a line end (oc- / casionally).",
+   "words": "It makes a slightly-constructed flat nest of sticks carelessly interwoven together, and placed at the fork of a horizontal branch of sufficient size to ensure its safety; the trees most frequently chosen are the Eucalypti, but I have occasionally seen the nest on an Apple-tree (Angophora) or a Swamp-Oak (Casuarina)."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The cut-out ends, as the words do, with 'neighbour-' at the line end.",
+   "words": "In every instance one of the birds was sitting on the eggs and the other perched on a neighbour-"
+  },
+  "size1-2": {
+   "same": true,
+   "note": "A small speck stands at the foot of the 'I' before 'ascertained'; it looks like a speck and not a full stop.",
+   "words": "ing bough, both invariably asleep: that the male participates in the duty of incubation I ascertained by having shot a bird on the nest, which on dissection proved to be a male."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "consisting is divided at a line end (consist- / ing).",
+   "words": "The night-call of this species is a loud hoarse noise, consisting of two distinct sounds, which cannot be correctly described."
+  },
+  "eggs1-1": {
+   "same": true,
+   "note": "A faint short mark stands after 'in' at the end of the third line, with another speck in the margin beyond it; it looks like a blemish and not a hyphen.",
+   "words": "The eggs are generally two in number, of a beautiful immaculate white, and of a long oval form, one inch and ten lines in length by one inch and three lines in diameter."
+  },
+  "sleep1-1": {
+   "same": true,
+   "note": "nocturnal is divided at a line end (noc- / turnal).",
+   "words": "Like the rest of the genus, this species is strictly nocturnal, sleeping throughout the day on the dead branch of a tree, in an upright position across, and never parallel to, the branch, and which it so nearly resembles as scarcely to be distinguishable from it."
+  }
+ }
+}

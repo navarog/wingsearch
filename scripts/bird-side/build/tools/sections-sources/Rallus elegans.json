@@ -1,0 +1,26 @@
+{
+ "bird": "Rallus elegans",
+ "files": {
+  "sections/wikipedia/King_rail.html": {
+   "url": "https://en.wikipedia.org/wiki/King_rail",
+   "fetched": "2026-12-06T16:52:43Z",
+   "bytes": 146812,
+   "sha256": "c6ec770db017e3f878b0d4adc341add69e1925da95a983f49f58e49fe20fa73f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1265381.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1265381.json",
+   "fetched": "2026-12-05T02:43:06Z",
+   "bytes": 138876,
+   "sha256": "41258ab53c68113785b8b16a80cb45770c8f0dfa1c115c7e40ec11f0fca98c69",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1265381.html": {
+   "url": "https://www.wikidata.org/wiki/Q1265381",
+   "fetched": "2026-12-06T16:52:59Z",
+   "bytes": 502294,
+   "sha256": "f0ec6b246bf0d9464ed43b77c965bcf24b0e1e51ecc492329fbc5ed6d7eda5d1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

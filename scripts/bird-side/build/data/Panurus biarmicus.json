@@ -1,0 +1,906 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Panurus biarmicus",
+ "common": "Bearded Reedling",
+ "card": {
+  "id": 362,
+  "common": "Bearded Reedling",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 17,
+  "egg_limit": 6.0,
+  "nest": "bowl",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "These birds have up to 4 broods per year, and sometimes breed the same year they were born.",
+  "power": "For each other bird in this column with an egg on it, lay 1 [egg] on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 237,
+   "page": "99",
+   "lines": [
+    [
+     237,
+     2
+    ],
+    [
+     237,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "99",
+     "text_layer": "THE BEARDED TITMOUSE. Panurus biarmicus (Linnjeus).",
+     "text": "THE BEARDED TITMOUSE. Panúrus biármicus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Panurus biarmicus (Linnjeus)",
+       "scan": "Panúrus biármicus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Bearded Titmouse”, Panurus biarmicus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 237,
+   "page": "99",
+   "lines": [
+    [
+     237,
+     4
+    ],
+    [
+     237,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "99",
+     "text_layer": "The drainage of the reedy fens and meres has destroyed the former breeding-grounds of the Bearded Tit in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire; perhaps — aided by the greed of collectors — even in Suffolk.",
+     "text": "The drainage of the reedy fens and meres has destroyed the former breeding-grounds of the Bearded Tit in Sussex, Kent, Essex, Cambridgeshire, Huntingdonshire and Lincolnshire; perhaps—aided by the greed of collectors—even in Suffolk.",
+     "differences": [
+      {
+       "text_layer": "perhaps — aided",
+       "scan": "perhaps—aided"
+      },
+      {
+       "text_layer": "collectors — even",
+       "scan": "collectors—even"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 237,
+   "page": "99",
+   "lines": [
+    [
+     237,
+     7
+    ],
+    [
+     237,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "99",
+     "text_layer": "The places where the bird can now be observed in the nesting-season are mostly in the Broad-district of Norfolk, with, perhaps, one locality in Devonshire.",
+     "text": "The places where the bird can now be observed in the nesting-season are mostly in the Broad-district of Norfolk, with, perhaps, one locality in Devonshire.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 237,
+   "page": "99",
+   "lines": [
+    [
+     237,
+     12
+    ],
+    [
+     237,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "99",
+     "text_layer": "It is a resident species in England, seldom wandering far from its usual haunts; and if our indigenous birds should be exterminated, there is little hope of their place being supplied by migrants from the Continent.",
+     "text": "It is a resident species in England, seldom wandering far from its usual haunts; and if our indigenous birds should be exterminated, there is little hope of their place being supplied by migrants from the Continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 237,
+   "page": "99",
+   "lines": [
+    [
+     237,
+     16
+    ],
+    [
+     237,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "99",
+     "text_layer": "An exceptional wanderer to Heligoland, and rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter, to escape the severity of the weather.",
+     "text": "An exceptional wanderer to Heligoland, and rare in Holstein and Germany east of the Moselle, the Bearded Tit becomes comparatively common in the great reed-beds of Holland; visiting Belgium in autumn and Luxembourg in winter, to escape the severity of the weather.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 237,
+   "page": "99",
+   "lines": [
+    [
+     237,
+     24
+    ],
+    [
+     238,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 237,
+     "page": "99",
+     "text_layer": "It is found in suitable situations in Poland, Austro- I 2",
+     "text": "It is found in suitable situations in Poland, Austro-",
+     "differences": [
+      {
+       "text_layer": "Austro- I 2",
+       "scan": "Austro-"
+      }
+     ]
+    },
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "Hungary, South Russia — especially in the marshes of the Black and Caspian Seas — Turkestan, Yarkand and Southern Siberia: the coloration of specimens becoming gradually paler from England eastward to Central Asia.",
+     "text": "Hungary, South Russia—especially in the marshes of the Black and Caspian Seas—Turkestan, Yarkand and Southern Siberia: the coloration of specimens becoming gradually paler from England eastward to Central Asia.",
+     "differences": [
+      {
+       "text_layer": "Russia — especially",
+       "scan": "Russia—especially"
+      },
+      {
+       "text_layer": "Seas — Turkestan",
+       "scan": "Seas—Turkestan"
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n236/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     6
+    ],
+    [
+     238,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "On the Norfolk Broads the 'Reed Pheasant,' as it is called, often begins to lay early in April; the nest being placed near the water, in sedge, crushed-down reeds, or aquatic plants, but never suspended from the stems.",
+     "text": "On the Norfolk Broads the ‘Reed Pheasant,’ as it is called, often begins to lay early in April; the nest being placed near the water, in sedge, crushed-down reeds, or aquatic plants, but never suspended from the stems.",
+     "differences": [
+      {
+       "text_layer": "'Reed Pheasant,'",
+       "scan": "‘Reed Pheasant,’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     9
+    ],
+    [
+     238,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "It is composed of flat grass-blades, sedges, and dead flags, with a lining of the flower of the reed.",
+     "text": "It is composed of flat grass-blades, sedges, and dead flags, with a lining of the flower of the reed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     10
+    ],
+    [
+     238,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "The 5-7 eggs are shining creamy-white, sparingly streaked with short wavy lines of reddish-brown: average measurements 7 by -55 in.",
+     "text": "The 5–7 eggs are shining creamy-white, sparingly streaked with short wavy lines of reddish-brown: average measurements ·7 by ·55 in.",
+     "differences": [
+      {
+       "text_layer": "measurements 7 by -55",
+       "scan": "measurements ·7 by ·55"
+      },
+      {
+       "text_layer": "5-7",
+       "scan": "5–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     12
+    ],
+    [
+     238,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "Sometimes two hens occupy the same nest, each laying an egg daily until a total of 10 is reached.",
+     "text": "Sometimes two hens occupy the same nest, each laying an egg daily until a total of 10 is reached.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     15
+    ],
+    [
+     238,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "The note is a clear, ringing ping, ping; and when the nest is approached a plaintive ee-ar, ee-ar is uttered.",
+     "text": "The note is a clear, ringing ping, ping; and when the nest is approached a plaintive ee-ar, ee-ar is uttered.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     17
+    ],
+    [
+     238,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "Even in the winter the birds are lively and musical, and at that season they may be seen in flocks of forty or fifty together; often roving from the frozen inland waters to those which are kept open by the influence of the tide.",
+     "text": "Even in the winter the birds are lively and musical, and at that season they may be seen in flocks of forty or fifty together; often roving from the frozen inland waters to those which are kept open by the influence of the tide.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     20
+    ],
+    [
+     238,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "The food consists largely of the seed of the reed in winter; but in summer the crops of some individuals have been found closely packed with such small shell-bearing molluscs as Snccinea amphibia.",
+     "text": "The food consists largely of the seed of the reed in winter; but in summer the crops of some individuals have been found closely packed with such small shell-bearing molluscs as Succinea amphibia.",
+     "differences": [
+      {
+       "text_layer": "Snccinea",
+       "scan": "Succinea"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     30
+    ],
+    [
+     238,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "The adult male has the crown bluish-grey; a black loral patch descends diagonally from below the eye and terminates in a pointed moustache; nape, back and rump orange-tawny; secondaries longitudinally striped with bufiish-white, black, and rufous; primaries brown with white outer margins; tail mostly rufous; chin and throat greyish-white turning into greyish-pink on the breast; flanks orangetawny; under tail-coverts jet black; bill yellow; legs and feet black.",
+     "text": "The adult male has the crown bluish-grey; a black loral patch descends diagonally from below the eye and terminates in a pointed moustache; nape, back and rump orange-tawny; secondaries longitudinally striped with buffish-white, black, and rufous; primaries brown with white outer margins; tail mostly rufous; chin and throat greyish-white turning into greyish-pink on the breast; flanks orange-tawny; under tail-coverts jet black; bill yellow; legs and feet black.",
+     "differences": [
+      {
+       "text_layer": "bufiish-white",
+       "scan": "buffish-white"
+      },
+      {
+       "text_layer": "flanks orangetawny",
+       "scan": "flanks orange-tawny"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     37
+    ],
+    [
+     238,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "Length 675 in.; wing 2'25 in.",
+     "text": "Length 6·75 in.; wing 2·25 in.",
+     "differences": [
+      {
+       "text_layer": "675",
+       "scan": "6·75"
+      },
+      {
+       "text_layer": "2'25",
+       "scan": "2·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     37
+    ],
+    [
+     238,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "Length 675 in.",
+     "text": "Length 6·75 in.",
+     "differences": [
+      {
+       "text_layer": "675",
+       "scan": "6·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 238,
+   "page": "100",
+   "lines": [
+    [
+     238,
+     37
+    ],
+    [
+     238,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 238,
+     "page": "100",
+     "text_layer": "wing 2'25 in.",
+     "text": "wing 2·25 in.",
+     "differences": [
+      {
+       "text_layer": "2'25",
+       "scan": "2·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n237/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "5.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "nest2",
+     "range2",
+     "habitat1",
+     "habitat4",
+     "nest3",
+     "habitat5",
+     "nest4",
+     "nest5",
+     "nest7",
+     "voice1",
+     "food1",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 237,
+   "parts": [
+    [
+     "As a visitor",
+     "and Staffordshire."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 237,
+   "parts": [
+    [
+     "In France it",
+     "below Narbonne."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 237,
+   "parts": [
+    [
+     "In Spain I observed",
+     "and Sicily."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 238,
+   "parts": [
+    [
+     "The bird has",
+     "Asia Minor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 238,
+   "parts": [
+    [
+     "Two broods are",
+     "of August."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "nest2",
+  "range2",
+  "habitat1",
+  "habitat4",
+  "nest3",
+  "habitat5",
+  "nest4",
+  "nest5",
+  "nest7",
+  "voice1",
+  "food1",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

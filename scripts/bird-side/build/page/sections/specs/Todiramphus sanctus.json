@@ -1,0 +1,786 @@
+{
+ "bird": "Todiramphus sanctus",
+ "slug": "sacred-kingfisher",
+ "name": "Sacred Kingfisher",
+ "sources": {
+  "wikipedia": "Sacred_kingfisher",
+  "wikidata": "Q31998"
+ },
+ "why": [
+  "The lead is the surprise in the name: a kingfisher that seldom fishes. The article has fish in its list of food only as an infrequent one, and the 1865 book never saw the bird plunge after a fish; both tell how it hunts from a perch instead.",
+  "The packet names no figure of the book, so the page has no picture. Where the sources give numbers they are shown (the length, the weights of male and female on one ruler, the clutch, the days on the eggs). The 1865 book stands beside the article where it watched the bird: its food, its perch, its call, its eggs. The map is the book’s mainland of Australia with five places from two sentences of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The kingfisher that seldom fishes",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This kingfisher seldom eats fish. It feeds on many kinds of invertebrates, animals without a backbone, above all insects and spiders.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Usually it sits low on a branch and waits until prey comes by.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Then it swoops down and seizes the prey, landing for a moment or hovering, and goes back to the perch, where it beats its catch and swallows it.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book holds that it never plunges into water for its prey. In the book’s words:",
+      "on": [
+       "food4"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "food4",
+      "from": "I have never seen it plunge into the water after fish",
+      "to": "like the true Kingfishers"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–23",
+        "unit": "cm",
+        "as": "20–23 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight of a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "28–61",
+         "unit": "g",
+         "as": "28–61 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Weight of a female",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "28–56",
+         "unit": "g",
+         "as": "28–56 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side is blue-green to turquoise for the most part. The underparts and the collar feathers are white, and it has a black mask.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female are similar, but a female is usually greener and duller, with less buff below. On a young bird the upper-wing coverts, the collar and the underparts have edges of buff or mottled brown.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "A woodland kingfisher of medium size, it lives among mangroves, in woodlands and forests, and in river valleys.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Australia it is at home in open eucalypt forest and melaleuca swamps, in mangroves and on mudflats, in wetlands, along the edges of rivers and lakes, and on farmland, in parks and in gardens.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "habitat1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "word": "habitat1",
+        "from": "small snakes",
+        "to": "small snakes"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat4",
+        "word": "food3",
+        "from": "crabs",
+        "to": "crabs"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word. The other three are an 1865 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its menu also has small crustaceans, reptiles, frogs and small rodents, and now and then a fish. A few reports tell of small birds being eaten, finches among them.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1865 book says it greedily eats mantises, grasshoppers, caterpillars, lizards and very small snakes, and swallows them all whole. The snakes it beats against a stone or some other hard thing, the way the Common Kingfisher does.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1865 book tells of birds killed near salt-marshes whose stomachs were crammed with crabs and other crustaceans.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "3 to 6 glossy white, rounded eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "four or five in number",
+         "to": "four or five in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–18",
+        "unit": "days",
+        "as": "17–18 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Both birds of a pair dig the nest. Prime examples of a place for it: a termite mound, a hollow in a big branch, or a burrow dug into the bank of a river.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book says the hollow spouts of gum-trees and the trunks of the apple-trees (Angophorae) are generally chosen for the eggs.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are glossy white and rounded, and measure 25 mm by 22 mm. Both parents sit on them, mainly the female.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book calls them pinky-white, one inch and a line long and ten lines across.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "For 4 weeks at the most, the nestlings are fed by both parents and possibly by helpers too. Once fledged, the young are fed for 7–10 days more.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "Most breeding falls between September and January, within a season that runs from August to March. There are often two broods.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1865 book describes it sitting very upright, generally on a small dead branch, for hours together. It merely flies down to catch its prey and mostly goes back to the place it just left.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The note it utters most often, in an 1865 book’s words:",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "voice1q",
+      "quote": "voice1",
+      "from": "a loud pee-pee",
+      "to": "a cry of distress"
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1865 book says its loud, piercing call often gives it away, above all while the eggs are being sat on: the bird grows noisier and noisier as an intruder nears the tree that holds them.",
+      "on": [
+       "nest3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range0",
+       "from": "very generally dispersed over the Australian continent",
+       "to": "very generally dispersed over the Australian continent"
+      }
+     },
+     {
+      "area": "AU-NSW",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest1",
+       "from": "a summer resident in New South Wales",
+       "to": "a summer resident in New South Wales"
+      },
+      "why": {
+       "id": "map2w",
+       "quote": "nest1",
+       "from": "retiring northwards",
+       "to": "breeding-season"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "throughout the southern portion of the continent",
+       "to": "throughout the southern portion of the continent"
+      },
+      "why": "a part of the continent, told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "It does not inhabit Tasmania",
+       "to": "It does not inhabit Tasmania"
+      },
+      "why": "the book says the bird is missing there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "food5",
+       "from": "On the banks of the Hunter",
+       "to": "On the banks of the Hunter"
+      },
+      "why": "a river, not a land; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole for an 1865 book’s words. New South Wales is marked “Breeds”: the book has the bird there in summer, as in all the south of the continent, which the map cannot show apart. Tasmania, where the book says it does not live, stays plain.",
+    "on": [
+     "range0",
+     "nest1",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "NCL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "New Caledonia"
+     }
+    },
+    {
+     "area": "NFK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Norfolk Island"
+     }
+    },
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Indonesia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1865 and from two sentences of Wikipedia’s. Indonesia is filled whole, though the sentence names only its east. Lord Howe Island, the Kermadec Islands and the Solomon Islands, which the lines below name, are not drawn as places of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in Australia and New Zealand, in New Guinea and the east of Indonesia, on Norfolk Island, Lord Howe Island and the Kermadec Islands, and in a large part of Melanesia’s north and west.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "When breeding is over, the birds of the two-thirds of Australia that lie to the south fly north: to New Guinea, eastward as far as the eastern Solomon Islands, westward to Indonesia, where they grow uncommon to very sparse towards Sumatra. In August and September they return south to Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In New Zealand, the birds known as T. sanctus vagans come down from higher ground to the coast once breeding is over. They also move out of forest to the coast and to open land.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is spread over a wide area, and its numbers are on the rise.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "On the banks of the Hunter, an 1865 book says, its most favourite food is the larvae of a kind of ant.",
+      "on": [
+       "food5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "To get them it digs holes in the ants’ nests, which are built round the trunks and dead branches of eucalypts and look like growths of the tree itself.",
+      "on": [
+       "food5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Polynesians are said, in later sources, to have revered this bird as one with power over the waves.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name goes back to 1782, when John Latham described the bird as the “Sacred King’s Fisher”.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Latham claimed, citing Parkinson’s journals, that local people revered it and two other kingfishers because the birds were often found at burial grounds and marae, and that none was allowed to be caught or killed.",
+      "on": [
+       "wp:Etymology/p1/s2",
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name says the same thing: sanctus is the Latin for “sacred”.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Kōtare is the Māori name by which it is also known in New Zealand.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "In the north of New South Wales the Yuwaalaraay people call it bunduun.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1865 book heads its account “Sacred Kingfisher”, spells the scientific name Todirhamphus sanctus, and gives “Kingsfisher” as the colonists’ name for it.",
+      "on": [
+       "H:s",
+       "name1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Watching for crabs, an 1865 book says, it may be seen sitting silently on low mangrove bushes that edge the pools left by the falling tide.",
+   "on": [
+    "food3"
+   ],
+   "why": "the page passed 60 statements; the same passage gives the crabs in the stomachs, which is shown"
+  },
+  {
+   "say": "An 1865 book says its food is very mixed and changes with the kind of place it lives in.",
+   "on": [
+    "food0"
+   ],
+   "why": "the two lists of food, the article’s and the book’s, show it already"
+  },
+  {
+   "say": "Its two ways of seizing prey have names: a sally-pounce when it lands for a moment, a sally-strike when it hovers.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "two terms the article gives in brackets and does not explain; the lead tells both ways in plain words"
+  },
+  {
+   "say": "An 1865 book says its gay plumage makes it easy to notice in the bush.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page passed 60 statements; the colours stand in the article’s words, and the same passage is used for the call"
+  },
+  {
+   "say": "An 1865 book has nesting begin in October and last till December.",
+   "on": [
+    "nest4"
+   ],
+   "why": "a narrower season than the article’s, which stands on the face; the difference is told in the doubts"
+  },
+  {
+   "say": "An 1865 book calls it a summer bird of New South Wales and of all the south of the continent, which goes north when breeding is over.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the map’s legend shows the book’s own words for it, and the second line of Range tells the journey from the article"
+  },
+  {
+   "say": "Vigors and Horsfield gave it the name Halcyon sanctus in 1827, from a specimen out of New Holland.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page passed 60 statements; Its names keeps the meaning of the name and the names people use"
+  },
+  {
+   "say": "The genus name Todiramphus is put together from Todus, the genus of the tody (an insect-eating bird of the West Indies), and an Ancient Greek word for a bill.",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "hard for a child of ten, and Its names is full"
+  },
+  {
+   "say": "Latham wrote the Māori name down as Ghotarré in 1782.",
+   "on": [
+    "wp:In_culture/p1/s1"
+   ],
+   "why": "the Māori name itself is shown; an old spelling adds little for a child"
+  },
+  {
+   "say": "Strays have reached Malaysia, Nauru, the Marshall Islands, Christmas Island (Indian Ocean) and Micronesia’s Federated States.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "a list of lands for stray birds; Range has its four tiles, and no stray’s land is filled on the map"
+  },
+  {
+   "say": "A pair was seen at Pampanga in the Philippines in the spring of 2016.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "one sighting; the sentence gives two months with a stroke between them and does not say what the pair was doing there"
+  },
+  {
+   "say": "One of the varieties Latham described was pictured in a book of 1789 on Governor Phillip’s voyage.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the sentence does not say which variety, nor that it is this species as it is known today"
+  },
+  {
+   "say": "A type specimen named Halcyon norfolkiensis, a grown male taken in October of 1879 on Norfolk Island, is kept in a museum in Liverpool.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "the history of a museum specimen; the sentences do not say in so many words that it is a Sacred Kingfisher"
+  },
+  {
+   "say": "The article counts five subspecies.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the names and lands of the five stand in a list, which the page does not cite; needs “subspecies” explained"
+  },
+  {
+   "say": "The lores are buff.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "“lores” is a word the sources do not explain; the line on its colours leaves it out"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sacred kingfisher”, the revision of 15 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q31998, as it stood on 14 November 2026: no wingspan among the statements read. Gould, 1865, vol. 1, pp. 128–130: the passages held give no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "Fish: the article lists fish as an infrequent food; the 1865 book never saw the bird plunge after a fish and believed it never does. Both are shown, each as its source’s: the lead says “seldom”, and the book’s belief stands beside it in the book’s own words.",
+  "The clutch: the article has 3 to 6 eggs, the 1865 book four or five; both are shown. Wikidata’s “litter size” is 4.5, no whole number: by its look a mean, and not shown.",
+  "Days on the eggs: the article’s 17–18 days stands. Wikidata’s 17 days names the Handbook of the Birds of the World as its source, a work this site links and never copies, and is not shown.",
+  "The eggs’ colour and size: the article calls them glossy white, 25 mm by 22 mm; the 1865 book pinky-white, one inch and a line by ten lines. Both are shown. The page does not explain the old measure “line”, for which it has no source; if a line is a twelfth of an inch, the book’s egg is about 27.5 mm by 21 mm.",
+  "The season: by the article it runs August–March, with most breeding in September–January; by the 1865 book, from October till December. The article’s stands on the face, the book’s among the candidates.",
+  "Tasmania: the 1865 book says the bird does not inhabit it. The article names Australia whole and does not name Tasmania. The map fills the mainland alone (the area “Australia (main part)”, since the book sets Tasmania apart) and leaves Tasmania plain; the first line of Range says “Australia”, as the article does.",
+  "The map, the book’s part: the book’s words for the continent fill the mainland as “Lives”. New South Wales is “Breeds” for the book’s summer resident there, with the words on going north after the breeding season as the ground of the legend’s word. “The southern portion of the continent”, Tasmania (missing) and the banks of the Hunter (a river, named for a food) are listed as not drawn.",
+  "The map, Wikipedia’s part: New Zealand and New Caledonia are “Breeds” for the sentence on where it breeds; Norfolk Island, New Guinea and Indonesia are “Lives” for the sentence on where it is found. New Guinea is one place of three areas (the main part of Papua New Guinea and the two Indonesian provinces on the island), since the island’s name holds all three. Indonesia is filled whole for its east (clause “part”); another sentence has the migrants thin out westward as far as Sumatra.",
+  "Not filled: the Solomon Islands (named as the eastern end of the journey north, and only their east), New Guinea as a breeding land (the sentence says “locally”), the lands of stray birds (Christmas Island, Malaysia, the Marshall Islands, Micronesia, Nauru, the Philippines). Lord Howe Island, the Kermadec Islands and Melanesia are no areas of the map’s set. The mainland is not marked “Breeds” for the article: a sentence may not paint over the book’s fill, and the article itself takes the dry interior out.",
+  "The wingspan: the game card prints 30 cm; neither the article, the item nor the book’s passages give one, so none is shown and a note says so.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s one sentence on it says the same and names no year.",
+  "The people of the name’s story: the article’s sentence says only “the natives”, after naming Tonga and the Society Islands for the two other kingfishers. The page says “local people” and names no island.",
+  "The scientific name: the 1865 book spells the genus Todirhamphus, the article and the card Todiramphus. The book’s spelling is told as the book’s under Its names.",
+  "The New Zealand birds: the article’s sentence on their move to the coast names them T. sanctus vagans; the page keeps that name and does not call it a subspecies, because the sentence does not.",
+  "Food pictures: the beetle under “insects”, the caterpillar under “caterpillars” and the snake under “small snakes” were read before. The crab under “crabs” was read for another bird’s page only: it is a new pair for this page and waits for the reader of pictures.",
+  "The book’s birds were shot (“specimens killed”); the page says so once, under Food.",
+  "Length: the first build had 62 statements; two lines of the book were joined and one was moved to the candidates, which leaves 60. What was cut for length stands among the candidates."
+ ]
+}

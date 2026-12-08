@@ -1,0 +1,805 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passer domesticus",
+ "common": "House Sparrow",
+ "card": {
+  "id": 152,
+  "common": "House Sparrow",
+  "set": "european",
+  "points": 6.0,
+  "wingspan_cm": 22,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "This bird diverged genetically around the time agriculture developed.",
+  "power": "Discard up to 5 [seed] from your supply. For each, tuck 1 [card] from the deck behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 345,
+   "page": "179",
+   "lines": [
+    [
+     345,
+     2
+    ],
+    [
+     345,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "179",
+     "text_layer": "THE HOUSE-SPARROW. Passer domesticus (LiniiKus).",
+     "text": "THE HOUSE-SPARROW. Pásser domésticus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Passer domesticus (LiniiKus)",
+       "scan": "Pásser domésticus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The House-Sparrow”, Passer domesticus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 345,
+   "page": "179",
+   "lines": [
+    [
+     345,
+     4
+    ],
+    [
+     345,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "179",
+     "text_layer": "The House-Sparrow is generally distributed throughout Great Britain and Ireland wherever human habitations are to be found, except near some of the high moorland farm-houses and a few of the most elevated villages.",
+     "text": "The House-Sparrow is generally distributed throughout Great Britain and Ireland wherever human habitations are to be found, except near some of the high moorland farm-houses and a few of the most elevated villages.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 345,
+   "page": "179",
+   "lines": [
+    [
+     345,
+     15
+    ],
+    [
+     345,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "179",
+     "text_layer": "A smaller and paler race (known as P. indicus, but not considered by the best authorities as entitled to specific distinction) inhabits Cochin, Siam, Burma and the Indian region, as far west as Southern Persia; whence gradations lead back to the typical bird, which is found almost all over Europe where grain will grow.",
+     "text": "A smaller and paler race (known as P. indicus, but not considered by the best authorities as entitled to specific distinction) inhabits Cochin, Siam, Burma and the Indian region, as far west as Southern Persia; whence gradations lead back to the typical bird, which is found almost all over Europe where grain will grow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     3
+    ],
+    [
+     346,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "In Spain our bird keeps to the towns, and does not seem to clash with P. hispanioknsis, which there breeds in the woods, often occupying the foundations of inhabited nests of large birds of prey. ^Vestward, the House-Sparrow occurs in Madeira, but apparently not in the other Atlantic islands.",
+     "text": "In Spain our bird keeps to the towns, and does not seem to clash with P. hispaniolensis, which there breeds in the woods, often occupying the foundations of inhabited nests of large birds of prey. Westward, the House-Sparrow occurs in Madeira, but apparently not in the other Atlantic islands.",
+     "differences": [
+      {
+       "text_layer": "hispanioknsis",
+       "scan": "hispaniolensis"
+      },
+      {
+       "text_layer": "^Vestward",
+       "scan": "Westward"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     7
+    ],
+    [
+     346,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "In Africa it is found from Morocco to the Albert Nyanza; while it swarms in South Arabia and at Aden.",
+     "text": "In Africa it is found from Morocco to the Albert Nyanza; while it swarms in South Arabia and at Aden.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     9
+    ],
+    [
+     346,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "Introduced, like the rabbit, through officious ignorance, in Australia, New Zealand, and the United States, it has become such a curse that special legislation has been loudly invoked for its destruction.",
+     "text": "Introduced, like the rabbit, through officious ignorance, in Australia, New Zealand, and the United States, it has become such a curse that special legislation has been loudly invoked for its destruction.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     13
+    ],
+    [
+     346,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "The well-known nest, of straw, hay, dry grass and all sorts of odd materials, thickly lined with feathers, is placed indifferently in trees, among climbing plants, under the eaves of roofs, in the spouts of water-pipes, in holes in walls, and those in banks originally excavated by the Sand-Martin; in fact almost everywhere.",
+     "text": "The well-known nest, of straw, hay, dry grass and all sorts of odd materials, thickly lined with feathers, is placed indifferently in trees, among climbing plants, under the eaves of roofs, in the spouts of water-pipes, in holes in walls, and those in banks originally excavated by the Sand-Martin; in fact almost everywhere.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     17
+    ],
+    [
+     346,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "The 5-6 eggs are pale bluish-white, blotched, speckled or suffused with ash- and dusky-brown and black: measurements \"9 by \"6 in.",
+     "text": "The 5–6 eggs are pale bluish-white, blotched, speckled or suffused with ash- and dusky-brown and black: measurements ·9 by ·6 in.",
+     "differences": [
+      {
+       "text_layer": "\"9 by \"6",
+       "scan": "·9 by ·6"
+      },
+      {
+       "text_layer": "5-6",
+       "scan": "5–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     19
+    ],
+    [
+     346,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "Three broods are frequently reared in the season.",
+     "text": "Three broods are frequently reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     20
+    ],
+    [
+     346,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "The young are fed upon caterpillars and the larvae of various destructive insects, and in this respect the Sparrow is beneficial; but there is abundant evidence that during the greater part of the year an enormous amount of grain &c., is devoured, and the consensus of opinion appears to be that, while extermination is not advocated (nor practicable), the increase of this species should be checked.",
+     "text": "The young are fed upon caterpillars and the larvæ of various destructive insects, and in this respect the Sparrow is beneficial; but there is abundant evidence that during the greater part of the year an enormous amount of grain &c., is devoured, and the consensus of opinion appears to be that, while extermination is not advocated (nor practicable), the increase of this species should be checked.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 345,
+   "page": "179",
+   "lines": [
+    [
+     345,
+     7
+    ],
+    [
+     345,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "179",
+     "text_layer": "In proportion as land is brought under cultivation, the Sparrow makes its appearance and rapidly increases, so that it is now established in the Inner Hebrides, the Orkneys, the Shetlands, and other places where it was formerly unknown.",
+     "text": "In proportion as land is brought under cultivation, the Sparrow makes its appearance and rapidly increases, so that it is now established in the Inner Hebrides, the Orkneys, the Shetlands, and other places where it was formerly unknown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 345,
+   "page": "179",
+   "lines": [
+    [
+     345,
+     11
+    ],
+    [
+     345,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 345,
+     "page": "179",
+     "text_layer": "As yet the House-Sparrow does not appear to have reached the Faeroes, but in Scandinavia it occurs, in suitable localities, up to and a little beyond the Arctic circle; while eastward it can be traced across Russia, and along the inhabited portions of Siberia to Daiiria; but not to Japan or China.",
+     "text": "As yet the House-Sparrow does not appear to have reached the Færoes, but in Scandinavia it occurs, in suitable localities, up to and a little beyond the Arctic circle; while eastward it can be traced across Russia, and along the inhabited portions of Siberia to Daüria; but not to Japan or China.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "Daiiria",
+       "scan": "Daüria"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n344/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     31
+    ],
+    [
+     346,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "Adult male: lores black; a narrow streak of white over each eye \\ crown, nape and lower back ash-grey; region of the ear-coverts chestnut; back chestnut-brown streaked with black; wings brown, with a bar of white on the middle coverts; tail dull brown; throat and breast black, sometimes suffused with bright chestnut; cheeks and sides of the neck white; belly dull white; bill bluish-black; legs pale brown.",
+     "text": "Adult male: lores black; a narrow streak of white over each eye; crown, nape and lower back ash-grey; region of the ear-coverts chestnut; back chestnut-brown streaked with black; wings brown, with a bar of white on the middle coverts; tail dull brown; throat and breast black, sometimes suffused with bright chestnut; cheeks and sides of the neck white; belly dull white; bill bluish-black; legs pale brown.",
+     "differences": [
+      {
+       "text_layer": "each eye \\",
+       "scan": "each eye;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     37
+    ],
+    [
+     346,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "Length 6 in.; wing 3 in.",
+     "text": "Length 6 in.; wing 3 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     37
+    ],
+    [
+     346,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "Length 6 in.",
+     "text": "Length 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 346,
+   "page": "180",
+   "lines": [
+    [
+     346,
+     37
+    ],
+    [
+     346,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "180",
+     "text_layer": "wing 3 in.",
+     "text": "wing 3 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n345/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habits1",
+     "food1",
+     "food2",
+     "range2",
+     "range3",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food3",
+     "range5",
+     "range6",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 345,
+   "parts": [
+    [
+     "In Italy, and",
+     "northern p 2 *"
+    ],
+    {
+     "leaf": 346,
+     "p": "side, reaches Innsbruck.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 346,
+   "parts": [
+    [
+     "By deferring the",
+     "insectivorous species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 346,
+   "parts": [
+    [
+     "In winter the",
+     "is yellowish-brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habits1",
+  "food1",
+  "food2",
+  "range2",
+  "range3",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food3",
+  "range5",
+  "range6",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

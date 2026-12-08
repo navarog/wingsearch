@@ -1309,11 +1309,14 @@ With the request for the larger picture refused,
 as on a visit without a connection,
 the plate has to be drawn from the card's picture,
 with the bird where it stands with the larger one and no word of an upscaler.
-On paper:
-every page that is printed whole and has a plate is printed three times each from a window with one device pixel and from one with two,
-in a test of its own for each card,
-and [pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets,
-and where its links lie.
+On paper: fourteen of the pages that are printed whole and have a plate are printed three times each from a window with one device pixel and from one with two, in a test of its own for each card.
+The fourteen are spread evenly over the list of such pages,
+ten whose plate has a larger picture and four whose plate has none,
+and their number does not follow the number of birds that have the part:
+a page is printed six times,
+what keeps a plate whole on its sheet is one rule of the plate's stylesheet,
+and the pages differ in where on a sheet the plate comes to lie.
+[pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets, and where its links lie.
 From one device pixel the plate has to be the card's picture,
 in its own shape,
 with no larger picture asked for;
@@ -1891,6 +1894,36 @@ and no hit holds a bird's name,
 English or German;
 after the end the page shows the bird by its German name and the hits still hold none.
 
+[translated-rulings.spec.ts](translated-rulings.spec.ts) is about a language's translated rulings: a file of their own, which the site asks for when a ruling is first shown.
+No language of the site has one, so the language of these tests is made up.
+Its memory is a few lines written in the test,
+the repository's own builder (`scripts/i18n/build.mjs`, run as the command it is) makes its language file and its rulings file from them when the test starts,
+and the test answers the requests for the German files with the two.
+One test lists what the visit asks for:
+nothing of the rulings on the list,
+on a card's page that shows no ruling and in a search,
+the rulings file when the first ruling is drawn,
+and the same one request after more rulings were shown in another place.
+In it the file is held back until the page has drawn its rulings: each is English and says so, and when the file arrives the one that has a translation is shown in it and says nothing of a language.
+Four tests are the four places that show a ruling (a bird's page, a bonus card's dialog, the list with the rulings switched on, the rules question page):
+a translated ruling and a translated heading say nothing of a language,
+and every other ruling is its English text and says `lang="en" dir="ltr"`.
+Three are the file that does not come:
+without a connection,
+where the server has no such file and where the file is no rulings file,
+the rulings are English and marked,
+with their notes beside them and no error.
+One is a rulings file that the builder would have refused, written by the test: a translation that opens a tag before a symbol and does not close it.
+The picture the page draws for the symbol would close the tag,
+so the test requires that ruling in English and marked,
+no picture in a ruling but a symbol's,
+nothing of the tag in the page,
+no request in its name and nothing run.
+The last tests are about the build as it is: a language asks for a rulings file exactly when its language file says that it has one.
+One reads the build's files alone: the rulings files it has are those of the languages whose language file says so, which today are none.
+The others are a test a language, read from the build's language files when the tests are listed, so that a language more is a test more and no test gets longer.
+Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for, which today are none.
+
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
 So every view has a text the language has,
@@ -1975,23 +2008,61 @@ Without `E2E_AI_PACK` the same build fails every test of the file, as a public b
 [bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part in sections that some birds' pages end with (see [scripts/bird-side](../scripts/bird-side/README.md)).
 A part is a page that was made, read and passed where its sources are, and comes into the repository with its record.
 The spec takes its birds from the list the site ships, so a bird that is added is tested without a line there.
-On every bird's page every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
+**What is held on every bird is held in a test a bird**, named after the bird: a batch of pages adds tests, and no test grows with the number of pages.
+The file has no `afterAll` or `beforeAll` at its top,
+on purpose:
+with one,
+the runner hands the file's tests to its workers and to the shards in a few large pieces and not one by one,
+and the tests of the birds would run one after the other in a few workers (`test/bird-side.test.mjs` holds it).
+A bird's page is opened at its card's own address, as a link opens it, or over the list that is there, as a press on a tile opens it: the birds take the two roads in turn.
+On every bird's page,
+at both sizes,
+every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
 the parts must come in their order with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
-and nothing may reach past the sheet or be cut by its box.
+every button that opens a box must be what lies at its own middle and must open its own box and no other,
+whole inside the window and with words in it,
+and the box's "Close" must close it,
+every picture of the part must have arrived,
+and the lands of the map with them,
+nothing may reach past the sheet or be cut by its box,
+and on the desktop no text of the part or of a box may be drawn by a font of the device (a name with a sign over a letter, a word in Greek letters, a book's sign).
+**The page must then be left as any card's page is.**
+With a box open Escape must close the box and leave the page;
+then one way out must take the page away and leave the list,
+at the list's address and under the list's title:
+Escape,
+the bar's cross or a click beside the sheet,
+each bird by one of them in turn (on a phone the sheet is as wide as the screen, so there are two),
+and two birds that follow each other in the list by the same one,
+one from each of the two roads to a page.
+**Two boxes are known to scroll sideways on a phone, and are pinned by name** (`KNOWN_TO_SCROLL`): the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's.
+It holds the address that Wikidata names as its source, a word with no place to break, which is 3 and 2px wider than the box at 390px.
+That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
+A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
+Two tests plant what those looks are there for and require each to be named:
+an "i" that opens another's box,
+an "i" whose box is gone,
+a box wider than the window,
+a box whose words are wider than it,
+a "Close" that closes nothing and a picture that does not arrive;
+and a page whose Escape is taken away,
+after each way out there is has closed the page.
 Three birds that differ stand for the others where a test is long:
-the Trumpeter Swan (the longest page),
-the Red Junglefowl (another continent, and a historical plate) and the Sri Lanka Frogmouth (the shortest).
+the Trumpeter Swan (a long page of a bird of North America),
+the Red Junglefowl (another continent, and a historical plate) and the Sri Lanka Frogmouth (a short page).
 For those three **the part on the site must be the page that was passed,
 element for element**:
-the passed pages are put together again from the repository's pieces (`scripts/bird-side/check.py --pages`, each by its SHA-256, which needs `python3`),
+the passed pages are put together again from the repository's pieces (`scripts/bird-side/check.py --pages <folder> <bird>`, each by its SHA-256, which needs `python3`),
+a worker of the tests writing the page of a bird when a test of its first asks for it and no other bird's,
 one is opened beside the site's page in a window that makes the part as wide,
 and every element must lie at the same place of the part,
 be as large and have the same style,
 at the widths where the layout changes from 320 to 1920px,
 with the historical plates chosen too,
 and so must three of the boxes.
+That is a test for each of the three, and one more for the bird that has a plate, with the plates chosen.
 The site's sheet takes 28px more of the window than a passed page's own,
 which is what the part's break points are moved by;
 `passedWidth()` in the spec says which window of a passed page stands for a window of the site.
@@ -2042,17 +2113,24 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-That is a test for every five birds,
-in the order of the part's index,
-so a bird that gets the part makes no test longer:
-the measure is most of a test's time,
-some seconds before its first picture and some seconds a picture.
+That is a test for every five birds, in the order of the part's index, so a bird that gets the part makes no test longer: the measure is most of a test's time, a second or two a picture.
+What is to be compared on a map is worked out by the build's tool from the page's own rules, and nearly all of that work was one question, which paths hold this point.
+`scripts/bird-side/site-maps.py` answers it sooner and the same (`scripts/bird-side/test_site_maps.py` holds its answer to the build's):
+as the build asks it,
+a map of the whole world took 12 to 16 s and the longest tests of five of today's maps would take most of a minute.
 A test loads its first bird from the card's address and the page then goes on to each next bird ([open-page.ts](open-page.ts));
 the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
+Of today's maps three are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests of five the one that comes nearest has 1.14 times what its floor asks.
+The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
+**A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
+Of the orders today's birds could stand in, about one in fourteen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+More maps a test make that rarer and every such test longer: with eight a test it is three orders in a thousand.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
+Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,
 the part must say `lang="en"`,
 its fixed words must follow a translation that arrives after the part is drawn,
@@ -2069,19 +2147,22 @@ at the widths of each layout in English,
 and in every language on a screen 320px wide,
 where a credit is narrowest.
 Both open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
-The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are a test a language, and a language's time follows that list.
+The widths are a test a bird,
+so a bird more is a test more and no test gets longer;
+the languages are a test for a language and every twenty birds of that list,
+so a language more or twenty birds more are tests more.
 A bird's page is loaded once for its widths, with the file of credits held back, and its window is made each width in turn before the credit and again after it.
 The credit arrives at one of the widths,
 which is another from bird to bird,
 so that every width has birds whose credit arrives there ([open-page.ts](open-page.ts) says what was measured before the test took that road).
-A language's test loads the page of one bird with the file of credits held back, another bird from language to language, and looks at it before the credit and after it.
+Such a test loads the page of one of its birds with the file of credits held back, another bird from language to language, and looks at it before the credit and after it.
 The file is fetched once a visit,
-so the page then goes on to every other bird with the credit there,
+so the page then goes on to every other bird of the test with the credit there,
 and holds each to what decides whether anything would have moved:
 the room is the one the loaded page held before its credit came,
 the credit's lines end inside it,
 and the credit's box is exactly as tall as it.
-So in another language the arrival itself is watched for one bird, where it was watched for every bird until the test was a load a language.
+So in another language the arrival itself is watched for one bird of every twenty, where it was watched for every bird until the test was a load a language.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
@@ -2234,6 +2315,25 @@ and the slow tests can then fall together another way:
 the slowest of nineteen can come to a little over 8 minutes,
 and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
+Every number of that reckoning is of the list with the part about the bird on twenty birds.
+With 110 the tests of `bird-side.spec.ts` are five and a half times as many, none of them long, and the list is a quarter longer and takes a quarter more time in all.
+No run of the workflow has timed that list.
+One machine's times of 8 Dec 2026,
+laid on both lists and played the same way,
+give the slowest shard 5.6 minutes of tests where the list with twenty birds has 4.4:
+a quarter more,
+which would be about 9 minutes where the reckoning above has a little over 7.
+Cut plainly into the other numbers of shards named above,
+from six to twenty-four,
+the same times make the slowest shard of the list with 110 an eighth to a third longer than that of the list with twenty.
+Four shards take 5.2 to 5.6 minutes on that machine and no other as much as 4:
+the second,
+with tests of `bird-side.spec.ts` on the desktop and nothing else,
+the eleventh and the twelfth,
+with its tests on the phone and nothing else,
+and the seventh,
+with the desktop tests of `plate-large.spec.ts`.
+A shard that holds only this file's tests is slow by their number and not by a long test, so it gets shorter with more shards, as a shard of the plates' tests does not.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,

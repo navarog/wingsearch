@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eastern kingbird is aggressive in defending its territory, even against birds much bigger than itself.",
+   "key_sha256": "c83a35ccff722a21e747a4701843631ec2e3a6b5aaf67f7bdaabc7e6de5729de",
+   "note": "\"aggressively defend their […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Native to the Americas, it is a large one among the tyrant flycatchers.",
+   "key_sha256": "fab850ca9fab0b72308f2c47adae23922d1099a0d88c9d3263d7b0d2f8b646ba",
+   "note": "\"a large tyrant […]\" carries the line; the rewording adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it is noted for its enmity to crows, hawks and owls. It does not hesitate to attack them, to defend its nest “or just to show its spunk”.",
+   "key_sha256": "7f548977a10791ae4dab7ffbc57b28a8163fbb585500a676a6d0af95393bed84",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, a book. They say \"noted for … inveterate enmity to Crows, Hawks, and Owls, which it does not hesitate to attack, either in defence of its nest or just to show its spunk\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an experiment with test nests, the kingbirds’ aggressive mobbing kept crows and ravens from finding those placed close to kingbird nests. Test nests farther away were likelier to be seen by them.",
+   "key_sha256": "810f678d801fb360dda927a7055889c64911533656782806635f33287c9faa96",
+   "note": "\"has been shown […]\" and \"placed further … were more likely […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–23 cm",
+   "key_sha256": "647c4a62a0b2cf47601e2ade333ed7da301768ecde1d522fe936020f67505673",
+   "note": "\"at 19–23 cm\" is the length; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its wings: 33–38 cm",
+   "key_sha256": "06875cee296a45d5c3dcfdc6794129b3d2dd71d1672e7b507a7f64937be345e4",
+   "note": "\"33–38 cm […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 33–55 g",
+   "key_sha256": "2481b1d9ace8d01256d7dd27c5d8b77271ba53db95dbc74c2fd0dc46b238d165",
+   "note": "\"weighing 33–55 g\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is grey-black above and light below. Its long black tail ends in white, and its wings are long and pointed.",
+   "key_sha256": "8590a0ace375b107cee2ef9b7f54e0c04fc7c94ea909affd1b7dac41e844a8e3",
+   "note": "\"Adults are grey […]\" carries the line; \"grown bird\" means adults.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the kingbirds it is of average size.",
+   "key_sha256": "11d8e858bee13d8ce7cee7e38024f78866d849363f3023ad655c36f7f6df00ed",
+   "note": "\"They are of […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its crown is a red patch, but it is seldom seen.",
+   "key_sha256": "21e29e91a05a0ba6560a9a021549134a586e6f0f0089c10b58f774d1ad39e302",
+   "note": "\"They have a […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book speaks of a “flaming spot” on the crown, and of a “fiery pompon”.",
+   "key_sha256": "2dd0fca0ecf1442fc6f8adca658ced32e357e101a09d452eb969973ad970a9b4",
+   "note": "The 1903 Coues text has \"crown with a flaming spot\" (p. 513) and \"with fiery pompon\" (p. 514). Both quotes are exact.",
+   "rests_on": [
+    "look1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A kingbird catches the eye. It is often found on open land where trees and bushes stand scattered, and there it perches as it forages for insects.",
+   "key_sha256": "cc44443abba7f1f557ad3fd28711ed062b6186a2861a3e97ad71dd39e7b8510a",
+   "note": "The source says \"conspicuous\" and \"commonly found in […]\". \"Catches the eye\" and \"often\" keep that sense and hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open country, and does so across North America.",
+   "key_sha256": "8c959f9c95e2a827727d13eb6fa18293f0fe110f031fd0dfd200c42b38533e44",
+   "note": "The source says \"Their breeding habitat […].\"",
+   "rests_on": [
+    "wp:Distribution_and_range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds its nest “a conspicuous object in the orchard or by the wayside”.",
+   "key_sha256": "5943f35c52d0f44a27b19218691ed25794ec9c04bb14b4ed92c5878bfea1763e",
+   "note": "The 1903 Coues text, p. 514, has \"Nest a conspicuous object in the orchard or by the wayside\", and the line quotes it exactly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It waits on an open perch, then flies out and catches an insect in flight. Sometimes it hovers and picks its prey off the plants.",
+   "key_sha256": "e74e0589d8ad72d8976e580c1e4ec847d10ea59d316f6139fa7552a2af0d13de",
+   "note": "The source says \"wait on an […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Berries and fruit are eaten too, mainly in the lands where it spends the winter.",
+   "key_sha256": "ac5fa9100c2c05b4613980643ba7b492940717357503b13bf322b3120a45ddb3",
+   "note": "The source says \"also eat berries […]\". The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a sturdy cup, built in a shrub or a tree. Sometimes the top of a pole or a stump is used instead.",
+   "key_sha256": "4dd72cbccafa96f444e1ea087dad87bc585211e9e3b81dc5a966da0d7dda75a2",
+   "note": "The source says \"sturdy cup nest […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes it as large and cupped, “compactly woven and matted”, on the horizontal bough of a tree.",
+   "key_sha256": "7ffffc7b47ee0654b35e83a97d623719252df12279bca4b2ff40e0a78b5d11bf",
+   "note": "The 1903 Coues text has \"on the horizontal bough of a tree, large, cupped, compactly woven and matted\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kingbirds differ in where the nest goes: some hide it well, others put it out in the open.",
+   "key_sha256": "011c297593a992bc403a66d0caa24197199e93e74b41213dd0a3da2934c624bc",
+   "note": "The source says \"Some eastern kingbirds […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south of British Columbia the nest may be in an open field, in a shrub over open water, high in a tree, or even on top of a small stump.",
+   "key_sha256": "d6afa93cdfee60eebfb8f260cd20df52e658d46e22d680e252181ff64f8583a3",
+   "note": "The source says \"in southern British […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes the eggs as white, rosy or creamy, boldly spotted or blotched with reddish and darker brown, and with lilac marks in the shell.",
+   "key_sha256": "8b39ff880350bfa6d120a4a7da4cff3cd8f8a5e91e4349a563128ff29df3a719",
+   "note": "The 1903 Coues text says the eggs are \"white, rosy, or creamy, variously spotted or blotched in bold (often beautiful) pattern with reddish and darker brown surface-spots and lilac shell-markings\". The line gives this faithfully.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book of 1903: they are laid mostly in June, but in different latitudes are also found in May and July.",
+   "key_sha256": "0420c7d8ebe8ff08574b34c9cb1714225e32c3c15bdeeab943ba20d1f6fefee0",
+   "note": "This matches \"laid mostly in June, but in different latitudes are found also in May and July\", and the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is defended by male and female alike. A female on a well-hidden nest may stay sitting longer; a female with an open nest may leave it sooner to chase predators away.",
+   "key_sha256": "48a3d6a8e5b0078ee8f6323dfcb380e55b0edfdd43171acacc1760ddb537f556",
+   "note": "The source says \"Both male and […]\" and that females \"may stay […]\" or \"may leave nests […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An open nest may let the pair see a predator coming sooner; such pairs may count on aggressive behaviour to guard their young.",
+   "key_sha256": "520145b009f8876b0b2037a04e03885ede7c2f14d257c97684c533932f5d7ba4",
+   "note": "The source says \"may be able […]\". The line keeps the hedge on seeing, and \"may count on\" if anything softens \"rely\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Animals that on occasion prey on kingbird nests: squirrels, snakes that climb trees, American crows and blue jays.",
+   "key_sha256": "0dfd04624d64c5d76c564a0cee6c240869a6bcd6e3d0f1d09dfc9880927fc071",
+   "note": "The source lists \"Blue jays, American […]\". The same four and the same hedge appear in the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown birds are likely prey of the American kestrel.",
+   "key_sha256": "3a34ca7d4b5df551bae09a9935e3e6018340e70eda392d5fd0f2313c3580fb3e",
+   "note": "The source says \"American kestrels likely […]\". The hedge \"likely\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It travels in flocks when it migrates to South America.",
+   "key_sha256": "a7f614546b6af1296e5a588b380d12782bbf1723a2081b7ecfe9fd0fddb96abe",
+   "note": "The source says \"These birds migrate […]\".",
+   "rests_on": [
+    "wp:Distribution_and_range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The main part of the United States is filled whole, though the book says “chiefly” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. Central America is filled as the map’s set has it, with Mexico, which the book does not name; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
+   "key_sha256": "ed8704079a6db8f4ed2963c3f426f168389c0ad6fd85da63a6f1e523aa2ec74f",
+   "note": "The grounds support the parts on \"chiefly U. S. to Rocky Mts.\", \"some of the West Indies\" and \"to Bolivia\", and the book does not name Mexico. But nothing in the grounds shows that the map's Central America includes Mexico, so that claim is not carried.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a migrant: it breeds across North America and spends the winter in South and Central America.",
+   "key_sha256": "61d80f5527640e98bac22aaff3a1df85c2a87ec60a016e203f0a346ff5def2b0",
+   "note": "The source says the bird \"is migratory, with […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: it migrates mainly in April and September.",
+   "key_sha256": "df5ed7fec0c81332bf2c352395c8afae0ad1a89ab2a39f462d7f2470683479bd",
+   "note": "The Coues 1903 text says \"migratory mainly in April and September\", and the line keeps \"mainly\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three times one has been recorded in Europe, each time in the British Isles: in Ireland twice (October 2012, September 2013) and in Scotland once (September 2016).",
+   "key_sha256": "37bc46aaabc6e2f0b2065e2b138745ed0357dd8447165e2b198a571854f2621d",
+   "note": "Grounds: \"three European records […]\".",
+   "rests_on": [
+    "wp:Distribution_and_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it abundant in summer, and “familiar to all”.",
+   "key_sha256": "c624c831b5313179f9d3ed0bcd6216bc6c86a0265a5c7876892d86140c3e3c22",
+   "note": "Coues 1903, p. 514, has \"abundant in summer\" in the range passage and \"is familiar to all\" in the next passage. Both are quoted from the same book and year.",
+   "rests_on": [
+    "range1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People frequently compare its call to an electric fence.",
+   "key_sha256": "29420881a59986eea80778fc06bb0b44cdd493598ac60bc54c4bf5f9dac16778",
+   "note": "Grounds: the call is \"frequently compared to […]\". The line keeps the hedge \"frequently\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a buzzing chirp, high in pitch and unmusical.",
+   "key_sha256": "6829d6987d0ff2e2cc1ba299b3fd6da77df2aa9997d64963438cada17c34ff02",
+   "note": "Grounds: \"a high-pitched […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the kingbird is itself attacked, and sometimes beaten, by the hummingbird.",
+   "key_sha256": "7c24e7313b335f7840ee467852791c957eff3390e9b73273d10351f7b28d8b5a",
+   "note": "Coues 1903: \"in its turn it is attacked and sometimes worsted by the Hummingbird\". \"Beaten\" is a plain word for \"worsted\", and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book claims that the Kingbird “destroys a thousand noxious insects for every bee it eats!”",
+   "key_sha256": "2bdffff929b79e36cea4032cce1764870c21af9455d66a7c83cdebdcfbb1715a",
+   "note": "The quotation matches Coues 1903, p. 514, word for word: \"The Kingbird destroys a thousand noxious insects for every bee it eats!\"",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus of Sweden described it in 1758 as Lanius tyrannus, in edition ten of his book Systema Naturae.",
+   "key_sha256": "5ba4f893272c00abb6b9bf24929385a80fd71c35c987291b1ab92b0ce9778ced",
+   "note": "Grounds: \"Swedish naturalist Carl […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today, Tyrannus, dates from 1799. Bernard Germain de Lacépède, a naturalist from France, brought it in, and the eastern kingbird is its type species.",
+   "key_sha256": "5affa7b66b96376427656c51611ab5b70788d73accfeb6dd4e19a151c9dd9d67",
+   "note": "Grounds: \"Tyrannus was introduced […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it three names: Kingbird, Bee-bird and Bee-martin.",
+   "key_sha256": "9e4ad26e1e4a38da280ebaa339600948a724688bdd6a3d39ac059013aec7f159",
+   "note": "Coues 1903, p. 513, lists \"Kingbird. Bee-bird. Bee-martin.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No subspecies of it are recognised; the word for such a species is monotypic.",
+   "key_sha256": "1df2ef882608acef3bfce6a0c685fb3882b6bb51c0b7b2b316cf7270c355bffc",
+   "note": "Grounds: \"The species is […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: whether the bird’s numbers rise or fall. Read for it: Wikipedia, “Eastern kingbird”, the revision of 3 December 2026: no sentence speaks of the bird’s numbers. Wikidata, item Q1071571, as it stood on 2 November 2026: the status alone. Coues, 1903, vol. 1, pp. 513–514: that the bird was abundant in summer, not whether its numbers changed.",
+   "key_sha256": "8d2dfc85b7ce78e6d9e98aafeaa0082339c32063d26bb33b8f5a3bd72158e00b",
+   "note": "No sentence, list or box row of the article speaks of a rise or fall in numbers; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only P141 on this point, and Coues says only \"abundant in summer\" (pp. 513–514 as the passages show)."
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "71773571d00a54afd479d3a758e954877e485be0d2351251a3ea1d1427860f59",
+   "note": "The picture under \"insects\" is a beetle, held against the word as a \"stand-in\". The line says no more than that it stands for insects.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Temperate N. Am.”, and the map does not draw it: a part of a continent, told by its climate; no area of the map’s set has that name.",
+   "key_sha256": "cca323b708cb77c49d98b0793a91c3468f25a35b691b4c428fcfec3672bce21f",
+   "note": "\"Temperate N. Am.\" is a part of a continent told by its climate. The map's fills (United States, British Columbia, Caribbean, Central America, South America) show no area of that name.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Rocky Mts.”, and the map does not draw it: a limit (“to”), and a range of mountains.",
+   "key_sha256": "1ee306104fbb42682b1391abbefa5af1d05a1822d2f72e404c29c9b23c284ee5",
+   "note": "\"chiefly U. S. to Rocky Mts.\" uses \"to\" as a limit, and the Rocky Mountains are a range of mountains.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “rare or casual on the Pacific slope”, and the map does not draw it: the book has the bird there only rarely or by chance; and no area of the map’s set has that name.",
+   "key_sha256": "784f52703f02813d23543c043eb0da4c8cea7a12325206e03a032d199eb9a821",
+   "note": "The book says \"rare or casual on the Pacific slope\", so the bird is there only rarely or by chance, and the Pacific slope is not a named area.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°”, and the map does not draw it: a limit (“N. … to”): the book says how far north the bird goes in the interior, and adds a line of latitude.",
+   "key_sha256": "d49920e3d7b222f52b093bb8c7158b19fbffd1a4a488b10777341d709ecad58c",
+   "note": "\"N. in the interior to Saskatchewan and Athabascan regions, about lat. 57°\" is a northward limit with a line of latitude, which the rule does not fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Bolivia”, and the map does not draw it: a limit (“to”): the book says how far the winter range reaches; Bolivia lies inside the filled South America.",
+   "key_sha256": "3c1f5f7140888ee6c28bc020d7c3928139c9951d23ee6c2f2938cf4bf4ecc27d",
+   "note": "\"through Central Am. and S. Am. to Bolivia\" gives Bolivia as the limit of the winter range. The map lists South America under Winters.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The first line below has the bird breeding across North America; of Canada the map fills British Columbia alone. The Caribbean and Mexico are winter lands on the book’s map; that line names neither.",
+   "key_sha256": "61a5a78fbb739564762da232854dac27cacd29750a90e2a6f38d26db5c117c35",
+   "note": "The map as given lists Winters: \"Caribbean, Central America, South America\" and does not name Mexico. Whether Mexico is filled (for instance as part of Central America) is not shown by the grounds. The rest holds: BC is filled from \"in southern British […]\", and the first line names only \"South and Central America\".",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “chiefly U. S.”. The legend’s word rests on: “breeds throughout its range”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e34b39c4600c76c441ba64f5752f5c21f625c9d73631657227ad213395ad3b1e",
+   "note": "\"chiefly U. S.\" names the United States as where the bird mainly is, and \"breeds throughout its range\" carries Breeds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Winters”, for these words of the book: “winters on the southern border and beyond in some of the West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "317647b85f488c0c991a08ec06ca49b9a2f03dc7d8ff251fabb8ca7dd14dd62c",
+   "note": "\"winters ... in some of the West Indies\": the West Indies is an older name for the Caribbean islands, and the book says the bird winters there. The book means only \"some of\" them, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central America” (a subregion of the map’s set; it holds: Belize, Costa Rica, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "44fb1dfaaba259dc1901aae7da4bad0145892554c81e812906e104a77ff08e89",
+   "note": "The book says it \"winters … through Central Am. and S. Am. to Bolivia\", so the name matches the area. But the area as given also holds Mexico, and it is unclear whether the book's \"Central Am.\" covers Mexico; \"the southern border and beyond\" does not clearly name it either.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "331d830427885dd6af0b7b71bda1e695e7b2251a2f89fc1f41d041852b84dd2c",
+   "note": "The book says it \"winters … through Central Am. and S. Am. to Bolivia\", which names South America as a winter place. That the book means only a part of it (\"to Bolivia\") is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b2e5f089b02a940138baa2ef04ea928bf0538d91a54d5745edbecae16fe65a07",
+   "note": "\"Eastern kingbirds in […] …\" says the bird nests there; the \"may\" hedges only the nest sites. By the page's ruling, the part (southern) fills the land whole.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes on bigger birds",
+   "key_sha256": "4c552c9cd0014755a973173d675a4d222e5f0bbc49b845efa3c5de76db61ee2f",
+   "note": "The grounds say it defends its territory \"even against […]\", and the 1903 book says it does \"not hesitate to attack\" crows, hawks and owls. The title claims no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_range/p1/s3",
+    "wp:lead/p1/s1",
+    "nest1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2",
+    "cap346"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "0d711c9bb9f36008bbefc98e93c3e92ced4501d2ac60a43a3cedac355893c679",
+   "note": "\"at 19–23 […])\" is the bird's size given as a length, matching the row's figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its wings",
+   "key_sha256": "fb58c2b9d1dd0a93d7cf79c1b80ad5c98eb8c1d204a14dc2d0edcf0b981b4237",
+   "note": "\"33–38 cm […]\" matches the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b5526b84fb37d272a86ce3284b5098ea9ecfacd2d8ce1ad62a985a2e4f2ef01c",
+   "note": "The part holds the length, wingspan and weight figures and the plumage description (\"grey-black on […]\", red crown patch), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "look1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7d57ec0997dffd5eacb0181023cc7a04f1404cdaf4c21c341418f8ea0cf46537",
+   "note": "The book's \"eggs 3–5, usually 3 or 4, rarely more\" in a nest description is the clutch size shown under the title.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "0a396d46e97c3c4c943616520d3c8baa2e51e9cc53b2d54b5460c33feade9716",
+   "note": "The figure is quoted from Elliott Coues, Key to North American Birds, 1903, p. 514, so it is a 1903 book's words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" after these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book says “chiefly” and “to Rocky Mts.”. The Caribbean is filled whole for “some of the West Indies”. For “Central Am.” the seven lands from Guatemala and Belize to Panama are filled, each whole; South America is filled whole, though the book takes the winter range only “to Bolivia”.",
+   "key_sha256": "1d66eff44687f5438f7c856faf3254ffb9d2ea4521857a7280fbe148bd87e889",
+   "note": "The line describes the fills as the legend and map grounds give them: US main part for “chiefly U. S.”, Caribbean for “some of the West Indies”, seven Central American lands and South America for “through Central Am. and S. Am.”. It openly flags the book's limits “chiefly”, “to Rocky Mts.”, “some of” and “to Bolivia”.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The first line below has the bird breeding across North America; of Canada the map fills British Columbia alone. The Caribbean is a winter land on the book’s map; that line does not name it.",
+   "key_sha256": "d7bae94db1e7c77b5b4ee3658029f1d0bb1d96be73c646b482baa396a0a22182",
+   "note": "Most of it holds: the fills come from Coues 1903, British Columbia comes from Wikipedia’s “southern British Columbia […]”, and the Wikipedia line names only Central and South America. But “the book’s map” can be read to say the 1903 book has a map; the grounds show only the page’s map drawn from the book’s words.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7108d98f9e99ff7feacc7ad2c8a0cae933f6d4162025d6697c92d193843ef6c5",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in Guatemala.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Belize” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ccfc4323d320e87e126453b24e4168dd6b49ef919054bb828bdda2f48af90b67",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in Belize.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b70b15da89c94f46ed5a02b4858034c81f5f21ca84670290a688bf1437d58fbb",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in Honduras.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "27225b8c5dc36745b0e2125e39256e335808604933a950054a72fddcbfbb09bf",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in El Salvador.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8a1848f7c72710195cf05ba72a8c6cf0f028baa69cf136e360cc4667da960a84",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in Nicaragua.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a2e30d26cd8e02d88c6da87b12377abed8197805dd2deae009bf148814192297",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in Costa Rica.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Panama” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “through Central Am. and S. Am.”. The legend’s word rests on: “winters on the southern border and beyond”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "95c8e6c917d234b43de0e8d19533ec71f8b4d3bd52c3296a00323db00b7dcb68",
+   "note": "“winters … through Central Am.” says the bird winters throughout Central America, which takes in Panama.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Tyrannus tyrannus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1903, but for British Columbia, which a sentence of Wikipedia’s adds. The first line below has the bird breeding across North America; of Canada the map fills British Columbia alone. The Caribbean is filled as a winter land for the book’s words; that line does not name it.",
+   "key_sha256": "4792de46c3dcfc9e94b5e4cb2e6e399093ba0dbad17051fbe3a2410877717a56",
+   "note": "The map's own summary bears out each claim. Breeding is filled for the United States (from the 1903 book's \"chiefly U. S.\") and for British Columbia, which rests on the Wikipedia sentence on \"southern British Columbia\" nests. The Caribbean is filled as winter land from the book's \"some of the West Indies\", and the first line (\"spends the winter in South and Central America\") does not name the Caribbean.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  }
+ ]
+}

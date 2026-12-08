@@ -1,0 +1,1036 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gallinago delicata",
+ "common": "Wilson's Snipe",
+ "card": {
+  "id": 253,
+  "common": "Wilson's Snipe",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 41,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Due to the position of their eyes, Wilson's snipes can see predators approaching from the front and back.",
+  "power": "All players draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 286,
+   "page": "806",
+   "lines": [
+    [
+     286,
+     25
+    ],
+    [
+     286,
+     26
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "806",
+     "text_layer": "G. delicata. (Lat. meaning delicate — not in poor health, but dainty, as the bird is when served on toast. Figs. 557, 560, 561.) American Snipe. Wilson's Snipe.",
+     "text": "G. delicata. (Lat. meaning delicate — not in poor health, but dainty, as the bird is when served on toast. Figs. 557, 560, 561.) American Snipe. Wilson’s Snipe.",
+     "differences": [
+      {
+       "text_layer": "Wilson's",
+       "scan": "Wilson’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "G. delicata, “Wilson's Snipe”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n285/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 286,
+   "page": "806",
+   "lines": [
+    [
+     286,
+     26
+    ],
+    [
+     287,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "806",
+     "text_layer": "Com-",
+     "text": "Com",
+     "differences": [
+      {
+       "text_layer": "Com-",
+       "scan": "Com"
+      }
+     ]
+    },
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "MON Snipe. \" English\" Snipe (so called). Meadow Snipe. Marsh Snipe. Guttersnipe. Jack-snipe. Shad-bird. Alewife-bird. Shad-spirit.",
+     "text": "mon Snipe. “English” Snipe (so called). Meadow Snipe. Marsh Snipe. Guttersnipe. Jack-snipe. Shad-bird. Alewife-bird. Shad-spirit.",
+     "differences": [
+      {
+       "text_layer": "MON Snipe",
+       "scan": "mon Snipe"
+      },
+      {
+       "text_layer": "\" English\"",
+       "scan": "“English”"
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n285/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n285/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     4
+    ],
+    [
+     287,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Adult ^9: Crown black, with u pale ochrey middle stripe. Upper parts brownish-black, varied witli bright bay and tawijy; scapular feathers smoothly and evenly edgeil with tawny or whitish, forming two lengthwise stripes on each side when wings are folded.",
+     "text": "Adult ♂ ♀: Crown black, with a pale ochrey middle stripe. Upper parts brownish-black, varied with bright bay and tawny; scapular feathers smoothly and evenly edged with tawny or whitish, forming two lengthwise stripes on each side when wings are folded.",
+     "differences": [
+      {
+       "text_layer": "Adult ^9:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "with u pale",
+       "scan": "with a pale"
+      },
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      },
+      {
+       "text_layer": "tawijy",
+       "scan": "tawny"
+      },
+      {
+       "text_layer": "edgeil",
+       "scan": "edged"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     4
+    ],
+    [
+     287,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Adult ^9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Length of ^ 10..50-1 l.oO",
+     "text": "Length of ♂ 10.50–11.50",
+     "differences": [
+      {
+       "text_layer": "^ 10..50-1 l.oO",
+       "scan": "♂ 10.50–11.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "10.50–11.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7–29.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     4
+    ],
+    [
+     287,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Adult ^9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Length of ^ 10..50-1 l.oO; extent 17.50-] D.oO",
+     "text": "Length of ♂ 10.50–11.50; extent 17.50–19.50",
+     "differences": [
+      {
+       "text_layer": "^ 10..50-1 l.oO",
+       "scan": "♂ 10.50–11.50"
+      },
+      {
+       "text_layer": "17.50-] D.oO",
+       "scan": "17.50–19.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "17.50–19.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "44.5–49.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     4
+    ],
+    [
+     287,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Adult ^9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Length of ^",
+     "text": "Length of ♂",
+     "differences": [
+      {
+       "text_layer": "Length of ^",
+       "scan": "Length of ♂"
+      }
+     ]
+    },
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "bill 2.50 (more or less)",
+     "text": "bill 2.50 (more or less)",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "weight",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     4
+    ],
+    [
+     287,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Adult ^9:",
+     "text": "Adult ♂ ♀:",
+     "differences": [
+      {
+       "text_layer": "Adult ^9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "9 averaging smaller. Weight of various specimens 3 oz. 4 dr. to 4 oz. .'3 ilr.",
+     "text": "♀ averaging smaller. Weight of various specimens 3 oz. 4 dr. to 4 oz. 3 dr.",
+     "differences": [
+      {
+       "text_layer": "9 averaging",
+       "scan": "♀ averaging"
+      },
+      {
+       "text_layer": "4 oz. .'3 ilr.",
+       "scan": "4 oz. 3 dr."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "genuine",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     18
+    ],
+    [
+     287,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Tliis is the genuine Snipe, of all the birds loosely so called; its name of \" English \" Snipe is a misnomer, as it is indigenous to this country, and distinct from any European species, though closely resembling two of them {G. gallmago and G. gallinida: see above).",
+     "text": "This is the genuine Snipe, of all the birds loosely so called; its name of “English” Snipe is a misnomer, as it is indigenous to this country, and distinct from any European species, though closely resembling two of them (G. gallinago and G. gallinula: see above).",
+     "differences": [
+      {
+       "text_layer": "Tliis",
+       "scan": "This"
+      },
+      {
+       "text_layer": "\" English \"",
+       "scan": "“English”"
+      },
+      {
+       "text_layer": "{G. gallmago and G. gallinida:",
+       "scan": "(G. gallinago and G. gallinula:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "jack",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     24
+    ],
+    [
+     287,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Its coinmonest name with sportsmen is \"Jack-snipe,\" which is well enough in this country, though if said in England it would be understood as G. (jullinitlu.",
+     "text": "Its commonest name with sportsmen is “Jack-snipe,” which is well enough in this country, though if said in England it would be understood as G. gallinula.",
+     "differences": [
+      {
+       "text_layer": "coinmonest",
+       "scan": "commonest"
+      },
+      {
+       "text_layer": "\"Jack-snipe,\"",
+       "scan": "“Jack-snipe,”"
+      },
+      {
+       "text_layer": "G. (jullinitlu.",
+       "scan": "G. gallinula."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     27
+    ],
+    [
+     287,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "In our species the tail is normally composed of l(j featliers, the two lateral of which on each side are abruptly smaller, shorter, and much narrower, resembling under coverts somewhat;",
+     "text": "In our species the tail is normally composed of 16 feathers, the two lateral of which on each side are abruptly smaller, shorter, and much narrower, resembling under coverts somewhat;",
+     "differences": [
+      {
+       "text_layer": "l(j featliers",
+       "scan": "16 feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     34
+    ],
+    [
+     287,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Ojien wet places of North America, at large; migratory; breeds from the Northern States northward, but chiefly beyund U. S.; S. into tlie West Indies and South America in winter, tliongh many remain in tlie U. S.",
+     "text": "Open wet places of North America, at large; migratory; breeds from the Northern States northward, but chiefly beyond U. S.; S. into the West Indies and South America in winter, though many remain in the U. S.",
+     "differences": [
+      {
+       "text_layer": "Ojien",
+       "scan": "Open"
+      },
+      {
+       "text_layer": "beyund",
+       "scan": "beyond"
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "tliongh",
+       "scan": "though"
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     36
+    ],
+    [
+     287,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "The general habits of this favorite game-bird arc too well known to require renuirk.",
+     "text": "The general habits of this favorite game-bird are too well known to require remark.",
+     "differences": [
+      {
+       "text_layer": "arc too",
+       "scan": "are too"
+      },
+      {
+       "text_layer": "renuirk",
+       "scan": "remark"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     37
+    ],
+    [
+     287,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Esrgs 1^4",
+     "text": "Eggs 3–4",
+     "differences": [
+      {
+       "text_layer": "Esrgs 1^4",
+       "scan": "Eggs 3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "egglook",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     37
+    ],
+    [
+     287,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Esrgs 1^4, 1.55 X 1.15, moderately pyriform, grayish-olive, with more or less brownish shade; markiuys bold and numerous, most so <m the larger end, of varying shades of umber-brown; usually also sharp scratchy lines of black; shell-spots not very noticeable.",
+     "text": "Eggs 3–4, 1.55 × 1.15, moderately pyriform, grayish-olive, with more or less brownish shade; markings bold and numerous, most so on the larger end, of varying shades of umber-brown; usually also sharp scratchy lines of black; shell-spots not very noticeable.",
+     "differences": [
+      {
+       "text_layer": "Esrgs 1^4, 1.55 X 1.15",
+       "scan": "Eggs 3–4, 1.55 × 1.15"
+      },
+      {
+       "text_layer": "markiuys",
+       "scan": "markings"
+      },
+      {
+       "text_layer": "<m the",
+       "scan": "on the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 287,
+   "page": "807",
+   "lines": [
+    [
+     287,
+     40
+    ],
+    [
+     287,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 287,
+     "page": "807",
+     "text_layer": "Nest a mere dcjiression in <,'rass or moss of the bog; chicks mottled with white, ashy, ochrey, and dark brown.",
+     "text": "Nest a mere depression in grass or moss of the bog; chicks mottled with white, ashy, ochrey, and dark brown.",
+     "differences": [
+      {
+       "text_layer": "dcjiression",
+       "scan": "depression"
+      },
+      {
+       "text_layer": "<,'rass",
+       "scan": "grass"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n286/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap560",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 286,
+   "page": "806",
+   "lines": [
+    [
+     286,
+     16
+    ],
+    [
+     286,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 286,
+     "page": "806",
+     "text_layer": "Fig. SCO. — The Snipe's family. (From \" Sport with Gun and Rod.\" The Century Co., N. Y.)",
+     "text": "Fig. 560. — The Snipe’s family. (From “Sport with Gun and Rod.” The Century Co., N. Y.)",
+     "differences": [
+      {
+       "text_layer": "Fig. SCO.",
+       "scan": "Fig. 560."
+      },
+      {
+       "text_layer": "\" Sport with Gun and Rod.\"",
+       "scan": "“Sport with Gun and Rod.”"
+      },
+      {
+       "text_layer": "Snipe's",
+       "scan": "Snipe’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n285/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n285/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure higher on the page, above the species heading, which names it (“Figs. 557, 560, 561.”)",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "names",
+     "look",
+     "len",
+     "ext",
+     "bill",
+     "weight",
+     "genuine",
+     "jack",
+     "tail",
+     "range",
+     "habits",
+     "eggs",
+     "egglook",
+     "nest",
+     "cap560"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "voice1",
+   "leaf": 286,
+   "parts": [
+    "Com-",
+    {
+     "leaf": 287,
+     "p": "807 .,\\^y^r\\ MON Snipe. \" English\" Snipe (so called).",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept as it stood: its second part began at the page number and broke off after the second name; the names are kept whole, to the last, as `names`"
+  },
+  {
+   "item": "size1",
+   "leaf": 287,
+   "parts": [
+    [
+     "Bill greenish-gray, dusky",
+     "feet greenish-gray."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the colours of bill, eye and feet; the look is kept in `look` and `tail`"
+  },
+  {
+   "item": "size2",
+   "leaf": 287,
+   "parts": [
+    [
+     "Length of ^ 10..50-1",
+     "averaging smaller."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: seven measures in one passage; the length and the extent are kept as numbers of their own, the bill and the weight as passages"
+  },
+  {
+   "item": "habits1",
+   "leaf": 287,
+   "parts": [
+    [
+     "Ojien wet places",
+     "require renuirk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept as one passage: kept as two, `range` and `habits`"
+  },
+  {
+   "item": "cap561",
+   "leaf": 287,
+   "parts": [
+    "Fio. 501. Tail of Wilson's Snipe. ( From",
+    {
+     "p": "' North",
+     "joins": "out of order"
+    },
+    {
+     "p": "American Shore Birds,\" by D. G. Elliot.)",
+     "joins": "out of order"
+    }
+   ],
+   "fixes": [
+    [
+     "Fio. 501. Tail",
+     "Fig. 561. — Tail"
+    ],
+    [
+     "( From",
+     "(From"
+    ],
+    [
+     "' North",
+     "“North"
+    ],
+    [
+     "Birds,\"",
+     "Birds,”"
+    ]
+   ],
+   "why": "read and proved, then taken out: the second reader could not tell whether the dash after “Fig. 561.” is long or short (the print is faint there), and the figure itself, a tail, is not on the page"
+  }
+ ],
+ "uses": [
+  "names",
+  "look",
+  "len",
+  "ext",
+  "bill",
+  "weight",
+  "genuine",
+  "jack",
+  "tail",
+  "range",
+  "habits",
+  "eggs",
+  "egglook",
+  "nest",
+  "cap560"
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cisticola exilis",
+ "common": "Golden-Headed Cisticola",
+ "card": {
+  "id": 288,
+  "common": "Golden-Headed Cisticola",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 15,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "The cisticola constructs well-camouflaged nests out of leaves and spider silk",
+  "power": "Play another bird in your [grassland]. Pay its normal cost with a 1 [egg] discount.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 364,
+   "page": "350",
+   "lines": [
+    [
+     364,
+     17
+    ],
+    [
+     364,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "350",
+     "text_layer": "Sp. 209. CISTICOLA EXILIS. Ex1Le Grass-WARBLER.",
+     "text": "Sp. 209. CISTICOLA EXILIS. Exile Grass-Warbler.",
+     "differences": [
+      {
+       "text_layer": "Ex1Le Grass-WARBLER.",
+       "scan": "Exile Grass-Warbler."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Exile Grass-Warbler”, Cisticola exilis",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the headings of the same book’s other birds in this build are (“Wedge-tailed Eagle.”, “Lewin’s Honey-eater.”).",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 364,
+   "page": "350",
+   "lines": [
+    [
+     364,
+     23
+    ],
+    [
+     364,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "350",
+     "text_layer": "This species appears to have been first noticed by Latham in the seventh volume of his “ General History of Birds ” under the title of Exile Warbler, and to have been subsequently placed _ in the genus Cistzcola by Vigors and Horsfield while engaged in naming the collection of Australian birds in the possession of the Linnean Society.",
+     "text": "This species appears to have been first noticed by Latham in the seventh volume of his “General History of Birds” under the title of Exile Warbler, and to have been subsequently placed in the genus Cisticola by Vigors and Horsfield while engaged in naming the collection of Australian birds in the possession of the Linnean Society.",
+     "differences": [
+      {
+       "text_layer": "“ General History of Birds ”",
+       "scan": "“General History of Birds”"
+      },
+      {
+       "text_layer": "placed _ in",
+       "scan": "placed in"
+      },
+      {
+       "text_layer": "Cistzcola",
+       "scan": "Cisticola"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 364,
+   "page": "350",
+   "lines": [
+    [
+     364,
+     28
+    ],
+    [
+     364,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "350",
+     "text_layer": "Its natural habitat is New South Wales and South Australia, in both of which colonies I observed it to be abundantly dispersed among the thick beds of grasses which clothe the valleys and open plains.",
+     "text": "Its natural habitat is New South Wales and South Australia, in both of which colonies I observed it to be abundantly dispersed among the thick beds of grasses which clothe the valleys and open plains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 364,
+   "page": "350",
+   "lines": [
+    [
+     364,
+     33
+    ],
+    [
+     365,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "350",
+     "text_layer": "It is",
+     "text": "It is",
+     "differences": []
+    },
+    {
+     "leaf": 365,
+     "page": "351",
+     "text_layer": "very retirmg in its habits, generally creeping about among the grasses, and will almost admit of bemg trodden upon before it will rise and take wing; during the months of spring the male*becomes somewhat bolder, and early in the morning will frequently perch on the highest of the grasses and pour forth a pretty but feeble song, resembling that of the Maluri.",
+     "text": "very retiring in its habits, generally creeping about among the grasses, and will almost admit of being trodden upon before it will rise and take wing; during the months of spring the male becomes somewhat bolder, and early in the morning will frequently perch on the highest of the grasses and pour forth a pretty but feeble song, resembling that of the Maluri.",
+     "differences": [
+      {
+       "text_layer": "retirmg",
+       "scan": "retiring"
+      },
+      {
+       "text_layer": "bemg trodden",
+       "scan": "being trodden"
+      },
+      {
+       "text_layer": "male*becomes",
+       "scan": "male becomes"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 365,
+   "page": "351",
+   "lines": [
+    [
+     365,
+     7
+    ],
+    [
+     365,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "351",
+     "text_layer": "As some confusion existed respecting the sexes of the various species of this genus, I was particular in dissecting all the individuals I shot, and I can therefore state with certainty that the plumage of both sexes of this species is perfectly similar, and that the only outward difference between them consists in the female bemg somewhat smaller than her mate.",
+     "text": "As some confusion existed respecting the sexes of the various species of this genus, I was particular in dissecting all the individuals I shot, and I can therefore state with certainty that the plumage of both sexes of this species is perfectly similar, and that the only outward difference between them consists in the female being somewhat smaller than her mate.",
+     "differences": [
+      {
+       "text_layer": "female bemg",
+       "scan": "female being"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 365,
+   "page": "351",
+   "lines": [
+    [
+     365,
+     14
+    ],
+    [
+     365,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "351",
+     "text_layer": "Crown of the head, back, wing-coverts, scapularies, and tail-feathers brownish black, each feather narrowly margined with buff; sides and back of the neck and all the under surface sandy buff, fading into white on the throat and centre of the abdomen; bill and feet flesh-brown.",
+     "text": "Crown of the head, back, wing-coverts, scapularies, and tail-feathers brownish black, each feather narrowly margined with buff; sides and back of the neck and all the under surface sandy buff, fading into white on the throat and centre of the abdomen; bill and feet flesh-brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n364/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n364/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 364,
+   "page": "350",
+   "lines": [
+    [
+     364,
+     31
+    ],
+    [
+     364,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 364,
+     "page": "350",
+     "text_layer": "I have never received it from either of the other colonies, all of which, however, are inhabited by nearly allied species.",
+     "text": "I have never received it from either of the other colonies, all of which, however, are inhabited by nearly allied species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n363/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat1",
+     "voice2",
+     "range1",
+     "size1",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 364,
+   "parts": [
+    [
+     "Cysticola exilis, Gould,",
+     "iii. pl. 42."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat1",
+  "voice2",
+  "range1",
+  "size1",
+  "range2"
+ ]
+}

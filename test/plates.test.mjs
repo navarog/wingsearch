@@ -366,6 +366,9 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
     else if (!printed.some(title => line.why.includes(title))) found.push(`${id}: the line under "species" names the name lettered on the plate`)
     return found
 }
+// The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
+// American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
+const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -423,6 +426,36 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     const item = lines[older].why.match(/\bQ\d+\b/)[0]
     assert.match(broken(() => {}, lines, { ...speciesEntries, [item]: { ...speciesEntries[item], wiki: { en: speciesEntries[item].wiki.en } } }),
         /no name lettered on the plate is a title that the entry of the card's species has/)
+})
+
+// Some of the files found by the bird's name were not taken when they were found, because their plain cut
+// lost the bird or kept a painted scene, and came into the pack later with an edit. The folder's README has
+// a section on them that names each by its bird and its card. The American Bittern's file is not one of
+// them: it is a wider scan of a plate of the first import, and the README has a section of its own on it.
+const cutLater = records => foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id && !(id in held) && records[id].edit !== undefined)
+const cutLaterProblems = (readme, records) => {
+    const section = readme.replace(/\s+/g, ' ').match(/\*\*The files that were cut later, for an edit\.\*\*(.*?)What this section says of the nineteen/)?.[1]
+    if (section === undefined) return ['the section "The files that were cut later, for an edit" is not in the folder\'s README']
+    const named = [...section.matchAll(/the ([A-Z][^,():]*?)'s \(card (\d+)\)/g)].map(([, bird, id]) => `${id} ${bird}`)
+    const are = cutLater(records).map(id => `${id} ${records[id].bird}`)
+    return [...are.filter(plate => !named.includes(plate)).map(plate => `${plate}: cut later, for an edit, and the section does not name it`),
+        ...named.filter(plate => !are.includes(plate)).map(plate => `${plate}: named in the section, and no file found by the bird's name that is in the pack with an edit`)]
+}
+
+test('the folder\'s README names every file found by the bird\'s name that was cut later, for an edit', () => {
+    const readme = readFileSync(join(root, 'scripts/plates/README.md'), 'utf8')
+    assert.deepEqual(cutLaterProblems(readme, everything), [])
+    const [id] = cutLater(everything)
+    assert.ok(id, 'no file found by the bird\'s name was cut later, for an edit')
+
+    // And it can fail: a plate's line taken out of the section, a plate named there that has no edit, and the section gone.
+    const line = new RegExp(`the ${everything[id].bird}'s \\(card ${id}\\)[, ]*`)
+    assert.match(readme.replace(/\s+/g, ' '), line)
+    assert.match(cutLaterProblems(readme.replace(/\s+/g, ' ').replace(line, ''), everything).join('\n'), new RegExp(`^${id} ${everything[id].bird}: cut later, for an edit, and the section does not name it$`))
+    const records = structuredClone(everything)
+    delete records[id].edit
+    assert.match(cutLaterProblems(readme, records).join('\n'), new RegExp(`^${id} ${everything[id].bird}: named in the section, and no file`))
+    assert.match(cutLaterProblems(readme.replace('The files that were cut later, for an edit', 'The files that were cut later'), everything).join('\n'), /is not in the folder's README/)
 })
 
 // A file of Wikimedia Commons can be uploaded again under its name, and its page then lists more than one
@@ -829,6 +862,34 @@ test('on the artist ground, a record that rests on the hand review agrees with i
         const last = entry.read.reduce((a, b) => b.died > a.died ? b : a)
         assert.deepEqual([last.who, last.died], [entry.last, entry.died], field)
     }
+})
+
+// The page of a scan can name more people than made the plate: a library's list of everyone who worked on
+// the book, the book's author beside its illustrator. Where the hand review words the first line of a credit
+// or its work, with the reason, the record shows that line and that work, and not the page's whole list.
+const wordedProblems = records => Object.entries(decisions.credit).flatMap(([id, entry]) => {
+    const plate = records[id]
+    if (!plate) return [`${id}: the hand review words the credit of a plate that has no record`]
+    return [plate.bird === entry.bird ? [] : [`${id}: the hand review's entry is for ${entry.bird}`],
+        entry.why?.trim() ? [] : [`${id}: the hand review's entry gives no reason`],
+        ...['artist', 'work'].map(name => entry[name] === undefined || plate[name] === entry[name] ? []
+            : [`${id} ${plate.bird}: the record shows ${JSON.stringify(plate[name])} as its ${name}, and the hand review words it ${JSON.stringify(entry[name])}`])].flat()
+})
+
+test('where the hand review words a credit, the record shows those words', () => {
+    assert.deepEqual(wordedProblems(everything), [])
+    const worded = Object.values(decisions.credit).filter(entry => entry.artist !== undefined)
+    assert.ok(worded.length > 10, 'the hand review words no credit')
+
+    // The Boat-Billed Heron's page lists six people of the book in its Author field, and the plate prints who
+    // drew it: the credit names that one. With the field's six names back in the record, this fails.
+    const HERON = '615'
+    assert.equal(decisions.credit[HERON].artist, 'Charles Reuben Ryley')
+    assert.match(everything[HERON].pageSays.artist, /^Edwards, Sydenham; .*Ryley, Charles Reuben; .*Stone, Sarah$/)
+    const changed = change => { const records = structuredClone(everything); change(records); return wordedProblems(records).join('\n') }
+    assert.match(changed(records => { records[HERON].artist = 'Sydenham Edwards, Philip Reinagle, Charles Reuben Ryley, George Shaw, William Skelton and Sarah Stone' }),
+        /^615 Boat-Billed Heron: the record shows "Sydenham Edwards, .* and Sarah Stone" as its artist, and the hand review words it "Charles Reuben Ryley"$/)
+    assert.match(changed(records => { delete records[HERON] }), /^615: the hand review words the credit of a plate that has no record$/)
 })
 
 // Card ids are positional: a regenerated master.json that shifts them would put every later
@@ -2635,6 +2696,12 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // held to the same rules and was cut a day later.
     const forBirdsWithoutAPlate = foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id)
     assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the plate that left the first import has no record of a file of Wikimedia Commons')
+    // The pictures of the first nineteen of them were cut on 5 Dec 2026. The files that came after them, for plates
+    // that enter the pack edited after the cut or are held back from the start, were cut on 7 Dec: no field of a
+    // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
+    // or gets a day of its own in the sentence.
+    assert.deepEqual(difference(CUT_ON_7_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 7 December that is no file found by the bird\'s name')
+    const cutOn5December = difference(forBirdsWithoutAPlate, CUT_ON_7_DECEMBER)
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
@@ -2665,11 +2732,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             /for (\w+) of the files found by the bird's name, one of the cutter's own numbers \(`threshold`[^)]*`holeArea`/,
             [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
         ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
-            + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, and the file page and the rendition of the American Bittern\'s wider scan\\),'),
+            + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, the file page and the rendition of the American Bittern\'s wider scan, '
+            + 'and of the files found after the first nineteen [^()]*\\),'),
             [fetchedLater.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
-            + 'those of the (\\d+) files found later were cut on 5 December [^,]*, and the American Bittern\'s, from its wider scan, on 6 December\\)'),
-            [FIRST_IMPORT.length, forBirdsWithoutAPlate.length]],
+            + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
+            + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
@@ -2728,10 +2797,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
         assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
     }
-    // "Three files on 5 December", and which: every other rendition and file page of Wikimedia Commons is of 4 December.
+    // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
     assert.deepEqual(fetchedLater.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
-        ['2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition'],
+        ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
     // card. The site owner allows such a plate where its ground rests on a year that was read on the plate itself, so

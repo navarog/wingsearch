@@ -1,0 +1,53 @@
+{
+ "id": "coues1903-1-leaf473",
+ "volume": "coues1903-1",
+ "leaf": 473,
+ "page": "417",
+ "page_from": "the scan data",
+ "source": "keytonorthameric01coue/n470_w1200.jpg",
+ "source_sha256": "3b0fb9770eeb785e97d800426a2b2fbf840ff36cd6a27b8ee0665ca33f6a9a3d",
+ "source_size": [
+  2195,
+  3532
+ ],
+ "box_set_by_eye": [
+  925,
+  460,
+  2015,
+  1365
+ ],
+ "cut": [
+  925,
+  460,
+  2015,
+  1365
+ ],
+ "cut_out": [],
+ "edge_check": {
+  "where": "inside the cut",
+  "dark_share": {
+   "left": 0.0,
+   "right": 0.0,
+   "top": 0.0,
+   "bottom": 0.0
+  },
+  "limit": 0.0015,
+  "result": "paper on all four sides"
+ },
+ "file": "coues1903-1-leaf473.webp",
+ "size": [
+  640,
+  531
+ ],
+ "bytes": 29890,
+ "scan": "https://archive.org/details/keytonorthameric01coue/page/n470/mode/1up",
+ "lettering": "signed L. A. Fuertes in the picture",
+ "ground": {
+  "holds": true,
+  "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+  "makers": [
+   "fuertes"
+  ],
+  "published": 1903
+ }
+}

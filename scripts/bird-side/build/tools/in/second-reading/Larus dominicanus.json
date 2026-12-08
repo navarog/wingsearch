@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines are in capitals in the print, as in the words; the second line stands in round brackets with the full stop inside; BLACK-BACKED has its hyphen.",
+   "words": "LARUS DOMINICANUS. (SOUTHERN BLACK-BACKED GULL.)"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points (24·5, 16·5, 6·5, 2·25, 1·25, 2·5, 2·5) are raised points in the print, as in the words. The cut-out is small in scale but every figure can be read.",
+   "words": "Length 24·5 inches; wing, from flexure, 16·5; tail 6·5; bill, along the ridge 2·25, along the edge of lower mandible 3; bare tibia 1·25; tarsus 2·5; middle toe and claw 2·5."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first word is set 'THIS' with a capital T and small capitals HIS (opening word of the paragraph); taken as type style. A small speck stands above the hyphen of 'Oyster-catchers'; it is a spot on the page, not a mark of print.",
+   "words": "This fine Gull, which ranges over the whole southern hemisphere, is extremely plentiful on all our coasts, preferring, however, the smooth sea-beaches and the sandy spits at the mouths of our tidal rivers; in these localities it is always to be met with either singly or associated in large flocks, and mixing freely with the smaller species of Gulls, Terns, Oyster-catchers, and other shore-birds."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "During very stormy weather it often travels some miles inland; and at the breeding-season it occasionally penetrates far up the river-courses in search of a secure nesting-place."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It also frequents the pastures at a distance from the coast in quest of food, doing good service to the farmer by its large consumption of caterpillars and other insect pests."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "'sub-/sists' is divided at a line end in the print; read as one word. The cut-out ends with 'drop on', as the words do.",
+   "words": "On the sea-shore it subsists chiefly on a species of bivalve, and displays much ingenuity in breaking the hard shell to get at the contents: seizing it between its powerful mandibles, it runs a few steps, then spreads its wings, and mounts in the air to a height of thirty feet or more, when it lets the bivalve drop on"
+  },
+  "size5-2": {
+   "same": true,
+   "words": "the hard sandy beach, and descends to pick out the mollusk from the broken fragments."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "Small crustacea, sandhoppers, dead fish, and carrion of all kinds are also laid under contribution, as this Gull is both omnivorous and voracious."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The hyphen of 'river-courses' is faint and short in the print but is there.",
+   "words": "It breeds on the open sea-shore in remote or little-frequented parts of the coast, or on the shingle-banks far up the river-courses—nesting in large companies, and repairing to the same breeding-station season after season."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The nest is formed with a tolerable amount of care, being constructed of dry sea-weed, grass tussocks torn up by the roots, and other rough materials, the interior being carefully lined with bent."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "The print itself reads 'by 2 in breath' (not 'breadth'), and the words follow it. Raised point in 2·8, as in the words.",
+   "words": "Some nests exhibit far less finish than others; and occasionally the eggs are deposited on the bare sand, a mere depression in the surface being considered sufficient: they are generally two in number (sometimes three), broadly ovoido-conical in form, measuring 2·8 inches in length by 2 in breath, and they vary considerably in their style of colouring: generally speaking, they are of a warm greenish-grey colour, varied over the entire surface with spots, streaks, and blotches of dark umber; in some the ground-colour is tinged with light brown."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "The adult bird utters a loud laughing note when alarmed or excited, and at other times a short peevish whistle."
+  }
+ }
+}

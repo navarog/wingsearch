@@ -1,0 +1,70 @@
+{
+ "bird": "Aquila heliaca",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "chiefly a winter visitor to India",
+   "fact": "map1"
+  },
+  {
+   "area": "SVK",
+   "kind": "breeds",
+   "words": "Slovakia, Hungary",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HUN",
+   "kind": "breeds",
+   "words": "Slovakia, Hungary",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-region-central",
+   "kind": "lives",
+   "words": "Central Federal District",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-region-volga",
+   "kind": "lives",
+   "words": "Volga and Ural Federal Districts",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-region-urals",
+   "kind": "lives",
+   "words": "Volga and Ural Federal Districts",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KAZ",
+   "kind": "breeds",
+   "words": "much of Kazakhstan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "From Central and South-eastern Europe to China, ranging north to Southern Siberia",
+   "why": "the two ends of a stretch (“from … to …”) and a limit (“north to”); between them the book names no land",
+   "fact": "nd1"
+  },
+  {
+   "words": "breeds in the extreme North-west and perhaps occasionally in the North-west Provinces, or even, according to Jerdon, in the Deccan",
+   "why": "parts of India told by a direction, by an old province and by a tableland, two of them under a “perhaps”; no area of the map’s set has these names",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Indo-Gangetic plain",
+   "why": "a plain; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

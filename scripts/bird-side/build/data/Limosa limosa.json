@@ -1,0 +1,746 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Limosa limosa",
+ "common": "Black-Tailed Godwit",
+ "card": {
+  "id": 40,
+  "common": "Black-Tailed Godwit",
+  "set": "european",
+  "points": 6.0,
+  "wingspan_cm": 76,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "These birds are protected from hunting in much of Europe due to population declines.",
+  "power": "Draw 1 new bonus card. Then draw 3 [card] and keep 1 of them.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 943,
+   "page": "625",
+   "lines": [
+    [
+     943,
+     2
+    ],
+    [
+     943,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 943,
+     "page": "625",
+     "text_layer": "THE BLACK-TAILED GODWIT. LiMOSA BELGicA (J. F. Gmeliii).",
+     "text": "THE BLACK-TAILED GODWIT. Limósa bélgica (J. F. Gmelin).",
+     "differences": [
+      {
+       "text_layer": "LiMOSA BELGicA (J. F. Gmeliii)",
+       "scan": "Limósa bélgica (J. F. Gmelin)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Black-tailed Godwit”, Limosa belgica (J. F. Gmelin): the card's bird under its older name",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n942/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 943,
+   "page": "625",
+   "lines": [
+    [
+     943,
+     4
+    ],
+    [
+     943,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 943,
+     "page": "625",
+     "text_layer": "This species used to breed in the south of Yorkshire until the opening of the present century, arfd down to 1829 in the fens of Lincohishire and Cambridgeshire, while eggs were taken in Norfolk as recently as 1847.",
+     "text": "This species used to breed in the south of Yorkshire until the opening of the present century, and down to 1829 in the fens of Lincolnshire and Cambridgeshire, while eggs were taken in Norfolk as recently as 1847.",
+     "differences": [
+      {
+       "text_layer": "arfd down",
+       "scan": "and down"
+      },
+      {
+       "text_layer": "Lincohishire",
+       "scan": "Lincolnshire"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n942/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n942/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 943,
+   "page": "625",
+   "lines": [
+    [
+     943,
+     7
+    ],
+    [
+     943,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 943,
+     "page": "625",
+     "text_layer": "Now, however, the bird is observed only on the spring and autumn migrations and occasionally in winter; the passage southward beginning in August and the return taking place from April to May.",
+     "text": "Now, however, the bird is observed only on the spring and autumn migrations and occasionally in winter; the passage southward beginning in August and the return taking place from April to May.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n942/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n942/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     3
+    ],
+    [
+     944,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "The Black-tailed Godwit has been known to nest in the Faeroes, and does so annually in the south-east of Iceland; while on the Continent it breeds, sparsely, as far north as lat. 64°-65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and — where the localities are suitable — in Northern Germany, Denmark, Holland and Belgium.",
+     "text": "The Black-tailed Godwit has been known to nest in the Færoes, and does so annually in the south-east of Iceland; while on the Continent it breeds, sparsely, as far north as lat. 64°–65° in Scandinavia and Russia, plentifully in Poland, sparingly in Silesia, and—where the localities are suitable—in Northern Germany, Denmark, Holland and Belgium.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "64°-65°",
+       "scan": "64°–65°"
+      },
+      {
+       "text_layer": "and — where the localities are suitable — in",
+       "scan": "and—where the localities are suitable—in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     8
+    ],
+    [
+     944,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "Elsewhere it is chiefly known on migration, in the course of which it visits the Canaries and Madeira; its winter-quarters commencing in the basin of the Mediterranean and extending to Abyssinia.",
+     "text": "Elsewhere it is chiefly known on migration, in the course of which it visits the Canaries and Madeira; its winter-quarters commencing in the basin of the Mediterranean and extending to Abyssinia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     11
+    ],
+    [
+     944,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "In Asia it is found in Western Siberia south of lat. 60\" as far east as the valley of the Ob, and through Turkestan to the Altai, ranging over the Indian region to Ceylon in winter",
+     "text": "In Asia it is found in Western Siberia south of lat. 60° as far east as the valley of the Ob, and through Turkestan to the Altai, ranging over the Indian region to Ceylon in winter",
+     "differences": [
+      {
+       "text_layer": "lat. 60\"",
+       "scan": "lat. 60°"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     20
+    ],
+    [
+     944,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "The nest is a slightly-lined hollow among coarse herbage; the eggs, 4 in number, are pear-shaped, and of a pale olive colour with brown spots: measurements 2*2 by i'5 in.",
+     "text": "The nest is a slightly-lined hollow among coarse herbage; the eggs, 4 in number, are pear-shaped, and of a pale olive colour with brown spots: measurements 2·2 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "2*2 by i'5 in.",
+       "scan": "2·2 by 1·5 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     24
+    ],
+    [
+     944,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "the usual note being syllabled as tu-ce-todo.",
+     "text": "the usual note being syllabled as tŭ-ĕe-toōō.",
+     "differences": [
+      {
+       "text_layer": "tu-ce-todo",
+       "scan": "tŭ-ĕe-toōō"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     24
+    ],
+    [
+     944,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "The food consists of insects and their larvae, worms &c.",
+     "text": "The food consists of insects and their larvæ, worms &c.",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     31
+    ],
+    [
+     944,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "Length 16 in. (bill 37), wing 8 in.",
+     "text": "Length 16 in. (bill 3·7), wing 8 in.",
+     "differences": [
+      {
+       "text_layer": "(bill 37)",
+       "scan": "(bill 3·7)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     31
+    ],
+    [
+     944,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "Length 16 in.",
+     "text": "Length 16 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "16",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "40.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     32
+    ],
+    [
+     944,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "wing 8 in.",
+     "text": "wing 8 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "8",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     26
+    ],
+    [
+     944,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "The adult male in summer (figured in the foreground) has the head, neck and breast reddish-fawn colour",
+     "text": "The adult male in summer (figured in the foreground) has the head, neck and breast reddish-fawn colour",
+     "differences": []
+    },
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "tail-feathers white at their bases, with a broad subterminal black band",
+     "text": "tail-feathers white at their bases, with a broad subterminal black band",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 944,
+   "page": "626",
+   "lines": [
+    [
+     944,
+     32
+    ],
+    [
+     944,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 944,
+     "page": "626",
+     "text_layer": "The female is decidedly larger (though there is great individual variation), and her tints are duller.",
+     "text": "The female is decidedly larger (though there is great individual variation), and her tints are duller.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n943/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range1",
+     "nest2",
+     "range3",
+     "range4",
+     "nest3",
+     "nest4",
+     "food1",
+     "size1",
+     "number1",
+     "number2",
+     "look",
+     "female"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 943,
+   "parts": [
+    [
+     "At no season",
+     "the Solway."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 943,
+   "parts": [
+    [
+     "On the east coast",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 944,
+   "parts": [
+    [
+     "The occurrence of",
+     "— axillaries."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 944,
+   "parts": [
+    [
+     "In winter the",
+     "being white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range1",
+  "nest2",
+  "range3",
+  "range4",
+  "nest3",
+  "nest4",
+  "food1",
+  "size1",
+  "number1",
+  "number2",
+  "look",
+  "female"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The common names are set in small capitals with larger initials; the letters after the hyphens (-TOED, -BACK, -HEAD, -BREAST, -BELLY, -EYE, -BIRD) are small capitals, agreeing with the small letters of the words. Not certain: three names are divided at line ends, ALWAR-/GRIM, BULL-/HEAD and FROST-/BIRD, so the print cannot show whether their hyphens belong to the words; the words give Alwargrim without a hyphen but Bull-head and Frost-bird with one. Several of the points after the names (after FIELD PLOVER, BLACK-BREAST, PASTURE-BIRD, FIELD-BIRD) sit a little above the base line in this light print; I read them as full stops. The stress mark after domi is a short stroke in the print; the words give it as a straight apostrophe. The apostrophe of HAWK'S-EYE is a curved one in the print, as in the words.",
+   "words": "C. domi'nicus. (Lat. dominicus, of St. Domingo. Figs. 521, 522.) American Golden Plover. Common Plover. Three-toed Plover. Whistling Plover. Alwargrim Plover. Spotted Plover. Field Plover. Green Plover. Green-back. Brass-back. Green-head. Black-breast. Pale-breast. Muddy-belly. Bull-head. Toad-head. Hawk’s-eye. Squealer. Pasture-bird. Field-bird. Frost-bird. Trout-bird. Prairie Pigeon."
+  },
+  "spangled-1": {
+   "same": true,
+   "note": "every-/where is divided at the line end.",
+   "words": "♂ ♀, in summer: Upper parts blackish, everywhere spangled with golden-yellow, and mostly also with white,"
+  },
+  "black-1": {
+   "same": true,
+   "words": "♂ ♀, in summer:"
+  },
+  "black-2": {
+   "same": true,
+   "words": "Region immediately around bill, sides of head to include eyes, and entire under parts, glossy brownish-black."
+  },
+  "lining-1": {
+   "same": true,
+   "words": "♂ ♀, in summer:"
+  },
+  "lining-2": {
+   "same": true,
+   "note": "Not certain: the mark after the italic axillars is small and faint; it looks like a comma with a very short tail, weaker than the clear comma after wings, and could be taken for a point.",
+   "words": "Lining of wings, and axillars, sooty-gray or ashy (neither black nor white)."
+  },
+  "len-1": {
+   "same": true,
+   "words": "♂ ♀, in summer:"
+  },
+  "len-2": {
+   "same": true,
+   "note": "10.00 and the dash end one line, 11.00 begins the next. The figures are lightly printed (the noughts are thin and partly open) but read as 10.00 and 11.00.",
+   "words": "Length 10.00–11.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "♂ ♀, in summer:"
+  },
+  "ext-2": {
+   "same": true,
+   "note": "extent is letter-spaced. The last nought of 22.50 is broken at top and bottom, looking like two brackets, but reads as 0.",
+   "words": "extent 22.50"
+  },
+  "winter-1": {
+   "same": true,
+   "note": "some-/what is divided at the line end; dress and the are letter-spaced.",
+   "words": "♂ ♀, in winter, and young, much alike, very different from breeding dress: Upper parts much as before, but colors not so pure and intense; the spangling mostly golden or somewhat greenish-yellow, with little white if any."
+  },
+  "under-1": {
+   "same": true,
+   "words": "♂ ♀, in winter, and young, much alike, very different from breeding dress:"
+  },
+  "under-2": {
+   "same": true,
+   "note": "Not certain: grayish- stands at the end of a line and white begins the next, so the print cannot show whether the hyphen of grayish-white belongs to the word or only to the line end.",
+   "words": "the chief difference is in the under parts, which have no black, being grayish-white, clearest on chin, belly, and crissum, throat and sides of head streaked, breast and sides of neck and body mottled, with dark grayish-brown."
+  },
+  "muddy-1": {
+   "same": true,
+   "words": "This is the muddy-bellied state in which the Golden Plover is generally seen in the U. S., though beautiful black-bellied birds with pure silver and gold spangles may be found late in the vernal migration."
+  },
+  "eating-1": {
+   "same": true,
+   "words": "Young of the first autumn, which make the best eating, are not certainly distinguishable from old birds of the same season and of winter;"
+  },
+  "downy-1": {
+   "same": true,
+   "note": "eye spot is two words without a hyphen in the print, as in the words.",
+   "words": "Downy young are yellow above, varied with black, an eye spot and the under parts white."
+  },
+  "range-1": {
+   "same": true,
+   "words": "North America at large — in fact, most of Western Hemisphere; breeds in Arctic regions; passes N. and S. in spring and fall, formerly in great waves and affording fine sport at the latter season."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 4,"
+  },
+  "eggsize-1": {
+   "same": true,
+   "words": "size 1.80–2.00 × 1.30–1.35."
+  },
+  "field-1": {
+   "same": true,
+   "note": "Not certain: field- stands at the end of a line and plover begins the next, so the print cannot show whether the hyphen of field-plover belongs to the word or only to the line end. Double curly quotation marks in the print, as in the words.",
+   "words": "This is the usual “field-plover” of sportsmen; a well-known and highly esteemed game-bird,"
+  },
+  "names-1": {
+   "same": true,
+   "note": "ver-/nacular is divided at the line end. Double curly quotation marks round prairie-pigeon and a curved apostrophe in Bartram's, as in the words.",
+   "words": "with a profusion of vernacular names, some of them very pat, and some shared with Squatarola; “prairie-pigeon” is only heard in the West, and even there is oftener applied to Bartram’s Sandpiper."
+  },
+  "cap521-1": {
+   "same": true,
+   "note": "FIG. is set in small capitals after a large F.",
+   "words": "Fig. 521. — Golden Plover, in fall or winter, reduced."
+  },
+  "cap521-2": {
+   "same": true,
+   "note": "The dash after the word after is one long rule in the print (about two ems); the words give it as two long dashes set together.",
+   "words": "(From Nuttall, after —— ?)"
+  }
+ }
+}

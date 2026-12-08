@@ -1,0 +1,1041 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco mexicanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the large falcons, this is the only one whose home is North America and nowhere else.",
+   "key_sha256": "27192425dc18712f06dc03ceb6725aaf7d58dcf2f0e4eb613d0618d2b265e338",
+   "note": "The ground says it 'is the only […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is now considered an early branch of the peregrine falcon’s line that took to arid land. So it can thrive in dry country, and it is generally lighter than a peregrine with wings of a similar span.",
+   "key_sha256": "1d770f441e79e65a50e0816248393d89db49728aeef0e532ab44134bd89850b4",
+   "note": "The grounds say 'early aridland offshoot […]' and 'thus able to […]'. The 'So' of the line matches the source's 'thus', and 'generally' is kept.",
+   "rests_on": [
+    "wp:Current_classification_and_convergent_evolution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a noble species”, abundant in the western United States and especially on the Plains. Its writer found it very numerous in Wyoming.",
+   "key_sha256": "937f4dd64e796f7dc9e00dc0b46358d3b85cecb7f97cbddc5d48869e334e6574",
+   "note": "Coues 1903, p. 668, says 'A noble species … abundant in western U. S., especially on the Plains' and 'found it very numerous in Wyoming'. The book, the year and the first-person finding are all right.",
+   "rests_on": [
+    "range",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falconers often use this species. Of the falcons caught wild for falconry in the United States, none is more popular: it is plentiful and fairly easy to get.",
+   "key_sha256": "e8e59155a366413e19e720c3d85694352575f0119da49ed0b5095923806474b1",
+   "note": "The grounds say 'often used in falconry' and 'the most popular […]'. 'None is more popular' and 'fairly easy' do not go beyond this.",
+   "rests_on": [
+    "wp:Use_in_falconry/p1/s1",
+    "wp:Use_in_falconry/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: usually 37–38 cm",
+   "key_sha256": "1e7aab5a845d53c32f6198f1b2ae8f3882ea9eedba4a2d6d2921821dae124803",
+   "note": "The sentence says 'Male prairie falcons […]'. The figure, the unit and the hedge 'usually' match.",
+   "rests_on": [
+    "wp:Adults/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: about 45 cm",
+   "key_sha256": "918cba58914ee28ad20efe069dd7015ba10e98c452dd717ec64a0112fa4ab5fa",
+   "note": "The sentence says 'Females are about […]'. The figure and the hedge 'about' match.",
+   "rests_on": [
+    "wp:Adults/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, up to: 1.1 m",
+   "key_sha256": "7927b861f484a8a71a7f06b97013a86b09be3dc3da123c362b759cf7ce9d56ae",
+   "note": "The sentence gives 'wingspan reaching to […]' for a large female, the largest kind of bird it describes, so 'up to 1.1 m' holds as the bird's top figure. The page's name does not say that the figure is a large female's.",
+   "rests_on": [
+    "wp:Adults/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes grown birds of both sexes: brownish drab above, each feather with a paler border; white below, marked with firm spots of dark brown everywhere except on the throat.",
+   "key_sha256": "bd0ffb83d8e0f574a42593b096df775cd4b54130f464fc8204ffb5e176239aac",
+   "note": "Coues 1903, p. 667, gives for 'Adult ♂ ♀' 'Upper parts brownish drab, each feather with a paler border' and 'Under parts white, everywhere excepting on throat marked with firm spots of dark brown'. The line keeps the book's own words; the book adds that the spots are 'very sparse or obsolete on crissum', which the line leaves out.",
+   "rests_on": [
+    "look",
+    "below"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article points to a mark that stands out: the “wingpits” and the feathers lining the underside of the wing are very dark brown, but not along the wing’s front edge. The effect is of “struts” running out along both wings from the body.",
+   "key_sha256": "117a37707fe0c2e28716cf001fc1c88cce96778cf055a92d2629e0afa0a96e3b",
+   "note": "The grounds say 'A conspicuous character […]' and 'an effect of […]'. The line renders these faithfully.",
+   "rests_on": [
+    "wp:Adults/p2/s3",
+    "wp:Adults/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open country, above all dry country. Its summer homes include high desert, shortgrass prairie and alpine tundra.",
+   "key_sha256": "1645f0774b54de75ce75e7564e95b0e83923acd43cc3847651e5be2db54b1c60",
+   "note": "The ground says 'open country, especially […]'. 'Above all dry country' fits 'especially arid', and 'include' keeps 'including'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When winter comes it is found more widely: in low deserts, and at times in towns.",
+   "key_sha256": "c007dc3c6069efea0f2a3d2e19cd6a02ce8b909abf8a61af9bb8c035dd92ff70",
+   "note": "\"In winter it […]\" is given faithfully, with \"occasionally\" kept as \"at times\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nesting season a mated pair holds a territory. The smallest territories are under 30 square kilometres, the largest over 400.",
+   "key_sha256": "fbd6d83f024eb956e91be883fa9b604f9902cc81440b468c6ea0e63dcc26445c",
+   "note": "\"Territories of mated […]\" matches the line.",
+   "rests_on": [
+    "wp:Territory/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For space and food it has to compete with other birds of prey, often larger than itself, such as the golden eagle and the great horned owl. It defends its territory aggressively against any of them, and male and female often attack as a team.",
+   "key_sha256": "a26faf73903e44ce9655ea1647531c39bd6a2c68acc0d5b9f79ca00aee80a333",
+   "note": "The grounds say it competes with \"other often […]\" and will \"aggressively defend […]\". The line keeps the hedges.",
+   "rests_on": [
+    "wp:Competition/p1/s1",
+    "wp:Competition/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats mostly small mammals, in summer above all, and birds of small to middling size, which it catches in the air.",
+   "key_sha256": "9ce2a71dc634fef36334a32752b725b81451d0d26a65abbd8041c5e25da1948b",
+   "note": "\"Eats mostly small […]\" carries the line. Leaving out the occasional larger birds is only an omission.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mammals it commonly takes include rabbits, gophers, chipmunks, voles, prairie dogs and ground squirrels.",
+   "key_sha256": "a6779a697cfddcbffadd0ff645612f2204d36e87348e61fb0f128a99506466c7",
+   "note": "\"Common mammalian prey ... includes ground squirrels […]\" names the same list.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among birds, its common prey includes mallards, teal, coots, pigeons, quail, doves, grackles, starlings, sparrows, meadowlarks and horned larks. Sometimes it takes reptiles too.",
+   "key_sha256": "2bfa8a357ac61bd1b299673edbc6ca8ef8cb860e1868c9b620a580ec262416ce",
+   "note": "\"Bird prey commonly includes\" names the same eleven birds, and \"Reptiles are also […]\" carries the last sentence.",
+   "rests_on": [
+    "wp:Diet/p1/s7",
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "prey",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most prey, at the most: 150 g",
+   "key_sha256": "6e7e45993ba64563d34e1df56016d85f2ce9445324d46b9597aea2782aaf14ca",
+   "note": "\"The majority of […]\" supports reading the label as most prey weighing at most 150 g, though the label's wording is awkward.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male falcon’s weight: 500–635 g",
+   "key_sha256": "7b29d4a72124d3901e3df137f18b4c0fe0a84089764c4cb8942f7861045b425d",
+   "note": "The source says \"Male prairie falcons […]\". The \"usually\" can be read to cover the weight too, and the figure drops it.",
+   "rests_on": [
+    "wp:Adults/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female falcon’s weight: 762–970 g",
+   "key_sha256": "aeeff4abaef84bf27332b30689ca605a6e414901465c63ef8d4c945133d3d18c",
+   "note": "\"Females ... weigh 762 to […]\". The \"about\" in that sentence qualifies only the length, so the weight needs no hedge.",
+   "rests_on": [
+    "wp:Adults/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 29–39 days",
+   "key_sha256": "5348de926fdcdf6f6aae3362162fa9dcf2d2e099c997a78592a3d91c0eae6521",
+   "note": "\"The incubation period […]\" matches the figure.",
+   "rests_on": [
+    "wp:Incubation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days from hatching to first flight: 36–41 days",
+   "key_sha256": "92bed0f44c989d542840bd1c82d711419e385f85b8c3caa6032ba3e62f612396",
+   "note": "The ground says 'fledge (first fly […]'. The span, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Chicks/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds no nest of its own. It nests on cliff ledges: in a hollow of the bare rock, or in an empty nest that ravens, ferruginous hawks, golden eagles or red-tailed hawks built.",
+   "key_sha256": "c256bec36817e1fa63c29621d9f280f070820417c910ea9986b337c16cc6b9c4",
+   "note": "The ground says 'do not build […]', they take over a nest 'built by […]', and that they nest 'on cliff ledges'. 'Hollow of the bare rock' is a plain rewording of that.",
+   "rests_on": [
+    "wp:Nest/p1/s1",
+    "wp:Nest/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The writer of a 1903 book found it nesting on cliffs, “and such is its wont everywhere, in the woodless regions it inhabits”. The book adds: “in forested country, however, the Lanner will sometimes take to a tree.”",
+   "key_sha256": "8da4642329f2b89cc9efe6b38e004111d55118a785d8cc6bb2583de3ce88fd61",
+   "note": "The book says only 'In the region first named it was nesting on cliffs'. It does not say the writer himself found it, and the line drops the limit to one region. The two quotes are exact, and the grounds give the year 1903.",
+   "rests_on": [
+    "cliffs"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pinkish, with dots of purplish, reddish-brown and brown.",
+   "key_sha256": "06a78aecacc7028eb5c2fc268368557b5b1f1e504513792dfe7e477e69ddf903",
+   "note": "The ground says the eggs are 'pinkish with brown […]', which is what the line says.",
+   "rests_on": [
+    "wp:Eggs/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls them white or creamy-whitish, usually thickly clouded, mottled and blotched with reddish-brown. It puts the breeding season mostly in April and May, though it runs from March to June.",
+   "key_sha256": "675f0dea0b1d4e89cf6820341d9e8dc013b69389dd9da331e1d533df7a656756",
+   "note": "The book says 'white or creamy-whitish, irregularly but usually thickly clouded, mottled, and blotched with reddish-brown', and the line keeps the hedge 'usually'. It also says 'mostly April and May, but extends from March to June', and the year 1903 matches.",
+   "rests_on": [
+    "egglook",
+    "season"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the sitting on the eggs and the brooding is the female’s work, while most of the food is brought by the male. Once the young have reached 12 to 14 days of age, she hunts too.",
+   "key_sha256": "8692709d5fb2c94a34c4ba060b27560dc689c0f3bd43b181e519f0880c042cee",
+   "note": "The ground says 'the female does […]'. The line keeps both uses of 'most'.",
+   "rests_on": [
+    "wp:Splitting_of_work/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often it hunts as the merlin does: flying fast and low, only a few metres or so above the ground, in the hope of surprising prey as it sweeps over the land or round bushes.",
+   "key_sha256": "1241bd7c8d5abfd5d51508820584dd487a7e642ed9cb3ba41efa76fb9a796ae9",
+   "note": "The ground says 'Like the merlin […]'. The line keeps 'often' and 'or so'.",
+   "rests_on": [
+    "wp:Flying_methods/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It may even copy the way other birds fly, on purpose, to fool its prey and get the chance of a surprise attack.",
+   "key_sha256": "e62a012081e44b47a1ff40b33dd45ffe5e77677192e49959a6abf8f19ebc7df3",
+   "note": "The ground says 'may even deliberately […]'. The line keeps 'may'.",
+   "rests_on": [
+    "wp:Flying_methods/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cruising speed, an estimate: 72 km/h",
+   "key_sha256": "4b01485488c3ff6314471990ff3732fae3434b72f19bd3d4cb4ec3207cd10fcf",
+   "note": "The ground says 'cruising speed is […]'. The hedge, the number and the unit all match.",
+   "rests_on": [
+    "wp:Flying_methods/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The high-speed dive from a great height, the peregrine’s way of hunting, comes naturally to it too. It hits its prey with a foot closed, or swipes at it with a foot open; high-speed films show the open-foot swipe to be the commoner of the two.",
+   "key_sha256": "fb248c993e250d7ed5217db03ef6539ad8a1e7a6c783921776337ae20ff7aaad",
+   "note": "The grounds say the stoop is 'a very natural […]', and 'High-speed films […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Flying_methods/p1/s9",
+    "wp:Flying_methods/p1/s10",
+    "wp:Flying_methods/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main part of the United States is filled whole, though the book says the western United States; so the east is filled too, where the book has the bird reach Illinois only occasionally. Mexico is filled whole for “S. into Mexico”. Wyoming, where the book found it very numerous, lies inside the filled land.",
+   "key_sha256": "6d4afa28c9db275be178c4f4f28edd79934ef9660bf5e81dbf6e594ddf8e55a4",
+   "note": "The line says plainly that the map fills the whole main part of the United States though the book says only \"abundant in western U. S.\" and \"E. occasionally to Illinois\". Mexico is filled for \"S. into Mexico\", and \"very numerous in Wyoming\" lies inside the filled land; it claims nothing more.",
+   "rests_on": [
+    "range",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a 1903 book traced it from Montana, at latitude 49°, to Arizona and southern California. Eastward it came occasionally as far as Illinois; southward its range ran into Mexico.",
+   "key_sha256": "0e89fd64ac970bef86fb14962f0e6b003a6875942ee15c37cae3e69ad1573d86",
+   "note": "Matches \"I have traced it from Montana at lat. 49° to Arizona and S. California\" and \"E. occasionally to Illinois; S. into Mexico\" in Coues, 1903.",
+   "rests_on": [
+    "range2",
+    "range"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By Wikipedia’s article it is a resident bird from Canada, through the west of the United States, down into northern Mexico; “west” here means west of the Mississippi. In Canada it lives mainly in British Columbia, Alberta and Saskatchewan.",
+   "key_sha256": "f8142c85455dc6df9db41580ecd804ff4d4465a643a353026dc993a26e94485c",
+   "note": "Matches \"resident from Canada […]\"; the hedge \"mainly\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding range begins in Saskatchewan’s south, in Alberta and in south-central British Columbia. It runs south across the west of the United States and reaches three states of Mexico: Durango, Baja California and the north of San Luis Potosí.",
+   "key_sha256": "50833822e8f03322f42bf0d77ef5b40d6eb0d1cc5cee0c4256ee3045d911725e",
+   "note": "Matches \"breeds from southern […]\". Leaving out the time-zone detail is no fault.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It migrates far less than North America’s other falcons. Still, in winter it pulls back somewhat from the highest and the northernmost parts of the range it breeds in, and spreads out. Then it reaches California’s Pacific coast and deserts in the west, roughly the 100th meridian in the east, and in the south Hidalgo, Jalisco and Baja California Sur.",
+   "key_sha256": "a37a8954960189bd92ef4f82fe69322937ade7a502465c9d4ddbb9ff62fa5cd1",
+   "note": "The source says \"spreads west to […]\". The line's \"deserts in the west\" can be read as deserts in the west generally, not only California's. The rest (\"withdraw somewhat\", \"about the 100 […]\", Baja California Sur, Jalisco, Hidalgo) matches.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An estimate as of 2006 had the numbers of this falcon steady or rising. Perhaps 200 pairs were breeding at a single conservation area in the state of Idaho.",
+   "key_sha256": "bdd0694644b7502917df046e20c84d7e482045720f092d62bbd35300bf924af6",
+   "note": "Matches \"As of 2006 […]\"; the hedges \"estimated\" and \"perhaps\" are kept.",
+   "rests_on": [
+    "wp:Population_size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some local declines have been seen in Alberta, British Columbia, California and Texas, as grassland there is turned over to farming, suburbs, highways and other uses by cars.",
+   "key_sha256": "de210336fda0872ee99fecf672b7ed95b8252c0077ab8e11fe6f4438063f0308",
+   "note": "Matches \"some local declines […]\".",
+   "rests_on": [
+    "wp:Conservation_and_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to have mostly escaped the losses that the pesticide DDT brought on the peregrine by thinning its eggshells. Its more remote home partly kept pesticides away from it.",
+   "key_sha256": "67f6905ae2492bb49e58e38668f7217d6e8d57bb16867805a7016a8ff5af1081",
+   "note": "Matches \"It is thought […]\"; \"thought\", \"mostly\" and \"partly\" are kept.",
+   "rests_on": [
+    "wp:Population_size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Accounts of prairie falcons taking prey as big as geese can be verified. A goose may weigh over five times as much as a large female falcon.",
+   "key_sha256": "3c51c270e6edb3db952e9bc8847fb5e5dfeac647fbc7fa422c5c329db4100e59",
+   "note": "Matches \"accounts of the […])\"; the \"may\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are less porous than a peregrine falcon’s and hold their water better. That is part of how the bird fits hot, dry desert air: more of its eggs hatch there.",
+   "key_sha256": "52f5415334720045666fa539e68a4a85eaef950c099930081e82d37d97590919",
+   "note": "Matches \"As part of […]\".",
+   "rests_on": [
+    "wp:Eggs/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other falcons have large eyes already. This one’s have evolved to be larger still for the size of its head.",
+   "key_sha256": "bc7d2b58df863c46d41c90a1dcd565a57043107115cee0f79b581e0396fc786f",
+   "note": "The source says the eyes 'evolved' to be 'proportionally larger relative […]'; the line says the same. Leaving out the 'American west' setting is an allowed omission.",
+   "rests_on": [
+    "wp:Relationship_to_Peregrine_falcon/p1/s11"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the bird two English names in its heading: American Lanner Falcon and Prairie Falcon. Of the scientific name it says: Latin mexicanus, Mexican.",
+   "key_sha256": "83d4f4e8bd7f5f9f69f2c28763bfa78cdca50c7d76c7ae6a1b16e68143d99934",
+   "note": "The 1903 Coues Key heading reads 'American Lanner Falcon. Prairie Falcon.' with '(Lat. mexicanus, Mexican.)'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s Fig. 459 is lettered “Lanner Falcon”. The lettering goes on: “not distinguishable in the cut from the Prairie Falcon.”",
+   "key_sha256": "4408c9feb79f314674ed28ac2e127e7849573786888ba1944f658f0d93040594",
+   "note": "The caption reads 'Fig. 459. — Lanner Falcon, ⅓ nat. size; not distinguishable in the cut from the Prairie Falcon.' The line leaves out the scale but quotes the rest correctly.",
+   "rests_on": [
+    "cap459"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird looks like the peregrine and like the “hierofalcons” of the Old World, the saker falcon above all. It was often counted as the one member of the hierofalcon group in the New World; DNA studies from the 1980s onwards have shown that its closer kin is the peregrine, not the hierofalcons.",
+   "key_sha256": "c9b72bdbc296b3abe92811360fc86ba08206daf64dd38fbfebb08f438065d7dd",
+   "note": "This matches 'outwardly resembles the […]' and 'previously often considered […]'. It also matches 'DNA studies beginning […]'.",
+   "rests_on": [
+    "wp:Outward_resemblance/p1/s1",
+    "wp:Previous_categorisation/p1/s1",
+    "wp:Previous_categorisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1903 book calls the bird’s size “very variable”. Before its male’s first number it prints no word such as “length”; the second number it calls “extent”.",
+   "key_sha256": "b61988e4b34d2b1fc45ef5eff1e0c3e7e9ddfff7d40f71aa69afe48d1bef320e",
+   "note": "The book prints 'Size very variable: ♂ about 18.00; extent 40.00'. It gives no word such as 'length' before 18.00 and calls the second figure 'extent'.",
+   "rests_on": [
+    "wp:Adults/p1/s1",
+    "wp:Adults/p1/s2",
+    "lenm",
+    "extm"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”. All three words are Wikipedia’s.",
+   "key_sha256": "fab39224ef76b7386c00d1a3e7d599a435085a091502aca4a727f98033adce21",
+   "note": "The rat picture is held against 'small mammals' as a stand-in. 'small mammals', 'ground squirrels' and 'rabbits' all stand in the Wikipedia sentences.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most prey is light enough for even a male, the smaller sex, to carry a long way back to the nest.",
+   "key_sha256": "c05e1f21550b7e2386ea119080e0c51003283dcd6edcce81cd5a963057411a56",
+   "note": "The source says 'The majority of […].'",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Adults/p1/s1",
+    "wp:Adults/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “especially on the Plains”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "e2742323ba5c1a8b1d43de6c4cce1934dcd1481a6e90682c1afade82d46f96bc",
+   "note": "'especially on the Plains' names a region. No area of the map's set is called that.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. occasionally to Illinois”, and the map does not draw it: a limit (“E. … to”), and the book has the bird come so far only occasionally; Illinois lies inside the main part of the United States, which is filled whole.",
+   "key_sha256": "5222a174c9836605d91ba25e9f8090689c44239b22047cce28d704337d3de2a7",
+   "note": "'E. occasionally to Illinois' is a direction limit with the hedge 'occasionally', so it carries no fill. The United States is filled from 'abundant in western U. S.'; that this means only part of the area is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from Montana at lat. 49° to Arizona and S. California”, and the map does not draw it: the ends of a stretch (“from … to”), which are limits; the three states lie inside the main part of the United States, which is already filled.",
+   "key_sha256": "6e12d50212487e2ee593380d620d258082ada3f01921c422b4018c6c7e5728c9",
+   "note": "'I have traced it from Montana at lat. 49° to Arizona and S. California' gives the ends of a stretch, which are limits. The states lie inside the United States, which is filled from 'abundant in western U. S.'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States without Alaska and Hawaii, and Mexico, are filled from a book of 1903, each whole. Three provinces of Canada are filled for a sentence of Wikipedia’s. By Wikipedia’s article, in a line below, the bird belongs to the west of the United States and the north of Mexico; the map fills more land than that.",
+   "key_sha256": "8632a5d02c30e925e10f611a3109bfaf0ca454b82948c848915b0a78bba686bb",
+   "note": "Coues says \"abundant in western U. S.\" and \"S. into Mexico\", and Wikipedia says \"mainly Alberta, British […]\" and \"Western United States … into Northern Mexico\". The note matches what the map's description fills: the main part of the US and Mexico whole, plus three provinces.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p2/s2",
+    "range2",
+    "range",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundant in western U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5a157209835ac01d7fb36a707af7dca1f788b348bd03a72fdc46f70a76abab79",
+   "note": "\"Abundant in western U. S.\" names the United States and says the bird is found there. The book means only the west of it, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “S. into Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "775a170776302b096a06486b0cf5a9554ee5cdb23ab47ff9663df58b37025409",
+   "note": "\"S. into Mexico\" says the range runs into Mexico, so the bird is found there; it is not just a limit like \"E. occasionally to Illinois\". The book means only part of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta”, “British Columbia” and “Saskatchewan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Alberta, British Columbia and Saskatchewan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "be1c91217f2d3001739186dd0feb5e59fd8cff1da77691453ca73254cfc0f338",
+   "note": "\"Resident from Canada […])\" names each province as a place where the bird lives. \"Mainly\" hedges the rest of Canada, not these three.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b274e675234e0c55bbe40e1b7d487a0ab672bd8a6db6bfd5a7b6972b7bd728f3",
+   "note": "The sentence says only \"classified by the […]\" and gives no year. It states no other status and no newer one.",
+   "rests_on": [
+    "wp:Conservation_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The falcon of the dry West",
+   "key_sha256": "29d32a25e9421639188b5356a2ea5eabbb15dc85b8334594cbe83cde7d63ba79",
+   "note": "The grounds call it \"an early aridland offshoot\" that can \"thrive in dryland […] \"abundant in western U. S.\". Together these carry \"the falcon of the dry West\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Current_classification_and_convergent_evolution/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "range",
+    "range2",
+    "wp:Use_in_falconry/p1/s1",
+    "wp:Use_in_falconry/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male, in Wikipedia’s article",
+   "key_sha256": "b63e0496ca36a268cfeb9a5b60a82af8f8a2550f93b34fac44ce5c767ff1234b",
+   "note": "\"Male prairie falcons […]\" is about the male and comes from Wikipedia's article.",
+   "rests_on": [
+    "wp:Adults/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Female, in Wikipedia’s article",
+   "key_sha256": "b8df0ec221dfec11c9cca1c56ab451c39a015243222d0473c4dc2f9a4536e085",
+   "note": "\"Females are about […]\" is about the female and comes from Wikipedia's article.",
+   "rests_on": [
+    "wp:Adults/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male’s size, in a 1903 book",
+   "key_sha256": "f422df35caf0e54d1c4880918189c53add7a65e08f9cc9d05447f9cb8972aa5c",
+   "note": "\"Size very variable: ♂ about 18.00\" gives the male's size in the 1903 book; 18 inches is 45.7 cm.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male’s wing extent, 1903 book",
+   "key_sha256": "c94da996a4be8ca8d0227461477ece6f15631048385c5741b92a77df3e7d5961",
+   "note": "\"♂ about 18.00; extent 40.00\" gives the extent in the male's entry of the 1903 book; 40 inches is 101.6 cm.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ee68faf9d75fe6e548b18c2046021aaccff005ed2a51de15c325fd11eba6af54",
+   "note": "Everything under the title is size (lengths, weights, wingspan, Coues's measures) or plumage (Coues's description of the adult, the dark 'wingpits' and underwing coverts), so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Adults/p1/s1",
+    "wp:Adults/p1/s2",
+    "wp:Adults/p1/s3",
+    "lenm",
+    "extm",
+    "look",
+    "below",
+    "wp:Adults/p2/s3",
+    "wp:Adults/p2/s4"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat and territory",
+   "key_sha256": "8556a124a53a6886d78d5dd393505e0d83e0ba3034a2c84cd3d664e3e2233f7b",
+   "note": "The part covers habitat ('open country, especially arid'; winter in low deserts and towns) and territory (sizes of pairs' territories, defending it against other raptors), which is what the title names.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Territory/p1/s1",
+    "wp:Competition/p1/s1",
+    "wp:Competition/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "16d8af94d5ad849ab67df29477e55863332b0c9449ea7c6c55fe9bf3174fad5f",
+   "note": "The figure 'averages five eggs' rests on 'The clutch averages […]', so 'Eggs in a clutch' names it rightly.",
+   "rests_on": [
+    "wp:Eggs/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book:",
+   "key_sha256": "3152a38ec4dc2c2051ecd09ee1fb0e9b60c97c15aaa68d4ee7832fc89ce93fad",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which is a book of that year and gives 'Eggs 3–5'.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The adults’ calls: like a peregrine’s, but higher-pitched",
+   "key_sha256": "c4d393f09c4c523e586dbe0cf7713f280f4eff9551a72381411a82d05f8c4efb",
+   "note": "The source says adult calls are 'similar to the […]', which the line keeps.",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it hunts, and its call",
+   "key_sha256": "0ec1d39bdbb7d2ce1004a6e71883dccdd45cf7b5a4cd33544a5bcb1e25579098",
+   "note": "Under the title stand hunting methods (low fast flight, emulating flight, cruising speed, the stoop and how it strikes) and the adult calls, which matches 'How it hunts, and its call'.",
+   "rests_on": [
+    "wp:Flying_methods/p1/s2",
+    "wp:Flying_methods/p1/s8",
+    "wp:Flying_methods/p1/s3",
+    "wp:Flying_methods/p1/s9",
+    "wp:Flying_methods/p1/s10",
+    "wp:Flying_methods/p1/s11",
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male falcon’s usual weight: 500–635 g",
+   "key_sha256": "71febc64e9dc0590fd7fa6a03d9069a9e5bf3e41d3706363876184bce25a5bf7",
+   "note": "The sentence says males are \"usually\" 37 […]\". The usual figure, its unit and the sex all match the line.",
+   "rests_on": [
+    "wp:Adults/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book says that in one region it was nesting on cliffs, “and such is its wont everywhere, in the woodless regions it inhabits”. The book adds: “in forested country, however, the Lanner will sometimes take to a tree.”",
+   "key_sha256": "f8f3b618274e66e9f476669acfee196d1c2a7082b3790e2c18b603141c443b24",
+   "note": "The ground is Coues, Key to North American Birds, 1903, so it is a book of that year. Both quotations, \"and such is its wont everywhere, in the woodless regions it inhabits\" and \"in forested country, however, the Lanner will sometimes take to a tree\", are given word for word, with the hedge \"sometimes\" kept.",
+   "rests_on": [
+    "cliffs"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It migrates far less than North America’s other falcons. Still, in winter it pulls back somewhat from the highest and the northernmost parts of the range it breeds in, and spreads out. Westward it then reaches California’s deserts and its Pacific coast; eastward, roughly the 100th meridian; southward, Hidalgo, Jalisco and Baja California Sur.",
+   "key_sha256": "16b81db4e9294a496daf2589f6cfc587eaf5a9023e6ca55336d8e103c4af3eed",
+   "note": "The line follows \"much less migratory […]\" and \"withdraw somewhat from […]\". It gives \"deserts and Pacific […]\", keeps \"about the 100 […]\" as \"roughly\", and names \"Baja California Sur […]\"; nothing is added and the hedges stay.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Most prey is light enough for even a male, the smaller sex, to carry a long way back to the nest.",
+   "key_sha256": "5ea636679bd028be526dac0de024487d254eb02ea650f25c2d02bbca63950608",
+   "note": "The ground says \"The majority of […].\" The note says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Adults/p1/s1",
+    "wp:Adults/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”. All three words are Wikipedia’s.",
+   "key_sha256": "864db9eb9e6f526fd90582fded0de332fb8cd83565f76efbaa00f81074a5ad23",
+   "note": "The picture under “small mammals” is delapouite/rat and is judged a “stand-in”, so “a rat stands for” holds. The three words “small mammals”, “ground squirrels” and “rabbits” all appear in the Wikipedia sentences given (“eats mostly small mammals”, “ground squirrels, prairie dogs… and rabbits of […]”).",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "612",
+   "verdict": "doubt",
+   "line": "A rat stands for “small mammals” and a tree squirrel for “ground squirrels”. All three words are Wikipedia’s.",
+   "key_sha256": "8732427f3e6686fbf587c8d3b32699ba2758cf02c9e8e4dd55139b438648245b",
+   "note": "All three words (small mammals, ground squirrels, rabbits) are in the Wikipedia sentences, and the rat and squirrel pictures are marked as stand-ins. But the reader described only 'a squirrel … with a big bushy tail', so the grounds do not say it is a tree squirrel.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "613",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals” and a bushy-tailed squirrel for “ground squirrels”. All three words are Wikipedia’s.",
+   "key_sha256": "05999882a1ceb453522b9a050581f2b3a377b74158f44e04bf9913516251eb35",
+   "note": "Wikipedia's sentences contain all three words: \"small mammals\" in the diet sentence, and \"ground squirrels\" and \"rabbits\" in the mammalian prey list. The rat and bushy-tailed squirrel pictures are rightly called stand-ins, matching the readers' descriptions.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco mexicanus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "It is thought to have mostly escaped the losses that the pesticide DDT brought on the peregrine by thinning its eggshells, because its more remote home partly kept pesticides away from it.",
+   "key_sha256": "5e7e58ed4622dd642ee2820c37c8219c83235bcc2f9fa5901d76003ef1a01692",
+   "note": "The grounds say \"It is thought […]\". The line keeps \"thought\", \"mostly\" and \"partly\" and adds nothing.",
+   "rests_on": [
+    "wp:Population_size/p1/s2"
+   ]
+  }
+ ]
+}

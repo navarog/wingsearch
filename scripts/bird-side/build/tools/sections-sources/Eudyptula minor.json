@@ -1,0 +1,26 @@
+{
+ "bird": "Eudyptula minor",
+ "files": {
+  "sections/wikipedia/Little_penguin.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_penguin",
+   "fetched": "2026-12-06T16:55:09Z",
+   "bytes": 955857,
+   "sha256": "3392918630102daf021b3942c8a1e8f7dc7fe2efab174f771660cd45516aa26e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q203628.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q203628.json",
+   "fetched": "2026-12-05T03:03:29Z",
+   "bytes": 146591,
+   "sha256": "cace60c80bfe2ddc77d8ca82275ee8c018d524f8eb33e78b6dc7993313c9a93c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q203628.html": {
+   "url": "https://www.wikidata.org/wiki/Q203628",
+   "fetched": "2026-12-06T16:55:25Z",
+   "bytes": 510309,
+   "sha256": "804cfb83fb3df88f70380e58b24a0e32aa128d400972f1ec8ba3acce2ecaf885",
+   "licence": "CC0 1.0"
+  }
+ }
+}

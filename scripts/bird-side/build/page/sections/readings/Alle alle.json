@@ -1,0 +1,883 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Alle alle",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Dovekie is a small auk. Huge numbers breed on islands of the North Atlantic, far up in the high Arctic.",
+   "key_sha256": "d17b89dbb831ff412fcb28aad0f6ed74e3287ce5fc856e7b71e1daa70c8a023c",
+   "note": "Grounds: \"a small auk\" and \"breeds in huge […]\"; the line adds nothing to these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its large colonies are on slopes of scree, on cliffs by the sea.",
+   "key_sha256": "a19e8d36f7bded6a77f6f7477d932fbbde3448793ac851facad91a054c1b4033",
+   "note": "Grounds: \"breed in large […]\"; the line restates this in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it very abundant on its breeding grounds in the far North, and calls it one of the most boreal, or northern, of birds.",
+   "key_sha256": "fa107aade26e0c2551d00339755d49361e67c4e4a7247ff0376e6d4a33ceef0b",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which is a book of that year. It says \"very abundant at its breeding grounds in the far North, being one of the most boreal of birds\", and glossing \"boreal\" as \"northern\" adds nothing.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only auk of the Atlantic that is this size: half as big as an Atlantic puffin.",
+   "key_sha256": "bbd61eed18e7453df034629aba36078d2f34b1f8f139030d54436b8bdc85c550",
+   "note": "Grounds: \"the only Atlantic […]\"; the line keeps the \"only\" as the source has it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 19–21 cm",
+   "key_sha256": "ccbe7f31222741aabe41e7ed897d31e7b39e7d04144c038d30bb31aad9e7f13d",
+   "note": "Grounds: \"19–21 cm […]\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 34–38 cm",
+   "key_sha256": "6bcd258de6cbb5588a94a138355a6d4c5101aa1d30b73ed3ab7809dc706c54eb",
+   "note": "Grounds: \"34–38 cm […]\"; the figure is the wingspan, as named, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy an adult is: 130–200 g",
+   "key_sha256": "3e36c707159d3721494cb36f954d45392bb7dbd0a8cd80c57f187f8551f8c013",
+   "note": "Grounds: \"The adult weight […]\"; the figure and its subject match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage it is black on its back and wings, its head and its neck, and pure white underneath.",
+   "key_sha256": "3de01c12d39df196788a5c1eac481fe56dfcd492d1aed2d0d5e1c4347696086c",
+   "note": "Grounds: \"head, neck, back […] ... and pure white underparts\" in breeding plumage. Leaving out the white trailing edge and the scapular fringes is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is stubby and short. Its tail is black, small and rounded.",
+   "key_sha256": "bda8e04b6ef15995e76c83336d21f023f03b457d91c7a54e39ad6c4e23207eee",
+   "note": "Grounds: \"The bill is […]\" and \"a small rounded […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter plumage the lower part of the face and the front of the neck turn white.",
+   "key_sha256": "f6e539f99b0efa963faeb5fd903b33b8c4f77766f8d0c03f46acad979f8521c6",
+   "note": "Grounds: \"The lower face […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is crustaceans, copepods above all. It also eats small animals without a backbone, mollusks for example, and small fish.",
+   "key_sha256": "38842218a72e830c8675fe9db213d940036717be8efa32cd4622c5d85a4af33d",
+   "note": "\"They mainly eat […]\": the line keeps \"mainly\" as \"main food\" and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird of 150 g needs about 60,000 copepods a day.",
+   "key_sha256": "832c92e1067a26aedb58d64076604c71962720c02fc12608e9ff36fd1bd48ae0",
+   "note": "\"a 150 g […]\": \"of which\" refers to copepods, and \"about\" renders the \"~\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "bird150",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The weight of that bird: 150 g",
+   "key_sha256": "d9e95905aa64214c4843014871bddb2ac637d3c32475798757aafcd4fe0f22f9",
+   "note": "\"a 150 g […]\": the figure is the weight of the bird that the requirement is stated for.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "dry30",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food for one day, weighed dry: 30 g",
+   "key_sha256": "6ddadd44d6d231f6a632da14cc2d963e462e5d1f5b280f8b835f9ae305490516",
+   "note": "\"equivalent to 30 […]\": this is the daily amount (\"per day\") for that bird, weighed dry.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other auks it looks for food by swimming under water. Recent evidence suggests that it does not filter its prey from the water: guided by sight, it sucks them in.",
+   "key_sha256": "33893e3dae96b89ac4296ccad0ae102365beb46d49a3c4fd1bfaee1be017b684",
+   "note": "\"forage for food […]\" and \"Recent evidence suggests ... not by filter […]\": the hedge \"Recent evidence suggests\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "44a42bd3cba86579900dbc3293a60d93d935c073913342af122026bf6f59450c",
+   "note": "\"where they lay […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the egg is sat on: about 28–31 days",
+   "key_sha256": "2d81e3e8a8a5de0968d30b39590e04e3cc54333d8f2f427fbb9fb1f791a0f6e2",
+   "note": "\"incubated ... for roughly a […])\": \"about\" keeps the hedge \"roughly\". The same sentence's odd \"hatch at about […]\" does not bear on the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when the young leave the nest: 26–29 days",
+   "key_sha256": "5ae47c6ad47ec568201d2e3e4bceeb82c183b9057fd8dd1fb02a20699a089d8a",
+   "note": "\"The young fledge […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is in a crevice or under a large rock. The birds may carry in small pebbles, or old grass and lichen, or both, to make a rough nest.",
+   "key_sha256": "f8e4e15def3b4cfd19567144601f8919c2966478cd84722e383a8126024a78f3",
+   "note": "\"nest in crevices […]\": the line keeps \"may\", and \"or both\" renders \"and/or\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair often nests in one and the same cavity year after year.",
+   "key_sha256": "570b2584e23356b61f71439f04a6212034f20bbf9c50a392364964626b6e7554",
+   "note": "\"the same cavity […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one egg is pale greenish blue. A 1903 book adds that it is unmarked.",
+   "key_sha256": "82b60ebb8ddc89f60db26b416a8cb0ac3d65f92be28adf025652a048b8dbb048",
+   "note": "Wikipedia gives \"single pale greenish […]\", and Coues 1903 gives \"pale greenish-blue, unmarked\". The book's kind and year match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents generally sit on it, in equal shares.",
+   "key_sha256": "6f972c66649165ac03b391c6c462776881a308fb6150c09fb5032337fbf180a5",
+   "note": "\"generally incubated by […]\" keeps both the hedge and the equal shares.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "fly1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and straight. Because its wings are short, they beat quickly and whirr.",
+   "key_sha256": "1ddba62420aa12c7ddd34798632fef4a4f104209f2f63e46b7727e969712c8b5",
+   "note": "\"fast and direct […]\" carries both the flight and the reason.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the colonies it twitters and cackles in many ways. Out at sea it tends to be silent.",
+   "key_sha256": "8d2243187e5fd29a97c16671f33c292d694103491cd4b73c4dfe6ab816481e32",
+   "note": "\"a variety of […]\" is kept, hedge included.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "storm1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Storms late in autumn may sweep them into the North Sea, or further south than they normally winter.",
+   "key_sha256": "fc9c490124dc48d26dda63eb1fb6cc9bcea009c659620ff16bea40901e261680",
+   "note": "\"Late autumn storms […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Winter/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "storm1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: caught by storms, this little bird is not seldom blown inland, to Michigan for instance.",
+   "key_sha256": "44a882e7aefe0a8d01fb6a36979511048742d5431e7991dcd3ed140a2c119408",
+   "note": "Coues 1903: \"not seldom blown inland — to Michigan, for instance\". Leaving out \"at this season\" adds nothing.",
+   "rests_on": [
+    "storms"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "pred1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At the colonies the Arctic fox and the glaucous gull are its main predators. Other gulls and birds of prey hunt it too.",
+   "key_sha256": "54383a9774b30d6ec51dcd0eda7544d0b18c441d499565d0ab5860d78f46f4f5",
+   "note": "\"glaucous gull and […]\" matches the line.",
+   "rests_on": [
+    "wp:Winter/p2/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "pred1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Polar bears, too, have in some cases been reported eating its eggs.",
+   "key_sha256": "fb832dd659ac3992fa204e1ede9b6c3e0c0e02aff3dcb2fbc9c1cf260de5784e",
+   "note": "\"In some cases […]\": the hedge is kept.",
+   "rests_on": [
+    "wp:Winter/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Greenland and Svalbard are each filled whole, for a sentence of Wikipedia’s that has the bird breed there. The 1903 book names seas, a winter limit and a place storms blow it to; none is drawn.",
+   "key_sha256": "671988c1d339e2246d1b40d9439fb639d43d4773f4a2e75c65403c9780df2efe",
+   "note": "The legend fills Breeds: Greenland and Svalbard from \"A. a. alle […]\". The book's seas, its winter limit \"to the Middle States or beyond\" and \"blown inland — to Michigan\" are listed as not drawn, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "range2",
+    "storms"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its two subspecies breeds in Greenland, on Svalbard and on Novaya Zemlya; the other on Franz Josef Land.",
+   "key_sha256": "f28e55ca543f499b5c45b403964aa99742a7d48fb45bacd7f920f700d0ff5dc3",
+   "note": "\"two subspecies; A […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter they scatter far over the North Atlantic and the Arctic Ocean. The numbers are largest near the edge of the Arctic pack ice. Smaller numbers go south as far as Nova Scotia in the west and the north of Great Britain in the east.",
+   "key_sha256": "326b0de1dccfdbe6d7492d5e4ff519fda82cba3042892b4ae0f808c973df61ce",
+   "note": "The line matches 'disperse widely across […]… and Nova Scotia'.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers seem to be going down. The fall is not thought, for now, quick enough to worry about over the medium term.",
+   "key_sha256": "f1eec2b602ea2508e2eda812aac62e74524c505ec30b9157fb38503d9f7fb499",
+   "note": "It keeps the hedges 'appear to be decreasing' and 'not currently thought […]… in the medium term'. Leaving out the clause on fluid numbers is no fault.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Summer and winter alike, it feeds near the shore. That has made it an important food for Inuit in Labrador, on Baffin Island and in Greenland.",
+   "key_sha256": "badc23b79632afb312c33d4fc0114b365578bb925eaf653a7c2416cb59282475",
+   "note": "The line follows 'feeding near shore […]'. Omitting eastern Canada is allowed.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kiviaq, an Inuit food of Greenland, is a seal skin stuffed with 300 to 500 of these birds.",
+   "key_sha256": "35de6688f8e822be238b7e453b3b18df8fb25700a33482c68ce3c9330b41a80c",
+   "note": "The line matches 'Kiviaq is an […]' and 'stuffing a seal […]'.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p2/s1",
+    "wp:Interaction_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The full, airtight skin is closed with seal fat. Then it lies under a heap of rocks while the birds ferment, anything from 3 months to 18.",
+   "key_sha256": "94aae126562e8b4b618cf1b1b83b31bcbe387341217ebe625f11bcd0dc94c321",
+   "note": "The line matches 'Once full and […]'.",
+   "rests_on": [
+    "wp:Interaction_with_humans/p2/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "After strong gales from the north in November 2007, 28,803 were counted flying north at the Farne Islands on the 11th, and 18,381 on the 9th: the record for Britain.",
+   "key_sha256": "f13ffab86348aaaccd99cdbe0e2fe1d2f4d87b177b557b207ac008ee6e0535d8",
+   "note": "The grounds say 'The British record […]' for the whole count. The line puts 'the record for Britain' straight after '18,381 on the 9th', so it can be read as calling that one day's figure the record. The figures and dates are otherwise right.",
+   "rests_on": [
+    "wp:Winter/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it is at night that the young leave their nests, and they go at the same time as others of their colony.",
+   "key_sha256": "e284bc3d450c61404022a1549cf3e74e5b0017156d6d928a13f55d63592d1d8a",
+   "note": "The line keeps 'synchronously with others […]' with its hedge. Omitting the age of 26 […] is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is called the little auk, in North America the dovekie. Its genus, Alle, has no other member.",
+   "key_sha256": "a3b820411f6f3f29b36faa200168b304c5862f257496dbf151523b17e68ed8fa",
+   "note": "The line matches 'little auk (Europe […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758 and named it Alca alle.",
+   "key_sha256": "a3bd4eb28b20f68f02108b84c71b4a86b82e9763c50e1c581aecfd9274402d3e",
+   "note": "The line matches 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word alle is from the Sami name of another bird, the long-tailed duck, and copies the call of that duck’s male. It seems that Linnaeus mixed up the two birds.",
+   "key_sha256": "5a72ea6195e32e57bfc75cf0597161e060ce062aa4a4675725733cd2b2ce3b1c",
+   "note": "The line follows 'allē, the Sami […]', keeping that hedge as 'It seems'.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its old names are sea dove, bullbird, rotch and rotche.",
+   "key_sha256": "4f765fff05bdc43687b5e0ab8dda55aaba3cb93341df001a4f8ba977641363aa",
+   "note": "\"Other old names […]\". The line leaves out that sea dove sometimes means the black guillemot, but it claims nothing more than the source.",
+   "rests_on": [
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book spells Dovekie as Dovekey or Dovekee too, and has Rotges beside Rotch and Rotche.",
+   "key_sha256": "bc711d0358891c6d2852553f532c3d32bc1eb82cfe4bfb9ad00b4bf3cdc4ee64",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903 lists \"Dovekey, Dovekee or Dovekie. Rotch, Rotche or Rotges.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”.",
+   "key_sha256": "29a413548ba333136319735b29ba278fb3a46cfdff0c108361923b8a063eae53",
+   "note": "The picture is delapouite/shrimp and stands under the word \"crustaceans\", which the sentence names as the main food. A shrimp standing for crustaceans claims nothing beyond this.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North Atlantic, both coasts, and Polar seas”, and the map does not draw it: an ocean with its two coasts, and seas: the book names no land here, and the map fills only land.",
+   "key_sha256": "87fcd300f0be7c2c49b0dd8a9c2cbe0982b2e9e6c496035e0e5cdee6b42fbb4c",
+   "note": "\"North Atlantic, both coasts, and Polar seas\" names an ocean, its coasts and seas, and no land of the list. Leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in North America S. in winter to the Middle States or beyond”, and the map does not draw it: a limit (“S. … to”): the book says how far south the bird comes in winter, and names the continent only as the side of the ocean where that limit lies.",
+   "key_sha256": "6e9ed1c99a631d868633ca47fe840df5b86ccd305ea65663bf0c332a6a306589",
+   "note": "\"in North America S. in winter to the Middle States or beyond\" is a southward limit of winter range, not a land the bird is said to live in.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “blown inland — to Michigan, for instance”, and the map does not draw it: the book has storms blow the bird there: a straggler, not a bird that lives there.",
+   "key_sha256": "7c18bac4a568e24ca8809421797a73f8204e1fb8d6b4c4566a367ef374b1690f",
+   "note": "\"Overtaken by storms ... not seldom blown inland — to Michigan, for instance\" describes storm-blown stragglers, as the note says.",
+   "rests_on": [
+    "storms"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s. Novaya Zemlya and Franz Josef Land, named in the first line below, are not drawn; neither are Nova Scotia and Great Britain, named in the second.",
+   "key_sha256": "604b747cf1be901cb0bad5a83434290e17387bbad04b63b4155dda6ad49e2db8",
+   "note": "The map fills only Greenland and Svalbard, from the Wikipedia sentence. Novaya Zemlya and Franz Josef Land are named in the breeding sentence, and Nova Scotia and northern Great Britain only as winter limits; none of these is drawn.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Greenland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a160910c00496da2ef83705c07ffb14be889af77a066d255a8107c0c637047d1",
+   "note": "\"A. a. alle […]\" says without hedge that the bird breeds there. It is said of the nominate subspecies, which is still the bird.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Svalbard” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Svalbard”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ba70b9334c4d273f8aa5d5f4fa3553fd8cbdf49220f10f70350ecfaed0723da0",
+   "note": "\"A. a. alle […]\" says without hedge that the bird breeds on Svalbard.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small auk, in huge numbers",
+   "key_sha256": "2419445f2f2d2921f2c93d260297c9589359cb8e7972b1f1f7ed971f1e8094af",
+   "note": "\"is a small auk\" and \"It breeds in […]\" carry both parts of the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s1",
+    "nest1",
+    "wp:Description/p1/s1",
+    "cap740"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "2a8317393b70ae653b90740cf9bee59806e53fc91b0aad55b320e2fd484bb97d",
+   "note": "The words introduce the figure 0.32 m, and Wikidata's item Q26470 does state \"wingspan: 0.32 metre\". The label claims nothing more than that Wikidata has it.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "3f749a4b8891bc3bcee923d9c62bca486f82cfffca49962a2aa4436ddd0836cb",
+   "note": "The row shows 19–21 cm, and the sentence says \"at 19–21 […]\", so the name fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d93c0e1bf49efe91af868c08df59a71b440b95480ea397c6dcdbe67abbea8ef6",
+   "note": "The row shows 34–38 cm, and the sentence says \"with a 34 […]\", so it is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "581766b9b62af31614509a92c0d25a7d570363b058bf1a468659b9a47a06ac00",
+   "note": "Everything under the title is size (length, wingspan, weight) or plumage, bill and tail, and each line rests on its quoted sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the egg",
+   "key_sha256": "9d1f918cfd0f11cfaa0da7aa1bd7a5a2b21e65243d9b7ced1ff4dc0bc376ee49",
+   "note": "The figure is the incubation span: \"incubated by both […])\". The row name fits it.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5d1c3c84ab9959fdf6cdd7d2ce22382024db3035a807de1f177794dd14a27b28",
+   "note": "Flight (\"fast and direct […]\") and calls (\"twitters and cackling calls\") are behaviour and voice. The storm and predator lines also stand under it, and the title states no fact against them.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Winter/p1/s3",
+    "storms",
+    "wp:Winter/p2/s1",
+    "wp:Winter/p2/s2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "248b293b71853e6dd5041c1177108ec2486d18498db75eb22792852edb8e02a2",
+   "note": "Under the title stand breeding places (\"breeds in Greenland […]\"), winter range and the 1903 book's range, all of which say where the bird lives. The map's fill of Greenland and Svalbard rests on \"breeds in\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "range2",
+    "range2",
+    "storms",
+    "wp:lead/p1/s3",
+    "range2",
+    "storms",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Britain’s record count comes from the Farne Islands, from 9 to 11 November 2007, after strong gales from the north: 28,803 flew north on the 11th, and 18,381 on the 9th.",
+   "key_sha256": "b07358d7fc0a9e5ee842606b8725d2753ceee9bab71beeb34fdd1cced2526adc",
+   "note": "The ground gives the Farne Islands, strong northerly gales […], 18,381 flying north on the 9th and […] the 11th. The line keeps each figure, date and place, and only drops 'Northumberland' and reorders the counts.",
+   "rests_on": [
+    "wp:Winter/p1/s4"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”.",
+   "key_sha256": "4a0b8bde57a8f899debd8746326fa27cd9a73f0b41560055008de4a2a6ed010b",
+   "note": "The note only says the shrimp picture stands for the page's word “crustaceans”; the picture reads as a shrimp and was held to fit the word, and the sentence says they “mainly eat crustaceans”.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Greenland and Svalbard are each filled whole, for a sentence of Wikipedia’s that has the bird breed there.",
+   "key_sha256": "d8e82352708d095601051ebfcf9de2d2b819b9ffca39fb302e06eeb74eb9f376",
+   "note": "The grounds say \"A. a. alle […] the legend has Breeds: Greenland and Breeds: Svalbard. The line describes those fills as they are.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "A 1903 book gives its home as the North Atlantic, on both coasts, and the Polar seas. In North America it has the bird come south in winter to the Middle States or beyond.",
+   "key_sha256": "488cc1ca7f0c7cd21d0c9b113742a85a3202e627cf60523112892387fd160cb2",
+   "note": "The line matches Coues's words: \"North Atlantic, both coasts, and Polar seas; in North America S. in winter to the Middle States or beyond.\" It names the book as one from 1903, which agrees with the citation (Key to North American Birds, vol. 2, 1903).",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s. Novaya Zemlya and Franz Josef Land, named in the first line below, are not drawn; neither are Nova Scotia and Great Britain, named in the second.",
+   "key_sha256": "43041d5bc94d20df891ff5e5bd00aa5eb6185cd62874519e07290454042c3bc5",
+   "note": "The map rule lists only \"Breeds: Greenland, Svalbard\", so Novaya Zemlya, Franz Josef Land, Nova Scotia and Great Britain are not filled. Each of these is named in the page lines the note points to, and the fills rest only on the Wikipedia sentence.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Alle alle",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "2493a34d24f1b4d654d2e5aead8a9349d7f929f16f0ca8c40517be98ebce9584",
+   "note": "The title stands over the breeding places (Greenland, Svalbard, Novaya Zemlya, Franz Josef Land), the winter spread over the North Atlantic and Arctic, and Coues's range. All of these are where the bird lives, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s6",
+    "range2"
+   ]
+  }
+ ]
+}

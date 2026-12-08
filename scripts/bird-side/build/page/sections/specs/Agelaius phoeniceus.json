@@ -289,7 +289,7 @@
     {
      "tiles": [
       {
-       "icon": "delapouite/plant-seed",
+       "icon": "delapouite/grain",
        "word": {
         "id": "eat1",
         "wpw": "wp:Diet/p1/s2",
@@ -297,7 +297,7 @@
        }
       },
       {
-       "icon": "delapouite/grain",
+       "icon": "lorc/wheat",
        "word": {
         "id": "eat2",
         "wpw": "wp:Diet/p1/s2",
@@ -313,7 +313,7 @@
        }
       }
      ],
-     "tiles_note": "A sprouting seed stands for “seeds”, a sack beside a heap of loose grains for “grain”, a flying beetle for “insects”."
+     "tiles_note": "A flying beetle stands for “insects”."
     },
     {
      "line": {
@@ -573,6 +573,7 @@
     {
      "area": "US-AK",
      "kind": "lives",
+     "rule": "end",
      "word": {
       "id": "mapw1",
       "wpw": "wp:lead/p1/s2",
@@ -582,6 +583,7 @@
     {
      "area": "MEX",
      "kind": "lives",
+     "rule": "end",
      "word": {
       "id": "mapw2",
       "wpw": "wp:lead/p1/s2",
@@ -591,6 +593,7 @@
     {
      "area": "GTM",
      "kind": "lives",
+     "rule": "end",
      "word": {
       "id": "mapw3",
       "wpw": "wp:lead/p1/s2",

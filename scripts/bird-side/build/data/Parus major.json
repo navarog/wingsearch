@@ -1,0 +1,708 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Parus major",
+ "common": "Great Tit",
+ "card": {
+  "id": 137,
+  "common": "Great Tit",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 24,
+  "egg_limit": 6.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Great tits have been known to use conifer needles as tools to pull insect larvae out of a tree",
+  "power": "Reset the birdfeeder. If you do, gain 1 [die] from the birdfeeder after resetting.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 241,
+   "page": "103",
+   "lines": [
+    [
+     241,
+     1
+    ],
+    [
+     241,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "103",
+     "text_layer": "THE GREAT TITMOUSE. Parus major, Linngeus.",
+     "text": "THE GREAT TITMOUSE. Parus major, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Linngeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Great Titmouse”, Parus major, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 241,
+   "page": "103",
+   "lines": [
+    [
+     241,
+     3
+    ],
+    [
+     241,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "103",
+     "text_layer": "This species, often called the Ox-eye, is resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands.",
+     "text": "This species, often called the Ox-eye, is resident and generally distributed in suitable localities throughout England and Wales, Ireland, and the greater part of Scotland; but in the northern and western portions of the latter it becomes uncommon; being only a rare visitant to the Isle of Skye, Sutherland, the Orkneys, and, perhaps, the Shetlands.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 241,
+   "page": "103",
+   "lines": [
+    [
+     241,
+     15
+    ],
+    [
+     241,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "103",
+     "text_layer": "Our species is common over the whole of Europe; being migratory in the more northern countries, but resident in the temperate and southern, down to the Mediterranean.",
+     "text": "Our species is common over the whole of Europe; being migratory in the more northern countries, but resident in the temperate and southern, down to the Mediterranean.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 241,
+   "page": "103",
+   "lines": [
+    [
+     241,
+     18
+    ],
+    [
+     241,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 241,
+     "page": "103",
+     "text_layer": "In most of the islands of that sea it is also found, though seldom in Malta; it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia.",
+     "text": "In most of the islands of that sea it is also found, though seldom in Malta; it occurs in the Canaries, is resident throughout a great part of North Africa, and abounds in Asia Minor, Palestine and Persia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n240/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     1
+    ],
+    [
+     242,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "The nest is often commenced in March, though usually in April; a hole in a tree or wall being commonly selected; but many curious situations are on record, such as the inside of a pump in constant use, a letter-box, a shelf in a three-cornered cupboard, or the interior of an inverted flower-pot; one of such, in the British Museum, containing three new nests!",
+     "text": "The nest is often commenced in March, though usually in April; a hole in a tree or wall being commonly selected; but many curious situations are on record, such as the inside of a pump in constant use, a letter-box, a shelf in a three-cornered cupboard, or the interior of an inverted flower-pot; one of such, in the British Museum, containing three new nests!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     10
+    ],
+    [
+     242,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "The 6 and even 12 eggs are white, spotted and blotched with light red: measurements, 7 by '55 in.",
+     "text": "The 6 and even 12 eggs are white, spotted and blotched with light red: measurements, ·7 by ·55 in.",
+     "differences": [
+      {
+       "text_layer": "measurements, 7 by '55",
+       "scan": "measurements, ·7 by ·55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     12
+    ],
+    [
+     242,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "Two broods are produced in the season.",
+     "text": "Two broods are produced in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     13
+    ],
+    [
+     242,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "The Great Titmouse may often be seen roving from tree to tree in our gardens and sheltered districts; sometimes hanging by its strong claws with its back downwards, while searching for insects, its principal food.",
+     "text": "The Great Titmouse may often be seen roving from tree to tree in our gardens and sheltered districts; sometimes hanging by its strong claws with its back downwards, while searching for insects, its principal food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     19
+    ],
+    [
+     242,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "It is fond of peas, while in the autumn and winter it cracks and eats nuts and hard seeds, but on the whole its predilections are decidedly for ' animal ' food.",
+     "text": "It is fond of peas, while in the autumn and winter it cracks and eats nuts and hard seeds, but on the whole its predilections are decidedly for ‘animal’ food.",
+     "differences": [
+      {
+       "text_layer": "' animal '",
+       "scan": "‘animal’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     28
+    ],
+    [
+     242,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "Its usual note in spring resembles the sound produced by sharpening a saw with a file, and may be heard at a considerable distance; its call-note is a low zee; and some individuals display great power of imitating other birds.",
+     "text": "Its usual note in spring resembles the sound produced by sharpening a saw with a file, and may be heard at a considerable distance; its call-note is a low zee; and some individuals display great power of imitating other birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     32
+    ],
+    [
+     242,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "Adult male: crown, nape, and throat bluish-black; cheeks white; on the nape a small spot of whitish, which reaches the yellowisholive of the mantle; wing-coverts bluish-grey, with white tips which form a bar; quills dark brown with paler margins; tail-feathers slategrey, the outer pair tipped and margined with white; a black stripe from the throat to the vent; sides and flanks dull sulphur-yellow; bill black; legs and feet lead-coloured.",
+     "text": "Adult male: crown, nape, and throat bluish-black; cheeks white; on the nape a small spot of whitish, which reaches the yellowish-olive of the mantle; wing-coverts bluish-grey, with white tips which form a bar; quills dark brown with paler margins; tail-feathers slate-grey, the outer pair tipped and margined with white; a black stripe from the throat to the vent; sides and flanks dull sulphur-yellow; bill black; legs and feet lead-coloured.",
+     "differences": [
+      {
+       "text_layer": "yellowisholive",
+       "scan": "yellowish-olive"
+      },
+      {
+       "text_layer": "slategrey",
+       "scan": "slate-grey"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     38
+    ],
+    [
+     242,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "Length 575 in.; wing to the tip of 4th and longest primary 2 \"85 in.",
+     "text": "Length 5·75 in.; wing to the tip of 4th and longest primary 2·85 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      },
+      {
+       "text_layer": "2 \"85",
+       "scan": "2·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     38
+    ],
+    [
+     242,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "Length 575 in.",
+     "text": "Length 5·75 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 242,
+   "page": "104",
+   "lines": [
+    [
+     242,
+     38
+    ],
+    [
+     242,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 242,
+     "page": "104",
+     "text_layer": "wing to the tip of 4th and longest primary 2 \"85 in.",
+     "text": "wing to the tip of 4th and longest primary 2·85 in.",
+     "differences": [
+      {
+       "text_layer": "2 \"85",
+       "scan": "2·85"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n241/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·85",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range1",
+     "range2",
+     "nest1",
+     "nest2",
+     "nest3",
+     "food1",
+     "food3",
+     "voice2",
+     "size1",
+     "size2",
+     "number1",
+     "number2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 241,
+   "parts": [
+    [
+     "In the comparatively",
+     "as Transbaikalia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 242,
+   "parts": [
+    [
+     "No doubt the",
+     "the trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range1",
+  "range2",
+  "nest1",
+  "nest2",
+  "nest3",
+  "food1",
+  "food3",
+  "voice2",
+  "size1",
+  "size2",
+  "number1",
+  "number2"
+ ]
+}

@@ -1,0 +1,971 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small as it is, the willow warbler makes one of the longest journeys of any animal when it migrates.",
+   "key_sha256": "9d1554823729f8e4d7c752b1dd9828ce0cfbd160f5c282c62aa612bdce428309",
+   "note": "The line restates \"In spite of […]\" with the hedge \"one of\" kept.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far one subspecies migrates: up to 12,000 km",
+   "key_sha256": "cf72f68b800fe810ee5a301514e6b123e42c300c35f75841c9ac107bd19441f2",
+   "note": "\"the subspecies P […]\": the number, the unit and the hedge \"up to\" match, and the figure is said of one subspecies.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 7–15 g",
+   "key_sha256": "c02fecbae301adf668f39390c590b56c7f19c62ad4769d8cb9f7109558b53b56",
+   "note": "\"7–15 g […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of that subspecies fly from eastern Siberia all the way to southern Africa: among the longest migrations made by any bird of this size.",
+   "key_sha256": "de467a7d0c687d84072c910440d0f2f6dff018d3ac0580ea2502ae16c57f661c",
+   "note": "\"from eastern Siberia […]\" is carried, and \"among\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–12.5 cm",
+   "key_sha256": "589cac1fa152d1bd6ab7feae1ff1f64ccecf5d1b3acb8a0e26863281959a99f9",
+   "note": "\"11–12.5 cm […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, it is greenish brown. Its underside is off-white to yellowish, and the greenish-brown wings are plain: they have no wingbars.",
+   "key_sha256": "ca8ebd2111b98d7eda8593ad86203df4c7f7793c00afa4497b4900aaf40b73e6",
+   "note": "The line restates \"greenish brown above […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks very like the chiffchaff. A bird that is not singing can be told by its paler, pinkish-yellow legs (the chiffchaff’s are dark brown to blackish), its longer, paler bill and its longer wingtip.",
+   "key_sha256": "59330d10f52c95ba89e7a6942bee14827a5298bb183a15aaed1b92cbcb6e724d",
+   "note": "\"very similar to […] ... longer primary projection (wingtip)\" is carried; leaving out \"more elegant shape\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is open woodland with trees, and with cover on the ground for nesting. Willow, alder and birch habitats matter most.",
+   "key_sha256": "fed451b52e4f5ef3d3336ef886459b004d9e71d5bdba4c96d1c81f333a6fc223",
+   "note": "The line restates \"open woodlands with […]\"; only the order of the trees is changed.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers woodland that is young, open and scrubby, where the trees are small; it prefers damp woodland too.",
+   "key_sha256": "b55993d92b3af17ba93e62df8196247063eb3628a087d8feea0f8b285c413ba6",
+   "note": "\"prefer young, open […]\" and \"They prefer damp […]\" are both carried.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Places that people have changed count too, such as coppice, and plantations no older than 10–20 years.",
+   "key_sha256": "b4ee3a7c080c0a8d9f994807c03ccdd82dc0bf96a86eaf4661b09e504d3684a6",
+   "note": "\"including human-altered […]\": \"no older than 10–20 years\" keeps the span of \"up to 10 […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it likes best also includes water, such as streams, and low patches of bramble that give cover to the nest.",
+   "key_sha256": "306922fa807451472507b72d551ec660d66bae451ce8c8af7fd832286f22a8b9",
+   "note": "The grounds list 'water features (e […])' among what 'are preferred'. The line keeps both, with the nest-cover reason.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Browsing deer can damage the low cover that it needs.",
+   "key_sha256": "dfd52dbd7b830db886f641a89cf56045634f8e5406d4cf316e054081390b8c94",
+   "note": "'Deer browsing can […].' The line keeps the hedge 'can'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect-eater, as most Old World warblers are.",
+   "key_sha256": "a85cc6d16592ffe07a75ec106eb261824fb6ba14d0f459c840fa75f005b83af8",
+   "note": "'Like most Old […].' The line keeps 'most'.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it feeds chiefly on flies, aphids and other insects, and so is useful to the gardener. It pecks at currants and other fruit too, the book adds, but the damage is unimportant.",
+   "key_sha256": "5e7ac1a7e1c13a18c4b556f3e58ebf319730154a88f49a750805cd20771816e5",
+   "note": "Saunders 1899 says 'food consists chiefly of flies, aphides, and other insects… useful to the gardener, although it pecks and damages currants and other fruit to an unimportant extent'. The line gives the right source kind and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually builds its nest right against the ground, often among low plants.",
+   "key_sha256": "92eb4541f4e171b26e281edf89e8ea53b2ca5fccb9479bce1f55b18dc6aef702",
+   "note": "'The nest is […].' The line keeps both hedges.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes a domed nest, loosely made of dry grass and always lined with feathers.",
+   "key_sha256": "f30b6dac70333a8acf994c887b3be7d323956a7af99ab87527f447166def0ddb",
+   "note": "Saunders 1899 says 'The domed nest, loosely constructed of dry grass, and always lined with feathers'. The 'always' is the book's own word.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In an 1899 book the eggs are white with blotches and speckles of red, a much lighter red than on a chiffchaff’s eggs. As an exception they are pure white.",
+   "key_sha256": "6eea21e0338494d9338bb90fe9025afb05da247170295dfd35dbe72a675a0412",
+   "note": "Saunders 1899 says the eggs are 'white, blotched and speckled with much lighter red than is the case with the eggs of the Chiffchaff, but exceptionally they are pure white'. The line matches this.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has the first brood in England hatching about the middle of May.",
+   "key_sha256": "3307dee493e0c20a7ac44595461a1cfcef9ac3fd50f9c61ed819a270e83b45a8",
+   "note": "Saunders 1899 says 'In England the first brood is hatched about the middle of May'. The line keeps 'about'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A simple whistle that runs downwards, over and over: that is its song. Its contact call has two syllables, “hoo-eet”; the chiffchaff’s “hweet” is closer to one syllable.",
+   "key_sha256": "7a1a74ef1c8374656966069a15072a3c88c55fb592ce95a8d7d95031f6f76012",
+   "note": "The grounds say 'simple repetitive descending whistle' and 'disyllabic hoo-eet […]'. 'Closer to one syllable' fairly renders 'more monosyllabic'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the song merry: a few notes, often repeated, to be heard in the season in nearly every coppice.",
+   "key_sha256": "4d0aab7aa831487022d2f5fdd086e53032af67f12642f7b978b9ddecc67c5576",
+   "note": "Saunders 1899 says 'The merry song… consisting of a few often-repeated notes, may be heard during the season in nearly every coppice'. The line keeps 'nearly every'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "spring1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the first warblers back in northern Europe in spring, though the chiffchaff, a close relative, returns earlier.",
+   "key_sha256": "50d315bb4c8bbcdb058e0973954f4648dd453dd2e462236baf0e64abbb12f101",
+   "note": "The source says \"one of the […]\" in northern Europe, which the line restates.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Scotland and Africa are each filled whole, though the book says the greater part of Europe, the mainland of Scotland and the oases of Africa. Siberia, where the book follows the bird only as far as the Yenesei, is drawn as Russia in Asia.",
+   "key_sha256": "8e4712a97d10c8588a38def8235a600e8b9c01cb6d4f0acd1be09f7c8d9797fa",
+   "note": "The legend shows Europe, Scotland and Africa drawn for \"the greater part of Europe\", \"the mainland of Scotland\" and \"the oases of Africa\", and Russia (in Asia) for \"in Siberia to as far as the valley of the Yenesei\". The line describes this accurately.",
+   "rests_on": [
+    "range4",
+    "range2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very common and widespread. It breeds all over temperate and northern Europe, and from Ireland eastwards to the basin of the Anadyr River, in eastern Siberia.",
+   "key_sha256": "545a56c4e55b424292773e1995e208251210ff2dbe13f9e9971169d14f34173d",
+   "note": "The source has \"very common and widespread\", \"breeds throughout northern […]\". Leaving out the Palearctic is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every population is highly migratory, and almost all the birds spend the winter in Africa south of the Sahara.",
+   "key_sha256": "2d278292a525eb349a204d66582a9d522363af893d2e4ea0ee32cd390bfc8a43",
+   "note": "The sources say \"All populations are […]\" and \"almost all of […]\", and the hedge \"almost\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book of British birds has it appearing in the south of the country about the first week of April.",
+   "key_sha256": "a1865638e99300620a6ca67f838efcb57dbb4b8e75f78fb83c74e08074a22eb6",
+   "note": "The book (Saunders, Manual of British Birds, 1899) says it \"makes its appearance in the southern portions of this country about the first week in April\", and the hedge \"about\" is kept.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "dens1",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Per km² in Scandinavia: up to 1,100 pairs",
+   "key_sha256": "d5b04ee8b2f2afa95b022aeb06bca91cbfbb6ae1739f413fa63f0332e986dc82",
+   "note": "The source gives \"in Scandinavia ... up to 1,100 […] the hedge \"up to\" is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "dens2",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Per km² in central Siberia, at the peak: 27 pairs",
+   "key_sha256": "72aebdf6098b5ed7f8872d371799e442702ac2adacdbed1c458757e4ca6598f8",
+   "note": "The source gives \"peak densities of […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "dens3",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Per km² in Switzerland: 9 pairs",
+   "key_sha256": "36c6e52484d1a6f663ef5123b97b5332005b5ab053d75e973cd51a1e1c7ea5b6",
+   "note": "The source gives \"just 9 pairs […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Finland and Sweden together are home to 24 million pairs.",
+   "key_sha256": "cf5ac8cf0a3c969f574f2f4d2a95c64497985e3fc00bbc6b0d729ffab4daeafa",
+   "note": "The source gives \"a total population […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Spain as a whole counts just 100 pairs in total.",
+   "key_sha256": "3683863e88379a029e052a1f289eca3a29983cf56e3d5bbc1653a26650b98588",
+   "note": "The source gives \"a total of […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In England its numbers have dropped by 70%, on average, in the last 25 years. The south-east has seen the biggest falls.",
+   "key_sha256": "f8138053db56b66c3e2131c1a4130e0fe80030b6b0da782281f502ecfa7e8c84",
+   "note": "The ground says \"on average decreased […]\", and the line keeps the hedge \"on average\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Scotland there have been some increases. An 1899 book already found the numbers in Scotland’s northern districts considerably increased.",
+   "key_sha256": "b34328dd21a9bba15b29b4bc9cdf342038147230a6c75544adbf260a60238d94",
+   "note": "\"In Scotland some […]\" and Saunders 1899: \"in the northern districts its numbers have considerably increased of late years\", said of the mainland of Scotland. The word \"already\" only sets the 1899 book before the modern increases.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many places it was called the “Hay-bird”, an 1899 book says: for the dry stuff of its nest, or perhaps because the nest is often found in the corner of a hay-field.",
+   "key_sha256": "a503a10a50effb4012a085c32c68cefe1a9a0aaa3bb8bc97d9556087eafb5a02",
+   "note": "Saunders 1899: \"in many places the Willow-Wren is also known as the 'Hay-bird,' from the dry materials employed, or perhaps from the fact that the nest is often found in the corner of a hay-field\". The hedges \"perhaps\" and \"often\" are kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shape of the nest, the book says, earned this species and the others of its genus the name “Oven-birds”.",
+   "key_sha256": "ac0fcf7a92294026072de3e2620b54a45e38362fbb0463a3efa5b7e4d58c18d1",
+   "note": "\"The shape of the nest has procured for this species and its congeners the name of 'Oven-birds'\". \"Congeners\" is fairly rendered as \"the others of its genus\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In London’s parks, an 1899 book says, the song sometimes gave away a bird so begrimed that it would otherwise have been almost unrecognizable.",
+   "key_sha256": "1dff4c8d24f05452aba01321ad23a70a4b6017950fcefe72696e2e2bee1b7851",
+   "note": "\"sometimes calls attention in our London parks to a begrimed songster which would otherwise be almost unrecognizable\". The line keeps \"sometimes\" and \"almost\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Willow warblers change colour from west to east: the green and yellow tones of the plumage fade, so that birds of the middle are browner and those farthest east mostly greyish.",
+   "key_sha256": "bb0e1e989a8f81f95e4d74424e0b8a65ad0b6403e28a0996b15ba9afc548ac37",
+   "note": "\"clinal reduction in […]\". \"Mostly\" renders \"predominantly\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before 1843 this bird, the chiffchaff and the wood warbler were taken for one single bird, the “willow wren”. In that year William Yarrell fixed the English name willow warbler.",
+   "key_sha256": "c45c0a28cee3601bea323a4f2bf918d14215a4824f9183cd897a4eccd4bad436",
+   "note": "\"Before the English […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account of the bird “The Willow-Wren”.",
+   "key_sha256": "971682fa36753676493df4b9cec33ded9ead8f8ee6fe2c32ea472c548da19476",
+   "note": "Saunders 1899, p. 69, heads the account \"THE WILLOW-WREN. Phylloscopus tróchilus (Linnæus)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name joins the Ancient Greek words for “leaf” and “seeker”; the second part of its scientific name is Ancient Greek for “wren”.",
+   "key_sha256": "d7ce4eff60f2198c0a8d5c189f1075ff6bbabefc6c737fcc717b7900d85c1811",
+   "note": "\"phullon meaning 'leaf […]'\" and \"The specific epithet […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758. He named it Motacilla trochilus.",
+   "key_sha256": "dd7d562dc0dc3c9cf3383b8ee0cb99fbcf7abeecc3cdec96fdc70052c2f33948",
+   "note": "\"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "c98b1ec65684826f5d2d4f81caa7ffdd0e9e591af6d5747fe2626c63a8d9f30d",
+   "note": "Both \"flies\" and \"insects\" stand in Saunders 1899 (\"flies, aphides, and other insects\"). The beetle picture is marked as a stand-in for \"insects\".",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to the Outer Hebrides, Orkneys and Shetlands (as well as the Færoes) it appears to be only a wanderer”, and the map does not draw it: the book says the bird appears to be only a wanderer on these islands.",
+   "key_sha256": "5d17e83a40c393262bf929c3ee968f2e276b5694e6c23ac9153343bdbbe4de2f",
+   "note": "The book says \"to the Outer Hebrides, Orkneys and Shetlands (as well as the Færoes) it appears to be only a wanderer\". The hedge \"appears\" is kept, and leaving out \"chiefly in autumn\" is an allowed omission.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Straits of Gibraltar, and eastward to the Caucasus”, and the map does not draw it: limits (“down to”, “eastward to”): a strait and a range of mountains tell how far south and east in Europe it breeds.",
+   "key_sha256": "70116575014af329a5475eef15211a289858e2f1b7bcbdd048f87adb2f801296",
+   "note": "\"breeds throughout the greater part of Europe down to the Straits of Gibraltar, and eastward to the Caucasus\" gives a strait and a mountain range as southern and eastern limits of breeding in Europe.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Its winter-quarters may be said to begin in the south of France, and extend throughout the basin of the Mediterranean”, and the map does not draw it: the book says where the winter quarters begin (“may be said to begin”), which is a limit; the basin of the Mediterranean is the lands round a sea, and no area of the map’s set has that name.",
+   "key_sha256": "b63f4fba8618b7aba7f28b8dec215c97dc695671c6c3f7d5d633d19b44afcacb",
+   "note": "\"may be said to begin in the south of France\" can be read as a limit. But it also says the winter quarters lie in part of France, and France (main part) is an area of the map's set, so calling it only a limit is open to question. The claim about the Mediterranean basin holds.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some even to Cape Colony”, and the map does not draw it: a limit (“even to”): the book says how far some of the birds go; no area of the map’s set has that name.",
+   "key_sha256": "a1fb32606dd893aafe04f703a99e80db6cd21e51e88cfbc0fac232da1dd74683",
+   "note": "\"some even to Cape Colony\" tells how far some birds go, and Cape Colony is not a name in the map's set.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. Europe and Africa are filled whole; the first line below speaks of temperate and northern Europe, the second of Africa south of the Sahara.",
+   "key_sha256": "e4c37cd89df06b7586423f61d885d91af5f2fcf2508f152eb136cb2bbdeebab1",
+   "note": "The map lists Breeds: Europe and Winters: Africa from Saunders 1899. The lines below speak of breeding \"throughout northern and […] of \"almost all of […]\".",
+   "rests_on": [
+    "range4",
+    "range4",
+    "nest3",
+    "range1",
+    "range2",
+    "range5",
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nowhere are the pairs packed closer than in Scandinavia, where no bird is commoner. Switzerland lies at the breeding range’s southern edge.",
+   "key_sha256": "34fd8d1631eca1786b33f851032cd4c15a7273534dfd5a944797eaa72d46a027",
+   "note": "\"The highest population […])\" carries the first sentence. \"on the southern […]\" carries the second.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “it breeds throughout the greater part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "594dbfe0928aef4c45eff2d732011a33ac457ba6427e629ec1474bcfa80fb298",
+   "note": "The book says \"it breeds throughout the greater part of Europe\", which names Europe as a breeding place. That the book means only part of the area is no fault under the rule.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Siberia”. The legend’s word rests on: “it breeds throughout the greater part of Europe down to the Straits of Gibraltar, and eastward to the Caucasus; in Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ea3a85d354cab7e3133ed62fe4611d0177d324ae1f9cbc8b4f8fc14e4574117f",
+   "note": "\"breeds ... in Siberia to as far as the valley of the Yenesei\": Siberia is an older name for part of Russia in Asia, and the sentence says the bird breeds there. The Yenisei is only the limit, and the book means only part of the area.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In England the first brood is hatched”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c24c946d19735875e44c3b407d8186749b16692f57661578353337e39ba7f3ef",
+   "note": "\"In England the first brood is hatched about the middle of May\" says the bird nests in England.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common in suitable parts of Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e6f10197f6fdd88105613aa85d1654b5b9ca1cbccbc352441b7a886de20d6d25",
+   "note": "The book says \"common in suitable parts of Wales\", so the bird is found in Wales, which carries \"Lives\". The book means only suitable parts of Wales, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “To the mainland of Scotland it is a regular and abundant summer-visitor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d69d62592e56de5399d8dbd2e78cbaabe654068ca859669be85b6b3231c443b",
+   "note": "\"To the mainland of Scotland it is a regular and abundant summer-visitor\" says the bird is found there, which carries \"Lives\". The book covers only the mainland and calls it a mere wanderer to the Outer Hebrides, Orkneys and Shetlands; filling only part of the area is no fault under the rule.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Winters”, for these words of the book: “pass on to the oases of Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c0ab13fa325e9e0690873c25d85090be2f32c2d6efe16ff1b4eb6404f9c0109b",
+   "note": "\"The majority of birds pass on to the oases of Africa\" does say the birds winter in Africa. But the area as given holds Madeira and the Canary Islands, which the book's \"Africa\" may not cover, and it holds the Atlantic and Indian Ocean islands, which oases do not suggest.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long journey",
+   "key_sha256": "5a6d98522d47acf965ab83e6acc6980b425d7e3e1e7e28672d42211d2e93cf95",
+   "note": "The grounds say the bird \"performs one of […]\" and migrates \"up to 12,000 km\". The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Behaviour/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "e92ba6709ba1c3d4dfd9c4160c2488090c7b101331265bcf33706f3f80cb9713",
+   "note": "Wikidata gives \"wingspan: 19 centimetre\", and \"Wings spread\" names a wingspan correctly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "7fe0aea7d99b04f0633d2760a6da49a0f98fab57a7366b43bb5781d6d539851e",
+   "note": "The 19 cm figure comes from Wikidata's item Q27239 (\"wingspan: 19 centimetre\"), so \"Wikidata's figure.\" is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "05d35ddd6f301ed0d1d2433338bad87c7f4bd433f887a474953757072956d059",
+   "note": "The article says \"11–12.5 cm […]\", so \"Its length\" fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "94a8cfbe86378cd6d496d14f16bd9474690f748791e07467742480858ff261f3",
+   "note": "Wikidata's \"wingspan: 19 centimetre\" matches \"Its wings, spread\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "01252076426f6468f064c9f5902e102d7e997acdcc0cbbe7298e6d07fe7cebc7",
+   "note": "The part gives length, weight, wingspan, colours and how to tell the bird from the chiffchaff, all of which fall under \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "de2c7ecaa1e3a220ea94ce461dad11bb650093c20b6d4c4093d9508381d1eab4",
+   "note": "The book says \"The 6–8 eggs are white, blotched...\", the eggs laid in one nest, so \"Eggs in a clutch\" fits. The grounds show the source as the 1899 Saunders manual.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1899 book.",
+   "key_sha256": "42ae0f842e98339f37d1fe847240d7e037dd55eb996345159a5f8274f46aa38b",
+   "note": "The figure 6–8 rests on 'The 6–8 eggs are white…' from Howard Saunders, An Illustrated Manual of British Birds, 1899, which is an 1899 book.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on",
+   "key_sha256": "129c97820d22a3820d7229828654402a83a46718813a5007173109379a6031b9",
+   "note": "Wikidata gives 'egg incubation period: 13 day', and the incubation period is the days the eggs are sat on.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "3cd43cef44bfa7befc079b679fb536fc2dc59ba70108f221779fedbe2f0570fc",
+   "note": "The 13 days comes from Wikidata's item Q27239, 'egg incubation period: 13 day', so 'Wikidata's figure' is right.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', and the page shows 'wild' after these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "aa5d1be0d13f65e2c034d0880b46ab405f00e1b7b3bf2a92df88d3199a2bc7bd",
+   "note": "Under the title stand the song ('simple repetitive descending whistle', 'merry song'), the contact call ('hoo-eet') and the spring return 'one of the […]'. These are voice and behaviour; the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "voice2",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and numbers",
+   "key_sha256": "2f0e65db736781328a34d75732923610ba27e5ea2f78f9cebbf46bdfe9490e29",
+   "note": "Under the title stand the IUCN status 'least concern' and population figures: densities per square kilometre, '24 million pairs', the 70% decline in England, and increases in Scotland. These are conservation and numbers.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe and Scotland are each filled whole, though the book says the greater part of Europe and the mainland of Scotland. Siberia, where the book follows the bird only as far as the Yenesei, is drawn as Russia in Asia. The book’s oases of Africa are not drawn.",
+   "key_sha256": "7ce69276ef74eda65af319a1905c8434e54efb4f10c5ccf791c5a47e289c2ad5",
+   "note": "The book says \"the greater part of Europe\", \"the mainland of Scotland\" and \"in Siberia to as far as the valley of the Yenesei\". The map's own words list Europe and Scotland as filled, Russia (in Asia) as filled, and \"the oases of Africa\" among the places named but not drawn.",
+   "rests_on": [
+    "range4",
+    "range2",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Its winter-quarters may be said to begin in the south of France, and extend throughout the basin of the Mediterranean”, and the map does not draw it: the book hedges where the winter quarters begin (“may be said”) and names only the south of France for it; the basin of the Mediterranean is the lands round a sea, and no area of the map’s set has that name.",
+   "key_sha256": "37260aa6c901923d942239e2c2219612f91296bf29733cac4a147c5e9de307eb",
+   "note": "The book's words are \"may be said to begin in the south of France, and extend throughout the basin of the Mediterranean\". The hedge and the lone place named for the start are as the note gives them, and the basin of a sea is not one of the map's areas.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the majority of birds pass on to the oases of Africa, and some even to Cape Colony”, and the map does not draw it: the book names no land of Africa here but its oases, and Cape Colony as how far some of the birds go (“even to”); no area of the map’s set has these names.",
+   "key_sha256": "1222b65069b8e4c9f054450fcca23d3a0563fcfcad952414df796b4a0f37c148",
+   "note": "The book says \"the majority of birds pass on to the oases of Africa, and some even to Cape Colony\". Only oases and the far limit \"even to Cape Colony\" are named, as the note says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899, but for Africa, which a sentence of Wikipedia’s adds as the winter land. Europe and Africa are filled whole; the first line below speaks of temperate and northern Europe, the second of Africa south of the Sahara.",
+   "key_sha256": "36b464155f3864278e25027531dc9c97df3bf0dd70261bd2a04d5407058804f5",
+   "note": "The map's fills rest on the 1899 book's words, except Africa, which rests on Wikipedia's \"wintering in sub […]\". The lines below match \"breeds throughout northern […]\".",
+   "rests_on": [
+    "range4",
+    "range4",
+    "nest3",
+    "range1",
+    "range2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Phylloscopus trochilus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Africa” is filled and listed under “Winters”, for these words of Wikipedia’s: “sub-Saharan Africa”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3bfcf9427acc8586889b8b26caac3d024ea97ffb1f8140c236e4d005d380dccf",
+   "note": "The sentence says \"almost all of […]\", so it names a part of Africa as where the bird winters. Under the stated rule that part fills Africa whole.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

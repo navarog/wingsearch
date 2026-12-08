@@ -91,7 +91,7 @@ twenty pages in the same way, and so are the build's picture tests of the map:
 
 All of it in one go, with what was measured read into a few lines (`WALK.txt`, `WIDTHS.txt`, `KEYS.txt`):
 
-    tools/sections_browser_chain.sh <folder that holds sections/> <folder for the proofs>
+    SHOOT_PORTS=<lo>-<hi> tools/sections_browser_chain.sh <folder that holds sections/> <folder for the proofs> [half]
     tools/sections_first_layout.sh <this folder> <the first layout as it was> <record>
 
 **The records of the last runs** are in `red/`: `CHECKER.txt` (the checker on the twenty pages), `RED-SECTIONS.txt`
@@ -101,14 +101,33 @@ same widths with the browser's text size at 20 and 24 px: measured, not held), `
 with two notes in their sources, every 2 px from 431 to 479 px and at twelve more widths), `PAGE-MAPS.txt` with `PAGE-MAPS-IN-THE-PAGES.txt` and
 `PAGE-MAPS-ALONE.txt` (the picture test of each page's map, and the pixels it compared), `SEAMS.txt` and
 `SEAMS-SECTIONS.txt` (the base's seams; the frames of the pages' maps), `FONTS.txt`, `HANDOVER.txt`.
+On 6 Dec 2026, when the build was frozen for the batches with 23 pages, these were made again on the 23 pages:
+`CHECKER.txt`, `BROWSER-CHAIN.txt` with `WALK.txt`, `WIDTHS.txt` and `KEYS.txt`, `PAGE-MAPS.txt` with its two,
+`SEAMS.txt`, `SEAMS-SECTIONS.txt`, `RED-SECTIONS.txt`, `RED-SECTIONS-RWB.txt`, `FIRST-LAYOUT.txt`, `FONTS.txt`,
+`HANDOVER.txt`; new are
+`RED-SECTIONS-NEW-BIRDS.txt` (the planted faults on two birds after the twenty) and `RED-TOOLS.txt` (the faults
+planted in the batch's tools). The others are as the build of the twenty left them. A batch writes the records of
+its own runs beside the build, not here (`README-BATCH.md`).
 
 `tools/border_words.py` is made for the first layout's pages: on a page in sections it lists the word “line”
 where a line of text or of a ruler is meant.
 
 ## What was changed in the first layout's files
 
-Two files of the first layout's build are changed in this copy, and nothing else of it. The first layout's
-twenty pages are the same bytes with and without the changes (`red/FIRST-LAYOUT.txt`).
+Two files of the first layout's build were changed for the pages in sections, and nothing else of it; the first
+layout's twenty pages were the same bytes with and without those changes. On 6 Dec 2026 two more things changed,
+on a ruling and for a page without a map (`red/FIRST-LAYOUT.txt` says which files of the first layout are other
+bytes now: six, all the Trumpeter Swan's):
+
+- **A word filled by a ruling.** `map/ruled-words.json` (beside the build) lists a book's words that the map fills by
+  a ruling in place of the rule of names: "interior North America" fills Canada and the United States (main part),
+  each whole, and not the continent. `tools/map_rule.py` reads the list; the first layout's map list of the
+  Trumpeter Swan, its page and its rows of the records changed with it.
+- **`tools/test_page_maps.py`** leaves a page that holds no map out of its measure and names it (a page in
+  sections whose article names no land of the map's set has a Range with lines and no map). A page that lost the
+  map its list asks for is still red: there are then fewer pages with a map than lists.
+
+The two earlier changes:
 
 **`tools/page_maps.py`** (the reader of a map inside a page, which `tools/test_page_maps.py` runs). Before,
 its test of the map inside the whole page was red on every page in sections, and the fault was the test's:

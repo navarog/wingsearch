@@ -1,0 +1,948 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The jay is a habitual hoarder of acorns, the seeds of oak trees: it buries them to use in winter.",
+   "key_sha256": "19e51211a44d2eaf6b9da4127b750c7b9225bb43c81aa5f439a9bc9d91fc0bd7",
+   "note": "The grounds say it \"is a habitual […]\" and name \"acorns (oak seeds […])\". The line says no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides food at every time of year, but most busily in autumn.",
+   "key_sha256": "b381a50fc6be05abd35b21de55f144dd7142c00e542d65a6fa7d9585ea899c3c",
+   "note": "The grounds say \"caching occurs throughout […]\". The line matches.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "carry",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On record: one acorn carried as far as […]",
+   "key_sha256": "f0842743a784553387b072634f59ad9e20380ef61bf946696acee41bd60bcaa3",
+   "note": "The grounds say \"recorded carrying single […]\". The number, the unit, the \"as far as\" and \"single\" are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jays were once the main means by which the European oak moved about and multiplied. That was before people began to plant the tree widely as a business.",
+   "key_sha256": "12a2a1716d90ef6876198b6bd275b944810b810981e64e153a8eec344e8bb4b9",
+   "note": "The grounds say \"Before humans began […]\". The line is a faithful paraphrase.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One jay is able to spread over a thousand acorns in a year.",
+   "key_sha256": "0a257c6c6d788f8678e68f57f2876c4dc4badf67daed191850cef93e0e14b54b",
+   "note": "The grounds say \"each bird having […]\". The line's \"able to\" keeps the sense of ability.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jays get the credit for how quickly oaks spread north once the last ice age was over.",
+   "key_sha256": "0925ceaab51c27b09bd3da7c0b525791419b84c077c586698469389f9e6f3258",
+   "note": "The grounds say jays \"are credited with […]\". The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 34–35 cm",
+   "key_sha256": "1e0ffe0dad707b1b9e748ffdbc6d3e91c184f29d0a258730d9abdbabc0d0d602",
+   "note": "The grounds give \"a length of […]\". The figure, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 52–58 cm",
+   "key_sha256": "0e4e36e67520bc42e0345eccff42024c2776da63cbff7ac54b524dade546f8ee",
+   "note": "The grounds give \"a wingspan of […]\". The figure is named as the wingspan, as in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is pinkish brown, with a white rump and a mainly black tail. The whitish throat has a bold black moustache stripe along either side.",
+   "key_sha256": "da174dfe2c6d0a1a7cb772c60ffe2d2df94bb3f52a3fe39b65460d1cac19355a",
+   "note": "Each part has a ground: \"pinkish brown plumage\", \"The rump is white\", \"The tail is […]\" and \"whitish throat is […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On its upper side the wing carries a patch of bright blue with fine bars of black, and bars of white and black besides.",
+   "key_sha256": "ee201f8d3d8dc3df6c4e082184011eefdba87748a897302d06258b5577162f59",
+   "note": "The grounds say the upper surface […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a corvid, a bird of the family Corvidae, it is fairly small: about the size of a western jackdaw.",
+   "key_sha256": "4375fabf51425e02facd179f7f85db4129e991f7a97bcbb3fafd4b86b98d8b02",
+   "note": "The source calls it 'a relatively small […]', and the family is given as Corvidae. 'Fairly small' and 'about the size' keep that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a woodland bird. It lives in mixed woods, above all where there are oaks.",
+   "key_sha256": "9de1f2ff84968091d34c2ae00cc6bf0c73fd6b1099fe4398c29a7dc272e5c514",
+   "note": "The grounds say 'is a woodland bird' and 'inhabits mixed woodland […]'. 'Above all where there are oaks' matches 'particularly with oaks'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In recent years jays have started to move into towns and cities. A possible reason is that their woodland home keeps being worn away.",
+   "key_sha256": "068bfb9c1c97c948f895796b0efd39ab176d25ba22224bea0f1443a702d271be",
+   "note": "The grounds say 'In recent years […]'. The line keeps the hedge 'possibly' as 'A possible reason'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it an inhabitant of woodlands, wary and given to wandering.",
+   "key_sha256": "2ab62ea0fb42acf020850e340330cc061fb51504fe513470e68af844fc38affb",
+   "note": "The source is Saunders, An Illustrated Manual of British Birds, 1899: 'an inhabitant of woodlands, and a wary as well as a wandering bird'. The year and the kind of source are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food up in the trees and down on the ground. Invertebrates of many kinds are on its list, many insect pests among them.",
+   "key_sha256": "fec6646c73b9882c7da3e3c2a1bbb9f1495757c3b0c9d22a6597ae467c8aef6d",
+   "note": "The grounds say 'Feeding in both […]'. The line says no more than this.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes seeds, such as those of beech, and fruits: rowan berries and blackberries, for example. Eggs, young birds, bats and small rodents are taken too.",
+   "key_sha256": "50978170a948e760218050b85ef0162ac905cf9c667a095954116b233419af73",
+   "note": "The grounds list 'beech and other […]'. The line keeps 'such as' and 'for example', so it claims no full list.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–6 eggs",
+   "key_sha256": "f02870e3b1f04481d49cbca435ade0fc714c25ae41fe98e438a5f1e8426e44a9",
+   "note": "The grounds say 'The clutch is […]'. The figure and the span are the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "eggw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What an egg weighs: about 8.5 g",
+   "key_sha256": "7afe05affdc95c7d92da9b1c35306d6b787e305ff8fd3bcf10f25690aa710c05",
+   "note": "The grounds say the eggs 'weigh around 8.5 g'. The line keeps the hedge as 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 16–19 days",
+   "key_sha256": "79a91c34192d3c675663059e25a6f3ec7287d6da479d7808a56a36f0ae9bff10",
+   "note": "The grounds say the eggs 'are incubated by […]'. The span is the same, and 'sat on' is a plainer word for incubated.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days before the young fledge: 19–23 days",
+   "key_sha256": "ee6e59f6b16bb7439604ae3515bf8a3d8f0aecda5fc37aee1a89680e4d56ff3f",
+   "note": "The grounds say the young 'fledge after 19 […]'. The span is the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both build the nest. It usually sits in a tree, on a branch or in a fork near the main trunk, 2 to 5 m up.",
+   "key_sha256": "8188cd579c48ee927aa4397e790013e4478d5aa565ebfaf4e32709517f451db3",
+   "note": "Matches \"Both sexes build […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: an open cup of short twigs, lined with fine roots and grasses.",
+   "key_sha256": "b7e54052496c59dc2ab76be6aa7acbee14b29793048c2ad5ddf2371845e20588",
+   "note": "The 1899 book (Saunders) says \"an open, cup-shaped structure of short twigs, neatly lined with fine roots and grasses\". The year and kind of source are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale, between green and olive brown, with fine darker speckles. One is laid each day, as a rule early in the morning.",
+   "key_sha256": "a0b8326cc69d0b1692062ef438c0b427892bb1377e91442312016e68079fd5a9",
+   "note": "\"pale green to […]\" and \"laid daily, normally […]\". \"As a rule\" keeps the hedge \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parents feed the fledged young up to an age of 6–8 weeks. Only one brood is raised in a year.",
+   "key_sha256": "1014e1405d29772f253c115ac45a86a99ca907ecd65490c1e3fade32e16f47b4",
+   "note": "\"continue to feed […]\" and \"Only a single […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call most typical of a jay is a screech, harsh and rasping. The bird gives it on sighting predators of various kinds; it is an advertising call too.",
+   "key_sha256": "9dd4087fd9d01ee0d76e2da46ddb23b055dd211431882b1f1b349d905c726e11",
+   "note": "\"The most characteristic […].\"",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "mimic1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The jay is a well-known mimic. Often it sounds so much like some other species that you can hardly tell what it really is unless you see it.",
+   "key_sha256": "99e0ec1cf96bc32328db78610352a3eea8c9ae1c66f6e09120006f34a84d4331",
+   "note": "\"well known for […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "mimic1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It imitates birds of prey: a common buzzard’s mew, for example, or the cackle of a Eurasian goshawk.",
+   "key_sha256": "d0301830d28d1bb96631ed5eaed31dd5c3d6a663722be6b24ced5906f36df667",
+   "note": "\"imitate the calls […]\".",
+   "rests_on": [
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole. The book means less: its suitable wooded parts, south of the Arctic circle in Scandinavia and of about 63° N. in Russia. In Scotland and Ireland it calls the jay very local, and in Ireland has it almost only in the east and south.",
+   "key_sha256": "3a7e02ccaab62ef0f6ed883923d4623deebe8dacc24fe93541414e5ec7c25195",
+   "note": "The book limits the jay to \"suitable wooded portions of Europe\" south of the Arctic circle in Scandinavia and about 63° N. in Russia. It calls Scotland \"very local\" and Ireland \"very local, and almost confined to the eastern and southern districts\"; the line reports all of this correctly.",
+   "rests_on": [
+    "habitat2",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is vast. It starts in north-west Africa and western Europe, reaches the Indian subcontinent, runs on to Asia’s east coast and, farther south, into south-east Asia.",
+   "key_sha256": "539c2689d42f907eb43797c85f9d63295ad66d23468595380958ae0563eede74",
+   "note": "\"occurs over a […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over so wide a range the jay has evolved into several distinct forms, or races. They differ in looks, most of all between the far ends of the range.",
+   "key_sha256": "8070c09edbafc37cfc3e341f134d8c457c743200d6038eaddbe07f23c0a6570a",
+   "note": "\"several distinct racial […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the jay had become less abundant than before, chiefly because it was disliked for stealing eggs, and partly because its blue wing feathers were prized for making artificial flies.",
+   "key_sha256": "5f9a12500c4993f6e036c3d7f386821b7d61537331b79790f9e370481f659359",
+   "note": "The source is Saunders's 1899 Manual, and it says \"less abundant than formerly, owing chiefly to the dislike … egg-stealing proclivities, but partly to the esteem … blue wing-feathers … for making artificial flies\". The line keeps both the \"chiefly\" and the \"partly\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even so, the book says, it manages to hold its own.",
+   "key_sha256": "edd41a664cc5c943c01bf41b8859a470bb866c39b7a98ba2d5d786bf3416f04b",
+   "note": "The source says \"it manages to hold its own\". The line drops the reasons the book gives, which is allowed.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The greatest age on record is 16 years plus 9 months: a jay of Skelton, York, in the United Kingdom, ringed in 1966; it was found dead in 1983.",
+   "key_sha256": "68588218b9f2c55e375514e1180070793a8155598fb11cc228984746fe8b53ec",
+   "note": "The source says \"16 years and […]\". The line matches it.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "split1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN and BirdLife International treat this jay as three species, not one.",
+   "key_sha256": "55220a629bf8910fdadbc943d4f83dd4f1f0b22233261189216da6d96637fcef",
+   "note": "The source says \"IUCN and Birdlife […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A jay lies down on top of an anthill, wings spread, and lets formic acid be sprayed over its feathers. It does this so that its plumage stays free of parasites.",
+   "key_sha256": "4544bdfaec7303e0ea2142f0bea7751dbf7eff9dcbdfa956237b7c3e1c925718",
+   "note": "The source says \"it lies on […]\". The line matches, and the source has no hedge for it to lose.",
+   "rests_on": [
+    "wp:Health/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reports say that jays, like other corvids, plan for needs still to come.",
+   "key_sha256": "818719c7eede4bce3337dce9848932e94059f5d25c6e6e5561cda218e41a514a",
+   "note": "The source says \"Similar to other […]\". The line keeps \"reported\".",
+   "rests_on": [
+    "wp:Intelligence/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a male shares food with his mate as part of courtship, he takes into account what she wants.",
+   "key_sha256": "3f74ea75dae73dfd632fc269a348d671ab1fbe7c2320da2c23de12d3ee2d3a0a",
+   "note": "The source says \"Male Eurasian jays […]\". The line leaves out the food-protecting part, which is allowed.",
+   "rests_on": [
+    "wp:Intelligence/p1/s2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Latin. Garrulus means “chattering”, “babbling” or “noisy”; glandarius means “of acorns”.",
+   "key_sha256": "1045632e1546167475c49aad3d0d29381ef32e7be8f26be698782eddb38397dc",
+   "note": "The source says Garrulus \"is a […]'\" and glandarius \"is Latin […]'\". So both parts of the name are Latin, as the line says.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the jay in 1758 and named it Corvus glandarius.",
+   "key_sha256": "f83027b12cf6292c1e4e5aeceb405d0d4a39488933ac6bf19b5cbb8088c045db",
+   "note": "The source says \"formally described by […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "subs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies recognised in 1994, in eight groups: 33 subspecies",
+   "key_sha256": "9a13ae7247d60ac0fff8358a2a6f9029ab4c43f03ebe0725fd8970de3f0dd1a2",
+   "note": "The source says \"Eight racial groups […]\". The number and year match, and leaving out the authors is allowed.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a weight of the grown bird. The article has none; the one weight it gives is an egg’s, which stands under Nesting. Read for it: Wikipedia, “Eurasian jay”, the revision of 18 November 2026: one sentence of the section Breeding (paragraph 1, sentence 8) gives the weight of an egg, and nothing in the article gives the weight of a grown bird. Saunders, 1899, pp. 235–236: none. Wikidata, item Q25354, as it stood on 3 December 2026: one mass, 8.5 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "902403035de5c14a4780e6f0effb42ecfb9edb3d65c2006646221b919b6cf6da",
+   "note": "The only weight in the article is the egg's: Breeding p1 s8, \"weigh around 8.5 g\". No sentence, list, caption or box gives a grown bird's weight. Saunders' passages give none, and Wikidata's single mass of 8.5 gram is marked \"birth weight\"."
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1899 book’s.",
+   "key_sha256": "3cd993511c36ddfe9289f2d62c7649018e23a50742b83d2d2ec52f718967dd04",
+   "note": "Saunders 1899, p. 236, lists \"insects, berries, nuts, beechmast, acorns\", so all three words are the book's. The reader judged the beetle picture a \"stand-in\" for \"insects\".",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. Both parents feed the young and look after them.",
+   "key_sha256": "1e7aff7ef568a4079c501953fbd849f28fa87585af2e980aceba7e714a23b998",
+   "note": "The grounds say \"They are incubated […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “now reaches to Glengarry, Inverness-shire”, and the map does not draw it: a limit (“reaches to”): how far north in Scotland the range had come; no area of the map’s set has that name.",
+   "key_sha256": "447d7e14359f092e6e410678ce0c6ca4aef1b66601a1c879c7fe1587f410749e",
+   "note": "The book says the range \"has extended northward … and now reaches to Glengarry, Inverness-shire\". That is a northern limit in Scotland, not an area of the map's set.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga”, and the map does not draw it: limits of the range in the north and the east: two lines of latitude and the valley of a river; the map draws whole areas and no such line.",
+   "key_sha256": "1d79744b558e0cb8c99c26507705c0132bcb8a9c753ae80d713be131b227f152",
+   "note": "The book's words are \"South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga\". These are two latitude lines and a river valley, given as northern and eastern limits.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “down to the Mediterranean and Black Seas”, and the map does not draw it: a limit (“down to”), and two seas, not lands.",
+   "key_sha256": "07d801497d43de0e727f851fa6894e2554095f48f04f0775ef67828f0bbaaf15",
+   "note": "\"down to the Mediterranean and Black Seas\" is a southern limit naming two seas, not lands.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and shows Europe alone, filled whole. North-west Africa and the parts of Asia named in the first line below are not drawn.",
+   "key_sha256": "71857778b5c76b97b07c65e0fdf56dad6d00a6b6b55649b4f84db1aa58359d9e",
+   "note": "The map's own words show it is filled from the 1899 book, with Lives: Europe, England, Wales, Scotland, Ireland, all within Europe. The article's line names north-west Africa and parts of Asia, which the map does not fill.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "range1",
+    "range2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “found throughout the suitable wooded portions of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f67ca6fd5a108f4314c87ed9733c1b81b8d0537ba855616aa68e5202cb13ac31",
+   "note": "The book says \"the Jay is found throughout the suitable wooded portions of Europe\", naming Europe as a place where it is found. The book bounds this south of the Arctic circle in Scandinavia, south of about 63° N in Russia and west of the Volga, so it means only a part of Europe, which is no fault under the rule.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably common throughout England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "20a15eb336a9c4cc688c4180c8527d03f2bd24ef9352257737dc922269bd35f7",
+   "note": "The book says the bird \"is still tolerably common throughout England and Wales\", naming England as a place where it is found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “tolerably common throughout England and Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e66415224baafc557311ce9e7d0fbfd5b14aa766f900161b29b9e112f7e9191e",
+   "note": "The book says the bird \"is still tolerably common throughout England and Wales\", naming Wales as a place where it is found.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Scotland the Jay is very local”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1a1384ef412f44c364cc23feb2745a026fb6a1f728c2c032757c3545a50e2d0b",
+   "note": "\"In Scotland the Jay is very local\" says the bird is found in Scotland, which carries \"Lives\". The book means only parts of Scotland (local, now reaching Glengarry), and the rule allows that.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland it is very local”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a93129f7cf99877b423a2a03a9c999da0a4f86365797dadd9958520dfbe95b7f",
+   "note": "\"In Ireland it is very local, and almost confined to the eastern and southern districts\" says the bird is found in Ireland, which carries \"Lives\". The book means only part of the land, and the rule allows that.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "93334caf72769512945826e3faae9f4a86c0aa77aed4fe713678e0141967d964",
+   "note": "The sentence speaks only of the IUCN and BirdLife splitting the jay into three species. It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The buried acorns",
+   "key_sha256": "f62fc98f9c3cb695417c48f9f06b454ea29ff33584572f8ca3cb3c00e0c7abf0",
+   "note": "Everything under the title concerns the jay hoarding and burying acorns: \"habitual acorn hoarder\", \"which it buries […]\", spreading oaks. The title claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "606a971a936c40adc6d45476a7676e199f34d8fcdbc5989b83c22312e5019628",
+   "note": "\"with a length […]\" matches the row name \"Its length\" and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "4a6697cf851c2043c43c8c80ae77a0fe4774f362ac7a0fac0bc737dd9f320335",
+   "note": "\"a wingspan of […]\" matches \"Its wings, spread\" and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wing, in an 1899 book",
+   "key_sha256": "68d0fc1242bb507703854e351f86af4025769616e1b99e1ac0c279c4e9ba9c5f",
+   "note": "\"wing 7·25 in\" from Saunders' 1899 Manual is about 18.4 cm, and it is the wing, not the wingspan. \"in an 1899 book\" is right.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a34e5128c5786f60aec0c8a2dcc3769e8df74c03495717e3b08f25debd256d53",
+   "note": "Under the title stand size figures (length, wingspan, wing) and plumage descriptions. \"Size and look\" covers both and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "86405aff859f4c4c9bcb2b5ffc7ba526a3592952c88c5064a59bf71a3a6d8cd3",
+   "note": "\"The 5–6 eggs are greenish-grey\" comes from Saunders' Manual of British Birds, 1899, so \"An 1899 book says:\" names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which matches the words before it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5fdf45b3aa88d5d11af77fe1d8be6c60bd2b843c8e21e2bd0414fb84dc942722",
+   "note": "Everything under the title concerns the jay's calls and mimicry (\"harsh, rasping screech\", \"well known for […]\", imitating \"the mew of […]\"). That is vocal behaviour, so the title claims nothing the grounds do not carry.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "5894550a4e0a4c0aa84350812f30885e3f29dbfd5a071307129d7932826dde6a",
+   "note": "The part holds the IUCN status \"least concern\", the 1899 book's words on the jay being \"less abundant than formerly\", and \"maximum recorded age […]\". These cover conservation and life span. The IUCN split note fits under conservation.",
+   "rests_on": [
+    "wd:P141",
+    "nest1",
+    "habitat1",
+    "wp:Breeding/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "114a6aa6fa66ea9d6e4cd952ba8e24e489fab662612eb23792bc84a7a1130c40",
+   "note": "The title stands over the length (34–35 cm), wingspan (52–58 cm), wing (7·25 in, about 18.4 cm) and plumage lines. Each rests on its grounds, so 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "Europe is filled whole. The book means less: its suitable wooded parts, south of the Arctic circle in Scandinavia and of about 63° N. in Russia. In Scotland and Ireland it calls the jay very local, and in Ireland has it almost only in the east and south.",
+   "key_sha256": "48c21bdd7b1cd85dc1b3d502ea7beb927a84e90e584fa64884b071855430bfa1",
+   "note": "The book says \"South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia … found throughout the suitable wooded portions of Europe\", \"In Scotland the Jay is very local\" and, of Ireland, \"very local, and almost confined to the eastern and southern districts\". The line keeps these hedges and only leaves out the Volga limit.",
+   "rests_on": [
+    "habitat2",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and shows Europe alone, filled whole. North-west Africa and the parts of Asia named in the first line below are not drawn.",
+   "key_sha256": "5cf69f9f1cafb38c5fdea55d3ede69dce17d24a4978586aaeec045bfe159fc54",
+   "note": "The fill is from the 1899 book and is Europe only (with its British and Irish parts), so that much stands. But the picture spans 30° W to 72° E and 31° N to 82° N, which takes in part of north-west Africa and western Asia, so \"not drawn\" can be read as wrong if it means not shown. Which line is \"the first line below\" cannot be checked from the grounds.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "range1",
+    "range2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Northern Ireland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland it is very local”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "485cbac62f75c066a24998bb01c5c3dbaa0434306da4353a06c94e01e44af4a2",
+   "note": "In 1899 \"In Ireland it is very local\" means the whole island, which holds Northern Ireland, and it says the bird is found there, which fits Lives. The book means only part of it (\"almost confined to the eastern and southern districts\"), which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "642",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899: Europe alone is filled, whole. North-west Africa and the parts of Asia that a line below names are not filled.",
+   "key_sha256": "61480dff198fd19d9d77c034dfab06899a73ebdb454d04763d4bdf90f6905728",
+   "note": "The 1899 book (Saunders) and the absence of north-west Africa and Asia from the fill match the grounds. But 'Europe alone is filled' leaves out that the map also lists England, Wales, Scotland, Ireland and Northern Ireland under Lives. 'Whole' can also be read as the book's claim, when the book limits the range to 'South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga'.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "range1",
+    "range2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Garrulus glandarius",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "643",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899: Europe, filled whole though the book sets it limits in the north and the east, and inside it England, Wales, Scotland, Ireland and Northern Ireland. North-west Africa and the parts of Asia that a line below names are not filled.",
+   "key_sha256": "106799972d544534680257bb2e48f390ced3f92e5c1bdcab5af586272d41192e",
+   "note": "The map's own listing ('Lives: Europe, England, Wales, Scotland, Ireland, Northern Ireland') matches the note. Saunders 1899 limits Europe by 'South of the Arctic circle in Scandinavia, and of about 63° N. lat. in Russia as far east as the valley of the Volga', and the note says so openly. North-west Africa and Asia stand only in the Wikipedia range line and are not among the fills, as the note says.",
+   "rests_on": [
+    "habitat2",
+    "habitat1",
+    "range1",
+    "range2",
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

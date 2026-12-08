@@ -1,0 +1,903 @@
+{
+ "bird": "Parus major",
+ "slug": "great-tit",
+ "name": "Great Tit",
+ "sources": {
+  "wikipedia": "Great_tit",
+  "wikidata": "Q25485"
+ },
+ "why": [
+  "The lead is the bird’s cleverness: the article has it working problems out by insight, getting at the cream of milk bottles in England and handling a conifer needle as a tool. That it is a common garden bird stands under Habitat; a child meets the clever bird first.",
+  "Where the sources give numbers they are drawn: the days on the eggs against the days in the nest on one ruler, the share of its own weight eaten in a hard winter, one city’s count of breeding birds. The map is the 1899 book’s, which stops at Persia; four lands are added eastward from the article, and Iceland is left plain."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf241",
+  "alt": "An old black-and-white engraving of a small bird perched on a thick, rough branch, seen from the side. Its head is dark with a large white patch on the cheek, and a dark stripe runs down its breast; far behind it stand trees, a fence and a thin spire.",
+  "credit": "From Saunders, 1899, p. 103, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The problem solver",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Great Tits have a good deal of intelligence. They can work a problem out by insight instead of by trial and error.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In England they learned to get the cream from milk bottles left on doorsteps, by breaking the foil caps. First noticed in 1921, this spread fast in the next twenty years.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s2",
+       "wp:Diet_and_feeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Tools, too: Great Tits have been recorded with a needle from a conifer held in the bill, getting larvae out of a tree hole.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5–14",
+        "unit": "cm",
+        "as": "12.5 to 14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure for an adult."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Head and neck are black, and the white cheeks stand out. Above it is olive, below yellow, with a broad black stripe down the middle.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The female looks much like the male, only duller, with a narrower black stripe. Females of higher quality apparently choose males whose stripe is wider.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Gardens, forest edges, mixed forests and open deciduous woods are where one finds it most often. Inside dense forest, conifer forest too, it prefers the clearings.",
+      "on": [
+       "wp:Distribution,_movements_and_habitat/p2/s2",
+       "wp:Distribution,_movements_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "To the changes people make to its surroundings it has adapted well. In town parks and gardens it is a common bird and a familiar one.",
+      "on": [
+       "wp:lead/p2/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Sheffield’s breeding Great Tits, a rough estimate",
+       "stat": {
+        "id": "sheff",
+        "fig": "17,000",
+        "unit": "birds",
+        "as": "some 17,000 individuals",
+        "on": [
+         "wp:Relationship_with_humans/p2/s3"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet_and_feeding/p1/s6",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1899 book’s word. “Caterpillars” and “seeds” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer it eats mostly insects, and spiders too, picked off the leaves. For its young it prefers caterpillars, which are rich in protein.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1",
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "When insects get scarcer, in autumn and winter, it adds seeds and berries: beech and hazel seeds, for example.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s6",
+       "wp:Diet_and_feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "From a bird table, where there is one, it readily takes seeds, peanuts and scraps from people’s meals.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of its weight it may eat as sunflower seeds in a particularly severe winter",
+       "stat": {
+        "id": "pct",
+        "fig": "44",
+        "unit": "%",
+        "as": "44%",
+        "on": [
+         "wp:Diet_and_feeding/p1/s9"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "12",
+        "unit": "eggs",
+        "as": "around 12 eggs",
+        "on": [
+         "wp:lead/p2/s5"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "6 and even 12 eggs",
+         "to": "6 and even 12 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "12–15",
+         "unit": "days",
+         "as": "between 12 and 15 days",
+         "on": [
+          "wp:Breeding/p3/s11"
+         ]
+        }
+       },
+       {
+        "label": "Days in the nest",
+        "other": true,
+        "stat": {
+         "id": "nestl",
+         "fig": "16–22",
+         "unit": "days",
+         "as": "between 16 and 22 days",
+         "on": [
+          "wp:Breeding/p5/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest in a hole, usually inside a tree, now and then in a wall or a rock face. Nest boxes are readily taken.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, spotted with red. The female alone sits on them, and the male feeds her meanwhile.",
+      "on": [
+       "wp:Breeding/p3/s7",
+       "wp:Breeding/p3/s8"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A clutch of five to twelve is the more common, but clutches are often very large: up to 18 eggs. In most years a pair raises two broods.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:lead/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Calls and songs",
+       "stat": {
+        "id": "calls",
+        "fig": "40",
+        "unit": "types",
+        "as": "up to 40 types",
+        "on": [
+         "wp:Voice/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Among its most familiar sounds is a “teacher, teacher”; people often compare it to the squeak of a wheelbarrow’s wheel. With it the bird claims a territory.",
+      "on": [
+       "wp:Voice/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1899 book likens its usual note in spring to the sound of a saw being sharpened with a file, which may be heard a long way off.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "In former times English people took the “saw-sharpening” call for a sign that rain was coming.",
+      "on": [
+       "wp:Voice/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1b",
+      "say": "An 1899 book: it may often be seen roving from tree to tree in gardens, sometimes hanging by its strong claws with its back downwards as it searches for insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "common over the whole of Europe",
+       "to": "common over the whole of Europe"
+      }
+     },
+     {
+      "area": [
+       "su-ESC",
+       "sub-northern-africa",
+       "TUR",
+       "IRN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "it occurs in the Canaries",
+       "to": "Asia Minor, Palestine and Persia"
+      }
+     },
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS",
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "voice1",
+       "from": "resident and generally distributed",
+       "to": "England and Wales, Ireland"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "the greater part of Scotland",
+       "to": "perhaps, the Shetlands"
+      },
+      "why": "the book sets apart Skye, Sutherland, the Orkneys and the Shetlands, where the bird is only a rare visitor, and the area Scotland, filled whole, would hold them"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "down to the Mediterranean",
+       "to": "down to the Mediterranean"
+      },
+      "why": "a limit (“down to”), and a sea, not a land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "In most of the islands of that sea",
+       "to": "though seldom in Malta"
+      },
+      "why": "the book names none of these islands but Malta, and there it has the bird only seldom"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range2",
+       "from": "Palestine",
+       "to": "Palestine"
+      },
+      "why": "the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole but for Iceland, and Northern Africa whole, though the book says “a great part”. Asia Minor is drawn as Turkey, Persia as Iran, and the book’s Ireland, the whole island, as Ireland and Northern Ireland. Palestine is not drawn; Scotland and the islands of the Mediterranean are not drawn by themselves.",
+    "on": [
+     "range1",
+     "range2",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-central-asia",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution,_movements_and_habitat/p1/s4",
+      "from": "Central Asia"
+     }
+    },
+    {
+     "area": [
+      "su-RUA",
+      "MNG",
+      "CHN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution,_movements_and_habitat/p2/s6",
+      "from": "Siberia, Mongolia and China"
+     }
+    },
+    {
+     "area": "ISL",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution,_movements_and_habitat/p1/s2",
+      "from": "Iceland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; sentences of Wikipedia’s add Central Asia, Asian Russia, Mongolia and China, and leave Iceland plain. China is filled whole, though the first line below takes the range east only as far as the Amur River. More of Northern Africa is filled than that line names; the north of Scandinavia stays filled, and most of the Middle East is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The Great Tit is widespread and common across Europe, the Middle East and Central Asia, and eastward as far as the Amur River. Its North African lands are Morocco, Algeria and Tunisia.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution,_movements_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is missing from Iceland and from the north of Scandinavia.",
+      "on": [
+       "wp:Distribution,_movements_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "As a rule the Great Tit does not migrate. A pair usually stays in or near its territory the whole year, even in the north of the range.",
+      "on": [
+       "wp:Distribution,_movements_and_habitat/p3/s1",
+       "wp:Distribution,_movements_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "As of 2016 the world is estimated to hold between 300 million and 1,100 million Great Tits.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Numbers have fallen in some places with poorer habitat, but with so large a range and so many birds it is not considered threatened.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Sparrowhawks may hunt the adults. Woodpeckers, squirrels and weasels may raid the nests, and fleas may infest them.",
+      "on": [
+       "wp:lead/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It has spread into Scotland and Scandinavia in the north, and into Egypt and Israel in the south.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A report of 2009 tells of Great Tits that killed roosting pipistrelle bats and ate their brains. It is the first record of any songbird preying on bats.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s4",
+       "wp:Diet_and_feeding/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Only in winter, though, while the bats hibernate and little other food is to be had.",
+      "on": [
+       "wp:Diet_and_feeding/p3/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A Great Tit can have a hazelnut open in about twenty minutes: it holds the nut with one foot or both and strikes it with its bill.",
+      "on": [
+       "wp:Diet_and_feeding/p2/s1",
+       "wp:Diet_and_feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book tells of curious places for a nest: inside a pump that was in constant use, in a letter-box, and inside a flower-pot turned upside down.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus first described it under its present scientific name, in 1758. The name joins two Latin words: maior, “larger”, and parus, “tit”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book heads its account “The Great Titmouse”, and says the bird is often called the Ox-eye.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Until 2005 numerous other forms were counted as Great Tits too. DNA studies showed them to be distinct, and they are now two species of their own: the Japanese tit of East Asia and the cinereous tit of southern Asia.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One idea for why it has so many calls: the variety makes a territory seem to hold more tits than it does.",
+   "on": [
+    "wp:Voice/p2/s1",
+    "wp:Voice/p2/s3"
+   ],
+   "why": "an idea named after a novel, which the article needs three sentences to tell; a guess, and too long for a line"
+  },
+  {
+   "say": "Observers have found its song changed in noisy towns: higher where the background noise is low in pitch.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s4",
+    "wp:Relationship_with_humans/p2/s5"
+   ],
+   "why": "the page ran long; the voice has three lines already"
+  },
+  {
+   "say": "As a garden bird it is popular, thanks to its acrobatics while it feeds on seed or nuts.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ],
+   "why": "the page ran long; the 1899 book’s line shows the same acrobat at work"
+  },
+  {
+   "say": "In a poor or harsh winter, groups of as many as a thousand birds may leave northern Europe, unpredictably, for the Baltic, the Netherlands and Britain, and even the southern Balkans.",
+   "on": [
+    "wp:Distribution,_movements_and_habitat/p3/s4"
+   ],
+   "why": "the page ran long; Range keeps the rule and leaves the exception out"
+  },
+  {
+   "say": "In winter it joins flocks of several kinds of birds, other tits among them, that look for food together.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s11"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Where Great Tits hunted, the harm caterpillars did in orchards of apple trees fell by as much as half, a study of 2007 found.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ],
+   "why": "about orchards more than about the bird; Food has its figure already"
+  },
+  {
+   "say": "Both parents feed the chicks, which usually get 6 to 7 g of food a day.",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "the sentence does not say whether that is for one chick or for the brood"
+  },
+  {
+   "say": "A bird on its eggs sits tight and hisses when it is disturbed.",
+   "on": [
+    "wp:Breeding/p3/s9"
+   ],
+   "why": "the page ran long; a fourth fun fact has no place"
+  },
+  {
+   "say": "People set Great Tits free close to Cincinnati in the years 1872 to 1874, and the bird did not take hold in the United States. A small population of the upper Midwest is believed to come from birds set free in Chicago in 2002.",
+   "on": [
+    "wp:Distribution,_movements_and_habitat/p4/s1",
+    "wp:Distribution,_movements_and_habitat/p4/s3"
+   ],
+   "why": "the page ran long; neither land is drawn (a release that failed, and a small population that is only believed to come from released birds)"
+  },
+  {
+   "say": "Its North African homes are mainly oak forests; willow and birch woods by rivers are what it favours in China, Mongolia and Siberia.",
+   "on": [
+    "wp:Distribution,_movements_and_habitat/p2/s5",
+    "wp:Distribution,_movements_and_habitat/p2/s6"
+   ],
+   "why": "the page ran long; Habitat keeps to what is said of the bird at large"
+  },
+  {
+   "say": "Great Tits compete with pied flycatchers for nest boxes and can kill the males that come looking; such deaths have grown more frequent as the nesting times of the two birds draw together.",
+   "on": [
+    "wp:Ecology/p1/s9",
+    "wp:Ecology/p1/s10"
+   ],
+   "why": "grim, and the bats among the fun facts are the stronger case"
+  },
+  {
+   "say": "In one German study, four nests in ten held some young fathered by another male.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Ahead of winter its blood can make more heat, and when food is short it lets bill and legs cool down.",
+   "on": [
+    "wp:Physiology/p1/s2",
+    "wp:Physiology/p1/s5",
+    "wp:Physiology/p1/s7"
+   ],
+   "why": "needs words a child of ten does not have"
+  },
+  {
+   "say": "Feathers, wool, hair, moss, grass and plant fibres go into the nest.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "An 1899 book: it is fond of peas, and in autumn and winter cracks nuts and hard seeds to eat.",
+   "on": [
+    "food3"
+   ],
+   "why": "the article’s line on autumn and winter says as much, and the book’s word stands under a food picture"
+  },
+  {
+   "say": "An 1899 book: the nest is often begun in March, though usually in April.",
+   "on": [
+    "nest1"
+   ],
+   "why": "Nesting is full; the article has the season in Europe begin after March"
+  },
+  {
+   "say": "An 1899 book: one such flower-pot, in the British Museum, held three new nests.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the fun fact keeps the three odd places"
+  },
+  {
+   "say": "An 1899 book: some birds are great mimics of other birds, and the call-note is a low zee.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the article says nothing of mimicry; the voice has three lines already"
+  },
+  {
+   "say": "An 1899 book gives the eggs as ·7 by ·55 of an inch, and the wing as 2·85 inches.",
+   "on": [
+    "nest2",
+    "number2"
+   ],
+   "why": "measures of specimens; the page shows the length of the bird"
+  },
+  {
+   "say": "An 1899 book describes the adult male feather by feather.",
+   "on": [
+    "size1"
+   ],
+   "why": "it agrees with the article’s colours, and is long"
+  },
+  {
+   "say": "An 1899 book: two broods in the season.",
+   "on": [
+    "nest3"
+   ],
+   "why": "agrees with the article’s sentence, which the small line under the eggs rests on"
+  },
+  {
+   "say": "No species of its genus is more widespread.",
+   "on": [
+    "wp:lead/p1/s7"
+   ],
+   "why": "needs “genus” explained"
+  },
+  {
+   "say": "It is commoner, and breeds with more success, where forest is left undisturbed.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "A search of a database found 1,349 articles on the bird for the years 1969 to 2002.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "about scientists, not about the bird"
+  },
+  {
+   "say": "Birds brought in 1960–61 to a province of today’s Kazakhstan took hold; how they fare today is unclear.",
+   "on": [
+    "wp:Distribution,_movements_and_habitat/p4/s4"
+   ],
+   "why": "a release whose outcome the article leaves open"
+  },
+  {
+   "say": "It has spread south into Israel.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s6"
+   ],
+   "why": "said in the line on its spreading; Israel is not filled on the map, which at the scale of the world it would hardly change"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 12.5 to 14 cm, the 1899 book 5·75 inches, which is 14.6 cm and lies above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 0.23 m (its source is a paper on the flight speeds of birds) is shown and named as Wikidata’s; the card prints 24.",
+  "The weight: the article’s sentences give no weight of the bird (only what chicks are fed in a day, and a share of the body weight eaten in winter). Wikidata’s 18.5 gram, marked “adult weight”, is shown and named as Wikidata’s; its 1.68 gram, marked “birth weight”, is not shown.",
+  "The clutch: the article’s opening says around 12 eggs; its part on breeding says that five to twelve is the more common number and that there can be 18; the 1899 book says “6 and even 12”. The opening’s figure stands on the face, because it is the one written with its unit; the book’s stands under it, and the small line under the eggs gives the other numbers. Wikidata’s “litter size” is 7.7, a number with a fraction: by its look a mean, and not shown.",
+  "Days on the eggs: the article says 12 to 15; Wikidata’s 13 days lies inside that span and is not shown.",
+  "The broods: the article and the 1899 book both say two. The book’s sentence is among the candidates.",
+  "The lead: cleverness is taken as what the bird is known for. The article’s opening calls it a common and familiar garden bird and an important study species; the first stands under Habitat, the second is not shown.",
+  "The species: until 2005 the name covered birds as far as Japan and Indonesia, and the 1899 book and the card (which names Oceania among its continents) may mean that wider bird. The page follows the article’s species of today. What the book says of Europe, North Africa, Asia Minor, Palestine and Persia lies inside the range the article gives.",
+  "The map, the Canaries: the 1899 book says the bird occurs there, and by the rule of names the islands are filled. No sentence of the article names them. Nothing on the page’s face says so beyond the legend, which marks the words as the book’s.",
+  "The map, Northern Africa: the book says the bird is resident through a great part of North Africa. The map’s set has the land as “Northern Africa”, from Morocco to Egypt and Sudan, and it is filled whole, as “Lives” (the book’s “resident” would carry “All year”, but one row of the legend holds the Canaries, North Africa, Asia Minor, Palestine and Persia, and “Lives” is true of all). The article names Morocco, Algeria and Tunisia, and says elsewhere that the range has grown southward to Egypt. The line under the map says that more is filled than the line below names.",
+  "The map, Asia Minor, Palestine and Persia: Asia Minor and Persia are drawn as Turkey and Iran. Palestine is not drawn, as on the other pages of this half: the Palestine of 1899 was wider than the area that has the name in the map’s set.",
+  "The map, the British Islands: England, Wales and Ireland are “All year” for the book’s “resident”. The Ireland of 1899 is the whole island, so both of the map’s areas on it are filled, as on the other pages of this half. Scotland is not filled by itself: the book has the bird in the greater part of it only, and as a rare visitor in some of its far parts.",
+  "The map, Europe: the book’s words fill the continent, which in the map’s set holds Iceland, the Faroes and the far north. Iceland is left plain for the article’s sentence that excepts it. That sentence excepts the north of Scandinavia too, which is no area of the set and stays filled; the line under the map says so. Malta, where the book has the bird seldom, lies inside the filled Europe.",
+  "The map, Asia: added from the article are Central Asia (clause “part”: the sentence speaks of parts of it) and Siberia, Mongolia and China (clause “named”: one sentence names the three as the east of the range). Siberia is drawn as the part of Russia that lies in Asia. China is filled whole, though another sentence has the range reach only its north; the rule fills a named land whole, and the set has no area called northern China. Not added: Afghanistan and Iran as ends of the range in Central Asia (Iran is filled for the book), Egypt (inside the filled Northern Africa), Kazakhstan and the United States as places of released birds, the Middle East (no area of the set has the name).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says the same and names no year for the status; its year 2016 belongs to the count of birds.",
+  "The count of birds: the article’s sentence gives from 300 million up to 1,100 million, as of 2016. It is said in a line, not drawn: no figure of the page’s kind can say “million birds”.",
+  "The Sheffield count: the sentence says “some 17,000”, and that it is an estimate. The figure stands without a hedge of its own, and the name over it says “a rough estimate”.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); four statements “endemic to” a reserve or a park in India, which cannot each be true of a bird found from Europe to the Amur; and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Length: 57 statements and about 1,150 words on the face, above the guide’s aim. The map with its legend and its lines takes some 270 of them (a long row of the book’s own words, and three rows from the article); the page also has a part for Habitat and a ruler under Nesting. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Relationship_with_humans/p2/s8",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

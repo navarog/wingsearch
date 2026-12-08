@@ -1,0 +1,85 @@
+{
+ "bird": "Anthus pratensis",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "breeds",
+   "words": "The breeding-range extends over the greater part of Europe",
+   "fact": "map1"
+  },
+  {
+   "area": "GBR",
+   "kind": "lives",
+   "words": "most abundant member of the genus throughout the British Islands",
+   "fact": "map2"
+  },
+  {
+   "area": "FRO",
+   "kind": "lives",
+   "words": "In the Færoes and Iceland the Meadow-Pipit is common in summer",
+   "fact": "map3"
+  },
+  {
+   "area": "ISL",
+   "kind": "lives",
+   "words": "In the Færoes and Iceland the Meadow-Pipit is common in summer",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "it is found in Asia Minor",
+   "fact": "map4"
+  },
+  {
+   "area": "sub-southern-europe",
+   "kind": "winters",
+   "words": "southern Europe, North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "winters",
+   "words": "southern Europe, North Africa",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-western-europe",
+   "kind": "all-year",
+   "words": "western Europe",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRL",
+   "kind": "breeds",
+   "words": "south-eastern Greenland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in South Greenland a solitary wanderer was obtained in 1845",
+   "why": "the book has a single wanderer there, a straggler",
+   "fact": "nd1"
+  },
+  {
+   "words": "from the North Cape to the Pyrenees, the northern portions of Italy and the Carpathians, and perhaps to some of the elevated regions still further south; but in the basin of the Mediterranean the bird is principally known as a visitor on passage or in winter",
+   "why": "limits (“from … to …”) of the breeding range, the last of them only “perhaps”; then the lands round a sea, a name that no area of the map’s set has",
+   "fact": "nd2"
+  },
+  {
+   "words": "Palestine, Western Turkestan, and the valley of the Ob in Siberia",
+   "why": "the Palestine of 1899 may be a wider land than the area “State of Palestine” of the map’s set; Western Turkestan is an old name that no area of the set has; and the valley of a river is not a land (the book names Siberia only to say where that river is)",
+   "fact": "nd3"
+  },
+  {
+   "words": "its southern wanderings reach North Africa, from Morocco to Egypt",
+   "why": "the book says how far south its wanderings reach, which is an end of them, bounded by two limits (“from … to”)",
+   "fact": "nd4"
+  }
+ ]
+}

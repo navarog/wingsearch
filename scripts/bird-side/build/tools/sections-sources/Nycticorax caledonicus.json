@@ -1,0 +1,26 @@
+{
+ "bird": "Nycticorax caledonicus",
+ "files": {
+  "sections/wikipedia/Nankeen_night_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Nankeen_night_heron",
+   "fetched": "2026-12-06T15:18:37Z",
+   "bytes": 209231,
+   "sha256": "27ad72a1321119f1533faee2bd31794dcee5662d7ff94f9ddf3819a750bf5098",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q372383.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q372383.json",
+   "fetched": "2026-12-05T03:05:54Z",
+   "bytes": 143650,
+   "sha256": "97f8c9edbf016b35f968a1553e622172818172db6d0dd70949f650ad02de9189",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q372383.html": {
+   "url": "https://www.wikidata.org/wiki/Q372383",
+   "fetched": "2026-12-06T15:18:47Z",
+   "bytes": 517752,
+   "sha256": "dfd7681a8f3bb4845d34bb208c1b5d814fe3bcd0501bcb2081ae6712e97d7937",
+   "licence": "CC0 1.0"
+  }
+ }
+}

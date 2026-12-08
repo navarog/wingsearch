@@ -1138,6 +1138,25 @@
    "rests_on": [
     "wp:Historical_range/p2/s1"
    ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada, the United States without Alaska and Hawaii, and Ontario are filled from a 1903 book. Alaska is marked for words of Wikipedia’s: the most pairs breed there. Mexico, where the bird is counted as gone, is not filled.",
+   "key_sha256": "f34eb9c3a05bd925b1d1ec0a5b4394d8795569e5115b5d01fd140b7e0425d571",
+   "note": "The map rule lists 'Lives: Canada, United States (main part), Ontario' from Coues 1903 ('interior North America … Ontario') and 'Breeds: Alaska' from 'The largest numbers […]'. Mexico appears in no fill, and 'currently considered extirpated […]' carries 'counted as gone'. The note describes the map as its grounds show it.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Range_and_habitat/p2/s2",
+    "wp:Range_and_habitat/p2/s1",
+    "wp:Range_and_habitat/p2/s2",
+    "wp:Range_and_habitat/p3/s2",
+    "wp:Range_and_habitat/p3/s5"
+   ]
   }
  ]
 }

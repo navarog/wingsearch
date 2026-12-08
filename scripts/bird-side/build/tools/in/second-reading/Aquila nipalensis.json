@@ -1,0 +1,79 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print reads: 1202. Aquila bifasciata. The Steppe Eagle. The i of Aquila shows no dot in this scan (worn or lost in scanning); it is read as i.",
+   "words": "1202. Aquila bifasciata. The Steppe Eagle."
+  },
+  "ie-1": {
+   "same": true,
+   "words": "1201. Aquila heliaca. The Imperial Eagle."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The points in 11·5, 2·5 and 2·8 are raised points. The i of inches and the i of bill show no dot, and the t of toe at the start of the second line is worn. The print divides mid- / toe at a line end, so the print cannot show whether the hyphen of mid-toe belongs to the word.",
+   "words": "Length of a male 30 inches; tail 11·5; wing 22; tarsus 4; mid-toe without claw 2·5; bill from gape 2·8."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Between 12 and 5 the print shows an empty gap and no point (the point seems not to have printed or not to have scanned); the words likewise have a space and no point, so they agree with what is visible. 23·5 has a raised point. The i of wing shows no dot.",
+   "words": "Females are rather larger: tail 12 5; wing 23·5."
+  },
+  "range1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Raipur, also found",
+     "picture_has": "Raipur ; also found (only the lower, comma-shaped part of the mark is visible, set off from the word by a space)",
+     "class": "punctuation"
+    },
+    {
+     "words_have": "Assam and Burma",
+     "picture_has": "Assam aud Burma",
+     "class": "letter"
+    }
+   ],
+   "note": "Neither place can be read for certain. The mark after Raipur stands off from the word by a space, as the semicolons of this page do and its commas (Khandesh, Seoni) do not; only a comma shape is visible, so it looks like a semicolon whose upper point has not printed, as the dots of i have not (winter, visitor, Seoni, Raipur all show no dot). The second letter of the word between Assam and Burma is open at the top and closed at the foot, like a u (a turned or worn n).",
+   "words": "A winter visitor to Northern India, ranging south as far as Khandesh, Seoni, and Raipur, also found at the same season throughout Assam and Burma.",
+   "then": "corrected: the passage now ends at “Raipur”, before the mark after that word (a comma shape standing off from it) and before the word printed with a turned letter, neither of which the picture lets one read for certain",
+   "read_again": {
+    "same": true,
+    "note": "All of the words are in the picture (after the italic 'Distribution.'), and every letter, capital and comma that can be read agrees: 'A winter visitor to Northern India, ranging south / as far as Khandesh, Seoni, and Raipur'. Not certain: the scan has lost small marks above the letters in places - the i of 'winter', the two i's of 'visitor', the final i of 'Seoni' and the i of 'Raipur' show no dot (they look like a dotless i; read as i). Because of that loss I cannot certify that no stress mark ever stood over the a of 'Khandesh'; none is visible, it looks like a plain a. The mark after 'Raipur' looks like a comma set off by a space (probably a semicolon whose upper point is lost); it lies after the last word given and was not compared.",
+    "words": "A winter visitor to Northern India, ranging south as far as Khandesh, Seoni, and Raipur"
+   }
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The last letter of limits is deformed (a broken or turned s) and the S of Siberia is partly lost at the left edge; both are read as s / S. The i of Asia, including and China show no dot.",
+   "words": "Beyond Indian limits this Eagle is found in Eastern Europe, North-eastern Africa, and in parts of Central Asia, including Mongolia, Southern and Eastern Siberia, and China."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Very similar to those of A. heliaca, except that the nest, which has not been observed within Indian limits, is generally placed on the ground."
+  },
+  "len1-1": {
+   "same": true,
+   "note": "The i of inches shows no dot.",
+   "words": "Length of a male 30 inches"
+  },
+  "history1-1": {
+   "same": true,
+   "note": "The i of time, this and described show no dot.",
+   "words": "For a long time the two plumages of this Eagle were supposed to be phases of A. heliaca (A. imperialis), and were described as such by Jerdon and Hume. The recognition and separation of A. bifasciata is due to Messrs. Brooks and Anderson."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The v of the first varying is worn on its left stroke; the i of size and of tail show no dot. scapu- / lars is divided at a line end.",
+   "words": "Coloration. Adult. Almost uniform brown, varying from pale greyish brown to deep umber-brown; there is often a rufous-buff patch on the nape, varying much in size; quills and larger scapulars blackish brown; tail blackish brown, with traces of greyish cross-bars."
+  },
+  "ie_habits-1": {
+   "same": true,
+   "words": "Habits, &c. A sluggish heavy bird, often seen sitting on trees, sometimes on the ground in open country."
+  },
+  "ie_food-1": {
+   "same": true,
+   "words": "It feeds much on carrion, though it also kills small mammals, birds, and lizards for food."
+  }
+ }
+}

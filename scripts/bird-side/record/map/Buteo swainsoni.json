@@ -32,6 +32,13 @@
    "words": "Uruguay",
    "fact": "mapw2",
    "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "winters",
+   "words": "southern Brazil",
+   "fact": "mapw3",
+   "source": "wikipedia"
   }
  ],
  "not_drawn": [

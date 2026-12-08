@@ -1,0 +1,71 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, brackets, commas and full stops agree. The stress mark after 'squama' is printed as a short slanted stroke (like a prime); the words give a straight apostrophe in the same place. The two English names are in capitals and small capitals.",
+   "words": "C. squama'ta. (Lat. squamata, squamous, scale-like.) Scaled Partridge. Blue Quail."
+  },
+  "look-1": {
+   "same": true,
+   "note": "All four lines agree. In 'General' the fourth letter has so thin a top hairline in the scan that it looks nearly like 'u'; read as 'n', not certain from the hairline alone.",
+   "words": "Adult ♂: General color bluish-plumbeous, shading into olive-brown on back and wings and to rufous on under parts behind wings, with a large abdominal area of pale buff, with little or no orange-brown; feathers of neck all around, and most of those of under parts, sharply edged with black, producing a peculiar shell-like appearance;"
+  },
+  "crest-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "crest-2": {
+   "same": true,
+   "words": "No definite stripes about head; crest of soft blended feathers brown, ending in pure white."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "len-2": {
+   "same": true,
+   "note": "The dash after 10.00 stands at the line end and 11.00 begins the next line.",
+   "words": "Length 10.00–11.00"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Adult ♂:"
+  },
+  "ext-2": {
+   "same": true,
+   "words": "extent 14.50–15.50"
+  },
+  "female-1": {
+   "same": true,
+   "words": "♀ little different; head-markings the same; size rather less."
+  },
+  "range-1": {
+   "same": true,
+   "words": "Western Texas, New Mexico, Arizona and southward; generally dispersed, but far less numerous than the top-knot Quails, and more southern."
+  },
+  "desert-1": {
+   "same": true,
+   "note": "The apostrophe in Gambel's is a curved (typeset) one, as in the words.",
+   "words": "It is mainly a bird of the desert, found in the most arid, cactus-ridden regions, often far from water, sometimes in company with Gambel’s Quail."
+  },
+  "season-1": {
+   "same": true,
+   "words": "The breeding season extends from March to September;"
+  },
+  "nest-1": {
+   "same": true,
+   "words": "the nest is placed on the ground,"
+  },
+  "eggs-1": {
+   "same": true,
+   "note": "8-10-12-16 printed with three short dashes; 'in number,' begins the next line.",
+   "words": "the eggs, 8–10–12–16 in number,"
+  },
+  "eggslook-1": {
+   "same": true,
+   "note": "A small speck under 'uniformly'; not a mark of punctuation.",
+   "words": "averaging 1.30 × 1.00, are rather elliptical than conical, creamy white or pale buff, minutely freckled with buff of a darker shade, or with various pale brownish spots, usually small, rounded, and uniformly distributed;"
+  }
+ }
+}

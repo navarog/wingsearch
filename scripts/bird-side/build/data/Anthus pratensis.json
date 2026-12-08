@@ -1,0 +1,926 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthus pratensis",
+ "common": "Meadow Pipit",
+ "card": {
+  "id": 561,
+  "common": "Meadow Pipit",
+  "set": "promoUK",
+  "points": 4.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "During breeding season, adult meadow pipits frequently perform a parachuting display flight.",
+  "power": "All players lay 1 [egg] on each of their birds with a [ground] nest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     2
+    ],
+    [
+     283,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "THE MEADOW-PIPIT. Anthus pratensis (Linnaeus).",
+     "text": "THE MEADOW-PIPIT. Anthus praténsis (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Anthus pratensis (Linnaeus)",
+       "scan": "Anthus praténsis (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Meadow-Pipit”, Anthus praténsis (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     4
+    ],
+    [
+     283,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "The Meadow-Pipit — generally known as the Titlark, and locally by the names of Titling, Moss-cheeper, Ling-bird &c. — is the smallest and most abundant member of the genus throughout the British Islands.",
+     "text": "The Meadow-Pipit—generally known as the Titlark, and locally by the names of Titling, Moss-cheeper, Ling-bird &c.—is the smallest and most abundant member of the genus throughout the British Islands.",
+     "differences": [
+      {
+       "text_layer": "The Meadow-Pipit — generally",
+       "scan": "The Meadow-Pipit—generally"
+      },
+      {
+       "text_layer": "&c. — is",
+       "scan": "&c.—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     7
+    ],
+    [
+     283,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "During summer it is nearly as much at home on elevated moors as on lowland pastures; but in winter the bleaker situations are deserted for more sheltered localities, especially those in the vicinity of the sea-coast.",
+     "text": "During summer it is nearly as much at home on elevated moors as on lowland pastures; but in winter the bleaker situations are deserted for more sheltered localities, especially those in the vicinity of the sea-coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     13
+    ],
+    [
+     283,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "In the Faeroes and Iceland the Meadow-Pipit is common in summer, while in South Greenland a solitary wanderer was obtained in 1845.",
+     "text": "In the Færoes and Iceland the Meadow-Pipit is common in summer, while in South Greenland a solitary wanderer was obtained in 1845.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     15
+    ],
+    [
+     283,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "The breeding-range extends over the greater part of Europe, from the North Cape to the Pyrenees, the northern portions of Italy and the Carpathians, and perhaps to some of the elevated regions still further south; but in the basin of the Mediterranean the bird is principally known as a visitor on passage or in winter.",
+     "text": "The breeding-range extends over the greater part of Europe, from the North Cape to the Pyrenees, the northern portions of Italy and the Carpathians, and perhaps to some of the elevated regions still further south; but in the basin of the Mediterranean the bird is principally known as a visitor on passage or in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     20
+    ],
+    [
+     283,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "Eastward, it is found in Asia Minor, Palestine, Western Turkestan, and the valley of the Ob in Siberia; Avhile its southern wanderings reach North Africa, from Morocco to Egypt.",
+     "text": "Eastward, it is found in Asia Minor, Palestine, Western Turkestan, and the valley of the Ob in Siberia; while its southern wanderings reach North Africa, from Morocco to Egypt.",
+     "differences": [
+      {
+       "text_layer": "Avhile",
+       "scan": "while"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     2
+    ],
+    [
+     284,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "The nest, placed among sheltering herbage in a depression of the level ground or the side of a bank, and often in ling, is constructed of dry grass with a lining of finer materials; the eggs, usually 4-6 in number, being greyish-white — sometimes with a green and at others with a pinkish tint — thickly mottled with different shades of brown, and occasionally having a few hair-streaks at the larger end: measurements 78 by \"57 in.",
+     "text": "The nest, placed among sheltering herbage in a depression of the level ground or the side of a bank, and often in ling, is constructed of dry grass with a lining of finer materials; the eggs, usually 4–6 in number, being greyish-white—sometimes with a green and at others with a pinkish tint—thickly mottled with different shades of brown, and occasionally having a few hair-streaks at the larger end: measurements ·78 by ·57 in.",
+     "differences": [
+      {
+       "text_layer": "greyish-white — sometimes",
+       "scan": "greyish-white—sometimes"
+      },
+      {
+       "text_layer": "tint — thickly",
+       "scan": "tint—thickly"
+      },
+      {
+       "text_layer": "78 by \"57",
+       "scan": "·78 by ·57"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     8
+    ],
+    [
+     284,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "Two broods are generally reared in the season.",
+     "text": "Two broods are generally reared in the season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     9
+    ],
+    [
+     284,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "In many districts, especially on the moorlands where other small species of birds are comparatively scarce, the Cuckoo commonly places her egg in the nest of the Meadow-Pipit.",
+     "text": "In many districts, especially on the moorlands where other small species of birds are comparatively scarce, the Cuckoo commonly places her egg in the nest of the Meadow-Pipit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     12
+    ],
+    [
+     284,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "The rather shrill song is generally uttered on the wing, but sometimes from a stone or low bush.",
+     "text": "The rather shrill song is generally uttered on the wing, but sometimes from a stone or low bush.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     13
+    ],
+    [
+     284,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "The food consists of insects, worms, small snails and molluscs, with seeds in winter; and in search of these the bird may be seen working its way among grass or heather with a slow creeping movement, varied by an occasional quick run.",
+     "text": "The food consists of insects, worms, small snails and molluscs, with seeds in winter; and in search of these the bird may be seen working its way among grass or heather with a slow creeping movement, varied by an occasional quick run.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     17
+    ],
+    [
+     284,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "Its flight is jerky and wavering.",
+     "text": "Its flight is jerky and wavering.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     20
+    ],
+    [
+     284,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "Adult male: eye-stripe narrow and dull white; upper parts olivebrown, with dark stripes down the centre of the feathers; quills dark brown, v/ith a greenish-yellow tint on the margins of the outer webs; wing-coverts and inner secondaries (the latter being shorter than the primaries) brown, edged with dull white; tail dark brown, except the outer pair of feathers which are white on the terminal part, while the second pair have a white spot near the tip; under parts dull white, streaked with brownish-black on the throat, gorget and flanks; bill dark brown above and at the tip, the rest paler; legs and feet pale brown; hind claw longer than the hind-toe, and only slightly curved.",
+     "text": "Adult male: eye-stripe narrow and dull white; upper parts olive-brown, with dark stripes down the centre of the feathers; quills dark brown, with a greenish-yellow tint on the margins of the outer webs; wing-coverts and inner secondaries (the latter being shorter than the primaries) brown, edged with dull white; tail dark brown, except the outer pair of feathers which are white on the terminal part, while the second pair have a white spot near the tip; under parts dull white, streaked with brownish-black on the throat, gorget and flanks; bill dark brown above and at the tip, the rest paler; legs and feet pale brown; hind claw longer than the hind-toe, and only slightly curved.",
+     "differences": [
+      {
+       "text_layer": "olivebrown",
+       "scan": "olive-brown"
+      },
+      {
+       "text_layer": "v/ith",
+       "scan": "with"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     30
+    ],
+    [
+     284,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "Length 575 in.; wing yi in.",
+     "text": "Length 5·75 in.; wing 3·1 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      },
+      {
+       "text_layer": "yi",
+       "scan": "3·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     30
+    ],
+    [
+     284,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "Length 575 in.",
+     "text": "Length 5·75 in.",
+     "differences": [
+      {
+       "text_layer": "575",
+       "scan": "5·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "5·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     30
+    ],
+    [
+     284,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "wing yi in.",
+     "text": "wing 3·1 in.",
+     "differences": [
+      {
+       "text_layer": "yi",
+       "scan": "3·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "label": "Wing, male",
+   "value": "3·1",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 283,
+   "page": "133",
+   "lines": [
+    [
+     283,
+     10
+    ],
+    [
+     283,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 283,
+     "page": "133",
+     "text_layer": "In autumn considerable numbers leave our shores altogether, and a return migration takes place in spring.",
+     "text": "In autumn considerable numbers leave our shores altogether, and a return migration takes place in spring.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n282/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 284,
+   "page": "134",
+   "lines": [
+    [
+     284,
+     17
+    ],
+    [
+     284,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 284,
+     "page": "134",
+     "text_layer": "The scent emitted by the Titlark is very strong, and dogs 'point' it more frequently than they do any other ground-bird.",
+     "text": "The scent emitted by the Titlark is very strong, and dogs ‘point’ it more frequently than they do any other ground-bird.",
+     "differences": [
+      {
+       "text_layer": "'point'",
+       "scan": "‘point’"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n283/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "range1",
+     "habitat2",
+     "nest1",
+     "range2",
+     "nest2",
+     "nest3",
+     "nest4",
+     "voice1",
+     "food1",
+     "habits1",
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "range3",
+     "habits2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "habitat1",
+   "leaf": 283,
+   "parts": [
+    [
+     "In autumn considerable",
+     "in spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 283,
+   "parts": [
+    [
+     "In the Canary",
+     "its plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 283,
+   "parts": [
+    [
+     "Our resident Meadow-Pipits",
+     "the spring."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 284,
+   "parts": [
+    [
+     "but the migratory",
+     "somewhat later."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "range1",
+  "habitat2",
+  "nest1",
+  "range2",
+  "nest2",
+  "nest3",
+  "nest4",
+  "voice1",
+  "food1",
+  "habits1",
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "range3",
+  "habits2"
+ ]
+}

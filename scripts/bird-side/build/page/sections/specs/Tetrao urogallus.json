@@ -1,0 +1,973 @@
+{
+ "bird": "Tetrao urogallus",
+ "slug": "western-capercaillie",
+ "name": "Western Capercaillie",
+ "sources": {
+  "wikipedia": "Western_capercaillie",
+  "wikidata": "Q129059"
+ },
+ "why": [
+  "The lead is the courtship display: the article calls the bird renowned for it and tells the song sound by sound, and the 1899 book writes the song as a word of its own and gives the old name of the performance. The packet names no figure of the book, so the page has no picture and opens with the lead alone.",
+  "Cock and hen differ so much that Size and look is drawn as two rulers, one of lengths and wings, one of weights. The map is the 1899 book’s for Russia, Poland and Germany, with the lands that sentences of the article name; the story of Scotland, where the bird was lost and brought back, stands under the map, with the book’s year for it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cock’s display",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This forest grouse is famous for its courtship display. The cock fans out his raised tail, stretches his neck straight up, points his beak at the sky, droops his held-out wings and starts to sing, to impress the females.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Courting_and_reproduction/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The typical song of the display starts with double clicks, like a dropped ping-pong ball. Bit by bit they speed up into a pop, like a cork leaving a champagne bottle; scraping sounds follow.",
+      "on": [
+       "wp:Courting_and_reproduction/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book writes the male’s love-song as “peller, peller, peller”, and says the performance is known as his “play” or “spel”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The courting begins in a look-out tree, on a thick branch, at the very start of dawn. Late in the season the hens come to the courting ground, also called a “lek”, Swedish for “play”; there the cocks carry on, down on the ground.",
+      "on": [
+       "wp:Courting_and_reproduction/p2/s1",
+       "wp:Courting_and_reproduction/p3/s1",
+       "wp:Courting_and_reproduction/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "A male is almost double the size of a female.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A cock’s length",
+        "stat": {
+         "id": "len-m",
+         "fig": "74–85",
+         "unit": "cm",
+         "as": "typically range from 74 to 85 centimetres",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A hen’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "54–64",
+         "unit": "cm",
+         "as": "approximately 54–64 cm",
+         "on": [
+          "wp:Description/p3/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "A cock’s wings spread, typically",
+        "kind": "span",
+        "stat": {
+         "id": "span-m",
+         "fig": "90–125",
+         "unit": "cm",
+         "as": "90 to 125 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A hen’s wings, spread",
+        "kind": "span",
+        "other": true,
+        "stat": {
+         "id": "span-f",
+         "fig": "70",
+         "unit": "cm",
+         "as": "70 cm",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A cock’s weight, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "4.1",
+         "unit": "kg",
+         "as": "4.1 kg",
+         "on": [
+          "wp:Description/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "A hen’s weight, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "1.8",
+         "unit": "kg",
+         "as": "1.8 kg",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "The biggest wild cocks reach",
+        "stat": {
+         "id": "w-max",
+         "fig": "6.7",
+         "unit": "kg",
+         "as": "6.7 kg",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "A wild cock of the largest size can also be 100 cm long."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female are easy to tell apart by size and colour. An 1899 book gives the grown male a strong hooked bill, upper feathers chiefly dark slate-grey, a dark glossy-green chest and almost black underparts.",
+      "on": [
+       "wp:Description/p1/s1",
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is adapted to old conifer forests with a light canopy, a rich structure inside and a thick ground growth of Vaccinium plants. As a habitat specialist it hardly uses forests of other types.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Forest that is dense and young it avoids: it finds no food and no cover there, and so large a bird has great trouble flying in it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p2/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which young chicks mainly prey on. Both words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of food: berries, buds, leaves, grasses and insects among them, and in winter mostly conifer needles. Vaccinium plants, bilberry above all, are its main food.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "When deep winter snow covers the plants on the ground, it stays in the trees nearly all day and night. There it eats needles of fir, pine and spruce, and buds of beech and rowan.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Egg-laying/p1/s3",
+        "from": "eight eggs but may amount up to 12"
+       },
+       "whose": "Eight is the average. Rarely there are only four or five.",
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "6–12 eggs",
+         "to": "6–12 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "26–28",
+        "unit": "days",
+        "as": "about 26–28 days",
+        "on": [
+         "wp:Egg-laying/p1/s4"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "incub-wd",
+          "wd": "P7770"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "The hen breeds on the ground and stays on the nest at night. The nest is usually hidden by a young tree’s low branches or by a tree’s broken crown.",
+      "on": [
+       "wp:Behaviour_and_ecology/p8/s1",
+       "wp:Egg-laying/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nst1b",
+      "say": "An 1899 book: the nest is a hollow scraped in the ground, under a tree or bush.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "In size and shape the eggs are about like a chicken’s, but they have more brown speckles.",
+      "on": [
+       "wp:Description/p7/s4"
+      ]
+     },
+     "more": {
+      "id": "egg1b",
+      "say": "An 1899 book: pale reddish-yellow eggs with brown spots and blotches, sat on for about a month.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is no elegant flier: its body is heavy and its wings are short and rounded. As it takes off it makes a sudden noise like thunder, which puts predators off.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is active only in the hours of daylight. At night it sleeps in old trees that have horizontal branches, the same ones for several nights.",
+      "on": [
+       "wp:Behaviour_and_ecology/p7/s1",
+       "wp:Behaviour_and_ecology/p7/s2",
+       "wp:Behaviour_and_ecology/p7/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In winter the hens seldom come down to the ground; most of the tracks left in the snow are those of cocks.",
+      "on": [
+       "wp:Behaviour_and_ecology/p8/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "RUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "still abundant among the conifers of Russia",
+       "to": "still abundant among the conifers of Russia"
+      }
+     },
+     {
+      "area": [
+       "POL",
+       "DEU"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range2",
+       "from": "decreasing in those of Poland, Northern and Central Germany",
+       "to": "decreasing in those of Poland, Northern and Central Germany"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "name1",
+       "from": "formerly an inhabitant of the pine-forests of the British Islands",
+       "to": "formerly an inhabitant of the pine-forests of the British Islands"
+      },
+      "why": "the book speaks of the past here: it goes on to say that the bird became extinct in England and Wales, and that the same appears to have happened in Scotland and Ireland"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "in Perthshire",
+       "to": "East Stirlingshire and Fife"
+      },
+      "why": "places named for the bird’s return in 1837 and its spread since, the last three after “as far as”, a limit; no area of the map’s set has one of these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "the pine-forests of Scandinavia up to lat. 70°",
+       "to": "the pine-forests of Scandinavia up to lat. 70°"
+      },
+      "why": "the book writes only “Scandinavia” here and names no country of it; “up to lat. 70°” is a limit"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "in Denmark its remains are found",
+       "to": "prehistoric races"
+      },
+      "why": "the book tells only of the bird’s remains from prehistoric times there, not of living birds"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "the various branches of the Alps and Carpathians",
+       "to": "the Cantabrian range"
+      },
+      "why": "ranges of mountains; no area of the map’s set has one of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Russia, Poland and Germany are each filled whole, though the book speaks of their conifer woods and, in Germany, of the north and the centre. The book’s Scandinavia is no area of the map’s set; Norway and Sweden are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range2",
+     "habitat2",
+     "range1",
+     "name1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NOR",
+      "SWE",
+      "FIN",
+      "ROU"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s9",
+      "from": "Norway",
+      "to": "Romania"
+     }
+    },
+    {
+     "area": "CHE",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p2/s4",
+      "from": "Switzerland"
+     }
+    },
+    {
+     "area": "FRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p2/s5",
+      "from": "France"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Russia, Poland and Germany are filled from a book of 1899, the lands marked “Wikipedia” from sentences of the article, each whole. The Alps of Austria and Italy, named below, are not drawn. Neither is Scotland, where the bird died out and was brought back.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The taiga, from Fennoscandia to Siberia, and the highlands and mountain ridges of temperate Europe offer it the best habitat without any human influence: the harsh climate keeps the forests there open. Russia, Romania, Finland, Sweden and Norway have large populations.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2",
+       "wp:Distribution_and_habitat/p2/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Switzerland it lives in the Jura, and in the Swiss Alps too. The Pyrenees hold the biggest population of France. The Alps of Austria and Italy have it too, but in the French Alps it is extinct.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:Distribution_and_habitat/p2/s5",
+       "wp:Distribution_and_habitat/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The bird died out in Scotland, and was brought back from Sweden’s population. An 1899 book dates the return to 1837, in Perthshire, and says the bird had since spread over the central districts.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Germany the “Red List” names it as a species that extinction threatens.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its most serious threats are the spoiling of its habitat, above all where varied native forest becomes timber plantations, often of a single kind of tree, and deer fences around young plantations, which birds fly into.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Since the 1960s Scotland’s population has shrunk greatly. It stood then as high as 10,000 pairs; by 2025 it was 532 in the wild.",
+      "on": [
+       "wp:Status_and_conservation/p3/s1",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Its population is put at 1.5 to 2 million birds in Europe alone. Some evidence points to falling numbers, and in central Europe the populations are in decline and split up, or possibly gone.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1",
+       "wp:Status_and_conservation/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Scandinavia and Scotland the males are well known as fighters in the mating season. Sometimes one will even challenge people who walk into his territory, and chase them off.",
+      "on": [
+       "wp:Courting_and_reproduction/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To digest its coarse winter food it searches for small stones and swallows them. In its very muscular stomach they work like a mill, grinding buds and needles small.",
+      "on": [
+       "wp:Diet/p4/s1",
+       "wp:Diet/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Rows of small, long horn pegs along its toes work like snowshoes.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "An 1899 book: the male’s legs are covered with hair-like brown feathers, short in summer but overhanging the toes in winter.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1b",
+      "say": "An 1899 book believed the name capercaillie came from Celtic words for a goat and a wood, ‘goat of the wood’; some authorities, it adds, preferred an old man or a horse.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book also calls it the Wood-Grouse, and the male the Cock-of-the-wood.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Scots spells it capercailzie, with a z that is silent. In 1843 William Yarrell made today’s spelling the standard.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Three-quarters of the long courting season is only rivalry over territory between neighbouring cocks.",
+   "on": [
+    "wp:Courting_and_reproduction/p1/s2"
+   ],
+   "why": "the lead keeps to what the display looks and sounds like"
+  },
+  {
+   "say": "A second, smaller round of courting comes in autumn and marks out the territories for winter; the 1899 book has the play repeated for a short time about Michaelmas.",
+   "on": [
+    "wp:Courting_and_reproduction/p5/s1",
+    "voice1"
+   ],
+   "why": "the lead has three tiles already, and the page ran long"
+  },
+  {
+   "say": "From his courting tree the cock flies to an open spot close by to go on with the display.",
+   "on": [
+    "wp:Courting_and_reproduction/p3/s3"
+   ],
+   "why": "cut from the lead for length; the line says that the courting goes on on the ground"
+  },
+  {
+   "say": "Where several cocks share a courting ground, it is mainly the top cock that mates.",
+   "on": [
+    "wp:Courting_and_reproduction/p3/s5"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "At the courting ground the birds are easily disturbed: even one person watching may make the hens fly off.",
+   "on": [
+    "wp:Courting_and_reproduction/p3/s6",
+    "wp:Courting_and_reproduction/p3/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In one study the males that chase people had about five times the testosterone of males displaying normally.",
+   "on": [
+    "wp:Courting_and_reproduction/p4/s2"
+   ],
+   "why": "a word a child of ten does not know, and the page cannot explain it from its sources"
+  },
+  {
+   "say": "The largest bird recorded in captivity weighed 7.2 kg; 75 wild cocks weighed between 3.6 and 5.05 kg.",
+   "on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ],
+   "why": "three weights on one ruler are enough"
+  },
+  {
+   "say": "Above each eye sits a spot of bare skin, bright red; both sexes show a white spot where the wing bends.",
+   "on": [
+    "wp:Description/p6/s1",
+    "wp:Description/p4/s1"
+   ],
+   "why": "the page ran long; the look keeps to the book’s description of the male"
+  },
+  {
+   "say": "Body feathers from dark grey to a dark brown, with a breast of dark metallic green; upper parts brown, with bars of black and silver.",
+   "on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p3/s3"
+   ],
+   "why": "the two sentences stand in the paragraphs on the cock and on the hen but do not themselves say whose feathers they are; the book’s words, which name the male, are shown"
+  },
+  {
+   "say": "Males have more white underneath the further east they live; in Siberia the underparts are almost pure white.",
+   "on": [
+    "wp:Subspecies/p2/s1"
+   ],
+   "why": "needs subspecies explained; the page ran long"
+  },
+  {
+   "say": "A grown cock holds 50 to 60 hectares of the best habitat, a hen about 40; in spring a territory is about 25 hectares a bird.",
+   "on": [
+    "wp:Behaviour_and_ecology/p6/s4",
+    "wp:Behaviour_and_ecology/p6/s5",
+    "wp:Behaviour_and_ecology/p6/s1"
+   ],
+   "why": "a hectare says little to a child of ten, and the three figures do not plainly agree; left out for length"
+  },
+  {
+   "say": "A hen with small chicks needs much in a small space: plants to eat, insects for her chicks, thick cover and old trees for sleeping.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "Habitat has two lines that say what forest the bird needs"
+  },
+  {
+   "say": "The bird is a highly specialised plant-eater that feeds almost only on the leaves and berries of blueberry, with a few grass seeds and fresh sedge shoots in summer.",
+   "on": [
+    "wp:Diet/p2/s1"
+   ],
+   "why": "the line on its main food says as much with the article’s other name for the plant; the article writes bilberry, blueberry and blaeberry"
+  },
+  {
+   "say": "An 1899 book: the grown birds eat tender shoots of the Scotch fir, rarely of the spruce, and various berries in summer; the young eat insects and worms.",
+   "on": [
+    "food1"
+   ],
+   "why": "the article’s two lines say as much of today; cut when the page passed 60 statements"
+  },
+  {
+   "say": "On short winter days it feeds almost without a break and drops a pellet at intervals of nearly 10 minutes.",
+   "on": [
+    "wp:Diet/p4/s5"
+   ],
+   "why": "the page ran long; the stones in the stomach are the better winter fact"
+  },
+  {
+   "say": "It has two appendixes that get very long in the winter months, where bacteria help to digest the plants.",
+   "on": [
+    "wp:Diet/p4/s3",
+    "wp:Diet/p4/s4"
+   ],
+   "why": "hard for a child of ten; the stones tell how it copes with winter food"
+  },
+  {
+   "say": "A study of DNA in droppings from Norway and France found a wider diet than anyone had recorded.",
+   "on": [
+    "wp:Diet/p5/s1"
+   ],
+   "why": "it names no food"
+  },
+  {
+   "say": "Chicks find their own food, but when it is cold and wet the hen has to warm them all night long and, by day, every few minutes; at about 6 weeks they can keep warm alone.",
+   "on": [
+    "wp:Hatching_and_growth/p1/s3",
+    "wp:Hatching_and_growth/p2/s1",
+    "wp:Hatching_and_growth/p3/s4"
+   ],
+   "why": "Nesting has its three tiles and the card; left out for length"
+  },
+  {
+   "say": "At 3 to 4 weeks the chicks make their first short flights.",
+   "on": [
+    "wp:Hatching_and_growth/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The clutch is full in 10 days, and the hen starts laying about three days after mating.",
+   "on": [
+    "wp:Egg-laying/p1/s1",
+    "wp:Egg-laying/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1899 book: the young are usually hatched early in June.",
+   "on": [
+    "nest2"
+   ],
+   "why": "left out for length; the book’s month on the eggs is shown"
+  },
+  {
+   "say": "In flight its feathers whistle, and it rests in short glides.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s4",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "the page ran long; the noise at take-off is the more telling"
+  },
+  {
+   "say": "Storms and heavy snow can drive the birds lower down for the winter; the range of a year can then be several square kilometres.",
+   "on": [
+    "wp:Behaviour_and_ecology/p6/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "From the start of September the families break up: the young cocks leave first, then the young hens.",
+   "on": [
+    "wp:Hatching_and_growth/p4/s1",
+    "wp:Hatching_and_growth/p4/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Lynx and wolf take grown birds; martens, bears, wild boars and foxes mostly go for the eggs and the chicks; in Sweden it is the golden eagle’s main prey.",
+   "on": [
+    "wp:Predation_and_hunting/p1/s1",
+    "wp:Predation_and_hunting/p1/s2",
+    "wp:Predation_and_hunting/p1/s3"
+   ],
+   "why": "a list of other animals; Conservation keeps to the threats the article calls most serious"
+  },
+  {
+   "say": "Where large predators are gone, small ones such as the red fox have grown in number and are a problem in places.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In 2015 it was called the UK bird likeliest to die out.",
+   "on": [
+    "wp:Status_and_conservation/p3/s2"
+   ],
+   "why": "the count of Scotland’s birds says it with numbers"
+  },
+  {
+   "say": "Poorly marked cables of ski lifts have killed birds in mountain ski areas.",
+   "on": [
+    "wp:Status_and_conservation/p3/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Mowing the heather helps blaeberry, a staple food of the bird, to thrive.",
+   "on": [
+    "wp:Status_and_conservation/p4/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It is a traditional game bird; in Scotland and Germany it has not been hunted for over 30 years.",
+   "on": [
+    "wp:Predation_and_hunting/p2/s1",
+    "wp:Predation_and_hunting/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In Ireland it was plentiful up to the 17th century; in the 18th it was wiped out.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s8"
+   ],
+   "why": "Range has its three lines; the map leaves Ireland plain"
+  },
+  {
+   "say": "An 1899 book: still abundant among the conifers of Russia, but decreasing in Poland, in northern and central Germany and in several mountain ranges.",
+   "on": [
+    "range2"
+   ],
+   "why": "the book’s words stand in the map’s legend"
+  },
+  {
+   "say": "Linnaeus described the bird in 1758 under the name it still has, Tetrao urogallus.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "Its names keeps to the English name and its story"
+  },
+  {
+   "say": "It sometimes breeds with the black grouse; the young of such pairs have a German name.",
+   "on": [
+    "wp:Hybrids/p1/s1"
+   ],
+   "why": "the page ran long"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives a cock typically 74 to 85 cm and the largest wild cocks 100 cm. The 1899 book gives an average length of 35 inches right after its description of the adult male, but its passage does not say whose length it is; shown as the bird’s average it would stand above the cock’s usual span, so it is not shown.",
+  "The wings: “typically” stands far before the cock’s wingspan in its sentence; the hedge is kept in the row’s name. Wikidata’s wingspan of 106 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside the cock’s 90 to 125 cm and is not shown; the card prints 110.",
+  "The weights: the article gives averages for cock and hen, a span for the hen, the largest wild cocks, the largest captive bird and a sample of 75 wild cocks; the ruler shows the two averages and the largest wild cocks. Wikidata’s two adult masses name the Handbook of the Birds of the World as their source, a link-only work, and are not shown; its third mass (53 gram) is marked “birth weight” and is not shown.",
+  "The clutch: Wikipedia gives an average of eight, up to 12, rarely four or five, in words that are no span; they stand as Wikipedia’s own words under “Eggs in a clutch”, with a small line that says eight is the average. The 1899 book’s “6–12 eggs” stands under it. Wikidata’s “litter size” of 7.3 is no whole number and is not shown.",
+  "Days on the eggs: Wikipedia has about 26 to 28 days, Wikidata 25 days (its source: the British Trust for Ornithology), the 1899 book about a month. Wikipedia’s stands on the face, Wikidata’s behind its “i”, the book’s in the small line on the eggs.",
+  "The name: Wikipedia derives it from Gaelic words for a horse of the woodland; the 1899 book believed in a goat of the wood and says that others preferred an old man or a horse. Both are shown, the book’s as a belief of its writer. The card’s own fact line agrees with Wikipedia.",
+  "When it died out in Scotland: Wikipedia gives 1770 to 1785 in one sentence; the 1899 book says the second half of the last century, with “appears”. The page gives no year for the loss, only the book’s 1837 for the return.",
+  "The 532: the article’s sentence gives 10,000 pairs for the 1960s and then, for 2025, the number 532 for the wild, without a unit; it does not itself name Scotland, but the sentence two before it does. The line keeps the number without a unit and cites both sentences.",
+  "The count for Europe: in the article’s sentence the word “estimated” stands before the range and may be meant of the count of birds too. A first wording gave the count flatly and a second reader doubted it; the line now says the population “is put at” 1.5 to 2 million.",
+  "The best habitat: the article’s sentence says the northern and mountain forests offer optimal habitat without human influence. A first wording left that out and was doubted; the line now keeps it.",
+  "The plant: the article writes bilberry, blueberry and blaeberry in different sentences, and Vaccinium for the kind. The page says Vaccinium plants and bilberry, as the cited sentences do.",
+  "The colours: the article’s sentences on the feathers stand in the paragraphs on the cock and on the hen but do not name the sex themselves. The page gives the male’s colours from the 1899 book, which names him, and no colours for the hen.",
+  "The map, the book’s fills: Russia, Poland and Germany are filled whole for the book’s words; the Russia of 1899 was wider than today’s, and the map’s Russia reaches the Pacific, where the article places another bird, the black-billed capercaillie. The frame is the world’s, because Russia is filled whole.",
+  "The map, Scandinavia: no area of the set has the name, and the book names no country of it; it is listed as not drawn. Norway and Sweden are filled, with Finland and Romania, for the article’s sentence on the lands with large populations (clause “named”).",
+  "The map, Switzerland and France: filled for the sentences that name them (clause “named”), each whole, though the sentences go on to name the Jura, the Swiss Alps and the Pyrenees. France is drawn as the whole land of the set, which holds its far parts overseas (French Guiana is filled on the world map), and Norway as the whole land too: the guide takes the main part only where a source names the far parts by themselves.",
+  "The map, Scotland: filled as “Lives” for the article’s sentence that has the bird found there as an introduced population (clause “named”). The generator counts “introduced” among the words that may tell a hedge; it is read here as how the birds came, not as a doubt that they live there: the bird was native, died out and was brought back. The British Islands of the book are listed as not drawn, since the book speaks there of the past; its counties of 1837 are no areas of the set.",
+  "The map, not filled: Austria, Italy and Spain (the article has only “Austrian”, “Italian” and “Spanish”, which are no names of lands as a sentence writes them), Ireland (gone since the 18th century), Denmark (prehistoric remains only), Mongolia and China (named for the other capercaillie).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same in three sentences and names no year. Germany’s own listing is shown beside it as the article’s. The words ‘extremely vulnerable’ of a later sentence, on the birds of Scotland, are no category of the Red List and are named in status_read.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number; the article says the same in a sentence, which the page cites.",
+  "The picture: the packet names no figure of the book for this bird, so the page has none and opens with its lead.",
+  "Length: 60 statements and about 1,250 words on the face, above the guide’s aim. The map with its legend of six rows and its two lines takes some 170 of them and the fixed lines of the status some 45; the cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "it names a threshold of the Red List for a decline, which the bird is not thought to come near; no other status and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p2/s8",
+   "why": "it tells when the bird died out in Ireland; it names no list and no status"
+  },
+  {
+   "on": "wp:Status_and_conservation/p4/s3",
+   "why": "the words ‘extremely vulnerable’ are no category of the Red List, and the sentence names no list; the passage is about the falling numbers in Scotland"
+  }
+ ]
+}

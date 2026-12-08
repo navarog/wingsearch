@@ -1,0 +1,26 @@
+{
+ "bird": "Gallinago delicata",
+ "files": {
+  "sections/wikipedia/Wilson%27s_snipe.html": {
+   "url": "https://en.wikipedia.org/wiki/Wilson%27s_snipe",
+   "fetched": "2026-12-06T17:00:21Z",
+   "bytes": 168480,
+   "sha256": "3dc6e6583b62aa06e3221418eefc027ce999a049aab1f3af17bb3cb4593e7790",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q64927.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q64927.json",
+   "fetched": "2026-12-05T00:42:58Z",
+   "bytes": 134199,
+   "sha256": "3943f2deaff8329010076e3ba07fbee6e6ca2c02acb117e75adcf47692f7496b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q64927.html": {
+   "url": "https://www.wikidata.org/wiki/Q64927",
+   "fetched": "2026-12-06T17:00:47Z",
+   "bytes": 495705,
+   "sha256": "135fddea55de1788b1428752d87b9c3246006dd0dcde6a22e9148f65ce112756",
+   "licence": "CC0 1.0"
+  }
+ }
+}

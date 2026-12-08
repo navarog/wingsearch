@@ -124,9 +124,10 @@ const PLACES = [
     name: 'a bird\'s note',
     letters: 'Їі',
     open: async (page: Page, baseURL: string) => {
-      // Great Crested Grebe: the note has a sentence that begins with «Їх».
+      // Great Crested Grebe: the note has a sentence that begins with «Їх». The card's own note, by its place on
+      // the page: the part about the bird, which this bird's page ends with, has notes of its own.
       await inUkrainian(page, baseURL, 'card/134')
-      await expect(page.locator('.card-detail-panel .note')).toContainText('Їх')
+      await expect(page.locator('.card-detail-panel .how .note')).toContainText('Їх')
     },
   },
   {

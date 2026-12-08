@@ -1,5 +1,6 @@
 // Whitespace and consistency checks on the bonus card text of every committed language file.
-// The files are generated from the i18n/*.xlsx workbooks by language-to-json.ipynb, so a failure
+// The files are generated from the i18n/*.xlsx workbooks by `npm run i18n` (scripts/i18n: the
+// workbooks are read into the translation memory, and the files are built from it), so a failure
 // here is fixed in the workbook and regenerated, never by editing the JSON.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'

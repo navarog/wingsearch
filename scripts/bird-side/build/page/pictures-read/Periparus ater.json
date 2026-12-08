@@ -1,0 +1,25 @@
+{
+ "bird": "Periparus ater",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf245",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a small bird, seen from the side, perched on top of a wooden fence. Its cap and throat are black, its cheek and a patch on the back of its neck are white, and leafy stems climb the fence.",
+   "agrees": true,
+   "remark": "The figure is a black-ink wood engraving of a small tit in side view, standing on the top edge of a weathered board fence; its cap and throat are black, its cheek and a patch on the nape are white, and a stem with toothed leaves and small flower clusters climbs the boards. Everything the line says can be seen and it names nothing that is absent. It leaves out that the bird faces right with its tail held out to the upper left, that the back is grey, the dark wing carries two pale bars and the underside is pale, and that the fence shows nail heads, a tuft of lichen or moss and feathery foliage behind it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  },
+  {
+   "figure": "saunders1899-leaf245",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 105, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PARIDAE (printed with the AE ligature) and the printed number 105 at the right, and the figure fills the upper half of the page, above the heading THE COAL-TITMOUSE and the text, so the page number and the place hold. I searched all four enlarged quarters, the lower corners and the fence boards included, and found no name, initials or monogram, only engraved lines of wood, leaves and lichen, so the statement that no maker's name was read holds. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-06",
+   "round": "batch-01a-pictures"
+  }
+ ]
+}

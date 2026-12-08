@@ -182,7 +182,7 @@
        }
       },
       {
-       "icon": "delapouite/plant-seed",
+       "icon": "delapouite/grain",
        "word": {
         "id": "eat2",
         "wpw": "wp:Diet/p1/s1",
@@ -190,7 +190,7 @@
        }
       }
      ],
-     "tiles_note": "A flying beetle stands for “insects”, a sprouting seed for “seeds”."
+     "tiles_note": "A flying beetle stands for “insects”."
     },
     {
      "line": {
@@ -401,6 +401,7 @@
     {
      "area": "CA-AB",
      "kind": "breeds",
+     "rule": "part",
      "word": {
       "id": "mapw1",
       "wpw": "wp:Range/p1/s2",
@@ -410,6 +411,7 @@
     {
      "area": "CA-SK",
      "kind": "breeds",
+     "rule": "part",
      "word": {
       "id": "mapw2",
       "wpw": "wp:Range/p1/s2",
@@ -419,6 +421,7 @@
     {
      "area": "CA-MB",
      "kind": "breeds",
+     "rule": "part",
      "word": {
       "id": "mapw3",
       "wpw": "wp:Range/p1/s2",

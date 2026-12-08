@@ -1,0 +1,930 @@
+{
+ "bird": "Poecile palustris",
+ "slug": "marsh-tit",
+ "name": "Marsh Tit",
+ "sources": {
+  "wikipedia": "Marsh_tit",
+  "wikidata": "Q207838"
+ },
+ "why": [
+  "The lead is the likeness to the willow tit: the article opens with it and with the year 1897, when the two were first told apart in Britain. What separates them, the bill’s edge and the voice, stands right under it; the plumage marks stand under Size and look.",
+  "Where the sources give numbers they are drawn: length against spread wings, and the ringed birds that were found again close to home. The seed store is told under Food in lines, because the build has no unit word for seeds. The map is the 1899 book’s, with eastern Asia from a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf247",
+  "alt": "An old black-and-white engraving of a small bird perched on a bare twig, seen from the side, with its head raised towards a small insect in the top corner. The top of its head is black and its cheek and underside are pale; behind it are grassy ground and, far off, trees and buildings with a tower.",
+  "credit": "From Saunders, 1899, p. 107, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The look-alike",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The marsh tit looks so like the willow tit that the two are difficult to tell apart by looks alone, above all in the United Kingdom.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Until 1897, people in the United Kingdom did not know the willow tit as a separate bird from the marsh tit.",
+      "on": [
+       "wp:Description/p5/s1",
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Two German ornithologists came upon two willow tits, wrongly labelled, among the marsh tit skins of the British Museum.",
+      "on": [
+       "wp:Description/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In a good photograph there is a reliable mark: the marsh tit’s bill has a pale cutting edge. Otherwise the two are best told apart by voice.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "11.5–12",
+        "unit": "cm",
+        "as": "11.5 to 12 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "19",
+        "unit": "cm",
+        "as": "19 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "12",
+        "unit": "g",
+        "as": "12 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The crown and nape are black, the cheeks pale, the back brown; wings and tail are greyish brown.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Against a willow tit it has a glossier black cap, a smaller black ‘bib’ and no pale panel on the wing, but none of these marks is completely reliable.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Despite the “marsh” in its name, it is found in many kinds of habitat, dry woods among them.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high up it can reach",
+       "stat": {
+        "id": "alt",
+        "fig": "1,300",
+        "unit": "m",
+        "as": "up to 1,300 m",
+        "on": [
+         "wp:Distribution_and_habitat/p5/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It breeds mostly in lowlands and likes large, damp broad-leaved woods best, often of oak or beech; wet alder woods, riverside trees, parks, gardens and orchards can serve too.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s3",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. “Insects” and “seeds” are an 1899 book’s words; “caterpillars” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Spring and summer food is mostly insects and spiders. In autumn and winter it takes seeds, thistle seeds among them, and nuts and berries.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "store1",
+      "say": "Marsh tits gather a great many seeds and store them.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "store1b",
+      "say": "Among their hiding places: under the moss and lichen of trees, inside tree stumps, in leaf litter, and on or in the ground.",
+      "on": [
+       "wp:Food_and_feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "store2",
+      "say": "Birds watched in Norway for a study ate 43 seeds an hour and hid 83.",
+      "on": [
+       "wp:Food_and_feeding/p2/s2",
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–9",
+        "unit": "eggs",
+        "as": "5–9 eggs",
+        "on": [
+         "wp:lead/p2/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "5–8 eggs",
+         "to": "5–8 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "14–16 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the chicks fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "18–21",
+        "unit": "days",
+        "as": "18–21 days",
+        "on": [
+         "wp:Breeding/p3/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Usually the nest hole is in a tree; sometimes it is in the ground or in a wall. Nest boxes may be used too.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It does not usually dig the hole itself, though it may enlarge a hollow.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nest is of moss, with a lining of hair, sometimes with a few feathers. A damp hole gets 20 cm of moss, a dry one much less.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Laid in late April or in May, the eggs are white with red speckles. Each measures 16 mm by 12 mm and weighs 1.2 g.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A marsh tit has one mate, and pairs often last for life; one pair kept together for six years.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Most keep to the territory they breed in all year round, which presumably has to do with their storing of food.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Found again under 5 km away",
+        "stat": {
+         "id": "near",
+         "fig": "85",
+         "unit": "%",
+         "as": "85%",
+         "on": [
+          "wp:Distribution_and_habitat/p4/s4"
+         ]
+        }
+       },
+       {
+        "label": "Found again over 20 km away",
+        "other": true,
+        "stat": {
+         "id": "far",
+         "fig": "1",
+         "unit": "%",
+         "as": "only 1%",
+         "on": [
+          "wp:Distribution_and_habitat/p4/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Of 108 ringed birds found again in the United Kingdom. Distances are from where each bird was first caught."
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its song is well defined, unlike that of many other tits. One bird can have over five songs and swaps between them.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "Its most typical call is an explosive “pitchou”. An 1899 book writes the alarm note as “tay, tay, tay, tay”.",
+      "on": [
+       "wp:Description/p3/s1",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-ENG",
+       "su-WLS",
+       "su-SCT"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "In England, and in suitable parts of Wales",
+       "to": "in Scotland it is local"
+      }
+     },
+     {
+      "area": "sub-western-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range3",
+       "from": "distributed throughout Central and most of Western Europe",
+       "to": "distributed throughout Central and most of Western Europe"
+      }
+     },
+     {
+      "area": [
+       "ITA",
+       "GRC"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range3",
+       "from": "it is rare in Southern Italy and Greece",
+       "to": "it is rare in Southern Italy and Greece"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "to the north of the valley of the Forth",
+       "to": "found it nesting in Strathspey"
+      },
+      "why": "a limit, which is the valley of a river, and a place whose name no area of the map’s set has; Scotland, of which the book says both, is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "down to the Pyrenees",
+       "to": "in Portugal it has not yet been identified"
+      },
+      "why": "a limit (“down to”) that is a range of mountains, and a land where the book says the bird had not yet been identified"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "in Spain, I only observed it at Granáda and Córdova",
+       "to": "as did the late Lord Lilford at Santander"
+      },
+      "why": "the book has the bird in Spain only as seen at three towns; a land named for single places is not filled for the book"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the book says less: suitable parts of Wales, Southern Italy. Spain is not filled for the book, which has the bird there only at three towns, and Central Europe, which the book names too, is not drawn by itself.",
+    "on": [
+     "nest1",
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-eastern-asia",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "eastern Asia"
+     }
+    },
+    {
+     "area": "ESP",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s2",
+      "from": "northern Spain"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are a book’s of 1899; a sentence of Wikipedia’s adds Spain and, as one area, eastern Asia. Spain and Scotland are filled whole, where the first line below names northern Spain and the south-east of Scotland, and eastern Asia whole, where that line takes the bird only from the Altai Mountains to northern Japan and the north and west of China. Western Russia, named there, is not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map4",
+     "mapw1",
+     "rng1",
+     "mapw2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives from northern Spain east to western Russia and north to the south-east of Scotland. Western Asia is a wide gap; in eastern Asia the bird is found again, from the Altai Mountains to northern Japan and the north and west of China.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a stay-at-home: over most of its range it makes short moves after breeding, but some birds of northern Europe go south in winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The marsh tit is on the United Kingdom’s own Red List, drawn up by its Joint Nature Conservation Committee, because its numbers there fell.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far UK numbers fell, 1970s to 2007",
+       "stat": {
+        "id": "fall",
+        "fig": "50",
+        "unit": "%",
+        "as": "more than 50%",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s4"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Europe alone there are from 6.1 million to 12 million marsh tits.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A marsh tit memorises where its hidden seeds lie instead of searching at random, and it tends to fetch the oldest things first.",
+      "on": [
+       "wp:Food_and_feeding/p2/s6",
+       "wp:Food_and_feeding/p2/s7"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Its hippocampus, one part of its brain, is 31% bigger than a great tit’s, though the great tit is the larger bird. In birds that store food that part is relatively bigger.",
+      "on": [
+       "wp:Food_and_feeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Often it will hang by one leg, upside down. In bushes and branches it is neat and agile, as other tits are.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1899 book says it holds seeds and beech-mast in its claw like a parrot while getting out the parts it can eat.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus named it Parus palustris in 1758. The Latin word palustris means “marshy”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1899 book calls it the Marsh-Titmouse.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Staffordshire people used to call it the ‘Saw Whetter’, for its scolding call.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Young birds look much like the adults, with cap and bib a duller black; by September they wear adult plumage.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page ran long; Size and look keeps the marks that count against the willow tit"
+  },
+  {
+   "say": "The oldest marsh tit on record in Europe lived 11 years and 11 months.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a record by itself is no fun fact, and no part had room for it"
+  },
+  {
+   "say": "One wing measures 60–70 mm; the 1899 book has 2·45 inches, which is 6.2 cm.",
+   "on": [
+    "wp:Description/p2/s2",
+    "number2"
+   ],
+   "why": "a measure for a bird in the hand; the two sources agree, and the ruler keeps to length and spread wings"
+  },
+  {
+   "say": "In Monks Wood, in England, a study found the birds needing mature trees over a layer of shrubs and keeping away from stands of young trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the general line"
+  },
+  {
+   "say": "In winter a feeding marsh tit keeps lower down in a wood than a blue tit does, a study found.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ],
+   "why": "needs “understorey” and “canopy” explained; not for a child of ten"
+  },
+  {
+   "say": "Counts in 157 woods found most marsh tits where shrubs grew thickest 2–4 metres up; where deer and the like damage that layer, a wood may come to suit them less.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "a study told over three sentences; too long for the Conservation part"
+  },
+  {
+   "say": "Why numbers fall: research suggests too few birds may survive from one year to the next; other studies blame woods less varied in structure and plants, partly through browsing deer.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "cut for length; two hedged causes that do not agree, hard to say shortly for a child"
+  },
+  {
+   "say": "Beechmast is the food it likes best, when some can be had.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2"
+   ],
+   "why": "cut for length; the 1899 book’s beech-mast stands among the fun facts"
+  },
+  {
+   "say": "An 1899 book adds berries to its food, and sunflower seeds above all other seeds.",
+   "on": [
+    "food1"
+   ],
+   "why": "berries are named in the Food line; a fourth picture was cut for length"
+  },
+  {
+   "say": "An 1899 book: it has been seen to push its bill under the scales of a Scotch fir’s rough bark and prise them off with a jerk, after insects.",
+   "on": [
+    "food1"
+   ],
+   "why": "cut for length; the claw held like a parrot’s is the better picture from the same passage"
+  },
+  {
+   "say": "Stored seeds are liable to be stolen, by marsh tits or by other species, so a bird often tries several spots before it hides one.",
+   "on": [
+    "wp:Food_and_feeding/p2/s6"
+   ],
+   "why": "cut for length; the sentence still stands behind the fun fact on memory"
+  },
+  {
+   "say": "In Sweden the storing goes on mostly from September to late February, with its peak in the first two of those months.",
+   "on": [
+    "wp:Food_and_feeding/p2/s4"
+   ],
+   "why": "a detail of one country; Food is full"
+  },
+  {
+   "say": "The nest hole may be a centimetre or two above the ground or 10 m up.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "the sentence is garbled in the pinned revision, and Nesting is full"
+  },
+  {
+   "say": "Old holes of willow tits may be taken over and made bigger.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "Nesting is full; the line on enlarging a hollow says the main thing"
+  },
+  {
+   "say": "An 1899 book lists where it nests: holes in trees, willows and alders above all, rotten stumps near the ground, behind loose bark, and burrows of rats and mice in banks.",
+   "on": [
+    "nest2"
+   ],
+   "why": "Nesting is full; the article’s line on the hole stands on the face"
+  },
+  {
+   "say": "An 1899 book: the nest is moss, wool, rabbits’ fur and hair felted together, often lined with willow-down; the eggs are white, spotted with dull red.",
+   "on": [
+    "nest4"
+   ],
+   "why": "agrees with the article’s lines on nest and eggs, which stand on the face"
+  },
+  {
+   "say": "The female sits tight and hisses when disturbed; the male helps feed the young, and in their first four days nearly all of the food is his.",
+   "on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s4"
+   ],
+   "why": "cut for length"
+  },
+  {
+   "say": "The parents feed the fledged young for one week; 1–7 days later the young are on their own; the family keeps together 11 to 15 days from the first flights.",
+   "on": [
+    "wp:Breeding/p3/s6",
+    "wp:Breeding/p3/s7"
+   ],
+   "why": "three more figures of days; Nesting shows two already"
+  },
+  {
+   "say": "Second broods are known but extremely rare in Britain.",
+   "on": [
+    "wp:Breeding/p3/s8"
+   ],
+   "why": "Nesting is full"
+  },
+  {
+   "say": "In a forest in Poland 35.5% of the nest holes on offer had a nest again the year after; in an English wood only 20% of nest boxes were taken two years running.",
+   "on": [
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "two local studies; hard to say shortly"
+  },
+  {
+   "say": "A mixed winter flock of tits rarely has over two marsh tits in it; adults go along with a passing flock but stay inside their territory.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "cut for length; the ruler of ringed birds shows how little they move"
+  },
+  {
+   "say": "Other tits make the mass movements called irruptions; marsh tits, it seems, do not.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "needs “irruption” explained, which the sentence does not do"
+  },
+  {
+   "say": "Twice in Europe a marsh tit and a willow tit are on record as having bred together.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "needs “hybrid” explained; the lead has enough on the two birds"
+  },
+  {
+   "say": "Its head is smaller and shorter than a willow tit’s, which looks bull-necked beside it.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "an impression more than a mark; Size and look has the plumage marks"
+  },
+  {
+   "say": "Its range covers about 10 million square kilometres.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "a number too big to picture; Range keeps to the lands"
+  },
+  {
+   "say": "Today its genus is Poecile, which Johann Jakob Kaup described in 1829.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "cut for length; Its names keeps the name that explains “marsh”"
+  },
+  {
+   "say": "An 1899 book finds the name somewhat misleading: the bird may often be seen in orchards and gardens, and even in pine-woods, though it is partial to rivers and to alders and willows on swampy ground.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "cut for length; Habitat says the same from the article"
+  },
+  {
+   "say": "An 1899 book: in Scotland it was not known to breed north of the Forth until 1893, when it was found nesting in Strathspey.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a note on Scotland in the 1890s; the words stand in the box “About this map”"
+  },
+  {
+   "say": "An 1899 book: in the breeding season it is more retiring than other tits.",
+   "on": [
+    "nest5"
+   ],
+   "why": "a comparison with birds the page does not show"
+  },
+  {
+   "say": "The article writes out three of its songs and a longer call that can sound like a willow tit’s.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4"
+   ],
+   "why": "songs written out are Wikipedia’s own words, and the page spends those on figures; one call is named in a line"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 11.5 to 12 cm under Description (its opening says around 12 cm), the 1899 book 4·5 inches, which is 11.4 cm and lies just under Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The weight: Wikipedia’s 12 g stands alone. Wikidata has 11.9 gram, marked “adult weight”, from a paper on body sizes: the same when rounded, and not shown. Wikidata’s other mass, 1.24 gram, is marked “birth weight” and is not shown.",
+  "The wingspan: Wikipedia’s 19 cm stands alone. Wikidata’s 19 centimetre (its source is the British Trust for Ornithology’s BirdFacts) is the same and is not shown; the card prints 18.",
+  "The clutch: Wikipedia has 5–9 (in its opening, and in words under Breeding), the 1899 book 5–8. Both are shown. Wikidata’s “litter size” is 7.1: a number with a fraction, which a page may not show as a count.",
+  "Days on the eggs: Wikipedia’s 14–16 stands alone. Wikidata’s 15 days (its source: the British Trust for Ornithology) lies inside it and is not shown.",
+  "The nest hole: the article says the bird does not usually dig its own. The 1899 book says it has been observed to hew one out; the book came out two years after the willow tit, which the article says was long taken for a marsh tit in Britain, was told apart, and no source in hand says whose habit the book describes. The book’s words are not shown.",
+  "The egg’s size: the article gives 16 mm by 12 mm; the 1899 book gives ·61 by ·47 inches inside a sentence (about 15.5 by 11.9 mm). They agree; the book’s measure is no number of the proved data and is not shown.",
+  "The subspecies: the article’s opening says between 8 and 11 are recognised, its part on taxonomy says ten. Neither is shown.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same in two sentences and names no year (status_read). A third sentence puts the bird on the United Kingdom’s own Red List: a listing by a country’s body, shown beside Wikidata’s status as the article’s.",
+  "The map, Britain: England, Wales and Scotland are each filled whole as “Lives” for one stretch of the book. The book calls the bird resident, but of Britain as a whole and in another sentence; the legend keeps to “Lives” for every land, so that Britain does not look different from the Continent, where the article has the bird sedentary too. Scotland is filled whole though the book calls the bird local there and the article has it only in the south-east. Northern Ireland and Ireland are not filled: the book does not name them.",
+  "The map, the Continent: the book’s “Western Europe” fills the map’s area of that name (Austria, Belgium, Switzerland, Germany, France, Liechtenstein, Luxembourg, Monaco, the Netherlands); “Central” Europe is no area of the set. Spain is not filled for the three towns where the book’s writers saw the bird (a land named for single places); Spain is filled whole for the article’s sentence, which names northern Spain (clause “part”). Italy and Greece are filled whole for the book’s words that it is rare in Southern Italy and Greece; the islands of Spain and Italy are filled with them. Portugal is not filled: the book says the bird had not been identified there.",
+  "The map, eastern Asia: filled as “Lives” for the article’s sentence, by the clause “named”: the map’s set has an area of that name (China, Japan, Mongolia, the two Koreas, Taiwan and more), and the sentence says the bird is present there again beyond a gap. The sentence then names only the Altai Mountains, the north of Japan and the north and west of China; these are ends and parts, and were not filled one by one. The eastern birds are taken as one half of the range, not as a cut-off population; the second reader passed the fill. The line under the map first spoke of Japan and China as filled lands; a reader doubted that, and it now speaks of eastern Asia as one area.",
+  "The map, not added from the article: western Russia (an end of the range that would stand apart from the fills); Poland, Norway and Sweden (each named only as the place of a study); northern Asia and temperate Europe (parts of continents, which would fill the continents whole). So the map shows less of Europe than the range line under it says.",
+  "The lead: the likeness to the willow tit is taken as what the bird is known for; the seed store, which the article tells at greater length, stands under Food and among the fun facts.",
+  "The seed study: the article’s sentence on Norway says only that birds were watched; the page says the same and does not call them marsh tits. A unit word for seeds is not among the build’s units, so the two numbers stand in a line and not on a ruler (a request is written).",
+  "The numbers of marsh tits in Europe are millions; a figure of the build takes no “million”, so the count stands in a line (a request is written).",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "The picture: the book’s cut at the head of the account, p. 107. No lettering and no maker’s name was read on it; the description says only what can be seen.",
+  "Length: 56 statements and about 1,080 words on the face, above the guide’s aim; the map with its legend and its three lines takes over 220 of them. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

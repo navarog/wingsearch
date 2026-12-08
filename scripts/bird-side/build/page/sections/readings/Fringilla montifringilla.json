@@ -1,0 +1,986 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the bramblings of Europe gather in big flocks. Sometimes one flock holds thousands of birds, or even millions.",
+   "key_sha256": "2da86adf831e8d5f47bcf045638d4d6b7fdcea3b2d3dfc3aedc6bc09fe33a47e",
+   "note": "Matches \"In Europe, it […]\"; the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks that large form above all when there is plenty of beech mast, the seed of beech trees.",
+   "key_sha256": "2993023df04b93f8eafb448c0b2d9a2f7dca9be2307271e022026b53d3dba6f0",
+   "note": "\"Such large gatherings […]\"; \"above all\" keeps \"especially\". The gloss \"the seed of beech trees\" only explains the term.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beech mast is not something they must have in winter. Still, a winter flock will keep on the move until it has found some.",
+   "key_sha256": "193cf2c6a3c5599d3502edef4c3fbccb354dc8e2ba710f4cd34b0450a1fa2c22",
+   "note": "Matches \"do not require […].\"",
+   "rests_on": [
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in hard winters it may be very numerous, most of all near beech woods, and that in other years it is not noticed.",
+   "key_sha256": "1c22ec4bfc103e34ac7012c3327dcde6e8e0922ae4cf996264affbcb27c0df7b",
+   "note": "Matches \"may be very numerous, especially in the vicinity of beech-woods, but in other years it is not noticed\", with the hedge \"may\" kept. The 1899 book, Saunders' Manual, is correctly named.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A small bird of the finch family, about the size of a common chaffinch and shaped much like one.",
+   "key_sha256": "c4ef87afde11d610e9dc82544260a93d459f16e87e7264dfb307a572f45ab970",
+   "note": "\"small passerine bird […]\" and \"similar in size […]\" support the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in breeding plumage is very distinctive: his belly is white, his breast orange, his upper parts dark and his head black.",
+   "key_sha256": "8d3d2797ef8ec7550e1d7d8e2df69f078f77f5c8c0c0d5550e3bb5a680da24a0",
+   "note": "Matches \"Breeding-plumaged male […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls his head, cheeks, nape and back glossy blue-black, and his throat and breast reddish-fawn.",
+   "key_sha256": "ada7cb4e4fce5659a09ebe33f4444e1961685240025b4e8f271063bce96671be",
+   "note": "Matches \"head, cheeks, nape and back glossy blue-black … throat and breast reddish-fawn-colour\" from the 1899 book, which is said of the adult male in breeding plumage.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female or a younger bird is less distinctive, and looks more like some chaffinches.",
+   "key_sha256": "c5af4cbb07de96ab9a00fc41d15269dd350ee8312d3bc84fa8fdad5e90b87811",
+   "note": "Matches \"Females and younger […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it prefers open woodland of conifers or birch.",
+   "key_sha256": "d2e9689dc7e450fb0e85307badf08e3117f11bd8b41ddeddf135ef1200f8be97",
+   "note": "Matches \"Open coniferous or […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it breeds higher up than the chaffinch does, says an 1899 book.",
+   "key_sha256": "649108811f64a2559e9743eca17be2efa0f8e2ddc2f16d3e2aa33cd22d69c7cf",
+   "note": "\"As a rule, the Brambling breeds at higher altitudes than those frequented by the Chaffinch\"; the hedge is kept and the 1899 book is correctly named.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives mostly on seeds, but in summer on insects.",
+   "key_sha256": "0ee708db93e774f120e6890b2b1162538beff6f805baa4d1595c47f8d5b24076",
+   "note": "The grounds say \"mostly eat seeds […]\". The line keeps the hedge \"mostly\" for winter.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–7 eggs",
+   "key_sha256": "bb80b56d529cca83302859181b60487d40dc4a96212c7aeebe2d02a59e021f0e",
+   "note": "The grounds say \"The clutch usually […]\". The number, span and hedge all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–12 days",
+   "key_sha256": "83b9fabf65d73984d6a5f8f848bd0124d54a0ba93913913368699c6788366841",
+   "note": "The grounds say the eggs \"are incubated by […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days till the young fledge: 13–14 days",
+   "key_sha256": "f899fe3ab0b75790555b71a71f4dcd861b391fc49f9f062acd457414849205de",
+   "note": "The grounds say the young \"fledge after 13 […]\", which matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, usually high up against the trunk of a tree.",
+   "key_sha256": "9c2b67cf921db9b3c8471815306005be0043997778d6dc40f8806156dcc6e4ec",
+   "note": "The grounds say \"usually placed high […]\" and \"It is built […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside, the nest may hold strips of birch or juniper bark, cobwebs, heather, grass and lichen. Inside is a lining of hair, soft grass and feathers.",
+   "key_sha256": "f65b06f4589425426e34a9804ac6a245c85ea1d43c6d3e22a99e9bb6d97832b6",
+   "note": "The grounds say the outer layer \"may contain lichen […]\" and that it is \"lined […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book finds the nest usually where a branch meets the stem of a birch or a fir, but sometimes in small juniper bushes, and largely made of birch bark.",
+   "key_sha256": "de2361ef59da5d9784e3d2b0a639f79a50484992ec46adbe0dba5b08aee8d773",
+   "note": "The grounds are Saunders, 1899: \"usually placed where a branch meets the stem of a birch- or fir-tree, but sometimes in small juniper bushes ... largely composed of birch-bark\". The source kind and year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are spotted and blotched with pink to rusty red, on a ground that may be anything between light blue and dark olive-brown.",
+   "key_sha256": "46fd631fd9844020f8df33d8ed619a57c3951714d2912a3f60da3eecd7dd609b",
+   "note": "The grounds say the eggs \"range from light […]\", which matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average an egg measures 19.4 mm by 14.5 mm.",
+   "key_sha256": "a8acadd0593f7b7620cf5918b5d804886f12a7f1ccb6ad21066db0f4e7f68062",
+   "note": "The grounds say \"On average they […]\". The figures and the hedge \"on average\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The brambling is almost wholly a migrant.",
+   "key_sha256": "81145061902be514945d81d81a30842e124c29038db7187cbf80144f02fcde17",
+   "note": "The grounds say \"almost entirely migratory\". The line's \"almost wholly a migrant\" keeps the hedge.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: every year many reach the north-east coast of England all through October, and by the middle of March almost all have gone back to their breeding grounds in the north.",
+   "key_sha256": "bc0444c801c8b956fabe93c6e36f50abd90aefac4b4052bfd89cfc3a9cdefae6",
+   "note": "Saunders 1899: \"Throughout October many arrive annually on the north-east coast of England\" and \"By the middle of March almost all have returned to their northern breeding-grounds\". The line follows both, and leaving out the Humber detail and the exceptions is no fault.",
+   "rests_on": [
+    "voice1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that several pairs generally breed in company.",
+   "key_sha256": "fc2c1ff1a3e116a8447cac60e879838268e8b88c03b97d556a970378b2156d08",
+   "note": "Saunders 1899: \"Several pairs generally breed in company.\" The line keeps the hedge \"generally\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg is laid each day. Once the last is laid the female sits on them, and when the young hatch both parents feed and care for them.",
+   "key_sha256": "b5a76fb2a142f074722e89cdb8854247c5eef5335a46bf72b29e9b3ff262cfa1",
+   "note": "\"The eggs are […]\". The line adds nothing to these.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "voice",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives its call note as a harsh “chib”. The male in the breeding season, it says, utters a long “cree”, wearisome and often repeated, much louder than the greenfinch’s.",
+   "key_sha256": "acc37114b431eea766092a61a5f42541fa9ba5513ddadd6c93344f1401c3ce7e",
+   "note": "Saunders 1899: \"The call-note is a harsh chib; the male during the breeding-season utters a long, wearisome and oft-repeated cree, much louder than that of the Greenfinch.\" The line matches closely.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s “Northern India”, Turkey for its “Asia Minor”, England for its north-east coast. The breeding forests “from Norway to Kamchatka” and the African side of the Mediterranean are not drawn: “About this map” says why.",
+   "key_sha256": "d6cdf5877fab252d7229fe7ada41b8fe01681b9460ebced1a396272b2dd0dc11",
+   "note": "The map statement shows India, Turkey and England filled, with the Norway–Kamchatka forests and the African side of the Mediterranean under \"not drawn\". The book's \"Northern India\" covers only part of India, which the rule allows.",
+   "rests_on": [
+    "habitat3",
+    "voice1",
+    "nest1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it is widespread in forests, from northern Europe eastward right across the Palearctic.",
+   "key_sha256": "c20039996a9209a8aebf135e07c11a2f4034551c7ce2d20ff6f78b3f8328e114",
+   "note": "\"widespread, in the […]\". The line's \"right across\" stays within \"across\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book has it breeding in forests from Norway to Kamchatka.",
+   "key_sha256": "666b26e1f1e338249feac8f46def58a9fea952ff07380b75a0a02a95b0e6784c",
+   "note": "Saunders 1899: \"it breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka\". Leaving out the kind of forest is no fault.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its winter lands: Japan and China, the north of India and of Pakistan, North Africa and southern Europe.",
+   "key_sha256": "835bc6961e4a6299314c09119535204eac6aef989eb82d2d2a488a0d9a556216",
+   "note": "\"wintering in southern […]\". The line has the same six places, with \"northern\" kept for both India and Pakistan.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are about 100 million to 200 million bramblings in the world, and their number is going down.",
+   "key_sha256": "96ead2f0516057c066de6474a4999126bdc23d2a53c2833f5a6949ce34fc7976",
+   "note": "\"about 100 to […]\". The line keeps \"about\" and the span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nests can fall prey to the Siberian jay and to the carrion crow.",
+   "key_sha256": "21acbe80ac49223471b77069308e71698d2bd0a6c0312dbd8f23e1b58c2ebdef",
+   "note": "\"The nests can […] ... and the Siberian jay\". The line keeps \"can\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common cuckoo is often a parasite of its nests.",
+   "key_sha256": "89e0c8bc1f5390bd1d05ce6abd0a075143edec07a728ece374c14ef637b4a4aa",
+   "note": "The grounds say \"The nest are […]\". The line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn and winter the black feathers of its head and back have wide reddish-brown edges. In spring the edges are shed, an 1899 book says.",
+   "key_sha256": "067400a15a53ceff669da2d043a35a36afa454fead11749433acaa97b525a86c",
+   "note": "The grounds say \"In autumn and winter the black feathers of the head and back have ample margins of reddish-brown ... which are shed in spring\". The source is Saunders' 1899 book, as the line says.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that its woodcut shows the bird like this.",
+   "key_sha256": "e04bf28fab5e5c0bcbaf0a47b843a87abd492bec8edf9f7bd15d59ce5284f2bb",
+   "note": "The book's words \"(as represented in the woodcut)\" refer to the autumn and winter reddish-brown margins, which is what \"like this\" points back to.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird has no connection with the common blackberry, or bramble. So where the name “brambling” comes from is uncertain.",
+   "key_sha256": "9c12932029d204f4b855b3171ee770992944b450b47b7af6e77fe7db7be13471",
+   "note": "The grounds say \"The etymology of […]\". \"No connection\" is a plain rewording of \"not associated\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bramblings often stray into Alaska on migration, and scattered records of the bird come from across the north of the United States and the south of Canada.",
+   "key_sha256": "3909a86903ef84403bb317c21a7d318a9e3f4a2917198be7affc018d7035aa64",
+   "note": "The grounds say \"It frequently strays […]\". \"Often\" renders \"frequently\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names it has had: mountain finch, and cock o’ the north.",
+   "key_sha256": "36911a60959285f07aaa51a6a215e50f0d22b91b806f43647a06057bbe0df62f",
+   "note": "The grounds say \"It has also […]\". Saunders also gives \"Mountain-Finch\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus listed it in 1758 under the scientific name it still has, Fringilla montifringilla.",
+   "key_sha256": "92397824c066920ae549788f7ea61ac26622ad94854011291dcf13fd60a090d5",
+   "note": "The grounds say \"In 1758 Linnaeus […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Montifringilla joins the Latin words for mountain and for finch.",
+   "key_sha256": "09b352d70fc5e0b2044b2eefe9f9fa333423b0293948feca13c1230f7dcfeb02",
+   "note": "The grounds say \"Montifringilla is from […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Turner, an English naturalist, used the name “bramlyng” in 1544. The spelling of today, “brambling”, came into use later that century.",
+   "key_sha256": "55c3d20df3cc0c423a8761970fdd2bd3f0e592cea7363fe82ca165181a6a445c",
+   "note": "The grounds say \"bramlyng\" \"was used in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1899 book’s.",
+   "key_sha256": "8031e6c4011798125554602f5f9042966391d768bcf7d196523f6d68785e399c",
+   "note": "Both \"insects\" and \"seeds\" appear in Saunders 1899: \"Its food consists of insects, small seeds\". The picture is a scarab beetle used as a stand-in for insects, which the line states correctly.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka”, and the map does not draw it: the two ends of a stretch (“from … to …”), and forests that no area of the map’s set names.",
+   "key_sha256": "c60a29dff0f3e44df7f940dedbfd5c2a89d89af66ace8011e45bd8e34f1a71a0",
+   "note": "The book says \"breeds throughout the sub-Arctic pine and birch forests, from Norway to Kamchatka\". That is the two ends of a stretch plus forests, so leaving it undrawn is a fair account.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it is only in very severe winters that it pushes its wanderings to the African side of the Mediterranean”, and the map does not draw it: the book has it there only in very severe winters, and a shore named by its sea is no area of the map’s set.",
+   "key_sha256": "0aeafa41649b6876f86b7cc295f9663e217a9d7f4ac579455575db4ead6d9464",
+   "note": "The book says \"it is only in very severe winters that it pushes its wanderings to the African side of the Mediterranean\". This is a hedged, exceptional occurrence on a shore named by its sea, so the note describes it correctly.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in Cornwall and Wales its appearance is very uncertain”, and the map does not draw it: the book calls its appearance there very uncertain, so neither gets a fill of its own; and Cornwall is no area of the map’s set.",
+   "key_sha256": "f3b20dd9e0b4147cfd2418ceb2975b30d78de9f9df2125e11e5ec02c2996e747",
+   "note": "The book says \"in Cornwall and Wales its appearance is very uncertain\". The note keeps that uncertainty and gives it as the reason neither place gets its own fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1899, but for Pakistan (Wikipedia’s). “Lives” stands for the book’s “on migration”. Nothing is marked “Breeds”: of the breeding forests the book names only the two ends, Norway and Kamchatka. North Africa, in the last line below, is not drawn.",
+   "key_sha256": "4ac27dda56ecab9d0380caa26937a92b44830f0140f611b288670c6ff89be68d",
+   "note": "The map's own listing bears the note out. Lives is Japan, China, India, Turkey and Europe for the book's \"on migration it occurs in…\"; Winters adds England, plus Pakistan from Wikipedia's \"northern Pakistan\". Nothing is marked Breeds, since the book gives only \"from Norway to Kamchatka\", and Wikipedia's \"North Africa\" is not drawn.",
+   "rests_on": [
+    "habitat3",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3ee084bcc90d84c2867952bd4b194e3d77faeb1555a3ce088df8cc0be4575e87",
+   "note": "The book says \"on migration it occurs in Japan\". Japan is named, and \"occurs\" carries the Lives fill.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d4d1940adc18b8d78dfffbfe15e6407807c97cb69c03af47c8b9e52cf7984bcf",
+   "note": "The book says \"on migration it occurs in … China\". The book's China is the same land as the map's People's Republic of China, and \"occurs\" carries Lives.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec91fa7fc116054739e09bbfc93add060ff603fbb3354ffa3291f21ad43002eb",
+   "note": "The book says \"occurs in … Northern India\". It means only part of India, which the rule allows when filling the whole area.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8f16b3588508830a9c801193adbe4592cfc48327f7c325a3b1b0e39f030002e0",
+   "note": "The book says \"occurs in … Asia Minor and the whole of Europe\". Asia Minor is an older name for Anatolia, part of Turkey, and European Thrace is covered by \"the whole of Europe\".",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “on migration it occurs in Japan, China, Northern India, Asia Minor and the whole of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "90b4f374e06123541b130f4233c58424f30f1b6b6f86ad48c92400ecc1ae6ce8",
+   "note": "The book says \"on migration it occurs in … the whole of Europe\". That covers every land the area holds, and \"occurs\" carries Lives.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “Throughout October many arrive annually on the north-east coast of England, especially the Humber district”. The legend’s word rests on: “By the middle of March almost all have returned to their northern breeding-grounds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c21ba87a7361031f07617fd4cbc742f06c1eef7b3e6b56007db452c06a243b06",
+   "note": "The book says \"Throughout October many arrive annually on the north-east coast of England\" and \"By the middle of March almost all have returned to their northern breeding-grounds\". Together these say it spends the winter in England; the north-east coast is only part of England, which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Winters”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4959bea95e44c76aadd5b7030fb37938099302a831d8d2755b356c19ea6d642b",
+   "note": "The sentence says it is migratory […] ... northern Pakistan\", so filling Pakistan under Winters is carried. Under the page's rule a named part fills the whole land, though the source means only the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The great winter flocks",
+   "key_sha256": "7da741fdd9293497986ac421290b901f7c2dec92940006f98c69ca5a785dbc9e",
+   "note": "The grounds say \"it forms large […]\", which carries \"great winter flocks\".",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "c4c9b422ba15da75526e4c714341d8f64258e5defb56c3c4a5463f11c0339852",
+   "note": "The figure stands on \"Length 6·1 in.\", which is about 15.5 cm, so \"How long\" names it rightly.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book’s measure.",
+   "key_sha256": "23c1ad88ca130294a3f6c5b602c9eb4aaa7d197fe2a7c74f6084f4fe6acde1a7",
+   "note": "The figure comes from Saunders, An Illustrated Manual of British Birds, 1899, p. 186, which is an 1899 book.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "295b956bfbe113a6d6b84f578cc9c289a93d96b30610c77b53d565db6ee1e5e8",
+   "note": "Wikidata gives \"wingspan: 0.27 metre\", and \"Wings spread\" names the wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "47e4efed292bb2d5a257543f3316e495d71ef94eceaaf0a4435b72178b153e9a",
+   "note": "The figure is Wikidata's statement \"wingspan: 0.27 metre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "08b21804a3fe943713aad39116462c0b1cadd71ea6b04626bbb8d0641b1ffbf6",
+   "note": "Wikidata gives \"mass: 22 gram\", and \"How heavy\" names that figure.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure, for an adult.",
+   "key_sha256": "a1869fecdff4664a740094e36daf9a0df5295f3519cf8886578c7d68e214e9ad",
+   "note": "Wikidata marks the mass with the role \"adult weight\", so \"for an adult\" is carried.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "434daafceaaeb386ce1c74bf1d883b7e649b8fdd7f1317c24cea50ab7f752f8a",
+   "note": "The part holds length, wingspan, mass and descriptions of plumage and shape (\"similar in size […]\"). \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "len",
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "nest5",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "dc32190da6e22b41652c9b9f58fc7886fe0497baef06d35d660e88e1217cf5f0",
+   "note": "The quoted \"6–7 in number\" is from Saunders, An Illustrated Manual of British Birds, 1899, p. 186.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "17e08b64c7bf0b9f18b9b3de6a07cdfb3c38f01ff8e2e19cdd8dec857c121227",
+   "note": "Wikidata's item Q188877 gives 'egg incubation period: 11 day', so 'Wikidata has:' over '11 days' claims nothing more.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which matches the label and the 'bowl' under it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "36a473abac6aa3dff9b00686d1ec9c60187cd777f382b7fb966c7adacfe1fe33",
+   "note": "The lines under the title cover migration ('almost entirely migratory', arrivals in October, return by March), breeding in company, egg-laying and care of the young, and the call note 'chib' and song 'cree'. All of these are behaviour or voice, so the title claims no more than what stands under it.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "voice1",
+    "nest1",
+    "habits3",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "A male’s length, in an 1899 book",
+   "key_sha256": "d35ac4ac40869c9a94eb130fe8f523651bd26fa0ae672cce60d857cc9818d6dc",
+   "note": "The ground says only \"Length 6·1 in.\" and does not say it is the male's. The conversion to 15.5 cm is right, but \"A male's\" is not carried by the quoted words.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "One of his wings, in that book",
+   "key_sha256": "59383f4ce76f6636a5c43e92f149d7cf6e2c13471edb2f34e3d5718ac13a739e",
+   "note": "The ground says only \"wing 3·6 in.\" (9.1 cm is right) and does not say whose wing. \"his\" assumes the male, which the quoted words do not state.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "The great winter flocks",
+   "key_sha256": "a91a729d7f09c1cf9a8bf564054dfd8f1a1621cf5adac1c08f556c65e6f42194",
+   "note": "The part under the title is about winter flocks: \"forms large flocks […]\". \"great winter flocks\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "habitat1",
+    "len",
+    "wing"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "621",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ad9595dd11ff276011b795c410461730c476c9b39c8a182f220cd6ed8fd6cb10",
+   "note": "What stands under the title is wingspan, mass, \"similar in size […]\" and plumage descriptions, all of them size or look.",
+   "rests_on": [
+    "wd:P2050",
+    "wd:P2067:2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "nest5",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "622",
+   "verdict": "true",
+   "line": "Its length, in an 1899 book",
+   "key_sha256": "198d045d5a50d7ceebe244d632b65e27394ffb523b80e5d99c9d57d40307aa3b",
+   "note": "The book (Saunders, An Illustrated Manual of British Birds, 1899) gives \"Length 6·1 in.\", which is about 15.5 cm. The label names the right kind of source and year.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "622",
+   "verdict": "true",
+   "line": "One wing, in that book",
+   "key_sha256": "89fca139805bbc3b3be9beb2709eb4af80f99ff4ebe315547e0d1e6b0665319a",
+   "note": "The same 1899 book gives \"wing 3·6 in.\", which is about 9.1 cm. The figure is the length of one wing, not the wingspan, so the label claims no more than the book says.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "631",
+   "verdict": "true",
+   "line": "An 1899 book on British birds says that in hard winters it may be very numerous, most of all near beech woods, and that in other years it is not noticed.",
+   "key_sha256": "fde404478e1ab93bc1f32f407fa1541ad53e70bcc957a030a6c005a3f04ccecd",
+   "note": "The line keeps the hedge 'may be very numerous', renders 'especially in the vicinity of beech-woods' as 'most of all near beech woods', and keeps 'in other years it is not noticed'. The 1899 Saunders manual of British birds is correctly named, and leaving out Cornwall and Wales is allowed.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Fringilla montifringilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "631",
+   "verdict": "true",
+   "line": "The great winter flocks",
+   "key_sha256": "583544aca1ebc276d84331f3cf53187a16b1591283fec2eb5e2b9f79aaffd334",
+   "note": "The title rests on 'it forms large […]', which carries 'great winter flocks'. The rest of the part (beech mast, the 1899 book on hard winters) is about those winter flocks, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4",
+    "habitat1",
+    "len",
+    "wing"
+   ]
+  }
+ ]
+}

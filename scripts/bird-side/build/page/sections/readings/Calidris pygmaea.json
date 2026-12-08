@@ -1,0 +1,997 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What most sets this small wader apart is its bill, which is shaped like a spatula.",
+   "key_sha256": "354cf088ffff75f4e80e61dd4888be17a2db890c478c133dd150147a16902b62",
+   "note": "Grounds: \"The most distinctive […]\" and \"a small wader\". \"Shaped like a spatula\" is a plain rewording of \"spatulate\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 19–24 mm",
+   "key_sha256": "6c8aef4d48a85899fe1dcfc705fc5310dc54e8d878bfbe3e251c689835ea52ef",
+   "note": "Grounds: \"bill 19–24 mm\". Number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "tip",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill tip, across: 10–12 mm",
+   "key_sha256": "5bedbe1a30978763b1da235157ebf648e2daa02f43c1b548f7b46b96fe7e6506",
+   "note": "Grounds: \"bill tip breadth […]\". \"Across\" is a fair word for breadth.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "feed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds while walking: head held low, bill swinging from one side to the other.",
+   "key_sha256": "6ab2eb7cf3bf33f841fd4c66253d78bff2daa0eb771eb7e92a68754733eab826",
+   "note": "Grounds: \"a side-to […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "sifter1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the bill a “singular instrument” and guesses that it probably works as a sifter or strainer, rather than as a shovel, when the bird dabbles in soft mire.",
+   "key_sha256": "53605a2545da65cb6350a1ee060c525a64a7878cbaa30edffc4888aae8eec47f",
+   "note": "Grounds (Coues, 1903): \"this singular instrument probably acting as a sifter or strainer rather than as a shovel, in dabbling in soft mire\". The hedge \"probably\" is kept and the year and kind of source match.",
+   "rests_on": [
+    "bill",
+    "spoon",
+    "sifter"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 14–16 cm",
+   "key_sha256": "eb7d4a043c86bd3efafab1bfd276cfb3b436fe32beffa9c2432ffb5bafdb6aae",
+   "note": "Grounds: \"It is 14 […].\" The figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing: 98–106 mm",
+   "key_sha256": "9c704ebc04f20c82584d80ea7cd19ccb3c339969961244bf71592a0dfe05a184",
+   "note": "Grounds: \"wing 98–106 mm\". The figure matches.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a grown bird is red-brown on the head, the neck and the breast, streaked with dark brown. Above it is blackish, the feathers fringed with pale rufous and buff.",
+   "key_sha256": "28ce7c04f40eec3208b58a4f64809aed7356e716cc31f847555c142374563ff2",
+   "note": "Grounds: \"red-brown head […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird outside the breeding season has none of the reddish colour; its upperparts are a pale brownish grey. Below, the bird is white, and its legs are black.",
+   "key_sha256": "04c69d315970e9dc4181648cced07b6726a6f8108f4a5493f85e7a298b1da5aa",
+   "note": "Grounds: \"Non-breeding adults […]\" and \"The underparts are […].\" The second ground speaks of the bird in general, so it also holds for the non-breeding adult.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes one grown female in breeding plumage. She looked like a stint and was little bigger. Her upper feathers were black, with light chestnut-red edges and mostly greyish-white tips; her crown was streaked with reddish and black.",
+   "key_sha256": "6bcc39270a2620a5e9c7fc2f82542cb2b5492dd4aec8c796d0878b661de9fbfc",
+   "note": "Grounds (Coues, 1903): \"General appearance of a Stint … and size little greater\", \"feathers being black, with indented light chestnut-red edgings, and mostly grayish-white tips; crown simply streaked with reddish and black\". \"One\" female is carried by \"Described from No. 92,281\"; the hedge \"mostly\" is kept.",
+   "rests_on": [
+    "like",
+    "upper",
+    "nelson"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "book1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below she was white, with bright chestnut laid over the whole throat, the breast and the sides of the neck, and with dusky spots behind that on the breast and on the sides of the body. Her bill and feet were black.",
+   "key_sha256": "759faa167595027efd7e0885265912df20f914b49213825d6a1bf53f6eee3aa1",
+   "note": "Matches 'Under parts white; whole throat, breast, and sides of neck overlaid with bright chestnut; breast behind this colored area, and sides of body, spotted with dusky' and 'Bill and feet black'. It is said of the adult female in breeding plumage, as in the 1903 Coues source.",
+   "rests_on": [
+    "chest",
+    "billfeet"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on sea coasts and on the land just behind them.",
+   "key_sha256": "3c3b7b4904f34cf297926140258a6cc3c825d1e564a2b730916738332b5a90a1",
+   "note": "'breeding habitat is […]' is carried. The line leaves out the places, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "lost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Key habitat destroyed in China and the two Koreas: up to 65%",
+   "key_sha256": "3e7571e579946e460fe740134182c9a9cb0569d92476ea2dece8f5a7a15b7424",
+   "note": "'up to 65 […]'. The hedge 'up to' is kept, and 'the two Koreas' means South and North Korea.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Saemangeum in South Korea has been an important staging area on migration. Part of it is reclaimed already, and the wetlands still left there are seriously threatened with the same before long.",
+   "key_sha256": "d4f7811ee406fe38fa71e874730a341df944a9de9f39e3d9eab12e41ebe41033",
+   "note": "'important staging area […]'. 'Migration staging point' carries 'on migration'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the tundra it eats moss, and small animals as well, such as spiders, beetles, flies and mosquitoes.",
+   "key_sha256": "e5ccac24098e7bfe6b16631727c4dca9d885b9ae9a8f4347bf63c623e1b2c3e8",
+   "note": "'feed on the […]'. The line keeps the same items and the same loose link to the tundra.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At certain times it also eats sea animals without backbones, such as worms and shrimp.",
+   "key_sha256": "cae1ccaf1e44ef0879a4c9f92676df2f3e8d902507d6bb5fa7f37f3099dd5862",
+   "note": "'At certain points […]'. The hedge 'at certain times' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in June and July. The nest is on tundra near the coast, at a grassy place close to freshwater pools.",
+   "key_sha256": "7a7c6fc21ee9cd0e5483c6baef04eada4838a9d0f7d07b2734e8f28934aa2bab",
+   "note": "'nests in June […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Headstarting means that eggs are hatched artificially and the young are reared in captivity. Taking the eggs away was expected to make the parents rear a second clutch.",
+   "key_sha256": "0d68b98013ce264fe27f489d14d93001ee6aaa5328f9c4806c29b2ee53bf5f00",
+   "note": "'Artificial incubation and […]'. 'Expected' is kept.",
+   "rests_on": [
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "surv-a",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Survival rate before: under 25%",
+   "key_sha256": "59d51f58264eba3f0f289d8c2536a70c713aee75fd5a4bf72fbe54dc63e8489e",
+   "note": "'increase survival rates […]%'. 'Under 25%' is the starting rate.",
+   "rests_on": [
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "surv-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Expected with headstarting: over 75%",
+   "key_sha256": "0ad9293be79420bcc3a5b473b9a894f24e576aef0c2ff23bd265df6001cccfeb",
+   "note": "'were expected to […] ... to over 75%'. The name keeps 'expected' and ties the figure to headstarting.",
+   "rests_on": [
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two of its contact calls are a “preep”, which is quiet, and a “wheer”, which is shrill.",
+   "key_sha256": "77bf8302ee0deae817af5c1e55c5d25b2724b1355b84f9d243dce89f9871827b",
+   "note": "The source says the calls \"include a quiet […]\", so \"two of its contact calls\" keeps the open-endedness.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In display it sings an on-and-off buzzing and falling trill: “preer-prr-prr”.",
+   "key_sha256": "ba2663d115510fe98641f28c2984f19725c2821f0b401f120d6eaa6802295a01",
+   "note": "\"Intermittent buzzing and […]\" given \"during display\" is rendered faithfully as on-and-off and falling.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s display flight has short hovers, circling and fast dives, and he sings as he flies.",
+   "key_sha256": "878d552c147b15e2585ff1c6e321cf48962a3f72a61af3cf342fc339f3288474",
+   "note": "\"Display flight of […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Asia is filled whole; India, which the book names specially, lies inside it. Russia in Asia and Alaska are filled whole as “Breeds”, though the book names only an Arctic coast of each.",
+   "key_sha256": "e50bf0ac13bf182712f406cdc770e13777d71a06b5a4e5d17361c06a0123a7e5",
+   "note": "Coues names \"Asia, especially India\" and breeding on \"the eastern Arctic coast of Siberia\" and \"the Arctic coast of Alaska\". Filling whole areas for a part is allowed under the rule, and the line says openly that only an Arctic coast of each is named.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds beside the Bering Sea: along the shores of the Chukchi Peninsula and in the land just behind them, and southwards from there along Kamchatka’s isthmus.",
+   "key_sha256": "c4b194610d361812b273ccb49815fc5101ad421ee02ace432cc8769d2e4853b3",
+   "note": "The grounds give \"breeds on the […]\", which the line follows.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breeding on the eastern Arctic coast of Siberia, and on the Arctic coast of Alaska as well.",
+   "key_sha256": "41b51b50bed2b1cfb53ed02c39c6247a90fa84e86b5684bbde81d38c55a5693d",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main winter grounds lie in the south and southeast of Asia. To get there it goes down the Pacific coast, passing Japan, Korea and China.",
+   "key_sha256": "dcb637b9949d6cb20ec13d7d31af7ad025ed88a52d071a97043d6b33845b9fed",
+   "note": "\"Migrates down the […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book tells of “the original North American record”: a specimen in the Barrow collection, taken in the summer of 1849 by Captain Moore of the ship “Plover” on Choris Peninsula, Kotzebue Sound, Alaska.",
+   "key_sha256": "efceff5a18d0c337680d20c8705af9d4360436a92c6e0f4ab281a11722114bf9",
+   "note": "The 1903 book refers to \"the original North American record of this specimen, in the Barrow collection, taken in summer of 1849 by Captain Moore of the ship 'Plover,' on Choris Peninsula, Kotzebue Sound, Alaska\"; the line matches it.",
+   "rests_on": [
+    "moore"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s own description was made from No. 92,281 of the Smithsonian’s museum: Plover Bay, eastern Siberia, 26 June 1881, E. W. Nelson.",
+   "key_sha256": "6a264209ed44eb23ac55b64c2c80ff7800c5f59ae719f0247726d0e5394eee30",
+   "note": "\"Described from No. 92,281, Mus. Smiths. Inst., Plover Bay, E. Siberia, June 26, 1881, E. W. Nelson\" matches the line.",
+   "rests_on": [
+    "nelson"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN classed it as Endangered before; in 2008 it was moved up to Critically Endangered.",
+   "key_sha256": "fbbe8b6c052b29844efeb346407e04645c94f39f12c68a9dd97216defa9781e7",
+   "note": "The grounds say \"Formerly classified as […]\" and \"reclassified to Critically […]\".",
+   "rests_on": [
+    "wp:Conservation/p3/s1",
+    "wp:Conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "pairs-a",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimate for 2009–2010: 120–200 pairs",
+   "key_sha256": "1073971164a30a40e32b2b3d5c110a05a0d48d098a81914af6bd2ffb7f2184cd",
+   "note": "The ground says \"estimated at only […]\"; the number, unit, span and the word estimate all match.",
+   "rests_on": [
+    "wp:Conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "pairs-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimate for 2016, at most: 228 pairs",
+   "key_sha256": "415abb55e8e405f50ce8d3d4fc2377d0c4f271bc2f1f3a00f18e3463d450aefe",
+   "note": "The ground says \"As of 2016 … estimated … or at maximum […]\"; \"at most\" keeps the source's \"at maximum\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "pop1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By 2000 the breeding population was put at 350–500. The estimate for 2016 was 240–456 mature birds in the whole world.",
+   "key_sha256": "27a4314e8b0ed8e31a7775dd52e4b484d351b92a0f601daa691432535b94f9cf",
+   "note": "The ground has \"By 2000, the […] … was 350–500\" and \"As of 2016 […]\"; both figures and the hedge \"estimated\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "pop1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is said that breeding birds have become markedly fewer since the 1970s.",
+   "key_sha256": "72032b0f4c5779b094f3a22f9a5ae0585e8642bddc26ade6d5cf7279cd5d1d14",
+   "note": "The hedge \"it is said\" and \"since the 1970 […]\" are kept; \"markedly fewer\" is a plainer wording of the same thing.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two main threats: its breeding grounds are losing habitat, and tidal flats are being lost along its migration route and in its winter range.",
+   "key_sha256": "126fb934cea6cbfc4742d7114fea3a9bf3084c8663a30a9729c23c8e1c9d9493",
+   "note": "The ground says \"The main threats … are habitat loss […]\"; it names exactly two threats, and the line gives the same two.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Traditional bird trappers in Burma hunt it too: a study of 2010 suggests this is one of the chief causes of its decline.",
+   "key_sha256": "a19df4265b03fade2630027a59589e92b5b412a558d48c7250801e8c5ba2b86c",
+   "note": "The ground says \"A 2010 study […]\"; the line keeps \"suggests\", and \"one of the chief causes\" matches \"a primary cause\".",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen of these sandpipers arrived at a Wildfowl and Wetlands Trust reserve at Slimbridge, in the United Kingdom, in November 2011. A breeding programme was to start with them.",
+   "key_sha256": "59983c5b353844c15896791ea2953fe839d848d3837c7b066409978b1a704818",
+   "note": "The ground has \"In November 2011, thirteen … arrived at the … WWT reserve in Slimbridge … United Kingdom to […]\"; leaving out Gloucestershire is no fault.",
+   "rests_on": [
+    "wp:Conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They had hatched from eggs gathered on remote tundra in north-eastern Russia. Before the 8,000 km journey they spent 60 days in quarantine at Moscow Zoo.",
+   "key_sha256": "316f01a751d2f12f0b2da943dccaf83a254510c7b1644a7dd9370f345e412c17",
+   "note": "The ground says \"hatched from eggs […]\"; all of it is kept.",
+   "rests_on": [
+    "wp:Conservation/p4/s1",
+    "wp:Conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1884, writes the author of a 1903 book, only some 25 to 30 specimens of this bird were known, mostly from India. By 1903 others had been taken, but it was still a rare bird in collections.",
+   "key_sha256": "3202685c3be1ac7457965ef06ac5a85a9b11fdd48c3fa5dba7c4b179869d26ee",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says that in 1884 \"only some 25–30 specimens were known, mostly from India … others have since been taken, but the bird is still a rare one in collections\". The kind of source, the year and the hedges are right.",
+   "rests_on": [
+    "rare"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1758 Carl Linnaeus proposed the scientific name Platalea pygmea for it. Sven Nilsson moved it to Eurynorhynchus in 1821.",
+   "key_sha256": "2de11325e8d7ced2f03d1c484b418016f76a8de6d809f28ac8bc123831b869b7",
+   "note": "The grounds say \"Platalea pygmea was […]\" and \"moved to Eurynorhynchus […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is counted among the calidrid sandpipers. Its closest relative in the genus Calidris is the red-necked stint.",
+   "key_sha256": "d9d6c11d7db59badda128866fa7ad72ffd284d163877735ec07dcf9b61e70612",
+   "note": "The line restates \"It is now […]\" and \"Within the genus Calidris ... most closely related […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it as “E. pygmæus” and explains that pygmæus is Latin for dwarf. Beside “Spoon-billed Sandpiper” it gives one more English name: “Spathebill”.",
+   "key_sha256": "b4c62b01adb2651777ce798a3985415f0d5841a3fee5c0a4f8c1ec3266a2ceef",
+   "note": "The book prints \"E. pygmæ'us. (Lat. pygmæus, dwarf ...) Spoon-billed Sandpiper. Spathebill.\" The year 1903 matches the citation.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under its two pictures a 1903 book prints the name in two ways: “Spoon-billed Sandpiper” and “Spoon-bill Sandpiper”.",
+   "key_sha256": "27dc7803ad559bb6fafb686762f653c1b69a9dbb1f998430de70b5db5ae30f76",
+   "note": "The captions read \"Fig. 568. — Spoon-billed Sandpiper\" and \"Fig. 569. — Spoon-bill Sandpiper\", the two figures of the 1903 book.",
+   "rests_on": [
+    "cap568",
+    "cap569"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Spoon-billed sandpiper”, the revision of 23 November 2026: no sentence, list, caption or box gives a weight. Wikidata, item Q28065684, as it stood on 21 August 2026: no mass. Coues, 1903, pp. 812–813, the passages of the bird’s account: a length, the bill and its spoon; no weight.",
+   "key_sha256": "e1ccb8fc794a27c54089c35b490426b7c1cef7212800b8374fbd373aa2a920da",
+   "note": "No sentence, list, caption or box of the article gives a weight. Wikidata has no P2067. The book passages give only a length, the bill and the spoon."
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Spoon-billed sandpiper”, the revision of 23 November 2026: its list of measurements has the wing (98–106 mm), which is one wing and not the spread of both. Wikidata, item Q28065684, as it stood on 21 August 2026: no wingspan. Coues, 1903, pp. 812–813, the passages of the bird’s account: no measure of a wing.",
+   "key_sha256": "1da0c6071e3f7bb1dc7114d53b2b46fffb49a7bda9d9a0a676db404e3b27648d",
+   "note": "The article has only \"wing 98–106 mm\" among its measurements, and it stands in a sentence rather than a list; that wording is minor. No wingspan appears in the article, in Wikidata (no P2050) or in the book passages."
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how many eggs are in a clutch. Wikipedia speaks once of a second clutch and gives no number of eggs. Read for it: Wikipedia, “Spoon-billed sandpiper”, the revision of 23 November 2026: the word “clutch” stands once, in the section Conservation, where taking eggs is expected to bring a second clutch; no sentence, list or caption says how many eggs a clutch has. Wikidata, item Q28065684, as it stood on 21 August 2026: no clutch size. Coues, 1903, pp. 812–813, the passages of the bird’s account: nothing on eggs.",
+   "key_sha256": "27d39a3c87cb1b0aab9bb37610669cb1956506f9bbfd814b93d755f16635a227",
+   "note": "\"Clutch\" appears only in Conservation p4/s3 (\"a second clutch […]\"), with no egg count. Wikidata has no litter size and the book passages say nothing of eggs."
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three lower bars are one grown female’s, from a 1903 book.",
+   "key_sha256": "650cf704f828c305a3e0b803a0970f3b90c22c343ad797ccb729c5473f4e7eb0",
+   "note": "The three lower bars (length about 6.00, bill 0.90, spoon 0.45 wide) are all from \"Adult ♀, in breeding plumage\" in the 1903 book. The top bar is Wikipedia's 14–16 cm.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "len",
+    "bill",
+    "spoon"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "85234573f749ba9bc1d24723ef6e9163d5820975c39134972345f2dea5a9f6f2",
+   "note": "The words flies, beetles and shrimp come from Behaviour_and_ecology s3–s4. The beetle picture is read as an Egyptian scarab and judged a \"stand-in\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rise is what headstarting was expected to bring.",
+   "key_sha256": "34e94f0833cd35f72592db740ec8152836594b1d7f6d3af36859bfbe0545fe85",
+   "note": "The sentence reads \"headstarting, were expected […]%\".",
+   "rests_on": [
+    "wp:Conservation/p4/s3",
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1903, but for nine winter lands that one sentence of Wikipedia’s adds, each filled whole. The first line below, from Wikipedia, names the Chukchi Peninsula and Kamchatka’s isthmus as breeding grounds, and not Alaska. Japan, Korea and China, passed on migration, have no mark of their own.",
+   "key_sha256": "163b1258d390765d1ea857b3a595636caf13ec8f0c9f0bfb1a9589fcf98025f4",
+   "note": "The map shows Lives: Asia and Breeds: Russia, Alaska from Coues 1903, plus nine winter lands from Distribution s2. Peninsular Malaysia is filled as all of Malaysia, which the note admits (\"each filled whole\"). Wikipedia's breeding sentence names the Chukchi Peninsula and Kamchatka isthmus, not Alaska, and Japan, Korea and China have no separate entry on the map.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are estimates. The earlier one perhaps shows a fall of 88% since 2002.",
+   "key_sha256": "1b28fe433d5ac063abcff4f073ee45860c68468c278cdc1bae4eba6ae7672100",
+   "note": "Both figures are \"estimated\" in the grounds, and the 2009–2010 one is \"perhaps indicating an […]\". The line keeps the hedge \"perhaps\".",
+   "rests_on": [
+    "wp:Conservation/p3/s3",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Asia” (a continent of the map’s set; it holds: Afghanistan, United Arab Emirates, Armenia, Azerbaijan, Arunachal Pradesh, Aksai Chin, Bangladesh, Bahrain, Brunei, Bhutan, People's Republic of China, Cyprus, Georgia, Hong Kong, Indonesia, India (main part), Australian Indian Ocean Territories, Iran, Iraq, Israel, Jordan, Japan, Jammu and Kashmir, Kazakhstan, Kyrgyzstan, Cambodia, South Korea, Kuwait, Laos, Lebanon, Sri Lanka, Macau, Myanmar, Mongolia, Malaysia, Nepal, Oman, Pakistan, Philippines, North Korea, State of Palestine, Qatar, Russia (in Asia), Saudi Arabia, Singapore, Syria, Thailand, Tajikistan, Turkmenistan, East Timor, Turkey, Taiwan, Uzbekistan, Vietnam, Yemen) is filled whole and listed under “Lives”, for these words of the book: “Asia, especially India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "34dc215c95ea61fe92b5fa79efc97ed6b5792dc97b11f57e9c1cc7401655f933",
+   "note": "The book's words \"Asia, especially India\" name Asia as a place where the bird is found, which carries \"Lives\" for the continent area of that name.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "677d5f0fb99cf10660320fa02e2a30237e7a237d7e7b4fc83dd14fe26aa9c634",
+   "note": "\"breeding on the eastern Arctic coast of Siberia\": Siberia lies in Russia (in Asia) and the book says the bird nests there. The book means only the eastern Arctic coast, a part of the area, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “breeding on the eastern Arctic coast of Siberia, and also on the Arctic coast of Alaska”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "015930618134c98e1061a8cb551a4bd5470363bf7b824b104bab2e0971fe41d2",
+   "note": "\"also on the Arctic coast of Alaska\" falls under \"breeding\", so the book says the bird nests in Alaska. It means only the Arctic coast, a part of the area, which the rule allows.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “India”, “Bangladesh”, “Sri Lanka”, “Myanmar”, “Thailand”, “Vietnam” and “Philippines” are filled and listed under “Winters”, for these words of Wikipedia’s: “India, Bangladesh, Sri Lanka, Burma, Thailand, Vietnam, the Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2d8ddd67794d699135bd5d54409473b46e94dac9089be22b86b416d7698937fd",
+   "note": "The sentence puts these lands within \"its main wintering […]\". Burma is Myanmar, and wintering is stated without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Malaysia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Peninsular Malaysia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f217c264bbcc530f801ac89fce9fbdbd3076c52641ee212d3a69cf5852200e58",
+   "note": "\"Peninsular Malaysia\" is named among the main wintering grounds. It is a part of Malaysia, and the page's stated clause fills the whole land from a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Singapore” is filled and listed under “Winters”, for these words of Wikipedia’s: “Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2d3539b7a74c115dccc98093c04914637f12fa8871741e04fad68b18c29964e0",
+   "note": "\"Singapore\" is named among the lands of \"its main wintering grounds\" where the bird has been recorded.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0592535f76d14e5351982bc74af35d0187efd5ad5020c8c6d887a157847f0870",
+   "note": "The sentence says only \"This bird is […]\". That is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female in a 1903 book:",
+   "key_sha256": "0e752bcb9ac798b716ac3d3468f9757015b707e8430f27518ec4dedba69fac5d",
+   "note": "The ground reads \"Adult ♀, in breeding plumage: … bill 0.90\" in Coues 1903, so \"A grown female in a 1903 book\" fits. The page's 2.3 cm matches 0.90 inch.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The spoon of a grown female, in a 1903 book:",
+   "key_sha256": "23b87ad0aa62dc1ffca665f850e5c3e836c37e3c37a89f2257161a1c3ff7502e",
+   "note": "The ground reads \"Adult ♀ … the spoon 0.45 wide\" in Coues 1903, so \"The spoon of a grown female\" fits. The page's 1.1 cm matches 0.45 inch.",
+   "rests_on": [
+    "spoon"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bill with a spoon",
+   "key_sha256": "eb0fbe50a82616e422f68c82f804eb002a5e00d944e10cf3cdde7fb62ebf64dd",
+   "note": "The article calls the bill 'spatulate' and its 'most distinctive feature', and the 1903 book speaks of 'the spoon 0.45 wide'. So 'A bill with a spoon' fits what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "bill",
+    "wp:Description/p2/s1",
+    "spoon",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "bill",
+    "spoon",
+    "sifter",
+    "cap569"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female in a 1903 book",
+   "key_sha256": "3af4d8d019b97997a4aee2f150bbc1645a1a4cf98eae17b6ef7252332b99a8c8",
+   "note": "The ground is 'Adult ♀, in breeding plumage', from Coues, Key to North American Birds, 1903. A grown female in a 1903 book matches.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her bill",
+   "key_sha256": "da14493198ae99d88859815cd7388e81ff32715d8b013e6faf5ef7e72fad1d21",
+   "note": "The row stands over 'bill 0.90' of the adult female in Coues 1903.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her “spoon”, across",
+   "key_sha256": "fdc2c78c5fdd237a123bca6dfef702b11f00a6c8eaad5bb99220654427fd15b7",
+   "note": "The row stands over 'the spoon 0.45 wide' of the same female, so 'Her “spoon”, across' matches.",
+   "rests_on": [
+    "spoon"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill",
+   "key_sha256": "c3aaaa35aec65eb5c12687b25a4f726d3c07272b5a8f3a584747361208e3ff13",
+   "note": "The row stands over 'bill 19–24 mm' from the article's measurements.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill tip, across",
+   "key_sha256": "8b89b7b80bdc74bf037a66acdca151fefebd9e6be94e48427e7b479935c114d1",
+   "note": "The row stands over 'bill tip breadth […]', and 'across' renders 'breadth'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "45bb3cd3181c159b7ae65b8006ca0105bb5a8d3eaba44f7b5c814d437709b5c5",
+   "note": "Under it stand the length, the wing and plumage descriptions from the article and the 1903 book, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "len",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "like",
+    "upper",
+    "nelson",
+    "chest",
+    "billfeet"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "By reclamation, as long-term studies by remote sensing have shown.",
+   "key_sha256": "0d881a915730b63476ac580129255d40fa9f3cc1526831b45f03c4e13eae61a8",
+   "note": "The sentence reads 'Long-term remote […]'. The small line keeps the cause and the source, and the figure keeps 'up to'.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and display",
+   "key_sha256": "f4357952cd73d78569b98a3d07546e3428f977766c9defe6f90232ae932fe411",
+   "note": "Under it stand the contact calls, the song 'given […]' and the male's display flight, so 'Voice and display' fits.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "d52098de7eba1da55f4bd5880cc1cf902447bccda7c60e99bf97886340cf6e09",
+   "note": "The title stands over the bird's range as the grounds give it: \"Asia, especially India\", breeding on the coasts […] Chukchi Peninsula, and wintering grounds \"recorded from India, Bangladesh…\". The specimen records it also stands over are places where the bird was found. The plain title claims nothing beyond these; whether the map's whole-area fills are right is a matter for the map items, not this label.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "range",
+    "wp:Distribution_and_habitat/p1/s2",
+    "moore",
+    "nelson"
+   ]
+  },
+  {
+   "bird": "Calidris pygmaea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”.",
+   "key_sha256": "e3a93a8a5583e5d17e9e66599a672f1e5bd346995a0d6abe8f69508562d0834f",
+   "note": "The words \"flies\", \"beetles\" and \"shrimp\" are in Wikipedia's sentences (\"mosquitoes, flies, beetles […]\"; \"shrimp and worms\"). The beetle picture is described as \"looks like an Egyptian scarab\" and judged a stand-in, which the note says plainly.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  }
+ ]
+}
