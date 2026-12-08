@@ -651,8 +651,9 @@ test('a bird of a promo pack and a flightless bird open their cards like any oth
 
 // What a card's page holds that leads somewhere, when the page is open over the puzzle. A ruling's
 // link to another card is followed above. The links to other sites open a tab of their own, as on
-// the list. And for a visitor who chose the historical plates, the plate's credit has a button to
-// the list of every credit, which opens over the card.
+// the list. And on the page of a bird that has a historical plate, the plate's credit has a button
+// to the list of every credit, which opens over the card. (The visitor of this test has chosen the
+// plates: the page shows the plate whatever is chosen, and the cards are then painted with it too.)
 test('with the plates chosen the list of plate credits opens over the card: Escape closes the list alone, and Back closes both', async ({
   page, context, baseURL,
 }) => {
