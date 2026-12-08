@@ -368,6 +368,51 @@ async function originals(page: Page, place: string) {
   return { all, of }
 }
 
+/**
+ * The note of the first translated ruling of a place, opened with the ruling's English text closed
+ * and then open. Its box never lies over the ruling's "English original" (the button, and the
+ * English text when that is open), which keeps its press. Where the window has the box's room on
+ * a side of the ruling it lies over none of the ruling: not over its heading, its translation or
+ * its marks either. With the English text closed the window always has that room here.
+ */
+async function noteClearOfItsRuling(page: Page, place: string) {
+  const { of } = await originals(page, place)
+  const { ruling, original, button, english, note } = of(0)
+  const mark = note.locator('button.mark')
+  const box = note.locator('.box')
+  const lies = async () => box.evaluate((el, [held, under]) => {
+    const a = el.getBoundingClientRect()
+    const english = under.getBoundingClientRect()
+    // The ruling: from where its holder begins to the end of its "English original".
+    const whole = { top: held.getBoundingClientRect().top, bottom: english.bottom }
+    const over = (top: number, bottom: number) => Math.max(0, Math.round(Math.min(a.bottom, bottom) - Math.max(a.top, top)))
+    return {
+      overTheOriginal: over(english.top, english.bottom),
+      overTheRuling: over(whole.top, whole.bottom),
+      room: whole.top - 4 - a.height >= 8 || whole.bottom + 4 + a.height <= innerHeight - 8,
+      insideTheWindow: a.left >= 0 && a.top >= 0 && a.right <= document.documentElement.clientWidth && a.bottom <= innerHeight,
+    }
+  }, [await ruling.elementHandle(), await original.elementHandle()])
+  for (const text of ['closed', 'open']) {
+    if (text === 'open') {
+      await button.click()
+      await expect(english).toBeVisible()
+    }
+    // The ruling in the middle of the window, where it has the least room on either side of it.
+    await ruling.evaluate(el => el.scrollIntoView({ block: 'center' }))
+    await mark.click()
+    await expect(box).toBeVisible()
+    const at = await lies()
+    expect({ overTheOriginal: at.overTheOriginal, insideTheWindow: at.insideTheWindow }, `the note's box, with the English text ${text}`)
+      .toEqual({ overTheOriginal: 0, insideTheWindow: true })
+    if (text === 'closed') expect(at.room, 'the window has room on a side of the ruling').toBe(true)
+    if (at.room) expect(at.overTheRuling, `rows of the ruling under the note's box, with the English text ${text}`).toBe(0)
+    expect(await takesPress(button), `"English original" takes a press under the open note, with its text ${text}`).toBe(true)
+    await mark.click()
+    await expect(box).toBeHidden()
+  }
+}
+
 test.describe('"English original"', () => {
   test.beforeEach(async ({ context, baseURL }) => {
     await madeUpSite(context)
@@ -461,6 +506,12 @@ test.describe('"English original"', () => {
       expect(inEnglish.every(count => count === 0)).toBe(true)
     })
 
+    test(`${place}: the open note of a translated ruling lies over none of that ruling, and "English original" keeps its press`, async ({
+      page,
+    }) => {
+      await noteClearOfItsRuling(page, place)
+    })
+
     test(`${place}: on a first visit "English original" and the note's button to the form take a press at their middle`, async ({
       page, context,
     }) => {
@@ -484,6 +535,47 @@ test.describe('"English original"', () => {
       // The question is still there, unanswered, and no cookie was written.
       await expect(page.locator('app-consent mat-card')).toBeVisible()
       expect(await context.cookies()).toEqual([])
+    })
+  }
+
+  test('the rules question page: a mouse that crosses the mark on its way to "English original" finds it free, and its press opens the text', async ({
+    page, isMobile,
+  }) => {
+    test.skip(isMobile, 'a mouse')
+    const { of } = await originals(page, 'the rules question page')
+    const { ruling, button, english, note } = of(0)
+    const box = note.locator('.box')
+    await ruling.evaluate(el => el.scrollIntoView({ block: 'center' }))
+    // The mouse itself, step by step: a hover that waits for its target would wait the note away.
+    const middle = async (of: Locator) => {
+      const at = await of.boundingBox()
+      return [at.x + at.width / 2, at.y + at.height / 2] as const
+    }
+    const from = await middle(note.locator('button.mark'))
+    await page.mouse.move(...from)
+    await expect(box).toBeVisible()
+    const to = await middle(button)
+    // The button stands where a box that hung under the mark, centred on it, would lie.
+    expect(Math.abs(to[0] - from[0]), 'the button\'s middle is within half a box of the mark\'s').toBeLessThan((await box.boundingBox()).width / 2)
+    expect(to[1], 'the button is under the mark').toBeGreaterThan(from[1])
+    await page.mouse.move(...to, { steps: 8 })
+    expect(await takesPress(button), '"English original" under the mouse that came from the mark').toBe(true)
+    await page.mouse.down()
+    await page.mouse.up()
+    await expect(english).toBeVisible()
+    await expect(box).toBeHidden()
+  })
+
+  // Where a ruling's column is narrow its last line is short, and the mark stands near the column's start.
+  for (const [width, height] of [[1000, 800], [768, 1024]]) {
+    test.describe(`at ${width}x${height}`, () => {
+      test.use({ viewport: { width, height } })
+      for (const place of Object.keys(PLACES)) {
+        test(`${place}: the open note of a translated ruling lies over none of that ruling`, async ({ page, isMobile }) => {
+          test.skip(isMobile, 'a window of this width is a desktop\'s')
+          await noteClearOfItsRuling(page, place)
+        })
+      }
     })
   }
 

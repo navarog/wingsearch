@@ -10,6 +10,12 @@ export const LEAST = 120
 /** The room kept above a mark when the page is moved up for its box: a page's bar stays over the page. */
 const HEAD = 72
 
+/** From where to where down the window something reaches. */
+export interface Span {
+  top: number
+  bottom: number
+}
+
 /** The parts of a note: a mark, which is a button, and the box the mark shows. */
 export interface NoteParts {
   /** The note's own element: a press or a focus inside it is the note's. */
@@ -33,6 +39,14 @@ export interface NoteParts {
    * what holds its texts names that.
    */
   clear?: () => Element
+  /**
+   * What a box that may stand on either side of its mark (`either`) does not lie over, for a note
+   * whose mark stands inside what it is about. `whole`: all of that; the box stands over what is
+   * above it or under it. `least`: the part of it that stays free also where the window has no
+   * room on either side of the whole; the box then stands over what is before that part. Nothing
+   * where the box may lie over what is around its mark.
+   */
+  around?: () => { whole: Span, least?: Span } | null
   /** Told when the box has opened and when it has closed. */
   changed?: (open: boolean) => void
 }
@@ -236,7 +250,11 @@ export class NoteBox {
 
   /**
    * Under the mark, or over it where the window has no room below (`either`), and never out of the
-   * window.
+   * window. Where such a note names what it must not lie over (`around`), the box stands clear of
+   * that: over what is above it or under it, on the side the mark is nearer to, where the window
+   * has the box's room there, and on the other side where it has it only there. Where it has it on
+   * neither, the box stands over the beginning of that, clear of the part that is named as never
+   * covered, and where the window has no room for that either, at its mark as it does without.
    *
    * A box that opens downward only never stands over its mark, where the texts it is about are.
    * Under its mark a box that is narrower than the window begins no further back than what holds
@@ -294,8 +312,27 @@ export class NoteBox {
       }
     } else {
       const height = box.offsetHeight
-      const above = icon.top - GAP - height
-      if (top + height > tall - EDGE && above >= EDGE) top = above
+      const kept = this.parts.around?.()
+      const fits = (from: number) => from >= EDGE && from + height <= tall - EDGE
+      let clear: number | undefined
+      if (kept) {
+        // Clear of all the note is about: on the side its mark is nearer to, or on the one with the room.
+        const over = kept.whole.top - GAP - height
+        const under = kept.whole.bottom + GAP
+        const nearerOver = icon.top - kept.whole.top <= kept.whole.bottom - icon.bottom
+        clear = (nearerOver ? [over, under] : [under, over]).find(fits)
+        // No room on either side of it: over what is before the part that stays free, and above
+        // the mark as well where the window has that much room.
+        if (clear === undefined && kept.least) {
+          clear = [Math.min(kept.least.top, icon.top), kept.least.top].map(end => end - GAP - height).find(fits)
+        }
+      }
+      if (clear !== undefined) {
+        top = clear
+      } else {
+        const above = icon.top - GAP - height
+        if (top + height > tall - EDGE && above >= EDGE) top = above
+      }
     }
     box.style.left = `${Math.round(left)}px`
     box.style.top = `${Math.round(top)}px`

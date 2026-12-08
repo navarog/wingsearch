@@ -4,7 +4,7 @@ import {
 import { AnalyticsService } from '../analytics.service'
 import { Correction, rulingCorrection } from '../correction/correction-address'
 import { LANGUAGE_WORDS } from '../language-words'
-import { NoteBox } from '../note-box'
+import { NoteBox, Span } from '../note-box'
 import { Ruling } from '../store/app.interfaces'
 import { isAddress, rulingSite } from '../ruling-source.pipe'
 import { RulingTexts } from '../ruling-texts.service'
@@ -26,8 +26,10 @@ let notes = 0
  * `Ruling.modelEdited`), and the source: a link where the source is an address, the document's
  * name where it is one. Of a ruling that is shown in translation it also says so, and who
  * translated it where the language's rulings file names one, and has the button to the form for a
- * better wording of that text. A place that has more to say about the text puts a line of its own
- * after the note's sentences as content.
+ * better wording of that text; the box of such a ruling stands over what is above the ruling or
+ * under it, and not over its text or its "English original", wherever the window has the room.
+ * A place that has more to say about the text puts a line of its own after the note's sentences
+ * as content.
  *
  * How the box opens and closes is `NoteBox` (note-box.ts), which the note on a card's texts shares:
  * a `popover` that the browser draws over everything else, because the rulings of a bird's page
@@ -72,6 +74,9 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
     host: this.host.nativeElement,
     mark: () => this.mark.nativeElement,
     box: () => this.box.nativeElement,
+    // The box of a translated ruling lies over none of that ruling: its translation and its
+    // "English original" are what the note and its button to the form are about.
+    around: () => this.translated ? this.ruled() : null,
   })
   readonly open = this.note.open
 
@@ -86,6 +91,26 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
   /** Whether the ruling is shown in a translation and not in its English text. */
   get translated(): boolean {
     return !this.rulingTexts.inEnglish(this.ruling.text)
+  }
+
+  /**
+   * Where a ruling that is shown in translation stands in the window. What holds it is the nearest
+   * element around the note that also holds an "English original", which every place draws under
+   * the text of such a ruling and of no other. The ruling reaches from where that element begins
+   * to the end of its "English original": its heading, its text, its marks, and the English text
+   * when that is open. What a place lists after that (the cards a ruling applies to) is not the
+   * ruling. The "English original" is the part the box keeps clear of also where the window has
+   * no room on either side of the whole ruling: the button has to take its press, and the English
+   * text is what counts.
+   */
+  private ruled(): { whole: Span, least: Span } | null {
+    for (let around = this.host.nativeElement.parentElement; around && around !== document.body; around = around.parentElement) {
+      const original = around.querySelector('app-ruling-original')
+      if (!original) continue
+      const { top, bottom } = original.getBoundingClientRect()
+      return { whole: { top: around.getBoundingClientRect().top, bottom }, least: { top, bottom } }
+    }
+    return null
   }
 
   /** What the note says of the translation: who made it, where the language's rulings file names one. */

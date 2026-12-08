@@ -236,6 +236,95 @@ describe('RulingNoteComponent', () => {
       const says = document.getElementById(mark().getAttribute('aria-describedby'))
       expect(says.textContent).toContain('It is shown here in a machine translation, which may be wrong.')
     })
+
+    // A place draws "English original" under the text of a ruling that is shown in translation.
+    // The ruling as a place holds it, `top` pixels down the window: `before` pixels of it before
+    // the note, `after` pixels of its text after the note, and under those an "English original"
+    // of `original` pixels. After it, what a place lists under a ruling.
+    const held = (top: number, before: number, after: number, original: number) => {
+      const ruling = el.querySelector<HTMLElement>('.around')
+      ruling.style.cssText = `position: fixed; left: 60px; top: ${top}px; width: 320px`
+      const tall = (pixels: number) => Object.assign(document.createElement('div'), { style: `height: ${pixels}px` })
+      ruling.prepend(tall(before))
+      const under = document.createElement('app-ruling-original')
+      under.style.cssText = `display: block; height: ${original}px`
+      ruling.append(tall(after), under, Object.assign(tall(200), { className: 'applies-to' }))
+      return ruling
+    }
+    const places = (ruling: HTMLElement) => {
+      mark().click()
+      expect(open()).toBe(true)
+      const original = ruling.querySelector('app-ruling-original').getBoundingClientRect()
+      return {
+        box: box().getBoundingClientRect(), mark: mark().getBoundingClientRect(), original,
+        // The ruling: from where its holder begins to the end of its "English original".
+        ruling: { top: ruling.getBoundingClientRect().top, bottom: original.bottom },
+      }
+    }
+    // The window of the specs is a low one: each case is laid out for the room it has.
+    const tall = () => window.innerHeight
+    const roomy = () => {
+      mark().click()
+      const height = box().offsetHeight
+      mark().click()
+      expect(open()).toBe(false)
+      expect(tall()).withContext('the specs\' window has room for the box beside a ruling').toBeGreaterThan(height + 150)
+    }
+
+    it('stands under the ruling, and so under its "English original", where the mark is at the end of the ruling\'s text', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      const at = places(held(10, 60, 0, 20))
+      // Under the "English original", over what the place lists after the ruling.
+      expect(at.box.top).toBeGreaterThanOrEqual(at.ruling.bottom)
+      expect(at.box.top - at.ruling.bottom).toBeLessThan(8)
+      expect(at.box.bottom).toBeLessThanOrEqual(tall())
+    })
+
+    it('stands over what is above the ruling where the mark is in the ruling\'s first line', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      const at = places(held(tall() - 130, 0, 0, 100))
+      expect(at.box.bottom).toBeLessThanOrEqual(at.ruling.top)
+      expect(at.ruling.top - at.box.bottom).toBeLessThan(8)
+      expect(at.box.top).toBeGreaterThanOrEqual(0)
+    })
+
+    it('stands on the other side of the ruling where the window has no room on the side of its mark', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      // The mark in the first line of a ruling at the top of the window: nothing is above it.
+      const at = places(held(10, 0, 0, 60))
+      expect(at.box.top).toBeGreaterThanOrEqual(at.ruling.bottom)
+      expect(at.box.bottom).toBeLessThanOrEqual(tall())
+    })
+
+    it('stands over the mark, clear of the "English original", where a ruling with its mark at its end is as tall as the window', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      const at = places(held(10, tall() - 100, 0, 60))
+      expect(at.box.top).toBeGreaterThan(at.ruling.top)
+      expect(at.box.bottom).toBeLessThanOrEqual(at.mark.top + 1)
+      expect(at.box.bottom).toBeLessThanOrEqual(at.original.top)
+    })
+
+    it('stands over the ruling\'s text, clear of the "English original", where a ruling with its mark in its first line is as tall', () => {
+      show(LINKED, false, '', {}, file({ m: true }))
+      roomy()
+      const at = places(held(10, 0, tall() - 150, 100))
+      expect(at.box.top).toBeGreaterThan(at.ruling.top)
+      expect(at.box.bottom).toBeLessThanOrEqual(at.original.top)
+      expect(at.original.top - at.box.bottom).toBeLessThan(8)
+    })
+
+    it('stands under its mark, as it always did, on a ruling that is shown in English', () => {
+      show(LINKED)
+      roomy()
+      // Another ruling's "English original" in the same place does not make it this ruling's.
+      const at = places(held(10, 60, 0, 30))
+      expect(at.box.top).toBeGreaterThanOrEqual(at.mark.bottom - 6)
+      expect(at.box.top).toBeLessThan(at.ruling.bottom)
+    })
   })
 
   describe('for a screen reader', () => {
