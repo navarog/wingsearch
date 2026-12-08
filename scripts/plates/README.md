@@ -383,10 +383,12 @@ plate (card 692) has John Gould in its Artist field and says in its Description 
 illustration is by Edward Lear. The review now credits Lear and counts both, and
 `test/plates.test.mjs` fails on a record whose own quotes name a maker of the picture, with life
 dates, who is not counted. That test reads what a record quotes and nothing else; a page that names
-an illustrator in words no record quotes is still for a reader to find. The page of the Southern
-Rough-Winged Swallow's plate (card 681) names nobody but the author of its book, and who drew the
-plate was read in the book's own pages at the Internet Archive ("Who drew the Southern
-Rough-Winged Swallow's plate", below): the review credits the one who drew it and counts both.
+an illustrator in words no record quotes is still for a reader to find. So is a page that names
+no illustrator at all where its book has one, which no test can see: the page of the Southern
+Rough-Winged Swallow's plate (card 681) names nobody but the author of its book. Who drew the
+plate was read on the Internet Archive's page of the volume that the file page links, and the
+plate's leaf has his initials, as a machine read them ("Who drew the Southern Rough-Winged
+Swallow's plate", below): the review credits the one who drew it and counts both.
 `evidence.names` says how
 the names are accounted for:
 
