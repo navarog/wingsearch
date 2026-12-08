@@ -88,11 +88,23 @@ test('the credit under an edited plate says that this site edited it and what wa
     // One line of its own, after the line that says where the scan is from and before the ground.
     const order = await credit(dialog).locator('> span').evaluateAll(lines => lines.map(found => found.className.split(' ')[0]))
     expect(order.slice(0, 4), plate.name).toEqual(['credit', 'source', 'edited', 'ground'])
-    // The edited picture is the pack's file, drawn in the plate's place and on the card.
+    // The edited picture is the pack's file, drawn in the plate's place and on the card. On a screen with
+    // more device pixels than CSS pixels the plate's place has the larger picture of the same edit, where
+    // the build has one of the plate (e2e/plate-large.spec.ts holds that picture to its record); the card
+    // has the pack's file on every screen.
     await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
     const whole = pagePlate(dialog).getByRole('img')
-    await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${plate.id}\\.webp$`))
-    await expect.poll(() => whole.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([446, 684])
+    const larger = manifest[plate.id].large === 'scan' && await page.evaluate(() => matchMedia('(min-resolution: 1.5dppx)').matches)
+    await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${larger ? 'large/' : ''}${plate.id}\\.webp$`))
+    const size = () => whole.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])
+    if (larger) {
+      await expect.poll(async () => (await size())[0], plate.name).toBeGreaterThan(0)
+      const [wide, tall] = await size()
+      expect(wide <= 644 && tall <= 1020, `${plate.name}: the larger picture is ${wide} by ${tall}`).toBe(true)
+      expect([wide, tall], plate.name).not.toEqual([446, 684])
+    } else {
+      await expect.poll(size, plate.name).toEqual([446, 684])
+    }
     await expect(dialog.locator('app-bird-card .content-wrapper').first())
       .toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${plate.id}\\.webp`))
     // Nothing of the line reaches out of the credit, and the line is where a reader sees it.

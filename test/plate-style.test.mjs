@@ -31,7 +31,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -608,6 +608,27 @@ test('a plate the README lists as looked at and left, or as not mended, has no e
 })
 
 // ---- With the scans at hand: every edited picture, made again ------------------------------------------
+// The cutter's own larger picture of a plate, the cut-out alone, written to a file, and the entry the cutter pins it with.
+const CUT_OUT_ALONE = `
+import hashlib, importlib.util, json, sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+spec = importlib.util.spec_from_file_location("cut_plate", "scripts/plates/cut-plate.py")
+cutter = importlib.util.module_from_spec(spec); spec.loader.exec_module(cutter)
+folder, key, out = sys.argv[1:4]
+record = json.loads(Path("scripts/plates/records.json").read_text())["plates"][key]
+wanted = record["fetched"]["rendition"]["sha256"]
+size = next(int(row.split("\\t")[4]) for row in Path("scripts/plates/fetched.tsv").read_text().split("\\n") if row.endswith(wanted))
+scan = next(path for path in Path(folder).rglob("*") if path.is_file() and not path.is_symlink() and path.stat().st_size == size
+            and hashlib.sha256(path.read_bytes()).hexdigest() == wanted)
+ex, _ = cutter.cut_out(scan, record.get("cut"))
+plain = cutter.to_page(ex)
+if plain is None:
+    sys.exit("the cutter gives this plate no larger picture")
+data = cutter.webp_bytes(plain, cutter.quality(plain.size, cutter.bird(ex).size))
+Path(out).write_bytes(data)
+print(json.dumps(cutter.pinned(data, ex)))
+`
 const canEdit = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 const withScans = {
     skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
@@ -617,25 +638,46 @@ const withScans = {
 const check = (...where) => spawnSync(python, [`${styleDir}/plate_style.py`, 'check', '--scans', process.env.PLATES_FETCHED, ...where],
     { cwd: root, encoding: 'utf8', env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' } })
 
-test('every edited picture is what the tool makes of its scan, its operations and its masks, byte for byte', withScans, () => {
+// The larger picture of an edited plate, for a card's page on a screen with more device pixels, is the tool's
+// too: the same edit, scaled to the page's size where the card's picture is scaled to the card. The cutter's
+// cut-out alone would be the plate before its edit. So the same run makes every one of them again.
+const withLarger = edited.filter(key => now.records[key].large)
+
+test('every edited picture is what the tool makes of its scan, its operations and its masks, byte for byte, and so is every larger picture of one', withScans, () => {
     const run = check()
     assert.equal(run.status, 0, run.stderr)
     assert.match(run.stdout, new RegExp(`^${edited.length} edited plates: every picture is made again byte for byte from its scan, its operations and its masks, is the pack's file`, 'm'))
+    assert.ok(withLarger.length > 0, 'no edited plate has a larger picture')
+    assert.match(run.stdout, new RegExp(`^${withLarger.length} of them have a larger picture for a card's page: each is made again byte for byte from the same scan, operations and masks, `
+        + `is the size the pack's rule gives for the part of the plate its card shows, and is the pack's file\\.$`, 'm'))
 })
 
-test('the tool finds an edit whose picture is not what it makes, a changed mask and another file in the pack', withScans, () => {
-    // A copy of the pack's record with the edited plates alone, of their pictures and of their masks.
+test('the tool finds an edit whose picture is not what it makes, a changed mask, another file in the pack, and a larger picture that is not the edit\'s', withScans, () => {
+    // A copy of the pack's record with a few edited plates, of their pictures, their larger pictures and their masks:
+    // the plates the faults are planted in. The whole pack is made again in the test above.
     const folder = mkdtempSync(join(tmpdir(), 'plate-style-pack-'))
     try {
         const [id] = edited
-        const records = Object.fromEntries(edited.map(key => [key, now.records[key]]))
+        const withMasks = edited.find(key => Object.keys(now.records[key].edit.masks ?? {}).length > 0)
+        const larger = withLarger.find(key => key !== id) ?? withLarger[0]
+        const without = edited.find(key => !now.records[key].large)
+        const some = [...new Set([id, withMasks, larger, without])].filter(key => key !== undefined)
+        const records = Object.fromEntries(some.map(key => [key, now.records[key]]))
         const write = changed => writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: changed }))
-        cpSync(join(root, maskDir), join(folder, 'masks'), { recursive: true })
-        for (const key of edited) cpSync(join(root, packDir, `${key}.webp`), join(folder, 'pack', `${key}.webp`))
+        const named = key => new Set(Object.values(records[key].edit.masks ?? {}).map(mask => mask.file))
+        mkdirSync(join(folder, 'masks'))
+        mkdirSync(join(folder, 'pack', 'large'), { recursive: true })
+        for (const key of some) {
+            for (const mask of named(key)) cpSync(join(root, maskDir, mask), join(folder, 'masks', mask))
+            cpSync(join(root, packDir, `${key}.webp`), join(folder, 'pack', `${key}.webp`))
+            if (records[key].large) cpSync(join(root, packDir, 'large', `${key}.webp`), join(folder, 'pack', 'large', `${key}.webp`))
+        }
         const where = ['--pack-records', join(folder, 'records.json'), '--pack', join(folder, 'pack'), '--masks', join(folder, 'masks')]
         write(records)
         const good = check(...where)
         assert.equal(good.status, 0, good.stderr)
+        assert.match(good.stdout, new RegExp(`^${some.length} edited plates: `, 'm'))
+        assert.match(good.stdout, new RegExp(`^${some.filter(key => records[key].large).length} of them have a larger picture for a card's page: `, 'm'))
 
         // An operation's number changed, and the picture left as it was: the edit's picture is not what the tool makes.
         const changed = structuredClone(records)
@@ -647,7 +689,6 @@ test('the tool finds an edit whose picture is not what it makes, a changed mask 
         write(records)
 
         // A mask with other bytes than the record pins.
-        const withMasks = edited.find(key => Object.keys(records[key].edit.masks ?? {}).length > 0)
         const mask = Object.values(records[withMasks].edit.masks)[0].file
         const bytes = readFileSync(join(folder, 'masks', mask))
         writeFileSync(join(folder, 'masks', mask), Buffer.concat([bytes, Buffer.from([0])]))
@@ -655,8 +696,60 @@ test('the tool finds an edit whose picture is not what it makes, a changed mask 
         writeFileSync(join(folder, 'masks', mask), bytes)
 
         // The cutter's own picture in the pack, where the record has an edit.
+        const edit = readFileSync(join(folder, 'pack', `${id}.webp`))
         writeFileSync(join(folder, 'pack', `${id}.webp`), 'not the edited picture')
         assert.match(check(...where).stderr, new RegExp(`^${id} [^\\n]*: the pack's picture is not the edited picture the record pins$`, 'm'))
+        writeFileSync(join(folder, 'pack', `${id}.webp`), edit)
+
+        // The larger picture. Another file in its place in the pack.
+        assert.ok(larger, 'no edited plate has a larger picture')
+        const name = `${larger} ${records[larger].bird}`.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+        const file = join(folder, 'pack', 'large', `${larger}.webp`)
+        const picture = readFileSync(file)
+        writeFileSync(file, Buffer.concat([picture, Buffer.from([0])]))
+        assert.match(check(...where).stderr, new RegExp(`^${name}: the pack's larger picture is not the one the record pins$`, 'm'))
+        rmSync(file)
+        assert.match(check(...where).stderr, new RegExp(`^${name}: the pack's larger picture is not the one the record pins$`, 'm'))
+        writeFileSync(file, picture)
+
+        // A record that pins another picture than the edit's at the page's size: here the cutter's own larger
+        // picture of the plate, the cut-out alone, which is the plate before its edit. The file is that picture
+        // too, so the pack and the record agree, and only making the picture again finds it.
+        const alone = spawnSync(python, ['-c', CUT_OUT_ALONE, process.env.PLATES_FETCHED, larger, file], { cwd: root, encoding: 'utf8' })
+        assert.equal(alone.status, 0, alone.stderr)
+        const asTheCutterPinsIt = JSON.parse(alone.stdout)
+        assert.notEqual(asTheCutterPinsIt.sha256, records[larger].large.sha256, 'the cut-out alone is the picture of the edit')
+        write({ ...records, [larger]: { ...records[larger], large: asTheCutterPinsIt } })
+        assert.match(check(...where).stderr, new RegExp(`^${name}: (the larger picture made now is not the one the record pins: it is the edit's picture at the page's size`
+            + `|its "large" is \\[\\d+, \\d+\\] for \\[\\d+, \\d+\\] px of the scan, and the rule gives )`, 'm'))
+        // The same size and the same pixels of the scan, and other bytes.
+        write({ ...records, [larger]: { ...records[larger], large: { ...records[larger].large, sha256: '0'.repeat(64) } } })
+        assert.match(check(...where).stderr, new RegExp(`^${name}: the larger picture made now is not the one the record pins: it is the edit's picture at the page's size`, 'm'))
+        // An upscaler's name.
+        write({ ...records, [larger]: { ...records[larger], large: { ...records[larger].large, upscaled: { by: 'an upscaler' } } } })
+        assert.match(check(...where).stderr, new RegExp(`^${name}: its "large" names an upscaler`, 'm'))
+        write(records)
+        writeFileSync(file, picture)
+
+        // A larger picture in the pack that no record pins.
+        const { large: _, ...unpinned } = records[larger]
+        write({ ...records, [larger]: unpinned })
+        assert.match(check(...where).stderr, new RegExp(`^${name}: large/${larger}\\.webp is in the pack, and the plate's record has no "large" that pins it$`, 'm'))
+        write(records)
+
+        // A record that pins a larger picture of a plate the rule gives none: the scan has too few pixels of it.
+        if (without) {
+            write({ ...records, [without]: { ...records[without], large: records[larger].large } })
+            const none = check(...where).stderr
+            assert.match(none, new RegExp(`^${without} [^\\n]*: (its record pins a larger picture, and the rule gives it none|its "large" is \\[\\d+, \\d+\\] for )`, 'm'))
+            write(records)
+        }
+
+        // An edit that changes and leaves its larger picture as it was: both are named.
+        write(changed)
+        const both = check(...where).stderr
+        assert.match(both, new RegExp(`^${id} [^\\n]*: the picture made now is not the one the record pins$`, 'm'))
+        if (records[id].large) assert.match(both, new RegExp(`^${id} [^\\n]*: (the larger picture made now is not the one the record pins|its "large" is )`, 'm'))
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }

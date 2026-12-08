@@ -16,7 +16,8 @@ import { PlateBox, STEPS, frameHeight, placing, placingBox } from '../src/app/pa
 // bird's box alone, cut from the same scan with more of the scan's pixels (or, for a small scan,
 // enlarged by an upscaler, which the credit then says; no plate of the pack has such a picture
 // today, and the tests make some up). The page draws it on a screen with one and a half device
-// pixels to a CSS pixel or more, and on no other.
+// pixels to a CSS pixel or more, and on no other. A plate that was edited after the cut has the
+// larger picture of its edit, which the edit's tool makes; the page is told of it in the same word.
 //
 // What is held here, on the build: which screen is given which file, and when; that the page
 // stands where it stood, to the pixel, whichever file is drawn, and that nothing moves when the
@@ -24,11 +25,16 @@ import { PlateBox, STEPS, frameHeight, placing, placingBox } from '../src/app/pa
 // place, printed from either kind of screen; that the list, the card, the puzzle and the list of
 // credits ask for the card's pictures only, on a screen with three device pixels too; where
 // "Upscaled for Wingsearch" is said, that it takes a tap on a first visit, and that the room held
-// for a credit is enough with it; and that the service worker fetches no larger picture by itself.
+// for a credit is enough with it; that the page of a plate that was edited after the cut does all
+// of that with the larger picture of its edit, and says of the edit what it said; and that the
+// service worker fetches no larger picture by itself.
 
 const read = (path: string) => JSON.parse(readFileSync(join(__dirname, '..', path), 'utf8'))
-/** What the site's file of credits says of each plate: `large` is `scan`, `upscaled` or not there. */
-const CREDITS_FILE: Record<string, { page: string, large?: 'scan' | 'upscaled', licence?: unknown }> =
+/**
+ * What the site's file of credits says of each plate: `large` is `scan`, `upscaled` or not there,
+ * and `edited` is what this site did to the plate after the cut, where it did anything.
+ */
+const CREDITS_FILE: Record<string, { page: string, large?: 'scan' | 'upscaled', licence?: unknown, edited?: string[] }> =
   read('src/assets/data/plates.json').plates
 /** Where the bird is in each card's picture: left, top, width, height. */
 const BOXES: Record<string, number[]> = read('src/assets/data/plate-boxes.json').boxes
@@ -41,14 +47,17 @@ const IDS = Object.keys(CREDITS_FILE).map(Number).sort((a, b) => a - b)
 // The pack has none today: every enlarged picture that was made failed one of its checks. What the
 // page does with one still has to hold, so while the pack has none the tests make some up: every
 // plate whose scan is small enough for an upscaler (the cutter's `UPSCALE_BELOW`), whose scan is
-// under no licence and which has a larger picture of the scan's own pixels is served with a credit
-// that says `upscaled`. That word is all the page knows of an upscaler; the picture is the plate's own.
+// under no licence, which was not edited after the cut and which has a larger picture of the scan's
+// own pixels is served with a credit that says `upscaled`. That word is all the page knows of an
+// upscaler; the picture is the plate's own. An edited plate is never made up as one: the larger
+// picture of an edit comes from the scan's own pixels, and the import refuses an upscaler's name on it.
 const cutter = readFileSync(join(__dirname, '..', 'scripts/plates/cut-plate.py'), 'utf8')
 const PAGE_BOX = /^PAGE_BOX = \((\d+), (\d+)\)$/m.exec(cutter).slice(1).map(Number)
 const UPSCALE_BELOW = Number(/^UPSCALE_BELOW = ([\d.]+)$/m.exec(cutter)[1])
 const smallScan = (id: number) => Math.max(...RECORDS[id].large.scan.map((pixels, side) => pixels / PAGE_BOX[side])) < UPSCALE_BELOW
 const IN_THE_PACK = IDS.filter(id => CREDITS_FILE[id].large === 'upscaled')
-const MADE_UP = IN_THE_PACK.length ? [] : IDS.filter(id => CREDITS_FILE[id].large === 'scan' && !CREDITS_FILE[id].licence && smallScan(id))
+const MADE_UP = IN_THE_PACK.length ? []
+  : IDS.filter(id => CREDITS_FILE[id].large === 'scan' && !CREDITS_FILE[id].licence && !CREDITS_FILE[id].edited && smallScan(id))
 /** What the page is told of a plate's larger picture: `scan`, `upscaled`, or nothing where the plate has none. */
 const kindOf = (id: number) => MADE_UP.includes(id) ? 'upscaled' : CREDITS_FILE[id].large
 
@@ -62,6 +71,20 @@ const wide = (ids: number[]) => [...ids].sort((a, b) => BOXES[b][2] / BOXES[b][3
 const SHOWN = [...new Set([
   ...three(wide(FROM_SCAN)), ...three(wide(ENLARGED)), ...three(wide(AS_IT_IS)),
 ])]
+
+
+// The plates that were edited after the cut (`edited` in the credit: the words of what was done).
+// Those of them with a larger picture are among FROM_SCAN and those without among AS_IT_IS, and the
+// lists above reach one only by chance, so the tests of an edited plate open their own: one of
+// each thing an edit does, as far as the pack has it with a larger picture, and one without.
+const EDITED = IDS.filter(id => CREDITS_FILE[id].edited)
+const EDITED_WITH = EDITED.filter(id => kindOf(id) === 'scan')
+const EDITED_WITHOUT = EDITED.filter(id => !kindOf(id))
+/** What a plate's credit says was done to it, as one word for comparing. */
+const doneTo = (id: number) => CREDITS_FILE[id].edited.join()
+/** The first plate of each thing an edit does that the pack has with a larger picture. */
+const EDITED_SHOWN = EDITED_WITH.filter((id, at) => EDITED_WITH.findIndex(other => doneTo(other) === doneTo(id)) === at)
+const EDITED_LINE = 'Edited for Wingsearch: '
 
 const PICTURE = { width: 446, height: 684 }
 const PLATE = /\/assets\/cards\/birds-plates\/(\d+)\.webp$/
@@ -632,6 +655,143 @@ test('a screen whose device pixels change under an open page: the plate follows,
     expect(requests.filter(url => LARGER.test(url)).map(url => LARGER.exec(url)[1]), 'the larger pictures that were asked for')
       .toContain(String(id))
     expect(new Set(requests.filter(url => LARGER.test(url))).size, 'larger pictures of other plates').toBe(1)
+  } finally {
+    await context.close()
+  }
+})
+
+// A plate that was edited after the cut. Its card shows the edit's picture, and so does its page:
+// the larger picture of such a plate is that edit at the page's size, made by the edit's tool from
+// the same scan, operations and masks (scripts/plates/style), where the cutter's cut-out alone
+// would be the plate before its edit. The page knows nothing of that, and is told of the picture in
+// the word it is told of any other. So what is held here is that the page of an edited plate does
+// what the page of any plate does, on plates that the lists above reach only by chance.
+test('the pack has edited plates with a larger picture and without, and the tests open some of each', () => {
+  expect(EDITED.length, 'plates that were edited after the cut').toBeGreaterThan(100)
+  expect(EDITED_WITH.length, 'edited plates with a larger picture').toBeGreaterThan(0)
+  expect(EDITED_WITHOUT.length, 'edited plates that keep the card\'s picture').toBeGreaterThan(0)
+  expect(EDITED_SHOWN.length, 'kinds of edit with a larger picture').toBeGreaterThanOrEqual(2)
+  // No edited plate is made up as an upscaler's, and none is one in the pack.
+  expect(EDITED.filter(id => kindOf(id) === 'upscaled')).toEqual([])
+})
+
+for (const dpr of [1, 3]) {
+  test.describe(`a plate that was edited after the cut, on a phone with ${dpr} device pixel${dpr === 1 ? '' : 's'} to a CSS pixel`, () => {
+    test.use({ deviceScaleFactor: dpr })
+    const dense = dpr >= 1.5
+
+    test(dense
+      ? 'is drawn from the larger picture of its edit: asked for once, when the plate comes into view'
+      : 'is drawn from the card\'s picture, and no larger one is asked for', async ({ page, context, baseURL, guard, isMobile }) => {
+      test.skip(!isMobile, 'a phone\'s width on the phone')
+      test.setTimeout(120_000)
+      await withPlates(context, baseURL)
+      for (const id of EDITED_SHOWN) {
+        const before = guard.requests.length
+        await openCard(page, id)
+        expect(await page.evaluate(() => [innerWidth, innerHeight, devicePixelRatio]), 'the screen').toEqual([390, 844, dpr])
+        // The plate is the last part of a phone's page, or stands before the part about the bird: nothing is asked for it yet.
+        await expect(pagePlate(page).locator('img')).toHaveCount(0)
+        expect(guard.requests.slice(before).filter(url => LARGER.test(url)), `card ${id}: asked for before the plate is in view`).toEqual([])
+        await showPlate(page)
+        const picture = pagePlate(page).locator('img')
+        await expect(picture).toHaveCount(1)
+        expect(await drawnFrom(page), `card ${id}: the file the plate is drawn from`)
+          .toMatch(new RegExp(`/assets/cards/birds-plates/${dense ? 'large/' : ''}${id}\\.webp$`))
+        expect(await picture.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight]), `card ${id}: the picture's own size`)
+          .toEqual(dense ? RECORDS[id].large.size : [PICTURE.width, PICTURE.height])
+        await page.waitForLoadState('networkidle')
+        const asked = guard.requests.slice(before)
+        expect(asked.filter(url => LARGER.test(url)), `card ${id}: requests for a larger picture`)
+          .toEqual(dense ? [expect.stringMatching(new RegExp(`/large/${id}\\.webp$`))] : [])
+        expect(asked.filter(url => PLATE.exec(url)?.[1] === String(id)).length, `card ${id}: requests for the card's picture`).toBe(1)
+        // The credit says what was edited, as it did, and nothing of an upscaler.
+        await expect(credit(page).locator('.edited')).toHaveText(`${EDITED_LINE}${CREDITS_FILE[id].edited.join(', ')}`)
+        await expect(said(page)).toHaveCount(0)
+      }
+    })
+
+    test('that has no larger picture is drawn from the card\'s picture', async ({ page, context, baseURL, guard, isMobile }) => {
+      test.skip(!isMobile, 'a phone\'s width on the phone')
+      await withPlates(context, baseURL)
+      const id = EDITED_WITHOUT[0]
+      const before = guard.requests.length
+      await openPlate(page, id)
+      expect(await drawnFrom(page), `card ${id}: the file the plate is drawn from`).toMatch(new RegExp(`/assets/cards/birds-plates/${id}\\.webp$`))
+      await expect(pagePlate(page).locator('img')).toHaveCSS('object-fit', 'cover')
+      await page.waitForLoadState('networkidle')
+      expect(guard.requests.slice(before).filter(url => LARGER.test(url)), `card ${id}: requests for a larger picture`).toEqual([])
+      await expect(credit(page).locator('.edited')).toHaveText(`${EDITED_LINE}${CREDITS_FILE[id].edited.join(', ')}`)
+    })
+  })
+}
+
+// The bird of an edited plate stands where it stood, its credit says the same to the word, and nothing
+// moves when the larger picture arrives: on a phone with three device pixels, with the larger picture
+// held back and then let go, and then with the card's picture in its place, as the page drew the plate
+// before it had a larger picture.
+test('the larger picture of an edited plate: nothing moves when it arrives, the bird is where the card\'s picture has it, and the credit is the same to the word', async ({
+  browser, baseURL, isMobile,
+}) => {
+  test.skip(!isMobile, 'a phone\'s width on the phone')
+  test.setTimeout(120_000)
+  const { context, page } = await screen(browser, baseURL, { width: 390, height: 844 }, 3, true)
+  try {
+    await page.addInitScript(watchThePage)
+    let arrive = () => {}
+    let held = 0
+    await page.route(LARGER, async route => {
+      held++
+      await new Promise<void>(done => arrive = done)
+      await route.continue()
+    })
+    const fromTheTop = () => page.locator('.card-page').evaluate(scroller => {
+      scroller.scrollTo(0, 0)
+      return new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done())))
+    })
+    for (const id of EDITED_SHOWN) {
+      held = 0
+      await openCard(page, id)
+      await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
+      await expect(pagePlate(page).locator('img')).toHaveCount(1)
+      await expect.poll(() => held).toBe(1)
+      expect(await drawnFrom(page)).toBe('')
+      const boxes = () => page.locator('.card-page').evaluate(scroller => [...scroller.querySelectorAll('*')].map(el => {
+        const { left, top, width, height } = el.getBoundingClientRect()
+        return [el.tagName, left, top, width, height].join(' ')
+      }))
+      const before = await boxes()
+      arrive()
+      await expect.poll(() => drawnFrom(page)).toMatch(LARGER)
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      expect(await boxes(), `card ${id}: where everything is once the larger picture is there`).toEqual(before)
+      const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean, what: string }[] }).shifts)
+      expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of card ${id}`).toEqual([])
+      expect(held, `card ${id}: requests for the larger picture`).toBe(1)
+
+      // With the larger picture, and then as the page drew the plate before there was one.
+      await pagePlate(page).locator('img').evaluate((img: HTMLImageElement) => img.decode())
+      await fromTheTop()
+      const is = await everything(page, BOXES[id])
+      const words = await credit(page).innerText()
+      expect(is.alone, `card ${id}: the larger picture is the one drawn`).toBe(true)
+      await pagePlate(page).locator('img').evaluate(img => { img.dispatchEvent(new Event('error')) })
+      await expect.poll(() => drawnFrom(page)).toMatch(PLATE)
+      await pagePlate(page).locator('img').evaluate((img: HTMLImageElement) => img.decode())
+      await fromTheTop()
+      const was = await everything(page, BOXES[id])
+      expect(was.alone, `card ${id}: the card's picture, as before`).toBe(false)
+      for (const side of [0, 1, 2, 3])
+        expect(Math.abs(is.bird[side] - was.bird[side]), `card ${id}: the bird's box, ${['left', 'top', 'width', 'height'][side]}`)
+          .toBeLessThan(0.05)
+      const differ = Object.keys({ ...was.boxes, ...is.boxes })
+        .filter(path => String(was.boxes[path]) !== String(is.boxes[path]))
+        .map(path => `${path}: ${was.boxes[path]} and now ${is.boxes[path]}`)
+      expect(differ, `card ${id}: what is somewhere else with the larger picture`).toEqual([])
+      expect(await credit(page).innerText(), `card ${id}: the credit under either picture`).toBe(words)
+      expect(words, `card ${id}: the credit`).toContain(`${EDITED_LINE}${CREDITS_FILE[id].edited.join(', ')}`)
+      expect(words, `card ${id}: the credit`).not.toContain(UPSCALED)
+    }
   } finally {
     await context.close()
   }

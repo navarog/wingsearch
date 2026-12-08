@@ -449,11 +449,20 @@ a picture that is not the one pinned,
 a scale above 1,
 an upscaler that is not named whole or is past its bounds,
 a plate that is held back,
-and a plate that was edited after the cut under another plate's larger picture.
-No plate that was edited after the cut has a larger picture, in the records, in the pack or in the credits.
+an edited plate with the larger picture of its edit,
+which passes,
+and one whose larger picture names an upscaler.
+It also shows what the import cannot hold:
+other bytes of the right size under an edited plate's name pass it,
+because it reads no scan,
+and the edit tool's check is what holds such a picture to its edit.
+The larger picture of a plate that was edited after the cut is pinned like any other, comes from the scan alone, and is in the credits.
+It names the edited plates whose larger picture a look kept out, fails on a larger picture of one of them, and holds the folder's README to the same plates.
 It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
 With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
-on an edited plate's record that names one,
+on an edited plate's record that pins the cutter's own cut-out,
+which is the plate before its edit,
+or names an upscaler,
 and on a stand-in for an enlarged one that it makes itself (a cut-out enlarged plainly under an upscaler's name):
 past its bound,
 under numbers that are not its own,
@@ -559,8 +568,17 @@ the edited plates from Wikimedia Commons from which a background was taken away.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
 its record and its masks and compares the bytes,
+and every larger picture of an edited plate with it,
 and then on a copy with a changed operation,
-a changed mask and another file in the pack's place.
+a changed mask and another file in the pack's place,
+and on a copy of a few plates with each fault of a larger picture:
+other bytes in its file,
+no file,
+the cutter's own cut-out pinned,
+another hash under the right size,
+an upscaler's name,
+a file that no record pins,
+and a larger picture pinned for a plate whose scan gives none worth its file.
 
 `test/bird-side.test.mjs` holds the bird side of a card's page to its record (see "The bird side of a bird's page"):
 it runs `scripts/bird-side/check.py` on the repository,
@@ -769,7 +787,8 @@ and nothing of the pack asked for on such a bird's page with the silhouettes cho
 on the six that were edited first and on the first that was only cut again:
 the line that says so and what was done,
 under the page's plate after the line where the scan is from and in the bird's row of the credits list,
-with the edited picture drawn on the card and in the plate's place;
+with the edited picture drawn on the card and in the plate's place,
+which on a screen with more device pixels is the larger picture of the same edit where the build has one;
 no such line for the three plates that were looked at and left;
 as many rows of the list with the line as the build's file of credits has edited plates;
 the list's first paragraph;
@@ -970,8 +989,15 @@ the list of credits and the daily puzzle ask for the card's pictures only,
 at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
 that the room held for a credit is enough with that line;
+that the page of a plate that was edited after the cut draws the larger picture of its edit on a phone with three device pixels,
+asked for once and not before the plate is in view,
+and the card's picture alone with one device pixel,
+on a plate of each thing an edit does that the pack has with a larger picture,
+with nothing moving when it arrives,
+the bird where the card's picture has it and the credit the same to the word,
+and that an edited plate without one is drawn from the card's picture on both;
 and that the service worker's lists and the first page name no larger picture.
-The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
+The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled, and never an edited plate.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 on every bird that has the part,
 in a test a bird,

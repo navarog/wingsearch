@@ -548,6 +548,10 @@ class Larger(unittest.TestCase):
             self.assertEqual(picture.mode, "RGBA")
             self.assertLess(plan["size"][1], plan["scan"][1])
             self.assertEqual(plan["quality"], ps.cutter.LARGE_QUALITY)          # made smaller than the scan has it
+            # written as the cutter writes a larger picture of its kind, and at no other quality
+            pixels = Image.fromarray(ps.to_page(state["rgb"], state["alpha"], plan["box"], plan["size"], state["gain"]), "RGBA")
+            self.assertEqual(ps.sha256(larger), ps.sha256(ps.cutter.webp_bytes(pixels, ps.cutter.LARGE_QUALITY)))
+            self.assertNotEqual(ps.sha256(larger), ps.sha256(ps.cutter.webp_bytes(pixels, 80)))
             self.assertGreaterEqual(plan["size"][0], ps.cutter.WORTH * plan["card"][0])
             self.assertEqual(ps.large_entry(larger, plan), {"size": plan["size"], "bytes": len(larger), "sha256": ps.sha256(larger), "scan": plan["scan"]})
             # same scan, record and masks, same bytes; and on its own or with the card's picture, the same
@@ -586,6 +590,8 @@ class Larger(unittest.TestCase):
         self.assertTrue(np.array_equal(pixels[..., 3], np.round(state["alpha"][y0:y1, x0:x1] * 255).astype(np.uint8)))
         self.assertTrue((pixels[..., :3][~shows] == 0).all())
         self.assertEqual(list(Image.open(io.BytesIO(larger)).size), plan["size"])
+        # the scan's pixels as they are go into the file at the cutter's quality for that
+        self.assertEqual(ps.sha256(larger), ps.sha256(ps.cutter.webp_bytes(Image.fromarray(pixels, "RGBA"), ps.cutter.WHOLE_QUALITY)))
 
     def test_a_fade_covers_the_same_part_of_the_plate_in_both_pictures(self):
         plate = Plate(FADE, twice=True)

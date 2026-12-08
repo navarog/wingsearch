@@ -13,7 +13,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
 | `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--large` also writes the larger picture a card's page draws on a screen with more device pixels. `--check` cuts them all again and compares |
-| `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares |
+| `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares, and `plate_style.py large` writes the larger picture of an edited plate for a card's page |
 | `requirements.txt` | the three packages the cutter and `style/plate_style.py` need, pinned; nothing else in this folder needs a package, but for the one step that makes a mask (`style/requirements-mask.txt`) and the upscaler's script |
 | `upscale-plate.py` | enlarges the cut of a plate whose scan is too small for a card's page, with a network that is not in this repository, and holds what it made to its cut ("Where the scan is small: an upscaler" below) |
 | `requirements-upscale.txt` | what that script needs: the cutter's three packages and PyTorch for a CPU, pinned |
@@ -99,7 +99,7 @@ One entry per plate, by card id:
 | `scene` | `"removed"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
 | `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
 | `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
-| `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). A plate with an `edit` has none |
+| `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). Of a plate with an `edit` it is the larger picture of the edit, which `style/plate_style.py large` writes and pins, and never an upscaler's |
 | `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them. A plate found later by the bird's name has a `grade` only, the note made when it was found, and a plate from a book has none of the four |
 
 ## Every value the site shows is quoted from a fetched page
@@ -566,9 +566,15 @@ its credit says what was done:
 scripts/plates/cut-plate.py <scan> <folder>/<id>.webp [--turn 90] [--box left,top,right,bottom]
 scripts/plates/import-plates.py --pictures <folder with <id>.webp>
 scripts/plates/style/plate_style.py pin --record <work>/<id>.json --scan <scan> --picture <work>/made/<id>.webp   # an edited plate only
+scripts/plates/style/plate_style.py large --id <id> --scan <scan> --pin   # an edited plate only, and only after a look at its larger picture
 scripts/plates/import-plates.py
 node scripts/plates/plate-boxes.mjs
 ```
+
+The larger picture of an edited plate is the edit tool's to make ("An edited plate has the larger
+picture of its edit", below): `large --out <folder>` writes it without pinning it, for the look
+that comes first, and `pin` takes the larger picture of the plate's edit before it out of the record
+and the pack, because it is no picture of the new edit.
 
 The last line measures the pack's pictures for the frame a card's page draws around the bird
 ("The frame on a card's page" below). It is run after every import that adds a picture, takes one
@@ -1380,6 +1386,19 @@ larger picture again from its scan and compares it with the entry, as it does fo
 picture. `test/plates-large.test.mjs` holds all of it in `npm run test:data`. A plate that is held
 back has no larger picture in the pack and no `large` in its record; when it is brought back, it
 gets one as a new plate does.
+
+Of a plate that was edited after the cut, `scan` is the size of the part of the scan that the
+card's picture shows, and the entry is the edit tool's (`style/plate_style.py large --pin`). The
+import holds such an entry as it holds any other: the file, its bytes, its SHA-256, a scale of 1 at
+most and the size the rule gives for `scan`; it refuses an upscaler's name on it. It reads no scan,
+so it cannot tell whether the pinned picture is the edit's: an entry of the right size that pins
+other bytes passes it. `style/plate_style.py check --scans <folder>` is what holds that: it makes
+every larger picture of an edited plate again from the scan, the operations and the masks, byte for
+byte, and fails on one that differs, on a pinned size or `scan` that the rule does not give for the
+part the card shows, on a larger picture of a plate whose scan gives none worth its file, and on a
+file in `large/` that no record pins. `cut-plate.py --check` cuts no larger picture of an edited
+plate; it fails where such an entry pins the cutter's own cut-out, which is the plate before its
+edit, and where it names an upscaler.
 
 **How a later plate gets one**, shown on the American Oystercatcher (card 9), which was cut with
 no settings. The cutter writes it with the card's picture, from the same scan and with whatever

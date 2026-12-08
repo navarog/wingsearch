@@ -89,8 +89,11 @@ the same settings, so that a painted scene that the card's picture leaves out is
 One that an upscaler enlarged cannot be made again without the upscaler, so it is read from the pack
 and held to three things: its bytes are the ones the record pins, its transparency is exactly what
 this cutter makes of the scan at that size, and made small again to the scan's own pixels it is the
-scan's cut-out, within the bounds below (SMALL_AGAIN). A plate that was edited after the cut has no
-larger picture: what its card shows is the edit's picture, and the cut-out alone is not that.
+scan's cut-out, within the bounds below (SMALL_AGAIN). The larger picture of a plate that was edited
+after the cut is not this script's to make: what its card shows is the edit's picture, the cut-out
+alone is the plate before its edit, and style/plate_style.py makes the larger picture from the same
+edit and makes it again in its own check. Of such a picture this script says one thing, which it
+can see with the scan at hand: that it is not the cut-out alone.
 
 The result is byte for byte the same only with the versions scripts/plates/requirements.txt pins
 (numpy, pillow, scipy): another version may round a pixel another way.
@@ -593,7 +596,16 @@ def large_problems(ex, record, data):
     if entry is None:
         return []
     if "edit" in record:
-        return ['"large": the plate was edited after the cut, so the cut-out alone is not the picture its card shows']
+        # The larger picture of a plate that was edited after the cut is the edit's picture at the page's
+        # size. The edit's tool makes it, and makes it again in its check (style/plate_style.py); this
+        # script cannot. What it can see is that the pinned picture is not the cut-out alone, which is
+        # the plate before its edit: with the scene, the frame or the hard edge that the edit took away.
+        if "upscaled" in entry:
+            return ['"large.upscaled": the larger picture of a plate that was edited after the cut is made by style/plate_style.py, from the scan\'s own pixels']
+        if plain is not None and pinned(webp_bytes(plain, quality(plain.size, crop.size)), ex) == entry:
+            return ['"large": the picture is the cut-out alone, which is the plate before its edit and not the picture its card shows: '
+                    'the larger picture of a plate that was edited after the cut is made by style/plate_style.py large']
+        return []
     if entry.get("scan") != list(crop.size):
         return [f'"large.scan": the bird is {crop.size[0]} by {crop.size[1]} pixels in the scan, not {entry.get("scan")}']
     if "upscaled" not in entry:
@@ -672,7 +684,8 @@ def check(folder, jobs=1, records=None, large=None):
     problems += [problem for found, _ in done for problem in found]
     if problems:
         sys.exit("\n".join(problems) + f"\n{len(problems)} problem(s).")
-    larger = [record["large"] for record in records.values() if "large" in record]
+    larger = [record["large"] for record in records.values() if "large" in record and "edit" not in record]
+    edited = sum("large" in record and "edit" in record for record in records.values())
     enlarged = sum("upscaled" in entry for entry in larger)
     print(f"{len(records)} pictures are what this script cuts from the fetched files with the records' settings, "
           f"and so are {len(larger) - enlarged} larger pictures; {enlarged} larger pictures that an upscaler enlarged "
@@ -684,6 +697,9 @@ def check(folder, jobs=1, records=None, large=None):
         print(f"{len(measures)} of them are plates whose painted scene was left out: {whole} of the {drawn} pixels their cards draw are kept whole "
               f"({100 * whole / drawn:.1f}%; from {min(shares):.1f}% to {max(shares):.1f}% a plate), "
               "and each of those is the scan's own pixel after the one resize.")
+    if edited:
+        print(f"{edited} larger pictures are of plates that were edited after the cut: none of them is the cut-out alone, "
+              "and style/plate_style.py check is what makes them again.")
 
 
 def main():

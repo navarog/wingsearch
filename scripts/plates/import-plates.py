@@ -52,8 +52,13 @@ size of the bird in the scan and, for an enlarged one, the upscaler under "upsca
 picture without that entry is refused, and so is an entry without its picture, a picture that has
 more pixels than the scan (or, enlarged, more than the upscaler's factor times the scan's), and
 one that is larger than the page draws. A plate that is held back has no larger picture in the
-pack either, and a plate that was edited after the cut ("edit") has none: its card shows the edit's
-picture, and a larger picture is the cut-out alone.
+pack either. The larger picture of a plate that was edited after the cut ("edit") is the edit's
+picture at the page's size, made by scripts/plates/style/plate_style.py from the same scan,
+operations and masks. Of that one this script holds what it holds of any other, the pinned bytes
+and the size the rule gives for the pixels of the scan it says it holds, and that no upscaler
+enlarged it. That the picture is the edit's, and not the cut-out alone, it cannot see: it reads
+no scan and no mask. The tool's check makes the picture again, and the cutter's check refuses the
+cut-out alone.
 
 This script reads the records, the list of plates that are held back and the list of painted
 scenes, the pictures and the card data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
@@ -913,11 +918,12 @@ def large_problems(key, record, larger, held=False):
     elif size != page_size(*scan, most):
         found.append(f'"large.size": {size[0]} by {size[1]} is not what the rule gives for a bird of {scan[0]} by {scan[1]} in the scan, '
                      f'which is {" by ".join(map(str, page_size(*scan, most)))} (fitted into {PAGE_BOX[0]} by {PAGE_BOX[1]})')
-    # What the card shows of a plate that was edited after the cut is the edit's picture. A larger picture
-    # is the cut-out alone: the plate with the scene, the frame or the hard edge that the edit took away.
-    if record.get('edit') is not None:
-        found.append('"large": the plate was edited after the cut ("edit"), and a larger picture is the cut-out alone, which is not '
-                     'the picture its card shows: such a plate has no larger picture')
+    # What the card shows of a plate that was edited after the cut is the edit's picture, and its larger
+    # picture is that edit at the page's size, made by the edit's tool from the scan's own pixels. This
+    # script holds its bytes and its size like any other's; an upscaler has no part in it.
+    if record.get('edit') is not None and upscaled is not None:
+        found.append('"large.upscaled": the plate was edited after the cut ("edit"): its larger picture is made by '
+                     'scripts/plates/style/plate_style.py from the scan\'s own pixels, and is not enlarged by an upscaler')
     if held:
         return found
     if larger is None:
