@@ -51,6 +51,10 @@
                   }
                   <app-ruling-note [ruling]="ruling"></app-ruling-note>
                 </span>
+                <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
+                @if (!rulingTexts.inEnglish(ruling.text)) {
+                  <app-ruling-original [text]="ruling.text"></app-ruling-original>
+                }
               </div>
             }
           </div>

@@ -5,6 +5,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { IconizePipe } from './iconize.pipe'
 import { RulingCardComponent } from './ruling-card/ruling-card.component'
+import { RulingOriginalComponent } from './ruling-original/ruling-original.component'
 import { RulingSourcePipe } from './ruling-source.pipe'
 import Fixture from './ruling-texts.fixture.json'
 import { RETRY_AFTER, RulingTexts, RulingsFile, fits } from './ruling-texts.service'
@@ -331,15 +332,23 @@ describe('RulingTexts', () => {
     const marked = (el: Element) => el.getAttribute('lang') === 'en' && el.getAttribute('dir') === 'ltr'
     const unmarked = (el: Element) => !el.hasAttribute('lang') && !el.hasAttribute('dir')
     const panel = (state: object, card: RulingCard) => {
-      start(state, { declarations: [RulingCardComponent, IconizePipe, RulingSourcePipe, SafePipe, ...WORDS], schemas: [NO_ERRORS_SCHEMA] })
+      start(state, {
+        declarations: [RulingCardComponent, RulingOriginalComponent, IconizePipe, RulingSourcePipe, SafePipe, ...WORDS],
+        schemas: [NO_ERRORS_SCHEMA],
+      })
       const fixture = TestBed.createComponent(RulingCardComponent)
       fixture.componentInstance.card = card
       const el: HTMLElement = fixture.nativeElement
-      return { fixture, heading: () => el.querySelector('.ruling-header > h2'), text: () => el.querySelector('.ruling-text') }
+      return {
+        fixture, heading: () => el.querySelector('.ruling-header > h2'), text: () => el.querySelector('.ruling-text'),
+        // "English original": the button under a ruling that is shown in translation, and what it opens.
+        original: () => el.querySelector<HTMLButtonElement>('app-ruling-original button'),
+        english: () => el.querySelector('app-ruling-original .english .text'),
+      }
     }
 
     it('asks for the file when the panel is drawn, shows English with its mark meanwhile, and then the translation without', () => {
-      const { fixture, heading, text } = panel(site('zz', true), first)
+      const { fixture, heading, text, original } = panel(site('zz', true), first)
       http.expectNone(() => true)
 
       fixture.detectChanges()
@@ -348,6 +357,8 @@ describe('RulingTexts', () => {
       expect(text().textContent).not.toContain('Zzz')
       expect(marked(text())).toBe(true)
       expect(marked(heading())).toBe(true)
+      // In English there is no English original to open.
+      expect(original()).toBeNull()
 
       request.flush(rulingsFile())
       fixture.detectChanges()
@@ -358,8 +369,28 @@ describe('RulingTexts', () => {
       http.expectNone(() => true)
     })
 
-    it('marks a ruling the file has no translation of as English, and its heading', () => {
-      const { fixture, heading, text } = panel(site('zz', true), third)
+    it('has "English original" under a ruling that is shown in translation, which opens that ruling\'s English text', () => {
+      const { fixture, text, original, english } = panel(site('zz', true), first)
+      fixture.detectChanges()
+      http.expectOne(FILE('zz')).flush(rulingsFile())
+      fixture.detectChanges()
+
+      // Right after the ruling's text, closed.
+      expect(text().nextElementSibling.tagName).toBe('APP-RULING-ORIGINAL')
+      expect(original().getAttribute('aria-expanded')).toBe('false')
+      expect(english()).toBeNull()
+      original().click()
+      fixture.detectChanges()
+      // The English text as the card data has it, said to be English, with the translation still above it.
+      const drawn = (html: string) => { const div = document.createElement('div'); div.innerHTML = html; return div.textContent }
+      expect(english().textContent).toBe(drawn(english().innerHTML))
+      expect(english().textContent.replace(/\s+/g, ' ').trim()).toBe(drawn(first.text.replace(/\[[a-z-]+\]/g, ' ')).replace(/\s+/g, ' ').trim())
+      expect(marked(english())).toBe(true)
+      expect(text().textContent).toBe('Zzz: das erste')
+    })
+
+    it('marks a ruling the file has no translation of as English, and its heading, and has no "English original" under it', () => {
+      const { fixture, heading, text, original } = panel(site('zz', true), third)
       fixture.detectChanges()
       http.expectOne(FILE('zz')).flush(rulingsFile())
       fixture.detectChanges()
@@ -367,6 +398,8 @@ describe('RulingTexts', () => {
       expect(text().innerHTML).not.toContain('Zzz')
       expect(marked(text())).toBe(true)
       expect(marked(heading())).toBe(true)
+      expect(original()).toBeNull()
+      expect(fixture.nativeElement.querySelector('app-ruling-original')).toBeNull()
     })
 
     it('draws a ruling whose translation opens a tag and does not close it in English, with no picture but its symbols\'', () => {
