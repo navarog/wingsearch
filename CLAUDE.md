@@ -2513,6 +2513,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   under the ruling's open English text:
   it stood 199 to 440px away on a bird's page at 1280x800,
   and closed before a mouse at 400px a second had crossed to it.
+  (On that page as it is since the bird's plate has a column of its own there, the box stands 171 to 413px away.)
   **Escape closes the open box and stops there** (`stopPropagation`),
   because the dialog or the page behind closes on the same key;
   with the box closed the note listens for no key,
