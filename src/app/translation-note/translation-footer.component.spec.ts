@@ -72,6 +72,8 @@ describe('TranslationFooterComponent', () => {
     // The mark is named as the note on a card is, for a reader who does not see it.
     expect(mark.getAttribute('role')).toBe('img')
     expect(mark.getAttribute('aria-label')).toBe('About this translation')
+    // Material hides an icon from a screen reader unless its element says otherwise.
+    expect(mark.getAttribute('aria-hidden')).toBe('false')
     mark.remove()
     expect(sentence.textContent.replace(/\s+/g, ' ').trim()).toBe(
       'Card names and texts come from the printed edition where one exists. Everything else is machine translation. '

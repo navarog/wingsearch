@@ -3,7 +3,10 @@
     <!-- One sentence of the translators' sheet, with the mark as its part: a language puts it where
          its own grammar wants it. -->
     <span [appSentence]="WORDS.footer.sentence">
-      <ng-template appPart="mark"><mat-icon class="mark" role="img" [attr.aria-label]="words(WORDS.note.name)">info_outline</mat-icon></ng-template>
+      <!-- Material hides an icon from a screen reader unless it is told otherwise, and this one is
+           a word of the sentence: it is named as the mark on a card's page is. -->
+      <ng-template appPart="mark"><mat-icon class="mark" role="img" aria-hidden="false"
+        [attr.aria-label]="words(WORDS.note.name)">info_outline</mat-icon></ng-template>
     </span>
     <br>
     <app-correction [form]="form()"></app-correction>
