@@ -57,6 +57,7 @@ import { LanguagePickerComponent } from './language-picker/language-picker.compo
 import { FirstVisitComponent } from './first-visit/first-visit.component'
 import { CorrectionComponent } from './correction/correction.component'
 import { TranslationNoteComponent } from './translation-note/translation-note.component'
+import { TranslationFooterComponent } from './translation-note/translation-footer.component'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
@@ -102,6 +103,7 @@ import { SitePlatformLocation } from './browser-history'
     FirstVisitComponent,
     CorrectionComponent,
     TranslationNoteComponent,
+    TranslationFooterComponent,
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,

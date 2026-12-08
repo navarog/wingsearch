@@ -26,7 +26,8 @@ export interface AppState {
     promoPack: PromoPack
     displayedStats: DisplayedStats
     scrollDisabled: boolean
-    translatedContent: { [key: string]: { Translated: string } }
+    /** The site's own words in the language in use; `m` on a row a machine translated. */
+    translatedContent: { [key: string]: { Translated: string, m?: boolean } }
     parameters: { [key: string]: {Value: unknown} }
     assetPack: string
     // The site's own language code ('en', 'de', 'da', ...), for anything that has to pick a file or
