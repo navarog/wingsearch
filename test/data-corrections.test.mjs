@@ -253,8 +253,10 @@ test('a translation that keeps the English bird counts keeps the English points'
 // scripts/transform/wingspan-card-list.xlsx), makes the data again, and writes here where the
 // number was read.
 test('Horsfield\'s Bushlark is worth 3 points, as a visitor and the Wingspan Wiki say (no printed card was read)', () => {
-  const card = birds.find(bird => bird.id === 297)
-  assert.equal(card?.['Common name'], 'Horsfield\'s Bushlark')
+  // Found by its name and not by its id: an id is a place in the sorted list, and a spreadsheet
+  // that brings the 2 back can bring birds that move it. The test then still speaks of the points.
+  const card = birds.find(bird => bird['Common name'] === 'Horsfield\'s Bushlark')
+  assert.ok(card, 'the card data has no bird named Horsfield\'s Bushlark')
   assert.notEqual(card['Victory points'], 2,
     'Horsfield\'s Bushlark is back at 2 points, the number this data had until December 2026')
   assert.equal(card['Victory points'], 3)
