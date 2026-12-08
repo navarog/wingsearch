@@ -34,15 +34,19 @@ const HABITATS = ['forest birds', 'grassland birds', 'wetland birds']
 
 const header = (page: Page) => page.locator('mat-expansion-panel-header')
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
-/** A count of the list: its name is its number and what it counts. */
-const count = (page: Page, of: string) => page.getByRole('button', { name: new RegExp(`^\\d+ ${of}( excluded)?$`) })
+/**
+ * A count of the list: its name is its number and what it counts. While its birds are left out its
+ * name is what it counts and "excluded", without the number, which is 0 then and would say that
+ * nothing is left out.
+ */
+const count = (page: Page, of: string) => page.getByRole('button', { name: new RegExp(`^(\\d+ ${of}|${of} excluded)$`) })
 const rulings = (page: Page) => page.getByRole('switch', { name: /^\d+ Official rulings$/ })
+/** The Fan Art Pack's switch, which the panel has only while the site has that filter. */
+const fanArt = (page: Page) => page.getByRole('button', { name: /^Fan Art Pack \d+$/ })
 const help = (page: Page) => button(page, 'More about language support')
 const slider = (page: Page, name: string) => page.getByRole('slider', { name, exact: true })
 const select = (page: Page, name: string) => page.getByRole('combobox', { name, exact: true })
 const searchField = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
-/** The Fan Art Pack's switch, which the panel has only while the site has that filter. */
-const fanArt = (page: Page) => page.getByRole('button', { name: /^Fan Art Pack \d+$/ })
 const bonusField = (page: Page) => select(page, 'Search birds by applicable bonus cards')
 const reset = (page: Page) => button(page, 'Reset all filters')
 const question = (page: Page) => page.getByRole('region', { name: QUESTION })
@@ -74,11 +78,11 @@ const controls = (page: Page): { name: string, at: Locator, state: State, field?
   { name: 'the language', at: select(page, 'Language'), state: OPEN, field: true },
   { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
   ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+  ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
   { name: 'Reset', at: reset(page), state: null },
 ]
 
 /** The page as a visit opens it, with the question answered beforehand or not. Nothing is pressed yet. */
-  ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
 async function visit(page: Page, baseURL: string, answered: boolean, at = './') {
   if (answered) await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await page.goto(at)
@@ -195,7 +199,7 @@ for (const { name, answered } of VISITS) {
         const only = await counts(page)
 
         await page.keyboard.press(keys[1])
-        await expect(habitat, `${of}: every bird but those`).toHaveAccessibleName(`0 ${of} excluded`)
+        await expect(habitat, `${of}: every bird but those`).toHaveAccessibleName(`${of} excluded`)
         await expect(habitat).toHaveAttribute('aria-pressed', 'true')
         await expect(habitat).toHaveAccessibleDescription(THREE_STATES[2])
         await expect(told(page)).toHaveText(`${of} excluded. ${THREE_STATES[2]}`)

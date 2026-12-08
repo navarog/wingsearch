@@ -120,6 +120,21 @@ describe('StatsComponent', () => {
     expect(pressed()).toEqual(['61 bonus cards', '40 hummingbirds', '707 birds'])
   })
 
+  // While a habitat's birds are left out the list has none of them, and its count is 0: "0 forest
+  // birds excluded" would say that no forest bird is left out. The name leaves the number out, and
+  // is then what a press that leads there is told.
+  it('names a habitat whose birds are left out by what is left out, without its count', () => {
+    click('403 forest birds')
+    click('403 forest birds')
+
+    expect(names()).toEqual([
+      '61 bonus cards', '40 hummingbirds', '707 birds', 'forest birds excluded', '322 grassland birds', '318 wetland birds',
+    ])
+    expect(named('forest birds excluded').getAttribute('aria-label')).not.toMatch(/\d/)
+    // The number is still what the button shows.
+    expect(named('forest birds excluded').textContent.trim()).toBe('403')
+  })
+
   it('describes a kind of card by what the next press does, which is its tooltip', () => {
     expect(tip(named('707 birds')).message).toBe('Filter out all birds')
     click('707 birds')
@@ -143,7 +158,7 @@ describe('StatsComponent', () => {
     fixture.detectChanges()
     expect(page().controls.habitat).toEqual({ forest: 2, grassland: 0, wetland: 0 })
     expect(forest.getAttribute('aria-pressed')).toBe('true')
-    expect(forest.getAttribute('aria-label')).toBe('403 forest birds excluded')
+    expect(forest.getAttribute('aria-label')).toBe('forest birds excluded')
     expect(forest.classList.contains('exclude')).toBe(true)
     expect(described(forest).textContent).toBe(THREE_STATES[2])
 
@@ -231,7 +246,7 @@ describe('StatsComponent', () => {
       click('403 Waldvögel')
       click('403 Waldvögel')
 
-      expect(named('403 Waldvögel ausgeschlossen').getAttribute('aria-pressed')).toBe('true')
+      expect(named('Waldvögel ausgeschlossen').getAttribute('aria-pressed')).toBe('true')
     })
 
     it('names the group in the language', () => {

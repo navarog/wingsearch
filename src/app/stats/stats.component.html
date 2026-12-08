@@ -50,7 +50,7 @@
               exclude: statsControls.habitat.forest === 2,
               ignore: !statsControls.birds
             }" [attr.aria-pressed]="statsControls.habitat.forest !== 0"
-            [attr.aria-label]="excluded('forest birds', stats.habitat.forest, statsControls.habitat.forest)"
+            [attr.aria-label]="excluded('forest birds', statsControls.habitat.forest)"
             [attr.aria-describedby]="lineId(statsControls.habitat.forest)"
             (click)="toggleHabitat('forest', $event)" (keydown.enter)="once($event)">
         {{stats.habitat.forest}}
@@ -64,7 +64,7 @@
               exclude: statsControls.habitat.grassland === 2,
               ignore: !statsControls.birds
             }" [attr.aria-pressed]="statsControls.habitat.grassland !== 0"
-            [attr.aria-label]="excluded('grassland birds', stats.habitat.grassland, statsControls.habitat.grassland)"
+            [attr.aria-label]="excluded('grassland birds', statsControls.habitat.grassland)"
             [attr.aria-describedby]="lineId(statsControls.habitat.grassland)"
             (click)="toggleHabitat('grassland', $event)" (keydown.enter)="once($event)">
         {{stats.habitat.grassland}}
@@ -78,7 +78,7 @@
               exclude: statsControls.habitat.wetland === 2,
               ignore: !statsControls.birds
             }" [attr.aria-pressed]="statsControls.habitat.wetland !== 0"
-            [attr.aria-label]="excluded('wetland birds', stats.habitat.wetland, statsControls.habitat.wetland)"
+            [attr.aria-label]="excluded('wetland birds', statsControls.habitat.wetland)"
             [attr.aria-describedby]="lineId(statsControls.habitat.wetland)"
             (click)="toggleHabitat('wetland', $event)" (keydown.enter)="once($event)">
         {{stats.habitat.wetland}}

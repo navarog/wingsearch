@@ -78,12 +78,14 @@ export class StatsComponent {
   }
 
   /**
-   * The name of a habitat's count while its birds are left out: the count and "forest birds
-   * excluded", as a food that is left out is "fish excluded". In its two other states the count has
-   * no name of its own: it is named by what it holds, its number and its picture's name.
+   * The name of a habitat's count while its birds are left out: "forest birds excluded", as a food
+   * that is left out is "fish excluded", and as a press that leads there is told. The number is not
+   * in it: the list has none of those birds then, and "0 forest birds excluded" says that no forest
+   * bird is left out. In its two other states the count has no name of its own: it is named by what
+   * it holds, its number and its picture's name.
    */
-  excluded(name: string, count: number, state: number): string | null {
-    return state === 2 ? `${count} ${this.translate.transform('{food} excluded', { food: this.translate.transform(name) })}` : null
+  excluded(name: string, state: number): string | null {
+    return state === 2 ? this.translate.transform('{food} excluded', { food: this.translate.transform(name) }) : null
   }
 
   /** The line that describes a habitat's count in a state (search/three-states.ts), and the id of its element. */

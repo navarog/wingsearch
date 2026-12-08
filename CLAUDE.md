@@ -133,7 +133,9 @@ and the bonus cards field to saying whether the keyboard works it.
 `src/app/stats/stats.component.spec.ts` holds the six counts of the list to being buttons named by their count and their picture,
 a count of a kind of card to saying whether it is pressed,
 a habitat's count to its three states,
-its name in the third and the line of each,
+its name in the third,
+which leaves its number out,
+and the line of each,
 and a click and a held Enter on a count to being the count's alone (see "Every control of the panel takes the keyboard").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 `src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
@@ -4657,9 +4659,9 @@ Eight were elements with a click on them until 8 December 2026: the six counts (
 Tab passed them by, and a screen reader was told a number and nothing else.
 
 - **Those eight are `<button type="button">`.**
+The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
   A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
   The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
-The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
   a browser clicks a button again at every repeat of an Enter that is held,
   and the repeats are cancelled,
   as they are on the buttons of the rows.
@@ -4686,7 +4688,7 @@ The Fan Art Pack's switch is one more, between the promo packs and Reset, while 
   The way back of the foods' row and Reset put it at 0 from anywhere.
   A mouse reaches each state as it always did, and so does a finger.
   The button says "pressed" in states 1 and 2,
-  its name says "excluded" in state 2 ("fish excluded", "0 forest birds excluded": the row `{food} excluded`, with the count's name in the food's place),
+  its name says "excluded" in state 2 ("fish excluded", "forest birds excluded": the row `{food} excluded`, with the name of the count's picture in the food's place),
   and it is described by the line of its state (`aria-describedby`, to one of three elements that are not drawn),
   which also says what the next press does (`THREE_STATES` in `three-states.ts`):
   the second says that the button keeps only the birds that match,
@@ -4770,11 +4772,11 @@ The things worth knowing before touching it:
 - **`consent=1` is not a yes.**
   It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences.
   The choice is written on the base path (`/wingsearch/`),
-  not the page's directory — the old cookie,
-  written without a path,
   That list reads the flag of the Fan Art Pack filter and has the switch while the build draws it,
   and no test of the file names how many controls there are,
   so a build with the flag set is held to its own panel by the same tests.
+  not the page's directory — the old cookie,
+  written without a path,
   could land on `/wingsearch/card`,
   so `getCookies` returns every copy and the reader prefers a `granted`/`denied` one.
 - **gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one;
