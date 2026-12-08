@@ -182,7 +182,7 @@ export class BirdCardComponent implements OnInit {
 
   /**
    * The beak icon of a card on its page while it shows no plate: the icons every other place draws
-   * for the card's mark. A table of its own here had no line for `LL`, two birds that both face left.
+   * for the card's mark. A table of its own here had no line for `LL`, which counts as facing left.
    */
   getBeakDirectionIcon(): string {
     return beakDirectionIcons(this.card['Beak direction'])

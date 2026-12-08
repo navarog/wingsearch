@@ -1710,8 +1710,9 @@ describe('historical plates', () => {
       expect(el.querySelector('.beak').classList).not.toContain('printed')
     })
 
-    // The card data marks one card `LL`, two birds that both face left. The icon of a page's card
-    // came from a table of its own that had no line for that mark, so this card's page drew none.
+    // The card data marks one card `LL`, which counts as facing left and only left. The icon of a
+    // page's card came from a table of its own that had no line for that mark, so this card's page
+    // drew none.
     it('draws the beak icon of a card with two birds facing left on its page while the plates are off', () => {
       const grebe = card('Great Crested Grebe')
       expect(grebe['Beak direction']).toBe('LL')

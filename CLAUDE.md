@@ -5912,7 +5912,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   On the pages of 21 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
   the direction is under the fold "The card in words".
-  The Great Crested Grebe's page is not one of them: its mark, `LL`, is two birds that both face left, and its card draws the icon that faces left.
+  The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
   It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
   The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
   `e2e/display-and-plate.spec.ts` holds what the page does meanwhile.
