@@ -1,3 +1,4 @@
+import { DOCUMENT } from '@angular/common'
 import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { select, Store } from '@ngrx/store'
@@ -5,7 +6,9 @@ import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
+import { enterPressesOnce } from '../../held-enter'
 import { Fill, TranslatePipe } from '../../translate.pipe'
+import { WayBackService } from '../../way-back.service'
 
 @Component({
   standalone: false,
@@ -21,6 +24,8 @@ export class BonusCardDetailComponent implements OnInit {
     app: AppState;
 }>>(Store)
   private changeDetector = inject(ChangeDetectorRef)
+  private wayBack = inject(WayBackService)
+  private document = inject(DOCUMENT)
   private translate = inject(TranslatePipe)
 
   /** Whether a text of a card is the English one, because the language's file has none for it. */
@@ -54,6 +59,17 @@ export class BonusCardDetailComponent implements OnInit {
     this.data = { card }
     this.initBonuses()
     this.changeDetector.markForCheck()
+  }
+
+  // Back to where the visitor came from, which closes the dialog: see WayBackService.
+  leave(press: MouseEvent) {
+    this.wayBack.leave(press)
+  }
+
+  // A key on the cross. An Enter that pressed it presses nothing else while it is held, as on the
+  // cross of a card's page: the keyboard is on the cross of the card before by the time it repeats.
+  onKey(key: KeyboardEvent) {
+    enterPressesOnce(key, this.document.defaultView)
   }
 
   initBonuses() {

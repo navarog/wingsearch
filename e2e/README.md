@@ -176,7 +176,9 @@ drawn from the site's Material Icons file,
 the letters of a listed name written backwards,
 as a control,
 must not come out as one glyph.
-A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, and a card's dialog.
+A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, a bonus card's dialog and a bird's page.
+The dialog draws its close button and the mark of the note beside each ruling, and the page that mark alone.
+The bar of a bird's page must draw none: its cross is a character of a font the device has.
 
 [offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts) are the two specs that let the service worker register,
 and they are about a visitor who comes back without a connection.
@@ -241,7 +243,9 @@ follows a link in one of its rulings to another card and walks the history:
 bird to bird,
 bird to bonus card,
 from a card opened straight from its address,
-and after closing the dialog.
+and after the cards were left by their cross:
+the cross of the second card must lead to the first and the cross of the first to the list,
+and Forward must then lead onto both again.
 At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
 the scroll position kept and the tile that opened it focused.
@@ -298,10 +302,12 @@ The symbols (for the first card),
 the fonts (for the second),
 both (for the others) and the links' file (for all) are held back as a slow connection holds them,
 so that the page is drawn before they come:
-in no frame may anything of what the sheet holds be drawn,
-nor "All cards" in the bar,
-while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+in no frame may anything of what the sheet holds be drawn while a symbol or a font is on its way (a page gives up waiting after three seconds,
+and frames later than that are not held to this rule:
+what moves then is found by the next two);
 while the page is held back nothing inside the sheet may be drawn at all;
+the bar must have its cross in every frame,
+held back or shown;
 once the page shows what it holds,
 every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
@@ -322,31 +328,161 @@ when the language file has arrived:
 with a card's address opened in Polish,
 the language file held back until the page is shown and the faces the Polish words ask for held back after it,
 no frame may be without the sheet's content once the page is shown.
-When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
+When an open page moves to another card, the focus that was on the cross must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
-From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
-"All cards" returns to the place the list was left at, and to exactly the filtered list a card was opened from.
-On a card opened from a result of the rules question page the way back reads "Back to the question" and returns to the question,
-its rulings and the link that was followed,
-by a press and from the keyboard;
-the list is then one press further,
-by the question's own Close.
-Back and Forward must walk the question,
-the card and the question the way back led to;
-a card reached from such a card through a ruling's link must lead back to the question as well;
-and after a reload the same card must read "All cards" and lead to the list,
-where Back is the card again and then the question.
-The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
+The bar must hold the card's name and one control,
+the cross at its right end,
+at 320,
+390,
+1000 and 1280px wide:
+one button,
+named "Close",
+whose box is at least 44px each way and takes a press at every corner of a 44px square about its middle,
+inside the bar and no more than 12px from the window's edge;
+the cross is the character `×` in a font of the device (`system-ui`) at 30px,
+hidden from a screen reader,
+and nothing in the bar is drawn with the icon font;
+no way back in words stands in the bar;
+the bar is 52px tall,
+and 48px up to 760px,
+as it was with two controls;
+and the card's name,
+once it shows,
+stands beside the cross inside the window,
+and the cross does not move for it.
+From the keyboard,
+Space,
+Shift+Space,
+End,
+Home and the arrows scroll the page,
+the first Tab is the cross,
+and Enter there,
+Space there,
+Escape (with the focus on the dialog and on the cross) and Back each leave the card for the list,
+with its search and with the focus on the tile.
+The dialog takes the focus a moment after its page is shown, so the test waits for that before each Tab: a Tab pressed sooner is a Tab in the list.
+The cross must show the keyboard's ring (`:focus-visible`).
+Shift+Tab from it must stay inside the page, on a phone too: the page's last link is one of its "Fan art" part, which every page has and which is never folded.
 A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
-With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
-Escape and a click beside the sheet return to the question and its rulings too;
-a click beside the sheet closes the page,
-and a selection dragged across the sheet's edge does not,
-whether it began on the text or beside the sheet.
+With the cookie question unanswered the cross must take its own press,
+at the middle and just inside each end,
+at 1280,
+1000 and 390px wide,
+and a press at its middle must leave the card for the list with the question still there to answer.
+A click beside the sheet leaves the card, and a selection dragged across the sheet's edge does not, whether it began on the text or beside the sheet.
 The headings must come in order,
 a ruling's link must draw the next card anew,
 and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
+
+[way-back.spec.ts](way-back.spec.ts) holds where a card leads when the visitor leaves it: back to where they came from.
+There is one test for each place a card is opened from,
+and each walks every way out (the cross, Escape, Back and, for a page on a screen with room beside the sheet, a click there) and holds all of them to the same place:
+the list (its address with the search and a filter, the same cards and count, the place it was scrolled to and the focus on the tile),
+for a bird's page and for a bonus card's dialog;
+a rules question (the question in the box and in the address, its rulings, the focus on the link that was followed);
+the daily puzzle,
+where the card is open over the puzzle (the board, the letters typed in the box, what the browser keeps, the place, the focus on the row's button),
+and the solved puzzle with the day's bird's card opened from the reveal;
+a card that a ruling in the puzzle's card links to,
+which must lead back to the puzzle with the first card open over it,
+and that one to the puzzle (the puzzle was drawn anew on the way back, so it is at its top: its guesses must be as they were, and its place the same after each way out);
+another card's page,
+and a bonus card's dialog a bird was reached from.
+After each way out the history must have as many entries as it had with the card open,
+and one step back from the list's row,
+the question's and the puzzle's must be the place before them and never the card that was left.
+A card the visit started on is the other case:
+its cross and Escape must put the list in the card's place,
+as a first visit shows it or with the view the card's address held,
+with no entry added,
+and Back must leave the site (the test's blank first page stands for the site the visitor came from).
+A card opened in a new tab must be left for the list while the first tab keeps its question.
+From a card the visit started on to a second card, the cross must lead to the first card and then to the list.
+A card that is loaded again must still lead where it led:
+to the list with its search,
+to the rules question,
+to the puzzle and its guesses,
+with the puzzle at one place of the page whichever way the card was left.
+A page holds more than its card, and what it opens over itself must be no step and must change nothing in where the card leads.
+On a bird whose page has all of it (the Red Junglefowl),
+opened from the list and over the puzzle,
+a name of the row of the part about the bird is pressed,
+a box behind a small "i" is opened and closed with Escape,
+and so is the note beside a ruling:
+the page must stay,
+on the entry of the history it was on,
+and each way out must then lead to the list or the puzzle as it was.
+With a box or a note still open the cross and Back must leave the card in one step.
+A click beside the sheet must close an open box of the part and leave the page, and the next one must leave the card; with a note open the one click must do both.
+The note is tried in a bonus card's dialog too, and beside the result of a rules question before the card is opened from it.
+With the historical plates chosen the list of plate credits is opened over the page:
+Escape must close the list alone,
+Back with the list open must close both in one step,
+and Forward must show the card without the list.
+A place of the part about the bird that is opened by its address (`card/417#range`) must be left by the cross and by Escape for the list at the list's own address,
+in the card's place,
+and a name of the row opened in a tab of its own from a card over the puzzle must be that bird's page,
+left for the list,
+while the first tab keeps its card.
+Every link of that page that leaves the site (the species links,
+a ruling's source,
+the source in a ruling's note,
+the plate's scan,
+the sources of the part about the bird and the links of the "Fan art" part) must open a tab of its own;
+the links are read and not followed.
+With a views address handed to the page ([count-stand-in.ts](count-stand-in.ts)),
+each way out of the second of two cards must count one view of a card,
+for the card before it,
+and leaving that card for the list must count nothing;
+a card over the puzzle,
+opened and left by each way out,
+must count nothing either.
+And one wish must be one step, from the second of two cards, where a step too many ends at the list behind the first.
+The second press of a double press of the cross is made once the first has led to the first card,
+and as a browser counts it (its click says 2):
+made sooner,
+it is left out for the step that is still under way,
+and the rule for a double press is not asked.
+An Escape that is held, and Enter and Space held on the cross, must each be one step as well, and so must Enter held with Shift, also when Shift is let go before it.
+A press of its own after each must then lead to the list.
+The cross of a bonus card's dialog has the same rule:
+Enter held on it for a second,
+with a repeat every 40 ms,
+must lead from the second of two bonus cards to the first,
+and from a bonus card that was reached from a bird's page to that page.
+There the dialog keeps the keyboard on its cross only while it fades out,
+so the page itself also sends a repeat of the key at the moment the dialog begins to close,
+and the test requires that one to have been cancelled:
+a browser clicks at a repeat that is not.
+Over the puzzle,
+an Enter that is held on the cross must leave the card and not open it again from the guess's row,
+which has the keyboard back while the key still repeats;
+let go and pressed again,
+the key must open it.
+The same is required of Enter held with Shift, with Shift let go while Enter is still down.
+From the second of two cards the repeats land on the cross of the first, which takes them for itself, so that test passes whatever ends the rule of the cross that was pressed.
+Over the puzzle they land on the row's button, which has no rule of its own: there the card is opened again if any key but Enter ends the rule.
+
+[card-page-sign.spec.ts](card-page-sign.spec.ts) holds a page whose files are late.
+It holds the card's symbols back,
+reads every frame the page draws ([page-watch.ts](page-watch.ts)),
+and requires:
+the cross in the bar in every frame from the bar's first;
+no sign in a frame less than half a second after the first frame in which the page can be seen,
+by the browser's clock and by the clock of the sign's own animation (a page is in the document a frame before it is seen, and the half second must not count from that one);
+then the card's name and "Loading…" over the empty sheet,
+in a font of the device,
+taking no room and no press;
+a screen reader's line that is empty until the sign begins to show and then says "Loading…" once,
+without the card's name;
+and no sign in any frame that shows the page.
+An open page that moves to a card whose symbols are late must keep its cross all the while and show that card's sign.
+A page that waits must be left by the cross and by Escape while its sign is up.
+A page that is shown within the half second must show no sign and tell a screen reader nothing.
+The test loads four pages and holds each that was shown within the half second to that; a load that took longer is held to the rules above only, and the test fails when none of the four was that fast.
+With less motion asked for the sign must not fade: it is there, whole, when the half second is over.
+And at 320px wide the sign of the longest name must be inside the window, under the bar.
 
 [fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
 Where a test is about what a player's credit says,
@@ -448,7 +584,11 @@ the page's,
 at the window's edge,
 and the list behind must be exactly as wide as it was;
 after Escape the list must be at the same place with its scrollbar back and the focus on the tile.
-The same must hold for a page reached from a bonus card's dialog through a ruling's link, and a bonus card's dialog must leave the list's scrollbar standing as every dialog did.
+The same must hold for a page reached from a bonus card's dialog through a ruling's link:
+Escape there is a step back to that dialog,
+with the list no longer held at a width,
+and one more Escape is the list as wide as it was.
+A bonus card's dialog must leave the list's scrollbar standing as every dialog did.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
 [every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
@@ -763,6 +903,11 @@ each number with its point symbol:
 Photographer's 3 points for 4 to 5 birds and 6 for 6+ birds,
 where the site said 7 until December 2026,
 and Anatomist's 3 and 7.
+It opens Photographer in German and in Lithuanian too,
+by the `language` cookie,
+under the name the language file has for the card:
+both said 4 and 7 points until December 2026 and say 3 and 6 in their own words,
+which a script wrote from the English card's numbers with no printed German or Lithuanian card read.
 Anatomist has two printings, and the last sentence of the note under its card says what the Asia expansion's printing pays.
 The test finds that sentence once,
 at the end of the note,
@@ -882,6 +1027,12 @@ From 1200px the plate has a column of its own and the page holds the room of the
 so the longest credits are opened in every language that has words for them,
 in a column 270px and 320px wide,
 and none may be taller than that room.
+That is a test a language.
+Its first card is loaded from the card's address,
+the page then goes on to each next card the way Back and Forward do,
+and every card is looked at in both columns,
+the second in the same page with the window made the other size.
+[open-page.ts](open-page.ts) is that road, and says what was measured before these tests took it: the credit's room, its height and its width are the same on it as on a page loaded for every look.
 On a phone the page's plate is put in only when its place comes into view, and its file is asked for once, for the card.
 A credit whose record names no work leaves it out, a hummingbird's has no sentence about a beak, and a library that asks to be cited with a shelf mark is named that way.
 On a 390px and a 320px screen, in Polish, Dutch, Japanese and Spanish, the longest credits must lie under their plate and inside the page, with every line inside the credit and nothing over the link.
@@ -1053,14 +1204,16 @@ With the silhouettes chosen, the Avocet's page has no plate and asks for no plat
 
 [plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
 With the plates chosen,
-the page of each of the six that were edited first has under its plate,
+the page of each of the six that were edited first,
+and of the first plate that was only cut again,
+has under its plate,
 after the line about the scan and before the ground,
 the line "Edited for Wingsearch:" with what was done,
 which is what the build's file of credits says of that plate;
 the line lies inside the credit,
 and the card and the plate's place are painted with the pack's file of that bird.
 The three plates that were looked at with them and left as they are have no such line.
-The credits list has the line in the rows of those six,
+The credits list has the line in the rows of those seven,
 in as many rows as the build's file of credits has edited plates and in none of the three,
 and says above its rows what was done to some plates and how,
 and after that,
@@ -1188,6 +1341,11 @@ the list of credits and the daily puzzle must ask for the card's pictures only,
 and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
 On a first visit, with the cookie question unanswered, that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
 The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in both widths of the plate's column.
+Which plates a language opens is found in English,
+so a language is no test of its own:
+a test is the English pass and then four languages at the most,
+so that a language more makes no test longer than that.
+A language is one load, and the page then goes on from card to card and to the other column as the tests of the longest credits do ([open-page.ts](open-page.ts)).
 And `ngsw.json` must name no larger picture in a list, the data group of the plates must have room for both files of every plate, and `index.html` and a card's page must name none.
 The browsers with other device pixels are contexts the tests open themselves, which refuse every request that leaves the site as the fixture does.
 
@@ -1387,7 +1545,14 @@ The stand-in ([analytics-stand-in.ts](analytics-stand-in.ts), shared with the da
 
 Three more tests walk the rules question page in the same way,
 because its question (`/rulings?ask=…`) is kept in the address by the same code as the view:
-after Accept (the typing, a result's card and its closing, by its close button and by the way back in its bar, Back and Forward, a page shown again, a fragment, a ruling's source),
+after Accept (the typing,
+a result's card and its leaving,
+by the cross of its bar and by Escape,
+which are each a step back in the history,
+Forward and Back across the card,
+a page shown again,
+a fragment,
+a ruling's source),
 for a visitor who accepted earlier and opens a link with a question,
 and for a result's card opened in a new tab.
 They fail if a request to an analytics host holds `ask=` or a word of the question.
@@ -1406,12 +1571,22 @@ and of nothing else:
 one test opens a bird from a filtered list,
 follows a ruling's link,
 walks Back and Forward,
-closes the card with Escape,
-Close and Back,
+leaves the card by Escape,
+by its cross and by Back,
 and opens a hummingbird card,
 and the events must be exactly the tiles'.
 It uses only what a card had before it was a page, so it gives the same list on a build from before.
-The other uses what the page added (its bar, its two folds, its row of bonus cards, the keys that scroll it, the click beside the sheet, a card's own address) and must hear nothing more.
+The other uses what the page added (the cross of its bar,
+its two folds,
+its row of bonus cards,
+the keys that scroll it,
+the click beside the sheet,
+and a card's own address,
+left by the cross and by Escape,
+which put the list in its place) and must hear nothing more.
+Leaving a card is a step back in the history that the site makes itself,
+or the list written in the card's place:
+in these walks and in the two of a filtered view above the stand-in must hear of neither.
 Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
@@ -1549,8 +1724,9 @@ a page shown again from the back/forward cache (sent by hand, as in view-address
 a page loaded again with the card open,
 and the referrer;
 it is opened from a row and from the reveal's card and closed by Escape,
-by Close,
-by the bar's way back and by Back.
+by the cross of its bar,
+pressed and from the keyboard,
+and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
@@ -1587,7 +1763,7 @@ which holds the bird's picture and is named "Open the card of" and the bird;
 a tap or click on the picture,
 a click on the name,
 Enter and Space each open the page the list opens for that bird,
-with "Back to Birdle" in its bar,
+with the one cross in its bar and no way back in words,
 and the address stays `/birdle`.
 The button must be at least 44px high and reach the row's edge,
 show a ring inside its box with the keyboard on it,
@@ -1597,7 +1773,7 @@ at 320,
 768,
 1280 and 1920px the test takes the button out of the layout (`display: contents`) and requires every box of every row to be where it was,
 which is how "the button takes no room" is held without a second build.
-Every way out (Back, Escape, Close, the bar's way back and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
+Every way out (Back, Escape, the cross of the bar by a press, by Enter and by Space and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
 which the test reads from the browser's Navigation API (the entry's index and how many entries there are),
 with the game,
 the letters typed in the box,
@@ -1616,7 +1792,8 @@ the countdown and the shared text are the same afterwards.
 What the card adds must tell nothing:
 the same bird's card is opened on two days with different birds and its drawn content,
 the address,
-the title and what the browser stores are compared;
+the title,
+the state of its history entry (the bird, and the mark every entry has that the site added) and what the browser stores are compared;
 and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
 with no card,
 while after the end the first opens the card.
@@ -1626,8 +1803,11 @@ so in `innerHTML` the dialog's `style` stood before its id and its role when the
 and after them otherwise,
 and the same card on two days then differed by that order and nothing else.
 A ruling's link in the card to another card leaves for that card's address,
-where the list's page shows it with the window held once;
-Back returns to the card over the puzzle and Back again to the puzzle,
+where the list's page shows it with the same bar and the window held once;
+Back,
+the cross and Escape each return from it to the card over the puzzle,
+on that card's own history entry,
+and Back again to the puzzle,
 with nothing held.
 A promo bird and a bird without a wingspan open like any other.
 With the historical plates chosen the credit's button opens the list of plate credits over the card:
@@ -1672,6 +1852,7 @@ A finished game that is loaded again shows the same reveal, there at once.
 
 [daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in German, a language that has none of its sentences yet.
 The tests answer the request for the German file themselves, with the build's own file and every row of the puzzle empty, so that they stay what they are on the day a translation arrives.
+The row of the cross of a card's page, "Close", is emptied with them.
 Everything the page says in English must say that it is English (`lang="en" dir="ltr"`): "How to play", the board, a row with its seven tiles, the results and the solved page.
 The test walks every run of text on the page and allows only these to be unmarked: the puzzle's name, a bird's German name, the Latin name, the German sentence about the bird and the score.
 A bird the German file does not name is listed and shown by its English name, which says so.
@@ -1682,15 +1863,16 @@ named "Open the card of" and the bird's German name,
 carries no mark,
 because it holds the card.
 A row's button holds a picture and no word, so it says the language of its name.
-A guessed bird's card is opened over the puzzle from its row: the way back in its bar, "Back to Birdle", is the puzzle's sentence and says that it is English.
+A guessed bird's card is opened over the puzzle from its row: its bar has one control, the cross, and the cross's name, "Close", says that it is English.
 The text to share is read from the box the page shows when the browser will not copy (the test takes the clipboard away):
 the puzzle's name,
 figures,
 squares and the address,
 in a box that is named in English and says so.
-A second test fills five of the puzzle's rows in:
+A second test fills four of the puzzle's rows in,
+and the row of the cross's name:
 those are shown in German and unmarked,
-the way back from a guessed bird's card among them,
+the name of the cross of a guessed bird's card among them,
 the text's one line of words,
 about a hint,
 is the German one,
@@ -1857,7 +2039,17 @@ on the site's own page**:
 for every bird the browser must draw a stroke on the coast's paths and on no other and smooth no fill,
 and a picture of the map where it stands in the page is handed to the build's own measure (`scripts/bird-side/site-maps.py`, which needs `python3`),
 by which no pixel may have another colour than it must have along the edges two areas share and away from them.
-The test then gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
+That is a test for every five birds,
+in the order of the part's index,
+so a bird that gets the part makes no test longer:
+the measure is most of a test's time,
+some seconds before its first picture and some seconds a picture.
+A test loads its first bird from the card's address and the page then goes on to each next bird ([open-page.ts](open-page.ts));
+the pictures of every map were the same,
+byte for byte,
+taken either way.
+The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
+A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 In another language of the site the page above the part must speak that language,
 the part must say `lang="en"`,
 its fixed words must follow a translation that arrives after the part is drawn,
@@ -1873,7 +2065,20 @@ every part of the sheet must begin where it began once the credit is there:
 at the widths of each layout in English,
 and in every language on a screen 320px wide,
 where a credit is narrowest.
-Both tests open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there; their time follows that list.
+Both open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there.
+The widths are a test a bird, so a bird more is a test more and no test gets longer; the languages are a test a language, and a language's time follows that list.
+A bird's page is loaded once for its widths, with the file of credits held back, and its window is made each width in turn before the credit and again after it.
+The credit arrives at one of the widths,
+which is another from bird to bird,
+so that every width has birds whose credit arrives there ([open-page.ts](open-page.ts) says what was measured before the test took that road).
+A language's test loads the page of one bird with the file of credits held back, another bird from language to language, and looks at it before the credit and after it.
+The file is fetched once a visit,
+so the page then goes on to every other bird with the credit there,
+and holds each to what decides whether anything would have moved:
+the room is the one the loaded page held before its credit came,
+the credit's lines end inside it,
+and the credit's box is exactly as tall as it.
+So in another language the arrival itself is watched for one bird, where it was watched for every bird until the test was a load a language.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
@@ -1924,6 +2129,58 @@ A last test, at both window sizes, measures what a card prints over its bird pic
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 
+### How long a test may take
+
+**No test should take a minute or more in the workflow.**
+In the workflow the tests run in shards, each a stretch of the list of tests (next section), and one long test, or a few in a row, make their shard the slowest whatever the number of shards.
+In the two runs of 7 Dec 2026 that were read for this, nine tests took from a minute and a half to over 7 minutes each.
+Each was a loop inside one test, over cards, languages, widths or birds, with a page loaded for every look.
+A look that loads a card's page took 1.6 to 2.8 seconds in those runs, so such a test is at a minute with twenty to forty looks.
+There are two ways to keep such a test short, and those nine now go one of them or both:
+
+- **The loop goes around `test()`, not inside it.**
+  A test a language, a test a bird, a test for every five birds: a language or a bird more is then a test more, and no test gets longer.
+  A list the site ships (the index of the birds that have the part about the bird, the file of the plates' credits) is read from the build when the tests are listed, so the tests follow it.
+  Where every test of such a loop has to make the same pass first (the cards with the tallest credits are found in English),
+  fewer and longer tests cost less in all;
+  cut so that the longest is still well under the minute.
+- **The next look is reached inside the open page.**
+  [open-page.ts](open-page.ts) goes on to the next card the way Back and Forward do, and makes the window another size.
+  On one machine a load took 1 to 1.5 seconds, going on to the next card 0.1 to 0.25 and another size of the window about 0.1 or less.
+  That road is only for what was measured to be the same on it as on a loaded page,
+  and the helper's head says what was:
+  the room held for a plate's credit,
+  the credit's height and width and where the parts of the page begin,
+  before the credit has come and after it.
+  The pictures of the maps were the same too, byte for byte.
+  What happens only while a page loads needs a load: the file of credits is fetched once a visit, so a credit arrives late only on a loaded page, and a test of that arrival loads its page.
+  Before another test takes the road, measure it for what that test reads: once with a load for every look, once on the road, and compare.
+
+A test that needs more than the 30 s every test has says its own limit with `test.setTimeout`,
+by a rule in a comment beside it (so many seconds a load, so many a look),
+with what was measured and when,
+and stays under half of that limit.
+The workflow's machines took 0.75 to 2 times as long over the tests these came from as the busy machine they were measured on,
+another figure from test to test and from one run to the other,
+so a time measured on a machine of your own is counted twice before it is held to the minute.
+
+**A file's tests on one screen stand in a row in the list, and the files stand in the order of their names.**
+So a file of slow tests falls into one shard or into two neighbours,
+and so do files whose names sort together:
+`plate-large.spec.ts`,
+`plates-edited.spec.ts`,
+`plates-licence.spec.ts` and `plates.spec.ts`.
+A shard runs two tests at a time, so its step takes about half the minutes of its tests when they are alike, and more when a few long ones stand in a row.
+A slow test that is new therefore does not go into one of those four files or into `bird-side.spec.ts`, whose tests make the slowest shards already: it gets a file whose name sorts elsewhere.
+And a file whose tests on one screen have come to much more than those files' in the workflow is cut in two, under names that do not sort together, or its tests are made to look at less.
+Cut in two under names that stand together, the same tests fall into the same shards.
+
+`node scripts/ci/slow-browser-tests.mjs <log>` says where a run stands.
+It reads the log of a run of the workflow (`gh run view <run id> --log > run.log`, or a job's log saved from the run's page) and lists each job's tests and their minutes,
+every test of a minute or more,
+and each file's tests on one screen that came to two minutes or more together.
+Run it when a shard has become slow, after a pull request that adds a test with a loop in it, and before the number of shards is changed.
+
 ### In CI: shards, side by side
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
@@ -1946,21 +2203,33 @@ for i in $(seq 19); do npx playwright test --list --shard=$i/19; done | grep ' �
 cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
 ```
 
-The parts are equal in tests, not in time: the tests of one file stand together in the list, so a file of slow tests makes its shard the slowest.
-**More shards make the other shards shorter and the slowest one hardly.**
+The parts are about equal in the number of their tests, not in time: the tests of one file on one screen stand together in the list, so a file of slow tests makes its shard the slowest.
 On 7 Dec 2026 the slowest of six shards took 18.4 minutes of tests on master and its job 19 min 38 s of the 20 minutes it then had;
 with the tests of the next pull request that job was cancelled at the limit.
-With each test's time from those runs laid on the cuts of other numbers of shards,
-the slowest of nineteen takes about 10 minutes,
-the next three or four 5 to 10 and the rest under 5,
-and no number up to forty brings the slowest under 8.
-The shards that take over 5 minutes hold the slow tests of three files:
-the desktop tests of `plates.spec.ts` (two of them open the longest credits in every language, over 6 minutes each, and run side by side),
-those of `plate-large.spec.ts` just before them in the list,
+With each test's time from those two runs laid on the cuts of nineteen shards the slowest took about 10 minutes, and up to 15 where a test added before the slow ones moved the cuts.
+Nine tests took a minute or more each in those runs, up to three of them over 6 minutes.
+They are tests a language, a bird or a handful of birds now ("How long a test may take" above), and by the same reckoning none takes a minute.
+The reckoning is this:
+each test's time from one of the two runs,
+laid on the list as it is and played two at a time in the list's order;
+a test that is newer than the runs takes its time on another machine,
+brought to the run's speed by the test it took the place of.
+By it the slowest of nineteen shards takes a little over 7 minutes, one or two more 5 and a half to 7, and the rest under 5.
+The slowest shards hold the tests of the same three files as before:
+the desktop tests of `plate-large.spec.ts`,
+about 9 minutes of tests in a row,
+those of `plates.spec.ts`,
+which stand after them in the list with two short files between,
 and those of `bird-side.spec.ts`,
 on the desktop and on the phone.
 Such a shard gets shorter only when those tests do.
-A test added anywhere before them in the list moves the cuts, and the slow tests can then fall together another way: up to about 15 minutes with the tests of that day.
+**More shards make the slowest shard shorter quickly up to about twelve, and slowly after that.**
+By that reckoning it takes about 13 minutes as six shards, 11 as eight or ten, 8 to 8 and a half as twelve, a little over 7 as nineteen, and 6 and a half to 7 as twenty-four.
+So the slowest of twelve shards now takes less than the slowest of nineteen took before those nine tests were cut.
+A test added anywhere before the slow ones in the list moves the cuts,
+and the slow tests can then fall together another way:
+the slowest of nineteen can come to a little over 8 minutes,
+and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,

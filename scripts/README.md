@@ -11,7 +11,8 @@ not run by a build either, but it is covered by the tests, which run it on pictu
 themselves. And [bird-side/](bird-side/)
 has a check that CI runs, in plain Python, to hold a part of some birds' pages to its record.
 
-[docs/](docs/) is run by a data test as well, on the two guide files.
+[docs/](docs/) is run by a data test as well, on the two guide files, and [ci/](ci/) on the log
+of a run that the test makes up.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -33,6 +34,7 @@ app imports. This is the only path by which card data changes.
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
 | `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
+| `align-with-english.py` | writes the lines of `i18n/aligned-with-english.json` into the workbooks: translated points lines whose numbers follow the English card because no printed card of the language was read (the first were the Photographer's in German, Lithuanian and Portuguese). One cell each, every other part of the workbook kept. Safe to run again; `--check` writes nothing, and a cell that somebody changed since stops it |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:
@@ -223,6 +225,23 @@ the same paragraph change different lines and git can merge both. It changes lin
 nothing else: run it with `npm run docs:lines` after a change to either file.
 `test/docs-lines.test.mjs` runs it in CI and fails when it would change a file.
 
+## [ci/](ci/) — what a run of the workflow took
+
+`slow-browser-tests.mjs` lists the browser tests of a run of the workflow that took longest,
+from the run's log alone: no checkout of the run's commit, no build, no browser, no package.
+
+```bash
+gh run view <run id> --log > run.log
+node scripts/ci/slow-browser-tests.mjs run.log            # --over=<seconds> for another line than a minute
+```
+
+It prints each job's tests and their minutes, every test of a minute or more with its job, and
+each file's tests on one screen that came to two minutes or more together. Run it when a shard
+has become slow, after a pull request that adds a browser test with a loop in it, and before
+the number of shards is changed; `e2e/README.md` ("How long a test may take") says what to do
+about a slow test. The workflow never runs it. `test/slow-browser-tests.test.mjs` holds it to
+a log the test makes up.
+
 ## [search/](search/) — the typo set
 
 `typo-fixture.mjs` writes `src/app/store/typo-search.fixture.json`, which
@@ -275,6 +294,19 @@ so the two are one contract (the fields' ids, labels, order and kinds, the two l
 three boxes), and `test/bird-art-form.test.mjs` fails when one side changes without the other.
 `issue-form.mjs` is that test's reader of the form: the repository has no YAML library, so the
 form is written in a small part of YAML and the reader refuses the rest.
+
+## [card-page/](card-page/) — the words of a card's page
+
+`strings.py` is the one change a card's page makes to the translation workbooks, as a script that
+can be run again on a newer `master`: it adds the row `Loading…` (the line of the sign a page shows
+while it waits for its pictures and fonts) to the `Other` sheet of `i18n/template.xlsx`, takes the
+row `Back to {name}` out of the template and of every language's workbook (the bar of a card's
+page has one control, its cross, and nothing reads that row any more), has
+`transform/sync-i18n-sheets.py` copy the new row into every workbook and regenerates the language
+JSON. It is the one script here that takes a row out: the others only add, and the sync never
+removes, so a row the site no longer shows would otherwise be asked of every translator for good.
+It stops at a row somebody has translated. `--check` writes nothing.
+`test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
 
 ## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
 

@@ -1317,8 +1317,10 @@ describe('historical plates', () => {
       ])
       expect(text(row('Andean Condor').querySelector('.edited'))).toBe('Edited for Wingsearch: background removed, edges softened')
       expect(row('American Robin').querySelector('.edited')).toBeNull()
+      // How many plates were edited is the records' matter and is typed nowhere: the list has the line in as
+      // many rows as the credits file has edited plates, and in no other.
       const edited = Object.values(credits).filter(credit => credit.edited)
-      expect(edited.length).toBe(62)
+      expect(edited.length).toBeGreaterThan(0)
       expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length)
     })
 
@@ -1330,7 +1332,8 @@ describe('historical plates', () => {
       // was marked for those, which the paragraph's fourth sentence would otherwise be read to say.
       expect(paragraphs[0]).toBe(`${ABOUT_THE_PICTURES} ${ABOUT_A_SCENE}`)
       expect(ABOUT_THE_PICTURES).toBe('The bird pictures are plates from old bird books, all in the public domain. '
-        + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+        + 'Each was cut to the card from a scan. '
+        + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
         + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
         + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.')
       expect(ABOUT_A_SCENE).toBe('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene '

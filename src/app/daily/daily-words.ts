@@ -67,8 +67,6 @@ export const WORDS = {
   // What the button of a guess's row is called, which holds the bird's picture, and the day's bird's
   // card in the reveal: either opens the bird's card.
   openCard: 'Open the card of {bird}',
-  // The way back in the bar of a card that was opened from a row. {name} is the puzzle's name.
-  backTo: 'Back to {name}',
 
   legend: 'What the tiles say',
   legendHit: 'the same as today\'s bird',

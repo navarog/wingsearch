@@ -5,6 +5,7 @@ import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
+import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
 import { QUESTION } from './count-lines'
 
@@ -63,15 +64,17 @@ const BARBET = 376
 // The plates whose credit takes the most lines under the page's plate (measured over every plate
 // in every language, in a column 270px and 320px wide): the long name of a library, a second
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
-// Of the plates from books: one of the six from the book with the longest title, whose credit also
-// has a sentence after its ground and is the longest of a bird's page, and one with the longest ground.
+// Of the plates from books: two of the six from the book with the longest title, whose credit also
+// has a sentence after its ground, and one with the longest ground. Both of the two were edited
+// after the cut, which a credit says in a line more; the second's line names two things that were
+// done and takes two lines, and its credit is the longest of a bird's page.
 // The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
 // The last two have a sentence after their ground that came later: the longest ground with the
 // sentence that the source states no rights, and the sentence about a name that was first given to
 // another bird.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017, 656, 99]
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -221,7 +224,8 @@ const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons')
 // scene was left out by the cut itself.
 const LIST_ABOUT = [
   'The bird pictures are plates from old bird books, all in the public domain. '
-    + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+    + 'Each was cut to the card from a scan. '
+    + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
     + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
     + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored. '
     + 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
@@ -1128,20 +1132,20 @@ test('on a phone the page\'s plate is put in when its place comes into view: the
   test.skip(!isMobile, 'a phone: on a wide screen the plate is on the first screen')
   await withPlates(context, baseURL)
   const seen = watch(context)
-  const dialog = await openCard(page, GRACKLE.id)
+  const dialog = await openCard(page, BARBET)
   await page.waitForLoadState('networkidle')
   await expect(pagePlate(dialog).locator('.frame')).not.toBeInViewport()
   await expect(pagePlate(dialog).locator('img')).toHaveCount(0)
   // One request so far, the card's, and none for the larger picture.
-  const larger = (url: string) => LARGER.exec(url)[1] === String(GRACKLE.id)
-  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(GRACKLE.id)).length).toBe(1)
+  const larger = (url: string) => LARGER.exec(url)[1] === String(BARBET)
+  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(BARBET)).length).toBe(1)
   expect(seen.larger.filter(larger)).toEqual([])
 
   await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
   await expect(pagePlate(dialog).getByRole('img')).toBeVisible()
   await expect.poll(() => pagePlate(dialog).getByRole('img').evaluate(drawnFile)).toMatch(/\/large\//)
   // Still the one request for the card's picture, and one for the larger picture, which is what the plate is drawn from.
-  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(GRACKLE.id)).length).toBe(1)
+  expect(seen.plates.filter(url => PLATE.exec(url)[1] === String(BARBET)).length).toBe(1)
   expect(seen.larger.filter(larger).length).toBe(1)
 })
 
@@ -1206,22 +1210,41 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
 // The room held for a credit is the height of the longest one, so no credit may be taller: it
 // would push down what is under the column after all. The longest credits, in every language
 // that has words for them, at both widths of the plate's column.
-for (const [width, height, column] of [[1200, 800, 270], [1424, 900, 320]]) {
-  test(`the room held for a credit beside the card is enough for the longest credits in every language, in a column ${column}px wide`,
+//
+// A test a language: none is long, and a red one names its language. A language's first card is
+// loaded from its address. The page then goes on to each next card the way Back and Forward do,
+// and every card is looked at in both columns, the second in the same page with the window made
+// the other size (open-page.ts says why those are the same looks as a load for each). A card is
+// first seen in the window the card before it was left in, so each column is the first for some
+// cards and the second for the others.
+const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
+for (const language of WORDED) {
+  test(`the room held for a credit beside the card is enough for the longest credits, in a column 270px and 320px wide (${language})`,
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
-      // 3.3 s for each page it opens, which is what 360 s were while the list had eleven cards.
-      test.setTimeout(LONGEST.length * WORDED.length * 3_300)
-      await page.setViewportSize({ width, height })
+      // 10 s for the language's one load and a second a look, which is a card in a column. On 7 Dec 2026
+      // a test took 5.5 to 7.7 s on a busy machine. The two tests it came from, which loaded a page for
+      // every look, took 220 s and 225 s there and 366 to 402 s in the workflow: 9 to 14 s there, then.
+      test.setTimeout(10_000 + LONGEST.length * COLUMNS.length * 1_000)
+      const words = await wordsOf(request, language)
+      await withPlates(context, baseURL, language)
       const found: string[] = []
-      for (const language of WORDED) {
-        const words = await wordsOf(request, language)
-        await context.clearCookies()
-        await withPlates(context, baseURL, language)
-        for (const id of LONGEST) {
-          const dialog = await openCard(page, id)
-          await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
-          await page.evaluate(() => document.fonts.ready)
+      let window = 0
+      await page.setViewportSize({ width: COLUMNS[window][0], height: COLUMNS[window][1] })
+      for (const [nth, id] of LONGEST.entries()) {
+        if (nth) await goOnTo(page, id, { plate: true })
+        else {
+          await page.goto(`card/${id}`)
+          await shows(page, id, { plate: true })
+        }
+        const dialog = page.getByRole('dialog')
+        await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
+        for (const second of [false, true]) {
+          if (second) {
+            window = 1 - window
+            await resizeTo(page, COLUMNS[window][0], COLUMNS[window][1])
+          }
+          const column = COLUMNS[window][2]
           const room = await credit(dialog).evaluate(caption => ({
             held: parseFloat(getComputedStyle(caption).minHeight),
             taken: caption.getBoundingClientRect().height,
@@ -1229,10 +1252,11 @@ for (const [width, height, column] of [[1200, 800, 270], [1424, 900, 320]]) {
               - caption.getBoundingClientRect().top,
             column: caption.getBoundingClientRect().width,
           }))
-          expect(room.column, 'the width of the plate\'s column').toBe(column)
-          expect(room.held, `the room held for the credit of card ${id}`).toBeGreaterThan(100)
+          expect(room.column, `the width of the plate's column on the page of card ${id}`).toBe(column)
+          expect(room.held, `the room held for the credit of card ${id} in a column ${column}px wide`).toBeGreaterThan(100)
           if (room.taken > room.held + 0.5 || room.lines > room.held + 0.5)
-            found.push(`card ${id} in ${language}: a credit ${Math.round(room.lines)}px tall in ${room.held}px`)
+            found.push(`card ${id} in ${language}, in a column ${column}px wide: `
+              + `a credit ${Math.round(room.lines)}px tall in ${room.held}px`)
         }
       }
       expect(found).toEqual([])

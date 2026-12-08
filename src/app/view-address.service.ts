@@ -169,8 +169,7 @@ export class ViewAddressService {
   /**
    * Puts the question of the rules question page in the address, in place of the entry that is
    * there: a question is one entry however often it is changed. Asked while the router is still on
-   * its way to that page (a card closed by its button, which goes back to the question it was opened
-   * from), it is written when the router arrives.
+   * its way to that page, it is written when the router arrives.
    */
   ask(question: string) {
     this.asked = question

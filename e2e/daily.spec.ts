@@ -1040,12 +1040,12 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'div.card', 'button.share', 'button.results',
         ...ROW, ...ROW, ...ROW, ...ROW, ...ASKED])
 
-      // A bird's card over the puzzle: its bar's way back and Close, and then the puzzle as it was.
+      // A bird's card over the puzzle: the one control of its bar, the cross, and then the puzzle as it was.
       await rows(page).last().locator('button.open').click()
-      await expect(page.locator('.card-page-panel app-card-page-bar .back')).toHaveText(/Back to Birdle/)
+      await expect(page.locator('.card-page-panel app-card-page-bar .close .cross')).toHaveText('×')
       await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
-      await everyTap('a card over the puzzle', '.card-page-panel app-card-page-bar button', ['button.back', 'button.mdc-icon-button'])
-      await page.locator('.card-page-panel app-card-page-bar .back').click()
+      await everyTap('a card over the puzzle', `.card-page-panel app-card-page-bar :is(${CONTROLS})`, ['button.mdc-icon-button'])
+      await page.locator('.card-page-panel app-card-page-bar .close').click()
       await expect(page.locator('.card-page-panel')).toHaveCount(0)
       await expect(question(page)).toBeVisible()
 
@@ -1334,15 +1334,20 @@ test.describe('what Analytics is told', () => {
       `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_guess puzzle_number=${TODAY} guess_number=2`]
     await expect.poll(() => said(told)).toEqual(game)
 
-    // (c) Opened by the row's button, closed by Escape, by Close and by the bar's way back; Back and Forward.
+    // (c) Opened by the row's button, closed by Escape, by the cross of its bar, pressed and from the
+    // keyboard; Back and Forward.
     await open(first)
     await page.keyboard.press('Escape')
     await expect(card).toHaveCount(0)
     await open(second)
-    await card.getByRole('button', { name: 'Close' }).click()
+    await card.getByRole('button', { name: 'Close', exact: true }).click()
     await expect(card).toHaveCount(0)
     await open(first)
-    await card.getByRole('button', { name: 'Back to Birdle' }).click()
+    // The dialog takes the keyboard a moment after it opens; the first Tab from there is the cross.
+    await expect(page.locator('mat-dialog-container')).toBeFocused()
+    await page.keyboard.press('Tab')
+    await expect(card.getByRole('button', { name: 'Close', exact: true })).toBeFocused()
+    await page.keyboard.press('Enter')
     await expect(card).toHaveCount(0)
     await page.goForward()
     await expect(card.locator('h1')).toHaveText(first)

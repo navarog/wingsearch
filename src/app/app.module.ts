@@ -62,6 +62,7 @@ import { PagePlateComponent } from './page-plate/page-plate.component'
 import { FanArtComponent } from './fan-art/fan-art.component'
 import { BirdSideComponent } from './bird-side/bird-side.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
+import { CardPageSignComponent } from './bird-card/card-page-sign/card-page-sign.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
@@ -103,6 +104,7 @@ import { SitePlatformLocation } from './browser-history'
     FanArtComponent,
     BirdSideComponent,
     CardPageBarComponent,
+    CardPageSignComponent,
     CardTilesComponent,
     PackBeakComponent,
     BonusStripComponent,
