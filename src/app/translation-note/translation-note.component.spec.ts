@@ -309,17 +309,45 @@ describe('TranslationNoteComponent', () => {
 
     it('opens downward only: a box over its mark would lie on the texts it is about', () => {
       show(MACAW)
-      // The note at the foot of the window, where a box that may stand on either side would go up.
-      note().style.cssText = 'position: fixed; left: 300px; bottom: 30px'
+      // The note at the foot of the window, where a box that may stand on either side would go up,
+      // and at the window's far edge, where it has no room beside its mark either.
+      note().style.cssText = 'position: fixed; right: 20px; bottom: 30px'
       press()
       const at = box().getBoundingClientRect()
       expect(at.top).toBeGreaterThanOrEqual(mark().getBoundingClientRect().bottom)
       expect(at.bottom).toBeLessThanOrEqual(window.innerHeight)
     })
 
-    it('is not shown under the mouse where the window has no room under its mark, and a press shows it', () => {
+    it('stands beside its mark, with nothing moved, where the window has no room under it and has room at its far side', () => {
       show(MACAW)
-      note().style.cssText = 'position: fixed; left: 300px; bottom: 30px'
+      // What holds the note ends 80px into the window, and the mark stands inside its edge.
+      el.style.width = '80px'
+      note().style.cssText = 'position: fixed; left: 20px; bottom: 30px'
+      const before = mark().getBoundingClientRect()
+      mouse('pointerenter')
+      expect(isOpen()).toBeTrue()
+      const at = box().getBoundingClientRect()
+      const by = mark().getBoundingClientRect()
+      expect([by.left, by.top]).toEqual([before.left, before.top])
+      // Where what holds the note ends, clear of everything in it, and never over the mark.
+      expect(at.left).toBe(80)
+      expect(at.left).toBeGreaterThanOrEqual(by.right)
+      expect(at.top).toBeLessThan(by.bottom)
+      expect(at.bottom).toBeGreaterThan(by.top)
+      // Whole, and inside the window.
+      expect(box().scrollHeight).toBeLessThanOrEqual(box().clientHeight)
+      expect(at.top).toBeGreaterThanOrEqual(0)
+      expect(Math.round(at.bottom)).toBe(window.innerHeight - 8)
+      expect(at.right).toBeLessThanOrEqual(document.documentElement.clientWidth - 8)
+      // A press pins it where it is.
+      press()
+      expect(box().getBoundingClientRect().left).toBe(at.left)
+      expect(box().getBoundingClientRect().top).toBe(at.top)
+    })
+
+    it('is not shown under the mouse where the window has room neither under its mark nor beside it, and a press shows it', () => {
+      show(MACAW)
+      note().style.cssText = 'position: fixed; right: 20px; bottom: 30px'
       mouse('pointerenter')
       expect(isOpen()).toBeFalse()
       expect(fixture.componentInstance.named).toEqual([])
@@ -332,7 +360,9 @@ describe('TranslationNoteComponent', () => {
       // A page that scrolls and ends right under the note: the box has no room, and the page none to give.
       const page = el.querySelector<HTMLElement>('.page')
       page.style.cssText = `height: ${window.innerHeight}px; overflow-y: auto`
-      note().style.cssText = `display: flex; margin-top: ${window.innerHeight - 60}px`
+      // The line as wide as the window, so that its mark is at the window's far edge, with no room beside it.
+      el.style.width = `${document.documentElement.clientWidth}px`
+      note().style.cssText = `display: flex; max-width: none; margin-top: ${window.innerHeight - 60}px`
       expect(page.scrollHeight - page.clientHeight).toBeLessThan(60)
       press()
       const at = box().getBoundingClientRect()

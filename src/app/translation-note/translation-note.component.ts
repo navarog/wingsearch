@@ -97,6 +97,9 @@ export class TranslationNoteComponent implements OnChanges, OnDestroy {
     mark: () => this.mark.nativeElement,
     box: () => this.box.nativeElement,
     side: 'below',
+    // The note is the last line of what holds the card's texts, and its mark stands inside that
+    // one's edge: a box beside the mark begins where the texts' holder ends.
+    clear: () => this.host.nativeElement.parentElement ?? this.mark.nativeElement,
     changed: open => this.names.emit(open ? this.tints() : ''),
   })
   readonly open = this.note.open

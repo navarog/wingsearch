@@ -20,10 +20,17 @@ export interface NoteParts {
   box: () => HTMLElement
   /**
    * Where the box may stand. `either`: under the mark, or over it where the window has no room below
-   * and has it above. `below`: under the mark only, for a note that stands under the texts it is
-   * about, which a box over the mark would cover.
+   * and has it above. `below`: never over the mark, for a note that stands under the texts it is
+   * about, which a box over the mark would cover; under the mark, or beside it where the window has
+   * no room below.
    */
   side?: 'either' | 'below'
+  /**
+   * What a box that stands beside the mark stands clear of: it begins where this ends. The mark
+   * itself where nothing is said; a note whose mark stands inside the edge of what holds its texts
+   * names that.
+   */
+  clear?: () => Element
   /** Told when the box has opened and when it has closed. */
   changed?: (open: boolean) => void
 }
@@ -227,10 +234,13 @@ export class NoteBox {
 
   /**
    * Under the mark, or over it where the window has no room below (`either`), and never out of the
-   * window. A box that opens downward only is cut to the room the window has under its mark, and
-   * scrolls inside. Where it was asked for by a press or by the keyboard, what the mark scrolls with
-   * is first moved up by what the box lacks, as far as the mark stays in sight; under the mouse
-   * nothing is moved, and a box that would have no room to speak of is not shown (the answer says so).
+   * window. A box that opens downward only never stands over its mark, where the texts it is about
+   * are. Where the window has no room for it under the mark and has room at the mark's far side, it
+   * stands beside the mark, and nothing is moved. Where it has neither, a box that was asked for by
+   * a press or by the keyboard gets the room: what the mark scrolls with is moved up by what the box
+   * lacks, as far as the mark stays in sight, and the box is cut to what is left and scrolls inside.
+   * Under the mouse nothing is moved, and a box that would have no room to speak of is not shown
+   * (the answer says so).
    */
   private place(asked: boolean): boolean {
     const box = this.parts.box()
@@ -245,12 +255,20 @@ export class NoteBox {
       box.style.maxHeight = ''
       const height = box.offsetHeight
       const lacks = top + height - (tall - EDGE)
-      if (asked && lacks > 0) top -= this.makeRoom(mark, Math.min(lacks, icon.top - HEAD))
-      const room = Math.round(tall - EDGE - top)
-      if (!asked && !this.open() && room < Math.min(height, LEAST)) return false
-      box.style.maxHeight = `${Math.max(room, 0)}px`
-      // Its far edge at the mark's, as the line it hangs from ends there.
-      left = Math.max(EDGE, Math.min(icon.right - width, wide - width - EDGE))
+      const edge = Math.max(icon.right + GAP, this.parts.clear?.().getBoundingClientRect().right ?? 0)
+      if (lacks > 0 && edge + width <= wide - EDGE && height <= tall - 2 * EDGE) {
+        // Beside the mark, as far down as the window goes, so that the mark is at its side and the
+        // mouse crosses from one to the other.
+        left = edge
+        top = tall - EDGE - height
+      } else {
+        if (asked && lacks > 0) top -= this.makeRoom(mark, Math.min(lacks, icon.top - HEAD))
+        const room = Math.round(tall - EDGE - top)
+        if (!asked && !this.open() && room < Math.min(height, LEAST)) return false
+        box.style.maxHeight = `${Math.max(room, 0)}px`
+        // Its far edge at the mark's, as the line it hangs from ends there.
+        left = Math.max(EDGE, Math.min(icon.right - width, wide - width - EDGE))
+      }
     } else {
       const height = box.offsetHeight
       const above = icon.top - GAP - height
